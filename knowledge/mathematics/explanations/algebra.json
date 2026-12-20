@@ -8,6 +8,11 @@
   "templates": [
     {
       "key": "math.algebra.linear_root", "domain": "mathematics", "topic": "algebra",
+      "angles": {
+        "plain": { "ru": "Уравнение a·x + b = 0 — это весы: на обеих чашах должно быть одинаково. Сначала убираем с чаши лишнее число b, потом делим обе чаши на a — так на чаше с x остаётся только x.", "uk": "Рівняння a·x + b = 0 — це терези: на обох чашах має бути однаково. Спершу прибираємо з чаші зайве число b, потім ділимо обидві чаші на a — так на чаші з x залишається лише x.", "en": "The equation a·x + b = 0 is a balance scale: both pans must weigh the same. First remove the extra number b from the pan, then divide both pans by a, so only x is left on its pan." },
+        "why": { "ru": "Линейное уравнение решается в два шага: перенести число и разделить на коэффициент. Формула x = −b / a — это и есть результат этих двух действий, записанный одной строкой.", "uk": "Лінійне рівняння розв'язується за два кроки: перенести число і поділити на коефіцієнт. Формула x = −b / a — це і є результат цих двох дій, записаний одним рядком.", "en": "A linear equation is solved in two steps: move the number and divide by the coefficient. The formula x = −b / a is simply the result of those two moves written in one line." },
+        "reverse": { "ru": "Проверяем ответ подстановкой: подставляем {result_value} в исходное уравнение a·x + b = 0 — должно получиться 0. Если равенство выполняется, корень найден верно.", "uk": "Перевіряємо відповідь підстановкою: підставляємо {result_value} у початкове рівняння a·x + b = 0 — має вийти 0. Якщо рівність виконується, корінь знайдено правильно.", "en": "Check the answer by substitution: plug {result_value} back into a·x + b = 0 — the result must be 0. If the equality holds, the root is correct." }
+      },
       "title": { "ru": "Корень линейного уравнения", "uk": "Корінь лінійного рівняння", "en": "Root of a linear equation" },
       "short": { "ru": "Выражаем x из уравнения a·x + b = 0.", "uk": "Виражаємо x з рівняння a·x + b = 0.", "en": "Solve a·x + b = 0 for x." },
       "detailed": {
@@ -108,6 +113,10 @@
     },
     {
       "key": "math.algebra.arithmetic_progression_term", "domain": "mathematics", "topic": "algebra",
+      "angles": {
+        "plain": { "ru": "Арифметическая прогрессия — это шаги одинаковой длины. Первый член — старт, разность d — длина шага. Чтобы попасть в n-й член, делаем n − 1 шагов от старта: aₙ = a₁ + (n − 1)·d.", "uk": "Арифметична прогресія — це кроки однакової довжини. Перший член — старт, різниця d — довжина кроку. Щоб дістатися до n-го члена, робимо n − 1 кроків від старту: aₙ = a₁ + (n − 1)·d.", "en": "An arithmetic progression is a walk with equal steps. The first term is the start and the common difference d is the step length. To reach the n-th term, take n − 1 steps from the start: aₙ = a₁ + (n − 1)·d." },
+        "why": { "ru": "Почему n − 1, а не n? Первый член уже стоит на месте, поэтому к нему прибавляется на один шаг меньше, чем номер члена. Проверка: для n = 1 формула даёт a₁ + 0·d = a₁.", "uk": "Чому n − 1, а не n? Перший член уже стоїть на місці, тому до нього додається на один крок менше, ніж номер члена. Перевірка: для n = 1 формула дає a₁ + 0·d = a₁.", "en": "Why n − 1 and not n? The first term is already in place, so one fewer step is added than the term number. Check: for n = 1 the formula gives a₁ + 0·d = a₁." }
+      },
       "title": { "ru": "n-й член арифметической прогрессии", "uk": "n-й член арифметичної прогресії", "en": "n-th term of an arithmetic progression" },
       "short": {
         "ru": "Первый член плюс (n − 1) разностей: a_n = a_1 + (n − 1)·d.",
@@ -268,6 +277,10 @@
     },
     {
       "key": "math.algebra.quadratic_discriminant", "domain": "mathematics", "topic": "algebra",
+      "angles": {
+        "plain": { "ru": "Дискриминант — это «светофор» для числа корней. Он отвечает на один вопрос: пересекает ли парабола y = a·x² + b·x + c ось x? Два пересечения — D > 0, касание — D = 0, пересечений нет — D < 0.", "uk": "Дискримінант — це «світлофор» для кількості коренів. Він відповідає на одне питання: чи перетинає парабола y = a·x² + b·x + c вісь x? Два перетини — D > 0, дотик — D = 0, перетинів немає — D < 0.", "en": "The discriminant is a traffic light for the number of roots. It answers one question: does the parabola y = a·x² + b·x + c cross the x-axis? Two crossings mean D > 0, touching means D = 0, none means D < 0." },
+        "why": { "ru": "Формула корней содержит корень из D: x = (−b ± √D)/(2a). Если D < 0, извлекать квадратный корень нельзя — действительных корней нет. Поэтому знак D заранее говорит, сколько будет корней, и позволяет не считать их впустую.", "uk": "Формула коренів містить корінь із D: x = (−b ± √D)/(2a). Якщо D < 0, добути квадратний корінь не можна — дійсних коренів немає. Тому знак D заздалегідь каже, скільки буде коренів, і дозволяє не рахувати їх намарно.", "en": "The quadratic formula contains the square root of D: x = (−b ± √D)/(2a). If D < 0, that square root does not exist, so there are no real roots. The sign of D tells you in advance how many roots to expect." }
+      },
       "title": { "ru": "Дискриминант квадратного уравнения", "uk": "Дискримінант квадратного рівняння", "en": "Discriminant of a quadratic equation" },
       "short": {
         "ru": "D = b² − 4ac показывает число корней уравнения.",

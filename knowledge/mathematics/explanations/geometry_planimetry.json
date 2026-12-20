@@ -68,6 +68,10 @@
     },
     {
       "key": "math.geometry.circle_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "angles": {
+        "visual": { "ru": "На чертеже круг с радиусом R: площадь считаем как π раз взятый квадрат радиуса. Если радиус увеличить вдвое, площадь вырастет вчетверо — поэтому в формуле именно R².", "uk": "На кресленні круг із радіусом R: площу рахуємо як π разів узятий квадрат радіуса. Якщо радіус збільшити вдвічі, площа зросте вчетверо — тому у формулі саме R².", "en": "In the figure, a circle of radius R: its area is π times the square of the radius. Double the radius and the area grows fourfold — that is why the formula has R²." },
+        "why": { "ru": "Разрежем круг на много узких секторов и сложим их «зубцами» — получится почти прямоугольник с основанием 2πR (длина окружности) и высотой R. Его площадь равна πR².", "uk": "Розріжемо круг на багато вузьких секторів і складемо їх «зубцями» — вийде майже прямокутник з основою 2πR (довжина кола) і висотою R. Його площа дорівнює πR².", "en": "Cut the circle into many thin sectors and interlock them — you get almost a rectangle with base 2πR (the circumference) and height R, whose area is πR²." }
+      },
       "title": { "ru": "Площадь круга", "uk": "Площа круга", "en": "Area of a disk" },
       "short": { "ru": "Умножаем π на квадрат радиуса.", "uk": "Множимо π на квадрат радіуса.", "en": "Multiply π by the squared radius." },
       "detailed": {
@@ -108,6 +112,10 @@
     },
     {
       "key": "math.geometry.triangle_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "angles": {
+        "visual": { "ru": "На чертеже треугольник с основанием b и высотой h, опущенной на это основание под прямым углом. Достроим его до прямоугольника со сторонами b и h: треугольник занимает ровно половину, отсюда S = ½·b·h.", "uk": "На кресленні трикутник з основою b і висотою h, опущеною на цю основу під прямим кутом. Добудуємо його до прямокутника зі сторонами b і h: трикутник займає рівно половину, звідси S = ½·b·h.", "en": "In the figure, a triangle with base b and height h dropped onto that base at a right angle. Complete it to a rectangle of sides b and h: the triangle fills exactly half, hence S = ½·b·h." },
+        "why": { "ru": "Высота не обязана лежать внутри треугольника — важно лишь расстояние от вершины до прямой, содержащей основание. Поэтому формула работает и для тупоугольных треугольников, а для прямоугольного высота совпадает с катетом.", "uk": "Висота не обов'язково лежить усередині трикутника — важлива лише відстань від вершини до прямої, що містить основу. Тому формула працює й для тупокутних трикутників, а для прямокутного висота збігається з катетом.", "en": "The height does not have to lie inside the triangle — only the distance from the vertex to the line of the base matters. That is why the formula also works for obtuse triangles, and in a right triangle the height coincides with a leg." }
+      },
       "title": { "ru": "Площадь треугольника", "uk": "Площа трикутника", "en": "Area of a triangle" },
       "short": { "ru": "Основание умножаем на высоту и делим пополам.", "uk": "Основу множимо на висоту і ділимо навпіл.", "en": "Multiply base by height and halve the result." },
       "detailed": {
@@ -148,6 +156,11 @@
     },
     {
       "key": "math.geometry.pythagoras_hypotenuse", "domain": "mathematics", "topic": "geometry_planimetry",
+      "angles": {
+        "plain": { "ru": "Представь квадрат, построенный на гипотенузе. Теорема Пифагора говорит: его площадь равна сумме площадей двух квадратов, построенных на катетах. Зная катеты {a} и {b}, складываем их квадраты и извлекаем корень — получаем гипотенузу.", "uk": "Уяви квадрат, побудований на гіпотенузі. Теорема Піфагора каже: його площа дорівнює сумі площ двох квадратів, побудованих на катетах. Знаючи катети {a} і {b}, додаємо їхні квадрати й добуваємо корінь — отримуємо гіпотенузу.", "en": "Picture the square built on the hypotenuse. The Pythagorean theorem says its area equals the sum of the areas of the two squares built on the legs. Given the legs {a} and {b}, add their squares and take the root to get the hypotenuse." },
+        "visual": { "ru": "На чертеже прямоугольный треугольник: прямой угол между катетами {a} и {b}, напротив него — гипотенуза {result_symbol}. Квадраты на катетах в сумме равны квадрату на гипотенузе, поэтому сторона напротив прямого угла всегда самая длинная.", "uk": "На кресленні прямокутний трикутник: прямий кут між катетами {a} і {b}, навпроти нього — гіпотенуза {result_symbol}. Квадрати на катетах у сумі дорівнюють квадрату на гіпотенузі, тому сторона навпроти прямого кута завжди найдовша.", "en": "In the figure, a right triangle: the right angle lies between the legs {a} and {b}, and the hypotenuse {result_symbol} is opposite it. The squares on the legs add up to the square on the hypotenuse, so the side opposite the right angle is always the longest." },
+        "why": { "ru": "Почему это работает? Достроим треугольник до большого квадрата со стороной a + b и посчитаем его площадь двумя способами: через сторону и как четыре треугольника плюс внутренний квадрат на гипотенузе. Приравняв, получаем c² = a² + b².", "uk": "Чому це працює? Добудуємо трикутник до великого квадрата зі стороною a + b і порахуємо його площу двома способами: через сторону та як чотири трикутники плюс внутрішній квадрат на гіпотенузі. Прирівнявши, отримуємо c² = a² + b².", "en": "Why does it work? Complete the triangle to a big square of side a + b and count its area in two ways: by its side, and as four triangles plus the inner square on the hypotenuse. Equating them gives c² = a² + b²." }
+      },
       "title": { "ru": "Гипотенуза по теореме Пифагора", "uk": "Гіпотенуза за теоремою Піфагора", "en": "Hypotenuse by the Pythagorean theorem" },
       "short": { "ru": "Корень из суммы квадратов катетов.", "uk": "Корінь із суми квадратів катетів.", "en": "The root of the sum of squared legs." },
       "detailed": {

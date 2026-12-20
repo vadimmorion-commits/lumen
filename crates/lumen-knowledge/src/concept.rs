@@ -1,3 +1,5 @@
+use std::collections::BTreeMap;
+
 use serde::{Deserialize, Serialize};
 
 use crate::package::{default_package_version, default_schema_version};
@@ -69,6 +71,9 @@ pub struct Concept {
     pub rule_ids: Vec<String>,
     #[serde(default)]
     pub source: String,
+    /// Alternative explanation angles: plain, why, visual, dimension, reverse.
+    #[serde(default)]
+    pub angles: BTreeMap<String, LocalizedText>,
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]

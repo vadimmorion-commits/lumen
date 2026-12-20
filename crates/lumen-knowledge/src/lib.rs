@@ -10,6 +10,7 @@ pub use concept::{Concept, ConceptPackage, LocalizedText, DEFAULT_LANGUAGE, LANG
 pub use error::KnowledgeError;
 pub use explanation::{
     DeepExplanation, DetailedExplanation, ExplanationPackage, ExplanationTemplate,
+    EXPLANATION_ANGLES,
 };
 pub use loader::{
     load_concept_package, load_concepts_dir, load_explanation_package, load_explanations_dir,

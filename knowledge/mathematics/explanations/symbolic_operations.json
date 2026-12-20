@@ -128,6 +128,10 @@
     },
     {
       "key": "math.symbolic.solve_quadratic", "domain": "mathematics", "topic": "symbolic_transformations",
+      "angles": {
+        "plain": { "ru": "Квадратное уравнение — это поиск точек, где парабола пересекает ось x. Дискриминант говорит, сколько таких точек, а формула x = (−b ± √D)/(2a) даёт их координаты.", "uk": "Квадратне рівняння — це пошук точок, де парабола перетинає вісь x. Дискримінант каже, скільки таких точок, а формула x = (−b ± √D)/(2a) дає їхні координати.", "en": "A quadratic equation asks where a parabola crosses the x-axis. The discriminant tells how many such points exist, and the formula x = (−b ± √D)/(2a) gives their coordinates." },
+        "why": { "ru": "Формулу корней получают, выделив полный квадрат в ax² + bx + c = 0. Поэтому она работает всегда: знак D показывает, есть ли пересечение с осью, а ± даёт две симметричные относительно вершины точки.", "uk": "Формулу коренів отримують, виділивши повний квадрат в ax² + bx + c = 0. Тому вона працює завжди: знак D показує, чи є перетин з віссю, а ± дає дві симетричні відносно вершини точки.", "en": "The quadratic formula comes from completing the square in ax² + bx + c = 0. That is why it always works: the sign of D shows whether the parabola meets the axis, and ± gives two points symmetric about the vertex." }
+      },
       "title": { "ru": "Решение квадратного уравнения", "uk": "Розв'язання квадратного рівняння", "en": "Solving a quadratic equation" },
       "short": { "ru": "Считаем дискриминант и находим корни по формуле.", "uk": "Обчислюємо дискримінант і знаходимо корені за формулою.", "en": "Compute the discriminant and find the roots by the formula." },
       "detailed": {
@@ -247,6 +251,10 @@
     },
     {
       "key": "math.symbolic.multiply_by_negative", "domain": "mathematics", "topic": "symbolic_transformations",
+      "angles": {
+        "plain": { "ru": "Представь числовую прямую и отражение в зеркале, поставленном в нуле. Умножение на −1 переворачивает её: то, что было левее, становится правее. Поэтому знак «меньше» меняется на «больше».", "uk": "Уяви числову пряму й відображення в дзеркалі, поставленому в нулі. Множення на −1 перевертає її: те, що було лівіше, стає правіше. Тому знак «менше» змінюється на «більше».", "en": "Picture the number line reflected in a mirror placed at zero. Multiplying by −1 flips it: what was to the left goes to the right. That is why 'less than' turns into 'greater than'." },
+        "why": { "ru": "Проверим на примере: 2 < 5. Умножим обе части на −1: слева −2, справа −5. Но −2 > −5, значит знак неравенства обязан поменяться, иначе получится неверное утверждение.", "uk": "Перевіримо на прикладі: 2 < 5. Помножимо обидві частини на −1: ліворуч −2, праворуч −5. Але −2 > −5, отже знак нерівності мусить змінитися, інакше вийде хибне твердження.", "en": "Check with numbers: 2 < 5. Multiply both sides by −1: left is −2, right is −5. But −2 > −5, so the inequality sign must flip, otherwise the statement becomes false." }
+      },
       "title": { "ru": "Умножение неравенства на отрицательное число", "uk": "Множення нерівності на від'ємне число", "en": "Multiplying an inequality by a negative number" },
       "short": { "ru": "При умножении на отрицательное число знак неравенства меняется на противоположный.", "uk": "Під час множення на від'ємне число знак нерівності змінюється на протилежний.", "en": "Multiplying by a negative number flips the inequality sign." },
       "detailed": {
@@ -267,6 +275,10 @@
     },
     {
       "key": "math.symbolic.solve_linear_inequality", "domain": "mathematics", "topic": "symbolic_transformations",
+      "angles": {
+        "visual": { "ru": "На числовой прямой решение неравенства — это полупрямая или интервал. Если коэффициент при x положительный, штрихуем вправо от границы; если отрицательный — влево. Граница выколота для строгого знака и закрашена для нестрогого.", "uk": "На числовій прямій розв'язок нерівності — це півпряма або інтервал. Якщо коефіцієнт при x додатний, штрихуємо праворуч від межі; якщо від'ємний — ліворуч. Межа виколота для строгої нерівності й зафарбована для нестрогої.", "en": "On the number line, the solution of an inequality is a ray or an interval. If the coefficient of x is positive, shade to the right of the boundary; if negative, to the left. The boundary is open for a strict sign and filled for a non-strict one." },
+        "reverse": { "ru": "Проверка ответа: берём любое число из найденного интервала и подставляем в исходное неравенство {original} — должно получиться верное неравенство. Затем берём число с другой стороны границы — оно обязано не подойти.", "uk": "Перевірка відповіді: беремо будь-яке число зі знайденого інтервалу й підставляємо в початкову нерівність {original} — має вийти правильна нерівність. Потім беремо число з іншого боку межі — воно не повинно підійти.", "en": "Check the answer: take any number from the interval you found and substitute it into the original inequality {original} — it must hold. Then take a number on the other side of the boundary — it must fail." }
+      },
       "title": { "ru": "Решение линейного неравенства", "uk": "Розв'язання лінійної нерівності", "en": "Solving a linear inequality" },
       "short": { "ru": "Переносим слагаемые и делим на коэффициент, учитывая его знак.", "uk": "Переносимо доданки й ділимо на коефіцієнт, враховуючи його знак.", "en": "Move terms and divide by the coefficient, taking its sign into account." },
       "detailed": {

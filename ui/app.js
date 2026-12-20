@@ -34,6 +34,13 @@
       depth_short: 'Кратко',
       depth_detailed: 'Подробно',
       depth_deep: 'Углублённо',
+      angle_label: 'Другой взгляд',
+      angle_plain: 'На пальцах',
+      angle_why: 'Зачем так',
+      angle_visual: 'Через чертёж',
+      angle_dimension: 'Через единицы',
+      angle_reverse: 'Обратный ход',
+      angle_fallback: 'Другой взгляд для этого шага пока не добавлен — показано стандартное объяснение.',
       home_eyebrow: 'Автономный учебный помощник · офлайн',
       home_title_a: 'Каждый шаг',
       home_title_b: 'виден.',
@@ -176,6 +183,13 @@
       depth_short: 'Коротко',
       depth_detailed: 'Детально',
       depth_deep: 'Поглиблено',
+      angle_label: 'Інший погляд',
+      angle_plain: 'На пальцях',
+      angle_why: 'Навіщо так',
+      angle_visual: 'Через креслення',
+      angle_dimension: 'Через одиниці',
+      angle_reverse: 'Зворотний хід',
+      angle_fallback: 'Інший погляд для цього кроку ще не додано — показано стандартне пояснення.',
       home_eyebrow: 'Автономний навчальний помічник · офлайн',
       home_title_a: 'Кожен крок',
       home_title_b: 'видно.',
@@ -318,6 +332,13 @@
       depth_short: 'Short',
       depth_detailed: 'Detailed',
       depth_deep: 'In depth',
+      angle_label: 'Another angle',
+      angle_plain: 'In plain words',
+      angle_why: 'Why it works',
+      angle_visual: 'Visually',
+      angle_dimension: 'By units',
+      angle_reverse: 'Check backwards',
+      angle_fallback: 'An alternative view for this step has not been added yet — showing the standard explanation.',
       home_eyebrow: 'Offline study companion',
       home_title_a: 'Every step',
       home_title_b: 'is visible.',
@@ -430,6 +451,210 @@
     },
   };
 
+  const CUSTOM_TEXT = {
+    ru: {
+      home_cta_custom: 'Ввести свою задачу',
+      tasks_custom_cta: 'Ввести свою задачу',
+      custom_title: 'Своя задача',
+      custom_lead: 'Заполните условие на языке предмета: величины, формулы и что нужно найти. LUMEN проверит запись и решит задачу с проверкой каждого шага.',
+      custom_subject: 'Предмет',
+      custom_subject_math: 'Математика',
+      custom_subject_physics: 'Физика',
+      custom_subject_chemistry: 'Химия',
+      custom_topic: 'Тема',
+      custom_title_label: 'Название задачи',
+      custom_title_placeholder: 'Например: гипотенуза прямоугольного треугольника',
+      custom_given: 'Дано',
+      custom_given_hint: 'Числа с символами. Подсказки символов — из величин выбранной темы.',
+      custom_symbol: 'Символ',
+      custom_value: 'Значение',
+      custom_unit: 'Единица',
+      custom_add_known: 'Добавить величину',
+      custom_remove: 'Удалить',
+      custom_find: 'Найти',
+      custom_find_placeholder: 'c или x1, x2',
+      custom_find_hint: 'Символы искомых величин через запятую или пробел.',
+      custom_equations: 'Уравнения',
+      custom_equations_placeholder: '2*x^2 - 5*x + 6 = 0',
+      custom_equations_hint: 'Одно уравнение на строку. Доступны + − * / ^, скобки, sqrt(...), abs(...).',
+      custom_inequalities: 'Неравенства',
+      custom_inequalities_placeholder: '3*x - 6 > 0',
+      custom_inequalities_hint: 'Одно неравенство на строку: <, <=, >, >=.',
+      custom_preview_title: 'Что понял решатель',
+      custom_preview_empty: 'Заполните «Дано» или формулы — здесь появится то, как LUMEN понял условие.',
+      custom_preview_given: 'Дано',
+      custom_preview_find: 'Найти',
+      custom_preview_equations: 'Уравнения',
+      custom_preview_inequalities: 'Неравенства',
+      custom_preview_none: '—',
+      custom_check: 'Проверить условие',
+      custom_check_ok: 'Запись корректна.',
+      custom_check_issues: 'Найдите и исправьте:',
+      custom_solve: 'Решить',
+      custom_topic_supports: 'Что умеет тема',
+      custom_topic_rules_empty: 'Для этой темы пока нет правил.',
+      custom_symbols_title: 'Величины темы',
+      custom_presets_title: 'Взять готовый пример',
+      custom_presets_hint: 'Подставит условие примера в форму — его можно изменить и решить заново.',
+      custom_saved_title: 'Мои задачи',
+      custom_saved_empty: 'Сохранённых задач пока нет. Решённые свои задачи появятся здесь.',
+      custom_saved_open: 'Открыть',
+      custom_saved_delete: 'Удалить',
+      custom_saved_delete_confirm: 'Удалить задачу «{name}»?',
+      custom_saved_export: 'Экспорт',
+      custom_saved_import: 'Импорт',
+      custom_saved_export_title: 'Экспортировать мои задачи в JSON',
+      custom_saved_import_title: 'Импортировать задачи из JSON',
+      custom_saved_import_error: 'Не удалось прочитать файл: нужен JSON с массивом задач.',
+      custom_saved_imported: 'Загружено задач: {count}',
+      custom_saved_untitled: 'Без названия',
+      custom_back: 'К своим задачам',
+      custom_badge: 'Своя задача',
+      custom_not_solved_note: 'Решатель не нашёл подходящего правила для этой записи. Проверьте тему, символы и формулы в условии.',
+      custom_issue_empty: 'Добавьте хотя бы одну величину, уравнение или неравенство.',
+      custom_issue_unknowns: 'Укажите, что нужно найти (поле «Найти»).',
+      custom_issue_symbol: 'У величины {row} не указан символ.',
+      custom_issue_value: 'У величины «{symbol}» не указано числовое значение.',
+      custom_issue_value_number: 'Значение величины «{symbol}» должно быть числом.',
+      custom_issue_duplicate: 'Символ «{symbol}» указан в «Дано» дважды.',
+    },
+    uk: {
+      home_cta_custom: 'Ввести власну задачу',
+      tasks_custom_cta: 'Ввести власну задачу',
+      custom_title: 'Власна задача',
+      custom_lead: 'Заповніть умову мовою предмета: величини, формули й що потрібно знайти. LUMEN перевірить запис і розв’яже задачу з перевіркою кожного кроку.',
+      custom_subject: 'Предмет',
+      custom_subject_math: 'Математика',
+      custom_subject_physics: 'Фізика',
+      custom_subject_chemistry: 'Хімія',
+      custom_topic: 'Тема',
+      custom_title_label: 'Назва задачі',
+      custom_title_placeholder: 'Наприклад: гіпотенуза прямокутного трикутника',
+      custom_given: 'Дано',
+      custom_given_hint: 'Числа з символами. Підказки символів — з величин вибраної теми.',
+      custom_symbol: 'Символ',
+      custom_value: 'Значення',
+      custom_unit: 'Одиниця',
+      custom_add_known: 'Додати величину',
+      custom_remove: 'Видалити',
+      custom_find: 'Знайти',
+      custom_find_placeholder: 'c або x1, x2',
+      custom_find_hint: 'Символи шуканих величин через кому або пробіл.',
+      custom_equations: 'Рівняння',
+      custom_equations_placeholder: '2*x^2 - 5*x + 6 = 0',
+      custom_equations_hint: 'Одне рівняння на рядок. Доступні + − * / ^, дужки, sqrt(...), abs(...).',
+      custom_inequalities: 'Нерівності',
+      custom_inequalities_placeholder: '3*x - 6 > 0',
+      custom_inequalities_hint: 'Одна нерівність на рядок: <, <=, >, >=.',
+      custom_preview_title: 'Що зрозумів розв’язувач',
+      custom_preview_empty: 'Заповніть «Дано» або формули — тут з’явиться те, як LUMEN зрозумів умову.',
+      custom_preview_given: 'Дано',
+      custom_preview_find: 'Знайти',
+      custom_preview_equations: 'Рівняння',
+      custom_preview_inequalities: 'Нерівності',
+      custom_preview_none: '—',
+      custom_check: 'Перевірити умову',
+      custom_check_ok: 'Запис коректний.',
+      custom_check_issues: 'Знайдіть і виправте:',
+      custom_solve: 'Розв’язати',
+      custom_topic_supports: 'Що вміє тема',
+      custom_topic_rules_empty: 'Для цієї теми поки немає правил.',
+      custom_symbols_title: 'Величини теми',
+      custom_presets_title: 'Взяти готовий приклад',
+      custom_presets_hint: 'Підставить умову прикладу у форму — її можна змінити й розв’язати знову.',
+      custom_saved_title: 'Мої задачі',
+      custom_saved_empty: 'Збережених задач поки немає. Розв’язані власні задачі з’являться тут.',
+      custom_saved_open: 'Відкрити',
+      custom_saved_delete: 'Видалити',
+      custom_saved_delete_confirm: 'Видалити задачу «{name}»?',
+      custom_saved_export: 'Експорт',
+      custom_saved_import: 'Імпорт',
+      custom_saved_export_title: 'Експортувати мої задачі в JSON',
+      custom_saved_import_title: 'Імпортувати задачі з JSON',
+      custom_saved_import_error: 'Не вдалося прочитати файл: потрібен JSON із масивом задач.',
+      custom_saved_imported: 'Завантажено задач: {count}',
+      custom_saved_untitled: 'Без назви',
+      custom_back: 'До моїх задач',
+      custom_badge: 'Власна задача',
+      custom_not_solved_note: 'Розв’язувач не знайшов відповідного правила для цього запису. Перевірте тему, символи й формули в умові.',
+      custom_issue_empty: 'Додайте хоча б одну величину, рівняння або нерівність.',
+      custom_issue_unknowns: 'Укажіть, що потрібно знайти (поле «Знайти»).',
+      custom_issue_symbol: 'У величини {row} не вказано символ.',
+      custom_issue_value: 'У величини «{symbol}» не вказано числове значення.',
+      custom_issue_value_number: 'Значення величини «{symbol}» має бути числом.',
+      custom_issue_duplicate: 'Символ «{symbol}» указано в «Дано» двічі.',
+    },
+    en: {
+      home_cta_custom: 'Enter my own problem',
+      tasks_custom_cta: 'Enter my own problem',
+      custom_title: 'My problem',
+      custom_lead: 'Enter the condition in the language of the subject: quantities, formulas and what to find. LUMEN will check the notation and solve the problem with every step verified.',
+      custom_subject: 'Subject',
+      custom_subject_math: 'Mathematics',
+      custom_subject_physics: 'Physics',
+      custom_subject_chemistry: 'Chemistry',
+      custom_topic: 'Topic',
+      custom_title_label: 'Problem title',
+      custom_title_placeholder: 'For example: hypotenuse of a right triangle',
+      custom_given: 'Given',
+      custom_given_hint: 'Numbers with symbols. Symbol suggestions come from the quantities of the selected topic.',
+      custom_symbol: 'Symbol',
+      custom_value: 'Value',
+      custom_unit: 'Unit',
+      custom_add_known: 'Add a quantity',
+      custom_remove: 'Remove',
+      custom_find: 'Find',
+      custom_find_placeholder: 'c or x1, x2',
+      custom_find_hint: 'Symbols of the required quantities, comma or space separated.',
+      custom_equations: 'Equations',
+      custom_equations_placeholder: '2*x^2 - 5*x + 6 = 0',
+      custom_equations_hint: 'One equation per line. Available: + − * / ^, brackets, sqrt(...), abs(...).',
+      custom_inequalities: 'Inequalities',
+      custom_inequalities_placeholder: '3*x - 6 > 0',
+      custom_inequalities_hint: 'One inequality per line: <, <=, >, >=.',
+      custom_preview_title: 'What the solver understood',
+      custom_preview_empty: 'Fill in the given values or formulas — the way LUMEN understood the condition will appear here.',
+      custom_preview_given: 'Given',
+      custom_preview_find: 'Find',
+      custom_preview_equations: 'Equations',
+      custom_preview_inequalities: 'Inequalities',
+      custom_preview_none: '—',
+      custom_check: 'Check the condition',
+      custom_check_ok: 'The notation is valid.',
+      custom_check_issues: 'Find and fix:',
+      custom_solve: 'Solve',
+      custom_topic_supports: 'What this topic can do',
+      custom_topic_rules_empty: 'No rules for this topic yet.',
+      custom_symbols_title: 'Topic quantities',
+      custom_presets_title: 'Use a prepared example',
+      custom_presets_hint: 'Fills the form with the example condition — edit it and solve again.',
+      custom_saved_title: 'My problems',
+      custom_saved_empty: 'No saved problems yet. Solved custom problems will appear here.',
+      custom_saved_open: 'Open',
+      custom_saved_delete: 'Delete',
+      custom_saved_delete_confirm: 'Delete problem "{name}"?',
+      custom_saved_export: 'Export',
+      custom_saved_import: 'Import',
+      custom_saved_export_title: 'Export my problems as JSON',
+      custom_saved_import_title: 'Import problems from JSON',
+      custom_saved_import_error: 'Could not read the file: a JSON array of problems is expected.',
+      custom_saved_imported: 'Imported problems: {count}',
+      custom_saved_untitled: 'Untitled',
+      custom_back: 'Back to my problems',
+      custom_badge: 'My problem',
+      custom_not_solved_note: 'The solver found no suitable rule for this notation. Check the topic, symbols and formulas in the condition.',
+      custom_issue_empty: 'Add at least one quantity, equation or inequality.',
+      custom_issue_unknowns: 'Say what to find (the Find field).',
+      custom_issue_symbol: 'Quantity {row} has no symbol.',
+      custom_issue_value: 'Quantity "{symbol}" has no number value.',
+      custom_issue_value_number: 'The value of "{symbol}" must be a number.',
+      custom_issue_duplicate: 'Symbol "{symbol}" is listed in Given twice.',
+    },
+  };
+  Object.assign(TEXT.ru, CUSTOM_TEXT.ru);
+  Object.assign(TEXT.uk, CUSTOM_TEXT.uk);
+  Object.assign(TEXT.en, CUSTOM_TEXT.en);
+
   const ICONS = {
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/><path d="M10 19v-4.5h4V19"/></svg>',
     tasks: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6h11M8.5 12h11M8.5 18h11"/><circle cx="4.2" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>',
@@ -445,6 +670,8 @@
     seal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 1.6 2.7-.2.9 2.6 2.3 1.4-.7 2.6.7 2.6-2.3 1.4-.9 2.6-2.7-.2L12 21l-2.2-1.6-2.7.2-.9-2.6-2.3-1.4.7-2.6-.7-2.6 2.3-1.4.9-2.6 2.7.2z"/><path d="M8.5 12l2.3 2.3 4.7-4.8"/></svg>',
     refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/></svg>',
     alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><circle cx="12" cy="17.2" r="0.9" fill="currentColor" stroke="none"/></svg>',
+    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   };
 
   const HERO_ART = `
@@ -514,6 +741,7 @@
     catalog: { topic: 'all', query: '' },
     conceptsTopic: 'all',
     solutionDepth: 'detailed',
+    custom: null,
   };
 
   let renderToken = 0;
@@ -654,6 +882,11 @@
     return STATUS_META[status] || STATUS_META.not_solved;
   }
 
+  function targetPayload(target, extra) {
+    const base = target && target.model ? { model: target.model } : { example_id: target ? target.exampleId : null };
+    return Object.assign(base, extra || {});
+  }
+
   function parseRoute() {
     const raw = (window.location.hash || '').replace(/^#/, '') || '/';
     const path = raw.split('?')[0];
@@ -664,12 +897,14 @@
     if (parts[0] === 'train') return parts[1] ? { name: 'train', id: parts[1] } : { name: 'train' };
     if (parts[0] === 'concepts') return { name: 'concepts' };
     if (parts[0] === 'concept' && parts[1]) return { name: 'concept', id: parts[1] };
+    if (parts[0] === 'custom') return parts[1] ? { name: 'customProblem', id: parts[1] } : { name: 'custom' };
     return { name: 'notfound' };
   }
 
   function navKeyFor(route) {
     if (route.name === 'task') return 'tasks';
     if (route.name === 'concept') return 'concepts';
+    if (route.name === 'custom' || route.name === 'customProblem') return 'tasks';
     if (route.name === 'home' || route.name === 'tasks' || route.name === 'train' || route.name === 'concepts') return route.name;
     return '';
   }
@@ -831,12 +1066,51 @@
     }
   }
 
-  function renderScaffold(scaffold) {
+  function angleBox(angles, onPick) {
+    const list = angles || [];
+    if (!list.length) return null;
+    const textSlot = h('div', { class: 'angle-text', 'aria-live': 'polite' });
+    const segmented = h('div', { class: 'segmented segmented--wrap', role: 'group', 'aria-label': t('angle_label') });
+    for (const angle of list) {
+      const button = h('button', { type: 'button', 'aria-pressed': 'false' }, t('angle_' + angle));
+      button.addEventListener('click', async () => {
+        if (button.getAttribute('aria-pressed') === 'true') {
+          button.setAttribute('aria-pressed', 'false');
+          textSlot.replaceChildren();
+          return;
+        }
+        segmented.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b === button ? 'true' : 'false'));
+        textSlot.replaceChildren(h('p', { class: 'muted' }, t('solution_step_working')));
+        try {
+          const text = await onPick(angle);
+          if (text === null || text === undefined) return;
+          textSlot.replaceChildren(text ? h('p', { class: 'field__text' }, text) : h('p', { class: 'muted' }, t('angle_fallback')));
+        } catch (error) {
+          textSlot.replaceChildren(h('p', { class: 'form-error' }, (error && error.message) || t('solution_step_error')));
+        }
+      });
+      segmented.append(button);
+    }
+    return h('div', { class: 'angle-box' },
+      h('h5', { class: 'refs-title' }, t('angle_label')),
+      segmented,
+      textSlot,
+    );
+  }
+
+  function renderScaffold(scaffold, ctx, num) {
     const panel = h('div', { class: 'deep-panel' });
     if (scaffold.step) {
       const body = h('div', { class: 'step__body' });
       fillStepBody(body, scaffold.step, 'deep');
       panel.append(body);
+      const angles = angleBox(scaffold.step.angles_available, async (angle) => {
+        const response = await api('/api/explain', targetPayload(ctx, { language: state.lang, depth: 'deep', step: num, angle }));
+        if (!ctx.alive()) return null;
+        const step = (response.payload || {}).step || {};
+        return step.angle_text || '';
+      });
+      if (angles) panel.append(angles);
     }
     if ((scaffold.prerequisites || []).length) panel.append(refSection(t('solution_prereq_title'), scaffold.prerequisites));
     if ((scaffold.related || []).length) panel.append(refSection(t('solution_related_title'), scaffold.related));
@@ -876,10 +1150,10 @@
         if (loaded) return;
         panel.replaceChildren(h('p', { class: 'muted' }, t('solution_step_working')));
         try {
-          const response = await api('/api/explain', { example_id: ctx.exampleId, language: state.lang, depth: 'deep', step: num });
+          const response = await api('/api/explain', targetPayload(ctx, { language: state.lang, depth: 'deep', step: num }));
           if (!ctx.alive()) return;
           if (response.kind === 'scaffold') {
-            panel.replaceChildren(renderScaffold(response.payload || {}));
+            panel.replaceChildren(renderScaffold(response.payload || {}, ctx, num));
             loaded = true;
           } else {
             panel.replaceChildren(h('p', { class: 'form-error' }, t('solution_step_error')));
@@ -962,6 +1236,7 @@
         h('p', { class: 'hero__lead' }, t('home_lead')),
         h('div', { class: 'hero__actions' },
           h('a', { class: 'button button--primary', href: '#/tasks' }, t('home_cta_tasks'), icon('arrowRight')),
+          h('a', { class: 'button button--ghost', href: '#/custom' }, t('home_cta_custom')),
           h('a', { class: 'button button--ghost', href: '#/train' }, t('home_cta_train')),
         ),
       ),
@@ -1117,6 +1392,9 @@
       h('header', { class: 'page-head' },
         h('h2', { class: 'page-title' }, t('tasks_title')),
         h('p', { class: 'page-lead' }, tf('tasks_lead', { count: boot.examples.length })),
+        h('div', { class: 'page-head__actions' },
+          h('a', { class: 'button button--primary', href: '#/custom' }, icon('plus'), t('tasks_custom_cta')),
+        ),
       ),
       h('div', { class: 'toolbar' }, h('div', { class: 'search' }, icon('search'), searchInput)),
       chips,
@@ -1205,25 +1483,20 @@
     slot.replaceChildren(card);
   }
 
-  async function renderTaskScreen({ view, alive }, id) {
-    const example = findExample(id);
-    if (!example) {
-      renderNotFound({ view }, t('not_found_text'));
-      return;
-    }
-    document.title = 'LUMEN — ' + example.description;
+  async function renderSolutionView({ view, alive }, source) {
+    document.title = 'LUMEN — ' + source.title;
 
     const answerSlot = h('div', { class: 'answer-slot', 'aria-live': 'polite' }, answerSkeleton());
     const stepsSlot = h('div', { class: 'steps-slot' });
     const root = h('div', { class: 'screen' },
       h('header', { class: 'page-head' },
-        h('a', { class: 'back-link', href: '#/tasks' }, icon('arrowLeft'), t('solution_back')),
+        h('a', { class: 'back-link', href: source.backHref || '#/tasks' }, icon('arrowLeft'), source.backLabel || t('solution_back')),
         h('div', { class: 'task-heading' },
-          topicChip(example.topic),
-          h('h2', { class: 'page-title' }, example.description),
+          topicChip(source.topic),
+          h('h2', { class: 'page-title' }, source.title),
         ),
       ),
-      renderStatement(example),
+      renderStatement(source),
       answerSlot,
       stepsSlot,
     );
@@ -1231,18 +1504,21 @@
 
     let solve;
     try {
-      solve = await api('/api/solve', { example_id: id });
+      solve = await api('/api/solve', targetPayload(source));
     } catch (error) {
       if (!alive()) return;
       answerSlot.replaceChildren(errorCard(error, () => renderRoute()));
       return;
     }
     if (!alive()) return;
-    drawAnswer(answerSlot, solve, example);
+    drawAnswer(answerSlot, solve, source);
 
     const solved = solve.verification_status !== 'not_solved';
-    const trainCta = h('a', { class: 'button button--primary', href: '#/train/' + encodeURIComponent(id) }, icon('train'), t('solution_train_cta'));
+    const trainCta = source.exampleId
+      ? h('a', { class: 'button button--primary', href: '#/train/' + encodeURIComponent(source.exampleId) }, icon('train'), t('solution_train_cta'))
+      : null;
     let explainSeq = 0;
+    const ctx = { exampleId: source.exampleId || null, model: source.model || null, alive };
 
     function drawExplanation(response) {
       const payload = response.payload || {};
@@ -1262,14 +1538,15 @@
 
       if (steps.length) {
         area.append(h('ol', { class: 'steps' },
-          steps.map((step, index) => renderStepCard(step, index, solved ? state.solutionDepth : 'detailed', { exampleId: id, alive }))));
+          steps.map((step, index) => renderStepCard(step, index, solved ? state.solutionDepth : 'detailed', ctx))));
       }
       if (!solved) {
+        if (source.model) area.append(h('p', { class: 'feedback feedback--warn' }, t('custom_not_solved_note')));
         if (payload.summary) area.append(h('p', { class: 'page-lead' }, payload.summary));
         if (!steps.length) area.append(h('p', { class: 'muted' }, t('solution_not_solved_text')));
       }
       if ((payload.missing || []).length) area.append(missingBlock(payload.missing));
-      if (solved) area.append(h('div', { class: 'screen-actions' }, trainCta));
+      if (solved && trainCta) area.append(h('div', { class: 'screen-actions' }, trainCta));
       stepsSlot.replaceChildren(area);
     }
 
@@ -1277,7 +1554,7 @@
       const seq = ++explainSeq;
       if (withSkeleton) stepsSlot.replaceChildren(skeletonCard(4));
       try {
-        const response = await api('/api/explain', { example_id: id, language: state.lang, depth: solved ? state.solutionDepth : 'detailed' });
+        const response = await api('/api/explain', targetPayload(source, { language: state.lang, depth: solved ? state.solutionDepth : 'detailed' }));
         if (!alive() || seq !== explainSeq) return;
         drawExplanation(response);
       } catch (error) {
@@ -1290,6 +1567,624 @@
       stepsSlot.replaceChildren(skeletonCard(2));
     }
     await loadExplanation(false);
+  }
+
+  async function renderTaskScreen(env, id) {
+    const example = findExample(id);
+    if (!example) {
+      renderNotFound({ view: env.view }, t('not_found_text'));
+      return;
+    }
+    await renderSolutionView(env, {
+      exampleId: id,
+      model: null,
+      title: example.description,
+      topic: example.topic,
+      statement: example.statement,
+      backHref: '#/tasks',
+      backLabel: t('solution_back'),
+    });
+  }
+
+  /* Custom problem (#/custom) */
+
+  const CUSTOM_STORAGE_KEY = 'lumen.custom.problems.v1';
+
+  function loadCustomProblems() {
+    const raw = storageGet(CUSTOM_STORAGE_KEY);
+    if (!raw) return [];
+    try {
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return [];
+      return parsed.filter((item) => item && typeof item === 'object' && item.model);
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function saveCustomProblems(items) {
+    try {
+      window.localStorage.setItem(CUSTOM_STORAGE_KEY, JSON.stringify(items));
+    } catch (error) {
+      /* storage unavailable: keep in-memory only */
+    }
+  }
+
+  function customTitle(name) {
+    return (name || '').trim() || t('custom_saved_untitled');
+  }
+
+  function statementFromModel(model) {
+    return {
+      knowns: model.knowns.map((known) => ({ symbol: known.symbol, value: known.value, unit: known.unit || null })),
+      equations: model.equations.map((equation) => (typeof equation === 'string' ? equation : (equation && equation.text) || '')),
+      inequalities: model.inequalities.slice(),
+      requested_outputs: model.unknowns.map((unknown) => unknown.symbol),
+      unknowns: model.unknowns.map((unknown) => ({ symbol: unknown.symbol })),
+    };
+  }
+
+  function customIssueText(code, params) {
+    return tf('custom_issue_' + code, params || {});
+  }
+
+  function validateCustomForm(form) {
+    const issues = [];
+    const seen = new Set();
+    const knowns = form.knowns.filter((known) => known.symbol.trim() || String(known.value).trim());
+    knowns.forEach((known, index) => {
+      const symbol = known.symbol.trim();
+      if (!symbol) {
+        issues.push(customIssueText('symbol', { row: index + 1 }));
+        return;
+      }
+      if (seen.has(symbol)) {
+        issues.push(customIssueText('duplicate', { symbol }));
+        return;
+      }
+      seen.add(symbol);
+      const raw = String(known.value).trim().replace(',', '.');
+      if (!raw) {
+        issues.push(customIssueText('value', { symbol }));
+        return;
+      }
+      if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(raw)) {
+        issues.push(customIssueText('value_number', { symbol }));
+      }
+    });
+    const equations = form.equations.split('\n').map((line) => line.trim()).filter(Boolean);
+    const inequalities = form.inequalities.split('\n').map((line) => line.trim()).filter(Boolean);
+    const unknowns = form.find.split(/[\s,;]+/).map((item) => item.trim()).filter(Boolean);
+    if (!knowns.length && !equations.length && !inequalities.length) {
+      issues.push(customIssueText('empty'));
+    }
+    if (!unknowns.length && (equations.length || inequalities.length)) {
+      issues.push(customIssueText('unknowns'));
+    }
+    return { knowns, equations, inequalities, unknowns, issues };
+  }
+
+  function buildCustomModel(form, title, topicId) {
+    return {
+      schema_version: '1',
+      problem_id: 'custom-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 7),
+      domain: 'mathematics',
+      topic: topicId,
+      level: 'school',
+      language: state.lang,
+      knowns: form.knowns.map((known) => ({
+        symbol: known.symbol.trim(),
+        value: Number(String(known.value).trim().replace(',', '.')),
+        unit: (known.unit || '').trim() || null,
+      })),
+      unknowns: form.unknowns.map((symbol) => ({ symbol })),
+      equations: form.equations.slice(),
+      inequalities: form.inequalities.slice(),
+    };
+  }
+
+  function previewChipRow(label, items) {
+    return h('div', { class: 'statement__block' },
+      h('h5', { class: 'refs-title' }, label),
+      h('ul', { class: 'known-list' }, items.length
+        ? items.map((item) => h('li', { class: 'known-chip' }, item))
+        : [h('li', { class: 'known-chip known-chip--find' }, t('custom_preview_none'))]),
+    );
+  }
+
+  function renderCustomPreview(slot, form, topicId) {
+    const parsed = validateCustomForm(form);
+    const knowns = parsed.knowns.map((known) => {
+      const raw = String(known.value).trim().replace(',', '.');
+      const unit = (known.unit || '').trim();
+      return known.symbol.trim() + ' = ' + (raw || '—') + (unit ? ' ' + unit : '');
+    });
+    const card = h('section', { class: 'card custom-preview' },
+      h('h3', { class: 'section-title-sm' }, t('custom_preview_title')),
+      parsed.knowns.length || parsed.equations.length || parsed.inequalities.length
+        ? h('div', { class: 'statement custom-preview__body' },
+            previewChipRow(t('custom_preview_given'), knowns),
+            parsed.unknowns.length ? previewChipRow(t('custom_preview_find'), parsed.unknowns) : null,
+            parsed.equations.length ? previewChipRow(t('custom_preview_equations'), parsed.equations) : null,
+            parsed.inequalities.length ? previewChipRow(t('custom_preview_inequalities'), parsed.inequalities) : null,
+          )
+        : h('p', { class: 'muted' }, t('custom_preview_empty')),
+    );
+    slot.replaceChildren(card);
+  }
+
+  function downloadCustomExport(items) {
+    const blob = new Blob([JSON.stringify(items, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = h('a', { href: url, download: 'lumen-my-problems.json' });
+    document.body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function renderCustomSaved(slot, onOpen) {
+    const items = loadCustomProblems();
+    const list = h('div', { class: 'custom-saved__list' });
+    if (!items.length) {
+      list.append(h('p', { class: 'muted' }, t('custom_saved_empty')));
+    } else {
+      items.forEach((item, index) => {
+        list.append(h('div', { class: 'custom-saved__row' },
+          h('button', {
+            class: 'custom-saved__open',
+            type: 'button',
+            onClick: () => onOpen(item),
+          }, customTitle(item.title)),
+          h('span', { class: 'custom-saved__meta' }, item.model.topic),
+          h('button', {
+            class: 'button button--quiet',
+            type: 'button',
+            title: t('custom_saved_delete'),
+            'aria-label': t('custom_saved_delete'),
+            onClick: () => {
+              if (!window.confirm(tf('custom_saved_delete_confirm', { name: customTitle(item.title) }))) return;
+              items.splice(index, 1);
+              saveCustomProblems(items);
+              renderCustomSaved(slot, onOpen);
+            },
+          }, icon('close'), t('custom_saved_delete')),
+        ));
+      });
+    }
+    const fileInput = h('input', {
+      type: 'file',
+      accept: 'application/json,.json',
+      class: 'visually-hidden-input',
+    });
+    fileInput.addEventListener('change', () => {
+      const file = fileInput.files && fileInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          const incoming = Array.isArray(parsed) ? parsed : [parsed];
+          const valid = incoming.filter((item) => item && typeof item === 'object' && item.model);
+          if (!valid.length) throw new Error('empty');
+          const existing = loadCustomProblems();
+          saveCustomProblems(existing.concat(valid));
+          renderCustomSaved(slot, onOpen);
+        } catch (error) {
+          window.alert(t('custom_saved_import_error'));
+        }
+      };
+      reader.readAsText(file);
+    });
+    const card = h('section', { class: 'card custom-saved' },
+      h('div', { class: 'custom-saved__head' },
+        h('h3', { class: 'section-title-sm' }, t('custom_saved_title')),
+        h('div', { class: 'form-row' },
+          h('button', {
+            class: 'button button--quiet',
+            type: 'button',
+            title: t('custom_saved_export_title'),
+            onClick: () => {
+              const items = loadCustomProblems();
+              if (items.length) downloadCustomExport(items);
+            },
+          }, t('custom_saved_export')),
+          h('button', {
+            class: 'button button--quiet',
+            type: 'button',
+            title: t('custom_saved_import_title'),
+            onClick: () => fileInput.click(),
+          }, t('custom_saved_import')),
+        ),
+      ),
+      list,
+      fileInput,
+    );
+    slot.replaceChildren(card);
+  }
+
+  function renderCustomScreen({ view, alive }) {
+    const boot = state.boot;
+    document.title = 'LUMEN — ' + t('custom_title');
+    const mathTopics = boot.topics.filter((topic) => topic.input_schema);
+
+    const form = {
+      title: '',
+      topic: (state.custom && state.custom.topic) || (mathTopics[0] ? mathTopics[0].id : 'algebra'),
+      knowns: [{ symbol: '', value: '', unit: '' }],
+      find: '',
+      equations: '',
+      inequalities: '',
+    };
+
+    const titleInput = h('input', {
+      type: 'text',
+      id: 'custom-title',
+      autocomplete: 'off',
+      placeholder: t('custom_title_placeholder'),
+      value: form.title,
+      onInput: (event) => {
+        form.title = event.target.value;
+        drawPreview();
+      },
+    });
+    titleInput.setAttribute('aria-label', t('custom_title_label'));
+
+    const topicSelect = h('select', {
+      id: 'custom-topic',
+      class: 'lang-select',
+      onChange: (event) => {
+        form.topic = event.target.value;
+        drawTopicInfo();
+        refreshDatalist();
+        drawPreview();
+      },
+    }, mathTopics.map((topic) => h('option', { value: topic.id, selected: topic.id === form.topic }, topic.label[state.lang])));
+    topicSelect.setAttribute('aria-label', t('custom_topic'));
+
+    const givenRows = h('div', { class: 'custom-given__rows' });
+
+    function addKnownRow(known) {
+      if (!form.knowns.includes(known)) form.knowns.push(known);
+      const row = h('div', { class: 'custom-given__row' });
+      const symbolInput = h('input', {
+        type: 'text',
+        inputmode: 'text',
+        autocomplete: 'off',
+        list: 'custom-symbols',
+        placeholder: 'a',
+        value: known.symbol,
+        onInput: (event) => {
+          known.symbol = event.target.value;
+          drawPreview();
+        },
+      });
+      symbolInput.setAttribute('aria-label', t('custom_symbol'));
+      const valueInput = h('input', {
+        type: 'text',
+        inputmode: 'decimal',
+        autocomplete: 'off',
+        placeholder: '3',
+        value: known.value,
+        onInput: (event) => {
+          known.value = event.target.value;
+          drawPreview();
+        },
+      });
+      valueInput.setAttribute('aria-label', t('custom_value'));
+      const unitInput = h('input', {
+        type: 'text',
+        autocomplete: 'off',
+        placeholder: 'м',
+        value: known.unit,
+        onInput: (event) => {
+          known.unit = event.target.value;
+          drawPreview();
+        },
+      });
+      unitInput.setAttribute('aria-label', t('custom_unit'));
+      const removeButton = h('button', {
+        class: 'button button--quiet',
+        type: 'button',
+        title: t('custom_remove'),
+        'aria-label': t('custom_remove'),
+        onClick: () => {
+          row.remove();
+          form.knowns = form.knowns.filter((item) => item !== known);
+          drawPreview();
+        },
+      }, icon('close'));
+      row.append(symbolInput, valueInput);
+      const topic = currentTopic();
+      if (topic && topic.input_schema.supports_units) row.append(unitInput);
+      row.append(removeButton);
+      givenRows.append(row);
+    }
+
+    const findInput = h('input', {
+      type: 'text',
+      autocomplete: 'off',
+      placeholder: t('custom_find_placeholder'),
+      value: form.find,
+      onInput: (event) => {
+        form.find = event.target.value;
+        drawPreview();
+      },
+    });
+    findInput.setAttribute('aria-label', t('custom_find'));
+
+    const equationsInput = h('textarea', {
+      id: 'custom-equations',
+      rows: '3',
+      autocomplete: 'off',
+      spellcheck: 'false',
+      placeholder: t('custom_equations_placeholder'),
+      onInput: (event) => {
+        form.equations = event.target.value;
+        drawPreview();
+      },
+    });
+    equationsInput.setAttribute('aria-label', t('custom_equations'));
+
+    const inequalitiesInput = h('textarea', {
+      id: 'custom-inequalities',
+      rows: '2',
+      autocomplete: 'off',
+      spellcheck: 'false',
+      placeholder: t('custom_inequalities_placeholder'),
+      onInput: (event) => {
+        form.inequalities = event.target.value;
+        drawPreview();
+      },
+    });
+    inequalitiesInput.setAttribute('aria-label', t('custom_inequalities'));
+
+    const topicInfoSlot = h('div');
+    const previewSlot = h('div', { class: 'custom-preview-slot' });
+    const formError = h('p', { class: 'form-error', role: 'alert' });
+    const savedSlot = h('div');
+    const actions = h('div', { class: 'form-row custom-actions' });
+
+    function currentTopic() {
+      return mathTopics.find((topic) => topic.id === form.topic) || mathTopics[0];
+    }
+
+    function drawTopicInfo() {
+      const topic = currentTopic();
+      if (!topic) {
+        topicInfoSlot.replaceChildren();
+        return;
+      }
+      const schema = topic.input_schema;
+      const quantities = schema.quantities.map((quantity) =>
+        h('li', { class: 'known-chip', title: quantity.description || '' },
+          quantity.symbol + (quantity.description ? ' — ' + quantity.description : '')));
+      const rules = schema.rules.map((rule) => h('li', { class: 'rule-chip' }, rule.expression || rule.id));
+      topicInfoSlot.replaceChildren(h('section', { class: 'card custom-topic-info' },
+        h('h3', { class: 'section-title-sm' }, t('custom_topic_supports') + ' — ' + topic.label[state.lang]),
+        h('div', { class: 'custom-topic-info__grid' },
+          h('div', null,
+            h('h5', { class: 'refs-title' }, t('custom_symbols_title')),
+            quantities.length
+              ? h('ul', { class: 'known-list known-list--wrap' }, quantities)
+              : h('p', { class: 'muted' }, t('custom_topic_rules_empty')),
+          ),
+          rules.length
+            ? h('div', null,
+                h('h5', { class: 'refs-title' }, t('solution_equations')),
+                h('ul', { class: 'rule-chip-list' }, rules))
+            : null,
+        ),
+      ));
+    }
+
+    function drawPreview() {
+      renderCustomPreview(previewSlot, form, form.topic);
+    }
+
+    function drawActions(check) {
+      actions.replaceChildren(
+        h('button', {
+          class: 'button button--primary',
+          type: 'button',
+          onClick: () => submitCustom(true),
+        }, icon('check'), t('custom_solve')),
+        h('button', {
+          class: 'button button--ghost',
+          type: 'button',
+          onClick: () => submitCustom(false),
+        }, t('custom_check')),
+      );
+    }
+
+    function presetButtons() {
+      const topic = currentTopic();
+      if (!topic) return [];
+      return boot.examples
+        .filter((example) => example.topic === topic.id)
+        .slice(0, 6)
+        .map((example) => chipButton(example.description.length > 42 ? example.description.slice(0, 41) + '…' : example.description, false, () => {
+          fillFromExample(example.id);
+        }));
+    }
+
+    function fillFromExample(id) {
+      const example = findExample(id);
+      if (!example) return;
+      form.title = example.description;
+      titleInput.value = form.title;
+      form.find = ((example.statement.requested_outputs || []).length
+        ? example.statement.requested_outputs
+        : (example.statement.unknowns || []).map((unknown) => unknown.symbol)).join(', ');
+      findInput.value = form.find;
+      form.knowns = (example.statement.knowns || []).map((known) => ({
+        symbol: known.symbol || '',
+        value: String(known.value != null ? known.value : ''),
+        unit: known.unit || '',
+      }));
+      if (!form.knowns.length) form.knowns = [{ symbol: '', value: '', unit: '' }];
+      givenRows.replaceChildren();
+      form.knowns.forEach(addKnownRow);
+      form.equations = (example.statement.equations || []).join('\n');
+      equationsInput.value = form.equations;
+      form.inequalities = (example.statement.inequalities || []).join('\n');
+      inequalitiesInput.value = form.inequalities;
+      drawPreview();
+    }
+
+    function submitCustom(checkOnly) {
+      const parsed = validateCustomForm(form);
+      const topic = currentTopic();
+      if (parsed.issues.length) {
+        formError.replaceChildren(h('strong', null, t('custom_check_issues') + ' '));
+        parsed.issues.forEach((issue, index) => {
+          if (index) formError.append(' ');
+          formError.append(issue);
+        });
+        return;
+      }
+      formError.replaceChildren();
+      const model = buildCustomModel(parsed, form.title, topic.id);
+
+      if (checkOnly) {
+        api('/api/model/check', { model }).then((result) => {
+          const issues = (result.issues || []).map((issue) => issue.message || String(issue));
+          const warnings = (result.warnings || []).map((warning) => String(warning));
+          if (issues.length) {
+            formError.replaceChildren(h('strong', null, t('custom_check_issues') + ' '));
+            issues.forEach((issue, index) => {
+              if (index) formError.append(' ');
+              formError.append(issue);
+            });
+            return;
+          }
+          const ok = h('p', { class: 'feedback feedback--ok' }, t('custom_check_ok'));
+          if (warnings.length) {
+            ok.append(h('span', { class: 'form-note' }, warnings.join(' · ')));
+          }
+          formError.replaceChildren(ok);
+        }).catch((error) => {
+          formError.replaceChildren(h('span', null, (error && error.message) || t('error_network')));
+        });
+        return;
+      }
+
+      if (!parsed.unknowns.length) {
+        formError.replaceChildren(h('span', null, t('custom_issue_unknowns')));
+        return;
+      }
+
+      state.custom = { model, title: customTitle(form.title), topic: form.topic };
+      const items = loadCustomProblems();
+      const existingIndex = items.findIndex((item) => item.model.problem_id === model.problem_id);
+      const entry = { title: state.custom.title, topic: form.topic, model };
+      if (existingIndex >= 0) items[existingIndex] = entry; else items.push(entry);
+      saveCustomProblems(items);
+      window.location.hash = '#/custom/' + encodeURIComponent(model.problem_id);
+    }
+
+    addKnownRow(form.knowns[0]);
+    drawTopicInfo();
+    drawPreview();
+    renderCustomSaved(savedSlot, (item) => {
+      state.custom = { model: item.model, title: customTitle(item.title), topic: item.model.topic };
+      window.location.hash = '#/custom/' + encodeURIComponent(item.model.problem_id);
+    });
+
+    const symbolDatalist = h('datalist', { id: 'custom-symbols' });
+    const presetsSlot = h('div', { class: 'chip-row' });
+    const drawPresets = () => presetsSlot.replaceChildren(presetButtons());
+    const refreshDatalist = () => {
+      const topic = currentTopic();
+      symbolDatalist.replaceChildren((topic ? topic.input_schema.quantities : []).map((quantity) =>
+        h('option', { value: quantity.symbol }, quantity.description || '')));
+      drawPresets();
+    };
+    refreshDatalist();
+
+    view.replaceChildren(h('div', { class: 'screen' },
+      h('header', { class: 'page-head' },
+        h('h2', { class: 'page-title' }, t('custom_title')),
+        h('p', { class: 'page-lead' }, t('custom_lead')),
+      ),
+      h('form', {
+        class: 'custom-form',
+        onSubmit: (event) => {
+          event.preventDefault();
+          submitCustom(true);
+        },
+      },
+        h('div', { class: 'card custom-form__card' },
+          h('div', { class: 'form-grid' },
+            h('div', { class: 'input-field' },
+              h('label', { for: 'custom-title' }, t('custom_title_label')),
+              titleInput,
+            ),
+            h('div', { class: 'input-field' },
+              h('label', { for: 'custom-topic' }, t('custom_topic')),
+              topicSelect,
+            ),
+          ),
+          h('fieldset', { class: 'custom-fieldset' },
+            h('legend', null, t('custom_given')),
+            h('p', { class: 'muted' }, t('custom_given_hint')),
+            symbolDatalist,
+            givenRows,
+            h('button', {
+              class: 'button button--quiet',
+              type: 'button',
+              onClick: () => addKnownRow({ symbol: '', value: '', unit: '' }),
+            }, icon('plus'), t('custom_add_known')),
+          ),
+          h('div', { class: 'input-field' },
+            h('label', { for: 'custom-find' }, t('custom_find')),
+            findInput,
+            h('p', { class: 'muted' }, t('custom_find_hint')),
+          ),
+          h('div', { class: 'form-grid' },
+            h('div', { class: 'input-field' },
+              h('label', { for: 'custom-equations' }, t('custom_equations')),
+              equationsInput,
+              h('p', { class: 'muted' }, t('custom_equations_hint')),
+            ),
+            h('div', { class: 'input-field' },
+              h('label', { for: 'custom-inequalities' }, t('custom_inequalities')),
+              inequalitiesInput,
+              h('p', { class: 'muted' }, t('custom_inequalities_hint')),
+            ),
+          ),
+          formError,
+          actions,
+        ),
+        previewSlot,
+        topicInfoSlot,
+        h('section', { class: 'card custom-presets' },
+          h('h3', { class: 'section-title-sm' }, t('custom_presets_title')),
+          h('p', { class: 'muted' }, t('custom_presets_hint')),
+          presetsSlot,
+        ),
+      ),
+      savedSlot,
+    ));
+  }
+
+  async function renderCustomProblemScreen(env, id) {
+    const saved = loadCustomProblems().find((item) => item.model.problem_id === id)
+      || (state.custom && state.custom.model && state.custom.model.problem_id === id ? state.custom : null);
+    if (!saved) {
+      renderNotFound({ view: env.view }, t('not_found_text'));
+      return;
+    }
+    const model = saved.model;
+    await renderSolutionView(env, {
+      exampleId: null,
+      model,
+      title: customTitle(saved.title),
+      topic: model.topic,
+      statement: statementFromModel(model),
+      backHref: '#/custom',
+      backLabel: t('custom_back'),
+    });
   }
 
   /* Training */
@@ -1688,6 +2583,14 @@
       ),
     );
 
+    const angles = angleBox(concept.angles_available, async (angle) => {
+      const res = await api('/api/explain', { concept: id, language: state.lang, depth: 'detailed', angle });
+      if (!alive()) return null;
+      const payload = res.payload || {};
+      return payload.angle_text || '';
+    });
+    if (angles) content.append(h('section', { class: 'concept-section' }, angles));
+
     if ((concept.examples || []).length) {
       content.append(h('section', { class: 'concept-section' },
         h('h3', null, t('concept_examples_title')),
@@ -1761,6 +2664,12 @@
         break;
       case 'task':
         renderTaskScreen(ctx, route.id);
+        break;
+      case 'custom':
+        renderCustomScreen(ctx);
+        break;
+      case 'customProblem':
+        renderCustomProblemScreen(ctx, route.id);
         break;
       case 'train':
         renderTrainScreen(ctx, route.id);

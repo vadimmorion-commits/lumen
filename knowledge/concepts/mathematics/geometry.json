@@ -50,6 +50,11 @@
     },
     {
       "id": "mathematics.concept.pythagoras", "domain": "mathematics", "topic": "geometry_planimetry",
+      "angles": {
+        "plain": { "ru": "Пифагор — это про квадраты на сторонах: два маленьких квадрата на катетах по площади ровно вмещают большой квадрат на гипотенузе.", "uk": "Піфагор — це про квадрати на сторонах: два маленькі квадрати на катетах за площею рівно вміщують великий квадрат на гіпотенузі.", "en": "Pythagoras is about squares on the sides: the two small squares on the legs exactly fill the big square on the hypotenuse." },
+        "visual": { "ru": "Прямоугольный треугольник: катеты a и b сходятся под прямым углом, гипотенуза c лежит напротив него и всегда длиннее каждого катета.", "uk": "Прямокутний трикутник: катети a і b сходяться під прямим кутом, гіпотенуза c лежить навпроти нього й завжди довша за кожен катет.", "en": "A right triangle: the legs a and b meet at a right angle, and the hypotenuse c lies opposite it and is always longer than either leg." },
+        "why": { "ru": "Теорема работает только в прямоугольном треугольнике: без прямого угла сумма квадратов двух сторон уже не равна квадрату третьей. Обратная теорема: если c² = a² + b², то угол между a и b прямой.", "uk": "Теорема працює лише в прямокутному трикутнику: без прямого кута сума квадратів двох сторін уже не дорівнює квадрату третьої. Обернена теорема: якщо c² = a² + b², то кут між a і b прямий.", "en": "The theorem holds only in a right triangle: without a right angle the sum of two squared sides no longer equals the third. Converse: if c² = a² + b², the angle between a and b is a right angle." }
+      },
       "title": { "ru": "Теорема Пифагора", "uk": "Теорема Піфагора", "en": "Pythagorean theorem" },
       "definition": { "ru": "В прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов: c² = a² + b², значит c = √(a² + b²).", "uk": "У прямокутному трикутнику квадрат гіпотенузи дорівнює сумі квадратів катетів: c² = a² + b², отже c = √(a² + b²).", "en": "In a right triangle the square of the hypotenuse equals the sum of the squares of the legs: c² = a² + b², so c = √(a² + b²)." },
       "examples": [{ "ru": "a = 3, b = 4: c = √(9 + 16) = √25 = 5", "uk": "a = 3, b = 4: c = √(9 + 16) = √25 = 5", "en": "a = 3, b = 4: c = √(9 + 16) = √25 = 5" }],

@@ -1,7 +1,12 @@
+use std::collections::BTreeMap;
+
 use serde::{Deserialize, Serialize};
 
 use crate::concept::LocalizedText;
 use crate::package::{default_package_version, default_schema_version};
+
+/// Alternative explanation angles supported by the knowledge base.
+pub const EXPLANATION_ANGLES: [&str; 5] = ["plain", "why", "visual", "dimension", "reverse"];
 
 /// Explanation of one step (technical specification section 22): what is done,
 /// why this method or formula was chosen, formula, substitution, result, warnings.
@@ -46,6 +51,9 @@ pub struct ExplanationTemplate {
     pub detailed: DetailedExplanation,
     #[serde(default)]
     pub deep: DeepExplanation,
+    /// Alternative explanation angles: plain, why, visual, dimension, reverse.
+    #[serde(default)]
+    pub angles: BTreeMap<String, LocalizedText>,
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]

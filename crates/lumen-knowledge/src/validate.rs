@@ -551,6 +551,20 @@ pub fn validate_concept_package(
                 "definition is required (ru, uk or en)",
             ));
         }
+        for (angle, text) in &concept.angles {
+            if !crate::explanation::EXPLANATION_ANGLES.contains(&angle.as_str()) {
+                return Err(KnowledgeError::concept(
+                    &concept.id,
+                    format!("unknown explanation angle '{angle}'"),
+                ));
+            }
+            if text.is_empty() {
+                return Err(KnowledgeError::concept(
+                    &concept.id,
+                    format!("angle '{angle}' must have text in at least one language"),
+                ));
+            }
+        }
         if concept.prerequisites.iter().any(|item| item == &concept.id) {
             return Err(KnowledgeError::concept(
                 &concept.id,
@@ -718,6 +732,20 @@ pub fn validate_explanation_template(
             return Err(KnowledgeError::explanation(
                 &key,
                 "deep micro-step must have text in at least one language",
+            ));
+        }
+    }
+    for (angle, text) in &template.angles {
+        if !crate::explanation::EXPLANATION_ANGLES.contains(&angle.as_str()) {
+            return Err(KnowledgeError::explanation(
+                &key,
+                format!("unknown explanation angle '{angle}'"),
+            ));
+        }
+        if text.is_empty() {
+            return Err(KnowledgeError::explanation(
+                &key,
+                format!("angle '{angle}' must have text in at least one language"),
             ));
         }
     }

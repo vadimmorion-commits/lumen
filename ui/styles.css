@@ -1494,6 +1494,27 @@ select:focus-visible {
   gap: var(--sp-4);
 }
 
+.segmented--wrap {
+  flex-wrap: wrap;
+}
+
+.angle-box {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+}
+
+.angle-text:empty {
+  display: none;
+}
+
+.angle-text .field__text {
+  margin: 0;
+}
+
 .refs-title {
   font-family: var(--font-text);
   font-size: var(--fs-xs);
@@ -1890,6 +1911,209 @@ select:focus-visible {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
   overflow-wrap: anywhere;
+}
+
+/* Custom problem */
+
+.page-head__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+}
+
+.custom-form {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.custom-form__card {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.custom-fieldset {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.custom-fieldset legend {
+  padding: 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.custom-fieldset .muted,
+.custom-form .muted {
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.custom-form select,
+.custom-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-sm);
+  font: inherit;
+}
+
+.custom-form textarea {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  resize: vertical;
+}
+
+.custom-given__rows {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.custom-given__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: var(--sp-2);
+  align-items: center;
+}
+
+.custom-given__row input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 10px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-sm);
+}
+
+.custom-given__row input::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.custom-actions {
+  justify-content: flex-start;
+}
+
+.form-error .feedback {
+  color: var(--text);
+  padding: var(--sp-3);
+}
+
+.form-note {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+
+.feedback--warn {
+  background: var(--warn-soft);
+  border: 1px solid var(--warn);
+  border-radius: var(--r-sm);
+  padding: var(--sp-3) var(--sp-4);
+}
+
+.custom-preview__body {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.custom-preview .statement__block h5,
+.custom-topic-info .refs-title {
+  margin-bottom: var(--sp-1);
+}
+
+.known-list--wrap {
+  flex-wrap: wrap;
+}
+
+.rule-chip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.custom-topic-info__grid {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+@media (min-width: 760px) {
+  .custom-topic-info__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.custom-presets .chip-row {
+  margin-bottom: 0;
+}
+
+.custom-saved__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+
+.custom-saved__list {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.custom-saved__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0;
+  border-top: 1px solid var(--border);
+}
+
+.custom-saved__open {
+  flex: 1 1 200px;
+  min-height: 44px;
+  padding: 0 var(--sp-2);
+  text-align: left;
+  background: transparent;
+  color: var(--text);
+  border: 0;
+  border-radius: var(--r-sm);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.custom-saved__open:hover {
+  background: var(--surface-2);
+}
+
+.custom-saved__meta {
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+
+.visually-hidden-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  border: 0;
 }
 
 /* Reduced motion */

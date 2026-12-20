@@ -49,6 +49,10 @@
     },
     {
       "id": "mathematics.concept.percent", "domain": "mathematics", "topic": "arithmetic",
+      "angles": {
+        "plain": { "ru": "Процент — это сотая доля целого: 1% = 1/100 = 0,01. Слово «процент» так и переводится — «на сотню».", "uk": "Відсоток — це сота частка цілого: 1% = 1/100 = 0,01. Слово «відсоток» так і перекладається — «на сотню».", "en": "A percent is a hundredth of a whole: 1% = 1/100 = 0.01. The word literally means 'per hundred'." },
+        "why": { "ru": "Проценты удобны для сравнения долей: 25% и 0,25 — одно и то же, но процент сразу читается как «четверть целого». Любую задачу с процентами можно перевести в дроби и решить как обычную.", "uk": "Відсотки зручні для порівняння часток: 25% і 0,25 — те саме, але відсоток одразу читається як «чверть цілого». Будь-яку задачу з відсотками можна перевести в дроби й розв'язати як звичайну.", "en": "Percents make fractions easy to compare: 25% and 0.25 are the same, but 25% reads immediately as 'a quarter of the whole'. Any percent problem can be turned into fractions and solved the usual way." }
+      },
       "title": { "ru": "Проценты", "uk": "Відсотки", "en": "Percents" },
       "definition": { "ru": "Один процент — это одна сотая целого. Чтобы найти p процентов от числа, число умножают на p и делят на 100.", "uk": "Один відсоток — це одна сота цілого. Щоб знайти p відсотків від числа, число множать на p і ділять на 100.", "en": "One percent is one hundredth of a whole. To find p percent of a number, multiply it by p and divide by 100." },
       "examples": [{ "ru": "15% от 200: 200 · 15 / 100 = 30", "uk": "15% від 200: 200 · 15 / 100 = 30", "en": "15% of 200: 200 · 15 / 100 = 30" }],
@@ -91,6 +95,10 @@
     },
     {
       "id": "mathematics.concept.quadratic_equation", "domain": "mathematics", "topic": "algebra",
+      "angles": {
+        "plain": { "ru": "Квадратное уравнение спрашивает: при каких x парабола оказывается на оси x. Корни — это её «переходы» через ось.", "uk": "Квадратне рівняння питає: за яких x парабола опиняється на осі x. Корені — це її «переходи» через вісь.", "en": "A quadratic equation asks for which x the parabola lies on the x-axis. The roots are its crossings of the axis." },
+        "why": { "ru": "У квадратного уравнения не больше двух корней, потому что парабола пересекает ось x не более двух раз. Дискриминант D = b² − 4ac показывает, сколько пересечений: два, одно или ни одного.", "uk": "У квадратного рівняння не більше двох коренів, бо парабола перетинає вісь x не більше двох разів. Дискримінант D = b² − 4ac показує, скільки перетинів: два, один або жодного.", "en": "A quadratic equation has at most two roots because a parabola crosses the x-axis at most twice. The discriminant D = b² − 4ac shows how many crossings there are: two, one or none." }
+      },
       "title": { "ru": "Квадратное уравнение", "uk": "Квадратне рівняння", "en": "Quadratic equation" },
       "definition": { "ru": "Уравнение вида a·x² + b·x + c = 0. Корни находят через дискриминант D = b² − 4·a·c; по теореме Виета сумма корней равна −b/a, а произведение — c/a.", "uk": "Рівняння виду a·x² + b·x + c = 0. Корені знаходять через дискримінант D = b² − 4·a·c; за теоремою Вієта сума коренів дорівнює −b/a, а добуток — c/a.", "en": "An equation of the form a·x² + b·x + c = 0. Roots come from the discriminant D = b² − 4·a·c; by Vieta's formulas the sum of roots is −b/a and the product is c/a." },
       "examples": [{ "ru": "x² − 7·x + 12 = 0: корни 3 и 4, их сумма 7, произведение 12", "uk": "x² − 7·x + 12 = 0: корені 3 і 4, їх сума 7, добуток 12", "en": "x² − 7·x + 12 = 0: roots 3 and 4, their sum is 7 and product is 12" }],

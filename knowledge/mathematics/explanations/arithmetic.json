@@ -28,6 +28,10 @@
     },
     {
       "key": "math.arithmetic.percent_of_number", "domain": "mathematics", "topic": "arithmetic",
+      "angles": {
+        "plain": { "ru": "Процент — это просто «сотая доля». {percent}% — значит взять {percent} сотых от числа {base}. Сначала находим один процент (число делим на 100), потом берём таких долей нужное количество.", "uk": "Відсоток — це просто «сота частка». {percent}% — означає взяти {percent} сотих від числа {base}. Спершу знаходимо один відсоток (число ділимо на 100), потім беремо таких часток потрібну кількість.", "en": "A percent is just a hundredth part. {percent}% means taking {percent} hundredths of {base}. First find one percent (divide the number by 100), then take as many such parts as needed." },
+        "why": { "ru": "Умножить на {percent} и разделить на 100 — то же самое, что умножить на дробь {percent}/100. Проценты — это замаскированные дроби, поэтому правило работает для любой задачи «p% от числа».", "uk": "Помножити на {percent} і поділити на 100 — те саме, що помножити на дріб {percent}/100. Відсотки — це замасковані дроби, тому правило працює для будь-якої задачі «p% від числа».", "en": "Multiplying by {percent} and dividing by 100 is the same as multiplying by the fraction {percent}/100. Percents are disguised fractions, which is why the rule works for any 'p% of a number' problem." }
+      },
       "title": { "ru": "Проценты от числа", "uk": "Відсотки від числа", "en": "Percent of a number" },
       "short": { "ru": "Делим число на 100 и умножаем на количество процентов.", "uk": "Ділимо число на 100 і множимо на кількість відсотків.", "en": "Divide the number by 100 and multiply by the percent." },
       "detailed": {
@@ -48,6 +52,10 @@
     },
     {
       "key": "math.arithmetic.proportion", "domain": "mathematics", "topic": "arithmetic",
+      "angles": {
+        "plain": { "ru": "Пропорция — это равенство двух отношений, как две одинаковые по форме, но разные по размеру фигуры. Если три числа известны, четвёртое находится «крест-накрест»: произведение крайних равно произведению средних.", "uk": "Пропорція — це рівність двох відношень, як дві однакові за формою, але різні за розміром фігури. Якщо три числа відомі, четверте знаходиться «хрест-навхрест»: добуток крайніх дорівнює добутку середніх.", "en": "A proportion is an equality of two ratios, like two shapes of the same form but different size. If three numbers are known, the fourth is found by cross-multiplication: the product of the extremes equals the product of the means." },
+        "why": { "ru": "Правило «крест-накрест» — это следствие основного свойства пропорции: обе части равенства умножают на произведение знаменателей. Так дроби исчезают и остаётся простое линейное уравнение.", "uk": "Правило «хрест-навхрест» — це наслідок основної властивості пропорції: обидві частини рівності множать на добуток знаменників. Так дроби зникають і залишається просте лінійне рівняння.", "en": "The cross-multiplication rule follows from the basic property of proportions: multiply both sides by the product of the denominators. The fractions disappear and a simple linear equation remains." }
+      },
       "title": { "ru": "Неизвестный член пропорции", "uk": "Невідомий член пропорції", "en": "Unknown term of a proportion" },
       "short": { "ru": "Перекрёстно умножаем и делим на известный множитель.", "uk": "Перехресно множимо і ділимо на відомий множник.", "en": "Cross-multiply and divide by the known factor." },
       "detailed": {

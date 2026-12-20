@@ -5,10 +5,59 @@ use lumen_core::trace::{CandidateSolution, Step, VerificationReport};
 use lumen_core::value::Value;
 use lumen_knowledge::{
     Concept, ExplanationTemplate, KnowledgeSnapshot, LocalizedText, Rule, DEFAULT_LANGUAGE,
+    EXPLANATION_ANGLES,
 };
 use serde::{Deserialize, Serialize};
 
 pub const DEPTHS: [&str; 3] = ["short", "detailed", "deep"];
+pub const ANGLES: [&str; 6] = ["standard", "plain", "why", "visual", "dimension", "reverse"];
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[serde(rename_all = "snake_case")]
+pub enum Angle {
+    #[default]
+    Standard,
+    Plain,
+    Why,
+    Visual,
+    Dimension,
+    Reverse,
+}
+
+impl Angle {
+    pub fn parse(value: &str) -> Option<Self> {
+        match value.trim().to_ascii_lowercase().as_str() {
+            "" | "standard" | "default" | "обычное" | "звичайне" => Some(Self::Standard),
+            "plain" | "simple" | "на пальцах" | "на пальцях" => Some(Self::Plain),
+            "why" | "зачем" | "навіщо" | "почему" | "чому" => Some(Self::Why),
+            "visual" | "визуально" | "візуально" | "через чертёж" | "через креслення" => {
+                Some(Self::Visual)
+            }
+            "dimension" | "units" | "размерность" | "розмірність" | "единицы" | "одиниці" => {
+                Some(Self::Dimension)
+            }
+            "reverse" | "check" | "обратный ход" | "зворотний хід" | "проверка" | "перевірка" => {
+                Some(Self::Reverse)
+            }
+            _ => None,
+        }
+    }
+
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Standard => "standard",
+            Self::Plain => "plain",
+            Self::Why => "why",
+            Self::Visual => "visual",
+            Self::Dimension => "dimension",
+            Self::Reverse => "reverse",
+        }
+    }
+
+    pub fn is_standard(self) -> bool {
+        self == Self::Standard
+    }
+}
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
@@ -50,6 +99,8 @@ pub fn normalize_language(language: &str) -> Option<&'static str> {
 pub struct ExplainOptions {
     pub language: String,
     pub depth: Depth,
+    #[serde(default)]
+    pub angle: Angle,
 }
 
 impl Default for ExplainOptions {
@@ -57,6 +108,7 @@ impl Default for ExplainOptions {
         Self {
             language: DEFAULT_LANGUAGE.to_string(),
             depth: Depth::Detailed,
+            angle: Angle::Standard,
         }
     }
 }
@@ -66,7 +118,13 @@ impl ExplainOptions {
         Self {
             language: language.into(),
             depth,
+            angle: Angle::Standard,
         }
+    }
+
+    pub fn with_angle(mut self, angle: Angle) -> Self {
+        self.angle = angle;
+        self
     }
 
     fn normalized(&self) -> ExplainOptions {
@@ -75,6 +133,7 @@ impl ExplainOptions {
                 .unwrap_or(DEFAULT_LANGUAGE)
                 .to_string(),
             depth: self.depth,
+            angle: self.angle,
         }
     }
 }
@@ -122,6 +181,18 @@ pub struct StepExplanation {
     pub prerequisite_concepts: Vec<String>,
     #[serde(default)]
     pub missing: Vec<String>,
+    /// Requested alternative angle ("plain", "why", ...), absent for the standard explanation.
+    #[serde(default)]
+    pub angle: Option<String>,
+    /// Rendered text of the requested angle when the template provides it.
+    #[serde(default)]
+    pub angle_text: Option<String>,
+    /// True when an angle was requested but the template has no text for it.
+    #[serde(default)]
+    pub angle_fallback: bool,
+    /// Angles this template provides an alternative explanation for.
+    #[serde(default)]
+    pub angles_available: Vec<String>,
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
@@ -130,6 +201,8 @@ pub struct Explanation {
     pub domain: String,
     pub language: String,
     pub depth: String,
+    #[serde(default)]
+    pub angle: String,
     pub verification_status: String,
     pub summary: String,
     #[serde(default)]
@@ -165,6 +238,14 @@ pub struct ConceptExplanation {
     pub used_by_rules: Vec<String>,
     #[serde(default)]
     pub missing: Vec<String>,
+    #[serde(default)]
+    pub angle: Option<String>,
+    #[serde(default)]
+    pub angle_text: Option<String>,
+    #[serde(default)]
+    pub angle_fallback: bool,
+    #[serde(default)]
+    pub angles_available: Vec<String>,
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
@@ -761,6 +842,29 @@ fn build_step_explanation(
     } else {
         DeepText::default()
     };
+    let mut angles_available: Vec<String> = Vec::new();
+    if let Some(template) = template {
+        for angle in template.angles.keys() {
+            if EXPLANATION_ANGLES.contains(&angle.as_str()) {
+                angles_available.push(angle.clone());
+            }
+        }
+    }
+    let mut angle_name = None;
+    let mut angle_text = None;
+    let mut angle_fallback = false;
+    if !options.angle.is_standard() {
+        let key = options.angle.as_str();
+        angle_name = Some(key.to_string());
+        let text = template
+            .and_then(|template| template.angles.get(key))
+            .map(|text| loc.pick(text, &fallback_key, "angles"))
+            .unwrap_or_default();
+        match non_empty(substitute(&text, &tokens)) {
+            Some(rendered) => angle_text = Some(rendered),
+            None => angle_fallback = true,
+        }
+    }
     dedup(&mut missing);
 
     StepExplanation {
@@ -774,6 +878,10 @@ fn build_step_explanation(
         focus: focus_value,
         prerequisite_concepts,
         missing,
+        angle: angle_name,
+        angle_text,
+        angle_fallback,
+        angles_available,
     }
 }
 
@@ -848,6 +956,7 @@ pub fn explain(
         domain: problem.domain.clone(),
         language: language.to_string(),
         depth: options.depth.as_str().to_string(),
+        angle: options.angle.as_str().to_string(),
         verification_status: status,
         summary,
         steps,
@@ -1062,6 +1171,28 @@ pub fn explain_concept(
             related.push(concept_ref(related_concept, &mut loc, with_examples));
         }
     }
+    let mut angles_available: Vec<String> = Vec::new();
+    for angle in concept.angles.keys() {
+        if EXPLANATION_ANGLES.contains(&angle.as_str()) {
+            angles_available.push(angle.clone());
+        }
+    }
+    let mut angle_name = None;
+    let mut angle_text = None;
+    let mut angle_fallback = false;
+    if !options.angle.is_standard() {
+        let key = options.angle.as_str();
+        angle_name = Some(key.to_string());
+        let text = concept
+            .angles
+            .get(key)
+            .map(|text| loc.pick(text, &concept.id, "angles"))
+            .unwrap_or_default();
+        match non_empty(text) {
+            Some(rendered) => angle_text = Some(rendered),
+            None => angle_fallback = true,
+        }
+    }
     let mut missing = loc.missing.clone();
     dedup(&mut missing);
     Some(ConceptExplanation {
@@ -1074,6 +1205,10 @@ pub fn explain_concept(
         related,
         used_by_rules: concept.rule_ids.clone(),
         missing,
+        angle: angle_name,
+        angle_text,
+        angle_fallback,
+        angles_available,
     })
 }
 
@@ -1103,14 +1238,8 @@ pub fn tutorial_hint(
     }
     let language = normalize_language(&options.language).unwrap_or(DEFAULT_LANGUAGE).to_string();
     let level = level.clamp(1, TUTORIAL_HINT_LEVELS);
-    let short_options = ExplainOptions {
-        language: language.clone(),
-        depth: Depth::Short,
-    };
-    let detailed_options = ExplainOptions {
-        language: language.clone(),
-        depth: Depth::Detailed,
-    };
+    let short_options = ExplainOptions::new(language.clone(), Depth::Short);
+    let detailed_options = ExplainOptions::new(language.clone(), Depth::Detailed);
     let short = explain_step(problem, candidate, step_id, knowledge, &short_options)?;
     let detailed = explain_step(problem, candidate, step_id, knowledge, &detailed_options)?;
     let (text, formula, missing) = match level {
@@ -1157,10 +1286,7 @@ pub fn tutorial_check_step(
 ) -> Option<TutorialFeedback> {
     let step = candidate.steps.iter().find(|item| item.step_id == step_id)?;
     let language = normalize_language(&options.language).unwrap_or(DEFAULT_LANGUAGE).to_string();
-    let detailed_options = ExplainOptions {
-        language: language.clone(),
-        depth: Depth::Detailed,
-    };
+    let detailed_options = ExplainOptions::new(language.clone(), Depth::Detailed);
     let detailed = explain_step(problem, candidate, step_id, knowledge, &detailed_options)?;
     let scaffold = explain_with_scaffold(problem, candidate, step_id, knowledge, options);
     let rule = step.rule_id.as_deref().and_then(|id| knowledge.rule(id));

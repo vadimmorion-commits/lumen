@@ -220,7 +220,7 @@ mod explain_tests {
     use super::*;
     use lumen_explain::{
         explain, explain_concept, explain_detail, explain_step, explain_with_scaffold,
-        tutorial_check_step, tutorial_hint, tutorial_solution, Depth, ExplainOptions,
+        tutorial_check_step, tutorial_hint, tutorial_solution, Angle, Depth, ExplainOptions,
         TutorialProposal,
     };
     use serde_json::json;
@@ -465,6 +465,46 @@ mod explain_tests {
             &ExplainOptions::default()
         )
         .is_none());
+    }
+
+    #[test]
+    fn explain_step_and_concept_support_alternative_angles() {
+        let (domain, knowledge) = math_knowledge();
+        let (model, outcome) = solve_model(&domain, &knowledge, pythagoras_model());
+        let options = ExplainOptions::new("ru", Depth::Detailed).with_angle(Angle::Plain);
+        let step = explain_step(&model, &outcome.candidate, 1, &knowledge, &options)
+            .expect("step 1 exists");
+        assert_eq!(step.angle.as_deref(), Some("plain"));
+        let text = step.angle_text.expect("plain angle text");
+        assert!(
+            text.contains('3') && text.contains('4'),
+            "tokens must be substituted: {text}"
+        );
+        assert!(!text.contains('{'));
+        assert!(step.angles_available.iter().any(|a| a == "visual"));
+        assert!(!step.angle_fallback);
+
+        let fallback_options = ExplainOptions::new("ru", Depth::Detailed).with_angle(Angle::Dimension);
+        let fallback = explain_step(&model, &outcome.candidate, 1, &knowledge, &fallback_options)
+            .expect("step 1 exists");
+        assert!(fallback.angle_text.is_none());
+        assert!(fallback.angle_fallback);
+
+        let concept = explain_concept(
+            "mathematics.concept.pythagoras",
+            &knowledge,
+            &ExplainOptions::new("uk", Depth::Detailed).with_angle(Angle::Plain),
+        )
+        .expect("concept exists");
+        assert_eq!(concept.angle.as_deref(), Some("plain"));
+        assert!(concept
+            .angle_text
+            .as_deref()
+            .map(|t| !t.is_empty())
+            .unwrap_or(false));
+        assert!(concept.angles_available.iter().any(|a| a == "visual"));
+        assert!(Angle::parse("на пальцах") == Some(Angle::Plain));
+        assert!(Angle::parse("unknown").is_none());
     }
 
     #[test]

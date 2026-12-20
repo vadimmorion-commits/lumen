@@ -7,10 +7,11 @@ use std::sync::Arc;
 use std::time::Duration;
 
 use lumen_core::limits::Limits;
+use lumen_core::model::ProblemModel;
 use lumen_core::trace::VerificationStatus;
 use lumen_explain::{
     explain, explain_concept, explain_detail, explain_with_scaffold, normalize_language,
-    tutorial_check_step, tutorial_hint, tutorial_solution, Depth, ExplainOptions,
+    tutorial_check_step, tutorial_hint, tutorial_solution, Angle, Depth, ExplainOptions,
     TutorialProposal,
 };
 use lumen_knowledge::KnowledgeSnapshot;
@@ -90,6 +91,59 @@ fn topic_label(topic: &str) -> JsonValue {
     }
 }
 
+fn topic_input_schema(knowledge: &KnowledgeSnapshot, topic: &str) -> JsonValue {
+    let mut quantities: Vec<JsonValue> = Vec::new();
+    let mut index: BTreeMap<String, usize> = BTreeMap::new();
+    let mut rules: Vec<JsonValue> = Vec::new();
+    for rule in &knowledge.rules {
+        if topic_root(&rule.topic) != topic {
+            continue;
+        }
+        for symbol in rule.inputs.iter().chain(rule.outputs.iter()) {
+            let description = symbol.description.trim();
+            match index.get(&symbol.symbol) {
+                Some(position) => {
+                    let entry = &mut quantities[*position];
+                    if !description.is_empty() {
+                        let existing = entry["description"].as_str().unwrap_or("").to_string();
+                        if !existing.split(" / ").any(|part| part == description) {
+                            let merged = if existing.is_empty() {
+                                description.to_string()
+                            } else {
+                                format!("{existing} / {description}")
+                            };
+                            entry["description"] = JsonValue::String(merged);
+                        }
+                    }
+                }
+                None => {
+                    index.insert(symbol.symbol.clone(), quantities.len());
+                    quantities.push(json!({
+                        "symbol": symbol.symbol,
+                        "description": description,
+                        "type": symbol.value_type,
+                        "dimension": symbol.dimension,
+                    }));
+                }
+            }
+        }
+        if !rule.expression.trim().is_empty() {
+            rules.push(json!({
+                "id": rule.id,
+                "name": rule.name,
+                "expression": rule.expression,
+            }));
+        }
+    }
+    json!({
+        "quantities": quantities,
+        "rules": rules,
+        "supports_equations": topic == "algebra",
+        "supports_inequalities": topic == "algebra",
+        "supports_units": false,
+    })
+}
+
 fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> JsonValue {
     let mut topic_counts: BTreeMap<String, usize> = BTreeMap::new();
     for case in examples {
@@ -101,13 +155,23 @@ fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> Js
         .iter()
         .filter_map(|id| {
             topic_counts.get(*id).map(|count| {
-                json!({"id": id, "label": topic_label(id), "count": count})
+                json!({
+                    "id": id,
+                    "label": topic_label(id),
+                    "count": count,
+                    "input_schema": topic_input_schema(knowledge, id),
+                })
             })
         })
         .collect();
     for (id, count) in &topic_counts {
         if !TOPIC_ORDER.contains(&id.as_str()) {
-            topics.push(json!({"id": id, "label": topic_label(id), "count": count}));
+            topics.push(json!({
+                "id": id,
+                "label": topic_label(id),
+                "count": count,
+                "input_schema": topic_input_schema(knowledge, id),
+            }));
         }
     }
 
@@ -267,6 +331,14 @@ fn request_depth(request: &JsonValue) -> Depth {
         .unwrap_or(Depth::Detailed)
 }
 
+fn request_angle(request: &JsonValue) -> Angle {
+    request
+        .get("angle")
+        .and_then(JsonValue::as_str)
+        .and_then(Angle::parse)
+        .unwrap_or(Angle::Standard)
+}
+
 fn resolve_example<'a>(
     state: &'a AppState,
     request: &JsonValue,
@@ -280,43 +352,144 @@ fn resolve_example<'a>(
         .ok_or_else(|| ApiError::not_found(format!("unknown example '{id}'")))
 }
 
-fn solve_case(state: &AppState, case: &GoldenCase) -> Result<SolveOutcome, String> {
-    let domain = domain_for_problem(&case.model)
-        .ok_or_else(|| format!("unsupported domain '{}'", case.model.domain))?;
-    solve_and_verify(&case.model, &state.knowledge, domain, Limits::default())
+enum SolveTarget<'a> {
+    Example(&'a GoldenCase),
+    Model(ProblemModel),
+}
+
+impl SolveTarget<'_> {
+    fn model(&self) -> &ProblemModel {
+        match self {
+            SolveTarget::Example(case) => &case.model,
+            SolveTarget::Model(model) => model,
+        }
+    }
+}
+
+fn parse_inline_model(request: &JsonValue) -> Result<Option<ProblemModel>, ApiError> {
+    let value = match request.get("model") {
+        None | Some(JsonValue::Null) => return Ok(None),
+        Some(value) => value,
+    };
+    if !value.is_object() {
+        return Err(ApiError::bad_request("model must be a JSON object"));
+    }
+    let model: ProblemModel = serde_json::from_value(value.clone())
+        .map_err(|error| ApiError::bad_request(format!("invalid model: {error}")))?;
+    model
+        .validate()
+        .map_err(|error| ApiError::bad_request(error.to_string()))?;
+    Ok(Some(model))
+}
+
+fn resolve_target<'a>(
+    state: &'a AppState,
+    request: &JsonValue,
+) -> Result<SolveTarget<'a>, ApiError> {
+    match parse_inline_model(request)? {
+        Some(model) => Ok(SolveTarget::Model(model)),
+        None => Ok(SolveTarget::Example(resolve_example(state, request)?)),
+    }
+}
+
+fn solve_target(state: &AppState, target: &SolveTarget<'_>) -> Result<SolveOutcome, String> {
+    let model = target.model();
+    let domain = domain_for_problem(model)
+        .ok_or_else(|| format!("unsupported domain '{}'", model.domain))?;
+    solve_and_verify(model, &state.knowledge, domain, Limits::default())
 }
 
 fn api_solve(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiError> {
-    let case = resolve_example(state, request)?;
-    match solve_case(state, case) {
+    let target = resolve_target(state, request)?;
+    let model = target.model();
+    let example_id = match &target {
+        SolveTarget::Example(case) => JsonValue::String(case.id.clone()),
+        SolveTarget::Model(_) => JsonValue::Null,
+    };
+    match solve_target(state, &target) {
         Ok(outcome) => Ok(json!({
-            "example_id": case.id,
-            "problem_id": case.model.problem_id,
-            "domain": case.model.domain,
+            "example_id": example_id,
+            "problem_id": model.problem_id,
+            "domain": model.domain,
             "verification_status": status_label(outcome.report.status),
             "candidate": outcome.candidate,
             "verification": outcome.report,
         })),
         Err(error) => Ok(json!({
-            "example_id": case.id,
-            "problem_id": case.model.problem_id,
-            "domain": case.model.domain,
+            "example_id": example_id,
+            "problem_id": model.problem_id,
+            "domain": model.domain,
             "verification_status": "not_solved",
             "solver_error": error,
         })),
     }
 }
 
+fn api_model_check(request: &JsonValue) -> Result<JsonValue, ApiError> {
+    let value = request
+        .get("model")
+        .ok_or_else(|| ApiError::bad_request("model is required"))?;
+    if !value.is_object() {
+        return Err(ApiError::bad_request("model must be a JSON object"));
+    }
+    let mut issues: Vec<JsonValue> = Vec::new();
+    let mut warnings: Vec<JsonValue> = Vec::new();
+    let model: ProblemModel = match serde_json::from_value(value.clone()) {
+        Ok(model) => model,
+        Err(error) => {
+            return Ok(json!({
+                "ok": false,
+                "issues": [{"field": "model", "message": format!("invalid model: {error}")}],
+                "warnings": [],
+            }));
+        }
+    };
+    for (position, equation) in model.equations.iter().enumerate() {
+        let field = format!("equations[{}]", position + 1);
+        match equation.text() {
+            Ok(text) => {
+                if let Err(error) = lumen_expr::parse_equation(&text) {
+                    issues.push(json!({"field": field, "message": error.to_string()}));
+                }
+            }
+            Err(error) => issues.push(json!({"field": field, "message": error.to_string()})),
+        }
+    }
+    for (position, inequality) in model.inequalities.iter().enumerate() {
+        let field = format!("inequalities[{}]", position + 1);
+        if let Err(error) = lumen_expr::parse_inequality(inequality) {
+            issues.push(json!({"field": field, "message": error.to_string()}));
+        }
+    }
+    if let Err(error) = model.validate() {
+        issues.push(json!({"field": "model", "message": error.to_string()}));
+    }
+    for unknown in &model.unknowns {
+        if model.knowns.iter().any(|known| known.symbol == unknown.symbol) {
+            warnings.push(json!(format!(
+                "symbol '{}' is both given and unknown",
+                unknown.symbol
+            )));
+        }
+    }
+    if model.equations.is_empty() && model.inequalities.is_empty() && model.unknowns.is_empty() {
+        warnings.push(json!("no unknowns selected"));
+    }
+    Ok(json!({"ok": issues.is_empty(), "issues": issues, "warnings": warnings}))
+}
+
 fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiError> {
-    let options = ExplainOptions::new(request_language(request), request_depth(request));
+    let options = ExplainOptions::new(request_language(request), request_depth(request))
+        .with_angle(request_angle(request));
     if let Some(concept_id) = request.get("concept").and_then(JsonValue::as_str) {
         return match explain_concept(concept_id, &state.knowledge, &options) {
             Some(explanation) => Ok(json!({"kind": "concept", "payload": explanation})),
             None => Err(ApiError::not_found(format!("unknown concept '{concept_id}'"))),
         };
     }
-    let case = resolve_example(state, request)?;
-    let outcome = match solve_case(state, case) {
+    let target = resolve_target(state, request)?;
+    let model = target.model();
+    let outcome = match solve_target(state, &target) {
         Ok(outcome) => outcome,
         Err(error) => {
             return Ok(json!({
@@ -329,7 +502,7 @@ fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiEr
     let status = status_label(outcome.report.status);
     if outcome.report.status == VerificationStatus::NotSolved {
         let explanation = explain(
-            &case.model,
+            model,
             &outcome.candidate,
             &outcome.report,
             &state.knowledge,
@@ -345,7 +518,7 @@ fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiEr
         let step_id = step_id as u32;
         if let Some(focus) = request.get("focus").and_then(JsonValue::as_str) {
             return match explain_detail(
-                &case.model,
+                model,
                 &outcome.candidate,
                 step_id,
                 Some(focus),
@@ -361,7 +534,7 @@ fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiEr
             };
         }
         return match explain_with_scaffold(
-            &case.model,
+            model,
             &outcome.candidate,
             step_id,
             &state.knowledge,
@@ -376,7 +549,7 @@ fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiEr
         };
     }
     let explanation = explain(
-        &case.model,
+        model,
         &outcome.candidate,
         &outcome.report,
         &state.knowledge,
@@ -390,20 +563,21 @@ fn api_explain(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiEr
 }
 
 fn api_tutorial(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiError> {
-    let case = resolve_example(state, request)?;
+    let target = resolve_target(state, request)?;
+    let model = target.model();
     let language = request_language(request);
     let action = request
         .get("action")
         .and_then(JsonValue::as_str)
         .unwrap_or("hint");
     let options = ExplainOptions::new(language, Depth::Detailed);
-    let outcome = match solve_case(state, case) {
+    let outcome = match solve_target(state, &target) {
         Ok(outcome) => outcome,
         Err(error) => return Ok(json!({"kind": "not_solved", "message": error})),
     };
     if outcome.report.status == VerificationStatus::NotSolved {
         let explanation = explain(
-            &case.model,
+            model,
             &outcome.candidate,
             &outcome.report,
             &state.knowledge,
@@ -421,7 +595,7 @@ fn api_tutorial(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiE
     match action {
         "solution" => {
             let explanation = tutorial_solution(
-                &case.model,
+                model,
                 candidate,
                 &outcome.report,
                 &state.knowledge,
@@ -440,7 +614,7 @@ fn api_tutorial(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiE
                 .map(|value| value as u32)
                 .unwrap_or(1);
             match tutorial_hint(
-                &case.model,
+                model,
                 candidate,
                 step_id,
                 level,
@@ -463,7 +637,7 @@ fn api_tutorial(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiE
                 ));
             }
             match tutorial_check_step(
-                &case.model,
+                model,
                 candidate,
                 step_id,
                 &proposal,
@@ -530,7 +704,10 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
             FAVICON_SVG.as_bytes().to_vec(),
         ),
         ("GET", "/api/bootstrap") => ApiResponse::json(&state.bootstrap),
-        ("POST", "/api/solve") | ("POST", "/api/explain") | ("POST", "/api/tutorial") => {
+        ("POST", "/api/solve")
+        | ("POST", "/api/explain")
+        | ("POST", "/api/tutorial")
+        | ("POST", "/api/model/check") => {
             let request = match parse_body(body) {
                 Ok(request) => request,
                 Err(error) => return ApiResponse::error(error.status, &error.message),
@@ -538,6 +715,7 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
             let result = match path {
                 "/api/solve" => api_solve(state, &request),
                 "/api/explain" => api_explain(state, &request),
+                "/api/model/check" => api_model_check(&request),
                 _ => api_tutorial(state, &request),
             };
             match result {
@@ -545,9 +723,10 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
                 Err(error) => ApiResponse::error(error.status, &error.message),
             }
         }
-        (_, "/api/bootstrap" | "/api/solve" | "/api/explain" | "/api/tutorial") => {
-            ApiResponse::error(405, "method not allowed")
-        }
+        (
+            _,
+            "/api/bootstrap" | "/api/solve" | "/api/explain" | "/api/tutorial" | "/api/model/check",
+        ) => ApiResponse::error(405, "method not allowed"),
         _ => ApiResponse::error(404, "not found"),
     }
 }
