@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lumen.knowledge.rule.v1",
+  "title": "LUMEN knowledge rule (schema 1.x)",
+  "description": "Data-only formula or derivation rule. All mandatory fields from the technical specification section 7 are required.",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "domain",
+    "topic",
+    "level",
+    "kind",
+    "name",
+    "inputs",
+    "outputs",
+    "expression",
+    "preconditions",
+    "constraints",
+    "inverse_forms",
+    "verification",
+    "explanation_key",
+    "golden_examples",
+    "status",
+    "source",
+    "license"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-z0-9_.]+$",
+      "description": "Unique rule identifier prefixed with the domain name."
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Operation identifier from the domain whitelist (for example 'derive')."
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/symbol" }
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/symbol" }
+    },
+    "expression": {
+      "type": "string",
+      "minLength": 1,
+      "description": "DSL equation with the output symbol alone on one side."
+    },
+    "preconditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "inverse_forms": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "One inverse equation per input symbol."
+    },
+    "verification": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "explanation_key": { "type": "string", "minLength": 1 },
+    "explanation_data": {},
+    "golden_examples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "inputs", "expected"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "inputs": { "type": "object" },
+          "expected": { "type": "object" }
+        }
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "status": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "license": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "symbol": {
+      "type": "object",
+      "required": ["symbol", "type"],
+      "properties": {
+        "symbol": { "type": "string", "minLength": 1 },
+        "type": {
+          "type": "string",
+          "enum": ["scalar", "number", "integer", "real", "angle", "dimensionless"]
+        },
+        "dimension": {
+          "type": ["string", "null"],
+          "description": "Dimension expression such as 'length', 'length/time' or 'length^2'."
+        },
+        "description": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "package_id": "mathematics.concepts.geometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics explanations wave 1",
+  "concepts": [
+    {
+      "id": "mathematics.concept.rectangle", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Прямоугольник и его площадь", "uk": "Прямокутник і його площа", "en": "Rectangle and its area" },
+      "definition": { "ru": "Площадь прямоугольника равна произведению соседних сторон: S = a · b. Периметр — сумма длин всех сторон: P = 2 · (a + b).", "uk": "Площа прямокутника дорівнює добутку сусідніх сторін: S = a · b. Периметр — сума довжин усіх сторін: P = 2 · (a + b).", "en": "The area of a rectangle is the product of adjacent sides: S = a · b. The perimeter is the sum of all sides: P = 2 · (a + b)." },
+      "examples": [{ "ru": "a = 3, b = 4: S = 3 · 4 = 12, P = 2 · (3 + 4) = 14", "uk": "a = 3, b = 4: S = 3 · 4 = 12, P = 2 · (3 + 4) = 14", "en": "a = 3, b = 4: S = 3 · 4 = 12, P = 2 · (3 + 4) = 14" }],
+      "prerequisites": ["mathematics.concept.multiplication"], "related": ["mathematics.concept.square", "mathematics.concept.triangle"],
+      "rule_ids": ["mathematics.geometry.planimetry.rectangle_area", "mathematics.geometry.planimetry.rectangle_perimeter"]
+    },
+    {
+      "id": "mathematics.concept.square", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Квадрат", "uk": "Квадрат", "en": "Square" },
+      "definition": { "ru": "Квадрат — прямоугольник с равными сторонами. Его площадь S = a², где a — сторона.", "uk": "Квадрат — прямокутник з рівними сторонами. Його площа S = a², де a — сторона.", "en": "A square is a rectangle with equal sides. Its area is S = a², where a is the side." },
+      "examples": [{ "ru": "a = 5: S = 5² = 25", "uk": "a = 5: S = 5² = 25", "en": "a = 5: S = 5² = 25" }],
+      "prerequisites": ["mathematics.concept.rectangle", "mathematics.concept.powers"], "related": ["mathematics.concept.cube"],
+      "rule_ids": ["mathematics.geometry.planimetry.square_area"]
+    },
+    {
+      "id": "mathematics.concept.triangle", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь треугольника", "uk": "Площа трикутника", "en": "Area of a triangle" },
+      "definition": { "ru": "Площадь треугольника равна половине произведения основания на высоту: S = a · h / 2.", "uk": "Площа трикутника дорівнює половині добутку основи на висоту: S = a · h / 2.", "en": "The area of a triangle is half the base times the height: S = a · h / 2." },
+      "examples": [{ "ru": "a = 6, h = 4: S = 6 · 4 / 2 = 12", "uk": "a = 6, h = 4: S = 6 · 4 / 2 = 12", "en": "a = 6, h = 4: S = 6 · 4 / 2 = 12" }],
+      "prerequisites": ["mathematics.concept.multiplication", "mathematics.concept.division"],
+      "related": ["mathematics.concept.rectangle", "mathematics.concept.trapezoid", "mathematics.concept.pythagoras"],
+      "rule_ids": ["mathematics.geometry.planimetry.triangle_area"]
+    },
+    {
+      "id": "mathematics.concept.trapezoid", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь трапеции", "uk": "Площа трапеції", "en": "Area of a trapezoid" },
+      "definition": { "ru": "Площадь трапеции равна полусумме оснований, умноженной на высоту: S = (a + b) · h / 2.", "uk": "Площа трапеції дорівнює півсумі основ, помноженій на висоту: S = (a + b) · h / 2.", "en": "The area of a trapezoid is half the sum of the bases times the height: S = (a + b) · h / 2." },
+      "examples": [{ "ru": "a = 4, b = 6, h = 3: S = (4 + 6) · 3 / 2 = 15", "uk": "a = 4, b = 6, h = 3: S = (4 + 6) · 3 / 2 = 15", "en": "a = 4, b = 6, h = 3: S = (4 + 6) · 3 / 2 = 15" }],
+      "prerequisites": ["mathematics.concept.triangle", "mathematics.concept.rectangle"], "related": ["mathematics.concept.triangle"],
+      "rule_ids": ["mathematics.geometry.planimetry.trapezoid_area"]
+    },
+    {
+      "id": "mathematics.concept.circle", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Окружность и круг", "uk": "Коло і круг", "en": "Circle and disk" },
+      "definition": { "ru": "Длина окружности L = 2 · π · r, площадь круга S = π · r², где r — радиус, π ≈ 3,14159.", "uk": "Довжина кола L = 2 · π · r, площа круга S = π · r², де r — радіус, π ≈ 3,14159.", "en": "Circumference L = 2 · π · r, disk area S = π · r², where r is the radius and π ≈ 3.14159." },
+      "examples": [{ "ru": "r = 5: L = 2 · π · 5, S = π · 5² = 25π", "uk": "r = 5: L = 2 · π · 5, S = π · 5² = 25π", "en": "r = 5: L = 2 · π · 5, S = π · 5² = 25π" }],
+      "prerequisites": ["mathematics.concept.powers", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.cylinder", "mathematics.concept.cone", "mathematics.concept.sphere"],
+      "rule_ids": ["mathematics.geometry.planimetry.circle_area", "mathematics.geometry.planimetry.circle_circumference"]
+    },
+    {
+      "id": "mathematics.concept.pythagoras", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Теорема Пифагора", "uk": "Теорема Піфагора", "en": "Pythagorean theorem" },
+      "definition": { "ru": "В прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов: c² = a² + b², значит c = √(a² + b²).", "uk": "У прямокутному трикутнику квадрат гіпотенузи дорівнює сумі квадратів катетів: c² = a² + b², отже c = √(a² + b²).", "en": "In a right triangle the square of the hypotenuse equals the sum of the squares of the legs: c² = a² + b², so c = √(a² + b²)." },
+      "examples": [{ "ru": "a = 3, b = 4: c = √(9 + 16) = √25 = 5", "uk": "a = 3, b = 4: c = √(9 + 16) = √25 = 5", "en": "a = 3, b = 4: c = √(9 + 16) = √25 = 5" }],
+      "prerequisites": ["mathematics.concept.triangle", "mathematics.concept.powers", "mathematics.concept.roots"],
+      "related": ["mathematics.concept.rectangle"],
+      "rule_ids": ["mathematics.geometry.planimetry.pythagoras_hypotenuse"]
+    },
+    {
+      "id": "mathematics.concept.cube", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Куб", "uk": "Куб", "en": "Cube" },
+      "definition": { "ru": "Объём куба равен кубу ребра: V = a³. Площадь поверхности — сумма площадей шести квадратов: S = 6 · a².", "uk": "Об'єм куба дорівнює кубу ребра: V = a³. Площа поверхні — сума площ шести квадратів: S = 6 · a².", "en": "The volume of a cube is the cube of its edge: V = a³. Its surface area is the sum of six squares: S = 6 · a²." },
+      "examples": [{ "ru": "a = 3: V = 27, S = 6 · 9 = 54", "uk": "a = 3: V = 27, S = 6 · 9 = 54", "en": "a = 3: V = 27, S = 6 · 9 = 54" }],
+      "prerequisites": ["mathematics.concept.rectangle", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.parallelepiped", "mathematics.concept.square"],
+      "rule_ids": ["mathematics.geometry.stereometry.cube_volume", "mathematics.geometry.stereometry.cube_surface_area"]
+    },
+    {
+      "id": "mathematics.concept.parallelepiped", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём параллелепипеда", "uk": "Об'єм паралелепіпеда", "en": "Volume of a parallelepiped" },
+      "definition": { "ru": "Объём прямоугольного параллелепипеда равен произведению трёх измерений: V = a · b · c.", "uk": "Об'єм прямокутного паралелепіпеда дорівнює добутку трьох вимірів: V = a · b · c.", "en": "The volume of a rectangular box is the product of its three dimensions: V = a · b · c." },
+      "examples": [{ "ru": "a = 2, b = 3, c = 4: V = 2 · 3 · 4 = 24", "uk": "a = 2, b = 3, c = 4: V = 2 · 3 · 4 = 24", "en": "a = 2, b = 3, c = 4: V = 2 · 3 · 4 = 24" }],
+      "prerequisites": ["mathematics.concept.rectangle", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.cube"],
+      "rule_ids": ["mathematics.geometry.stereometry.parallelepiped_volume"]
+    },
+    {
+      "id": "mathematics.concept.cylinder", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём цилиндра", "uk": "Об'єм циліндра", "en": "Volume of a cylinder" },
+      "definition": { "ru": "Объём цилиндра равен произведению площади основания на высоту: V = π · r² · h.", "uk": "Об'єм циліндра дорівнює добутку площі основи на висоту: V = π · r² · h.", "en": "The volume of a cylinder is the base area times the height: V = π · r² · h." },
+      "examples": [{ "ru": "r = 2, h = 5: V = π · 4 · 5 = 20π", "uk": "r = 2, h = 5: V = π · 4 · 5 = 20π", "en": "r = 2, h = 5: V = π · 4 · 5 = 20π" }],
+      "prerequisites": ["mathematics.concept.circle", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.cone", "mathematics.concept.sphere"],
+      "rule_ids": ["mathematics.geometry.stereometry.cylinder_volume"]
+    },
+    {
+      "id": "mathematics.concept.cone", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём конуса", "uk": "Об'єм конуса", "en": "Volume of a cone" },
+      "definition": { "ru": "Объём конуса равен трети произведения площади основания на высоту: V = π · r² · h / 3.", "uk": "Об'єм конуса дорівнює третині добутку площі основи на висоту: V = π · r² · h / 3.", "en": "The volume of a cone is one third of the base area times the height: V = π · r² · h / 3." },
+      "examples": [{ "ru": "r = 2, h = 5: V = π · 4 · 5 / 3 = 20π/3", "uk": "r = 2, h = 5: V = π · 4 · 5 / 3 = 20π/3", "en": "r = 2, h = 5: V = π · 4 · 5 / 3 = 20π/3" }],
+      "prerequisites": ["mathematics.concept.cylinder", "mathematics.concept.circle"],
+      "related": ["mathematics.concept.cylinder", "mathematics.concept.sphere"],
+      "rule_ids": ["mathematics.geometry.stereometry.cone_volume"]
+    },
+    {
+      "id": "mathematics.concept.sphere", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём шара", "uk": "Об'єм кулі", "en": "Volume of a sphere" },
+      "definition": { "ru": "Объём шара радиуса r равен V = 4 · π · r³ / 3.", "uk": "Об'єм кулі радіуса r дорівнює V = 4 · π · r³ / 3.", "en": "The volume of a sphere of radius r is V = 4 · π · r³ / 3." },
+      "examples": [{ "ru": "r = 3: V = 4 · π · 27 / 3 = 36π", "uk": "r = 3: V = 4 · π · 27 / 3 = 36π", "en": "r = 3: V = 4 · π · 27 / 3 = 36π" }],
+      "prerequisites": ["mathematics.concept.circle", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.cylinder", "mathematics.concept.cone"],
+      "rule_ids": ["mathematics.geometry.stereometry.sphere_volume"]
+    },
+    {
+      "id": "mathematics.concept.coordinates", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Координаты на плоскости", "uk": "Координати на площині", "en": "Cartesian coordinates" },
+      "definition": { "ru": "Точка плоскости задаётся парой координат (x; y). По координатам находят длину отрезка и координаты его середины: x_m = (x_1 + x_2)/2, d = √((x_2 − x_1)² + (y_2 − y_1)²).", "uk": "Точка площини задається парою координат (x; y). За координатами знаходять довжину відрізка та координати його середини: x_m = (x_1 + x_2)/2, d = √((x_2 − x_1)² + (y_2 − y_1)²).", "en": "A point on the plane is given by a coordinate pair (x; y). Coordinates give the segment length and its midpoint: x_m = (x_1 + x_2)/2, d = √((x_2 − x_1)² + (y_2 − y_1)²)." },
+      "examples": [{ "ru": "Точки (0; 0) и (3; 4): расстояние √(3² + 4²) = 5", "uk": "Точки (0; 0) і (3; 4): відстань √(3² + 4²) = 5", "en": "Points (0; 0) and (3; 4): distance √(3² + 4²) = 5" }],
+      "prerequisites": ["mathematics.concept.pythagoras", "mathematics.concept.roots"],
+      "related": ["mathematics.concept.proportion"],
+      "rule_ids": ["mathematics.geometry.planimetry.midpoint_x", "mathematics.geometry.planimetry.midpoint_y", "mathematics.geometry.planimetry.distance_between_points"]
+    },
+    {
+      "id": "mathematics.concept.vector", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Вектор на плоскости", "uk": "Вектор на площині", "en": "Plane vector" },
+      "definition": { "ru": "Вектор задаётся координатами (x; y), его длина равна |v| = √(x² + y²).", "uk": "Вектор задається координатами (x; y), його довжина дорівнює |v| = √(x² + y²).", "en": "A vector is given by coordinates (x; y); its length is |v| = √(x² + y²)." },
+      "examples": [{ "ru": "Вектор (6; 8): длина √(6² + 8²) = 10", "uk": "Вектор (6; 8): довжина √(6² + 8²) = 10", "en": "Vector (6; 8): length √(6² + 8²) = 10" }],
+      "prerequisites": ["mathematics.concept.powers", "mathematics.concept.roots"],
+      "related": ["mathematics.concept.coordinates"],
+      "rule_ids": ["mathematics.geometry.planimetry.vector_length"]
+    },
+    {
+      "id": "mathematics.concept.trigonometric_ratios", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Синус, косинус и тангенс острого угла", "uk": "Синус, косинус і тангенс гострого кута", "en": "Sine, cosine and tangent of an acute angle" },
+      "definition": { "ru": "В прямоугольном треугольнике синус — отношение противолежащего катета к гипотенузе, косинус — прилежащего к гипотенузе, тангенс — противолежащего к прилежащему.", "uk": "У прямокутному трикутнику синус — відношення протилежного катета до гіпотенузи, косинус — прилеглого до гіпотенузи, тангенс — протилежного до прилеглого.", "en": "In a right triangle, sine is the ratio of the opposite leg to the hypotenuse, cosine of the adjacent leg to the hypotenuse, and tangent of the opposite leg to the adjacent leg." },
+      "examples": [{ "ru": "Катеты 3 и 4, гипотенуза 5: sin = 3/5, cos = 4/5, tg = 3/4", "uk": "Катети 3 і 4, гіпотенуза 5: sin = 3/5, cos = 4/5, tg = 3/4", "en": "Legs 3 and 4, hypotenuse 5: sin = 3/5, cos = 4/5, tan = 3/4" }],
+      "prerequisites": ["mathematics.concept.triangle", "mathematics.concept.proportion"],
+      "related": ["mathematics.concept.pythagoras"],
+      "rule_ids": ["mathematics.geometry.planimetry.sine_ratio", "mathematics.geometry.planimetry.cosine_ratio", "mathematics.geometry.planimetry.tangent_ratio"]
+    }
+  ]
+}

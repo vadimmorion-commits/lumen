@@ -1,0 +1,366 @@
+{
+  "package_id": "mathematics.algebra",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "algebra",
+  "source": "LUMEN mathematics wave 1",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.algebra.linear_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Корень линейного уравнения a*x + b = 0",
+      "description": "Единственный корень линейного уравнения.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Коэффициент при x" },
+        { "symbol": "b", "type": "scalar", "description": "Свободный член" }
+      ],
+      "outputs": [
+        { "symbol": "x", "type": "scalar", "description": "Корень уравнения" }
+      ],
+      "expression": "x = -b / a",
+      "preconditions": ["a > 0"],
+      "constraints": ["a != 0", "x != 0"],
+      "inverse_forms": ["a = -b / x", "b = -a * x"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.linear_root",
+      "explanation_data": { "rule": "a*x + b = 0, x = -b / a" },
+      "golden_examples": [
+        {
+          "name": "2x - 6 = 0",
+          "inputs": { "a": 2, "b": -6 },
+          "expected": { "x": 3 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.quadratic_root_sum",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Сумма корней квадратного уравнения",
+      "description": "По теореме Виета сумма корней равна -b / a.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Старший коэффициент" },
+        { "symbol": "b", "type": "scalar", "description": "Второй коэффициент" }
+      ],
+      "outputs": [
+        { "symbol": "sum", "type": "scalar", "description": "Сумма корней" }
+      ],
+      "expression": "sum = -b / a",
+      "preconditions": [],
+      "constraints": ["a != 0", "sum != 0"],
+      "inverse_forms": ["a = -b / sum", "b = -a * sum"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.quadratic_root_sum",
+      "explanation_data": { "rule": "x1 + x2 = -b / a" },
+      "golden_examples": [
+        {
+          "name": "x^2 - 5x + 6 = 0",
+          "inputs": { "a": 1, "b": -5 },
+          "expected": { "sum": 5 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.quadratic_root_product",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Произведение корней квадратного уравнения",
+      "description": "По теореме Виета произведение корней равно c / a.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Старший коэффициент" },
+        { "symbol": "c", "type": "scalar", "description": "Свободный член" }
+      ],
+      "outputs": [
+        { "symbol": "product", "type": "scalar", "description": "Произведение корней" }
+      ],
+      "expression": "product = c / a",
+      "preconditions": [],
+      "constraints": ["a != 0", "product != 0"],
+      "inverse_forms": ["a = c / product", "c = a * product"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.quadratic_root_product",
+      "explanation_data": { "rule": "x1 * x2 = c / a" },
+      "golden_examples": [
+        {
+          "name": "x^2 - 5x + 6 = 0",
+          "inputs": { "a": 1, "c": 6 },
+          "expected": { "product": 6 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.direct_proportion",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Прямая пропорциональность y = k * x",
+      "description": "Значение прямо пропорциональной величины по коэффициенту и аргументу.",
+      "inputs": [
+        { "symbol": "k", "type": "scalar", "description": "Коэффициент пропорциональности" },
+        { "symbol": "x", "type": "scalar", "description": "Аргумент" }
+      ],
+      "outputs": [
+        { "symbol": "y", "type": "scalar", "description": "Значение функции" }
+      ],
+      "expression": "y = k * x",
+      "preconditions": ["x > 0", "k > 0"],
+      "constraints": ["k != 0", "x != 0"],
+      "inverse_forms": ["k = y / x", "x = y / k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.direct_proportion",
+      "explanation_data": { "rule": "y = k * x" },
+      "golden_examples": [
+        {
+          "name": "k = 2.5, x = 4",
+          "inputs": { "k": 2.5, "x": 4 },
+          "expected": { "y": 10 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.linear_cost",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Стоимость по цене и количеству",
+      "description": "Общая стоимость как произведение цены на количество.",
+      "inputs": [
+        { "symbol": "price", "type": "scalar", "description": "Цена за единицу" },
+        { "symbol": "count", "type": "scalar", "description": "Количество" }
+      ],
+      "outputs": [
+        { "symbol": "total", "type": "scalar", "description": "Общая стоимость" }
+      ],
+      "expression": "total = price * count",
+      "preconditions": ["price > 0", "count > 0"],
+      "constraints": ["price != 0", "count != 0"],
+      "inverse_forms": ["price = total / count", "count = total / price"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.linear_cost",
+      "explanation_data": { "rule": "total = price * count" },
+      "golden_examples": [
+        {
+          "name": "Цена 5, количество 7",
+          "inputs": { "price": 5, "count": 7 },
+          "expected": { "total": 35 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.arithmetic_progression_term",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "n-й член арифметической прогрессии",
+      "description": "n-й член арифметической прогрессии равен первому члену плюс (n − 1) разность: a_n = a_1 + (n − 1)·d.",
+      "inputs": [
+        { "symbol": "a_1", "type": "scalar", "description": "Первый член прогрессии" },
+        { "symbol": "n", "type": "scalar", "description": "Номер члена прогрессии" },
+        { "symbol": "d", "type": "scalar", "description": "Разность прогрессии" }
+      ],
+      "outputs": [
+        { "symbol": "a_n", "type": "scalar", "description": "n-й член прогрессии" }
+      ],
+      "expression": "a_n = a_1 + (n - 1) * d",
+      "preconditions": [],
+      "constraints": ["d != 0", "n != 1"],
+      "inverse_forms": ["a_1 = a_n - (n - 1) * d", "n = (a_n - a_1) / d + 1", "d = (a_n - a_1) / (n - 1)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.arithmetic_progression_term",
+      "explanation_data": { "rule": "a_n = a_1 + (n - 1) * d" },
+      "golden_examples": [
+        {
+          "name": "a_1 = 2, d = 3, n = 5",
+          "inputs": { "a_1": 2, "n": 5, "d": 3 },
+          "expected": { "a_n": 14 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.arithmetic_progression_sum",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сумма первых n членов арифметической прогрессии",
+      "description": "Сумма первых n членов арифметической прогрессии: S_n = n·(a_1 + a_n)/2.",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Число членов прогрессии" },
+        { "symbol": "a_1", "type": "scalar", "description": "Первый член прогрессии" },
+        { "symbol": "a_n", "type": "scalar", "description": "Последний член прогрессии" }
+      ],
+      "outputs": [
+        { "symbol": "S_n", "type": "scalar", "description": "Сумма первых n членов" }
+      ],
+      "expression": "S_n = n * (a_1 + a_n) / 2",
+      "preconditions": [],
+      "constraints": ["n != 0", "a_1 + a_n != 0"],
+      "inverse_forms": ["a_n = 2 * S_n / n - a_1", "n = 2 * S_n / (a_1 + a_n)", "a_1 = 2 * S_n / n - a_n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.arithmetic_progression_sum",
+      "explanation_data": { "rule": "S_n = n * (a_1 + a_n) / 2" },
+      "golden_examples": [
+        {
+          "name": "n = 5, a_1 = 2, a_n = 14",
+          "inputs": { "n": 5, "a_1": 2, "a_n": 14 },
+          "expected": { "S_n": 40 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.quadratic_function_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Значение квадратичной функции",
+      "description": "Значение квадратичной функции y = a·x² + b·x + c по коэффициентам и аргументу.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Старший коэффициент" },
+        { "symbol": "b", "type": "scalar", "description": "Второй коэффициент" },
+        { "symbol": "c", "type": "scalar", "description": "Свободный член" },
+        { "symbol": "x", "type": "scalar", "description": "Аргумент функции" }
+      ],
+      "outputs": [
+        { "symbol": "y", "type": "scalar", "description": "Значение функции" }
+      ],
+      "expression": "y = a * x ^ 2 + b * x + c",
+      "preconditions": [],
+      "constraints": ["a != 0", "x != 0"],
+      "inverse_forms": [
+        "a = (y - b * x - c) / x ^ 2",
+        "b = (y - a * x ^ 2 - c) / x",
+        "c = y - a * x ^ 2 - b * x",
+        "x = (-b + sqrt(b ^ 2 - 4 * a * (c - y))) / (2 * a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.quadratic_function_value",
+      "explanation_data": { "rule": "y = a * x ^ 2 + b * x + c" },
+      "golden_examples": [
+        {
+          "name": "y = x^2, x = 3",
+          "inputs": { "a": 1, "b": 0, "c": 0, "x": 3 },
+          "expected": { "y": 9 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.quadratic_vertex_x",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Абсцисса вершины параболы",
+      "description": "Координата x вершины параболы y = a·x² + b·x + c: x_v = −b/(2a).",
+      "inputs": [
+        { "symbol": "b", "type": "scalar", "description": "Второй коэффициент" },
+        { "symbol": "a", "type": "scalar", "description": "Старший коэффициент" }
+      ],
+      "outputs": [
+        { "symbol": "x_v", "type": "scalar", "description": "Абсцисса вершины" }
+      ],
+      "expression": "x_v = -b / (2 * a)",
+      "preconditions": [],
+      "constraints": ["a != 0", "x_v != 0"],
+      "inverse_forms": ["b = -2 * a * x_v", "a = -b / (2 * x_v)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.quadratic_vertex_x",
+      "explanation_data": { "rule": "x_v = -b / (2 * a)" },
+      "golden_examples": [
+        {
+          "name": "a = 1, b = -6",
+          "inputs": { "a": 1, "b": -6 },
+          "expected": { "x_v": 3 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.algebra.quadratic_discriminant",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "algebra",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Дискриминант квадратного уравнения",
+      "description": "Дискриминант квадратного уравнения a·x² + b·x + c = 0: D = b² − 4ac.",
+      "inputs": [
+        { "symbol": "b", "type": "scalar", "description": "Второй коэффициент" },
+        { "symbol": "a", "type": "scalar", "description": "Старший коэффициент" },
+        { "symbol": "c", "type": "scalar", "description": "Свободный член" }
+      ],
+      "outputs": [
+        { "symbol": "D", "type": "scalar", "description": "Дискриминант" }
+      ],
+      "expression": "D = b ^ 2 - 4 * a * c",
+      "preconditions": [],
+      "constraints": ["a != 0", "c != 0"],
+      "inverse_forms": [
+        "b = sqrt(D + 4 * a * c)",
+        "a = (b ^ 2 - D) / (4 * c)",
+        "c = (b ^ 2 - D) / (4 * a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.algebra.quadratic_discriminant",
+      "explanation_data": { "rule": "D = b^2 - 4*a*c" },
+      "golden_examples": [
+        {
+          "name": "a = 1, b = 5, c = 6",
+          "inputs": { "a": 1, "b": 5, "c": 6 },
+          "expected": { "D": 1 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

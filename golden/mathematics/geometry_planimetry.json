@@ -1,0 +1,358 @@
+{
+  "cases": [
+    {
+      "id": "plan.rectangle_area",
+      "description": "Площадь прямоугольника S = a*b",
+      "model": {
+        "problem_id": "golden-plan-rect-area",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "24" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.rectangle_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.rectangle_perimeter",
+      "description": "Периметр прямоугольника P = 2*(a + b)",
+      "model": {
+        "problem_id": "golden-plan-rect-perimeter",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "P" }],
+        "equations": [],
+        "requested_outputs": ["P"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "P": "20" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.rectangle_perimeter"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.square_area",
+      "description": "Площадь квадрата S = a^2",
+      "model": {
+        "problem_id": "golden-plan-square-area",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 5 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "25" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.square_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.circle_area",
+      "description": "Площадь круга S = pi*r^2",
+      "model": {
+        "problem_id": "golden-plan-circle-area",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "9*pi" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.circle_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.circle_circumference",
+      "description": "Длина окружности C = 2*pi*r",
+      "model": {
+        "problem_id": "golden-plan-circle-circumference",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 5 }],
+        "unknowns": [{ "symbol": "C" }],
+        "equations": [],
+        "requested_outputs": ["C"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "C": "10*pi" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.circle_circumference"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.triangle_area",
+      "description": "Площадь треугольника S = a*h/2",
+      "model": {
+        "problem_id": "golden-plan-triangle-area",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 6 },
+          { "symbol": "h", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "12" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.triangle_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.trapezoid_area",
+      "description": "Площадь трапеции S = (a + b)*h/2",
+      "model": {
+        "problem_id": "golden-plan-trapezoid-area",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 6 },
+          { "symbol": "h", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "25" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.trapezoid_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.pythagoras",
+      "description": "Гипотенуза по теореме Пифагора c^2 = a^2 + b^2",
+      "model": {
+        "problem_id": "golden-plan-pythagoras",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "b", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "c" }],
+        "equations": [],
+        "requested_outputs": ["c"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c": "5" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.pythagoras_hypotenuse"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.midpoint_x",
+      "description": "Абсцисса середины отрезка x_m = (x_1 + x_2)/2",
+      "model": {
+        "problem_id": "golden-plan-midpoint-x",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x_1", "value": 2 },
+          { "symbol": "x_2", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "x_m" }],
+        "equations": [],
+        "requested_outputs": ["x_m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x_m": "5" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.midpoint_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.midpoint_y",
+      "description": "Ордината середины отрезка y_m = (y_1 + y_2)/2",
+      "model": {
+        "problem_id": "golden-plan-midpoint-y",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "y_1", "value": -2 },
+          { "symbol": "y_2", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "y_m" }],
+        "equations": [],
+        "requested_outputs": ["y_m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_m": "2" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.midpoint_y"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.distance",
+      "description": "Расстояние между точками (0, 0) и (3, 4)",
+      "model": {
+        "problem_id": "golden-plan-distance",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x_1", "value": 0 },
+          { "symbol": "y_1", "value": 0 },
+          { "symbol": "x_2", "value": 3 },
+          { "symbol": "y_2", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "d": "5" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.distance_between_points"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.vector_length",
+      "description": "Длина вектора (6, 8)",
+      "model": {
+        "problem_id": "golden-plan-vector-length",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x", "value": 6 },
+          { "symbol": "y", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "length" }],
+        "equations": [],
+        "requested_outputs": ["length"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "length": "10" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.vector_length"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.sin_ratio",
+      "description": "Синус острого угла: противолежащий катет 3, гипотенуза 5",
+      "model": {
+        "problem_id": "golden-plan-sin-ratio",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "opposite", "value": 3 },
+          { "symbol": "hypotenuse", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "sin_a" }],
+        "equations": [],
+        "requested_outputs": ["sin_a"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "sin_a": "3/5" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.sine_ratio"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.cos_ratio",
+      "description": "Косинус острого угла: прилежащий катет 4, гипотенуза 5",
+      "model": {
+        "problem_id": "golden-plan-cos-ratio",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "adjacent", "value": 4 },
+          { "symbol": "hypotenuse", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "cos_a" }],
+        "equations": [],
+        "requested_outputs": ["cos_a"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "cos_a": "4/5" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.cosine_ratio"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.tan_ratio",
+      "description": "Тангенс острого угла: катеты 3 и 4",
+      "model": {
+        "problem_id": "golden-plan-tan-ratio",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "opposite", "value": 3 },
+          { "symbol": "adjacent", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "tan_a" }],
+        "equations": [],
+        "requested_outputs": ["tan_a"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "tan_a": "3/4" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.tangent_ratio"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

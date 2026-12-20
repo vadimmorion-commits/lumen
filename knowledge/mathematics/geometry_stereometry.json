@@ -1,0 +1,214 @@
+{
+  "package_id": "mathematics.geometry_stereometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_stereometry",
+  "source": "LUMEN mathematics wave 1",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.geometry.stereometry.cube_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Объём куба",
+      "description": "Объём куба равен кубу его ребра.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Ребро куба" }
+      ],
+      "outputs": [
+        { "symbol": "V", "type": "scalar", "description": "Объём куба" }
+      ],
+      "expression": "V = a ^ 3",
+      "preconditions": ["a > 0"],
+      "constraints": ["V > 0"],
+      "inverse_forms": ["a = cbrt(V)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.cube_volume",
+      "explanation_data": { "rule": "V = a ^ 3" },
+      "golden_examples": [
+        {
+          "name": "Ребро 3",
+          "inputs": { "a": 3 },
+          "expected": { "V": 27 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.stereometry.cube_surface_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь поверхности куба",
+      "description": "Площадь полной поверхности куба равна 6 * a^2.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Ребро куба" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь поверхности" }
+      ],
+      "expression": "S = 6 * a ^ 2",
+      "preconditions": ["a > 0"],
+      "constraints": ["S > 0"],
+      "inverse_forms": ["a = sqrt(S / 6)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.cube_surface_area",
+      "explanation_data": { "rule": "S = 6 * a ^ 2" },
+      "golden_examples": [
+        {
+          "name": "Ребро 3",
+          "inputs": { "a": 3 },
+          "expected": { "S": 54 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.stereometry.parallelepiped_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Объём прямоугольного параллелепипеда",
+      "description": "Объём равен произведению трёх измерений.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Длина" },
+        { "symbol": "b", "type": "scalar", "description": "Ширина" },
+        { "symbol": "c", "type": "scalar", "description": "Высота" }
+      ],
+      "outputs": [
+        { "symbol": "V", "type": "scalar", "description": "Объём" }
+      ],
+      "expression": "V = a * b * c",
+      "preconditions": ["a > 0", "b > 0", "c > 0"],
+      "constraints": ["a != 0", "b != 0", "c != 0"],
+      "inverse_forms": ["a = V / (b * c)", "b = V / (a * c)", "c = V / (a * b)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.parallelepiped_volume",
+      "explanation_data": { "rule": "V = a * b * c" },
+      "golden_examples": [
+        {
+          "name": "Измерения 2, 3, 4",
+          "inputs": { "a": 2, "b": 3, "c": 4 },
+          "expected": { "V": 24 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.stereometry.cylinder_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry.cylinder",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Объём цилиндра",
+      "description": "Объём цилиндра равен pi * r^2 * h.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус основания" },
+        { "symbol": "h", "type": "scalar", "description": "Высота" }
+      ],
+      "outputs": [
+        { "symbol": "V", "type": "scalar", "description": "Объём цилиндра" }
+      ],
+      "expression": "V = pi * r ^ 2 * h",
+      "preconditions": ["r > 0", "h > 0"],
+      "constraints": ["r != 0", "h != 0"],
+      "inverse_forms": ["h = V / (pi * r ^ 2)", "r = sqrt(V / (pi * h))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.cylinder_volume",
+      "explanation_data": { "rule": "V = pi * r ^ 2 * h" },
+      "golden_examples": [
+        {
+          "name": "Радиус 2, высота 5",
+          "inputs": { "r": 2, "h": 5 },
+          "expected": { "V": 62.83185307179586 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.stereometry.cone_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry.cone",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Объём конуса",
+      "description": "Объём конуса равен pi * r^2 * h / 3.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус основания" },
+        { "symbol": "h", "type": "scalar", "description": "Высота" }
+      ],
+      "outputs": [
+        { "symbol": "V", "type": "scalar", "description": "Объём конуса" }
+      ],
+      "expression": "V = pi * r ^ 2 * h / 3",
+      "preconditions": ["r > 0", "h > 0"],
+      "constraints": ["r != 0", "h != 0"],
+      "inverse_forms": ["h = 3 * V / (pi * r ^ 2)", "r = sqrt(3 * V / (pi * h))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.cone_volume",
+      "explanation_data": { "rule": "V = pi * r ^ 2 * h / 3" },
+      "golden_examples": [
+        {
+          "name": "Радиус 3, высота 4",
+          "inputs": { "r": 3, "h": 4 },
+          "expected": { "V": 37.69911184307752 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.stereometry.sphere_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Объём шара",
+      "description": "Объём шара равен (4 / 3) * pi * r^3.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус шара" }
+      ],
+      "outputs": [
+        { "symbol": "V", "type": "scalar", "description": "Объём шара" }
+      ],
+      "expression": "V = (4 / 3) * pi * r ^ 3",
+      "preconditions": ["r > 0"],
+      "constraints": ["r != 0"],
+      "inverse_forms": ["r = cbrt(3 * V / (4 * pi))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.sphere_volume",
+      "explanation_data": { "rule": "V = (4 / 3) * pi * r ^ 3" },
+      "golden_examples": [
+        {
+          "name": "Радиус 3",
+          "inputs": { "r": 3 },
+          "expected": { "V": 113.09733552923255 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

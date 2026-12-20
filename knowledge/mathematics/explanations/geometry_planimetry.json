@@ -1,0 +1,310 @@
+{
+  "package_id": "mathematics.explanations.geometry_planimetry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_planimetry",
+  "source": "LUMEN mathematics explanations wave 1",
+  "templates": [
+    {
+      "key": "math.geometry.rectangle_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь прямоугольника", "uk": "Площа прямокутника", "en": "Area of a rectangle" },
+      "short": { "ru": "Умножаем длину на ширину.", "uk": "Множимо довжину на ширину.", "en": "Multiply length by width." },
+      "detailed": {
+        "what": { "ru": "Находим площадь прямоугольника со сторонами {a} и {b}: {result_symbol} = a · b.", "uk": "Знаходимо площу прямокутника зі сторонами {a} і {b}: {result_symbol} = a · b.", "en": "Find the area of a rectangle with sides {a} and {b}: {result_symbol} = a · b." },
+        "why": { "ru": "Прямоугольник можно разбить на сетку из a·b единичных квадратов, поэтому его площадь равна произведению сторон.", "uk": "Прямокутник можна розбити на сітку з a·b одиничних квадратів, тому його площа дорівнює добутку сторін.", "en": "A rectangle can be split into a grid of a·b unit squares, so its area is the product of its sides." },
+        "formula": "S = a · b",
+        "substitution": "{a} · {b} = {result_value}",
+        "result": { "ru": "Площадь равна {result_value}.", "uk": "Площа дорівнює {result_value}.", "en": "The area is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему площадь прямоугольника — это произведение сторон.", "uk": "Чому площа прямокутника — це добуток сторін.", "en": "Why the area of a rectangle is the product of its sides." },
+        "micro_steps": [
+          { "ru": "Единичный квадрат 1×1 имеет площадь 1.", "uk": "Одиничний квадрат 1×1 має площу 1.", "en": "A unit square 1×1 has area 1." },
+          { "ru": "Вдоль стороны {a} помещается {a} квадратов, вдоль стороны {b} — {b} рядов; всего {a} · {b} квадратов.", "uk": "Уздовж сторони {a} вміщується {a} квадратів, уздовж сторони {b} — {b} рядів; усього {a} · {b} квадратів.", "en": "Along side {a} there are {a} squares, along side {b} there are {b} rows; in total {a} · {b} squares." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.rectangle_perimeter", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Периметр прямоугольника", "uk": "Периметр прямокутника", "en": "Perimeter of a rectangle" },
+      "short": { "ru": "Складываем стороны и удваиваем сумму.", "uk": "Додаємо сторони і подвоюємо суму.", "en": "Add the sides and double the sum." },
+      "detailed": {
+        "what": { "ru": "Находим периметр прямоугольника со сторонами {a} и {b}: {result_symbol} = 2 · (a + b).", "uk": "Знаходимо периметр прямокутника зі сторонами {a} і {b}: {result_symbol} = 2 · (a + b).", "en": "Find the perimeter of a rectangle with sides {a} and {b}: {result_symbol} = 2 · (a + b)." },
+        "why": { "ru": "Периметр — длина всех сторон; у прямоугольника две пары равных сторон a и b, поэтому P = a + b + a + b = 2·(a + b).", "uk": "Периметр — довжина всіх сторін; у прямокутника дві пари рівних сторін a і b, тому P = a + b + a + b = 2·(a + b).", "en": "Perimeter is the total length of the sides; a rectangle has two pairs of equal sides a and b, so P = a + b + a + b = 2·(a + b)." },
+        "formula": "P = 2 · (a + b)",
+        "substitution": "2 · ({a} + {b}) = {result_value}",
+        "result": { "ru": "Периметр равен {result_value}.", "uk": "Периметр дорівнює {result_value}.", "en": "The perimeter is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Периметр — это длина границы фигуры.", "uk": "Периметр — це довжина межі фігури.", "en": "Perimeter is the length of the figure's boundary." },
+        "micro_steps": [
+          { "ru": "Стороны прямоугольника: {a}, {b}, {a}, {b}.", "uk": "Сторони прямокутника: {a}, {b}, {a}, {b}.", "en": "The sides of the rectangle are: {a}, {b}, {a}, {b}." },
+          { "ru": "Сумма всех сторон: {a} + {b} + {a} + {b} = 2 · ({a} + {b}).", "uk": "Сума всіх сторін: {a} + {b} + {a} + {b} = 2 · ({a} + {b}).", "en": "Sum of all sides: {a} + {b} + {a} + {b} = 2 · ({a} + {b})." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.square_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь квадрата", "uk": "Площа квадрата", "en": "Area of a square" },
+      "short": { "ru": "Возводим сторону квадрата в квадрат.", "uk": "Підносимо сторону квадрата до квадрата.", "en": "Square the side of the square." },
+      "detailed": {
+        "what": { "ru": "Находим площадь квадрата со стороной {a}: {result_symbol} = a².", "uk": "Знаходимо площу квадрата зі стороною {a}: {result_symbol} = a².", "en": "Find the area of a square with side {a}: {result_symbol} = a²." },
+        "why": { "ru": "Квадрат — прямоугольник с равными сторонами, поэтому S = a · a = a².", "uk": "Квадрат — прямокутник з рівними сторонами, тому S = a · a = a².", "en": "A square is a rectangle with equal sides, so S = a · a = a²." },
+        "formula": "S = a²",
+        "substitution": "{a} · {a} = {result_value}",
+        "result": { "ru": "Площадь квадрата равна {result_value}.", "uk": "Площа квадрата дорівнює {result_value}.", "en": "The area of the square is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Квадрат — частный случай формулы площади прямоугольника.", "uk": "Квадрат — окремий випадок формули площі прямокутника.", "en": "A square is a special case of the rectangle area formula." },
+        "micro_steps": [
+          { "ru": "Формула прямоугольника: S = a · b.", "uk": "Формула прямокутника: S = a · b.", "en": "Rectangle formula: S = a · b." },
+          { "ru": "У квадрата b = a, значит S = a · a = a².", "uk": "У квадрата b = a, отже S = a · a = a².", "en": "For a square b = a, so S = a · a = a²." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.circle_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь круга", "uk": "Площа круга", "en": "Area of a disk" },
+      "short": { "ru": "Умножаем π на квадрат радиуса.", "uk": "Множимо π на квадрат радіуса.", "en": "Multiply π by the squared radius." },
+      "detailed": {
+        "what": { "ru": "Находим площадь круга радиуса {r}: {result_symbol} = π · r².", "uk": "Знаходимо площу круга радіуса {r}: {result_symbol} = π · r².", "en": "Find the area of a disk with radius {r}: {result_symbol} = π · r²." },
+        "why": { "ru": "Площадь круга пропорциональна квадрату радиуса с коэффициентом π — это установленный факт геометрии.", "uk": "Площа круга пропорційна квадрату радіуса з коефіцієнтом π — це встановлений факт геометрії.", "en": "The area of a disk is proportional to the squared radius with factor π, a known fact of geometry." },
+        "formula": "S = π · r²",
+        "substitution": "π · {r}² = {result_value}",
+        "result": { "ru": "Площадь круга равна {result_value}.", "uk": "Площа круга дорівнює {result_value}.", "en": "The disk area is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Вспомним, откуда берётся π·r².", "uk": "Пригадаємо, звідки береться π·r².", "en": "Recall where π·r² comes from." },
+        "micro_steps": [
+          { "ru": "Сначала возводим радиус в квадрат: {r}².", "uk": "Спершу підносимо радіус до квадрата: {r}².", "en": "First square the radius: {r}²." },
+          { "ru": "Затем умножаем на π ≈ 3,14159.", "uk": "Потім множимо на π ≈ 3,14159.", "en": "Then multiply by π ≈ 3.14159." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.circle_circumference", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Длина окружности", "uk": "Довжина кола", "en": "Circumference" },
+      "short": { "ru": "Умножаем 2π на радиус.", "uk": "Множимо 2π на радіус.", "en": "Multiply 2π by the radius." },
+      "detailed": {
+        "what": { "ru": "Находим длину окружности радиуса {r}: {result_symbol} = 2 · π · r.", "uk": "Знаходимо довжину кола радіуса {r}: {result_symbol} = 2 · π · r.", "en": "Find the circumference of radius {r}: {result_symbol} = 2 · π · r." },
+        "why": { "ru": "Длина окружности равна произведению диаметра на π, а диаметр — это 2·r.", "uk": "Довжина кола дорівнює добутку діаметра на π, а діаметр — це 2·r.", "en": "The circumference is the diameter times π, and the diameter is 2·r." },
+        "formula": "C = 2 · π · r",
+        "substitution": "2 · π · {r} = {result_value}",
+        "result": { "ru": "Длина окружности равна {result_value}.", "uk": "Довжина кола дорівнює {result_value}.", "en": "The circumference is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Связь длины окружности с радиусом.", "uk": "Зв'язок довжини кола з радіусом.", "en": "How circumference relates to radius." },
+        "micro_steps": [
+          { "ru": "Отношение длины окружности к диаметру всегда равно π.", "uk": "Відношення довжини кола до діаметра завжди дорівнює π.", "en": "The ratio of circumference to diameter is always π." },
+          { "ru": "Диаметр равен 2·r, поэтому C = 2·π·r.", "uk": "Діаметр дорівнює 2·r, тому C = 2·π·r.", "en": "The diameter is 2·r, so C = 2·π·r." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.triangle_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь треугольника", "uk": "Площа трикутника", "en": "Area of a triangle" },
+      "short": { "ru": "Основание умножаем на высоту и делим пополам.", "uk": "Основу множимо на висоту і ділимо навпіл.", "en": "Multiply base by height and halve the result." },
+      "detailed": {
+        "what": { "ru": "Находим площадь треугольника с основанием {a} и высотой {h}: {result_symbol} = a · h / 2.", "uk": "Знаходимо площу трикутника з основою {a} і висотою {h}: {result_symbol} = a · h / 2.", "en": "Find the area of a triangle with base {a} and height {h}: {result_symbol} = a · h / 2." },
+        "why": { "ru": "Два одинаковых треугольника складываются в параллелограмм с площадью a·h, поэтому площадь одного треугольника в два раза меньше.", "uk": "Два однакових трикутники складаються в паралелограм з площею a·h, тому площа одного трикутника вдвічі менша.", "en": "Two identical triangles form a parallelogram with area a·h, so one triangle has half that area." },
+        "formula": "S = a · h / 2",
+        "substitution": "{a} · {h} / 2 = {result_value}",
+        "result": { "ru": "Площадь треугольника равна {result_value}.", "uk": "Площа трикутника дорівнює {result_value}.", "en": "The triangle area is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся деление на 2.", "uk": "Звідки береться ділення на 2.", "en": "Where dividing by 2 comes from." },
+        "micro_steps": [
+          { "ru": "Достроим треугольник до параллелограмма: его площадь равна {a} · {h}.", "uk": "Добудуємо трикутник до паралелограма: його площа дорівнює {a} · {h}.", "en": "Complete the triangle to a parallelogram: its area is {a} · {h}." },
+          { "ru": "Треугольник занимает ровно половину параллелограмма.", "uk": "Трикутник займає рівно половину паралелограма.", "en": "The triangle occupies exactly half of the parallelogram." },
+          { "ru": "Значит S = a·h/2, подставляем: {substitution}.", "uk": "Отже S = a·h/2, підставляємо: {substitution}.", "en": "So S = a·h/2, substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.trapezoid_area", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Площадь трапеции", "uk": "Площа трапеції", "en": "Area of a trapezoid" },
+      "short": { "ru": "Полусумму оснований умножаем на высоту.", "uk": "Півсуму основ множимо на висоту.", "en": "Multiply half the sum of bases by the height." },
+      "detailed": {
+        "what": { "ru": "Находим площадь трапеции с основаниями {a}, {b} и высотой {h}: {result_symbol} = (a + b) · h / 2.", "uk": "Знаходимо площу трапеції з основами {a}, {b} і висотою {h}: {result_symbol} = (a + b) · h / 2.", "en": "Find the area of a trapezoid with bases {a}, {b} and height {h}: {result_symbol} = (a + b) · h / 2." },
+        "why": { "ru": "Трапецию можно разбить на два треугольника с общей высотой h и основаниями a и b: их площади a·h/2 и b·h/2 в сумме дают (a + b)·h/2.", "uk": "Трапецію можна розбити на два трикутники із спільною висотою h і основами a і b: їх площі a·h/2 і b·h/2 у сумі дають (a + b)·h/2.", "en": "A trapezoid splits into two triangles with common height h and bases a and b: their areas a·h/2 and b·h/2 add up to (a + b)·h/2." },
+        "formula": "S = (a + b) · h / 2",
+        "substitution": "({a} + {b}) · {h} / 2 = {result_value}",
+        "result": { "ru": "Площадь трапеции равна {result_value}.", "uk": "Площа трапеції дорівнює {result_value}.", "en": "The trapezoid area is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему в формуле полусумма оснований.", "uk": "Чому у формулі півсума основ.", "en": "Why the formula uses half the sum of bases." },
+        "micro_steps": [
+          { "ru": "Диагональ делит трапецию на треугольники с основаниями {a} и {b} и высотой {h}.", "uk": "Діагональ ділить трапецію на трикутники з основами {a} і {b} і висотою {h}.", "en": "A diagonal splits the trapezoid into triangles with bases {a} and {b} and height {h}." },
+          { "ru": "Складываем их площади: a·h/2 + b·h/2 = (a + b)·h/2.", "uk": "Додаємо їх площі: a·h/2 + b·h/2 = (a + b)·h/2.", "en": "Add their areas: a·h/2 + b·h/2 = (a + b)·h/2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.pythagoras_hypotenuse", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Гипотенуза по теореме Пифагора", "uk": "Гіпотенуза за теоремою Піфагора", "en": "Hypotenuse by the Pythagorean theorem" },
+      "short": { "ru": "Корень из суммы квадратов катетов.", "uk": "Корінь із суми квадратів катетів.", "en": "The root of the sum of squared legs." },
+      "detailed": {
+        "what": { "ru": "Находим гипотенузу прямоугольного треугольника с катетами {a} и {b}: {result_symbol} = √(a² + b²).", "uk": "Знаходимо гіпотенузу прямокутного трикутника з катетами {a} і {b}: {result_symbol} = √(a² + b²).", "en": "Find the hypotenuse of a right triangle with legs {a} and {b}: {result_symbol} = √(a² + b²)." },
+        "why": { "ru": "Теорема Пифагора: квадрат гипотенузы равен сумме квадратов катетов, c² = a² + b². Извлекая корень, получаем c = √(a² + b²).", "uk": "Теорема Піфагора: квадрат гіпотенузи дорівнює сумі квадратів катетів, c² = a² + b². Добуваючи корінь, отримуємо c = √(a² + b²).", "en": "Pythagorean theorem: the squared hypotenuse equals the sum of squared legs, c² = a² + b². Taking the root gives c = √(a² + b²)." },
+        "formula": "c = √(a² + b²)",
+        "substitution": "√({a}² + {b}²) = {result_value}",
+        "result": { "ru": "Гипотенуза равна {result_value}.", "uk": "Гіпотенуза дорівнює {result_value}.", "en": "The hypotenuse is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Теорема Пифагора связывает три стороны прямоугольного треугольника.", "uk": "Теорема Піфагора пов'язує три сторони прямокутного трикутника.", "en": "The Pythagorean theorem links the three sides of a right triangle." },
+        "micro_steps": [
+          { "ru": "Сначала возводим катеты в квадрат: {a}² и {b}².", "uk": "Спершу підносимо катети до квадрата: {a}² і {b}².", "en": "First square the legs: {a}² and {b}²." },
+          { "ru": "Складываем квадраты и извлекаем квадратный корень — получаем гипотенузу.", "uk": "Додаємо квадрати і добуваємо квадратний корінь — отримуємо гіпотенузу.", "en": "Add the squares and take the square root to get the hypotenuse." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.midpoint_x", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Абсцисса середины отрезка", "uk": "Абсциса середини відрізка", "en": "X-coordinate of a segment midpoint" },
+      "short": { "ru": "Середина отрезка — среднее арифметическое абсцисс его концов: x_m = (x_1 + x_2)/2.", "uk": "Середина відрізка — середнє арифметичне абсцис його кінців: x_m = (x_1 + x_2)/2.", "en": "The midpoint of a segment is the average of the endpoint x-coordinates: x_m = (x_1 + x_2)/2." },
+      "detailed": {
+        "what": { "ru": "Находим абсциссу середины отрезка с концами x_1 = {x_1} и x_2 = {x_2}: {result_symbol} = (x_1 + x_2)/2.", "uk": "Знаходимо абсцису середини відрізка з кінцями x_1 = {x_1} і x_2 = {x_2}: {result_symbol} = (x_1 + x_2)/2.", "en": "Find the x-coordinate of the segment midpoint with endpoints x_1 = {x_1} and x_2 = {x_2}: {result_symbol} = (x_1 + x_2)/2." },
+        "why": { "ru": "Середина делит отрезок пополам, поэтому её координата — среднее арифметическое координат концов.", "uk": "Середина ділить відрізок навпіл, тому її координата — середнє арифметичне координат кінців.", "en": "The midpoint halves the segment, so its coordinate is the average of the endpoint coordinates." },
+        "formula": "x_m = (x_1 + x_2)/2",
+        "substitution": "({x_1} + {x_2})/2 = {result_value}",
+        "result": { "ru": "Абсцисса середины равна {result_value}.", "uk": "Абсциса середини дорівнює {result_value}.", "en": "The midpoint x-coordinate is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Координаты середины отрезка — средние значения координат его концов.", "uk": "Координати середини відрізка — середні значення координат його кінців.", "en": "The midpoint coordinates are the averages of the endpoint coordinates." },
+        "micro_steps": [
+          { "ru": "Абсциссы концов: x_1 = {x_1}, x_2 = {x_2}.", "uk": "Абсциси кінців: x_1 = {x_1}, x_2 = {x_2}.", "en": "Endpoint x-coordinates: x_1 = {x_1}, x_2 = {x_2}." },
+          { "ru": "Складываем их и делим на 2.", "uk": "Додаємо їх і ділимо на 2.", "en": "Add them and divide by 2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.midpoint_y", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Ордината середины отрезка", "uk": "Ордината середини відрізка", "en": "Y-coordinate of a segment midpoint" },
+      "short": { "ru": "Середина отрезка — среднее арифметическое ординат его концов: y_m = (y_1 + y_2)/2.", "uk": "Середина відрізка — середнє арифметичне ординат його кінців: y_m = (y_1 + y_2)/2.", "en": "The midpoint of a segment is the average of the endpoint y-coordinates: y_m = (y_1 + y_2)/2." },
+      "detailed": {
+        "what": { "ru": "Находим ординату середины отрезка с концами y_1 = {y_1} и y_2 = {y_2}: {result_symbol} = (y_1 + y_2)/2.", "uk": "Знаходимо ординату середини відрізка з кінцями y_1 = {y_1} і y_2 = {y_2}: {result_symbol} = (y_1 + y_2)/2.", "en": "Find the y-coordinate of the segment midpoint with endpoints y_1 = {y_1} and y_2 = {y_2}: {result_symbol} = (y_1 + y_2)/2." },
+        "why": { "ru": "Середина делит отрезок пополам, поэтому её координата — среднее арифметическое координат концов.", "uk": "Середина ділить відрізок навпіл, тому її координата — середнє арифметичне координат кінців.", "en": "The midpoint halves the segment, so its coordinate is the average of the endpoint coordinates." },
+        "formula": "y_m = (y_1 + y_2)/2",
+        "substitution": "({y_1} + {y_2})/2 = {result_value}",
+        "result": { "ru": "Ордината середины равна {result_value}.", "uk": "Ордината середини дорівнює {result_value}.", "en": "The midpoint y-coordinate is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Координаты середины отрезка — средние значения координат его концов.", "uk": "Координати середини відрізка — середні значення координат його кінців.", "en": "The midpoint coordinates are the averages of the endpoint coordinates." },
+        "micro_steps": [
+          { "ru": "Ординаты концов: y_1 = {y_1}, y_2 = {y_2}.", "uk": "Ординати кінців: y_1 = {y_1}, y_2 = {y_2}.", "en": "Endpoint y-coordinates: y_1 = {y_1}, y_2 = {y_2}." },
+          { "ru": "Складываем их и делим на 2.", "uk": "Додаємо їх і ділимо на 2.", "en": "Add them and divide by 2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.distance_between_points", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Расстояние между двумя точками", "uk": "Відстань між двома точками", "en": "Distance between two points" },
+      "short": { "ru": "Расстояние — длина отрезка по теореме Пифагора: d = √((x_2 − x_1)² + (y_2 − y_1)²).", "uk": "Відстань — довжина відрізка за теоремою Піфагора: d = √((x_2 − x_1)² + (y_2 − y_1)²).", "en": "Distance is the segment length by the Pythagorean theorem: d = √((x_2 − x_1)² + (y_2 − y_1)²)." },
+      "detailed": {
+        "what": { "ru": "Находим расстояние между точками ({x_1}; {y_1}) и ({x_2}; {y_2}): {result_symbol} = √((x_2 − x_1)² + (y_2 − y_1)²).", "uk": "Знаходимо відстань між точками ({x_1}; {y_1}) і ({x_2}; {y_2}): {result_symbol} = √((x_2 − x_1)² + (y_2 − y_1)²).", "en": "Find the distance between points ({x_1}; {y_1}) and ({x_2}; {y_2}): {result_symbol} = √((x_2 − x_1)² + (y_2 − y_1)²)." },
+        "why": { "ru": "Отрезок — гипотенуза прямоугольного треугольника с катетами |x_2 − x_1| и |y_2 − y_1|, поэтому работает теорема Пифагора.", "uk": "Відрізок — гіпотенуза прямокутного трикутника з катетами |x_2 − x_1| і |y_2 − y_1|, тому працює теорема Піфагора.", "en": "The segment is the hypotenuse of a right triangle with legs |x_2 − x_1| and |y_2 − y_1|, so the Pythagorean theorem applies." },
+        "formula": "d = √((x_2 − x_1)² + (y_2 − y_1)²)",
+        "substitution": "√(({x_2} − {x_1})² + ({y_2} − {y_1})²) = {result_value}",
+        "result": { "ru": "Расстояние равно {result_value}.", "uk": "Відстань дорівнює {result_value}.", "en": "The distance is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Расстояние между точками находят через разности координат.", "uk": "Відстань між точками знаходять через різниці координат.", "en": "The distance between points is found from coordinate differences." },
+        "micro_steps": [
+          { "ru": "Разность абсцисс: x_2 − x_1 = {x_2} − {x_1}.", "uk": "Різниця абсцис: x_2 − x_1 = {x_2} − {x_1}.", "en": "Difference of x-coordinates: x_2 − x_1 = {x_2} − {x_1}." },
+          { "ru": "Разность ординат: y_2 − y_1 = {y_2} − {y_1}; возводим обе разности в квадрат и складываем.", "uk": "Різниця ординат: y_2 − y_1 = {y_2} − {y_1}; підносимо обидві різниці до квадрата і додаємо.", "en": "Difference of y-coordinates: y_2 − y_1 = {y_2} − {y_1}; square both differences and add." },
+          { "ru": "Извлекаем корень: {substitution}.", "uk": "Добуваємо корінь: {substitution}.", "en": "Take the root: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.vector_length", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Длина вектора на плоскости", "uk": "Довжина вектора на площині", "en": "Length of a plane vector" },
+      "short": { "ru": "Длина вектора (x, y) равна √(x² + y²).", "uk": "Довжина вектора (x, y) дорівнює √(x² + y²).", "en": "The length of vector (x, y) is √(x² + y²)." },
+      "detailed": {
+        "what": { "ru": "Находим длину вектора с координатами x = {x}, y = {y}: {result_symbol} = √(x² + y²).", "uk": "Знаходимо довжину вектора з координатами x = {x}, y = {y}: {result_symbol} = √(x² + y²).", "en": "Find the length of the vector with coordinates x = {x}, y = {y}: {result_symbol} = √(x² + y²)." },
+        "why": { "ru": "Вектор (x, y) — гипотенуза прямоугольного треугольника с катетами x и y, поэтому по теореме Пифагора длина равна √(x² + y²).", "uk": "Вектор (x, y) — гіпотенуза прямокутного трикутника з катетами x і y, тому за теоремою Піфагора довжина дорівнює √(x² + y²).", "en": "The vector (x, y) is the hypotenuse of a right triangle with legs x and y, so by the Pythagorean theorem its length is √(x² + y²)." },
+        "formula": "|v| = √(x² + y²)",
+        "substitution": "√({x}² + {y}²) = {result_value}",
+        "result": { "ru": "Длина вектора равна {result_value}.", "uk": "Довжина вектора дорівнює {result_value}.", "en": "The vector length is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Длина вектора — расстояние от начала координат до точки (x, y).", "uk": "Довжина вектора — відстань від початку координат до точки (x, y).", "en": "A vector's length is the distance from the origin to the point (x, y)." },
+        "micro_steps": [
+          { "ru": "Координаты вектора: x = {x}, y = {y}.", "uk": "Координати вектора: x = {x}, y = {y}.", "en": "Vector coordinates: x = {x}, y = {y}." },
+          { "ru": "Складываем квадраты координат.", "uk": "Додаємо квадрати координат.", "en": "Add the squared coordinates." },
+          { "ru": "Извлекаем корень: {substitution}.", "uk": "Добуваємо корінь: {substitution}.", "en": "Take the root: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.sine_ratio", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Синус острого угла прямоугольного треугольника", "uk": "Синус гострого кута прямокутного трикутника", "en": "Sine of an acute angle in a right triangle" },
+      "short": { "ru": "Синус — отношение противолежащего катета к гипотенузе: sin_a = opposite/hypotenuse.", "uk": "Синус — відношення протилежного катета до гіпотенузи: sin_a = opposite/hypotenuse.", "en": "Sine is the ratio of the opposite leg to the hypotenuse: sin_a = opposite/hypotenuse." },
+      "detailed": {
+        "what": { "ru": "Находим синус угла: {result_symbol} = opposite/hypotenuse, где opposite = {opposite}, hypotenuse = {hypotenuse}.", "uk": "Знаходимо синус кута: {result_symbol} = opposite/hypotenuse, де opposite = {opposite}, hypotenuse = {hypotenuse}.", "en": "Find the sine of the angle: {result_symbol} = opposite/hypotenuse, with opposite = {opposite}, hypotenuse = {hypotenuse}." },
+        "why": { "ru": "По определению синус острого угла в прямоугольном треугольнике — это отношение противолежащего катета к гипотенузе.", "uk": "За означенням синус гострого кута в прямокутному трикутнику — це відношення протилежного катета до гіпотенузи.", "en": "By definition, the sine of an acute angle in a right triangle is the ratio of the opposite leg to the hypotenuse." },
+        "formula": "sin_a = opposite / hypotenuse",
+        "substitution": "{opposite}/{hypotenuse} = {result_value}",
+        "result": { "ru": "Синус равен {result_value}.", "uk": "Синус дорівнює {result_value}.", "en": "The sine is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Синус, косинус и тангенс связывают стороны прямоугольного треугольника с его углом.", "uk": "Синус, косинус і тангенс пов'язують сторони прямокутного трикутника з його кутом.", "en": "Sine, cosine and tangent link the sides of a right triangle to its angle." },
+        "micro_steps": [
+          { "ru": "Противолежащий катет равен {opposite}, гипотенуза равна {hypotenuse}.", "uk": "Протилежний катет дорівнює {opposite}, гіпотенуза дорівнює {hypotenuse}.", "en": "The opposite leg is {opposite}, the hypotenuse is {hypotenuse}." },
+          { "ru": "Делим катет на гипотенузу.", "uk": "Ділимо катет на гіпотенузу.", "en": "Divide the leg by the hypotenuse." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.cosine_ratio", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Косинус острого угла прямоугольного треугольника", "uk": "Косинус гострого кута прямокутного трикутника", "en": "Cosine of an acute angle in a right triangle" },
+      "short": { "ru": "Косинус — отношение прилежащего катета к гипотенузе: cos_a = adjacent/hypotenuse.", "uk": "Косинус — відношення прилеглого катета до гіпотенузи: cos_a = adjacent/hypotenuse.", "en": "Cosine is the ratio of the adjacent leg to the hypotenuse: cos_a = adjacent/hypotenuse." },
+      "detailed": {
+        "what": { "ru": "Находим косинус угла: {result_symbol} = adjacent/hypotenuse, где adjacent = {adjacent}, hypotenuse = {hypotenuse}.", "uk": "Знаходимо косинус кута: {result_symbol} = adjacent/hypotenuse, де adjacent = {adjacent}, hypotenuse = {hypotenuse}.", "en": "Find the cosine of the angle: {result_symbol} = adjacent/hypotenuse, with adjacent = {adjacent}, hypotenuse = {hypotenuse}." },
+        "why": { "ru": "По определению косинус острого угла в прямоугольном треугольнике — это отношение прилежащего катета к гипотенузе.", "uk": "За означенням косинус гострого кута в прямокутному трикутнику — це відношення прилеглого катета до гіпотенузи.", "en": "By definition, the cosine of an acute angle in a right triangle is the ratio of the adjacent leg to the hypotenuse." },
+        "formula": "cos_a = adjacent / hypotenuse",
+        "substitution": "{adjacent}/{hypotenuse} = {result_value}",
+        "result": { "ru": "Косинус равен {result_value}.", "uk": "Косинус дорівнює {result_value}.", "en": "The cosine is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Синус, косинус и тангенс связывают стороны прямоугольного треугольника с его углом.", "uk": "Синус, косинус і тангенс пов'язують сторони прямокутного трикутника з його кутом.", "en": "Sine, cosine and tangent link the sides of a right triangle to its angle." },
+        "micro_steps": [
+          { "ru": "Прилежащий катет равен {adjacent}, гипотенуза равна {hypotenuse}.", "uk": "Прилеглий катет дорівнює {adjacent}, гіпотенуза дорівнює {hypotenuse}.", "en": "The adjacent leg is {adjacent}, the hypotenuse is {hypotenuse}." },
+          { "ru": "Делим катет на гипотенузу.", "uk": "Ділимо катет на гіпотенузу.", "en": "Divide the leg by the hypotenuse." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.tangent_ratio", "domain": "mathematics", "topic": "geometry_planimetry",
+      "title": { "ru": "Тангенс острого угла прямоугольного треугольника", "uk": "Тангенс гострого кута прямокутного трикутника", "en": "Tangent of an acute angle in a right triangle" },
+      "short": { "ru": "Тангенс — отношение противолежащего катета к прилежащему: tan_a = opposite/adjacent.", "uk": "Тангенс — відношення протилежного катета до прилеглого: tan_a = opposite/adjacent.", "en": "Tangent is the ratio of the opposite leg to the adjacent leg: tan_a = opposite/adjacent." },
+      "detailed": {
+        "what": { "ru": "Находим тангенс угла: {result_symbol} = opposite/adjacent, где opposite = {opposite}, adjacent = {adjacent}.", "uk": "Знаходимо тангенс кута: {result_symbol} = opposite/adjacent, де opposite = {opposite}, adjacent = {adjacent}.", "en": "Find the tangent of the angle: {result_symbol} = opposite/adjacent, with opposite = {opposite}, adjacent = {adjacent}." },
+        "why": { "ru": "По определению тангенс острого угла в прямоугольном треугольнике — это отношение противолежащего катета к прилежащему.", "uk": "За означенням тангенс гострого кута в прямокутному трикутнику — це відношення протилежного катета до прилеглого.", "en": "By definition, the tangent of an acute angle in a right triangle is the ratio of the opposite leg to the adjacent leg." },
+        "formula": "tan_a = opposite / adjacent",
+        "substitution": "{opposite}/{adjacent} = {result_value}",
+        "result": { "ru": "Тангенс равен {result_value}.", "uk": "Тангенс дорівнює {result_value}.", "en": "The tangent is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Синус, косинус и тангенс связывают стороны прямоугольного треугольника с его углом.", "uk": "Синус, косинус і тангенс пов'язують сторони прямокутного трикутника з його кутом.", "en": "Sine, cosine and tangent link the sides of a right triangle to its angle." },
+        "micro_steps": [
+          { "ru": "Противолежащий катет равен {opposite}, прилежащий равен {adjacent}.", "uk": "Протилежний катет дорівнює {opposite}, прилеглий дорівнює {adjacent}.", "en": "The opposite leg is {opposite}, the adjacent leg is {adjacent}." },
+          { "ru": "Делим противолежащий катет на прилежащий.", "uk": "Ділимо протилежний катет на прилеглий.", "en": "Divide the opposite leg by the adjacent leg." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

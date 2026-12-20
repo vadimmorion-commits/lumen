@@ -1,0 +1,248 @@
+{
+  "package_id": "mathematics.arithmetic",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "arithmetic",
+  "source": "LUMEN mathematics wave 1",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.arithmetic.fraction_of_whole",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Часть от целого",
+      "description": "Часть целого по известной доле.",
+      "inputs": [
+        { "symbol": "whole", "type": "scalar", "description": "Целое" },
+        { "symbol": "fraction", "type": "scalar", "description": "Доля целого" }
+      ],
+      "outputs": [
+        { "symbol": "part", "type": "scalar", "description": "Искомая часть" }
+      ],
+      "expression": "part = whole * fraction",
+      "preconditions": ["fraction > 0", "whole > 0"],
+      "constraints": ["fraction != 0", "whole != 0"],
+      "inverse_forms": ["whole = part / fraction", "fraction = part / whole"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.fraction_of_whole",
+      "explanation_data": { "rule": "часть = целое * доля" },
+      "golden_examples": [
+        {
+          "name": "20 процентов от 150",
+          "inputs": { "whole": 150, "fraction": 0.2 },
+          "expected": { "part": 30 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.percent_of_number",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Процент от числа",
+      "description": "Вычисление процента от заданного числа.",
+      "inputs": [
+        { "symbol": "percent", "type": "scalar", "description": "Процент" },
+        { "symbol": "base", "type": "scalar", "description": "Число, от которого берётся процент" }
+      ],
+      "outputs": [
+        { "symbol": "part", "type": "scalar", "description": "Процент от числа" }
+      ],
+      "expression": "part = percent * base / 100",
+      "preconditions": ["percent > 0", "base > 0"],
+      "constraints": ["percent != 0", "base != 0"],
+      "inverse_forms": ["percent = part * 100 / base", "base = part * 100 / percent"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.percent_of_number",
+      "explanation_data": { "rule": "часть = процент * число / 100" },
+      "golden_examples": [
+        {
+          "name": "20 процентов от 150",
+          "inputs": { "percent": 20, "base": 150 },
+          "expected": { "part": 30 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.proportion",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Четвёртый член пропорции",
+      "description": "Из пропорции a / b = c / d находит d по a, b и c.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Первый член отношения" },
+        { "symbol": "b", "type": "scalar", "description": "Второй член отношения" },
+        { "symbol": "c", "type": "scalar", "description": "Третий член пропорции" }
+      ],
+      "outputs": [
+        { "symbol": "d", "type": "scalar", "description": "Искомый член пропорции" }
+      ],
+      "expression": "d = b * c / a",
+      "preconditions": ["a > 0", "b > 0", "c > 0"],
+      "constraints": ["a != 0", "b != 0", "c != 0", "d != 0"],
+      "inverse_forms": ["a = b * c / d", "b = a * d / c", "c = a * d / b"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.proportion",
+      "explanation_data": { "rule": "a / b = c / d, d = b * c / a" },
+      "golden_examples": [
+        {
+          "name": "Пропорция 2 : 3 = 4 : d",
+          "inputs": { "a": 2, "b": 3, "c": 4 },
+          "expected": { "d": 6 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.average_two",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Среднее арифметическое двух чисел",
+      "description": "Среднее арифметическое двух чисел.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Первое число" },
+        { "symbol": "b", "type": "scalar", "description": "Второе число" }
+      ],
+      "outputs": [
+        { "symbol": "mean", "type": "scalar", "description": "Среднее арифметическое" }
+      ],
+      "expression": "mean = (a + b) / 2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["a = 2 * mean - b", "b = 2 * mean - a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.average_two",
+      "explanation_data": { "rule": "среднее = (a + b) / 2" },
+      "golden_examples": [
+        {
+          "name": "Среднее 4 и 6",
+          "inputs": { "a": 4, "b": 6 },
+          "expected": { "mean": 5 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.square",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Квадрат числа",
+      "description": "Возведение неотрицательного числа в квадрат и извлечение корня.",
+      "inputs": [
+        { "symbol": "value", "type": "scalar", "description": "Число" }
+      ],
+      "outputs": [
+        { "symbol": "square", "type": "scalar", "description": "Квадрат числа" }
+      ],
+      "expression": "square = value ^ 2",
+      "preconditions": ["value >= 0"],
+      "constraints": ["square >= 0"],
+      "inverse_forms": ["value = sqrt(square)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.square",
+      "explanation_data": { "rule": "square = value ^ 2" },
+      "golden_examples": [
+        {
+          "name": "Квадрат 5",
+          "inputs": { "value": 5 },
+          "expected": { "square": 25 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.square_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Квадратный корень",
+      "description": "Арифметический квадратный корень из неотрицательного числа.",
+      "inputs": [
+        { "symbol": "radicand", "type": "scalar", "description": "Подкоренное выражение" }
+      ],
+      "outputs": [
+        { "symbol": "root", "type": "scalar", "description": "Квадратный корень" }
+      ],
+      "expression": "root = sqrt(radicand)",
+      "preconditions": ["radicand >= 0"],
+      "constraints": ["radicand >= 0"],
+      "inverse_forms": ["radicand = root ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.square_root",
+      "explanation_data": { "rule": "root = sqrt(radicand)" },
+      "golden_examples": [
+        {
+          "name": "Корень из 81",
+          "inputs": { "radicand": 81 },
+          "expected": { "root": 9 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.arithmetic.cube_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "arithmetic",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Кубический корень",
+      "description": "Кубический корень из числа.",
+      "inputs": [
+        { "symbol": "cube", "type": "scalar", "description": "Куб числа" }
+      ],
+      "outputs": [
+        { "symbol": "cube_root", "type": "scalar", "description": "Кубический корень" }
+      ],
+      "expression": "cube_root = cbrt(cube)",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["cube = cube_root ^ 3"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.arithmetic.cube_root",
+      "explanation_data": { "rule": "cube_root = cbrt(cube)" },
+      "golden_examples": [
+        {
+          "name": "Кубический корень из 27",
+          "inputs": { "cube": 27 },
+          "expected": { "cube_root": 3 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

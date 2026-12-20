@@ -1,0 +1,527 @@
+{
+  "package_id": "mathematics.geometry_planimetry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_planimetry",
+  "source": "LUMEN mathematics wave 1",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.geometry.planimetry.rectangle_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь прямоугольника",
+      "description": "Площадь прямоугольника равна произведению смежных сторон.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Длина" },
+        { "symbol": "b", "type": "scalar", "description": "Ширина" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь" }
+      ],
+      "expression": "S = a * b",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["a != 0", "b != 0"],
+      "inverse_forms": ["a = S / b", "b = S / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.rectangle_area",
+      "explanation_data": { "rule": "S = a * b" },
+      "golden_examples": [
+        {
+          "name": "Стороны 3 и 4",
+          "inputs": { "a": 3, "b": 4 },
+          "expected": { "S": 12 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.rectangle_perimeter",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Периметр прямоугольника",
+      "description": "Периметр прямоугольника равен удвоенной сумме смежных сторон.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Длина" },
+        { "symbol": "b", "type": "scalar", "description": "Ширина" }
+      ],
+      "outputs": [
+        { "symbol": "P", "type": "scalar", "description": "Периметр" }
+      ],
+      "expression": "P = 2 * (a + b)",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["P > 0"],
+      "inverse_forms": ["a = P / 2 - b", "b = P / 2 - a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.rectangle_perimeter",
+      "explanation_data": { "rule": "P = 2 * (a + b)" },
+      "golden_examples": [
+        {
+          "name": "Стороны 3 и 4",
+          "inputs": { "a": 3, "b": 4 },
+          "expected": { "P": 14 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.square_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь квадрата",
+      "description": "Площадь квадрата равна квадрату его стороны.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Сторона квадрата" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь" }
+      ],
+      "expression": "S = a ^ 2",
+      "preconditions": ["a > 0"],
+      "constraints": ["S > 0"],
+      "inverse_forms": ["a = sqrt(S)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.square_area",
+      "explanation_data": { "rule": "S = a ^ 2" },
+      "golden_examples": [
+        {
+          "name": "Сторона 5",
+          "inputs": { "a": 5 },
+          "expected": { "S": 25 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.circle_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь круга",
+      "description": "Площадь круга равна pi * r^2.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь круга" }
+      ],
+      "expression": "S = pi * r ^ 2",
+      "preconditions": ["r > 0"],
+      "constraints": ["S > 0", "r != 0"],
+      "inverse_forms": ["r = sqrt(S / pi)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.circle_area",
+      "explanation_data": { "rule": "S = pi * r ^ 2" },
+      "golden_examples": [
+        {
+          "name": "Радиус 2",
+          "inputs": { "r": 2 },
+          "expected": { "S": 12.566370614359172 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.circle_circumference",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Длина окружности",
+      "description": "Длина окружности равна 2 * pi * r.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус" }
+      ],
+      "outputs": [
+        { "symbol": "C", "type": "scalar", "description": "Длина окружности" }
+      ],
+      "expression": "C = 2 * pi * r",
+      "preconditions": ["r > 0"],
+      "constraints": ["C > 0"],
+      "inverse_forms": ["r = C / (2 * pi)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.circle_circumference",
+      "explanation_data": { "rule": "C = 2 * pi * r" },
+      "golden_examples": [
+        {
+          "name": "Радиус 3",
+          "inputs": { "r": 3 },
+          "expected": { "C": 18.84955592153876 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.triangle_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь треугольника по стороне и высоте",
+      "description": "Площадь треугольника равна половине произведения стороны на проведённую к ней высоту.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Сторона" },
+        { "symbol": "h", "type": "scalar", "description": "Высота, проведённая к стороне" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь треугольника" }
+      ],
+      "expression": "S = a * h / 2",
+      "preconditions": ["a > 0", "h > 0"],
+      "constraints": ["a != 0", "h != 0"],
+      "inverse_forms": ["a = 2 * S / h", "h = 2 * S / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.triangle_area",
+      "explanation_data": { "rule": "S = a * h / 2" },
+      "golden_examples": [
+        {
+          "name": "Сторона 6, высота 4",
+          "inputs": { "a": 6, "h": 4 },
+          "expected": { "S": 12 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.trapezoid_area",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Площадь трапеции",
+      "description": "Площадь трапеции равна половине произведения суммы оснований на высоту.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Первое основание" },
+        { "symbol": "b", "type": "scalar", "description": "Второе основание" },
+        { "symbol": "h", "type": "scalar", "description": "Высота" }
+      ],
+      "outputs": [
+        { "symbol": "S", "type": "scalar", "description": "Площадь трапеции" }
+      ],
+      "expression": "S = (a + b) * h / 2",
+      "preconditions": ["a > 0", "b > 0", "h > 0"],
+      "constraints": ["h != 0", "a + b != 0"],
+      "inverse_forms": ["h = 2 * S / (a + b)", "a = 2 * S / h - b", "b = 2 * S / h - a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.trapezoid_area",
+      "explanation_data": { "rule": "S = (a + b) * h / 2" },
+      "golden_examples": [
+        {
+          "name": "Основания 4 и 6, высота 5",
+          "inputs": { "a": 4, "b": 6, "h": 5 },
+          "expected": { "S": 25 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.pythagoras_hypotenuse",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Гипотенуза по теореме Пифагора",
+      "description": "Гипотенуза прямоугольного треугольника по двум катетам.",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Первый катет" },
+        { "symbol": "b", "type": "scalar", "description": "Второй катет" }
+      ],
+      "outputs": [
+        { "symbol": "c", "type": "scalar", "description": "Гипотенуза" }
+      ],
+      "expression": "c = sqrt(a ^ 2 + b ^ 2)",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["c >= a", "c >= b"],
+      "inverse_forms": ["a = sqrt(c ^ 2 - b ^ 2)", "b = sqrt(c ^ 2 - a ^ 2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.pythagoras_hypotenuse",
+      "explanation_data": { "rule": "c = sqrt(a ^ 2 + b ^ 2)" },
+      "golden_examples": [
+        {
+          "name": "Катеты 3 и 4",
+          "inputs": { "a": 3, "b": 4 },
+          "expected": { "c": 5 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.midpoint_x",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Абсцисса середины отрезка",
+      "description": "Координата x середины отрезка с концами x_1 и x_2: x_m = (x_1 + x_2)/2.",
+      "inputs": [
+        { "symbol": "x_1", "type": "scalar", "description": "Абсцисса первого конца" },
+        { "symbol": "x_2", "type": "scalar", "description": "Абсцисса второго конца" }
+      ],
+      "outputs": [
+        { "symbol": "x_m", "type": "scalar", "description": "Абсцисса середины" }
+      ],
+      "expression": "x_m = (x_1 + x_2) / 2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["x_1 = 2 * x_m - x_2", "x_2 = 2 * x_m - x_1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.midpoint_x",
+      "explanation_data": { "rule": "x_m = (x_1 + x_2) / 2" },
+      "golden_examples": [
+        {
+          "name": "x_1 = 2, x_2 = 8",
+          "inputs": { "x_1": 2, "x_2": 8 },
+          "expected": { "x_m": 5 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.midpoint_y",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Ордината середины отрезка",
+      "description": "Координата y середины отрезка с концами y_1 и y_2: y_m = (y_1 + y_2)/2.",
+      "inputs": [
+        { "symbol": "y_1", "type": "scalar", "description": "Ордината первого конца" },
+        { "symbol": "y_2", "type": "scalar", "description": "Ордината второго конца" }
+      ],
+      "outputs": [
+        { "symbol": "y_m", "type": "scalar", "description": "Ордината середины" }
+      ],
+      "expression": "y_m = (y_1 + y_2) / 2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["y_1 = 2 * y_m - y_2", "y_2 = 2 * y_m - y_1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.midpoint_y",
+      "explanation_data": { "rule": "y_m = (y_1 + y_2) / 2" },
+      "golden_examples": [
+        {
+          "name": "y_1 = -2, y_2 = 6",
+          "inputs": { "y_1": -2, "y_2": 6 },
+          "expected": { "y_m": 2 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.distance_between_points",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Расстояние между двумя точками",
+      "description": "Расстояние между точками (x_1, y_1) и (x_2, y_2): d = √((x_2 − x_1)² + (y_2 − y_1)²).",
+      "inputs": [
+        { "symbol": "x_1", "type": "scalar", "description": "Абсцисса первой точки" },
+        { "symbol": "y_1", "type": "scalar", "description": "Ордината первой точки" },
+        { "symbol": "x_2", "type": "scalar", "description": "Абсцисса второй точки" },
+        { "symbol": "y_2", "type": "scalar", "description": "Ордината второй точки" }
+      ],
+      "outputs": [
+        { "symbol": "d", "type": "scalar", "description": "Расстояние между точками" }
+      ],
+      "expression": "d = sqrt((x_2 - x_1) ^ 2 + (y_2 - y_1) ^ 2)",
+      "preconditions": [],
+      "constraints": ["d != 0"],
+      "inverse_forms": [
+        "x_1 = x_2 - sqrt(d ^ 2 - (y_2 - y_1) ^ 2)",
+        "y_1 = y_2 - sqrt(d ^ 2 - (x_2 - x_1) ^ 2)",
+        "x_2 = x_1 + sqrt(d ^ 2 - (y_2 - y_1) ^ 2)",
+        "y_2 = y_1 + sqrt(d ^ 2 - (x_2 - x_1) ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.distance_between_points",
+      "explanation_data": { "rule": "d = sqrt((x_2 - x_1)^2 + (y_2 - y_1)^2)" },
+      "golden_examples": [
+        {
+          "name": "Точки (0, 0) и (3, 4)",
+          "inputs": { "x_1": 0, "y_1": 0, "x_2": 3, "y_2": 4 },
+          "expected": { "d": 5 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.vector_length",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Длина вектора на плоскости",
+      "description": "Длина вектора с координатами (x, y): |v| = √(x² + y²).",
+      "inputs": [
+        { "symbol": "x", "type": "scalar", "description": "Координата x вектора" },
+        { "symbol": "y", "type": "scalar", "description": "Координата y вектора" }
+      ],
+      "outputs": [
+        { "symbol": "length", "type": "scalar", "description": "Длина вектора" }
+      ],
+      "expression": "length = sqrt(x ^ 2 + y ^ 2)",
+      "preconditions": [],
+      "constraints": ["length != 0"],
+      "inverse_forms": ["x = sqrt(length ^ 2 - y ^ 2)", "y = sqrt(length ^ 2 - x ^ 2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.vector_length",
+      "explanation_data": { "rule": "length = sqrt(x^2 + y^2)" },
+      "golden_examples": [
+        {
+          "name": "Вектор (6, 8)",
+          "inputs": { "x": 6, "y": 8 },
+          "expected": { "length": 10 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.sine_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Синус острого угла прямоугольного треугольника",
+      "description": "Синус острого угла равен отношению противолежащего катета к гипотенузе: sin_a = opposite/hypotenuse.",
+      "inputs": [
+        { "symbol": "opposite", "type": "scalar", "description": "Противолежащий катет" },
+        { "symbol": "hypotenuse", "type": "scalar", "description": "Гипотенуза" }
+      ],
+      "outputs": [
+        { "symbol": "sin_a", "type": "scalar", "description": "Синус угла" }
+      ],
+      "expression": "sin_a = opposite / hypotenuse",
+      "preconditions": ["opposite > 0", "hypotenuse > 0"],
+      "constraints": ["hypotenuse != 0", "sin_a != 0"],
+      "inverse_forms": ["opposite = hypotenuse * sin_a", "hypotenuse = opposite / sin_a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.sine_ratio",
+      "explanation_data": { "rule": "sin_a = opposite / hypotenuse" },
+      "golden_examples": [
+        {
+          "name": "Катет 3, гипотенуза 5",
+          "inputs": { "opposite": 3, "hypotenuse": 5 },
+          "expected": { "sin_a": "3/5" }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.cosine_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Косинус острого угла прямоугольного треугольника",
+      "description": "Косинус острого угла равен отношению прилежащего катета к гипотенузе: cos_a = adjacent/hypotenuse.",
+      "inputs": [
+        { "symbol": "adjacent", "type": "scalar", "description": "Прилежащий катет" },
+        { "symbol": "hypotenuse", "type": "scalar", "description": "Гипотенуза" }
+      ],
+      "outputs": [
+        { "symbol": "cos_a", "type": "scalar", "description": "Косинус угла" }
+      ],
+      "expression": "cos_a = adjacent / hypotenuse",
+      "preconditions": ["adjacent > 0", "hypotenuse > 0"],
+      "constraints": ["hypotenuse != 0", "cos_a != 0"],
+      "inverse_forms": ["adjacent = hypotenuse * cos_a", "hypotenuse = adjacent / cos_a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.cosine_ratio",
+      "explanation_data": { "rule": "cos_a = adjacent / hypotenuse" },
+      "golden_examples": [
+        {
+          "name": "Катет 4, гипотенуза 5",
+          "inputs": { "adjacent": 4, "hypotenuse": 5 },
+          "expected": { "cos_a": "4/5" }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.tangent_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Тангенс острого угла прямоугольного треугольника",
+      "description": "Тангенс острого угла равен отношению противолежащего катета к прилежащему: tan_a = opposite/adjacent.",
+      "inputs": [
+        { "symbol": "opposite", "type": "scalar", "description": "Противолежащий катет" },
+        { "symbol": "adjacent", "type": "scalar", "description": "Прилежащий катет" }
+      ],
+      "outputs": [
+        { "symbol": "tan_a", "type": "scalar", "description": "Тангенс угла" }
+      ],
+      "expression": "tan_a = opposite / adjacent",
+      "preconditions": ["opposite > 0", "adjacent > 0"],
+      "constraints": ["adjacent != 0", "tan_a != 0"],
+      "inverse_forms": ["opposite = adjacent * tan_a", "adjacent = opposite / tan_a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.tangent_ratio",
+      "explanation_data": { "rule": "tan_a = opposite / adjacent" },
+      "golden_examples": [
+        {
+          "name": "Катеты 3 и 4",
+          "inputs": { "opposite": 3, "adjacent": 4 },
+          "expected": { "tan_a": "3/4" }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 2",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

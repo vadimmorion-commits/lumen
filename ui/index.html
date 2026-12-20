@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>LUMEN — понятный разбор задач</title>
+  <meta name="description" content="LUMEN — автономный учебный помощник: решает задачи по математике, объясняет каждый шаг и независимо проверяет ответ.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('lumen.theme');
+        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skip-link">К содержанию</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand brand--compact" href="#/" aria-label="LUMEN">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M16 4v4M7.5 7.5l2.8 2.8M24.5 7.5l-2.8 2.8M4 14h4M24 14h4"/>
+            <path d="M10 22a6 6 0 0 1 12 0"/>
+            <path d="M6 26h20"/>
+          </svg>
+        </span>
+        <span class="brand__name">LUMEN</span>
+      </a>
+      <div class="topbar__actions">
+        <select class="lang-select js-lang" aria-label="Язык"></select>
+        <button class="icon-btn js-theme" type="button" aria-label="Сменить тему"></button>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <a class="brand" href="#/" aria-label="LUMEN">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M16 4v4M7.5 7.5l2.8 2.8M24.5 7.5l-2.8 2.8M4 14h4M24 14h4"/>
+            <path d="M10 22a6 6 0 0 1 12 0"/>
+            <path d="M6 26h20"/>
+          </svg>
+        </span>
+        <span class="brand__name">LUMEN</span>
+      </a>
+      <p class="brand__tagline" id="brand-tagline"></p>
+      <nav class="side-nav" id="side-nav" aria-label="Разделы"></nav>
+      <div class="sidebar__foot">
+        <div class="sidebar__controls">
+          <select class="lang-select js-lang" aria-label="Язык"></select>
+          <button class="icon-btn js-theme" type="button" aria-label="Сменить тему"></button>
+        </div>
+        <p class="sidebar__meta" id="sidebar-meta"></p>
+      </div>
+    </aside>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="view" id="view">
+        <div class="screen">
+          <div class="card answer">
+            <div class="skeleton skeleton-line" style="width: 28%"></div>
+            <div class="skeleton skeleton-line skeleton-line--lg" style="width: 44%"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="tabbar" id="tabbar" aria-label="Разделы"></nav>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

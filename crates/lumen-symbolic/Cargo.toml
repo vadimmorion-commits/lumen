@@ -1,0 +1,16 @@
+[package]
+name = "lumen-symbolic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+num-bigint.workspace = true
+num-rational.workspace = true
+num-traits.workspace = true
+lumen-units = { path = "../lumen-units" }
+lumen-core = { path = "../lumen-core" }
+lumen-expr = { path = "../lumen-expr" }

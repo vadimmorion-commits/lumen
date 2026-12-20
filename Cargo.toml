@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lumen-core",
+    "crates/lumen-units",
+    "crates/lumen-expr",
+    "crates/lumen-symbolic",
+    "crates/lumen-knowledge",
+    "crates/lumen-solver",
+    "crates/lumen-verify",
+    "crates/lumen-math",
+    "crates/lumen-explain",
+    "crates/lumen-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+lumen-core = { path = "crates/lumen-core" }
+lumen-units = { path = "crates/lumen-units" }
+lumen-expr = { path = "crates/lumen-expr" }
+lumen-symbolic = { path = "crates/lumen-symbolic" }
+lumen-knowledge = { path = "crates/lumen-knowledge" }
+lumen-solver = { path = "crates/lumen-solver" }
+lumen-verify = { path = "crates/lumen-verify" }
+lumen-math = { path = "crates/lumen-math" }
+lumen-explain = { path = "crates/lumen-explain" }
+
+[patch.crates-io]
+num-rational = { path = "vendor/num-rational" }

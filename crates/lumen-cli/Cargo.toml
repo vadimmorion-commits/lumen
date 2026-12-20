@@ -1,0 +1,26 @@
+[package]
+name = "lumen-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "lumen"
+path = "src/main.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+num-bigint.workspace = true
+num-rational.workspace = true
+num-traits.workspace = true
+lumen-units = { path = "../lumen-units" }
+lumen-core = { path = "../lumen-core" }
+lumen-expr = { path = "../lumen-expr" }
+lumen-symbolic = { path = "../lumen-symbolic" }
+lumen-knowledge = { path = "../lumen-knowledge" }
+lumen-solver = { path = "../lumen-solver" }
+lumen-verify = { path = "../lumen-verify" }
+lumen-math = { path = "../lumen-math" }
+lumen-explain = { path = "../lumen-explain" }

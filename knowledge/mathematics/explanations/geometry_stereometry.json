@@ -1,0 +1,130 @@
+{
+  "package_id": "mathematics.explanations.geometry_stereometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_stereometry",
+  "source": "LUMEN mathematics explanations wave 1",
+  "templates": [
+    {
+      "key": "math.geometry.cube_volume", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём куба", "uk": "Об'єм куба", "en": "Volume of a cube" },
+      "short": { "ru": "Возводим ребро куба в куб.", "uk": "Підносимо ребро куба до куба.", "en": "Cube the edge of the cube." },
+      "detailed": {
+        "what": { "ru": "Находим объём куба с ребром {a}: {result_symbol} = a³.", "uk": "Знаходимо об'єм куба з ребром {a}: {result_symbol} = a³.", "en": "Find the volume of a cube with edge {a}: {result_symbol} = a³." },
+        "why": { "ru": "Объём параллелепипеда равен произведению трёх измерений; у куба они равны a, поэтому V = a · a · a = a³.", "uk": "Об'єм паралелепіпеда дорівнює добутку трьох вимірів; у куба вони дорівнюють a, тому V = a · a · a = a³.", "en": "The volume of a box is the product of three dimensions; for a cube all are a, so V = a · a · a = a³." },
+        "formula": "V = a³",
+        "substitution": "{a} · {a} · {a} = {result_value}",
+        "result": { "ru": "Объём куба равен {result_value}.", "uk": "Об'єм куба дорівнює {result_value}.", "en": "The volume of the cube is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Куб — это коробка, у которой все три измерения равны.", "uk": "Куб — це коробка, у якої всі три виміри рівні.", "en": "A cube is a box whose three dimensions are all equal." },
+        "micro_steps": [
+          { "ru": "Объём коробки a·b·c при a = b = c = {a} даёт a³.", "uk": "Об'єм коробки a·b·c при a = b = c = {a} дає a³.", "en": "The box volume a·b·c with a = b = c = {a} gives a³." },
+          { "ru": "Считаем: {a} · {a} · {a} = {result_value}.", "uk": "Рахуємо: {a} · {a} · {a} = {result_value}.", "en": "Compute: {a} · {a} · {a} = {result_value}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.cube_surface_area", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Площадь поверхности куба", "uk": "Площа поверхні куба", "en": "Surface area of a cube" },
+      "short": { "ru": "У куба шесть одинаковых квадратных граней.", "uk": "У куба шість однакових квадратних граней.", "en": "A cube has six identical square faces." },
+      "detailed": {
+        "what": { "ru": "Находим площадь поверхности куба с ребром {a}: {result_symbol} = 6 · a².", "uk": "Знаходимо площу поверхні куба з ребром {a}: {result_symbol} = 6 · a².", "en": "Find the surface area of a cube with edge {a}: {result_symbol} = 6 · a²." },
+        "why": { "ru": "Каждая грань куба — квадрат со стороной a и площадью a²; граней шесть, поэтому S = 6·a².", "uk": "Кожна грань куба — квадрат зі стороною a і площею a²; граней шість, тому S = 6·a².", "en": "Each face of a cube is a square with side a and area a²; there are six faces, so S = 6·a²." },
+        "formula": "S = 6 · a²",
+        "substitution": "6 · {a}² = {result_value}",
+        "result": { "ru": "Площадь поверхности равна {result_value}.", "uk": "Площа поверхні дорівнює {result_value}.", "en": "The surface area is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, из чего складывается площадь поверхности.", "uk": "Розберемо, з чого складається площа поверхні.", "en": "Let us see what makes up the surface area." },
+        "micro_steps": [
+          { "ru": "Площадь одной грани-квадрата: {a}².", "uk": "Площа однієї грані-квадрата: {a}².", "en": "Area of one square face: {a}²." },
+          { "ru": "Граней шесть: верх, низ и четыре боковые.", "uk": "Граней шість: верх, низ і чотири бічні.", "en": "There are six faces: top, bottom and four sides." },
+          { "ru": "Умножаем на 6: {substitution}.", "uk": "Множимо на 6: {substitution}.", "en": "Multiply by 6: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.parallelepiped_volume", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём параллелепипеда", "uk": "Об'єм паралелепіпеда", "en": "Volume of a box" },
+      "short": { "ru": "Перемножаем три измерения.", "uk": "Перемножуємо три виміри.", "en": "Multiply the three dimensions." },
+      "detailed": {
+        "what": { "ru": "Находим объём параллелепипеда с измерениями {a}, {b}, {c}: {result_symbol} = a · b · c.", "uk": "Знаходимо об'єм паралелепіпеда з вимірами {a}, {b}, {c}: {result_symbol} = a · b · c.", "en": "Find the volume of a box with dimensions {a}, {b}, {c}: {result_symbol} = a · b · c." },
+        "why": { "ru": "Объём равен площади основания a·b, умноженной на высоту c.", "uk": "Об'єм дорівнює площі основи a·b, помноженій на висоту c.", "en": "The volume is the base area a·b times the height c." },
+        "formula": "V = a · b · c",
+        "substitution": "{a} · {b} · {c} = {result_value}",
+        "result": { "ru": "Объём равен {result_value}.", "uk": "Об'єм дорівнює {result_value}.", "en": "The volume is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Объём — это площадь основания, умноженная на высоту.", "uk": "Об'єм — це площа основи, помножена на висоту.", "en": "Volume is base area times height." },
+        "micro_steps": [
+          { "ru": "Площадь основания: {a} · {b}.", "uk": "Площа основи: {a} · {b}.", "en": "Base area: {a} · {b}." },
+          { "ru": "Умножаем на высоту {c}.", "uk": "Множимо на висоту {c}.", "en": "Multiply by height {c}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.cylinder_volume", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём цилиндра", "uk": "Об'єм циліндра", "en": "Volume of a cylinder" },
+      "short": { "ru": "Площадь основания-круга умножаем на высоту.", "uk": "Площу основи-круга множимо на висоту.", "en": "Multiply the circular base area by the height." },
+      "detailed": {
+        "what": { "ru": "Находим объём цилиндра с радиусом {r} и высотой {h}: {result_symbol} = π · r² · h.", "uk": "Знаходимо об'єм циліндра з радіусом {r} і висотою {h}: {result_symbol} = π · r² · h.", "en": "Find the volume of a cylinder with radius {r} and height {h}: {result_symbol} = π · r² · h." },
+        "why": { "ru": "В основании цилиндра круг площадью π·r²; умножая на высоту, получаем объём призмы-цилиндра.", "uk": "В основі циліндра круг площею π·r²; множачи на висоту, отримуємо об'єм призми-циліндра.", "en": "The base of a cylinder is a disk of area π·r²; multiplying by the height gives the cylinder volume." },
+        "formula": "V = π · r² · h",
+        "substitution": "π · {r}² · {h} = {result_value}",
+        "result": { "ru": "Объём цилиндра равен {result_value}.", "uk": "Об'єм циліндра дорівнює {result_value}.", "en": "The cylinder volume is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему объём цилиндра — это площадь круга на высоту.", "uk": "Чому об'єм циліндра — це площа круга на висоту.", "en": "Why the cylinder volume is disk area times height." },
+        "micro_steps": [
+          { "ru": "Площадь основания: π · {r}².", "uk": "Площа основи: π · {r}².", "en": "Base area: π · {r}²." },
+          { "ru": "Умножаем на высоту {h}.", "uk": "Множимо на висоту {h}.", "en": "Multiply by height {h}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.cone_volume", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём конуса", "uk": "Об'єм конуса", "en": "Volume of a cone" },
+      "short": { "ru": "Треть объёма цилиндра с тем же основанием и высотой.", "uk": "Третина об'єму циліндра з тією ж основою і висотою.", "en": "One third of the cylinder volume with the same base and height." },
+      "detailed": {
+        "what": { "ru": "Находим объём конуса с радиусом {r} и высотой {h}: {result_symbol} = π · r² · h / 3.", "uk": "Знаходимо об'єм конуса з радіусом {r} і висотою {h}: {result_symbol} = π · r² · h / 3.", "en": "Find the volume of a cone with radius {r} and height {h}: {result_symbol} = π · r² · h / 3." },
+        "why": { "ru": "Объём конуса равен трети произведения площади основания на высоту: V = (1/3)·S_осн·h.", "uk": "Об'єм конуса дорівнює третині добутку площі основи на висоту: V = (1/3)·S_осн·h.", "en": "The volume of a cone is one third of the base area times the height: V = (1/3)·S_base·h." },
+        "formula": "V = π · r² · h / 3",
+        "substitution": "π · {r}² · {h} / 3 = {result_value}",
+        "result": { "ru": "Объём конуса равен {result_value}.", "uk": "Об'єм конуса дорівнює {result_value}.", "en": "The cone volume is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Связь конуса и цилиндра.", "uk": "Зв'язок конуса і циліндра.", "en": "How a cone relates to a cylinder." },
+        "micro_steps": [
+          { "ru": "Цилиндр с тем же радиусом и высотой имеет объём π · {r}² · {h}.", "uk": "Циліндр з тим самим радіусом і висотою має об'єм π · {r}² · {h}.", "en": "A cylinder with the same radius and height has volume π · {r}² · {h}." },
+          { "ru": "Конус занимает ровно треть этого объёма.", "uk": "Конус займає рівно третину цього об'єму.", "en": "A cone fills exactly one third of that volume." },
+          { "ru": "Делим на 3: {substitution}.", "uk": "Ділимо на 3: {substitution}.", "en": "Divide by 3: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.sphere_volume", "domain": "mathematics", "topic": "geometry_stereometry",
+      "title": { "ru": "Объём шара", "uk": "Об'єм кулі", "en": "Volume of a sphere" },
+      "short": { "ru": "Четыре трети π на куб радиуса.", "uk": "Чотири третини π на куб радіуса.", "en": "Four thirds of π times the cubed radius." },
+      "detailed": {
+        "what": { "ru": "Находим объём шара радиуса {r}: {result_symbol} = (4/3) · π · r³.", "uk": "Знаходимо об'єм кулі радіуса {r}: {result_symbol} = (4/3) · π · r³.", "en": "Find the volume of a sphere of radius {r}: {result_symbol} = (4/3) · π · r³." },
+        "why": { "ru": "Объём шара равен (4/3)·π·r³ — это известная формула геометрии; сначала возводим радиус в куб, затем умножаем на 4π и делим на 3.", "uk": "Об'єм кулі дорівнює (4/3)·π·r³ — це відома формула геометрії; спершу підносимо радіус до куба, потім множимо на 4π і ділимо на 3.", "en": "The volume of a sphere is (4/3)·π·r³, a known formula; first cube the radius, then multiply by 4π and divide by 3." },
+        "formula": "V = (4/3) · π · r³",
+        "substitution": "(4/3) · π · {r}³ = {result_value}",
+        "result": { "ru": "Объём шара равен {result_value}.", "uk": "Об'єм кулі дорівнює {result_value}.", "en": "The sphere volume is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Порядок действий в формуле объёма шара.", "uk": "Порядок дій у формулі об'єму кулі.", "en": "Order of operations in the sphere volume formula." },
+        "micro_steps": [
+          { "ru": "Возводим радиус в куб: {r}³.", "uk": "Підносимо радіус до куба: {r}³.", "en": "Cube the radius: {r}³." },
+          { "ru": "Умножаем на 4, на π и делим на 3.", "uk": "Множимо на 4, на π і ділимо на 3.", "en": "Multiply by 4, by π and divide by 3." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}
