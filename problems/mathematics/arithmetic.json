@@ -1,0 +1,337 @@
+{
+  "package_id": "mathematics.arithmetic.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "arithmetic",
+  "source": "LUMEN problem corpus, block 1",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.arith.fraction_of_whole.1",
+      "title": {
+        "ru": "Дробь от целого",
+        "uk": "Дріб від цілого",
+        "en": "Fraction of a whole"
+      },
+      "statement": {
+        "ru": "Найдите 3/4 от числа 200.",
+        "uk": "Знайдіть 3/4 від числа 200.",
+        "en": "Find 3/4 of 200."
+      },
+      "model": {
+        "problem_id": "problem-arith-fraction-1",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "whole", "value": 200 },
+          { "symbol": "fraction", "value": "0.75" }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "parameters": [
+        {
+          "symbol": "whole",
+          "label": { "ru": "Целое", "uk": "Ціле", "en": "Whole" },
+          "min": "10",
+          "max": "5000",
+          "step": "10"
+        },
+        {
+          "symbol": "fraction",
+          "label": { "ru": "Дробь", "uk": "Дріб", "en": "Fraction" },
+          "min": "0.1",
+          "max": "0.9",
+          "step": "0.05"
+        }
+      ],
+      "expected_answer": { "part": "150" },
+      "difficulty": 1,
+      "tags": ["fraction", "part_of_whole"]
+    },
+    {
+      "id": "problem.arith.fraction_of_whole.2",
+      "title": {
+        "ru": "Дробь от целого",
+        "uk": "Дріб від цілого",
+        "en": "Fraction of a whole"
+      },
+      "statement": {
+        "ru": "Найдите 2/5 от числа 300.",
+        "uk": "Знайдіть 2/5 від числа 300.",
+        "en": "Find 2/5 of 300."
+      },
+      "model": {
+        "problem_id": "problem-arith-fraction-2",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "whole", "value": 300 },
+          { "symbol": "fraction", "value": "0.4" }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "parameters": [
+        {
+          "symbol": "whole",
+          "label": { "ru": "Целое", "uk": "Ціле", "en": "Whole" },
+          "min": "10",
+          "max": "5000",
+          "step": "10"
+        },
+        {
+          "symbol": "fraction",
+          "label": { "ru": "Дробь", "uk": "Дріб", "en": "Fraction" },
+          "min": "0.1",
+          "max": "0.9",
+          "step": "0.05"
+        }
+      ],
+      "expected_answer": { "part": "120" },
+      "difficulty": 1,
+      "tags": ["fraction", "part_of_whole"]
+    },
+    {
+      "id": "problem.arith.percent_of_number.1",
+      "title": {
+        "ru": "Процент от числа",
+        "uk": "Відсоток від числа",
+        "en": "Percent of a number"
+      },
+      "statement": {
+        "ru": "Найдите 20% от числа 150.",
+        "uk": "Знайдіть 20% від числа 150.",
+        "en": "Find 20% of 150."
+      },
+      "model": {
+        "problem_id": "problem-arith-percent-1",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "percent", "value": 20 },
+          { "symbol": "base", "value": 150 }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "parameters": [
+        {
+          "symbol": "percent",
+          "label": { "ru": "Процент", "uk": "Відсоток", "en": "Percent" },
+          "min": "1",
+          "max": "99",
+          "step": "1"
+        },
+        {
+          "symbol": "base",
+          "label": { "ru": "Число", "uk": "Число", "en": "Base number" },
+          "min": "10",
+          "max": "10000",
+          "step": "10"
+        }
+      ],
+      "expected_answer": { "part": "30" },
+      "difficulty": 1,
+      "tags": ["percent"]
+    },
+    {
+      "id": "problem.arith.percent_of_number.2",
+      "title": {
+        "ru": "Процент от числа",
+        "uk": "Відсоток від числа",
+        "en": "Percent of a number"
+      },
+      "statement": {
+        "ru": "Найдите 15% от числа 400.",
+        "uk": "Знайдіть 15% від числа 400.",
+        "en": "Find 15% of 400."
+      },
+      "model": {
+        "problem_id": "problem-arith-percent-2",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "percent", "value": 15 },
+          { "symbol": "base", "value": 400 }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "parameters": [
+        {
+          "symbol": "percent",
+          "label": { "ru": "Процент", "uk": "Відсоток", "en": "Percent" },
+          "min": "1",
+          "max": "99",
+          "step": "1"
+        },
+        {
+          "symbol": "base",
+          "label": { "ru": "Число", "uk": "Число", "en": "Base number" },
+          "min": "10",
+          "max": "10000",
+          "step": "10"
+        }
+      ],
+      "expected_answer": { "part": "60" },
+      "difficulty": 1,
+      "tags": ["percent"]
+    },
+    {
+      "id": "problem.arith.proportion.1",
+      "title": {
+        "ru": "Пропорция",
+        "uk": "Пропорція",
+        "en": "Proportion"
+      },
+      "statement": {
+        "ru": "Найдите неизвестный член пропорции 2/3 = 4/d.",
+        "uk": "Знайдіть невідомий член пропорції 2/3 = 4/d.",
+        "en": "Find the unknown term of the proportion 2/3 = 4/d."
+      },
+      "model": {
+        "problem_id": "problem-arith-proportion-1",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 3 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "parameters": [
+        { "symbol": "a", "min": "1", "max": "50", "step": "1" },
+        { "symbol": "b", "min": "1", "max": "50", "step": "1" },
+        { "symbol": "c", "min": "1", "max": "50", "step": "1" }
+      ],
+      "expected_answer": { "d": "6" },
+      "difficulty": 1,
+      "tags": ["proportion"]
+    },
+    {
+      "id": "problem.arith.average_two.1",
+      "title": {
+        "ru": "Среднее арифметическое",
+        "uk": "Середнє арифметичне",
+        "en": "Arithmetic mean"
+      },
+      "statement": {
+        "ru": "Найдите среднее арифметическое чисел 4 и 10.",
+        "uk": "Знайдіть середнє арифметичне чисел 4 і 10.",
+        "en": "Find the arithmetic mean of 4 and 10."
+      },
+      "model": {
+        "problem_id": "problem-arith-average-1",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 10 }
+        ],
+        "unknowns": [{ "symbol": "mean" }],
+        "equations": [],
+        "requested_outputs": ["mean"]
+      },
+      "parameters": [
+        { "symbol": "a", "min": "0", "max": "1000", "step": "1" },
+        { "symbol": "b", "min": "0", "max": "1000", "step": "1" }
+      ],
+      "expected_answer": { "mean": "7" },
+      "difficulty": 1,
+      "tags": ["average"]
+    },
+    {
+      "id": "problem.arith.square.1",
+      "title": {
+        "ru": "Квадрат числа",
+        "uk": "Квадрат числа",
+        "en": "Square of a number"
+      },
+      "statement": {
+        "ru": "Возведите число 7 в квадрат.",
+        "uk": "Піднесіть число 7 до квадрата.",
+        "en": "Square the number 7."
+      },
+      "model": {
+        "problem_id": "problem-arith-square-1",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "value", "value": 7 }],
+        "unknowns": [{ "symbol": "square" }],
+        "equations": [],
+        "requested_outputs": ["square"]
+      },
+      "parameters": [
+        {
+          "symbol": "value",
+          "label": { "ru": "Число", "uk": "Число", "en": "Number" },
+          "min": "0",
+          "max": "100",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "square": "49" },
+      "difficulty": 1,
+      "tags": ["power"]
+    },
+    {
+      "id": "problem.arith.square.2",
+      "title": {
+        "ru": "Квадрат числа",
+        "uk": "Квадрат числа",
+        "en": "Square of a number"
+      },
+      "statement": {
+        "ru": "Возведите число 12 в квадрат.",
+        "uk": "Піднесіть число 12 до квадрата.",
+        "en": "Square the number 12."
+      },
+      "model": {
+        "problem_id": "problem-arith-square-2",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "value", "value": 12 }],
+        "unknowns": [{ "symbol": "square" }],
+        "equations": [],
+        "requested_outputs": ["square"]
+      },
+      "parameters": [
+        {
+          "symbol": "value",
+          "label": { "ru": "Число", "uk": "Число", "en": "Number" },
+          "min": "0",
+          "max": "100",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "square": "144" },
+      "difficulty": 1,
+      "tags": ["power"]
+    }
+  ]
+}

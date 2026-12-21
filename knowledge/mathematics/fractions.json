@@ -1,0 +1,200 @@
+{
+  "package_id": "mathematics.fractions",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "fractions",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.fractions.fraction_add",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "fractions",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Сложение дробей",
+      "description": "Сумма дробей a_num/a_den и b_num/b_den: sum = a_num / a_den + b_num / b_den.",
+      "inputs": [
+        {"symbol": "a_num", "type": "scalar", "description": "Числитель первой дроби"},
+        {"symbol": "a_den", "type": "scalar", "description": "Знаменатель первой дроби"},
+        {"symbol": "b_num", "type": "scalar", "description": "Числитель второй дроби"},
+        {"symbol": "b_den", "type": "scalar", "description": "Знаменатель второй дроби"}
+      ],
+      "outputs": [
+        {"symbol": "sum", "type": "scalar", "description": "Сумма дробей"}
+      ],
+      "expression": "sum = a_num / a_den + b_num / b_den",
+      "preconditions": ["a_den > 0", "b_den > 0"],
+      "constraints": ["a_den != 0", "b_den != 0"],
+      "inverse_forms": [
+        "a_num = (sum - b_num / b_den) * a_den",
+        "a_den = a_num / (sum - b_num / b_den)",
+        "b_num = (sum - a_num / a_den) * b_den",
+        "b_den = b_num / (sum - a_num / a_den)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.fractions.fraction_add",
+      "explanation_data": {"rule": "sum = a_num / a_den + b_num / b_den"},
+      "golden_examples": [
+        {"name": "1/2 + 1/3", "inputs": {"a_num": 1, "a_den": 2, "b_num": 1, "b_den": 3}, "expected": {"sum": "5/6"}},
+        {"name": "1/2 + 1/4", "inputs": {"a_num": 1, "a_den": 2, "b_num": 1, "b_den": 4}, "expected": {"sum": "3/4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.fractions.fraction_subtract",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "fractions",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Вычитание дробей",
+      "description": "Разность дробей a_num/a_den и b_num/b_den: diff = a_num / a_den - b_num / b_den.",
+      "inputs": [
+        {"symbol": "a_num", "type": "scalar", "description": "Числитель уменьшаемого"},
+        {"symbol": "a_den", "type": "scalar", "description": "Знаменатель уменьшаемого"},
+        {"symbol": "b_num", "type": "scalar", "description": "Числитель вычитаемого"},
+        {"symbol": "b_den", "type": "scalar", "description": "Знаменатель вычитаемого"}
+      ],
+      "outputs": [
+        {"symbol": "diff", "type": "scalar", "description": "Разность дробей"}
+      ],
+      "expression": "diff = a_num / a_den - b_num / b_den",
+      "preconditions": ["a_den > 0", "b_den > 0"],
+      "constraints": ["a_den != 0", "b_den != 0"],
+      "inverse_forms": [
+        "a_num = (diff + b_num / b_den) * a_den",
+        "a_den = a_num / (diff + b_num / b_den)",
+        "b_num = (a_num / a_den - diff) * b_den",
+        "b_den = b_num / (a_num / a_den - diff)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.fractions.fraction_subtract",
+      "explanation_data": {"rule": "diff = a_num / a_den - b_num / b_den"},
+      "golden_examples": [
+        {"name": "3/4 - 1/4", "inputs": {"a_num": 3, "a_den": 4, "b_num": 1, "b_den": 4}, "expected": {"diff": "1/2"}},
+        {"name": "2/3 - 1/6", "inputs": {"a_num": 2, "a_den": 3, "b_num": 1, "b_den": 6}, "expected": {"diff": "1/2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.fractions.fraction_multiply",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "fractions",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Умножение дробей",
+      "description": "Произведение дробей a_num/a_den и b_num/b_den: перемножаем числители и знаменатели.",
+      "inputs": [
+        {"symbol": "a_num", "type": "scalar", "description": "Числитель первой дроби"},
+        {"symbol": "a_den", "type": "scalar", "description": "Знаменатель первой дроби"},
+        {"symbol": "b_num", "type": "scalar", "description": "Числитель второй дроби"},
+        {"symbol": "b_den", "type": "scalar", "description": "Знаменатель второй дроби"}
+      ],
+      "outputs": [
+        {"symbol": "product", "type": "scalar", "description": "Произведение дробей"}
+      ],
+      "expression": "product = a_num * b_num / (a_den * b_den)",
+      "preconditions": ["a_den > 0", "b_den > 0"],
+      "constraints": ["a_num != 0", "b_num != 0", "a_den != 0", "b_den != 0"],
+      "inverse_forms": [
+        "a_num = product * a_den * b_den / b_num",
+        "a_den = a_num * b_num / (product * b_den)",
+        "b_num = product * a_den * b_den / a_num",
+        "b_den = a_num * b_num / (product * a_den)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.fractions.fraction_multiply",
+      "explanation_data": {"rule": "product = a_num * b_num / (a_den * b_den)"},
+      "golden_examples": [
+        {"name": "2/3 · 3/5", "inputs": {"a_num": 2, "a_den": 3, "b_num": 3, "b_den": 5}, "expected": {"product": "2/5"}},
+        {"name": "1/2 · 4/5", "inputs": {"a_num": 1, "a_den": 2, "b_num": 4, "b_den": 5}, "expected": {"product": "2/5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.fractions.fraction_divide",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "fractions",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Деление дробей",
+      "description": "Деление дроби a_num/a_den на дробь b_num/b_den: умножаем первую на перевёрнутую вторую.",
+      "inputs": [
+        {"symbol": "a_num", "type": "scalar", "description": "Числитель делимого"},
+        {"symbol": "a_den", "type": "scalar", "description": "Знаменатель делимого"},
+        {"symbol": "b_num", "type": "scalar", "description": "Числитель делителя"},
+        {"symbol": "b_den", "type": "scalar", "description": "Знаменатель делителя"}
+      ],
+      "outputs": [
+        {"symbol": "quotient", "type": "scalar", "description": "Частное дробей"}
+      ],
+      "expression": "quotient = a_num * b_den / (a_den * b_num)",
+      "preconditions": ["a_den > 0", "b_den > 0"],
+      "constraints": ["a_num != 0", "b_num != 0", "a_den != 0", "b_den != 0"],
+      "inverse_forms": [
+        "a_num = quotient * a_den * b_num / b_den",
+        "a_den = a_num * b_den / (quotient * b_num)",
+        "b_num = a_num * b_den / (quotient * a_den)",
+        "b_den = quotient * a_den * b_num / a_num"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.fractions.fraction_divide",
+      "explanation_data": {"rule": "quotient = a_num * b_den / (a_den * b_num)"},
+      "golden_examples": [
+        {"name": "3/4 : 2/5", "inputs": {"a_num": 3, "a_den": 4, "b_num": 2, "b_den": 5}, "expected": {"quotient": "15/8"}},
+        {"name": "1/2 : 3/4", "inputs": {"a_num": 1, "a_den": 2, "b_num": 3, "b_den": 4}, "expected": {"quotient": "2/3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.fractions.fraction_mixed_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "fractions",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Смешанное число в виде дроби",
+      "description": "Смешанное число whole + num/den переводим в неправильную дробь (или десятичное значение).",
+      "inputs": [
+        {"symbol": "whole", "type": "scalar", "description": "Целая часть"},
+        {"symbol": "num", "type": "scalar", "description": "Числитель дробной части"},
+        {"symbol": "den", "type": "scalar", "description": "Знаменатель дробной части"}
+      ],
+      "outputs": [
+        {"symbol": "value", "type": "scalar", "description": "Значение смешанного числа"}
+      ],
+      "expression": "value = whole + num / den",
+      "preconditions": ["den > 0"],
+      "constraints": ["den != 0"],
+      "inverse_forms": [
+        "whole = value - num / den",
+        "num = (value - whole) * den",
+        "den = num / (value - whole)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.fractions.fraction_mixed_value",
+      "explanation_data": {"rule": "value = whole + num / den"},
+      "golden_examples": [
+        {"name": "2 3/4", "inputs": {"whole": 2, "num": 3, "den": 4}, "expected": {"value": "11/4"}},
+        {"name": "3 1/2", "inputs": {"whole": 3, "num": 1, "den": 2}, "expected": {"value": "7/2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[package]
+name = "lumen-physics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lumen-core.workspace = true
+lumen-math.workspace = true

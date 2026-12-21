@@ -1,0 +1,230 @@
+{
+  "package_id": "mathematics.word_problems.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "word_problems",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.word.distance.1",
+      "title": { "ru": "Путь по скорости и времени", "uk": "Шлях за швидкістю і часом", "en": "Distance from speed and time" },
+      "statement": {
+        "ru": "Автомобиль едет со скоростью 60 км/ч. Какой путь он пройдёт за 2,5 ч?",
+        "uk": "Автомобіль їде зі швидкістю 60 км/год. Який шлях він пройде за 2,5 год?",
+        "en": "A car travels at 60 km/h. What distance does it cover in 2.5 hours?"
+      },
+      "model": {
+        "problem_id": "problem-word-distance-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "speed", "value": 60 }, { "symbol": "time", "value": "2.5" }],
+        "unknowns": [{ "symbol": "distance" }],
+        "equations": [],
+        "requested_outputs": ["distance"]
+      },
+      "parameters": [
+        { "symbol": "speed", "label": { "ru": "Скорость, км/ч", "uk": "Швидкість, км/год", "en": "Speed, km/h" }, "min": "10", "max": "120", "step": "10" },
+        { "symbol": "time", "label": { "ru": "Время, ч", "uk": "Час, год", "en": "Time, h" }, "min": "0.5", "max": "6", "step": "0.5" }
+      ],
+      "expected_answer": { "distance": "150" },
+      "difficulty": 1,
+      "tags": ["motion", "distance"]
+    },
+    {
+      "id": "problem.word.meeting.1",
+      "title": { "ru": "Встречное движение", "uk": "Зустрічний рух", "en": "Motion towards each other" },
+      "statement": {
+        "ru": "Два автомобиля выехали одновременно навстречу друг другу. Их скорости 60 км/ч и 40 км/ч. Какое расстояние между городами, если они встретились через 2 ч?",
+        "uk": "Два автомобілі виїхали одночасно назустріч один одному. Їхні швидкості 60 км/год і 40 км/год. Яка відстань між містами, якщо вони зустрілися через 2 год?",
+        "en": "Two cars started towards each other at the same time. Their speeds are 60 km/h and 40 km/h. What is the distance between the towns if they met after 2 hours?"
+      },
+      "model": {
+        "problem_id": "problem-word-meeting-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "v1", "value": 60 }, { "symbol": "v2", "value": 40 }, { "symbol": "time", "value": 2 }],
+        "unknowns": [{ "symbol": "distance" }],
+        "equations": [],
+        "requested_outputs": ["distance"]
+      },
+      "parameters": [
+        { "symbol": "v1", "label": { "ru": "Скорость 1, км/ч", "uk": "Швидкість 1, км/год", "en": "Speed 1, km/h" }, "min": "20", "max": "90", "step": "10" },
+        { "symbol": "v2", "label": { "ru": "Скорость 2, км/ч", "uk": "Швидкість 2, км/год", "en": "Speed 2, km/h" }, "min": "10", "max": "80", "step": "10" },
+        { "symbol": "time", "label": { "ru": "Время, ч", "uk": "Час, год", "en": "Time, h" }, "min": "0.5", "max": "5", "step": "0.5" }
+      ],
+      "expected_answer": { "distance": "200" },
+      "difficulty": 1,
+      "tags": ["motion", "meeting"]
+    },
+    {
+      "id": "problem.word.pursuit.1",
+      "title": { "ru": "Движение вдогонку", "uk": "Рух навздогін", "en": "Pursuit motion" },
+      "statement": {
+        "ru": "Автомобиль догоняет грузовик. Скорость автомобиля 80 км/ч, скорость грузовика 50 км/ч. На сколько километров автомобиль приблизится к грузовику за 3 ч?",
+        "uk": "Автомобіль наздоганяє вантажівку. Швидкість автомобіля 80 км/год, швидкість вантажівки 50 км/год. На скільки кілометрів автомобіль наблизиться до вантажівки за 3 год?",
+        "en": "A car catches up with a truck. The car's speed is 80 km/h and the truck's speed is 50 km/h. By how many kilometres will the car close the gap in 3 hours?"
+      },
+      "model": {
+        "problem_id": "problem-word-pursuit-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "v_fast", "value": 80 }, { "symbol": "v_slow", "value": 50 }, { "symbol": "time", "value": 3 }],
+        "unknowns": [{ "symbol": "gap" }],
+        "equations": [],
+        "requested_outputs": ["gap"]
+      },
+      "parameters": [
+        { "symbol": "v_fast", "label": { "ru": "Скорость догоняющего, км/ч", "uk": "Швидкість того, хто наздоганяє, км/год", "en": "Faster speed, km/h" }, "min": "60", "max": "120", "step": "10" },
+        { "symbol": "v_slow", "label": { "ru": "Скорость убегающего, км/ч", "uk": "Швидкість того, хто тікає, км/год", "en": "Slower speed, km/h" }, "min": "20", "max": "50", "step": "10" },
+        { "symbol": "time", "label": { "ru": "Время, ч", "uk": "Час, год", "en": "Time, h" }, "min": "0.5", "max": "5", "step": "0.5" }
+      ],
+      "expected_answer": { "gap": "90" },
+      "difficulty": 2,
+      "tags": ["motion", "pursuit"]
+    },
+    {
+      "id": "problem.word.work_amount.1",
+      "title": { "ru": "Производительность труда", "uk": "Продуктивність праці", "en": "Work rate" },
+      "statement": {
+        "ru": "Мастер делает 4 детали в час. Сколько деталей он сделает за 3 ч?",
+        "uk": "Майстер робить 4 деталі за годину. Скільки деталей він зробить за 3 год?",
+        "en": "A craftsman makes 4 parts per hour. How many parts will he make in 3 hours?"
+      },
+      "model": {
+        "problem_id": "problem-word-work-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "rate", "value": 4 }, { "symbol": "time", "value": 3 }],
+        "unknowns": [{ "symbol": "work" }],
+        "equations": [],
+        "requested_outputs": ["work"]
+      },
+      "parameters": [
+        { "symbol": "rate", "label": { "ru": "Деталей в час", "uk": "Деталей за годину", "en": "Parts per hour" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "time", "label": { "ru": "Время, ч", "uk": "Час, год", "en": "Time, h" }, "min": "1", "max": "8", "step": "1" }
+      ],
+      "expected_answer": { "work": "12" },
+      "difficulty": 1,
+      "tags": ["work", "rate"]
+    },
+    {
+      "id": "problem.word.joint_rate.1",
+      "title": { "ru": "Совместная производительность", "uk": "Спільна продуктивність", "en": "Joint rate" },
+      "statement": {
+        "ru": "Первый насос перекачивает 3 л в минуту, второй — 2 л в минуту. Какова их совместная производительность?",
+        "uk": "Перший насос перекачує 3 л за хвилину, другий — 2 л за хвилину. Яка їхня спільна продуктивність?",
+        "en": "The first pump moves 3 litres per minute and the second moves 2 litres per minute. What is their joint rate?"
+      },
+      "model": {
+        "problem_id": "problem-word-joint-rate-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "rate1", "value": 3 }, { "symbol": "rate2", "value": 2 }],
+        "unknowns": [{ "symbol": "rate" }],
+        "equations": [],
+        "requested_outputs": ["rate"]
+      },
+      "parameters": [
+        { "symbol": "rate1", "label": { "ru": "Производительность 1", "uk": "Продуктивність 1", "en": "Rate 1" }, "min": "1", "max": "6", "step": "1" },
+        { "symbol": "rate2", "label": { "ru": "Производительность 2", "uk": "Продуктивність 2", "en": "Rate 2" }, "min": "1", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "rate": "5" },
+      "difficulty": 1,
+      "tags": ["work", "joint_rate"]
+    },
+    {
+      "id": "problem.word.average_speed.1",
+      "title": { "ru": "Средняя скорость", "uk": "Середня швидкість", "en": "Average speed" },
+      "statement": {
+        "ru": "Турист прошёл 180 км за 3 ч. Найдите среднюю скорость.",
+        "uk": "Турист пройшов 180 км за 3 год. Знайдіть середню швидкість.",
+        "en": "A traveller covered 180 km in 3 hours. Find the average speed."
+      },
+      "model": {
+        "problem_id": "problem-word-average-speed-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "s_total", "value": 180 }, { "symbol": "t_total", "value": 3 }],
+        "unknowns": [{ "symbol": "v_avg" }],
+        "equations": [],
+        "requested_outputs": ["v_avg"]
+      },
+      "parameters": [
+        { "symbol": "s_total", "label": { "ru": "Путь, км", "uk": "Шлях, км", "en": "Distance, km" }, "min": "40", "max": "400", "step": "20" },
+        { "symbol": "t_total", "label": { "ru": "Время, ч", "uk": "Час, год", "en": "Time, h" }, "min": "1", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "v_avg": "60" },
+      "difficulty": 1,
+      "tags": ["motion", "average_speed"]
+    },
+    {
+      "id": "problem.word.mixture_concentration.1",
+      "title": { "ru": "Концентрация раствора", "uk": "Концентрація розчину", "en": "Concentration of a solution" },
+      "statement": {
+        "ru": "В 200 г раствора содержится 30 г соли. Какова концентрация раствора в процентах?",
+        "uk": "У 200 г розчину міститься 30 г солі. Яка концентрація розчину у відсотках?",
+        "en": "200 g of solution contains 30 g of salt. What is the concentration of the solution in percent?"
+      },
+      "model": {
+        "problem_id": "problem-word-mixture-conc-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "solute", "value": 30 }, { "symbol": "solution", "value": 200 }],
+        "unknowns": [{ "symbol": "conc" }],
+        "equations": [],
+        "requested_outputs": ["conc"]
+      },
+      "parameters": [
+        { "symbol": "solute", "label": { "ru": "Масса соли, г", "uk": "Маса солі, г", "en": "Solute mass, g" }, "min": "5", "max": "40", "step": "5" },
+        { "symbol": "solution", "label": { "ru": "Масса раствора, г", "uk": "Маса розчину, г", "en": "Solution mass, g" }, "min": "100", "max": "500", "step": "50" }
+      ],
+      "expected_answer": { "conc": "15" },
+      "difficulty": 1,
+      "tags": ["mixtures", "concentration"]
+    },
+    {
+      "id": "problem.word.mixture_dilution.1",
+      "title": { "ru": "Разбавление раствора", "uk": "Розбавлення розчину", "en": "Dilution of a solution" },
+      "statement": {
+        "ru": "200 г 20%-го раствора разбавили водой до 400 г. Какой стала концентрация?",
+        "uk": "200 г 20%-го розчину розбавили водою до 400 г. Якою стала концентрація?",
+        "en": "200 g of a 20% solution was diluted with water to 400 g. What is the new concentration?"
+      },
+      "model": {
+        "problem_id": "problem-word-mixture-dilution-1",
+        "domain": "mathematics",
+        "topic": "word_problems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "conc1", "value": 20 }, { "symbol": "mass1", "value": 200 }, { "symbol": "mass2", "value": 400 }],
+        "unknowns": [{ "symbol": "conc2" }],
+        "equations": [],
+        "requested_outputs": ["conc2"]
+      },
+      "parameters": [
+        { "symbol": "conc1", "label": { "ru": "Начальная концентрация, %", "uk": "Початкова концентрація, %", "en": "Initial concentration, %" }, "min": "5", "max": "80", "step": "5" },
+        { "symbol": "mass1", "label": { "ru": "Начальная масса, г", "uk": "Початкова маса, г", "en": "Initial mass, g" }, "min": "50", "max": "500", "step": "50" },
+        { "symbol": "mass2", "label": { "ru": "Масса после разбавления, г", "uk": "Маса після розбавлення, г", "en": "Mass after dilution, g" }, "min": "100", "max": "1000", "step": "100" }
+      ],
+      "expected_answer": { "conc2": "10" },
+      "difficulty": 2,
+      "tags": ["mixtures", "dilution"]
+    }
+  ]
+}

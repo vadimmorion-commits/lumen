@@ -1,0 +1,182 @@
+{
+  "package_id": "mathematics.percent",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "percent",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.percent.percent_base",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "percent",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Число по его проценту",
+      "description": "Нахождение числа, если известно, что p процентов от него составляет part: base = part * 100 / p.",
+      "inputs": [
+        {"symbol": "part", "type": "scalar", "description": "Известная часть числа"},
+        {"symbol": "p", "type": "scalar", "description": "Сколько процентов составляет часть"}
+      ],
+      "outputs": [
+        {"symbol": "base", "type": "scalar", "description": "Искомое число"}
+      ],
+      "expression": "base = part * 100 / p",
+      "preconditions": ["part > 0", "p > 0"],
+      "constraints": ["p != 0"],
+      "inverse_forms": [
+        "part = base * p / 100",
+        "p = part * 100 / base"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.percent.percent_base",
+      "explanation_data": {"rule": "base = part * 100 / p"},
+      "golden_examples": [
+        {"name": "60 — это 25% искомого числа", "inputs": {"part": 60, "p": 25}, "expected": {"base": 240}},
+        {"name": "15 — это 30% искомого числа", "inputs": {"part": 15, "p": 30}, "expected": {"base": 50}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.percent.percent_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "percent",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Сколько процентов составляет часть",
+      "description": "Какой процент числа total составляет share: percent = share * 100 / total.",
+      "inputs": [
+        {"symbol": "share", "type": "scalar", "description": "Часть числа"},
+        {"symbol": "total", "type": "scalar", "description": "Целое число"}
+      ],
+      "outputs": [
+        {"symbol": "percent", "type": "scalar", "description": "Процент части от целого"}
+      ],
+      "expression": "percent = share * 100 / total",
+      "preconditions": ["total > 0"],
+      "constraints": ["total != 0"],
+      "inverse_forms": [
+        "share = percent * total / 100",
+        "total = share * 100 / percent"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.percent.percent_ratio",
+      "explanation_data": {"rule": "percent = share * 100 / total"},
+      "golden_examples": [
+        {"name": "30 от 150", "inputs": {"share": 30, "total": 150}, "expected": {"percent": 20}},
+        {"name": "45 от 180", "inputs": {"share": 45, "total": 180}, "expected": {"percent": 25}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.percent.percent_increase",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "percent",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Увеличение числа на процент",
+      "description": "Число base увеличили на markup процентов: increased = base * (1 + markup / 100).",
+      "inputs": [
+        {"symbol": "base", "type": "scalar", "description": "Исходное число"},
+        {"symbol": "markup", "type": "scalar", "description": "На сколько процентов увеличили"}
+      ],
+      "outputs": [
+        {"symbol": "increased", "type": "scalar", "description": "Новое число"}
+      ],
+      "expression": "increased = base * (1 + markup / 100)",
+      "preconditions": ["base > 0", "markup > 0"],
+      "constraints": ["base != 0"],
+      "inverse_forms": [
+        "base = increased * 100 / (100 + markup)",
+        "markup = (increased / base - 1) * 100"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.percent.percent_increase",
+      "explanation_data": {"rule": "increased = base * (1 + markup / 100)"},
+      "golden_examples": [
+        {"name": "200 увеличить на 15%", "inputs": {"base": 200, "markup": 15}, "expected": {"increased": 230}},
+        {"name": "400 увеличить на 25%", "inputs": {"base": 400, "markup": 25}, "expected": {"increased": 500}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.percent.percent_decrease",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "percent",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Уменьшение числа на процент",
+      "description": "Число price уменьшили на discount процентов: reduced = price * (1 - discount / 100).",
+      "inputs": [
+        {"symbol": "price", "type": "scalar", "description": "Исходное число"},
+        {"symbol": "discount", "type": "scalar", "description": "На сколько процентов уменьшили"}
+      ],
+      "outputs": [
+        {"symbol": "reduced", "type": "scalar", "description": "Новое число"}
+      ],
+      "expression": "reduced = price * (1 - discount / 100)",
+      "preconditions": ["price > 0", "discount > 0", "discount < 100"],
+      "constraints": ["price != 0"],
+      "inverse_forms": [
+        "price = reduced * 100 / (100 - discount)",
+        "discount = (1 - reduced / price) * 100"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.percent.percent_decrease",
+      "explanation_data": {"rule": "reduced = price * (1 - discount / 100)"},
+      "golden_examples": [
+        {"name": "200 уменьшить на 15%", "inputs": {"price": 200, "discount": 15}, "expected": {"reduced": 170}},
+        {"name": "500 уменьшить на 20%", "inputs": {"price": 500, "discount": 20}, "expected": {"reduced": 400}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.percent.percent_change",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "percent",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Изменение величины в процентах",
+      "description": "На сколько процентов изменилась величина: change = (final - initial) * 100 / initial. Положительное значение — рост, отрицательное — снижение.",
+      "inputs": [
+        {"symbol": "final", "type": "scalar", "description": "Новое значение"},
+        {"symbol": "initial", "type": "scalar", "description": "Начальное значение"}
+      ],
+      "outputs": [
+        {"symbol": "change", "type": "scalar", "description": "Изменение в процентах"}
+      ],
+      "expression": "change = (final - initial) * 100 / initial",
+      "preconditions": ["initial > 0"],
+      "constraints": ["initial != 0"],
+      "inverse_forms": [
+        "final = initial * (1 + change / 100)",
+        "initial = final * 100 / (100 + change)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.percent.percent_change",
+      "explanation_data": {"rule": "change = (final - initial) * 100 / initial"},
+      "golden_examples": [
+        {"name": "200 → 250", "inputs": {"initial": 200, "final": 250}, "expected": {"change": 25}},
+        {"name": "400 → 300", "inputs": {"initial": 400, "final": 300}, "expected": {"change": -25}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

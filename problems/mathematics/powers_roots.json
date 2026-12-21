@@ -1,0 +1,145 @@
+{
+  "package_id": "mathematics.powers_roots.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "powers_roots",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.powers.cube_value.1",
+      "title": { "ru": "Куб числа", "uk": "Куб числа", "en": "Cube of a number" },
+      "statement": {
+        "ru": "Найдите куб числа 3.",
+        "uk": "Знайдіть куб числа 3.",
+        "en": "Find the cube of 3."
+      },
+      "model": {
+        "problem_id": "problem-powers-cube-1",
+        "domain": "mathematics",
+        "topic": "powers_roots",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 3 }],
+        "unknowns": [{ "symbol": "cube" }],
+        "equations": [],
+        "requested_outputs": ["cube"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Число", "uk": "Число", "en": "Number" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "cube": "27" },
+      "difficulty": 1,
+      "tags": ["powers", "cube"]
+    },
+    {
+      "id": "problem.powers.sum_of_squares.1",
+      "title": { "ru": "Сумма квадратов", "uk": "Сума квадратів", "en": "Sum of squares" },
+      "statement": {
+        "ru": "Найдите сумму квадратов чисел 3 и 4.",
+        "uk": "Знайдіть суму квадратів чисел 3 і 4.",
+        "en": "Find the sum of the squares of 3 and 4."
+      },
+      "model": {
+        "problem_id": "problem-powers-sum-squares-1",
+        "domain": "mathematics",
+        "topic": "powers_roots",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 3 }, { "symbol": "b", "value": 4 }],
+        "unknowns": [{ "symbol": "sum_sq" }],
+        "equations": [],
+        "requested_outputs": ["sum_sq"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Первое число", "uk": "Перше число", "en": "First number" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Второе число", "uk": "Друге число", "en": "Second number" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "sum_sq": "25" },
+      "difficulty": 1,
+      "tags": ["powers", "squares"]
+    },
+    {
+      "id": "problem.powers.square_difference.1",
+      "title": { "ru": "Разность квадратов", "uk": "Різниця квадратів", "en": "Difference of squares" },
+      "statement": {
+        "ru": "Найдите разность квадратов чисел 7 и 3.",
+        "uk": "Знайдіть різницю квадратів чисел 7 і 3.",
+        "en": "Find the difference of the squares of 7 and 3."
+      },
+      "model": {
+        "problem_id": "problem-powers-diff-squares-1",
+        "domain": "mathematics",
+        "topic": "powers_roots",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 7 }, { "symbol": "b", "value": 3 }],
+        "unknowns": [{ "symbol": "diff_sq" }],
+        "equations": [],
+        "requested_outputs": ["diff_sq"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Уменьшаемое", "uk": "Зменшуване", "en": "First number" }, "min": "5", "max": "12", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Вычитаемое", "uk": "Від'ємник", "en": "Second number" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "diff_sq": "40" },
+      "difficulty": 1,
+      "tags": ["powers", "squares"]
+    },
+    {
+      "id": "problem.powers.root_of_product.1",
+      "title": { "ru": "Корень из произведения", "uk": "Корінь із добутку", "en": "Square root of a product" },
+      "statement": {
+        "ru": "Найдите √(8 · 2).",
+        "uk": "Знайдіть √(8 · 2).",
+        "en": "Find √(8 · 2)."
+      },
+      "model": {
+        "problem_id": "problem-powers-root-prod-1",
+        "domain": "mathematics",
+        "topic": "powers_roots",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 8 }, { "symbol": "b", "value": 2 }],
+        "unknowns": [{ "symbol": "root_prod" }],
+        "equations": [],
+        "requested_outputs": ["root_prod"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Первый множитель", "uk": "Перший множник", "en": "First factor" }, "min": "2", "max": "18", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Второй множитель", "uk": "Другий множник", "en": "Second factor" }, "min": "1", "max": "9", "step": "1" }
+      ],
+      "expected_answer": { "root_prod": "4" },
+      "difficulty": 1,
+      "tags": ["roots", "product"]
+    },
+    {
+      "id": "problem.powers.root_of_quotient.1",
+      "title": { "ru": "Корень из частного", "uk": "Корінь із частки", "en": "Square root of a quotient" },
+      "statement": {
+        "ru": "Найдите √(18 : 2).",
+        "uk": "Знайдіть √(18 : 2).",
+        "en": "Find √(18 / 2)."
+      },
+      "model": {
+        "problem_id": "problem-powers-root-quot-1",
+        "domain": "mathematics",
+        "topic": "powers_roots",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 18 }, { "symbol": "b", "value": 2 }],
+        "unknowns": [{ "symbol": "root_quot" }],
+        "equations": [],
+        "requested_outputs": ["root_quot"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Делимое", "uk": "Ділене", "en": "Dividend" }, "min": "2", "max": "50", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Делитель", "uk": "Дільник", "en": "Divisor" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "root_quot": "3" },
+      "difficulty": 1,
+      "tags": ["roots", "quotient"]
+    }
+  ]
+}

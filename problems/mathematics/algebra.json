@@ -1,0 +1,230 @@
+{
+  "package_id": "mathematics.algebra.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "algebra",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.alg.linear_root.1",
+      "title": { "ru": "Линейное уравнение", "uk": "Лінійне рівняння", "en": "Linear equation" },
+      "statement": {
+        "ru": "Решите уравнение 5x − 20 = 0.",
+        "uk": "Розв'яжіть рівняння 5x − 20 = 0.",
+        "en": "Solve the equation 5x − 20 = 0."
+      },
+      "model": {
+        "problem_id": "problem-alg-linear-root-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 5 }, { "symbol": "b", "value": -20 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "9", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Свободный член b", "uk": "Вільний член b", "en": "Constant term b" }, "min": "-40", "max": "-1", "step": "1" }
+      ],
+      "expected_answer": { "x": "4" },
+      "difficulty": 1,
+      "tags": ["linear_equation", "algebra"]
+    },
+    {
+      "id": "problem.alg.quadratic_root_sum.1",
+      "title": { "ru": "Сумма корней квадратного уравнения", "uk": "Сума коренів квадратного рівняння", "en": "Sum of quadratic roots" },
+      "statement": {
+        "ru": "Чему равна сумма корней уравнения x² − 7x + 12 = 0?",
+        "uk": "Чому дорівнює сума коренів рівняння x² − 7x + 12 = 0?",
+        "en": "What is the sum of the roots of x² − 7x + 12 = 0?"
+      },
+      "model": {
+        "problem_id": "problem-alg-quadratic-root-sum-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 1 }, { "symbol": "b", "value": -7 }],
+        "unknowns": [{ "symbol": "sum" }],
+        "equations": [],
+        "requested_outputs": ["sum"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Старший коэффициент a", "uk": "Старший коефіцієнт a", "en": "Leading coefficient a" }, "min": "1", "max": "3", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" }, "min": "-12", "max": "-2", "step": "1" }
+      ],
+      "expected_answer": { "sum": "7" },
+      "difficulty": 2,
+      "tags": ["quadratic_equation", "vieta"]
+    },
+    {
+      "id": "problem.alg.quadratic_root_product.1",
+      "title": { "ru": "Произведение корней квадратного уравнения", "uk": "Добуток коренів квадратного рівняння", "en": "Product of quadratic roots" },
+      "statement": {
+        "ru": "Чему равно произведение корней уравнения x² − 5x + 6 = 0?",
+        "uk": "Чому дорівнює добуток коренів рівняння x² − 5x + 6 = 0?",
+        "en": "What is the product of the roots of x² − 5x + 6 = 0?"
+      },
+      "model": {
+        "problem_id": "problem-alg-quadratic-root-product-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 1 }, { "symbol": "c", "value": 6 }],
+        "unknowns": [{ "symbol": "product" }],
+        "equations": [],
+        "requested_outputs": ["product"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Старший коэффициент a", "uk": "Старший коефіцієнт a", "en": "Leading coefficient a" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "c", "label": { "ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c" }, "min": "1", "max": "24", "step": "1" }
+      ],
+      "expected_answer": { "product": "6" },
+      "difficulty": 2,
+      "tags": ["quadratic_equation", "vieta"]
+    },
+    {
+      "id": "problem.alg.direct_proportion.1",
+      "title": { "ru": "Прямая пропорциональность", "uk": "Пряма пропорційність", "en": "Direct proportion" },
+      "statement": {
+        "ru": "Величина y прямо пропорциональна x с коэффициентом 3. Найдите y при x = 8.",
+        "uk": "Величина y прямо пропорційна x з коефіцієнтом 3. Знайдіть y при x = 8.",
+        "en": "The quantity y is directly proportional to x with coefficient 3. Find y when x = 8."
+      },
+      "model": {
+        "problem_id": "problem-alg-direct-proportion-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "k", "value": 3 }, { "symbol": "x", "value": 8 }],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "parameters": [
+        { "symbol": "k", "label": { "ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Coefficient k" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "x", "label": { "ru": "Значение x", "uk": "Значення x", "en": "Value x" }, "min": "2", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "y": "24" },
+      "difficulty": 1,
+      "tags": ["proportion", "linear_function"]
+    },
+    {
+      "id": "problem.alg.linear_cost.1",
+      "title": { "ru": "Стоимость покупки", "uk": "Вартість покупки", "en": "Cost of a purchase" },
+      "statement": {
+        "ru": "Одна тетрадь стоит 15 р. Сколько стоят 6 таких тетрадей?",
+        "uk": "Один зошит коштує 15 грн. Скільки коштують 6 таких зошитів?",
+        "en": "One notebook costs 15 units. How much do 6 such notebooks cost?"
+      },
+      "model": {
+        "problem_id": "problem-alg-linear-cost-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "price", "value": 15 }, { "symbol": "count", "value": 6 }],
+        "unknowns": [{ "symbol": "total" }],
+        "equations": [],
+        "requested_outputs": ["total"]
+      },
+      "parameters": [
+        { "symbol": "price", "label": { "ru": "Цена", "uk": "Ціна", "en": "Price" }, "min": "5", "max": "50", "step": "5" },
+        { "symbol": "count", "label": { "ru": "Количество", "uk": "Кількість", "en": "Count" }, "min": "1", "max": "12", "step": "1" }
+      ],
+      "expected_answer": { "total": "90" },
+      "difficulty": 1,
+      "tags": ["linear_function", "word_problem"]
+    },
+    {
+      "id": "problem.alg.arithmetic_progression_term.1",
+      "title": { "ru": "n-й член арифметической прогрессии", "uk": "n-й член арифметичної прогресії", "en": "n-th term of an arithmetic progression" },
+      "statement": {
+        "ru": "Первый член арифметической прогрессии равен 2, разность равна 3. Найдите шестой член прогрессии.",
+        "uk": "Перший член арифметичної прогресії дорівнює 2, різниця дорівнює 3. Знайдіть шостий член прогресії.",
+        "en": "The first term of an arithmetic progression is 2 and the common difference is 3. Find the sixth term."
+      },
+      "model": {
+        "problem_id": "problem-alg-ap-term-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a_1", "value": 2 }, { "symbol": "d", "value": 3 }, { "symbol": "n", "value": 6 }],
+        "unknowns": [{ "symbol": "a_n" }],
+        "equations": [],
+        "requested_outputs": ["a_n"]
+      },
+      "parameters": [
+        { "symbol": "a_1", "label": { "ru": "Первый член", "uk": "Перший член", "en": "First term" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "d", "label": { "ru": "Разность", "uk": "Різниця", "en": "Difference" }, "min": "1", "max": "6", "step": "1" },
+        { "symbol": "n", "label": { "ru": "Номер члена", "uk": "Номер члена", "en": "Term index" }, "min": "2", "max": "15", "step": "1" }
+      ],
+      "expected_answer": { "a_n": "17" },
+      "difficulty": 2,
+      "tags": ["arithmetic_progression", "sequences"]
+    },
+    {
+      "id": "problem.alg.arithmetic_progression_sum.1",
+      "title": { "ru": "Сумма арифметической прогрессии", "uk": "Сума арифметичної прогресії", "en": "Sum of an arithmetic progression" },
+      "statement": {
+        "ru": "В арифметической прогрессии первый член равен 1, десятый член равен 19. Найдите сумму первых десяти членов.",
+        "uk": "В арифметичній прогресії перший член дорівнює 1, десятий член дорівнює 19. Знайдіть суму перших десяти членів.",
+        "en": "In an arithmetic progression the first term is 1 and the tenth term is 19. Find the sum of the first ten terms."
+      },
+      "model": {
+        "problem_id": "problem-alg-ap-sum-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 10 }, { "symbol": "a_1", "value": 1 }, { "symbol": "a_n", "value": 19 }],
+        "unknowns": [{ "symbol": "S_n" }],
+        "equations": [],
+        "requested_outputs": ["S_n"]
+      },
+      "parameters": [
+        { "symbol": "n", "label": { "ru": "Число членов", "uk": "Кількість членів", "en": "Number of terms" }, "min": "2", "max": "20", "step": "1" },
+        { "symbol": "a_1", "label": { "ru": "Первый член", "uk": "Перший член", "en": "First term" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "a_n", "label": { "ru": "Последний член", "uk": "Останній член", "en": "Last term" }, "min": "10", "max": "40", "step": "1" }
+      ],
+      "expected_answer": { "S_n": "100" },
+      "difficulty": 2,
+      "tags": ["arithmetic_progression", "sum"]
+    },
+    {
+      "id": "problem.alg.quadratic_discriminant.1",
+      "title": { "ru": "Дискриминант квадратного уравнения", "uk": "Дискримінант квадратного рівняння", "en": "Discriminant of a quadratic" },
+      "statement": {
+        "ru": "Найдите дискриминант квадратного уравнения x² − 5x + 6 = 0.",
+        "uk": "Знайдіть дискримінант квадратного рівняння x² − 5x + 6 = 0.",
+        "en": "Find the discriminant of the quadratic equation x² − 5x + 6 = 0."
+      },
+      "model": {
+        "problem_id": "problem-alg-discriminant-1",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 1 }, { "symbol": "b", "value": -5 }, { "symbol": "c", "value": 6 }],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "3", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" }, "min": "-9", "max": "1", "step": "1" },
+        { "symbol": "c", "label": { "ru": "Коэффициент c", "uk": "Коефіцієнт c", "en": "Coefficient c" }, "min": "1", "max": "8", "step": "1" }
+      ],
+      "expected_answer": { "D": "1" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "discriminant"]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "package_id": "mathematics.percent.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "percent",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.percent.base.1",
+      "title": { "ru": "Число по его проценту", "uk": "Число за його відсотком", "en": "Number from its percent" },
+      "statement": {
+        "ru": "25% числа равны 60. Найдите это число.",
+        "uk": "25% числа дорівнюють 60. Знайдіть це число.",
+        "en": "25% of a number is 60. Find the number."
+      },
+      "model": {
+        "problem_id": "problem-percent-base-1",
+        "domain": "mathematics",
+        "topic": "percent",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "part", "value": 60 }, { "symbol": "p", "value": 25 }],
+        "unknowns": [{ "symbol": "base" }],
+        "equations": [],
+        "requested_outputs": ["base"]
+      },
+      "parameters": [
+        { "symbol": "part", "label": { "ru": "Часть", "uk": "Частина", "en": "Part" }, "min": "10", "max": "100", "step": "5" },
+        { "symbol": "p", "label": { "ru": "Процент", "uk": "Відсоток", "en": "Percent" }, "min": "5", "max": "80", "step": "5" }
+      ],
+      "expected_answer": { "base": "240" },
+      "difficulty": 1,
+      "tags": ["percent", "finding_whole"]
+    },
+    {
+      "id": "problem.percent.ratio.1",
+      "title": { "ru": "Сколько процентов составляет часть", "uk": "Скільки відсотків становить частина", "en": "What percent is a share" },
+      "statement": {
+        "ru": "Сколько процентов составляет 30 от 150?",
+        "uk": "Скільки відсотків становить 30 від 150?",
+        "en": "What percent of 150 is 30?"
+      },
+      "model": {
+        "problem_id": "problem-percent-ratio-1",
+        "domain": "mathematics",
+        "topic": "percent",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "share", "value": 30 }, { "symbol": "total", "value": 150 }],
+        "unknowns": [{ "symbol": "percent" }],
+        "equations": [],
+        "requested_outputs": ["percent"]
+      },
+      "parameters": [
+        { "symbol": "share", "label": { "ru": "Часть", "uk": "Частина", "en": "Share" }, "min": "10", "max": "90", "step": "5" },
+        { "symbol": "total", "label": { "ru": "Целое", "uk": "Ціле", "en": "Total" }, "min": "100", "max": "500", "step": "50" }
+      ],
+      "expected_answer": { "percent": "20" },
+      "difficulty": 1,
+      "tags": ["percent", "finding_percent"]
+    },
+    {
+      "id": "problem.percent.increase.1",
+      "title": { "ru": "Увеличение на процент", "uk": "Збільшення на відсоток", "en": "Percent increase" },
+      "statement": {
+        "ru": "Цена 200 р. выросла на 15%. Найдите новую цену.",
+        "uk": "Ціна 200 грн виросла на 15%. Знайдіть нову ціну.",
+        "en": "A price of 200 rose by 15%. Find the new price."
+      },
+      "model": {
+        "problem_id": "problem-percent-increase-1",
+        "domain": "mathematics",
+        "topic": "percent",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "base", "value": 200 }, { "symbol": "markup", "value": 15 }],
+        "unknowns": [{ "symbol": "increased" }],
+        "equations": [],
+        "requested_outputs": ["increased"]
+      },
+      "parameters": [
+        { "symbol": "base", "label": { "ru": "Начальная цена", "uk": "Початкова ціна", "en": "Initial price" }, "min": "50", "max": "500", "step": "50" },
+        { "symbol": "markup", "label": { "ru": "Надбавка, %", "uk": "Надбавка, %", "en": "Markup, %" }, "min": "5", "max": "50", "step": "5" }
+      ],
+      "expected_answer": { "increased": "230" },
+      "difficulty": 1,
+      "tags": ["percent", "increase"]
+    },
+    {
+      "id": "problem.percent.decrease.1",
+      "title": { "ru": "Скидка в процентах", "uk": "Знижка у відсотках", "en": "Percent discount" },
+      "statement": {
+        "ru": "Цена 200 р. снижена на 15%. Найдите новую цену.",
+        "uk": "Ціна 200 грн знижена на 15%. Знайдіть нову ціну.",
+        "en": "A price of 200 is reduced by 15%. Find the new price."
+      },
+      "model": {
+        "problem_id": "problem-percent-decrease-1",
+        "domain": "mathematics",
+        "topic": "percent",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "price", "value": 200 }, { "symbol": "discount", "value": 15 }],
+        "unknowns": [{ "symbol": "reduced" }],
+        "equations": [],
+        "requested_outputs": ["reduced"]
+      },
+      "parameters": [
+        { "symbol": "price", "label": { "ru": "Начальная цена", "uk": "Початкова ціна", "en": "Initial price" }, "min": "50", "max": "500", "step": "50" },
+        { "symbol": "discount", "label": { "ru": "Скидка, %", "uk": "Знижка, %", "en": "Discount, %" }, "min": "5", "max": "50", "step": "5" }
+      ],
+      "expected_answer": { "reduced": "170" },
+      "difficulty": 1,
+      "tags": ["percent", "decrease"]
+    },
+    {
+      "id": "problem.percent.change.1",
+      "title": { "ru": "Изменение в процентах", "uk": "Зміна у відсотках", "en": "Percent change" },
+      "statement": {
+        "ru": "Цена увеличилась с 200 до 250 р. На сколько процентов изменилась цена?",
+        "uk": "Ціна зросла з 200 до 250 грн. На скільки відсотків змінилася ціна?",
+        "en": "A price changed from 200 to 250. By what percent did it change?"
+      },
+      "model": {
+        "problem_id": "problem-percent-change-1",
+        "domain": "mathematics",
+        "topic": "percent",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "final", "value": 250 }, { "symbol": "initial", "value": 200 }],
+        "unknowns": [{ "symbol": "change" }],
+        "equations": [],
+        "requested_outputs": ["change"]
+      },
+      "parameters": [
+        { "symbol": "final", "label": { "ru": "Новое значение", "uk": "Нове значення", "en": "Final value" }, "min": "100", "max": "500", "step": "50" },
+        { "symbol": "initial", "label": { "ru": "Начальное значение", "uk": "Початкове значення", "en": "Initial value" }, "min": "100", "max": "500", "step": "50" }
+      ],
+      "expected_answer": { "change": "25" },
+      "difficulty": 2,
+      "tags": ["percent", "change"]
+    }
+  ]
+}

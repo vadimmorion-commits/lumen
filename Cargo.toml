@@ -9,6 +9,8 @@ members = [
     "crates/lumen-solver",
     "crates/lumen-verify",
     "crates/lumen-math",
+    "crates/lumen-physics",
+    "crates/lumen-chemistry",
     "crates/lumen-explain",
     "crates/lumen-cli",
 ]
@@ -33,6 +35,8 @@ lumen-knowledge = { path = "crates/lumen-knowledge" }
 lumen-solver = { path = "crates/lumen-solver" }
 lumen-verify = { path = "crates/lumen-verify" }
 lumen-math = { path = "crates/lumen-math" }
+lumen-physics = { path = "crates/lumen-physics" }
+lumen-chemistry = { path = "crates/lumen-chemistry" }
 lumen-explain = { path = "crates/lumen-explain" }
 
 [patch.crates-io]

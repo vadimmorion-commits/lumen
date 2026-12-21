@@ -15,14 +15,24 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "lumen-chemistry"
+version = "0.1.0"
+dependencies = [
+ "lumen-core",
+ "lumen-math",
+]
+
+[[package]]
 name = "lumen-cli"
 version = "0.1.0"
 dependencies = [
+ "lumen-chemistry",
  "lumen-core",
  "lumen-explain",
  "lumen-expr",
  "lumen-knowledge",
  "lumen-math",
+ "lumen-physics",
  "lumen-solver",
  "lumen-symbolic",
  "lumen-units",
@@ -104,6 +114,14 @@ dependencies = [
  "serde",
  "serde_json",
  "thiserror",
+]
+
+[[package]]
+name = "lumen-physics"
+version = "0.1.0"
+dependencies = [
+ "lumen-core",
+ "lumen-math",
 ]
 
 [[package]]

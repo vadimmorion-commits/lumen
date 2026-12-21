@@ -1,0 +1,200 @@
+{
+  "package_id": "mathematics.concepts.wave3",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 3",
+  "concepts": [
+    {
+      "id": "mathematics.concept.fraction_operations",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Действия с дробями", "uk": "Дії з дробами", "en": "Operations with fractions"},
+      "definition": {
+        "ru": "Дроби складывают и вычитают после приведения к общему знаменателю, умножают «числитель на числитель, знаменатель на знаменатель», а делят умножением на перевёрнутую дробь.",
+        "uk": "Дроби додають і віднімають після зведення до спільного знаменника, множать «чисельник на чисельник, знаменник на знаменник», а ділять множенням на перевернутий дріб.",
+        "en": "Fractions are added and subtracted after a common denominator, multiplied numerator by numerator and denominator by denominator, and divided by multiplying by the reciprocal."
+      },
+      "examples": [
+        {"ru": "1/2 + 1/3 = 5/6, 2/3 · 3/5 = 2/5, 3/4 : 2/5 = 15/8", "uk": "1/2 + 1/3 = 5/6, 2/3 · 3/5 = 2/5, 3/4 : 2/5 = 15/8", "en": "1/2 + 1/3 = 5/6, 2/3 · 3/5 = 2/5, 3/4 : 2/5 = 15/8"}
+      ],
+      "prerequisites": ["mathematics.concept.fractions", "mathematics.concept.addition", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.percent", "mathematics.concept.division"],
+      "rule_ids": [
+        "mathematics.fractions.fraction_add",
+        "mathematics.fractions.fraction_subtract",
+        "mathematics.fractions.fraction_multiply",
+        "mathematics.fractions.fraction_divide",
+        "mathematics.fractions.fraction_mixed_value"
+      ],
+      "angles": {
+        "plain": {"ru": "Общий знаменатель — для плюса и минуса, прямое умножение — для произведения, переворот — для деления.", "uk": "Спільний знаменник — для плюса й мінуса, пряме множення — для добутку, перевертання — для ділення.", "en": "Common denominator for plus and minus, straight multiplication for a product, flipping for division."}
+      }
+    },
+    {
+      "id": "mathematics.concept.percent_problems",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Задачи на проценты", "uk": "Задачі на відсотки", "en": "Percent problems"},
+      "definition": {
+        "ru": "Процент — одна сотая часть числа. Задачи на проценты сводятся к трём вопросам: найти процент от числа, число по его проценту и сколько процентов составляет часть от целого; изменение на p% — умножение на (1 ± p/100).",
+        "uk": "Відсоток — одна сота частина числа. Задачі на відсотки зводяться до трьох питань: знайти відсоток від числа, число за його відсотком і скільки відсотків становить частина від цілого; зміна на p% — множення на (1 ± p/100).",
+        "en": "A percent is one hundredth of a number. Percent problems reduce to three questions: a percent of a number, a number from its percent, and what percent a part is; changing by p% multiplies by (1 ± p/100)."
+      },
+      "examples": [
+        {"ru": "60 — это 25% от 240; 200 увеличить на 15% — 230; 400 → 300 это -25%", "uk": "60 — це 25% від 240; 200 збільшити на 15% — 230; 400 → 300 це -25%", "en": "60 is 25% of 240; 200 increased by 15% is 230; 400 → 300 is -25%"}
+      ],
+      "prerequisites": ["mathematics.concept.percent", "mathematics.concept.proportion"],
+      "related": ["mathematics.concept.fractions", "mathematics.concept.mixtures"],
+      "rule_ids": [
+        "mathematics.percent.percent_base",
+        "mathematics.percent.percent_ratio",
+        "mathematics.percent.percent_increase",
+        "mathematics.percent.percent_decrease",
+        "mathematics.percent.percent_change"
+      ],
+      "angles": {
+        "plain": {"ru": "Проценты — это доли со знаменателем 100: 25% = 0,25 = 1/4.", "uk": "Відсотки — це частки зі знаменником 100: 25% = 0,25 = 1/4.", "en": "Percents are fractions with denominator 100: 25% = 0.25 = 1/4."}
+      }
+    },
+    {
+      "id": "mathematics.concept.powers_and_roots",
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "title": {"ru": "Степени и корни", "uk": "Степені та корені", "en": "Powers and roots"},
+      "definition": {
+        "ru": "Степень — повторное умножение числа на себя, корень — обратная операция: sqrt(x) ищет число, квадрат которого равен x. Корень из произведения и частного разбивается на множители, а сумма и разность квадратов связаны с теоремой Пифагора и разложением на множители.",
+        "uk": "Степінь — повторне множення числа на себе, корінь — обернена операція: sqrt(x) шукає число, квадрат якого дорівнює x. Корінь із добутку й частки розбивається на множники, а сума й різниця квадратів пов'язані з теоремою Піфагора та розкладанням на множники.",
+        "en": "A power is repeated multiplication of a number by itself and a root is its inverse: sqrt(x) finds a number whose square is x. Roots of products and quotients split into factors, while sums and differences of squares link to Pythagoras and factorisation."
+      },
+      "examples": [
+        {"ru": "3³ = 27, √(50 · 2) = 10, 5² - 3² = 16 = (5 - 3)(5 + 3)", "uk": "3³ = 27, √(50 · 2) = 10, 5² - 3² = 16 = (5 - 3)(5 + 3)", "en": "3³ = 27, √(50 · 2) = 10, 5² - 3² = 16 = (5 - 3)(5 + 3)"}
+      ],
+      "prerequisites": ["mathematics.concept.powers", "mathematics.concept.roots"],
+      "related": ["mathematics.concept.pythagoras", "mathematics.concept.geometric_progression"],
+      "rule_ids": [
+        "mathematics.powers_roots.cube_value",
+        "mathematics.powers_roots.sum_of_squares",
+        "mathematics.powers_roots.square_difference",
+        "mathematics.powers_roots.root_of_product",
+        "mathematics.powers_roots.root_of_quotient"
+      ]
+    },
+    {
+      "id": "mathematics.concept.geometric_progression",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Геометрическая прогрессия", "uk": "Геометрична прогресія", "en": "Geometric progression"},
+      "definition": {
+        "ru": "Геометрическая прогрессия — последовательность, в которой каждый следующий член равен предыдущему, умноженному на одно и то же число q (знаменатель). Если |q| < 1, сумма бесконечной прогрессии равна b_1 / (1 - q).",
+        "uk": "Геометрична прогресія — послідовність, у якій кожен наступний член дорівнює попередньому, помноженому на одне й те саме число q (знаменник). Якщо |q| < 1, сума нескінченної прогресії дорівнює b_1 / (1 - q).",
+        "en": "A geometric progression is a sequence where each term is the previous one multiplied by the same number q (the ratio). If |q| < 1, the infinite sum is b_1 / (1 - q)."
+      },
+      "examples": [
+        {"ru": "3, 12, 48, …: q = 12 / 3 = 4; 8 + 4 + 2 + … = 16", "uk": "3, 12, 48, …: q = 12 / 3 = 4; 8 + 4 + 2 + … = 16", "en": "3, 12, 48, …: q = 12 / 3 = 4; 8 + 4 + 2 + … = 16"}
+      ],
+      "prerequisites": ["mathematics.concept.arithmetic_progression", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.roots", "mathematics.concept.percent_problems"],
+      "rule_ids": [
+        "mathematics.sequences.geometric_ratio",
+        "mathematics.sequences.geometric_term_next",
+        "mathematics.sequences.geometric_sum_infinite",
+        "mathematics.sequences.geometric_mean"
+      ]
+    },
+    {
+      "id": "mathematics.concept.right_triangle_trigonometry",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Соотношения в прямоугольном треугольнике", "uk": "Співвідношення в прямокутному трикутнику", "en": "Right triangle relations"},
+      "definition": {
+        "ru": "В прямоугольном треугольнике синус, косинус и тангенс острого угла — это отношения сторон; острые углы дополняют друг друга до 90°, а основное тождество sin²a + cos²a = 1 связывает синус и косинус одного угла.",
+        "uk": "У прямокутному трикутнику синус, косинус і тангенс гострого кута — це відношення сторін; гострі кути доповнюють один одного до 90°, а основна тотожність sin²a + cos²a = 1 пов'язує синус і косинус одного кута.",
+        "en": "In a right triangle sine, cosine and tangent of an acute angle are side ratios; the acute angles add up to 90°, and the identity sin²a + cos²a = 1 links sine and cosine of one angle."
+      },
+      "examples": [
+        {"ru": "sin_a = 3/5 → cos_a = 4/5; гипотенуза 10 и sin_a = 1/2 → катет 5", "uk": "sin_a = 3/5 → cos_a = 4/5; гіпотенуза 10 і sin_a = 1/2 → катет 5", "en": "sin_a = 3/5 → cos_a = 4/5; hypotenuse 10 and sin_a = 1/2 → leg 5"}
+      ],
+      "prerequisites": ["mathematics.concept.trigonometric_ratios", "mathematics.concept.pythagoras"],
+      "related": ["mathematics.concept.triangle", "mathematics.concept.powers_and_roots"],
+      "rule_ids": [
+        "mathematics.trigonometry.complementary_angles",
+        "mathematics.trigonometry.tangent_identity",
+        "mathematics.trigonometry.sine_from_cosine",
+        "mathematics.trigonometry.cosine_from_sine",
+        "mathematics.trigonometry.leg_from_hypotenuse_sine",
+        "mathematics.trigonometry.leg_from_hypotenuse_cosine",
+        "mathematics.trigonometry.leg_from_tangent"
+      ],
+      "angles": {
+        "visual": {"ru": "Прямоугольный треугольник с гипотенузой 1: катеты равны sin и cos, поэтому sin² + cos² = 1.", "uk": "Прямокутний трикутник із гіпотенузою 1: катети дорівнюють sin і cos, тому sin² + cos² = 1.", "en": "A right triangle with hypotenuse 1 has legs sin and cos, so sin² + cos² = 1."}
+      }
+    },
+    {
+      "id": "mathematics.concept.motion_problems",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Задачи на движение", "uk": "Задачі на рух", "en": "Motion problems"},
+      "definition": {
+        "ru": "Равномерное движение описывается формулой s = v · t. При встречном движении скорости складываются, при движении вдогонку — вычитаются, а средняя скорость равна всему пути, делённому на всё время.",
+        "uk": "Рівномірний рух описується формулою s = v · t. При зустрічному русі швидкості додаються, при русі навздогін — віднімаються, а середня швидкість дорівнює всьому шляху, поділеному на весь час.",
+        "en": "Uniform motion is described by s = v · t. Speeds add when moving towards each other, subtract when chasing, and average speed is total distance over total time."
+      },
+      "examples": [
+        {"ru": "60 км/ч и 3 ч → 180 км; навстречу 60 и 40 км/ч за 3 ч → 300 км", "uk": "60 км/год і 3 год → 180 км; назустріч 60 і 40 км/год за 3 год → 300 км", "en": "60 km/h for 3 h → 180 km; towards each other 60 and 40 km/h for 3 h → 300 km"}
+      ],
+      "prerequisites": ["mathematics.concept.proportion", "mathematics.concept.fractions"],
+      "related": ["mathematics.concept.work_problems"],
+      "rule_ids": [
+        "mathematics.word_problems.distance",
+        "mathematics.word_problems.meeting_speed",
+        "mathematics.word_problems.pursuit_speed",
+        "mathematics.word_problems.average_speed"
+      ],
+      "angles": {
+        "plain": {"ru": "Путь = скорость × время — всё остальное следствия этой формулы.", "uk": "Шлях = швидкість × час — усе інше наслідки цієї формули.", "en": "Distance = speed × time — everything else follows from it."}
+      }
+    },
+    {
+      "id": "mathematics.concept.work_problems",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Задачи на работу", "uk": "Задачі на роботу", "en": "Work problems"},
+      "definition": {
+        "ru": "Работа равна производительности, умноженной на время: A = p · t. При совместной работе производительности складываются, а всю работу часто принимают за единицу.",
+        "uk": "Робота дорівнює продуктивності, помноженій на час: A = p · t. При спільній роботі продуктивності додаються, а всю роботу часто приймають за одиницю.",
+        "en": "Work equals rate times time: A = p · t. Joint rates add, and the whole job is often taken as one unit."
+      },
+      "examples": [
+        {"ru": "Мастер делает 5 деталей в час за 6 ч → 30 деталей; вдвоём 4 + 6 = 10 в час", "uk": "Майстер робить 5 деталей за годину за 6 год → 30 деталей; удвох 4 + 6 = 10 за годину", "en": "A worker makes 5 parts an hour for 6 h → 30 parts; together 4 + 6 = 10 an hour"}
+      ],
+      "prerequisites": ["mathematics.concept.fraction_operations", "mathematics.concept.proportion"],
+      "related": ["mathematics.concept.motion_problems"],
+      "rule_ids": [
+        "mathematics.word_problems.work_amount",
+        "mathematics.word_problems.joint_rate"
+      ]
+    },
+    {
+      "id": "mathematics.concept.mixtures",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Задачи на смеси и растворы", "uk": "Задачі на суміші та розчини", "en": "Mixture and solution problems"},
+      "definition": {
+        "ru": "Концентрация — это процентное содержание вещества в растворе: c = m_вещества · 100 / m_раствора. При разбавлении количество вещества сохраняется, поэтому c2 = c1 · m1 / m2.",
+        "uk": "Концентрація — це відсотковий вміст речовини в розчині: c = m_речовини · 100 / m_розчину. При розбавленні кількість речовини зберігається, тому c2 = c1 · m1 / m2.",
+        "en": "Concentration is the percentage of solute in a solution: c = solute · 100 / solution. On dilution the amount of solute is conserved, so c2 = c1 · m1 / m2."
+      },
+      "examples": [
+        {"ru": "30 г соли в 200 г раствора → 15%; 20% · 300 г разбавили до 600 г → 10%", "uk": "30 г солі в 200 г розчину → 15%; 20% · 300 г розбавили до 600 г → 10%", "en": "30 g salt in 200 g solution → 15%; 20% · 300 g diluted to 600 g → 10%"}
+      ],
+      "prerequisites": ["mathematics.concept.percent_problems", "mathematics.concept.proportion"],
+      "related": ["mathematics.concept.fractions"],
+      "rule_ids": [
+        "mathematics.word_problems.mixture_concentration",
+        "mathematics.word_problems.mixture_dilution"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "package_id": "mathematics.sequences.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "sequences",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.seq.geometric_ratio.1",
+      "title": { "ru": "Знаменатель геометрической прогрессии", "uk": "Знаменник геометричної прогресії", "en": "Common ratio of a geometric progression" },
+      "statement": {
+        "ru": "В геометрической прогрессии bₙ = 8, bₙ₊₁ = 16. Найдите знаменатель прогрессии.",
+        "uk": "У геометричній прогресії bₙ = 8, bₙ₊₁ = 16. Знайдіть знаменник прогресії.",
+        "en": "In a geometric progression bₙ = 8 and bₙ₊₁ = 16. Find the common ratio."
+      },
+      "model": {
+        "problem_id": "problem-seq-geometric-ratio-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "b_next", "value": 16 }, { "symbol": "b_current", "value": 8 }],
+        "unknowns": [{ "symbol": "q" }],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "parameters": [
+        { "symbol": "b_next", "label": { "ru": "Следующий член", "uk": "Наступний член", "en": "Next term" }, "min": "2", "max": "48", "step": "2" },
+        { "symbol": "b_current", "label": { "ru": "Текущий член", "uk": "Поточний член", "en": "Current term" }, "min": "2", "max": "16", "step": "2" }
+      ],
+      "expected_answer": { "q": "2" },
+      "difficulty": 1,
+      "tags": ["geometric_progression", "ratio"]
+    },
+    {
+      "id": "problem.seq.geometric_term_next.1",
+      "title": { "ru": "Следующий член прогрессии", "uk": "Наступний член прогресії", "en": "Next term of a progression" },
+      "statement": {
+        "ru": "Первый член геометрической прогрессии равен 5, знаменатель равен 3. Найдите следующий член.",
+        "uk": "Перший член геометричної прогресії дорівнює 5, знаменник дорівнює 3. Знайдіть наступний член.",
+        "en": "The first term of a geometric progression is 5 and the common ratio is 3. Find the next term."
+      },
+      "model": {
+        "problem_id": "problem-seq-term-next-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "term", "value": 5 }, { "symbol": "ratio", "value": 3 }],
+        "unknowns": [{ "symbol": "next_term" }],
+        "equations": [],
+        "requested_outputs": ["next_term"]
+      },
+      "parameters": [
+        { "symbol": "term", "label": { "ru": "Текущий член", "uk": "Поточний член", "en": "Current term" }, "min": "1", "max": "20", "step": "1" },
+        { "symbol": "ratio", "label": { "ru": "Знаменатель", "uk": "Знаменник", "en": "Ratio" }, "min": "2", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "next_term": "15" },
+      "difficulty": 1,
+      "tags": ["geometric_progression", "next_term"]
+    },
+    {
+      "id": "problem.seq.geometric_sum_infinite.1",
+      "title": { "ru": "Сумма бесконечной прогрессии", "uk": "Сума нескінченної прогресії", "en": "Sum of an infinite progression" },
+      "statement": {
+        "ru": "Найдите сумму бесконечной геометрической прогрессии с первым членом 8 и знаменателем 1/2.",
+        "uk": "Знайдіть суму нескінченної геометричної прогресії з першим членом 8 і знаменником 1/2.",
+        "en": "Find the sum of the infinite geometric progression with first term 8 and common ratio 1/2."
+      },
+      "model": {
+        "problem_id": "problem-seq-sum-infinite-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "b_1", "value": 8 }, { "symbol": "q", "value": "0.5" }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "b_1", "label": { "ru": "Первый член", "uk": "Перший член", "en": "First term" }, "min": "1", "max": "30", "step": "1" },
+        { "symbol": "q", "label": { "ru": "Знаменатель", "uk": "Знаменник", "en": "Ratio" }, "min": "0.1", "max": "0.8", "step": "0.1" }
+      ],
+      "expected_answer": { "S": "16" },
+      "difficulty": 2,
+      "tags": ["geometric_progression", "infinite_sum"]
+    },
+    {
+      "id": "problem.seq.geometric_mean.1",
+      "title": { "ru": "Среднее геометрическое", "uk": "Середнє геометричне", "en": "Geometric mean" },
+      "statement": {
+        "ru": "Найдите среднее геометрическое чисел 4 и 16.",
+        "uk": "Знайдіть середнє геометричне чисел 4 і 16.",
+        "en": "Find the geometric mean of 4 and 16."
+      },
+      "model": {
+        "problem_id": "problem-seq-geometric-mean-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "first", "value": 4 }, { "symbol": "third", "value": 16 }],
+        "unknowns": [{ "symbol": "mid" }],
+        "equations": [],
+        "requested_outputs": ["mid"]
+      },
+      "parameters": [
+        { "symbol": "first", "label": { "ru": "Первое число", "uk": "Перше число", "en": "First number" }, "min": "1", "max": "16", "step": "1" },
+        { "symbol": "third", "label": { "ru": "Третье число", "uk": "Третє число", "en": "Third number" }, "min": "1", "max": "36", "step": "1" }
+      ],
+      "expected_answer": { "mid": "8" },
+      "difficulty": 1,
+      "tags": ["geometric_mean", "roots"]
+    },
+    {
+      "id": "problem.seq.geometric_term_next.2",
+      "title": { "ru": "Рост бактерий", "uk": "Ріст бактерій", "en": "Bacteria growth" },
+      "statement": {
+        "ru": "Число бактерий каждую минуту удваивается. Сейчас их 12. Сколько их станет через минуту?",
+        "uk": "Кількість бактерій щохвилини подвоюється. Зараз їх 12. Скільки їх стане через хвилину?",
+        "en": "The number of bacteria doubles every minute. Now there are 12. How many will there be in a minute?"
+      },
+      "model": {
+        "problem_id": "problem-seq-term-next-2",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "term", "value": 12 }, { "symbol": "ratio", "value": 2 }],
+        "unknowns": [{ "symbol": "next_term" }],
+        "equations": [],
+        "requested_outputs": ["next_term"]
+      },
+      "parameters": [
+        { "symbol": "term", "label": { "ru": "Сейчас бактерий", "uk": "Зараз бактерій", "en": "Bacteria now" }, "min": "2", "max": "50", "step": "2" },
+        { "symbol": "ratio", "label": { "ru": "Во сколько раз растёт", "uk": "У скільки разів зростає", "en": "Growth factor" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "next_term": "24" },
+      "difficulty": 1,
+      "tags": ["geometric_progression", "word_problem"]
+    }
+  ]
+}

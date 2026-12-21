@@ -1,0 +1,244 @@
+{
+  "package_id": "mathematics.trigonometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "trigonometry",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.trigonometry.complementary_angles",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Второй острый угол прямоугольного треугольника",
+      "description": "Сумма острых углов прямоугольного треугольника равна 90°: beta = 90 - alpha.",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "description": "Первый острый угол, в градусах"}
+      ],
+      "outputs": [
+        {"symbol": "beta", "type": "scalar", "description": "Второй острый угол, в градусах"}
+      ],
+      "expression": "beta = 90 - alpha",
+      "preconditions": ["alpha > 0", "alpha < 90"],
+      "constraints": [],
+      "inverse_forms": [
+        "alpha = 90 - beta"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.complementary_angles",
+      "explanation_data": {"rule": "beta = 90 - alpha"},
+      "golden_examples": [
+        {"name": "alpha = 30", "inputs": {"alpha": 30}, "expected": {"beta": 60}},
+        {"name": "alpha = 45", "inputs": {"alpha": 45}, "expected": {"beta": 45}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.tangent_identity",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Тангенс через синус и косинус",
+      "description": "Тангенс острого угла равен отношению синуса к косинусу: tan_a = sin_a / cos_a.",
+      "inputs": [
+        {"symbol": "sin_a", "type": "scalar", "description": "Синус угла"},
+        {"symbol": "cos_a", "type": "scalar", "description": "Косинус угла"}
+      ],
+      "outputs": [
+        {"symbol": "tan_a", "type": "scalar", "description": "Тангенс угла"}
+      ],
+      "expression": "tan_a = sin_a / cos_a",
+      "preconditions": ["sin_a > 0", "cos_a > 0"],
+      "constraints": ["cos_a != 0", "tan_a != 0"],
+      "inverse_forms": [
+        "sin_a = tan_a * cos_a",
+        "cos_a = sin_a / tan_a"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.tangent_identity",
+      "explanation_data": {"rule": "tan_a = sin_a / cos_a"},
+      "golden_examples": [
+        {"name": "sin = 3/5, cos = 4/5", "inputs": {"sin_a": "3/5", "cos_a": "4/5"}, "expected": {"tan_a": "3/4"}},
+        {"name": "sin = 5/13, cos = 12/13", "inputs": {"sin_a": "5/13", "cos_a": "12/13"}, "expected": {"tan_a": "5/12"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.sine_from_cosine",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Синус по косинусу (основное тригонометрическое тождество)",
+      "description": "Для острого угла sin_alpha = sqrt(1 - cos_alpha ^ 2).",
+      "inputs": [
+        {"symbol": "cos_alpha", "type": "scalar", "description": "Косинус острого угла"}
+      ],
+      "outputs": [
+        {"symbol": "sin_alpha", "type": "scalar", "description": "Синус угла"}
+      ],
+      "expression": "sin_alpha = sqrt(1 - cos_alpha ^ 2)",
+      "preconditions": ["cos_alpha > 0", "cos_alpha < 1"],
+      "constraints": [],
+      "inverse_forms": [
+        "cos_alpha = sqrt(1 - sin_alpha ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.sine_from_cosine",
+      "explanation_data": {"rule": "sin_alpha = sqrt(1 - cos_alpha ^ 2)"},
+      "golden_examples": [
+        {"name": "cos = 3/5", "inputs": {"cos_alpha": "3/5"}, "expected": {"sin_alpha": "4/5"}},
+        {"name": "cos = 5/13", "inputs": {"cos_alpha": "5/13"}, "expected": {"sin_alpha": "12/13"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.cosine_from_sine",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Косинус по синусу (основное тригонометрическое тождество)",
+      "description": "Для острого угла cos_a = sqrt(1 - sin_a ^ 2).",
+      "inputs": [
+        {"symbol": "sin_a", "type": "scalar", "description": "Синус острого угла"}
+      ],
+      "outputs": [
+        {"symbol": "cos_a", "type": "scalar", "description": "Косинус угла"}
+      ],
+      "expression": "cos_a = sqrt(1 - sin_a ^ 2)",
+      "preconditions": ["sin_a > 0", "sin_a < 1"],
+      "constraints": [],
+      "inverse_forms": [
+        "sin_a = sqrt(1 - cos_a ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.cosine_from_sine",
+      "explanation_data": {"rule": "cos_a = sqrt(1 - sin_a ^ 2)"},
+      "golden_examples": [
+        {"name": "sin = 3/5", "inputs": {"sin_a": "3/5"}, "expected": {"cos_a": "4/5"}},
+        {"name": "sin = 5/13", "inputs": {"sin_a": "5/13"}, "expected": {"cos_a": "12/13"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.leg_from_hypotenuse_sine",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Катет через гипотенузу и синус",
+      "description": "Противолежащий катет равен гипотенузе, умноженной на синус угла: opposite = hypotenuse * sin_a.",
+      "inputs": [
+        {"symbol": "hypotenuse", "type": "scalar", "description": "Гипотенуза"},
+        {"symbol": "sin_a", "type": "scalar", "description": "Синус угла, противолежащего катету"}
+      ],
+      "outputs": [
+        {"symbol": "opposite", "type": "scalar", "description": "Противолежащий катет"}
+      ],
+      "expression": "opposite = hypotenuse * sin_a",
+      "preconditions": ["hypotenuse > 0", "sin_a > 0"],
+      "constraints": ["sin_a != 0", "hypotenuse != 0"],
+      "inverse_forms": [
+        "hypotenuse = opposite / sin_a",
+        "sin_a = opposite / hypotenuse"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.leg_from_hypotenuse_sine",
+      "explanation_data": {"rule": "opposite = hypotenuse * sin_a"},
+      "golden_examples": [
+        {"name": "гипотенуза 10, sin = 1/2", "inputs": {"hypotenuse": 10, "sin_a": "1/2"}, "expected": {"opposite": 5}},
+        {"name": "гипотенуза 13, sin = 5/13", "inputs": {"hypotenuse": 13, "sin_a": "5/13"}, "expected": {"opposite": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.leg_from_hypotenuse_cosine",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Катет через гипотенузу и косинус",
+      "description": "Прилежащий катет равен гипотенузе, умноженной на косинус угла: adjacent = hypotenuse * cos_a.",
+      "inputs": [
+        {"symbol": "hypotenuse", "type": "scalar", "description": "Гипотенуза"},
+        {"symbol": "cos_a", "type": "scalar", "description": "Косинус угла, прилежащего к катету"}
+      ],
+      "outputs": [
+        {"symbol": "adjacent", "type": "scalar", "description": "Прилежащий катет"}
+      ],
+      "expression": "adjacent = hypotenuse * cos_a",
+      "preconditions": ["hypotenuse > 0", "cos_a > 0"],
+      "constraints": ["cos_a != 0", "hypotenuse != 0"],
+      "inverse_forms": [
+        "hypotenuse = adjacent / cos_a",
+        "cos_a = adjacent / hypotenuse"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.leg_from_hypotenuse_cosine",
+      "explanation_data": {"rule": "adjacent = hypotenuse * cos_a"},
+      "golden_examples": [
+        {"name": "гипотенуза 10, cos = 1/2", "inputs": {"hypotenuse": 10, "cos_a": "1/2"}, "expected": {"adjacent": 5}},
+        {"name": "гипотенуза 13, cos = 12/13", "inputs": {"hypotenuse": 13, "cos_a": "12/13"}, "expected": {"adjacent": 12}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.leg_from_tangent",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Катет через катет и тангенс",
+      "description": "Противолежащий катет равен прилежащему, умноженному на тангенс: opposite = adjacent * tan_a.",
+      "inputs": [
+        {"symbol": "adjacent", "type": "scalar", "description": "Прилежащий катет"},
+        {"symbol": "tan_a", "type": "scalar", "description": "Тангенс угла"}
+      ],
+      "outputs": [
+        {"symbol": "opposite", "type": "scalar", "description": "Противолежащий катет"}
+      ],
+      "expression": "opposite = adjacent * tan_a",
+      "preconditions": ["adjacent > 0", "tan_a > 0"],
+      "constraints": ["tan_a != 0", "adjacent != 0"],
+      "inverse_forms": [
+        "adjacent = opposite / tan_a",
+        "tan_a = opposite / adjacent"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.leg_from_tangent",
+      "explanation_data": {"rule": "opposite = adjacent * tan_a"},
+      "golden_examples": [
+        {"name": "катет 8, tan = 1/2", "inputs": {"adjacent": 8, "tan_a": "1/2"}, "expected": {"opposite": 4}},
+        {"name": "катет 5, tan = 2", "inputs": {"adjacent": 5, "tan_a": 2}, "expected": {"opposite": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

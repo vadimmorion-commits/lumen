@@ -1,10 +1,11 @@
 pub mod app;
 pub mod golden;
+pub mod problems;
 
 use std::path::{Path, PathBuf};
 use std::sync::Arc;
 
-use lumen_core::domain::DomainModule;
+use lumen_core::domain::{DomainModule, OperationSpec};
 use lumen_core::limits::Limits;
 use lumen_core::model::ProblemModel;
 use lumen_core::trace::{CandidateSolution, VerificationReport, VerificationStatus};
@@ -13,7 +14,9 @@ use lumen_knowledge::{
     load_concepts_dir, load_explanations_dir, load_package, ConceptPackage, ExplanationPackage,
     KnowledgeError, KnowledgeSnapshot,
 };
+use lumen_chemistry::ChemistryDomain;
 use lumen_math::MathDomain;
+use lumen_physics::PhysicsDomain;
 use lumen_solver::{normalize_domain, solve, SolverContext};
 use serde::Serialize;
 
@@ -45,11 +48,37 @@ pub fn find_workspace_root() -> PathBuf {
     cwd
 }
 
+pub const DOMAIN_IDS: &[&str] = &["mathematics", "physics", "chemistry"];
+
 pub fn domain_for(name: &str) -> Option<Arc<dyn DomainModule>> {
     match normalize_domain(name).as_str() {
         "mathematics" => Some(Arc::new(MathDomain::new())),
+        "physics" => Some(Arc::new(PhysicsDomain::new())),
+        "chemistry" => Some(Arc::new(ChemistryDomain::new())),
         _ => None,
     }
+}
+
+pub fn domain_for_id(name: &str) -> &'static str {
+    match normalize_domain(name).as_str() {
+        "mathematics" => "mathematics",
+        "physics" => "physics",
+        "chemistry" => "chemistry",
+        _ => "mathematics",
+    }
+}
+
+pub fn has_knowledge(root: &Path, domain: &dyn DomainModule) -> bool {
+    domain.knowledge_paths().iter().any(|relative| {
+        let directory = root.join(relative);
+        std::fs::read_dir(&directory)
+            .map(|entries| {
+                entries.flatten().any(|entry| {
+                    entry.path().extension().and_then(|extension| extension.to_str()) == Some("json")
+                })
+            })
+            .unwrap_or(false)
+    })
 }
 
 pub fn domain_for_problem(problem: &ProblemModel) -> Option<Arc<dyn DomainModule>> {
@@ -60,57 +89,106 @@ pub fn load_domain_knowledge(
     root: &Path,
     domain: &dyn DomainModule,
 ) -> Result<KnowledgeSnapshot, KnowledgeError> {
-    let paths = domain.knowledge_paths();
-    if paths.is_empty() {
+    load_domains_knowledge(root, &[domain])
+}
+
+pub fn load_all_domains() -> Vec<Arc<dyn DomainModule>> {
+    DOMAIN_IDS
+        .iter()
+        .filter_map(|id| domain_for(id))
+        .collect()
+}
+
+pub fn load_all_knowledge(root: &Path) -> Result<KnowledgeSnapshot, KnowledgeError> {
+    let domains = load_all_domains();
+    let present: Vec<&dyn DomainModule> = domains
+        .iter()
+        .filter(|domain| has_knowledge(root, domain.as_ref()))
+        .map(|domain| domain.as_ref())
+        .collect();
+    if present.is_empty() {
         return Ok(KnowledgeSnapshot::empty());
     }
-    let allowed = domain.operations();
-    let mut packages = Vec::new();
-    for relative in paths {
-        let directory = root.join(&relative);
-        let read_dir = std::fs::read_dir(&directory)
-            .map_err(|error| KnowledgeError::Io(format!("{}: {error}", directory.display())))?;
-        let mut files: Vec<PathBuf> = Vec::new();
-        for entry in read_dir {
-            let entry = entry?;
-            let path = entry.path();
-            if path.extension().and_then(|extension| extension.to_str()) == Some("json") {
-                files.push(path);
+    load_domains_knowledge(root, &present)
+}
+
+fn union_operations(domains: &[&dyn DomainModule]) -> Vec<OperationSpec> {
+    let mut operations: Vec<OperationSpec> = Vec::new();
+    for domain in domains {
+        for operation in domain.operations() {
+            let exists = operations
+                .iter()
+                .any(|known| known.id == operation.id && known.version == operation.version);
+            if !exists {
+                operations.push(operation);
             }
         }
-        files.sort();
-        for path in files {
-            packages.push(load_package(&path, &allowed)?);
+    }
+    operations
+}
+
+fn load_domains_knowledge(
+    root: &Path,
+    domains: &[&dyn DomainModule],
+) -> Result<KnowledgeSnapshot, KnowledgeError> {
+    let mut packages = Vec::new();
+    for domain in domains {
+        let allowed = domain.operations();
+        for relative in domain.knowledge_paths() {
+            let directory = root.join(&relative);
+            let read_dir = std::fs::read_dir(&directory)
+                .map_err(|error| KnowledgeError::Io(format!("{}: {error}", directory.display())))?;
+            let mut files: Vec<PathBuf> = Vec::new();
+            for entry in read_dir {
+                let entry = entry?;
+                let path = entry.path();
+                if path.extension().and_then(|extension| extension.to_str()) == Some("json") {
+                    files.push(path);
+                }
+            }
+            files.sort();
+            for path in files {
+                packages.push(load_package(&path, &allowed)?);
+            }
         }
     }
     if packages.is_empty() {
+        let names = domains
+            .iter()
+            .map(|domain| domain.id())
+            .collect::<Vec<_>>()
+            .join(", ");
         return Err(KnowledgeError::Io(format!(
-            "no knowledge packages found for domain '{}'",
-            domain.id()
+            "no knowledge packages found for domain '{names}'"
         )));
     }
     let mut snapshot = KnowledgeSnapshot::from_packages(packages)?;
     check_depends_on_graph(&snapshot.rules)?;
     let mut concept_packages: Vec<ConceptPackage> = Vec::new();
-    for relative in domain.concept_paths() {
-        let directory = root.join(&relative);
-        if !directory.is_dir() {
-            continue;
+    for domain in domains {
+        for relative in domain.concept_paths() {
+            let directory = root.join(&relative);
+            if !directory.is_dir() {
+                continue;
+            }
+            concept_packages.extend(load_concepts_dir(&directory)?);
         }
-        concept_packages.extend(load_concepts_dir(&directory)?);
     }
     if !concept_packages.is_empty() {
         snapshot = snapshot.with_concepts(&concept_packages)?;
     }
     let mut explanation_packages: Vec<ExplanationPackage> = Vec::new();
-    for relative in domain.explanation_paths() {
-        let directory = root.join(&relative);
-        if !directory.is_dir() {
-            continue;
+    for domain in domains {
+        for relative in domain.explanation_paths() {
+            let directory = root.join(&relative);
+            if !directory.is_dir() {
+                continue;
+            }
+            explanation_packages.extend(load_explanations_dir(&directory)?);
         }
-        explanation_packages.extend(load_explanations_dir(&directory)?);
     }
     if !explanation_packages.is_empty() {
+        let allowed = union_operations(domains);
         snapshot = snapshot.with_explanations(&explanation_packages, &allowed)?;
     }
     Ok(snapshot)
@@ -189,29 +267,33 @@ pub fn validate_knowledge(root: &Path) -> Result<Vec<KnowledgeSummary>, String> 
     }
 
     let mut summaries = Vec::new();
-    let math_domain = MathDomain::new();
-    let snapshot = load_domain_knowledge(root, &math_domain)
-        .map_err(|error| format!("mathematics knowledge: {error}"))?;
-    summaries.push(KnowledgeSummary {
-        domain: math_domain.id().to_string(),
-        snapshot_version: snapshot.version.clone(),
-        snapshot_checksum: snapshot.checksum.clone(),
-        rule_count: snapshot.rule_count(),
-        concept_count: snapshot.concept_count(),
-        explanation_count: snapshot.explanation_count(),
-        packages: snapshot
-            .packages
-            .iter()
-            .map(|package| PackageSummary {
-                package_id: package.package_id.clone(),
-                version: package.version.clone(),
-                domain: package.domain.clone(),
-                topic: package.topic.clone(),
-                rule_count: package.rule_count,
-                checksum: package.checksum.clone(),
-            })
-            .collect(),
-    });
+    for domain in load_all_domains() {
+        if domain.id() != "mathematics" && !has_knowledge(root, domain.as_ref()) {
+            continue;
+        }
+        let snapshot = load_domain_knowledge(root, domain.as_ref())
+            .map_err(|error| format!("{} knowledge: {error}", domain.id()))?;
+        summaries.push(KnowledgeSummary {
+            domain: domain.id().to_string(),
+            snapshot_version: snapshot.version.clone(),
+            snapshot_checksum: snapshot.checksum.clone(),
+            rule_count: snapshot.rule_count(),
+            concept_count: snapshot.concept_count(),
+            explanation_count: snapshot.explanation_count(),
+            packages: snapshot
+                .packages
+                .iter()
+                .map(|package| PackageSummary {
+                    package_id: package.package_id.clone(),
+                    version: package.version.clone(),
+                    domain: package.domain.clone(),
+                    topic: package.topic.clone(),
+                    rule_count: package.rule_count,
+                    checksum: package.checksum.clone(),
+                })
+                .collect(),
+        });
+    }
     Ok(summaries)
 }
 

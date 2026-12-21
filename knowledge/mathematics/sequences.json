@@ -1,0 +1,148 @@
+{
+  "package_id": "mathematics.sequences",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "sequences",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.sequences.geometric_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Знаменатель геометрической прогрессии",
+      "description": "Знаменатель геометрической прогрессии равен отношению следующего члена к предыдущему: q = b_next / b_current.",
+      "inputs": [
+        {"symbol": "b_next", "type": "scalar", "description": "Следующий член прогрессии"},
+        {"symbol": "b_current", "type": "scalar", "description": "Предыдущий член прогрессии"}
+      ],
+      "outputs": [
+        {"symbol": "q", "type": "scalar", "description": "Знаменатель прогрессии"}
+      ],
+      "expression": "q = b_next / b_current",
+      "preconditions": ["b_current > 0", "b_next > 0"],
+      "constraints": ["b_current != 0"],
+      "inverse_forms": [
+        "b_next = q * b_current",
+        "b_current = b_next / q"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_ratio",
+      "explanation_data": {"rule": "q = b_next / b_current"},
+      "golden_examples": [
+        {"name": "b_next = 12, b_current = 4", "inputs": {"b_next": 12, "b_current": 4}, "expected": {"q": 3}},
+        {"name": "b_next = 6, b_current = 9", "inputs": {"b_next": 6, "b_current": 9}, "expected": {"q": "2/3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.sequences.geometric_term_next",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Следующий член геометрической прогрессии",
+      "description": "Каждый следующий член геометрической прогрессии равен предыдущему, умноженному на знаменатель: next_term = term * ratio.",
+      "inputs": [
+        {"symbol": "term", "type": "scalar", "description": "Предыдущий член прогрессии"},
+        {"symbol": "ratio", "type": "scalar", "description": "Знаменатель прогрессии"}
+      ],
+      "outputs": [
+        {"symbol": "next_term", "type": "scalar", "description": "Следующий член прогрессии"}
+      ],
+      "expression": "next_term = term * ratio",
+      "preconditions": ["term > 0", "ratio > 0"],
+      "constraints": ["ratio != 0", "term != 0"],
+      "inverse_forms": [
+        "term = next_term / ratio",
+        "ratio = next_term / term"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_term_next",
+      "explanation_data": {"rule": "next_term = term * ratio"},
+      "golden_examples": [
+        {"name": "term = 3, ratio = 4", "inputs": {"term": 3, "ratio": 4}, "expected": {"next_term": 12}},
+        {"name": "term = 8, ratio = 1/2", "inputs": {"term": 8, "ratio": "1/2"}, "expected": {"next_term": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.sequences.geometric_sum_infinite",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сумма бесконечно убывающей геометрической прогрессии",
+      "description": "Сумма бесконечной геометрической прогрессии при |q| < 1: S = b_1 / (1 - q).",
+      "inputs": [
+        {"symbol": "b_1", "type": "scalar", "description": "Первый член прогрессии"},
+        {"symbol": "q", "type": "scalar", "description": "Знаменатель прогрессии (|q| < 1)"}
+      ],
+      "outputs": [
+        {"symbol": "S", "type": "scalar", "description": "Сумма прогрессии"}
+      ],
+      "expression": "S = b_1 / (1 - q)",
+      "preconditions": ["q < 1", "q > -1", "b_1 > 0"],
+      "constraints": ["S != 0", "q != 1", "q != -1"],
+      "inverse_forms": [
+        "b_1 = S * (1 - q)",
+        "q = 1 - b_1 / S"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_sum_infinite",
+      "explanation_data": {"rule": "S = b_1 / (1 - q)"},
+      "golden_examples": [
+        {"name": "b_1 = 8, q = 1/2", "inputs": {"b_1": 8, "q": "1/2"}, "expected": {"S": 16}},
+        {"name": "b_1 = 6, q = 1/3", "inputs": {"b_1": 6, "q": "1/3"}, "expected": {"S": 9}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.sequences.geometric_mean",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Среднее геометрическое",
+      "description": "Средний член геометрической прогрессии по двум соседним: mid = sqrt(first * third).",
+      "inputs": [
+        {"symbol": "first", "type": "scalar", "description": "Первый член"},
+        {"symbol": "third", "type": "scalar", "description": "Третий член"}
+      ],
+      "outputs": [
+        {"symbol": "mid", "type": "scalar", "description": "Средний член (среднее геометрическое)"}
+      ],
+      "expression": "mid = sqrt(first * third)",
+      "preconditions": ["first > 0", "third > 0"],
+      "constraints": ["first != 0", "third != 0"],
+      "inverse_forms": [
+        "first = mid ^ 2 / third",
+        "third = mid ^ 2 / first"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_mean",
+      "explanation_data": {"rule": "mid = sqrt(first * third)"},
+      "golden_examples": [
+        {"name": "first = 4, third = 9", "inputs": {"first": 4, "third": 9}, "expected": {"mid": 6}},
+        {"name": "first = 2, third = 8", "inputs": {"first": 2, "third": 8}, "expected": {"mid": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

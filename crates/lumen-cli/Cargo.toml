@@ -23,4 +23,6 @@ lumen-knowledge = { path = "../lumen-knowledge" }
 lumen-solver = { path = "../lumen-solver" }
 lumen-verify = { path = "../lumen-verify" }
 lumen-math = { path = "../lumen-math" }
+lumen-physics = { path = "../lumen-physics" }
+lumen-chemistry = { path = "../lumen-chemistry" }
 lumen-explain = { path = "../lumen-explain" }

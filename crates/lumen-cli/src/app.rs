@@ -1,10 +1,10 @@
 use std::collections::BTreeMap;
 use std::io::{Read, Write};
-use std::net::{TcpListener, TcpStream};
+use std::net::{SocketAddr, TcpListener, TcpStream};
 use std::path::Path;
 use std::process::Command;
-use std::sync::Arc;
-use std::time::Duration;
+use std::sync::{Arc, Mutex};
+use std::time::{Duration, Instant};
 
 use lumen_core::limits::Limits;
 use lumen_core::model::ProblemModel;
@@ -18,13 +18,15 @@ use lumen_knowledge::KnowledgeSnapshot;
 use serde_json::{json, Value as JsonValue};
 
 use crate::golden::{golden_files, GoldenCase, GoldenFile};
+use crate::problems::{apply_parameters, load_problem_library, ProblemLibrary};
 use crate::{
-    domain_for, domain_for_problem, load_domain_knowledge, solve_and_verify, status_label,
-    SolveOutcome,
+    domain_for_id, domain_for_problem, load_all_knowledge, solve_and_verify, status_label,
+    SolveOutcome, DOMAIN_IDS,
 };
 
 pub const DEFAULT_PORT: u16 = 4317;
 const PORT_ATTEMPTS: u16 = 20;
+pub const SHUTDOWN_GRACE: Duration = Duration::from_millis(2500);
 const MAX_HEADER_BYTES: usize = 64 * 1024;
 const MAX_BODY_BYTES: usize = 256 * 1024;
 
@@ -40,18 +42,24 @@ const TOPIC_ORDER: [&str; 4] = [
     "geometry_stereometry",
 ];
 
+#[derive(Debug, Default)]
+struct ServerActivity {
+    last_request: Option<Instant>,
+    shutdown_requested: Option<Instant>,
+}
+
 pub struct AppState {
     knowledge: KnowledgeSnapshot,
     examples: Vec<GoldenCase>,
+    problems: ProblemLibrary,
     bootstrap: JsonValue,
+    activity: Mutex<ServerActivity>,
 }
 
 impl AppState {
     pub fn load(root: &Path) -> Result<Self, String> {
-        let domain = domain_for("mathematics")
-            .ok_or_else(|| "mathematics domain is not available".to_string())?;
-        let knowledge = load_domain_knowledge(root, domain.as_ref())
-            .map_err(|error| format!("cannot load mathematics knowledge: {error}"))?;
+        let knowledge = load_all_knowledge(root)
+            .map_err(|error| format!("cannot load domain knowledge: {error}"))?;
         let mut examples = Vec::new();
         for path in golden_files(root)? {
             let text = std::fs::read_to_string(&path)
@@ -60,16 +68,59 @@ impl AppState {
                 .map_err(|error| format!("cannot parse {}: {error}", path.display()))?;
             examples.extend(golden.cases);
         }
-        let bootstrap = build_bootstrap(&knowledge, &examples);
+        let problems = load_problem_library(root)
+            .map_err(|error| format!("cannot load problem library: {error}"))?;
+        let bootstrap = build_bootstrap(&knowledge, &examples, &problems);
         Ok(Self {
             knowledge,
             examples,
+            problems,
             bootstrap,
+            activity: Mutex::new(ServerActivity::default()),
         })
     }
 
     fn example(&self, id: &str) -> Option<&GoldenCase> {
         self.examples.iter().find(|case| case.id == id)
+    }
+
+    fn touch_at(&self, now: Instant) {
+        if let Ok(mut activity) = self.activity.lock() {
+            activity.last_request = Some(now);
+            if activity
+                .shutdown_requested
+                .map(|requested| now > requested)
+                .unwrap_or(false)
+            {
+                activity.shutdown_requested = None;
+            }
+        }
+    }
+
+    fn touch(&self) {
+        self.touch_at(Instant::now());
+    }
+
+    fn request_shutdown(&self) {
+        if let Ok(mut activity) = self.activity.lock() {
+            if activity.shutdown_requested.is_none() {
+                activity.shutdown_requested = Some(Instant::now());
+            }
+        }
+    }
+
+    fn should_exit_at(&self, now: Instant) -> bool {
+        let Ok(activity) = self.activity.lock() else {
+            return false;
+        };
+        let Some(requested) = activity.shutdown_requested else {
+            return false;
+        };
+        let quiet_since_close = activity
+            .last_request
+            .map(|last| last <= requested)
+            .unwrap_or(true);
+        quiet_since_close && now.duration_since(requested) >= SHUTDOWN_GRACE
     }
 }
 
@@ -78,7 +129,7 @@ fn topic_root(topic: &str) -> &str {
 }
 
 fn topic_label(topic: &str) -> JsonValue {
-    match topic {
+    match topic_root(topic) {
         "arithmetic" => json!({"ru": "Арифметика", "uk": "Арифметика", "en": "Arithmetic"}),
         "algebra" => json!({"ru": "Алгебра", "uk": "Алгебра", "en": "Algebra"}),
         "geometry_planimetry" => {
@@ -86,6 +137,18 @@ fn topic_label(topic: &str) -> JsonValue {
         }
         "geometry_stereometry" => {
             json!({"ru": "Стереометрия", "uk": "Стереометрія", "en": "Solid geometry"})
+        }
+        "fractions" => json!({"ru": "Дроби", "uk": "Дроби", "en": "Fractions"}),
+        "percent" => json!({"ru": "Проценты", "uk": "Відсотки", "en": "Percent"}),
+        "powers_roots" => {
+            json!({"ru": "Степени и корни", "uk": "Степені та корені", "en": "Powers and roots"})
+        }
+        "sequences" => json!({"ru": "Прогрессии", "uk": "Прогресії", "en": "Progressions"}),
+        "trigonometry" => {
+            json!({"ru": "Тригонометрия", "uk": "Тригонометрія", "en": "Trigonometry"})
+        }
+        "word_problems" => {
+            json!({"ru": "Текстовые задачи", "uk": "Текстові задачі", "en": "Word problems"})
         }
         other => json!({"ru": other, "uk": other, "en": other}),
     }
@@ -95,9 +158,13 @@ fn topic_input_schema(knowledge: &KnowledgeSnapshot, topic: &str) -> JsonValue {
     let mut quantities: Vec<JsonValue> = Vec::new();
     let mut index: BTreeMap<String, usize> = BTreeMap::new();
     let mut rules: Vec<JsonValue> = Vec::new();
+    let mut subject_domain = false;
     for rule in &knowledge.rules {
         if topic_root(&rule.topic) != topic {
             continue;
+        }
+        if domain_for_id(&rule.domain) != "mathematics" {
+            subject_domain = true;
         }
         for symbol in rule.inputs.iter().chain(rule.outputs.iter()) {
             let description = symbol.description.trim();
@@ -138,18 +205,39 @@ fn topic_input_schema(knowledge: &KnowledgeSnapshot, topic: &str) -> JsonValue {
     json!({
         "quantities": quantities,
         "rules": rules,
-        "supports_equations": topic == "algebra",
+        "supports_equations": topic == "algebra" || subject_domain,
         "supports_inequalities": topic == "algebra",
-        "supports_units": false,
+        "supports_units": subject_domain,
     })
 }
 
-fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> JsonValue {
+fn subject_label(domain: &str) -> JsonValue {
+    match domain {
+        "mathematics" => json!({"ru": "Математика", "uk": "Математика", "en": "Mathematics"}),
+        "physics" => json!({"ru": "Физика", "uk": "Фізика", "en": "Physics"}),
+        "chemistry" => json!({"ru": "Химия", "uk": "Хімія", "en": "Chemistry"}),
+        other => json!({"ru": other, "uk": other, "en": other}),
+    }
+}
+
+fn build_bootstrap(
+    knowledge: &KnowledgeSnapshot,
+    examples: &[GoldenCase],
+    problems: &ProblemLibrary,
+) -> JsonValue {
     let mut topic_counts: BTreeMap<String, usize> = BTreeMap::new();
+    let mut topic_domains: BTreeMap<String, String> = BTreeMap::new();
     for case in examples {
-        *topic_counts
-            .entry(topic_root(&case.model.topic).to_string())
-            .or_insert(0) += 1;
+        let root = topic_root(&case.model.topic).to_string();
+        *topic_counts.entry(root.clone()).or_insert(0) += 1;
+        topic_domains
+            .entry(root)
+            .or_insert_with(|| domain_for_id(&case.model.domain).to_string());
+    }
+    for rule in &knowledge.rules {
+        topic_domains
+            .entry(topic_root(&rule.topic).to_string())
+            .or_insert_with(|| domain_for_id(&rule.domain).to_string());
     }
     let mut topics: Vec<JsonValue> = TOPIC_ORDER
         .iter()
@@ -157,6 +245,7 @@ fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> Js
             topic_counts.get(*id).map(|count| {
                 json!({
                     "id": id,
+                    "domain": topic_domains.get(*id).cloned().unwrap_or_else(|| "mathematics".to_string()),
                     "label": topic_label(id),
                     "count": count,
                     "input_schema": topic_input_schema(knowledge, id),
@@ -168,12 +257,64 @@ fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> Js
         if !TOPIC_ORDER.contains(&id.as_str()) {
             topics.push(json!({
                 "id": id,
+                "domain": topic_domains.get(id).cloned().unwrap_or_else(|| "mathematics".to_string()),
                 "label": topic_label(id),
                 "count": count,
                 "input_schema": topic_input_schema(knowledge, id),
             }));
         }
     }
+
+    let subjects_json: Vec<JsonValue> = DOMAIN_IDS
+        .iter()
+        .map(|domain| {
+            let id = *domain;
+            let topic_count = topic_counts
+                .keys()
+                .filter(|topic| {
+                    topic_domains
+                        .get(*topic)
+                        .map(|owner| owner == id)
+                        .unwrap_or(false)
+                })
+                .count();
+            let rule_count = knowledge
+                .rules
+                .iter()
+                .filter(|rule| domain_for_id(&rule.domain) == id)
+                .count();
+            let concept_count = knowledge
+                .concepts
+                .iter()
+                .filter(|concept| domain_for_id(&concept.domain) == id)
+                .count();
+            let explanation_count = knowledge
+                .explanations
+                .iter()
+                .filter(|explanation| domain_for_id(&explanation.domain) == id)
+                .count();
+            let golden_count = examples
+                .iter()
+                .filter(|case| domain_for_id(&case.model.domain) == id)
+                .count();
+            let status = if rule_count > 0 && golden_count > 0 {
+                "ready"
+            } else {
+                "planned"
+            };
+            json!({
+                "id": id,
+                "label": subject_label(id),
+                "status": status,
+                "topic_count": topic_count,
+                "rule_count": rule_count,
+                "concept_count": concept_count,
+                "explanation_count": explanation_count,
+                "golden_count": golden_count,
+                "problem_count": problems.domain_problem_count(id),
+            })
+        })
+        .collect();
 
     let examples_json: Vec<JsonValue> = examples
         .iter()
@@ -258,7 +399,9 @@ fn build_bootstrap(knowledge: &KnowledgeSnapshot, examples: &[GoldenCase]) -> Js
             "name": "LUMEN",
             "version": env!("CARGO_PKG_VERSION"),
             "domain": "mathematics",
+            "domains": DOMAIN_IDS,
         },
+        "subjects": subjects_json,
         "languages": ["ru", "uk", "en"],
         "depths": ["short", "detailed", "deep"],
         "knowledge": {
@@ -386,6 +529,26 @@ fn resolve_target<'a>(
     state: &'a AppState,
     request: &JsonValue,
 ) -> Result<SolveTarget<'a>, ApiError> {
+    if let Some(problem_id) = request.get("problem_id").and_then(JsonValue::as_str) {
+        let problem = state
+            .problems
+            .find(problem_id)
+            .ok_or_else(|| ApiError::not_found(format!("unknown problem '{problem_id}'")))?;
+        let empty = serde_json::Map::new();
+        let overrides = match request.get("params") {
+            None | Some(JsonValue::Null) => &empty,
+            Some(JsonValue::Object(map)) => map,
+            Some(_) => return Err(ApiError::bad_request("params must be a JSON object")),
+        };
+        let model = apply_parameters(problem, overrides).map_err(|error| {
+            if error.is_not_found() {
+                ApiError::not_found(error.message())
+            } else {
+                ApiError::bad_request(error.message())
+            }
+        })?;
+        return Ok(SolveTarget::Model(model));
+    }
     match parse_inline_model(request)? {
         Some(model) => Ok(SolveTarget::Model(model)),
         None => Ok(SolveTarget::Example(resolve_example(state, request)?)),
@@ -688,6 +851,9 @@ impl ApiResponse {
 
 pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> ApiResponse {
     let path = raw_path.split('?').next().unwrap_or(raw_path);
+    if !(method == "POST" && path == "/api/shutdown") {
+        state.touch();
+    }
     match (method, path) {
         ("GET", "/") | ("GET", "/index.html") => {
             ApiResponse::ok("text/html; charset=utf-8", INDEX_HTML.as_bytes().to_vec())
@@ -703,7 +869,21 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
             "image/svg+xml; charset=utf-8",
             FAVICON_SVG.as_bytes().to_vec(),
         ),
+        ("GET", "/api/health") => {
+            ApiResponse::json(&json!({"app": "LUMEN", "version": env!("CARGO_PKG_VERSION")}))
+        }
+        ("GET", "/api/ping") => ApiResponse::json(&json!({"ok": true})),
+        ("POST", "/api/shutdown") => {
+            state.request_shutdown();
+            ApiResponse::json(&json!({
+                "ok": true,
+                "grace_ms": SHUTDOWN_GRACE.as_millis() as u64,
+            }))
+        }
         ("GET", "/api/bootstrap") => ApiResponse::json(&state.bootstrap),
+        ("GET", "/api/problems") => {
+            ApiResponse::json(&json!({"packages": state.problems.packages}))
+        }
         ("POST", "/api/solve")
         | ("POST", "/api/explain")
         | ("POST", "/api/tutorial")
@@ -725,7 +905,15 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
         }
         (
             _,
-            "/api/bootstrap" | "/api/solve" | "/api/explain" | "/api/tutorial" | "/api/model/check",
+            "/api/bootstrap"
+            | "/api/solve"
+            | "/api/explain"
+            | "/api/tutorial"
+            | "/api/model/check"
+            | "/api/health"
+            | "/api/ping"
+            | "/api/shutdown"
+            | "/api/problems",
         ) => ApiResponse::error(405, "method not allowed"),
         _ => ApiResponse::error(404, "not found"),
     }
@@ -828,15 +1016,57 @@ fn handle_connection(mut stream: TcpStream, state: Arc<AppState>) -> std::io::Re
     write_response(&mut stream, &response)
 }
 
-fn bind_listener(port: Option<u16>) -> Result<TcpListener, String> {
+fn probe_lumen(candidate: u16) -> bool {
+    let address = SocketAddr::from(([127, 0, 0, 1], candidate));
+    let Ok(mut stream) = TcpStream::connect_timeout(&address, Duration::from_millis(300)) else {
+        return false;
+    };
+    let _ = stream.set_read_timeout(Some(Duration::from_millis(500)));
+    let _ = stream.set_write_timeout(Some(Duration::from_millis(500)));
+    let request = "GET /api/health HTTP/1.1\r\nHost: 127.0.0.1\r\nConnection: close\r\n\r\n";
+    if stream.write_all(request.as_bytes()).is_err() {
+        return false;
+    }
+    let mut received: Vec<u8> = Vec::new();
+    let mut chunk = [0u8; 512];
+    while received.len() < chunk.len() {
+        match stream.read(&mut chunk) {
+            Ok(0) => break,
+            Ok(read) => received.extend_from_slice(&chunk[..read]),
+            Err(_) => break,
+        }
+    }
+    let text = String::from_utf8_lossy(&received);
+    text.starts_with("HTTP/1.1 200") && text.contains("\"app\":\"LUMEN\"")
+}
+
+enum ListenerOrExisting {
+    Listener(TcpListener),
+    AlreadyRunning(u16),
+}
+
+fn bind_or_find(port: Option<u16>) -> Result<ListenerOrExisting, String> {
     match port {
-        Some(port) => TcpListener::bind(("127.0.0.1", port))
-            .map_err(|error| format!("cannot listen on 127.0.0.1:{port}: {error}")),
+        Some(port) => match TcpListener::bind(("127.0.0.1", port)) {
+            Ok(listener) => Ok(ListenerOrExisting::Listener(listener)),
+            Err(error) => {
+                if probe_lumen(port) {
+                    Ok(ListenerOrExisting::AlreadyRunning(port))
+                } else {
+                    Err(format!("cannot listen on 127.0.0.1:{port}: {error}"))
+                }
+            }
+        },
         None => {
             for offset in 0..PORT_ATTEMPTS {
                 let candidate = DEFAULT_PORT.saturating_add(offset);
-                if let Ok(listener) = TcpListener::bind(("127.0.0.1", candidate)) {
-                    return Ok(listener);
+                match TcpListener::bind(("127.0.0.1", candidate)) {
+                    Ok(listener) => return Ok(ListenerOrExisting::Listener(listener)),
+                    Err(_) => {
+                        if probe_lumen(candidate) {
+                            return Ok(ListenerOrExisting::AlreadyRunning(candidate));
+                        }
+                    }
                 }
             }
             Err(format!(
@@ -846,6 +1076,17 @@ fn bind_listener(port: Option<u16>) -> Result<TcpListener, String> {
             ))
         }
     }
+}
+
+fn spawn_shutdown_watchdog(state: Arc<AppState>) {
+    std::thread::spawn(move || loop {
+        std::thread::sleep(Duration::from_millis(100));
+        if state.should_exit_at(Instant::now()) {
+            println!("LUMEN app: window closed, stopping server.");
+            let _ = std::io::stdout().flush();
+            std::process::exit(0);
+        }
+    });
 }
 
 fn open_in_browser(url: &str) -> Result<(), String> {
@@ -862,14 +1103,27 @@ fn open_in_browser(url: &str) -> Result<(), String> {
 }
 
 pub fn run(root: &Path, port: Option<u16>, open_browser: bool) -> Result<(), String> {
+    let listener = match bind_or_find(port)? {
+        ListenerOrExisting::AlreadyRunning(existing_port) => {
+            let url = format!("http://127.0.0.1:{existing_port}/");
+            println!("LUMEN app is already running: {url}");
+            if open_browser {
+                if let Err(error) = open_in_browser(&url) {
+                    eprintln!("{error}; open the address above manually");
+                }
+            }
+            return Ok(());
+        }
+        ListenerOrExisting::Listener(listener) => listener,
+    };
     let state = Arc::new(AppState::load(root)?);
-    let listener = bind_listener(port)?;
     let address = listener
         .local_addr()
         .map_err(|error| format!("cannot read the listening address: {error}"))?;
     let url = format!("http://127.0.0.1:{}/", address.port());
     println!("LUMEN app: {url}");
     println!("Press Ctrl+C to stop.");
+    spawn_shutdown_watchdog(Arc::clone(&state));
     if open_browser {
         if let Err(error) = open_in_browser(&url) {
             eprintln!("{error}; open the address above manually");
@@ -935,6 +1189,133 @@ mod tests {
                 .iter()
                 .all(|example| example["statement"]["equations"].is_array())
         );
+    }
+
+    #[test]
+    fn bootstrap_exposes_subjects_with_readiness() {
+        let state = state();
+        let response = dispatch(&state, "GET", "/api/bootstrap", b"");
+        assert_eq!(response.status, 200);
+        let bootstrap: JsonValue = serde_json::from_slice(&response.body).unwrap();
+        let subjects = bootstrap["subjects"].as_array().expect("subjects array");
+        let ids: Vec<&str> = subjects
+            .iter()
+            .filter_map(|subject| subject["id"].as_str())
+            .collect();
+        assert_eq!(ids, vec!["mathematics", "physics", "chemistry"]);
+        let mathematics = &subjects[0];
+        assert_eq!(mathematics["status"], "ready");
+        assert!(mathematics["rule_count"].as_u64().unwrap_or(0) >= 38);
+        assert!(mathematics["golden_count"].as_u64().unwrap_or(0) >= 47);
+        for subject in &subjects[1..] {
+            let expected = if subject["rule_count"].as_u64().unwrap_or(0) > 0
+                && subject["golden_count"].as_u64().unwrap_or(0) > 0
+            {
+                "ready"
+            } else {
+                "planned"
+            };
+            assert_eq!(subject["status"], expected);
+        }
+        for topic in bootstrap["topics"].as_array().unwrap() {
+            assert!(topic["domain"].is_string());
+        }
+    }
+
+    #[test]
+    fn health_and_ping_routes_respond() {
+        let state = state();
+        let health = dispatch(&state, "GET", "/api/health", b"");
+        assert_eq!(health.status, 200);
+        let health: JsonValue = serde_json::from_slice(&health.body).unwrap();
+        assert_eq!(health["app"], "LUMEN");
+        let ping = dispatch(&state, "GET", "/api/ping", b"");
+        assert_eq!(ping.status, 200);
+        let ping: JsonValue = serde_json::from_slice(&ping.body).unwrap();
+        assert_eq!(ping["ok"], true);
+        let wrong = dispatch(&state, "GET", "/api/shutdown", b"");
+        assert_eq!(wrong.status, 405);
+    }
+
+    #[test]
+    fn shutdown_waits_for_grace_and_cancels_on_reconnect() {
+        let state = state();
+        let later = Instant::now() + SHUTDOWN_GRACE + Duration::from_secs(1);
+        assert!(!state.should_exit_at(later));
+        let (status, body) = post(&state, "/api/shutdown", &json!({"source": "ui"}));
+        assert_eq!(status, 200);
+        assert_eq!(body["ok"], true);
+        assert!(!state.should_exit_at(Instant::now() + Duration::from_millis(100)));
+        assert!(state.should_exit_at(later));
+        let ping = dispatch(&state, "GET", "/api/ping", b"");
+        assert_eq!(ping.status, 200);
+        assert!(!state.should_exit_at(later));
+        let (status, _) = post(&state, "/api/shutdown", &json!({}));
+        assert_eq!(status, 200);
+        assert!(state.should_exit_at(later));
+    }
+
+    #[test]
+    fn problems_endpoint_lists_library() {
+        let state = state();
+        let response = dispatch(&state, "GET", "/api/problems", b"");
+        assert_eq!(response.status, 200);
+        let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
+        let packages = body["packages"].as_array().expect("packages array");
+        assert_eq!(packages.len(), 12);
+        let mut total = 0usize;
+        for package in packages {
+            assert_eq!(package["domain"], "mathematics");
+            let problems = package["problems"].as_array().unwrap();
+            assert!(!problems.is_empty());
+            total += problems.len();
+        }
+        assert_eq!(total, 67);
+        let arithmetic = packages
+            .iter()
+            .find(|package| package["topic"] == "arithmetic")
+            .expect("arithmetic package");
+        let problems = arithmetic["problems"].as_array().unwrap();
+        assert_eq!(problems.len(), 8);
+        assert!(problems[0]["statement"]["en"].as_str().is_some());
+        assert!(problems[0]["parameters"].as_array().unwrap().len() >= 1);
+    }
+
+    #[test]
+    fn solve_with_problem_id_applies_parameter_variation() {
+        let state = state();
+        let (base_status, base) =
+            post(&state, "/api/solve", &json!({"problem_id": "problem.arith.percent_of_number.1"}));
+        assert_eq!(base_status, 200);
+        assert_eq!(base["verification_status"], "verified");
+        let (vary_status, varied) = post(
+            &state,
+            "/api/solve",
+            &json!({
+                "problem_id": "problem.arith.percent_of_number.1",
+                "params": {"percent": 15, "base": 400}
+            }),
+        );
+        assert_eq!(vary_status, 200);
+        assert_eq!(varied["verification_status"], "verified");
+        let base_text = serde_json::to_string(&base["candidate"]).unwrap();
+        let varied_text = serde_json::to_string(&varied["candidate"]).unwrap();
+        assert_ne!(base_text, varied_text);
+
+        let (bad_status, bad) = post(
+            &state,
+            "/api/solve",
+            &json!({
+                "problem_id": "problem.arith.percent_of_number.1",
+                "params": {"percent": 150}
+            }),
+        );
+        assert_eq!(bad_status, 400);
+        assert!(bad["error"].as_str().unwrap_or("").contains("outside"));
+
+        let (missing_status, _) =
+            post(&state, "/api/solve", &json!({"problem_id": "problem.arith.no_such_problem"}));
+        assert_eq!(missing_status, 404);
     }
 
     #[test]

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-theme="light">
+<html lang="ru" data-theme="parchment" data-style="notebook">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,9 +11,16 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('lumen.theme');
-        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        var themes = ['parchment', 'blueprint', 'botanical', 'study', 'slate', 'chalkboard'];
+        var rawTheme = localStorage.getItem('lumen.theme');
+        var theme = rawTheme === 'dark' ? 'study' : rawTheme === 'light' ? 'parchment' : rawTheme;
+        if (themes.indexOf(theme) < 0) {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'study' : 'parchment';
+        }
+        var rawStyle = localStorage.getItem('lumen.style');
+        var style = rawStyle === 'drafting' || rawStyle === 'editorial' ? rawStyle : 'notebook';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.dataset.style = style;
       } catch (error) {}
     })();
   </script>

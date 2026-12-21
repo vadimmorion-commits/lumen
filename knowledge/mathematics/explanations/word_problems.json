@@ -1,0 +1,346 @@
+{
+  "package_id": "mathematics.explanations.word_problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "word_problems",
+  "source": "LUMEN mathematics wave 3",
+  "templates": [
+    {
+      "key": "math.word_problems.distance",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Путь при равномерном движении", "uk": "Шлях при рівномірному русі", "en": "Distance at constant speed"},
+      "short": {
+        "ru": "Путь равен скорости, умноженной на время: distance = speed * time.",
+        "uk": "Шлях дорівнює швидкості, помноженій на час: distance = speed * time.",
+        "en": "Distance equals speed times time: distance = speed * time."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим пройденный путь distance по скорости speed и времени time.",
+          "uk": "Знаходимо пройдений шлях distance за швидкістю speed і часом time.",
+          "en": "We find the distance distance from the speed speed and the time time."
+        },
+        "why": {
+          "ru": "При равномерном движении за каждый час проходится speed километров, поэтому за time часов путь равен speed · time.",
+          "uk": "При рівномірному русі за кожну годину проходиться speed кілометрів, тому за time годин шлях дорівнює speed · time.",
+          "en": "At constant speed the object covers speed units per hour, so in time hours the distance is speed · time."
+        },
+        "formula": "distance = speed * time"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Путь считается по формуле distance = speed * time.",
+          "uk": "Шлях обчислюється за формулою distance = speed * time.",
+          "en": "Distance follows distance = speed * time."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем скорость на время.", "uk": "Множимо швидкість на час.", "en": "Multiply speed by time."},
+          {"ru": "Обратные задачи: speed = distance / time и time = distance / speed.", "uk": "Обернені задачі: speed = distance / time і time = distance / speed.", "en": "Inverse tasks: speed = distance / time and time = distance / speed."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Скорость 60 км/ч и 3 часа в пути — значит, пройдено 180 км.",
+          "uk": "Швидкість 60 км/год і 3 години в дорозі — отже, пройдено 180 км.",
+          "en": "A speed of 60 km/h for 3 hours covers 180 km."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.meeting_speed",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Встречное движение", "uk": "Зустрічний рух", "en": "Moving towards each other"},
+      "short": {
+        "ru": "При движении навстречу скорости складываются: distance = (v1 + v2) * time.",
+        "uk": "При русі назустріч швидкості додаються: distance = (v1 + v2) * time.",
+        "en": "When moving towards each other the speeds add: distance = (v1 + v2) * time."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим расстояние distance между пунктами по скоростям v1, v2 и времени до встречи time.",
+          "uk": "Знаходимо відстань distance між пунктами за швидкостями v1, v2 і часом до зустрічі time.",
+          "en": "We find the distance distance between the points from the speeds v1, v2 and the time until they meet time."
+        },
+        "why": {
+          "ru": "За единицу времени они сближаются на v1 + v2, поэтому время до встречи равно расстоянию, делённому на сумму скоростей.",
+          "uk": "За одиницю часу вони зближуються на v1 + v2, тому час до зустрічі дорівнює відстані, поділеній на суму швидкостей.",
+          "en": "Each unit of time they get v1 + v2 closer, so the time to meet is the distance divided by the sum of speeds."
+        },
+        "formula": "distance = (v1 + v2) * time"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Расстояние при встречном движении считается по формуле distance = (v1 + v2) * time.",
+          "uk": "Відстань при зустрічному русі обчислюється за формулою distance = (v1 + v2) * time.",
+          "en": "Distance for meeting motion follows distance = (v1 + v2) * time."
+        },
+        "micro_steps": [
+          {"ru": "Находим скорость сближения: v1 + v2.", "uk": "Знаходимо швидкість зближення: v1 + v2.", "en": "Find the closing speed: v1 + v2."},
+          {"ru": "Умножаем её на время до встречи.", "uk": "Множимо її на час до зустрічі.", "en": "Multiply it by the time until they meet."}
+        ]
+      },
+      "angles": {
+        "visual": {
+          "ru": "Представьте, что один стоит, а второй едет со скоростью v1 + v2 — результат тот же.",
+          "uk": "Уявіть, що один стоїть, а другий їде зі швидкістю v1 + v2 — результат той самий.",
+          "en": "Picture one object at rest while the other moves at v1 + v2 — the result is the same."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.pursuit_speed",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Движение вдогонку", "uk": "Рух навздогін", "en": "Chasing motion"},
+      "short": {
+        "ru": "При движении в одном направлении скорость сближения равна разности скоростей: gap = (v_fast - v_slow) * time.",
+        "uk": "При русі в одному напрямку швидкість зближення дорівнює різниці швидкостей: gap = (v_fast - v_slow) * time.",
+        "en": "When moving in the same direction the closing speed is the difference of speeds: gap = (v_fast - v_slow) * time."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим начальное расстояние gap между догоняющим (v_fast) и убегающим (v_slow), если сближение заняло time.",
+          "uk": "Знаходимо початкову відстань gap між тим, хто наздоганяє (v_fast), і тим, хто тікає (v_slow), якщо зближення тривало time.",
+          "en": "We find the initial gap gap between the pursuer (v_fast) and the runner (v_slow) if closing took time."
+        },
+        "why": {
+          "ru": "Догоняющий выигрывает v_fast - v_slow за единицу времени, поэтому за time он сокращает расстояние на (v_fast - v_slow) · time.",
+          "uk": "Той, хто наздоганяє, виграє v_fast - v_slow за одиницю часу, тому за time він скорочує відстань на (v_fast - v_slow) · time.",
+          "en": "The pursuer gains v_fast - v_slow per unit time, so in time the gap shrinks by (v_fast - v_slow) · time."
+        },
+        "formula": "gap = (v_fast - v_slow) * time"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Расстояние при движении вдогонку считается по формуле gap = (v_fast - v_slow) * time.",
+          "uk": "Відстань при русі навздогін обчислюється за формулою gap = (v_fast - v_slow) * time.",
+          "en": "The chasing gap follows gap = (v_fast - v_slow) * time."
+        },
+        "micro_steps": [
+          {"ru": "Находим скорость сближения: v_fast - v_slow (она должна быть положительной).", "uk": "Знаходимо швидкість зближення: v_fast - v_slow (вона має бути додатною).", "en": "Find the closing speed v_fast - v_slow (it must be positive)."},
+          {"ru": "Умножаем на время сближения.", "uk": "Множимо на час зближення.", "en": "Multiply by the closing time."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если догоняющий быстрее на 30 км/ч, за 2 часа он сократит разрыв на 60 км.",
+          "uk": "Якщо той, хто наздоганяє, швидший на 30 км/год, за 2 години він скоротить розрив на 60 км.",
+          "en": "If the pursuer is 30 km/h faster, in 2 hours it closes a 60 km gap."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.work_amount",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Работа через производительность", "uk": "Робота через продуктивність", "en": "Work from rate"},
+      "short": {
+        "ru": "Работа равна производительности, умноженной на время: work = rate * time.",
+        "uk": "Робота дорівнює продуктивності, помноженій на час: work = rate * time.",
+        "en": "Work equals rate times time: work = rate * time."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим объём работы work по производительности rate и времени time.",
+          "uk": "Знаходимо обсяг роботи work за продуктивністю rate і часом time.",
+          "en": "We find the amount of work work from the rate rate and the time time."
+        },
+        "why": {
+          "ru": "Производительность — это работа за единицу времени, поэтому за time единиц выполнено rate · time работы.",
+          "uk": "Продуктивність — це робота за одиницю часу, тому за time одиниць виконано rate · time роботи.",
+          "en": "The rate is the work done per unit time, so in time units the work done is rate · time."
+        },
+        "formula": "work = rate * time"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Работа считается по формуле work = rate * time.",
+          "uk": "Робота обчислюється за формулою work = rate * time.",
+          "en": "Work follows work = rate * time."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем производительность на время.", "uk": "Множимо продуктивність на час.", "en": "Multiply the rate by the time."},
+          {"ru": "Обратные задачи: rate = work / time и time = work / rate.", "uk": "Обернені задачі: rate = work / time і time = work / rate.", "en": "Inverse tasks: rate = work / time and time = work / rate."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Всю работу часто принимают за 1: если мастер делает её за 5 ч, его производительность 1/5 в час.",
+          "uk": "Усю роботу часто приймають за 1: якщо майстер робить її за 5 год, його продуктивність 1/5 за годину.",
+          "en": "The whole job is often taken as 1: if a worker finishes it in 5 hours, the rate is 1/5 per hour."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.joint_rate",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Совместная производительность", "uk": "Спільна продуктивність", "en": "Joint rate"},
+      "short": {
+        "ru": "При совместной работе производительности складываются: rate = rate1 + rate2.",
+        "uk": "При спільній роботі продуктивності додаються: rate = rate1 + rate2.",
+        "en": "Working together, the rates add: rate = rate1 + rate2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим совместную производительность rate по производительностям rate1 и rate2.",
+          "uk": "Знаходимо спільну продуктивність rate за продуктивностями rate1 і rate2.",
+          "en": "We find the joint rate rate from the individual rates rate1 and rate2."
+        },
+        "why": {
+          "ru": "За одну и ту же единицу времени каждый выполняет свою часть работы, поэтому вместе они делают сумму частей за единицу времени.",
+          "uk": "За ту саму одиницю часу кожен виконує свою частину роботи, тому разом вони роблять суму частин за одиницю часу.",
+          "en": "In the same unit of time each does its own share of the work, so together they do the sum of the shares per unit time."
+        },
+        "formula": "rate = rate1 + rate2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Совместная производительность считается по формуле rate = rate1 + rate2.",
+          "uk": "Спільна продуктивність обчислюється за формулою rate = rate1 + rate2.",
+          "en": "The joint rate follows rate = rate1 + rate2."
+        },
+        "micro_steps": [
+          {"ru": "Складываем доли работы за единицу времени.", "uk": "Додаємо частки роботи за одиницю часу.", "en": "Add the work shares per unit time."},
+          {"ru": "Время совместной работы = work / rate, то есть делим работу на сумму производительностей.", "uk": "Час спільної роботи = work / rate, тобто ділимо роботу на суму продуктивностей.", "en": "Joint time = work / rate, i.e. divide the work by the sum of rates."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Один делает 4 детали в час, другой 6 — вместе 10 деталей в час.",
+          "uk": "Один робить 4 деталі за годину, інший 6 — разом 10 деталей за годину.",
+          "en": "One makes 4 parts an hour, the other 6 — together 10 parts an hour."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.average_speed",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Средняя скорость", "uk": "Середня швидкість", "en": "Average speed"},
+      "short": {
+        "ru": "Средняя скорость равна всему пути, делённому на всё время: v_avg = s_total / t_total.",
+        "uk": "Середня швидкість дорівнює всьому шляху, поділеному на весь час: v_avg = s_total / t_total.",
+        "en": "Average speed is the total distance divided by the total time: v_avg = s_total / t_total."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим среднюю скорость v_avg по всему пути s_total и всему времени t_total.",
+          "uk": "Знаходимо середню швидкість v_avg за всім шляхом s_total і всім часом t_total.",
+          "en": "We find the average speed v_avg from the total distance s_total and total time t_total."
+        },
+        "why": {
+          "ru": "Средняя скорость — это такая постоянная скорость, при которой тот же путь пройден за то же время, поэтому делим весь путь на всё время, а не усредняем скорости напрямую.",
+          "uk": "Середня швидкість — це така стала швидкість, за якої той самий шлях пройдено за той самий час, тому ділимо весь шлях на весь час, а не усереднюємо швидкості напряму.",
+          "en": "Average speed is the constant speed that covers the same distance in the same time, so divide the total distance by the total time rather than averaging the speeds directly."
+        },
+        "formula": "v_avg = s_total / t_total"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Средняя скорость считается по формуле v_avg = s_total / t_total.",
+          "uk": "Середня швидкість обчислюється за формулою v_avg = s_total / t_total.",
+          "en": "Average speed follows v_avg = s_total / t_total."
+        },
+        "micro_steps": [
+          {"ru": "Складываем все участки пути и всё время движения.", "uk": "Додаємо всі ділянки шляху й увесь час руху.", "en": "Add all parts of the distance and all the time."},
+          {"ru": "Делим весь путь на всё время.", "uk": "Ділимо весь шлях на весь час.", "en": "Divide the total distance by the total time."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Туда 60 км/ч, обратно 40 км/ч — средняя скорость на всём пути 48 км/ч, а не 50.",
+          "uk": "Туди 60 км/год, назад 40 км/год — середня швидкість на всьому шляху 48 км/год, а не 50.",
+          "en": "60 km/h there and 40 km/h back gives 48 km/h on the whole trip, not 50."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.mixture_concentration",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Концентрация раствора", "uk": "Концентрація розчину", "en": "Solution concentration"},
+      "short": {
+        "ru": "Концентрация в процентах: conc = solute * 100 / solution.",
+        "uk": "Концентрація у відсотках: conc = solute * 100 / solution.",
+        "en": "Concentration in percent: conc = solute * 100 / solution."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим концентрацию conc по массе вещества solute и массе раствора solution.",
+          "uk": "Знаходимо концентрацію conc за масою речовини solute і масою розчину solution.",
+          "en": "We find the concentration conc from the mass of solute solute and the mass of solution solution."
+        },
+        "why": {
+          "ru": "Концентрация показывает, какую долю массы раствора составляет вещество; долю умножают на 100%.",
+          "uk": "Концентрація показує, яку частку маси розчину становить речовина; частку множать на 100%.",
+          "en": "Concentration shows what share of the solution's mass is solute; the share is multiplied by 100%."
+        },
+        "formula": "conc = solute * 100 / solution"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Концентрация считается по формуле conc = solute * 100 / solution.",
+          "uk": "Концентрація обчислюється за формулою conc = solute * 100 / solution.",
+          "en": "Concentration follows conc = solute * 100 / solution."
+        },
+        "micro_steps": [
+          {"ru": "Делим массу вещества на массу раствора: solute / solution.", "uk": "Ділимо масу речовини на масу розчину: solute / solution.", "en": "Divide the solute mass by the solution mass: solute / solution."},
+          {"ru": "Умножаем на 100 и получаем проценты.", "uk": "Множимо на 100 і отримуємо відсотки.", "en": "Multiply by 100 to get percent."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "30 г соли в 200 г раствора — это 30 / 200 = 15%.",
+          "uk": "30 г солі в 200 г розчину — це 30 / 200 = 15%.",
+          "en": "30 g of salt in 200 g of solution is 30 / 200 = 15%."
+        }
+      }
+    },
+    {
+      "key": "math.word_problems.mixture_dilution",
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "title": {"ru": "Разбавление раствора", "uk": "Розбавлення розчину", "en": "Diluting a solution"},
+      "short": {
+        "ru": "При разбавлении масса вещества не меняется: conc2 = conc1 * mass1 / mass2.",
+        "uk": "При розбавленні маса речовини не змінюється: conc2 = conc1 * mass1 / mass2.",
+        "en": "On dilution the mass of solute stays the same: conc2 = conc1 * mass1 / mass2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим новую концентрацию conc2 после разбавления раствора от mass1 до mass2.",
+          "uk": "Знаходимо нову концентрацію conc2 після розбавлення розчину від mass1 до mass2.",
+          "en": "We find the new concentration conc2 after diluting the solution from mass1 to mass2."
+        },
+        "why": {
+          "ru": "Масса вещества была conc1% от mass1 и осталась той же, а масса раствора стала mass2, поэтому новая концентрация — это старое количество вещества, делённое на новую массу.",
+          "uk": "Маса речовини була conc1% від mass1 і залишилася тією самою, а маса розчину стала mass2, тому нова концентрація — це стара кількість речовини, поділена на нову масу.",
+          "en": "The solute was conc1% of mass1 and stayed the same while the solution mass became mass2, so the new concentration is the old amount of solute divided by the new mass."
+        },
+        "formula": "conc2 = conc1 * mass1 / mass2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Новая концентрация при разбавлении считается по формуле conc2 = conc1 * mass1 / mass2.",
+          "uk": "Нова концентрація при розбавленні обчислюється за формулою conc2 = conc1 * mass1 / mass2.",
+          "en": "The diluted concentration follows conc2 = conc1 * mass1 / mass2."
+        },
+        "micro_steps": [
+          {"ru": "Количество вещества: conc1 · mass1 / 100.", "uk": "Кількість речовини: conc1 · mass1 / 100.", "en": "Amount of solute: conc1 · mass1 / 100."},
+          {"ru": "Делим его на новую массу mass2 и переводим в проценты.", "uk": "Ділимо його на нову масу mass2 і переводимо у відсотки.", "en": "Divide it by the new mass mass2 and convert to percent."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Добавили воды вдвое больше массы раствора — концентрация уменьшилась вдвое.",
+          "uk": "Додали води вдвічі більше за масу розчину — концентрація зменшилася вдвічі.",
+          "en": "Adding as much water as the solution weighed halves the concentration."
+        }
+      }
+    }
+  ]
+}

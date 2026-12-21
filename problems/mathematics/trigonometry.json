@@ -1,0 +1,197 @@
+{
+  "package_id": "mathematics.trigonometry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "trigonometry",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.trig.complementary_angles.1",
+      "title": { "ru": "Второй острый угол прямоугольного треугольника", "uk": "Другий гострий кут прямокутного трикутника", "en": "The other acute angle of a right triangle" },
+      "statement": {
+        "ru": "Один острый угол прямоугольного треугольника равен 35°. Найдите второй острый угол.",
+        "uk": "Один гострий кут прямокутного трикутника дорівнює 35°. Знайдіть другий гострий кут.",
+        "en": "One acute angle of a right triangle is 35°. Find the other acute angle."
+      },
+      "model": {
+        "problem_id": "problem-trig-complementary-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "alpha", "value": 35 }],
+        "unknowns": [{ "symbol": "beta" }],
+        "equations": [],
+        "requested_outputs": ["beta"]
+      },
+      "parameters": [
+        { "symbol": "alpha", "label": { "ru": "Известный угол, °", "uk": "Відомий кут, °", "en": "Known angle, °" }, "min": "5", "max": "85", "step": "5" }
+      ],
+      "expected_answer": { "beta": "55" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "complementary_angles"]
+    },
+    {
+      "id": "problem.trig.tangent_identity.1",
+      "title": { "ru": "Тангенс через синус и косинус", "uk": "Тангенс через синус і косинус", "en": "Tangent from sine and cosine" },
+      "statement": {
+        "ru": "Известно, что sin A = 3/5, cos A = 4/5. Найдите tg A.",
+        "uk": "Відомо, що sin A = 3/5, cos A = 4/5. Знайдіть tg A.",
+        "en": "Given sin A = 3/5 and cos A = 4/5, find tan A."
+      },
+      "model": {
+        "problem_id": "problem-trig-tangent-identity-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "sin_a", "value": "3/5" }, { "symbol": "cos_a", "value": "4/5" }],
+        "unknowns": [{ "symbol": "tan_a" }],
+        "equations": [],
+        "requested_outputs": ["tan_a"]
+      },
+      "parameters": [
+        { "symbol": "sin_a", "label": { "ru": "sin A", "uk": "sin A", "en": "sin A" }, "min": "1/5", "max": "4/5", "step": "1/5" },
+        { "symbol": "cos_a", "label": { "ru": "cos A", "uk": "cos A", "en": "cos A" }, "min": "1/5", "max": "4/5", "step": "1/5" }
+      ],
+      "expected_answer": { "tan_a": "3/4" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "tangent"]
+    },
+    {
+      "id": "problem.trig.sine_from_cosine.1",
+      "title": { "ru": "Синус по косинусу", "uk": "Синус за косинусом", "en": "Sine from cosine" },
+      "statement": {
+        "ru": "Найдите sin A, если cos A = 3/5 (угол A острый).",
+        "uk": "Знайдіть sin A, якщо cos A = 3/5 (кут A гострий).",
+        "en": "Find sin A if cos A = 3/5 (angle A is acute)."
+      },
+      "model": {
+        "problem_id": "problem-trig-sine-from-cosine-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "cos_alpha", "value": "3/5" }],
+        "unknowns": [{ "symbol": "sin_alpha" }],
+        "equations": [],
+        "requested_outputs": ["sin_alpha"]
+      },
+      "parameters": [
+        { "symbol": "cos_alpha", "label": { "ru": "cos A", "uk": "cos A", "en": "cos A" }, "min": "0.1", "max": "0.9", "step": "0.1" }
+      ],
+      "expected_answer": { "sin_alpha": "4/5" },
+      "difficulty": 2,
+      "tags": ["trigonometry", "pythagorean_identity"]
+    },
+    {
+      "id": "problem.trig.cosine_from_sine.1",
+      "title": { "ru": "Косинус по синусу", "uk": "Косинус за синусом", "en": "Cosine from sine" },
+      "statement": {
+        "ru": "Найдите cos A, если sin A = 3/5 (угол A острый).",
+        "uk": "Знайдіть cos A, якщо sin A = 3/5 (кут A гострий).",
+        "en": "Find cos A if sin A = 3/5 (angle A is acute)."
+      },
+      "model": {
+        "problem_id": "problem-trig-cosine-from-sine-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "sin_a", "value": "3/5" }],
+        "unknowns": [{ "symbol": "cos_a" }],
+        "equations": [],
+        "requested_outputs": ["cos_a"]
+      },
+      "parameters": [
+        { "symbol": "sin_a", "label": { "ru": "sin A", "uk": "sin A", "en": "sin A" }, "min": "0.1", "max": "0.9", "step": "0.1" }
+      ],
+      "expected_answer": { "cos_a": "4/5" },
+      "difficulty": 2,
+      "tags": ["trigonometry", "pythagorean_identity"]
+    },
+    {
+      "id": "problem.trig.leg_sin.1",
+      "title": { "ru": "Катет через гипотенузу и синус", "uk": "Катет через гіпотенузу і синус", "en": "Leg from hypotenuse and sine" },
+      "statement": {
+        "ru": "Гипотенуза прямоугольного треугольника равна 10 см, sin A = 3/5. Найдите катет, противолежащий углу A.",
+        "uk": "Гіпотенуза прямокутного трикутника дорівнює 10 см, sin A = 3/5. Знайдіть катет, протилежний куту A.",
+        "en": "The hypotenuse of a right triangle is 10 cm and sin A = 3/5. Find the leg opposite angle A."
+      },
+      "model": {
+        "problem_id": "problem-trig-leg-sin-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "hypotenuse", "value": 10 }, { "symbol": "sin_a", "value": "3/5" }],
+        "unknowns": [{ "symbol": "opposite" }],
+        "equations": [],
+        "requested_outputs": ["opposite"]
+      },
+      "parameters": [
+        { "symbol": "hypotenuse", "label": { "ru": "Гипотенуза", "uk": "Гіпотенуза", "en": "Hypotenuse" }, "min": "2", "max": "30", "step": "2" },
+        { "symbol": "sin_a", "label": { "ru": "sin A", "uk": "sin A", "en": "sin A" }, "min": "0.1", "max": "0.9", "step": "0.1" }
+      ],
+      "expected_answer": { "opposite": "6" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "right_triangle"]
+    },
+    {
+      "id": "problem.trig.leg_cos.1",
+      "title": { "ru": "Катет через гипотенузу и косинус", "uk": "Катет через гіпотенузу і косинус", "en": "Leg from hypotenuse and cosine" },
+      "statement": {
+        "ru": "Гипотенуза прямоугольного треугольника равна 10 см, cos A = 4/5. Найдите катет, прилежащий к углу A.",
+        "uk": "Гіпотенуза прямокутного трикутника дорівнює 10 см, cos A = 4/5. Знайдіть катет, прилеглий до кута A.",
+        "en": "The hypotenuse of a right triangle is 10 cm and cos A = 4/5. Find the leg adjacent to angle A."
+      },
+      "model": {
+        "problem_id": "problem-trig-leg-cos-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "hypotenuse", "value": 10 }, { "symbol": "cos_a", "value": "4/5" }],
+        "unknowns": [{ "symbol": "adjacent" }],
+        "equations": [],
+        "requested_outputs": ["adjacent"]
+      },
+      "parameters": [
+        { "symbol": "hypotenuse", "label": { "ru": "Гипотенуза", "uk": "Гіпотенуза", "en": "Hypotenuse" }, "min": "2", "max": "30", "step": "2" },
+        { "symbol": "cos_a", "label": { "ru": "cos A", "uk": "cos A", "en": "cos A" }, "min": "0.1", "max": "0.9", "step": "0.1" }
+      ],
+      "expected_answer": { "adjacent": "8" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "right_triangle"]
+    },
+    {
+      "id": "problem.trig.leg_tan.1",
+      "title": { "ru": "Катет через прилежащий катет и тангенс", "uk": "Катет через прилеглий катет і тангенс", "en": "Leg from adjacent leg and tangent" },
+      "statement": {
+        "ru": "Катет, прилежащий к углу A, равен 8 см, tg A = 3/4. Найдите противолежащий катет.",
+        "uk": "Катет, прилеглий до кута A, дорівнює 8 см, tg A = 3/4. Знайдіть протилежний катет.",
+        "en": "The leg adjacent to angle A is 8 cm and tan A = 3/4. Find the opposite leg."
+      },
+      "model": {
+        "problem_id": "problem-trig-leg-tan-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "adjacent", "value": 8 }, { "symbol": "tan_a", "value": "3/4" }],
+        "unknowns": [{ "symbol": "opposite" }],
+        "equations": [],
+        "requested_outputs": ["opposite"]
+      },
+      "parameters": [
+        { "symbol": "adjacent", "label": { "ru": "Прилежащий катет", "uk": "Прилеглий катет", "en": "Adjacent leg" }, "min": "2", "max": "20", "step": "2" },
+        { "symbol": "tan_a", "label": { "ru": "tg A", "uk": "tg A", "en": "tan A" }, "min": "0.25", "max": "1.75", "step": "0.25" }
+      ],
+      "expected_answer": { "opposite": "6" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "tangent"]
+    }
+  ]
+}

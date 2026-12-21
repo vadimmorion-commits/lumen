@@ -1,0 +1,180 @@
+{
+  "package_id": "mathematics.powers_roots",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "powers_roots",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.powers_roots.cube_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Куб числа",
+      "description": "Третья степень числа: cube = a ^ 3.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"}
+      ],
+      "outputs": [
+        {"symbol": "cube", "type": "scalar", "description": "Куб числа"}
+      ],
+      "expression": "cube = a ^ 3",
+      "preconditions": ["a > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "a = cbrt(cube)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.powers_roots.cube_value",
+      "explanation_data": {"rule": "cube = a ^ 3"},
+      "golden_examples": [
+        {"name": "3 в кубе", "inputs": {"a": 3}, "expected": {"cube": 27}},
+        {"name": "5 в кубе", "inputs": {"a": 5}, "expected": {"cube": 125}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.powers_roots.sum_of_squares",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сумма квадратов",
+      "description": "Сумма квадратов двух чисел: sum_sq = a ^ 2 + b ^ 2.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Первое число"},
+        {"symbol": "b", "type": "scalar", "description": "Второе число"}
+      ],
+      "outputs": [
+        {"symbol": "sum_sq", "type": "scalar", "description": "Сумма квадратов"}
+      ],
+      "expression": "sum_sq = a ^ 2 + b ^ 2",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "a = sqrt(sum_sq - b ^ 2)",
+        "b = sqrt(sum_sq - a ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.powers_roots.sum_of_squares",
+      "explanation_data": {"rule": "sum_sq = a ^ 2 + b ^ 2"},
+      "golden_examples": [
+        {"name": "3² + 4²", "inputs": {"a": 3, "b": 4}, "expected": {"sum_sq": 25}},
+        {"name": "6² + 8²", "inputs": {"a": 6, "b": 8}, "expected": {"sum_sq": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.powers_roots.square_difference",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Разность квадратов",
+      "description": "Разность квадратов двух чисел: diff_sq = a ^ 2 - b ^ 2.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Уменьшаемое (большее число)"},
+        {"symbol": "b", "type": "scalar", "description": "Вычитаемое (меньшее число)"}
+      ],
+      "outputs": [
+        {"symbol": "diff_sq", "type": "scalar", "description": "Разность квадратов"}
+      ],
+      "expression": "diff_sq = a ^ 2 - b ^ 2",
+      "preconditions": ["a > b", "b > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "a = sqrt(diff_sq + b ^ 2)",
+        "b = sqrt(a ^ 2 - diff_sq)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.powers_roots.square_difference",
+      "explanation_data": {"rule": "diff_sq = a ^ 2 - b ^ 2"},
+      "golden_examples": [
+        {"name": "5² - 3²", "inputs": {"a": 5, "b": 3}, "expected": {"diff_sq": 16}},
+        {"name": "7² - 5²", "inputs": {"a": 7, "b": 5}, "expected": {"diff_sq": 24}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.powers_roots.root_of_product",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Корень из произведения",
+      "description": "Квадратный корень из произведения равен произведению корней: root_prod = sqrt(a * b).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Первый множитель"},
+        {"symbol": "b", "type": "scalar", "description": "Второй множитель"}
+      ],
+      "outputs": [
+        {"symbol": "root_prod", "type": "scalar", "description": "Корень из произведения"}
+      ],
+      "expression": "root_prod = sqrt(a * b)",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["a != 0", "b != 0"],
+      "inverse_forms": [
+        "a = root_prod ^ 2 / b",
+        "b = root_prod ^ 2 / a"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.powers_roots.root_of_product",
+      "explanation_data": {"rule": "root_prod = sqrt(a * b)"},
+      "golden_examples": [
+        {"name": "√(50 · 2)", "inputs": {"a": 50, "b": 2}, "expected": {"root_prod": 10}},
+        {"name": "√(8 · 2)", "inputs": {"a": 8, "b": 2}, "expected": {"root_prod": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.powers_roots.root_of_quotient",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "powers_roots",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Корень из частного",
+      "description": "Квадратный корень из частного: root_quot = sqrt(a / b).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Делимое"},
+        {"symbol": "b", "type": "scalar", "description": "Делитель"}
+      ],
+      "outputs": [
+        {"symbol": "root_quot", "type": "scalar", "description": "Корень из частного"}
+      ],
+      "expression": "root_quot = sqrt(a / b)",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["b != 0", "root_quot != 0"],
+      "inverse_forms": [
+        "a = root_quot ^ 2 * b",
+        "b = a / root_quot ^ 2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.powers_roots.root_of_quotient",
+      "explanation_data": {"rule": "root_quot = sqrt(a / b)"},
+      "golden_examples": [
+        {"name": "√(50 / 2)", "inputs": {"a": 50, "b": 2}, "expected": {"root_quot": 5}},
+        {"name": "√(8 / 2)", "inputs": {"a": 8, "b": 2}, "expected": {"root_quot": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

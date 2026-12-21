@@ -1,0 +1,290 @@
+{
+  "package_id": "mathematics.word_problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "word_problems",
+  "source": "LUMEN mathematics wave 3",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.word_problems.distance",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Путь при равномерном движении",
+      "description": "Путь равен скорости, умноженной на время: distance = speed * time.",
+      "inputs": [
+        {"symbol": "speed", "type": "scalar", "description": "Скорость"},
+        {"symbol": "time", "type": "scalar", "description": "Время в пути"}
+      ],
+      "outputs": [
+        {"symbol": "distance", "type": "scalar", "description": "Пройденный путь"}
+      ],
+      "expression": "distance = speed * time",
+      "preconditions": ["speed > 0", "time > 0"],
+      "constraints": ["speed != 0", "time != 0"],
+      "inverse_forms": [
+        "speed = distance / time",
+        "time = distance / speed"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.distance",
+      "explanation_data": {"rule": "distance = speed * time"},
+      "golden_examples": [
+        {"name": "60 км/ч, 3 ч", "inputs": {"speed": 60, "time": 3}, "expected": {"distance": 180}},
+        {"name": "15 км/ч, 4 ч", "inputs": {"speed": 15, "time": 4}, "expected": {"distance": 60}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.meeting_speed",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Встречное движение",
+      "description": "При движении навстречу скорость сближения равна сумме скоростей: distance = (v1 + v2) * time.",
+      "inputs": [
+        {"symbol": "v1", "type": "scalar", "description": "Скорость первого"},
+        {"symbol": "v2", "type": "scalar", "description": "Скорость второго"},
+        {"symbol": "time", "type": "scalar", "description": "Время до встречи"}
+      ],
+      "outputs": [
+        {"symbol": "distance", "type": "scalar", "description": "Расстояние между пунктами"}
+      ],
+      "expression": "distance = (v1 + v2) * time",
+      "preconditions": ["v1 > 0", "v2 > 0", "time > 0"],
+      "constraints": ["time != 0", "v1 + v2 != 0"],
+      "inverse_forms": [
+        "time = distance / (v1 + v2)",
+        "v1 = distance / time - v2",
+        "v2 = distance / time - v1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.meeting_speed",
+      "explanation_data": {"rule": "distance = (v1 + v2) * time"},
+      "golden_examples": [
+        {"name": "60 и 40, 3 ч", "inputs": {"v1": 60, "v2": 40, "time": 3}, "expected": {"distance": 300}},
+        {"name": "70 и 80, 2 ч", "inputs": {"v1": 70, "v2": 80, "time": 2}, "expected": {"distance": 300}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.pursuit_speed",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Движение вдогонку",
+      "description": "При движении в одном направлении скорость сближения равна разности скоростей: gap = (v_fast - v_slow) * time.",
+      "inputs": [
+        {"symbol": "v_fast", "type": "scalar", "description": "Скорость догоняющего"},
+        {"symbol": "v_slow", "type": "scalar", "description": "Скорость убегающего"},
+        {"symbol": "time", "type": "scalar", "description": "Время до сближения"}
+      ],
+      "outputs": [
+        {"symbol": "gap", "type": "scalar", "description": "Начальное расстояние между ними"}
+      ],
+      "expression": "gap = (v_fast - v_slow) * time",
+      "preconditions": ["v_fast > v_slow", "v_slow > 0", "time > 0"],
+      "constraints": ["time != 0", "v_fast - v_slow != 0"],
+      "inverse_forms": [
+        "time = gap / (v_fast - v_slow)",
+        "v_fast = gap / time + v_slow",
+        "v_slow = v_fast - gap / time"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.pursuit_speed",
+      "explanation_data": {"rule": "gap = (v_fast - v_slow) * time"},
+      "golden_examples": [
+        {"name": "90 и 60, 2 ч", "inputs": {"v_fast": 90, "v_slow": 60, "time": 2}, "expected": {"gap": 60}},
+        {"name": "80 и 50, 4 ч", "inputs": {"v_fast": 80, "v_slow": 50, "time": 4}, "expected": {"gap": 120}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.work_amount",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Работа через производительность",
+      "description": "Объём работы равен производительности, умноженной на время: work = rate * time.",
+      "inputs": [
+        {"symbol": "rate", "type": "scalar", "description": "Производительность (работа за единицу времени)"},
+        {"symbol": "time", "type": "scalar", "description": "Время работы"}
+      ],
+      "outputs": [
+        {"symbol": "work", "type": "scalar", "description": "Выполненная работа"}
+      ],
+      "expression": "work = rate * time",
+      "preconditions": ["rate > 0", "time > 0"],
+      "constraints": ["rate != 0", "time != 0"],
+      "inverse_forms": [
+        "rate = work / time",
+        "time = work / rate"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.work_amount",
+      "explanation_data": {"rule": "work = rate * time"},
+      "golden_examples": [
+        {"name": "rate = 5, time = 6", "inputs": {"rate": 5, "time": 6}, "expected": {"work": 30}},
+        {"name": "rate = 12, time = 3", "inputs": {"rate": 12, "time": 3}, "expected": {"work": 36}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.joint_rate",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Совместная производительность",
+      "description": "При совместной работе производительности складываются: rate = rate1 + rate2.",
+      "inputs": [
+        {"symbol": "rate1", "type": "scalar", "description": "Производительность первого"},
+        {"symbol": "rate2", "type": "scalar", "description": "Производительность второго"}
+      ],
+      "outputs": [
+        {"symbol": "rate", "type": "scalar", "description": "Совместная производительность"}
+      ],
+      "expression": "rate = rate1 + rate2",
+      "preconditions": ["rate1 > 0", "rate2 > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "rate1 = rate - rate2",
+        "rate2 = rate - rate1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.joint_rate",
+      "explanation_data": {"rule": "rate = rate1 + rate2"},
+      "golden_examples": [
+        {"name": "4 и 6", "inputs": {"rate1": 4, "rate2": 6}, "expected": {"rate": 10}},
+        {"name": "3 и 5", "inputs": {"rate1": 3, "rate2": 5}, "expected": {"rate": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.average_speed",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Средняя скорость",
+      "description": "Средняя скорость равна всему пути, делённому на всё время: v_avg = s_total / t_total.",
+      "inputs": [
+        {"symbol": "s_total", "type": "scalar", "description": "Весь путь"},
+        {"symbol": "t_total", "type": "scalar", "description": "Всё время"}
+      ],
+      "outputs": [
+        {"symbol": "v_avg", "type": "scalar", "description": "Средняя скорость"}
+      ],
+      "expression": "v_avg = s_total / t_total",
+      "preconditions": ["s_total > 0", "t_total > 0"],
+      "constraints": ["t_total != 0"],
+      "inverse_forms": [
+        "s_total = v_avg * t_total",
+        "t_total = s_total / v_avg"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.average_speed",
+      "explanation_data": {"rule": "v_avg = s_total / t_total"},
+      "golden_examples": [
+        {"name": "180 км за 3 ч", "inputs": {"s_total": 180, "t_total": 3}, "expected": {"v_avg": 60}},
+        {"name": "150 км за 2 ч", "inputs": {"s_total": 150, "t_total": 2}, "expected": {"v_avg": 75}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.mixture_concentration",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Концентрация раствора",
+      "description": "Концентрация в процентах: conc = solute * 100 / solution (масса вещества к массе раствора).",
+      "inputs": [
+        {"symbol": "solute", "type": "scalar", "description": "Масса растворённого вещества"},
+        {"symbol": "solution", "type": "scalar", "description": "Масса раствора"}
+      ],
+      "outputs": [
+        {"symbol": "conc", "type": "scalar", "description": "Концентрация, в процентах"}
+      ],
+      "expression": "conc = solute * 100 / solution",
+      "preconditions": ["solute > 0", "solution > 0"],
+      "constraints": ["solution != 0", "conc != 0"],
+      "inverse_forms": [
+        "solute = conc * solution / 100",
+        "solution = solute * 100 / conc"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.mixture_concentration",
+      "explanation_data": {"rule": "conc = solute * 100 / solution"},
+      "golden_examples": [
+        {"name": "30 г в 200 г раствора", "inputs": {"solute": 30, "solution": 200}, "expected": {"conc": 15}},
+        {"name": "40 г в 250 г раствора", "inputs": {"solute": 40, "solution": 250}, "expected": {"conc": 16}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.word_problems.mixture_dilution",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "word_problems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Разбавление раствора",
+      "description": "При разбавлении количество вещества не меняется: conc2 = conc1 * mass1 / mass2.",
+      "inputs": [
+        {"symbol": "conc1", "type": "scalar", "description": "Начальная концентрация, в процентах"},
+        {"symbol": "mass1", "type": "scalar", "description": "Начальная масса раствора"},
+        {"symbol": "mass2", "type": "scalar", "description": "Масса после разбавления"}
+      ],
+      "outputs": [
+        {"symbol": "conc2", "type": "scalar", "description": "Новая концентрация, в процентах"}
+      ],
+      "expression": "conc2 = conc1 * mass1 / mass2",
+      "preconditions": ["conc1 > 0", "mass1 > 0", "mass2 > 0"],
+      "constraints": ["mass1 != 0", "mass2 != 0", "conc1 != 0", "conc2 != 0"],
+      "inverse_forms": [
+        "mass2 = conc1 * mass1 / conc2",
+        "mass1 = conc2 * mass2 / conc1",
+        "conc1 = conc2 * mass2 / mass1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.word_problems.mixture_dilution",
+      "explanation_data": {"rule": "conc2 = conc1 * mass1 / mass2"},
+      "golden_examples": [
+        {"name": "20% · 300 г → 600 г", "inputs": {"conc1": 20, "mass1": 300, "mass2": 600}, "expected": {"conc2": 10}},
+        {"name": "15% · 200 г → 300 г", "inputs": {"conc1": 15, "mass1": 200, "mass2": 300}, "expected": {"conc2": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 3",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

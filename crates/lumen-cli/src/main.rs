@@ -20,7 +20,9 @@ Running lumen without arguments does the same.\n  \
 solve <model.json> [--root <dir>]   Solve a formal ProblemModel and verify the answer; prints JSON.\n  \
 validate-knowledge [--root <dir>]   Validate the schema and every knowledge package.\n  \
 golden [--root <dir>] [--filter <text>] [--json]\n                                      \
-Run the golden corpus tests/golden/mathematics/*.json.\n  \
+Run the golden corpus golden/<subject>/*.json (mathematics, physics, chemistry).\n  \
+problems [--root <dir>] [--filter <text>] [--verify]\n                                      \
+List the problem library problems/<subject>/*.json; --verify solves the base case, checks expected answers and probes parameter edges.\n  \
 explain <model.json> [--root <dir>] [--depth short|detailed|deep] [--language ru|uk|en]\n          \
 [--step N] [--focus <text>] [--concept <id>] [--json]\n                                      \
 Explain the solution step by step; --step deepens a step and refreshes its prerequisite concepts; --concept explains a concept.\n  \
@@ -902,6 +904,130 @@ fn cmd_explain(args: &[String]) -> ExitCode {
     ExitCode::SUCCESS
 }
 
+fn verify_problem_model(
+    model: &ProblemModel,
+    knowledge: &lumen_knowledge::KnowledgeSnapshot,
+    limits: &Limits,
+    expected: Option<&std::collections::BTreeMap<String, String>>,
+) -> Result<(), String> {
+    let domain = domain_for_problem(model)
+        .ok_or_else(|| format!("unsupported domain '{}'", model.domain))?;
+    let outcome = solve_and_verify(model, knowledge, domain, limits.clone())
+        .map_err(|error| format!("solver error: {error}"))?;
+    let status = status_label(outcome.report.status);
+    if status != "verified" {
+        return Err(format!("expected verified, got {status}"));
+    }
+    if let Some(expected) = expected {
+        let expected_list = [expected.clone()];
+        lumen_cli::golden::match_answers(&expected_list, &outcome.candidate, limits)?;
+    }
+    Ok(())
+}
+
+fn cmd_problems(args: &[String]) -> ExitCode {
+    let root = take_option(args, "--root")
+        .map(PathBuf::from)
+        .unwrap_or_else(find_workspace_root);
+    let filter = take_option(args, "--filter");
+    let verify = args.iter().any(|argument| argument == "--verify");
+    let library = match lumen_cli::problems::load_problem_library(&root) {
+        Ok(library) => library,
+        Err(error) => {
+            eprintln!("cannot load problems: {error}");
+            return ExitCode::from(1);
+        }
+    };
+    let matches_filter = |text: &str| match &filter {
+        Some(filter) => text.contains(filter.as_str()),
+        None => true,
+    };
+    if !verify {
+        if library.packages.is_empty() {
+            eprintln!(
+                "no problem packages found under {}",
+                root.join("problems").display()
+            );
+            return ExitCode::from(1);
+        }
+        let mut total = 0usize;
+        for package in &library.packages {
+            if !matches_filter(&package.domain)
+                && !matches_filter(&package.topic)
+                && !matches_filter(&package.package_id)
+            {
+                continue;
+            }
+            for problem in &package.problems {
+                total += 1;
+                println!(
+                    "{} [{}:{}] {}",
+                    problem.id,
+                    package.domain,
+                    package.topic,
+                    problem.statement.get("ru").unwrap_or("")
+                );
+            }
+            println!(
+                "package {}@{}: {} problem(s)",
+                package.package_id,
+                package.version,
+                package.problems.len()
+            );
+        }
+        println!("problems: {total} total");
+        return ExitCode::SUCCESS;
+    }
+    let knowledge = match lumen_cli::load_all_knowledge(&root) {
+        Ok(knowledge) => knowledge,
+        Err(error) => {
+            eprintln!("cannot load knowledge: {error}");
+            return ExitCode::from(1);
+        }
+    };
+    let limits = Limits::default();
+    let mut passed = 0usize;
+    let mut failed = 0usize;
+    for problem in library.problems() {
+        if !matches_filter(&problem.id) {
+            continue;
+        }
+        let mut failures: Vec<String> = Vec::new();
+        if let Err(error) = verify_problem_model(
+            &problem.model,
+            &knowledge,
+            &limits,
+            problem.expected_answer.as_ref(),
+        ) {
+            failures.push(format!("base: {error}"));
+        }
+        for probe in lumen_cli::problems::parameter_probes(problem) {
+            if let Err(error) = verify_problem_model(&probe.model, &knowledge, &limits, None) {
+                failures.push(format!(
+                    "{}={} ({}): {}",
+                    probe.parameter, probe.value, probe.label, error
+                ));
+            }
+        }
+        if failures.is_empty() {
+            passed += 1;
+            println!("PASS {}", problem.id);
+        } else {
+            failed += 1;
+            println!("FAIL {}", problem.id);
+            for failure in &failures {
+                println!("  {failure}");
+            }
+        }
+    }
+    println!("problems verification: {passed} passed, {failed} failed");
+    if failed > 0 || passed == 0 {
+        ExitCode::from(1)
+    } else {
+        ExitCode::SUCCESS
+    }
+}
+
 fn cmd_app(args: &[String]) -> ExitCode {
     let root = take_option(args, "--root")
         .map(PathBuf::from)
@@ -938,6 +1064,7 @@ fn main() -> ExitCode {
         Some("solve") => cmd_solve(&args[1..]),
         Some("validate-knowledge") => cmd_validate_knowledge(&args[1..]),
         Some("golden") => cmd_golden(&args[1..]),
+        Some("problems") => cmd_problems(&args[1..]),
         Some("explain") => cmd_explain(&args[1..]),
         Some("tutorial") => cmd_tutorial(&args[1..]),
         Some(other) => {

@@ -1,0 +1,250 @@
+{
+  "package_id": "mathematics.explanations.fractions",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "fractions",
+  "source": "LUMEN mathematics wave 3",
+  "templates": [
+    {
+      "key": "math.fractions.fraction_add",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Сложение дробей", "uk": "Додавання дробів", "en": "Adding fractions"},
+      "short": {
+        "ru": "Чтобы сложить дроби, приведите их к общему знаменателю и сложите числители: sum = a_num / a_den + b_num / b_den.",
+        "uk": "Щоб додати дроби, зведіть їх до спільного знаменника й додайте чисельники: sum = a_num / a_den + b_num / b_den.",
+        "en": "To add fractions, rewrite them over a common denominator and add the numerators: sum = a_num / a_den + b_num / b_den."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Складываем дроби a_num/a_den и b_num/b_den и получаем сумму sum.",
+          "uk": "Додаємо дроби a_num/a_den і b_num/b_den та отримуємо суму sum.",
+          "en": "We add the fractions a_num/a_den and b_num/b_den to get the sum sum."
+        },
+        "why": {
+          "ru": "Складывать можно только доли одинакового размера, поэтому сначала дроби приводят к общему знаменателю, а затем складывают числители.",
+          "uk": "Додавати можна лише частини однакового розміру, тому спочатку дроби зводять до спільного знаменника, а потім додають чисельники.",
+          "en": "Only parts of the same size can be added, so the fractions are first rewritten over a common denominator and then the numerators are added."
+        },
+        "formula": "sum = a_num / a_den + b_num / b_den"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сумма дробей считается по формуле sum = a_num / a_den + b_num / b_den. Разберём её по шагам.",
+          "uk": "Сума дробів обчислюється за формулою sum = a_num / a_den + b_num / b_den. Розберемо її крок за кроком.",
+          "en": "The sum of fractions follows sum = a_num / a_den + b_num / b_den. Let us go through it step by step."
+        },
+        "micro_steps": [
+          {"ru": "Общий знаменатель — произведение a_den · b_den.", "uk": "Спільний знаменник — добуток a_den · b_den.", "en": "The common denominator is the product a_den · b_den."},
+          {"ru": "Дополнительный множитель первой дроби равен b_den, второй — a_den: получаем (a_num · b_den + b_num · a_den) / (a_den · b_den).", "uk": "Додатковий множник першого дробу дорівнює b_den, другого — a_den: отримуємо (a_num · b_den + b_num · a_den) / (a_den · b_den).", "en": "The extra factor of the first fraction is b_den and of the second is a_den: we get (a_num · b_den + b_num · a_den) / (a_den · b_den)."},
+          {"ru": "Подставляем числа и сокращаем результат, если это возможно.", "uk": "Підставляємо числа й скорочуємо результат, якщо це можливо.", "en": "Substitute the numbers and reduce the result when possible."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Числитель первой дроби умножаем на знаменатель второй, числитель второй — на знаменатель первой, складываем и делим на произведение знаменателей.",
+          "uk": "Чисельник першого дробу множимо на знаменник другого, чисельник другого — на знаменник першого, додаємо й ділимо на добуток знаменників.",
+          "en": "Multiply the first numerator by the second denominator, the second numerator by the first denominator, add, and divide by the product of the denominators."
+        },
+        "why": {
+          "ru": "Формула работает для любых знаменателей, но если знаменатели разные, общий знаменатель может быть меньше их произведения — его и берут на практике.",
+          "uk": "Формула працює для будь-яких знаменників, але якщо знаменники різні, спільний знаменник може бути меншим за їхній добуток — його й беруть на практиці.",
+          "en": "The formula works for any denominators, but when the denominators share factors the least common denominator can be smaller than their product — that is what people use in practice."
+        }
+      }
+    },
+    {
+      "key": "math.fractions.fraction_subtract",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Вычитание дробей", "uk": "Віднімання дробів", "en": "Subtracting fractions"},
+      "short": {
+        "ru": "Чтобы вычесть дроби, приведите их к общему знаменателю и вычтите числители: diff = a_num / a_den - b_num / b_den.",
+        "uk": "Щоб відняти дроби, зведіть їх до спільного знаменника й відніміть чисельники: diff = a_num / a_den - b_num / b_den.",
+        "en": "To subtract fractions, rewrite them over a common denominator and subtract the numerators: diff = a_num / a_den - b_num / b_den."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим разность дробей a_num/a_den и b_num/b_den — величину diff.",
+          "uk": "Знаходимо різницю дробів a_num/a_den і b_num/b_den — величину diff.",
+          "en": "We find the difference of the fractions a_num/a_den and b_num/b_den — the value diff."
+        },
+        "why": {
+          "ru": "Вычитание — обратная операция к сложению: разность плюс вычитаемое дают уменьшаемое, поэтому знаменатели приводят к общему.",
+          "uk": "Віднімання — обернена операція до додавання: різниця плюс від'ємник дають зменшуване, тому знаменники зводять до спільного.",
+          "en": "Subtraction is the inverse of addition: the difference plus the subtrahend gives the minuend, so the denominators are brought to a common one."
+        },
+        "formula": "diff = a_num / a_den - b_num / b_den"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разность дробей считается по формуле diff = a_num / a_den - b_num / b_den.",
+          "uk": "Різниця дробів обчислюється за формулою diff = a_num / a_den - b_num / b_den.",
+          "en": "The difference of fractions follows diff = a_num / a_den - b_num / b_den."
+        },
+        "micro_steps": [
+          {"ru": "Общий знаменатель — a_den · b_den.", "uk": "Спільний знаменник — a_den · b_den.", "en": "The common denominator is a_den · b_den."},
+          {"ru": "Приводим обе дроби: (a_num · b_den - b_num · a_den) / (a_den · b_den).", "uk": "Зводимо обидва дроби: (a_num · b_den - b_num · a_den) / (a_den · b_den).", "en": "Rewrite both fractions: (a_num · b_den - b_num · a_den) / (a_den · b_den)."},
+          {"ru": "Считаем числитель, знаменатель и сокращаем дробь.", "uk": "Обчислюємо чисельник, знаменник і скорочуємо дріб.", "en": "Compute the numerator and denominator, then reduce the fraction."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Разность — это сумма первой дроби и второй, взятой с противоположным знаком.",
+          "uk": "Різниця — це сума першого дробу й другого, взятого з протилежним знаком.",
+          "en": "A difference is the sum of the first fraction and the negated second fraction."
+        },
+        "why": {
+          "ru": "Если уменьшаемое меньше вычитаемого, разность отрицательна — это нормально и означает, что первая дробь меньше второй.",
+          "uk": "Якщо зменшуване менше за від'ємник, різниця від'ємна — це нормально й означає, що перший дріб менший за другий.",
+          "en": "If the minuend is smaller than the subtrahend the difference is negative; that simply means the first fraction is smaller than the second."
+        }
+      }
+    },
+    {
+      "key": "math.fractions.fraction_multiply",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Умножение дробей", "uk": "Множення дробів", "en": "Multiplying fractions"},
+      "short": {
+        "ru": "Чтобы умножить дробь на дробь, перемножьте числители и знаменатели: product = a_num * b_num / (a_den * b_den).",
+        "uk": "Щоб помножити дріб на дріб, перемножте чисельники й знаменники: product = a_num * b_num / (a_den * b_den).",
+        "en": "To multiply a fraction by a fraction, multiply the numerators and the denominators: product = a_num * b_num / (a_den * b_den)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим произведение дробей a_num/a_den и b_num/b_den — величину product.",
+          "uk": "Знаходимо добуток дробів a_num/a_den і b_num/b_den — величину product.",
+          "en": "We find the product of the fractions a_num/a_den and b_num/b_den — the value product."
+        },
+        "why": {
+          "ru": "«Дробь от дроби» означает деление на знаменатель и умножение на числитель, поэтому знаменатели перемножаются: доля берётся от доли.",
+          "uk": "«Дріб від дробу» означає ділення на знаменник і множення на чисельник, тому знаменники перемножуються: частка береться від частки.",
+          "en": "A fraction of a fraction means dividing by the denominator and multiplying by the numerator, so the denominators multiply: a part is taken of a part."
+        },
+        "formula": "product = a_num * b_num / (a_den * b_den)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Произведение дробей считается по формуле product = a_num * b_num / (a_den * b_den).",
+          "uk": "Добуток дробів обчислюється за формулою product = a_num * b_num / (a_den * b_den).",
+          "en": "The product of fractions follows product = a_num * b_num / (a_den * b_den)."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем числители: a_num · b_num.", "uk": "Множимо чисельники: a_num · b_num.", "en": "Multiply the numerators: a_num · b_num."},
+          {"ru": "Умножаем знаменатели: a_den · b_den.", "uk": "Множимо знаменники: a_den · b_den.", "en": "Multiply the denominators: a_den · b_den."},
+          {"ru": "Сокращаем полученную дробь на общие множители.", "uk": "Скорочуємо отриманий дріб на спільні множники.", "en": "Reduce the resulting fraction by common factors."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Умножаем «в лоб»: верх на верх, низ на низ. Сокращать можно и до умножения — крест-накрест.",
+          "uk": "Множимо «в лоб»: верх на верх, низ на низ. Скорочувати можна й до множення — хрест-навхрест.",
+          "en": "Multiply straight across: top by top, bottom by bottom. You may also cancel common factors before multiplying."
+        },
+        "why": {
+          "ru": "Умножение на дробь меньше единицы уменьшает число, а на дробь больше единицы — увеличивает: результат всегда между дробями, если обе положительны и меньше единицы.",
+          "uk": "Множення на дріб, менший за одиницю, зменшує число, а на дріб, більший за одиницю, — збільшує.",
+          "en": "Multiplying by a fraction below one makes a number smaller, by a fraction above one makes it larger."
+        }
+      }
+    },
+    {
+      "key": "math.fractions.fraction_divide",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Деление дробей", "uk": "Ділення дробів", "en": "Dividing fractions"},
+      "short": {
+        "ru": "Чтобы разделить дробь на дробь, умножьте первую на перевёрнутую вторую: quotient = a_num * b_den / (a_den * b_num).",
+        "uk": "Щоб поділити дріб на дріб, помножте перший на перевернутий другий: quotient = a_num * b_den / (a_den * b_num).",
+        "en": "To divide a fraction by a fraction, multiply the first by the flipped second: quotient = a_num * b_den / (a_den * b_num)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим частное дробей a_num/a_den и b_num/b_den — величину quotient.",
+          "uk": "Знаходимо частку дробів a_num/a_den і b_num/b_den — величину quotient.",
+          "en": "We find the quotient of the fractions a_num/a_den and b_num/b_den — the value quotient."
+        },
+        "why": {
+          "ru": "Вопрос «сколько раз вторая дробь содержится в первой» решается умножением на обратную дробь — так деление сводится к уже известному умножению.",
+          "uk": "Питання «скільки разів другий дріб міститься в першому» розв'язується множенням на обернений дріб — так ділення зводиться до відомого множення.",
+          "en": "Asking how many times the second fraction fits into the first is answered by multiplying by the reciprocal, reducing division to multiplication."
+        },
+        "formula": "quotient = a_num * b_den / (a_den * b_num)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Частное дробей считается по формуле quotient = a_num * b_den / (a_den * b_num).",
+          "uk": "Частка дробів обчислюється за формулою quotient = a_num * b_den / (a_den * b_num).",
+          "en": "The quotient of fractions follows quotient = a_num * b_den / (a_den * b_num)."
+        },
+        "micro_steps": [
+          {"ru": "Переворачиваем делитель: вместо b_num/b_den берём b_den/b_num.", "uk": "Перевертаємо дільник: замість b_num/b_den беремо b_den/b_num.", "en": "Flip the divisor: use b_den/b_num instead of b_num/b_den."},
+          {"ru": "Умножаем первую дробь на перевёрнутую: (a_num · b_den) / (a_den · b_num).", "uk": "Множимо перший дріб на перевернутий: (a_num · b_den) / (a_den · b_num).", "en": "Multiply the first fraction by the flipped one: (a_num · b_den) / (a_den · b_num)."},
+          {"ru": "Делитель не может быть нулём, поэтому b_num ≠ 0.", "uk": "Дільник не може бути нулем, тому b_num ≠ 0.", "en": "The divisor cannot be zero, so b_num ≠ 0."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "«Деление на дробь — умножение на перевёрнутую»: первая остаётся как есть, вторая переворачивается, знак деления меняется на умножение.",
+          "uk": "«Ділення на дріб — множення на перевернутий»: перший залишається як є, другий перевертається, знак ділення змінюється на множення.",
+          "en": "Dividing by a fraction means multiplying by its reciprocal: keep the first, flip the second, and turn division into multiplication."
+        },
+        "why": {
+          "ru": "Например, 1/2 : 1/4 = 2, потому что в половине помещается две четверти. Формула даёт 1/2 · 4/1 = 2.",
+          "uk": "Наприклад, 1/2 : 1/4 = 2, бо в половині міститься дві чверті. Формула дає 1/2 · 4/1 = 2.",
+          "en": "For instance 1/2 : 1/4 = 2 because half holds two quarters; the formula gives 1/2 · 4/1 = 2."
+        }
+      }
+    },
+    {
+      "key": "math.fractions.fraction_mixed_value",
+      "domain": "mathematics",
+      "topic": "fractions",
+      "title": {"ru": "Смешанное число в виде дроби", "uk": "Мішане число у вигляді дробу", "en": "Mixed number as a fraction"},
+      "short": {
+        "ru": "Смешанное число whole + num/den равно value = whole + num / den.",
+        "uk": "Мішане число whole + num/den дорівнює value = whole + num / den.",
+        "en": "A mixed number whole + num/den equals value = whole + num / den."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Переводим смешанное число (целая часть whole и дробная часть num/den) в значение value.",
+          "uk": "Переводимо мішане число (ціла частина whole і дробова частина num/den) у значення value.",
+          "en": "We convert the mixed number (whole part whole and fractional part num/den) into the value value."
+        },
+        "why": {
+          "ru": "Смешанное число — это сумма целой и дробной частей, поэтому целую часть записываем дробью с тем же знаменателем и складываем.",
+          "uk": "Мішане число — це сума цілої та дробової частин, тому цілу частину записуємо дробом із тим самим знаменником і додаємо.",
+          "en": "A mixed number is the sum of its whole and fractional parts, so the whole part is written over the same denominator and added."
+        },
+        "formula": "value = whole + num / den"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Значение смешанного числа считается по формуле value = whole + num / den.",
+          "uk": "Значення мішаного числа обчислюється за формулою value = whole + num / den.",
+          "en": "The value of a mixed number follows value = whole + num / den."
+        },
+        "micro_steps": [
+          {"ru": "Целую часть whole записываем как (whole · den) / den.", "uk": "Цілу частину whole записуємо як (whole · den) / den.", "en": "Write the whole part whole as (whole · den) / den."},
+          {"ru": "Складываем числители: (whole · den + num) / den.", "uk": "Додаємо чисельники: (whole · den + num) / den.", "en": "Add the numerators: (whole · den + num) / den."},
+          {"ru": "Получаем неправильную дробь — её значение и есть value.", "uk": "Отримуємо неправильний дріб — його значення й є value.", "en": "The result is an improper fraction whose value is value."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "«Два и три четверти» — это два целых и ещё три четверти: 2 + 3/4 = 11/4.",
+          "uk": "«Два і три чверті» — це два цілих і ще три чверті: 2 + 3/4 = 11/4.",
+          "en": "Two and three quarters is two wholes plus three quarters: 2 + 3/4 = 11/4."
+        },
+        "why": {
+          "ru": "Целое число 1 равно den/den, поэтому whole единиц — это whole · den долей знаменателя den.",
+          "uk": "Ціле число 1 дорівнює den/den, тому whole одиниць — це whole · den частин знаменника den.",
+          "en": "One whole equals den/den, so whole units make whole · den parts of size 1/den."
+        }
+      }
+    }
+  ]
+}

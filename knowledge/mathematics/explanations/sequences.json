@@ -1,0 +1,183 @@
+{
+  "package_id": "mathematics.explanations.sequences",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "sequences",
+  "source": "LUMEN mathematics wave 3",
+  "templates": [
+    {
+      "key": "math.sequences.geometric_ratio",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Знаменатель геометрической прогрессии", "uk": "Знаменник геометричної прогресії", "en": "Ratio of a geometric progression"},
+      "short": {
+        "ru": "Знаменатель равен отношению следующего члена к предыдущему: q = b_next / b_current.",
+        "uk": "Знаменник дорівнює відношенню наступного члена до попереднього: q = b_next / b_current.",
+        "en": "The ratio equals the next term divided by the previous one: q = b_next / b_current."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим знаменатель q по двум соседним членам прогрессии b_next и b_current.",
+          "uk": "Знаходимо знаменник q за двома сусідніми членами прогресії b_next і b_current.",
+          "en": "We find the ratio q from two consecutive terms b_next and b_current."
+        },
+        "why": {
+          "ru": "В геометрической прогрессии каждый следующий член получается из предыдущего умножением на одно и то же число q, поэтому q — это частное b_next / b_current.",
+          "uk": "У геометричній прогресії кожен наступний член отримують із попереднього множенням на одне й те саме число q, тому q — це частка b_next / b_current.",
+          "en": "In a geometric progression each term is the previous one multiplied by the same number q, so q is the quotient b_next / b_current."
+        },
+        "formula": "q = b_next / b_current"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Знаменатель прогрессии считается по формуле q = b_next / b_current.",
+          "uk": "Знаменник прогресії обчислюється за формулою q = b_next / b_current.",
+          "en": "The ratio of a progression follows q = b_next / b_current."
+        },
+        "micro_steps": [
+          {"ru": "Делим следующий член на предыдущий: b_next / b_current.", "uk": "Ділимо наступний член на попередній: b_next / b_current.", "en": "Divide the next term by the previous one: b_next / b_current."},
+          {"ru": "Предыдущий член не может быть нулём.", "uk": "Попередній член не може бути нулем.", "en": "The previous term cannot be zero."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Во сколько раз следующий член больше предыдущего — таков и знаменатель.",
+          "uk": "У скільки разів наступний член більший за попередній — такий і знаменник.",
+          "en": "How many times larger the next term is gives the ratio."
+        }
+      }
+    },
+    {
+      "key": "math.sequences.geometric_term_next",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Следующий член геометрической прогрессии", "uk": "Наступний член геометричної прогресії", "en": "Next term of a geometric progression"},
+      "short": {
+        "ru": "Следующий член равен предыдущему, умноженному на знаменатель: next_term = term * ratio.",
+        "uk": "Наступний член дорівнює попередньому, помноженому на знаменник: next_term = term * ratio.",
+        "en": "The next term is the previous term multiplied by the ratio: next_term = term * ratio."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим следующий член прогрессии next_term по текущему term и знаменателю ratio.",
+          "uk": "Знаходимо наступний член прогресії next_term за поточним term і знаменником ratio.",
+          "en": "We find the next term next_term from the current term term and the ratio ratio."
+        },
+        "why": {
+          "ru": "Это определяющее свойство геометрической прогрессии: b_(n+1) = b_n · q.",
+          "uk": "Це визначальна властивість геометричної прогресії: b_(n+1) = b_n · q.",
+          "en": "This is the defining property of a geometric progression: b_(n+1) = b_n · q."
+        },
+        "formula": "next_term = term * ratio"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Следующий член считается по формуле next_term = term * ratio.",
+          "uk": "Наступний член обчислюється за формулою next_term = term * ratio.",
+          "en": "The next term follows next_term = term * ratio."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем текущий член на знаменатель.", "uk": "Множимо поточний член на знаменник.", "en": "Multiply the current term by the ratio."},
+          {"ru": "Если ratio > 1, прогрессия растёт; если 0 < ratio < 1 — убывает.", "uk": "Якщо ratio > 1, прогресія зростає; якщо 0 < ratio < 1 — спадає.", "en": "If ratio > 1 the progression grows; if 0 < ratio < 1 it decreases."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Прибавлять не нужно — каждый шаг это умножение на q.",
+          "uk": "Додавати не потрібно — кожен крок це множення на q.",
+          "en": "Nothing is added: every step multiplies by q."
+        }
+      }
+    },
+    {
+      "key": "math.sequences.geometric_sum_infinite",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Сумма бесконечно убывающей геометрической прогрессии", "uk": "Сума нескінченно спадної геометричної прогресії", "en": "Sum of an infinite geometric series"},
+      "short": {
+        "ru": "При |q| < 1 сумма прогрессии S = b_1 / (1 - q).",
+        "uk": "При |q| < 1 сума прогресії S = b_1 / (1 - q).",
+        "en": "For |q| < 1 the sum is S = b_1 / (1 - q)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим сумму бесконечной геометрической прогрессии с первым членом b_1 и знаменателем q.",
+          "uk": "Знаходимо суму нескінченної геометричної прогресії з першим членом b_1 і знаменником q.",
+          "en": "We find the sum of an infinite geometric progression with first term b_1 and ratio q."
+        },
+        "why": {
+          "ru": "При |q| < 1 члены становятся всё меньше и их сумма перестаёт расти; предельная формула S = b_1 / (1 - q).",
+          "uk": "При |q| < 1 члени стають усе меншими й їхня сума перестає зростати; гранична формула S = b_1 / (1 - q).",
+          "en": "For |q| < 1 the terms shrink and the running sum stops growing; the limiting formula is S = b_1 / (1 - q)."
+        },
+        "formula": "S = b_1 / (1 - q)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сумма бесконечной прогрессии считается по формуле S = b_1 / (1 - q).",
+          "uk": "Сума нескінченної прогресії обчислюється за формулою S = b_1 / (1 - q).",
+          "en": "The infinite sum follows S = b_1 / (1 - q)."
+        },
+        "micro_steps": [
+          {"ru": "Проверяем условие сходимости: |q| < 1, то есть -1 < q < 1.", "uk": "Перевіряємо умову збіжності: |q| < 1, тобто -1 < q < 1.", "en": "Check convergence: |q| < 1, that is -1 < q < 1."},
+          {"ru": "Делим первый член на (1 - q).", "uk": "Ділимо перший член на (1 - q).", "en": "Divide the first term by (1 - q)."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Первый член делим на единицу минус знаменатель.",
+          "uk": "Перший член ділимо на одиницю мінус знаменник.",
+          "en": "Divide the first term by one minus the ratio."
+        },
+        "why": {
+          "ru": "Пример: 8 + 4 + 2 + 1 + … при q = 1/2 сходится к 16 = 8 / (1 - 1/2).",
+          "uk": "Приклад: 8 + 4 + 2 + 1 + … при q = 1/2 збігається до 16 = 8 / (1 - 1/2).",
+          "en": "Example: 8 + 4 + 2 + 1 + … with q = 1/2 converges to 16 = 8 / (1 - 1/2)."
+        }
+      }
+    },
+    {
+      "key": "math.sequences.geometric_mean",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Среднее геометрическое", "uk": "Середнє геометричне", "en": "Geometric mean"},
+      "short": {
+        "ru": "Средний член прогрессии по двум соседним: mid = sqrt(first * third).",
+        "uk": "Середній член прогресії за двома сусідніми: mid = sqrt(first * third).",
+        "en": "The middle term from two neighbours: mid = sqrt(first * third)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим средний член геометрической прогрессии mid по первому first и третьему third членам.",
+          "uk": "Знаходимо середній член геометричної прогресії mid за першим first і третім third членами.",
+          "en": "We find the middle term mid of a geometric progression from the first term first and the third term third."
+        },
+        "why": {
+          "ru": "Квадрат среднего члена равен произведению соседних: mid ^ 2 = first · third, поэтому mid — корень из произведения.",
+          "uk": "Квадрат середнього члена дорівнює добутку сусідніх: mid ^ 2 = first · third, тому mid — корінь із добутку.",
+          "en": "The square of the middle term equals the product of its neighbours: mid ^ 2 = first · third, so mid is the square root of the product."
+        },
+        "formula": "mid = sqrt(first * third)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Среднее геометрическое считается по формуле mid = sqrt(first * third).",
+          "uk": "Середнє геометричне обчислюється за формулою mid = sqrt(first * third).",
+          "en": "The geometric mean follows mid = sqrt(first * third)."
+        },
+        "micro_steps": [
+          {"ru": "Перемножаем соседние члены: first · third.", "uk": "Перемножуємо сусідні члени: first · third.", "en": "Multiply the neighbouring terms: first · third."},
+          {"ru": "Извлекаем квадратный корень — получаем mid.", "uk": "Добуваємо квадратний корінь — отримуємо mid.", "en": "Take the square root to get mid."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Среднее геометрическое двух чисел — корень из их произведения: между 4 и 9 это 6.",
+          "uk": "Середнє геометричне двох чисел — корінь із їхнього добутку: між 4 і 9 це 6.",
+          "en": "The geometric mean of two numbers is the root of their product: between 4 and 9 it is 6."
+        }
+      }
+    }
+  ]
+}

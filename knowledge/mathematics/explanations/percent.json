@@ -1,0 +1,255 @@
+{
+  "package_id": "mathematics.explanations.percent",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "percent",
+  "source": "LUMEN mathematics wave 3",
+  "templates": [
+    {
+      "key": "math.percent.percent_base",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Число по его проценту", "uk": "Число за його відсотком", "en": "Finding a number from its percent"},
+      "short": {
+        "ru": "Если part — это p процентов от числа, то всё число base = part * 100 / p.",
+        "uk": "Якщо part — це p відсотків від числа, то все число base = part * 100 / p.",
+        "en": "If part is p percent of a number, the whole number is base = part * 100 / p."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим число base, зная, что p процентов от него равны part.",
+          "uk": "Знаходимо число base, знаючи, що p відсотків від нього дорівнюють part.",
+          "en": "We find the number base knowing that p percent of it equals part."
+        },
+        "why": {
+          "ru": "Один процент — это part / p, а всё число — это сто таких процентов, поэтому делим на p и умножаем на 100.",
+          "uk": "Один відсоток — це part / p, а все число — це сто таких відсотків, тому ділимо на p і множимо на 100.",
+          "en": "One percent is part / p and the whole number is one hundred such percents, so we divide by p and multiply by 100."
+        },
+        "formula": "base = part * 100 / p"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Число по проценту считается по формуле base = part * 100 / p.",
+          "uk": "Число за відсотком обчислюється за формулою base = part * 100 / p.",
+          "en": "The number from its percent follows base = part * 100 / p."
+        },
+        "micro_steps": [
+          {"ru": "Сначала находим 1%: делим часть на число процентов, part / p.", "uk": "Спочатку знаходимо 1%: ділимо частину на число відсотків, part / p.", "en": "First find 1%: divide the part by the percent, part / p."},
+          {"ru": "Умножаем 1% на 100 и получаем всё число.", "uk": "Множимо 1% на 100 і отримуємо все число.", "en": "Multiply 1% by 100 to get the whole number."},
+          {"ru": "Проверка: p% от base снова дают part.", "uk": "Перевірка: p% від base знову дають part.", "en": "Check: p% of base gives part again."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Нашли один процент — умножили на сто. Это обратная задача к «проценту от числа».",
+          "uk": "Знайшли один відсоток — помножили на сто. Це обернена задача до «відсотка від числа».",
+          "en": "Find one percent, then multiply by one hundred — the reverse of taking a percent of a number."
+        },
+        "why": {
+          "ru": "Проценты — это доли: p/100 от числа равно part. Умножив обе части равенства на 100/p, получаем всё число.",
+          "uk": "Відсотки — це частки: p/100 від числа дорівнює part. Помноживши обидві частини рівності на 100/p, отримуємо все число.",
+          "en": "Percents are fractions: p/100 of the number equals part. Multiplying both sides by 100/p gives the whole number."
+        },
+        "reverse": {
+          "ru": "Обратная операция — найти p% от найденного числа: percent_of_number даёт исходную часть.",
+          "uk": "Обернена операція — знайти p% від знайденого числа: percent_of_number дає початкову частину.",
+          "en": "The inverse operation is taking p% of the result: percent_of_number returns the original part."
+        }
+      }
+    },
+    {
+      "key": "math.percent.percent_ratio",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Сколько процентов составляет часть", "uk": "Скільки відсотків становить частина", "en": "What percent a part is"},
+      "short": {
+        "ru": "Чтобы узнать, сколько процентов числа total составляет share, считают percent = share * 100 / total.",
+        "uk": "Щоб дізнатися, скільки відсотків числа total становить share, обчислюють percent = share * 100 / total.",
+        "en": "To find what percent of total the share is, compute percent = share * 100 / total."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим процент percent, который составляет часть share от целого total.",
+          "uk": "Знаходимо відсоток percent, який становить частина share від цілого total.",
+          "en": "We find the percent percent that the part share makes of the whole total."
+        },
+        "why": {
+          "ru": "Сначала находим, какую долю составляет часть: share / total, а затем переводим долю в проценты, умножая на 100.",
+          "uk": "Спочатку знаходимо, яку частку становить частина: share / total, а потім переводимо частку у відсотки, множачи на 100.",
+          "en": "First find the fraction share / total, then convert it to percent by multiplying by 100."
+        },
+        "formula": "percent = share * 100 / total"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Доля в процентах считается по формуле percent = share * 100 / total.",
+          "uk": "Частка у відсотках обчислюється за формулою percent = share * 100 / total.",
+          "en": "The share in percent follows percent = share * 100 / total."
+        },
+        "micro_steps": [
+          {"ru": "Делим часть на целое: share / total — получаем долю от 0 до 1.", "uk": "Ділимо частину на ціле: share / total — отримуємо частку від 0 до 1.", "en": "Divide the part by the whole: share / total gives a fraction from 0 to 1."},
+          {"ru": "Умножаем долю на 100 — получаем процент percent.", "uk": "Множимо частку на 100 — отримуємо відсоток percent.", "en": "Multiply the fraction by 100 to get the percent percent."},
+          {"ru": "Целое должно быть ненулевым: на ноль делить нельзя.", "uk": "Ціле має бути ненульовим: на нуль ділити не можна.", "en": "The whole must be non-zero: division by zero is not allowed."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Часть делим на целое и умножаем на сто — получаем ответ в процентах.",
+          "uk": "Частину ділимо на ціле й множимо на сто — отримуємо відповідь у відсотках.",
+          "en": "Divide the part by the whole and multiply by one hundred to get the answer in percent."
+        },
+        "why": {
+          "ru": "Если часть равна целому, percent = 100; если часть — половина целого, percent = 50. Формула согласуется с этими очевидными случаями.",
+          "uk": "Якщо частина дорівнює цілому, percent = 100; якщо частина — половина цілого, percent = 50. Формула узгоджується з цими очевидними випадками.",
+          "en": "If the part equals the whole, percent = 100; if the part is half the whole, percent = 50. The formula matches these obvious cases."
+        }
+      }
+    },
+    {
+      "key": "math.percent.percent_increase",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Увеличение числа на процент", "uk": "Збільшення числа на відсоток", "en": "Increasing a number by a percent"},
+      "short": {
+        "ru": "Число base, увеличенное на markup процентов, равно increased = base * (1 + markup / 100).",
+        "uk": "Число base, збільшене на markup відсотків, дорівнює increased = base * (1 + markup / 100).",
+        "en": "The number base increased by markup percent equals increased = base * (1 + markup / 100)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим новое значение increased после увеличения числа base на markup процентов.",
+          "uk": "Знаходимо нове значення increased після збільшення числа base на markup відсотків.",
+          "en": "We find the new value increased after increasing base by markup percent."
+        },
+        "why": {
+          "ru": "Новое число — это всё исходное число (1 целая) плюс markup/100 от него, поэтому множитель равен 1 + markup / 100.",
+          "uk": "Нове число — це все початкове число (1 ціла) плюс markup/100 від нього, тому множник дорівнює 1 + markup / 100.",
+          "en": "The new number is the whole original number (1) plus markup/100 of it, so the factor is 1 + markup / 100."
+        },
+        "formula": "increased = base * (1 + markup / 100)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Увеличение на процент считается по формуле increased = base * (1 + markup / 100).",
+          "uk": "Збільшення на відсоток обчислюється за формулою increased = base * (1 + markup / 100).",
+          "en": "Increasing by a percent follows increased = base * (1 + markup / 100)."
+        },
+        "micro_steps": [
+          {"ru": "Находим прибавку: markup процентов от base, то есть base · markup / 100.", "uk": "Знаходимо приріст: markup відсотків від base, тобто base · markup / 100.", "en": "Find the increase: markup percent of base, that is base · markup / 100."},
+          {"ru": "Прибавляем прибавку к исходному числу.", "uk": "Додаємо приріст до початкового числа.", "en": "Add the increase to the original number."},
+          {"ru": "Тот же результат даёт вынесение base за скобки: base · (1 + markup / 100).", "uk": "Той самий результат дає винесення base за дужки: base · (1 + markup / 100).", "en": "Factoring out base gives the same result: base · (1 + markup / 100)."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Увеличить на 15% — всё равно что умножить на 1,15.",
+          "uk": "Збільшити на 15% — усе одно що помножити на 1,15.",
+          "en": "Increasing by 15% is the same as multiplying by 1.15."
+        },
+        "why": {
+          "ru": "Если два раза увеличить на 10%, получится 1,1 · 1,1 = 1,21, то есть 21%, а не 20%: проценты считаются каждый раз от нового числа.",
+          "uk": "Якщо двічі збільшити на 10%, вийде 1,1 · 1,1 = 1,21, тобто 21%, а не 20%: відсотки щоразу рахуються від нового числа.",
+          "en": "Increasing twice by 10% gives 1.1 · 1.1 = 1.21, that is 21%, not 20%: each percent is taken from the new number."
+        }
+      }
+    },
+    {
+      "key": "math.percent.percent_decrease",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Уменьшение числа на процент", "uk": "Зменшення числа на відсоток", "en": "Decreasing a number by a percent"},
+      "short": {
+        "ru": "Число price, уменьшенное на discount процентов, равно reduced = price * (1 - discount / 100).",
+        "uk": "Число price, зменшене на discount відсотків, дорівнює reduced = price * (1 - discount / 100).",
+        "en": "The number price decreased by discount percent equals reduced = price * (1 - discount / 100)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим новое значение reduced после уменьшения числа price на discount процентов.",
+          "uk": "Знаходимо нове значення reduced після зменшення числа price на discount відсотків.",
+          "en": "We find the new value reduced after decreasing price by discount percent."
+        },
+        "why": {
+          "ru": "От исходного числа остаётся доля 1 - discount / 100, поэтому умножаем price на этот множитель.",
+          "uk": "Від початкового числа залишається частка 1 - discount / 100, тому множимо price на цей множник.",
+          "en": "The share 1 - discount / 100 remains of the original number, so price is multiplied by this factor."
+        },
+        "formula": "reduced = price * (1 - discount / 100)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Уменьшение на процент считается по формуле reduced = price * (1 - discount / 100).",
+          "uk": "Зменшення на відсоток обчислюється за формулою reduced = price * (1 - discount / 100).",
+          "en": "Decreasing by a percent follows reduced = price * (1 - discount / 100)."
+        },
+        "micro_steps": [
+          {"ru": "Находим, сколько убираем: discount процентов от price, то есть price · discount / 100.", "uk": "Знаходимо, скільки прибираємо: discount відсотків від price, тобто price · discount / 100.", "en": "Find how much is removed: discount percent of price, that is price · discount / 100."},
+          {"ru": "Вычитаем это из исходного числа.", "uk": "Віднімаємо це від початкового числа.", "en": "Subtract it from the original number."},
+          {"ru": "Вынесение price за скобки даёт price · (1 - discount / 100); при discount = 100 результат 0.", "uk": "Винесення price за дужки дає price · (1 - discount / 100); при discount = 100 результат 0.", "en": "Factoring out price gives price · (1 - discount / 100); at discount = 100 the result is 0."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Уменьшить на 20% — умножить на 0,8. Уменьшить на 15% — умножить на 0,85.",
+          "uk": "Зменшити на 20% — помножити на 0,8. Зменшити на 15% — помножити на 0,85.",
+          "en": "Decreasing by 20% means multiplying by 0.8; decreasing by 15% means multiplying by 0.85."
+        },
+        "why": {
+          "ru": "Скидка 20%, а затем повышение цены на 20% не возвращают исходную цену: 100 · 0,8 · 1,2 = 96.",
+          "uk": "Знижка 20%, а потім підвищення ціни на 20% не повертають початкову ціну: 100 · 0,8 · 1,2 = 96.",
+          "en": "A 20% discount followed by a 20% rise does not restore the price: 100 · 0.8 · 1.2 = 96."
+        }
+      }
+    },
+    {
+      "key": "math.percent.percent_change",
+      "domain": "mathematics",
+      "topic": "percent",
+      "title": {"ru": "Изменение величины в процентах", "uk": "Зміна величини у відсотках", "en": "Percent change of a quantity"},
+      "short": {
+        "ru": "Изменение в процентах: change = (final - initial) * 100 / initial. Знак показывает рост или снижение.",
+        "uk": "Зміна у відсотках: change = (final - initial) * 100 / initial. Знак показує зростання чи зниження.",
+        "en": "Percent change: change = (final - initial) * 100 / initial. The sign shows growth or decline."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим, на сколько процентов изменилась величина от initial до final.",
+          "uk": "Знаходимо, на скільки відсотків змінилася величина від initial до final.",
+          "en": "We find by what percent the quantity changed from initial to final."
+        },
+        "why": {
+          "ru": "Изменение всегда сравнивают с начальным значением: (final - initial) — абсолютное изменение, делим его на initial и умножаем на 100.",
+          "uk": "Зміну завжди порівнюють із початковим значенням: (final - initial) — абсолютна зміна, ділимо її на initial і множимо на 100.",
+          "en": "Change is always compared with the starting value: (final - initial) is the absolute change, divided by initial and multiplied by 100."
+        },
+        "formula": "change = (final - initial) * 100 / initial"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Изменение в процентах считается по формуле change = (final - initial) * 100 / initial.",
+          "uk": "Зміна у відсотках обчислюється за формулою change = (final - initial) * 100 / initial.",
+          "en": "Percent change follows change = (final - initial) * 100 / initial."
+        },
+        "micro_steps": [
+          {"ru": "Находим абсолютное изменение: final - initial.", "uk": "Знаходимо абсолютну зміну: final - initial.", "en": "Find the absolute change: final - initial."},
+          {"ru": "Делим на начальное значение initial — получаем долю изменения.", "uk": "Ділимо на початкове значення initial — отримуємо частку зміни.", "en": "Divide by the starting value initial to get the share of change."},
+          {"ru": "Умножаем на 100; отрицательный ответ означает снижение.", "uk": "Множимо на 100; від'ємна відповідь означає зниження.", "en": "Multiply by 100; a negative answer means a decrease."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Разницу делим на то, что было до изменения, и переводим в проценты.",
+          "uk": "Різницю ділимо на те, що було до зміни, і переводимо у відсотки.",
+          "en": "Divide the difference by the value before the change and convert to percent."
+        },
+        "why": {
+          "ru": "Рост с 200 до 250 — это +25%, а обратное снижение с 250 до 200 — это -20%: база сравнения разная.",
+          "uk": "Зростання з 200 до 250 — це +25%, а зворотне зниження з 250 до 200 — це -20%: база порівняння різна.",
+          "en": "A rise from 200 to 250 is +25%, while the reverse drop from 250 to 200 is -20%: the base of comparison differs."
+        }
+      }
+    }
+  ]
+}

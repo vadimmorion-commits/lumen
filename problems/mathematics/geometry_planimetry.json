@@ -1,0 +1,228 @@
+{
+  "package_id": "mathematics.geometry_planimetry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_planimetry",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.plan.rectangle_area.1",
+      "title": { "ru": "Площадь прямоугольника", "uk": "Площа прямокутника", "en": "Area of a rectangle" },
+      "statement": {
+        "ru": "Найдите площадь прямоугольника со сторонами 4 см и 6 см.",
+        "uk": "Знайдіть площу прямокутника зі сторонами 4 см і 6 см.",
+        "en": "Find the area of a rectangle with sides 4 cm and 6 cm."
+      },
+      "model": {
+        "problem_id": "problem-plan-rectangle-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 4 }, { "symbol": "b", "value": 6 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "min": "1", "max": "20", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Сторона b", "uk": "Сторона b", "en": "Side b" }, "min": "1", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "S": "24" },
+      "difficulty": 1,
+      "tags": ["rectangle", "area"]
+    },
+    {
+      "id": "problem.plan.square_area.1",
+      "title": { "ru": "Площадь квадрата", "uk": "Площа квадрата", "en": "Area of a square" },
+      "statement": {
+        "ru": "Найдите площадь квадрата со стороной 5 см.",
+        "uk": "Знайдіть площу квадрата зі стороною 5 см.",
+        "en": "Find the area of a square with side 5 cm."
+      },
+      "model": {
+        "problem_id": "problem-plan-square-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 5 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Сторона квадрата", "uk": "Сторона квадрата", "en": "Side of the square" }, "min": "1", "max": "15", "step": "1" }
+      ],
+      "expected_answer": { "S": "25" },
+      "difficulty": 1,
+      "tags": ["square", "area"]
+    },
+    {
+      "id": "problem.plan.circle_area.1",
+      "title": { "ru": "Площадь круга", "uk": "Площа круга", "en": "Area of a circle" },
+      "statement": {
+        "ru": "Найдите площадь круга радиуса 3 см. Ответ запишите через π.",
+        "uk": "Знайдіть площу круга радіуса 3 см. Відповідь запишіть через π.",
+        "en": "Find the area of a circle of radius 3 cm. Give the answer in terms of π."
+      },
+      "model": {
+        "problem_id": "problem-plan-circle-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "r", "label": { "ru": "Радиус", "uk": "Радіус", "en": "Radius" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "S": "9*pi" },
+      "difficulty": 1,
+      "tags": ["circle", "area", "pi"]
+    },
+    {
+      "id": "problem.plan.triangle_area.1",
+      "title": { "ru": "Площадь треугольника", "uk": "Площа трикутника", "en": "Area of a triangle" },
+      "statement": {
+        "ru": "Найдите площадь треугольника с основанием 8 см и высотой 5 см.",
+        "uk": "Знайдіть площу трикутника з основою 8 см і висотою 5 см.",
+        "en": "Find the area of a triangle with base 8 cm and height 5 cm."
+      },
+      "model": {
+        "problem_id": "problem-plan-triangle-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 8 }, { "symbol": "h", "value": 5 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Основание", "uk": "Основа", "en": "Base" }, "min": "1", "max": "20", "step": "1" },
+        { "symbol": "h", "label": { "ru": "Высота", "uk": "Висота", "en": "Height" }, "min": "1", "max": "15", "step": "1" }
+      ],
+      "expected_answer": { "S": "20" },
+      "difficulty": 1,
+      "tags": ["triangle", "area"]
+    },
+    {
+      "id": "problem.plan.trapezoid_area.1",
+      "title": { "ru": "Площадь трапеции", "uk": "Площа трапеції", "en": "Area of a trapezoid" },
+      "statement": {
+        "ru": "Найдите площадь трапеции с основаниями 5 см и 9 см и высотой 4 см.",
+        "uk": "Знайдіть площу трапеції з основами 5 см і 9 см і висотою 4 см.",
+        "en": "Find the area of a trapezoid with bases 5 cm and 9 cm and height 4 cm."
+      },
+      "model": {
+        "problem_id": "problem-plan-trapezoid-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 5 }, { "symbol": "b", "value": 9 }, { "symbol": "h", "value": 4 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Основание a", "uk": "Основа a", "en": "Base a" }, "min": "1", "max": "20", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Основание b", "uk": "Основа b", "en": "Base b" }, "min": "1", "max": "20", "step": "1" },
+        { "symbol": "h", "label": { "ru": "Высота", "uk": "Висота", "en": "Height" }, "min": "1", "max": "12", "step": "1" }
+      ],
+      "expected_answer": { "S": "28" },
+      "difficulty": 2,
+      "tags": ["trapezoid", "area"]
+    },
+    {
+      "id": "problem.plan.pythagoras.1",
+      "title": { "ru": "Теорема Пифагора", "uk": "Теорема Піфагора", "en": "Pythagorean theorem" },
+      "statement": {
+        "ru": "Катеты прямоугольного треугольника равны 3 см и 4 см. Найдите гипотенузу.",
+        "uk": "Катети прямокутного трикутника дорівнюють 3 см і 4 см. Знайдіть гіпотенузу.",
+        "en": "The legs of a right triangle are 3 cm and 4 cm. Find the hypotenuse."
+      },
+      "model": {
+        "problem_id": "problem-plan-pythagoras-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 3 }, { "symbol": "b", "value": 4 }],
+        "unknowns": [{ "symbol": "c" }],
+        "equations": [],
+        "requested_outputs": ["c"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Катет a", "uk": "Катет a", "en": "Leg a" }, "min": "1", "max": "12", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Катет b", "uk": "Катет b", "en": "Leg b" }, "min": "1", "max": "12", "step": "1" }
+      ],
+      "expected_answer": { "c": "5" },
+      "difficulty": 1,
+      "tags": ["pythagoras", "right_triangle"]
+    },
+    {
+      "id": "problem.plan.distance.1",
+      "title": { "ru": "Расстояние между точками", "uk": "Відстань між точками", "en": "Distance between points" },
+      "statement": {
+        "ru": "Найдите расстояние между точками A(1; 2) и B(4; 6).",
+        "uk": "Знайдіть відстань між точками A(1; 2) і B(4; 6).",
+        "en": "Find the distance between points A(1, 2) and B(4, 6)."
+      },
+      "model": {
+        "problem_id": "problem-plan-distance-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "x_1", "value": 1 }, { "symbol": "y_1", "value": 2 }, { "symbol": "x_2", "value": 4 }, { "symbol": "y_2", "value": 6 }],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "parameters": [
+        { "symbol": "x_1", "label": { "ru": "Абсцисса A", "uk": "Абсциса A", "en": "x of A" }, "min": "-5", "max": "5", "step": "1" },
+        { "symbol": "y_1", "label": { "ru": "Ордината A", "uk": "Ордината A", "en": "y of A" }, "min": "-5", "max": "5", "step": "1" },
+        { "symbol": "x_2", "label": { "ru": "Абсцисса B", "uk": "Абсциса B", "en": "x of B" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "y_2", "label": { "ru": "Ордината B", "uk": "Ордината B", "en": "y of B" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "d": "5" },
+      "difficulty": 2,
+      "tags": ["coordinates", "distance"]
+    },
+    {
+      "id": "problem.plan.sin_ratio.1",
+      "title": { "ru": "Синус острого угла", "uk": "Синус гострого кута", "en": "Sine of an acute angle" },
+      "statement": {
+        "ru": "В прямоугольном треугольнике катет, противолежащий углу A, равен 3, а гипотенуза равна 5. Найдите sin A.",
+        "uk": "У прямокутному трикутнику катет, протилежний куту A, дорівнює 3, а гіпотенуза дорівнює 5. Знайдіть sin A.",
+        "en": "In a right triangle the leg opposite angle A is 3 and the hypotenuse is 5. Find sin A."
+      },
+      "model": {
+        "problem_id": "problem-plan-sin-ratio-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "opposite", "value": 3 }, { "symbol": "hypotenuse", "value": 5 }],
+        "unknowns": [{ "symbol": "sin_a" }],
+        "equations": [],
+        "requested_outputs": ["sin_a"]
+      },
+      "parameters": [
+        { "symbol": "opposite", "label": { "ru": "Противолежащий катет", "uk": "Протилежний катет", "en": "Opposite leg" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "hypotenuse", "label": { "ru": "Гипотенуза", "uk": "Гіпотенуза", "en": "Hypotenuse" }, "min": "5", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "sin_a": "3/5" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "right_triangle"]
+    }
+  ]
+}

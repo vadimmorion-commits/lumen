@@ -7,11 +7,10 @@ use lumen_core::trace::CandidateSolution;
 use lumen_core::value::{rational_to_f64, Value};
 use lumen_expr::{eval_expression_float, parse_expression, EvalEnv};
 use lumen_knowledge::KnowledgeSnapshot;
-use lumen_math::MathDomain;
 use num_rational::BigRational;
 use serde::Deserialize;
 
-use crate::{load_domain_knowledge, solve_and_verify, status_from_label, status_label};
+use crate::{solve_and_verify, status_from_label, status_label};
 
 #[derive(Debug, Clone, Deserialize)]
 pub struct GoldenFile {
@@ -119,7 +118,7 @@ fn value_close(value: &Value, expected: &str, limits: &Limits) -> bool {
     (actual - expected_number).abs() <= limits.float_abs_tol.max(limits.float_rel_tol * scale)
 }
 
-fn match_answers(
+pub fn match_answers(
     expected: &[BTreeMap<String, String>],
     candidate: &CandidateSolution,
     limits: &Limits,
@@ -405,40 +404,42 @@ fn run_case(
 }
 
 pub fn golden_files(root: &Path) -> Result<Vec<PathBuf>, String> {
-    let candidates = [
-        root.join("tests").join("golden").join("mathematics"),
-        root.join("golden").join("mathematics"),
-    ];
-    let directory = candidates
-        .into_iter()
-        .find(|path| path.is_dir())
-        .ok_or_else(|| {
-            format!(
-                "cannot read {}: golden directory not found (also checked tests/golden/mathematics)",
-                root.join("tests").join("golden").join("mathematics").display()
-            )
-        })?;
-    let read_dir = std::fs::read_dir(&directory)
-        .map_err(|error| format!("cannot read {}: {error}", directory.display()))?;
     let mut files: Vec<PathBuf> = Vec::new();
-    for entry in read_dir {
-        let entry = entry.map_err(|error| error.to_string())?;
-        let path = entry.path();
-        if path.extension().and_then(|extension| extension.to_str()) == Some("json") {
-            files.push(path);
+    for domain in crate::DOMAIN_IDS {
+        let candidates = [
+            root.join("tests").join("golden").join(domain),
+            root.join("golden").join(domain),
+        ];
+        let Some(directory) = candidates.into_iter().find(|path| path.is_dir()) else {
+            continue;
+        };
+        let read_dir = std::fs::read_dir(&directory)
+            .map_err(|error| format!("cannot read {}: {error}", directory.display()))?;
+        for entry in read_dir {
+            let entry = entry.map_err(|error| error.to_string())?;
+            let path = entry.path();
+            if path.extension().and_then(|extension| extension.to_str()) == Some("json") {
+                files.push(path);
+            }
         }
+    }
+    if files.is_empty() {
+        return Err(format!(
+            "cannot read {}: golden directory not found (also checked tests/golden/mathematics)",
+            root.join("tests").join("golden").join("mathematics").display()
+        ));
     }
     files.sort();
     Ok(files)
 }
 
 pub fn run_golden(root: &Path, filter: Option<&str>) -> Result<Vec<CaseResult>, String> {
-    let knowledge = load_domain_knowledge(root, &MathDomain::new())
-        .map_err(|error| format!("cannot load mathematics knowledge: {error}"))?;
+    let knowledge = crate::load_all_knowledge(root)
+        .map_err(|error| format!("cannot load domain knowledge: {error}"))?;
     let limits = Limits::default();
     let files = golden_files(root)?;
     if files.is_empty() {
-        return Err("no golden files found under tests/golden/mathematics".to_string());
+        return Err("no golden files found under golden/".to_string());
     }
     let mut results = Vec::new();
     for file in files {

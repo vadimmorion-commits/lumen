@@ -1,0 +1,309 @@
+{
+  "package_id": "mathematics.explanations.trigonometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "trigonometry",
+  "source": "LUMEN mathematics wave 3",
+  "templates": [
+    {
+      "key": "math.trigonometry.complementary_angles",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Второй острый угол прямоугольного треугольника", "uk": "Другий гострий кут прямокутного трикутника", "en": "The second acute angle of a right triangle"},
+      "short": {
+        "ru": "Сумма острых углов прямоугольного треугольника равна 90°: beta = 90 - alpha.",
+        "uk": "Сума гострих кутів прямокутного трикутника дорівнює 90°: beta = 90 - alpha.",
+        "en": "The acute angles of a right triangle add up to 90°: beta = 90 - alpha."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим второй острый угол beta, если известен первый alpha.",
+          "uk": "Знаходимо другий гострий кут beta, якщо відомий перший alpha.",
+          "en": "We find the second acute angle beta from the first alpha."
+        },
+        "why": {
+          "ru": "Сумма углов треугольника 180°, прямой угол занимает 90°, значит на два острых остаётся 90°.",
+          "uk": "Сума кутів трикутника 180°, прямий кут займає 90°, отже на два гострі залишається 90°.",
+          "en": "The angles of a triangle sum to 180° and the right angle takes 90°, leaving 90° for the two acute angles."
+        },
+        "formula": "beta = 90 - alpha"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Второй острый угол считается по формуле beta = 90 - alpha.",
+          "uk": "Другий гострий кут обчислюється за формулою beta = 90 - alpha.",
+          "en": "The second acute angle follows beta = 90 - alpha."
+        },
+        "micro_steps": [
+          {"ru": "Вычитаем известный угол из 90°.", "uk": "Віднімаємо відомий кут від 90°.", "en": "Subtract the known angle from 90°."},
+          {"ru": "Оба угла острые: 0° < alpha < 90° и 0° < beta < 90°.", "uk": "Обидва кути гострі: 0° < alpha < 90° і 0° < beta < 90°.", "en": "Both angles are acute: 0° < alpha < 90° and 0° < beta < 90°."}
+        ]
+      },
+      "angles": {
+        "visual": {
+          "ru": "В прямоугольном треугольнике два острых угла «дополняют» друг друга до прямого: 30° и 60°, 45° и 45°.",
+          "uk": "У прямокутному трикутнику два гострі кути «доповнюють» один одного до прямого: 30° і 60°, 45° і 45°.",
+          "en": "In a right triangle the two acute angles complement each other to a right angle: 30° and 60°, 45° and 45°."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.tangent_identity",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Тангенс через синус и косинус", "uk": "Тангенс через синус і косинус", "en": "Tangent from sine and cosine"},
+      "short": {
+        "ru": "Тангенс острого угла равен отношению синуса к косинусу: tan_a = sin_a / cos_a.",
+        "uk": "Тангенс гострого кута дорівнює відношенню синуса до косинуса: tan_a = sin_a / cos_a.",
+        "en": "The tangent of an acute angle equals sine over cosine: tan_a = sin_a / cos_a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим тангенс tan_a по известным sin_a и cos_a.",
+          "uk": "Знаходимо тангенс tan_a за відомими sin_a і cos_a.",
+          "en": "We find the tangent tan_a from the known sin_a and cos_a."
+        },
+        "why": {
+          "ru": "sin_a = opposite / hypotenuse, cos_a = adjacent / hypotenuse. При делении гипотенуза сокращается: opposite / adjacent = tan_a.",
+          "uk": "sin_a = opposite / hypotenuse, cos_a = adjacent / hypotenuse. При діленні гіпотенуза скорочується: opposite / adjacent = tan_a.",
+          "en": "sin_a = opposite / hypotenuse and cos_a = adjacent / hypotenuse. On division the hypotenuse cancels: opposite / adjacent = tan_a."
+        },
+        "formula": "tan_a = sin_a / cos_a"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Тангенс через синус и косинус считается по формуле tan_a = sin_a / cos_a.",
+          "uk": "Тангенс через синус і косинус обчислюється за формулою tan_a = sin_a / cos_a.",
+          "en": "Tangent from sine and cosine follows tan_a = sin_a / cos_a."
+        },
+        "micro_steps": [
+          {"ru": "Делим синус на косинус.", "uk": "Ділимо синус на косинус.", "en": "Divide sine by cosine."},
+          {"ru": "Косинус острого угла не равен нулю, поэтому деление всегда возможно.", "uk": "Косинус гострого кута не дорівнює нулю, тому ділення завжди можливе.", "en": "The cosine of an acute angle is never zero, so the division is always possible."}
+        ]
+      },
+      "angles": {
+        "why": {
+          "ru": "Тангенс — это наклон: отношение противолежащего катета к прилежащему, то есть «синус на косинус».",
+          "uk": "Тангенс — це нахил: відношення протилежного катета до прилеглого, тобто «синус на косинус».",
+          "en": "Tangent is the slope: opposite leg over adjacent leg, which is exactly sine over cosine."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.sine_from_cosine",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Синус по косинусу", "uk": "Синус за косинусом", "en": "Sine from cosine"},
+      "short": {
+        "ru": "Для острого угла sin_alpha = sqrt(1 - cos_alpha ^ 2) из основного тригонометрического тождества.",
+        "uk": "Для гострого кута sin_alpha = sqrt(1 - cos_alpha ^ 2) з основної тригонометричної тотожності.",
+        "en": "For an acute angle sin_alpha = sqrt(1 - cos_alpha ^ 2) from the Pythagorean identity."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим синус острого угла sin_alpha по его косинусу cos_alpha.",
+          "uk": "Знаходимо синус гострого кута sin_alpha за його косинусом cos_alpha.",
+          "en": "We find the sine sin_alpha of an acute angle from its cosine cos_alpha."
+        },
+        "why": {
+          "ru": "sin²a + cos²a = 1, откуда sin_alpha = sqrt(1 - cos_alpha²); для острого угла синус положителен, поэтому берём знак плюс.",
+          "uk": "sin²a + cos²a = 1, звідки sin_alpha = sqrt(1 - cos_alpha²); для гострого кута синус додатний, тому беремо знак плюс.",
+          "en": "sin²a + cos²a = 1 gives sin_alpha = sqrt(1 - cos_alpha²); for an acute angle the sine is positive, so we take the plus sign."
+        },
+        "formula": "sin_alpha = sqrt(1 - cos_alpha ^ 2)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Синус по косинусу считается по формуле sin_alpha = sqrt(1 - cos_alpha ^ 2).",
+          "uk": "Синус за косинусом обчислюється за формулою sin_alpha = sqrt(1 - cos_alpha ^ 2).",
+          "en": "Sine from cosine follows sin_alpha = sqrt(1 - cos_alpha ^ 2)."
+        },
+        "micro_steps": [
+          {"ru": "Возводим косинус в квадрат: cos_alpha ^ 2.", "uk": "Підносимо косинус до квадрата: cos_alpha ^ 2.", "en": "Square the cosine: cos_alpha ^ 2."},
+          {"ru": "Вычитаем из единицы и извлекаем корень.", "uk": "Віднімаємо від одиниці й добуваємо корінь.", "en": "Subtract from one and take the square root."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Зная косинус 3/5, находим синус: sqrt(1 - 9/25) = sqrt(16/25) = 4/5.",
+          "uk": "Знаючи косинус 3/5, знаходимо синус: sqrt(1 - 9/25) = sqrt(16/25) = 4/5.",
+          "en": "Given cosine 3/5 we get sine sqrt(1 - 9/25) = sqrt(16/25) = 4/5."
+        },
+        "visual": {
+          "ru": "В прямоугольном треугольнике с гипотенузой 1 катеты равны sin и cos, а теорема Пифагора даёт sin² + cos² = 1.",
+          "uk": "У прямокутному трикутнику з гіпотенузою 1 катети дорівнюють sin і cos, а теорема Піфагора дає sin² + cos² = 1.",
+          "en": "In a right triangle with hypotenuse 1 the legs are sin and cos, and Pythagoras gives sin² + cos² = 1."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.cosine_from_sine",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Косинус по синусу", "uk": "Косинус за синусом", "en": "Cosine from sine"},
+      "short": {
+        "ru": "Для острого угла cos_a = sqrt(1 - sin_a ^ 2) из основного тригонометрического тождества.",
+        "uk": "Для гострого кута cos_a = sqrt(1 - sin_a ^ 2) з основної тригонометричної тотожності.",
+        "en": "For an acute angle cos_a = sqrt(1 - sin_a ^ 2) from the Pythagorean identity."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим косинус острого угла cos_a по его синусу sin_a.",
+          "uk": "Знаходимо косинус гострого кута cos_a за його синусом sin_a.",
+          "en": "We find the cosine cos_a of an acute angle from its sine sin_a."
+        },
+        "why": {
+          "ru": "sin²a + cos²a = 1, откуда cos_a = sqrt(1 - sin²a); для острого угла косинус положителен.",
+          "uk": "sin²a + cos²a = 1, звідки cos_a = sqrt(1 - sin²a); для гострого кута косинус додатний.",
+          "en": "sin²a + cos²a = 1 gives cos_a = sqrt(1 - sin²a); for an acute angle the cosine is positive."
+        },
+        "formula": "cos_a = sqrt(1 - sin_a ^ 2)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Косинус по синусу считается по формуле cos_a = sqrt(1 - sin_a ^ 2).",
+          "uk": "Косинус за синусом обчислюється за формулою cos_a = sqrt(1 - sin_a ^ 2).",
+          "en": "Cosine from sine follows cos_a = sqrt(1 - sin_a ^ 2)."
+        },
+        "micro_steps": [
+          {"ru": "Возводим синус в квадрат: sin_a ^ 2.", "uk": "Підносимо синус до квадрата: sin_a ^ 2.", "en": "Square the sine: sin_a ^ 2."},
+          {"ru": "Вычитаем из единицы и извлекаем корень.", "uk": "Віднімаємо від одиниці й добуваємо корінь.", "en": "Subtract from one and take the square root."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Зная синус 3/5, находим косинус: sqrt(1 - 9/25) = 4/5.",
+          "uk": "Знаючи синус 3/5, знаходимо косинус: sqrt(1 - 9/25) = 4/5.",
+          "en": "Given sine 3/5 we get cosine sqrt(1 - 9/25) = 4/5."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.leg_from_hypotenuse_sine",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Катет через гипотенузу и синус", "uk": "Катет через гіпотенузу й синус", "en": "Leg from hypotenuse and sine"},
+      "short": {
+        "ru": "Противолежащий катет равен гипотенузе, умноженной на синус: opposite = hypotenuse * sin_a.",
+        "uk": "Протилежний катет дорівнює гіпотенузі, помноженій на синус: opposite = hypotenuse * sin_a.",
+        "en": "The opposite leg is the hypotenuse times the sine: opposite = hypotenuse * sin_a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим противолежащий катет opposite по гипотенузе hypotenuse и синусу угла sin_a.",
+          "uk": "Знаходимо протилежний катет opposite за гіпотенузою hypotenuse і синусом кута sin_a.",
+          "en": "We find the opposite leg opposite from the hypotenuse hypotenuse and the sine sin_a."
+        },
+        "why": {
+          "ru": "По определению sin_a = opposite / hypotenuse, значит opposite = hypotenuse · sin_a.",
+          "uk": "За означенням sin_a = opposite / hypotenuse, отже opposite = hypotenuse · sin_a.",
+          "en": "By definition sin_a = opposite / hypotenuse, hence opposite = hypotenuse · sin_a."
+        },
+        "formula": "opposite = hypotenuse * sin_a"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Катет через гипотенузу и синус считается по формуле opposite = hypotenuse * sin_a.",
+          "uk": "Катет через гіпотенузу й синус обчислюється за формулою opposite = hypotenuse * sin_a.",
+          "en": "The leg from hypotenuse and sine follows opposite = hypotenuse * sin_a."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем гипотенузу на синус угла.", "uk": "Множимо гіпотенузу на синус кута.", "en": "Multiply the hypotenuse by the sine."},
+          {"ru": "Синус — число от 0 до 1, поэтому катет всегда меньше гипотенузы.", "uk": "Синус — число від 0 до 1, тому катет завжди менший за гіпотенузу.", "en": "The sine lies between 0 and 1, so the leg is always shorter than the hypotenuse."}
+        ]
+      },
+      "angles": {
+        "visual": {
+          "ru": "sin 30° = 1/2: катет против угла 30° равен половине гипотенузы.",
+          "uk": "sin 30° = 1/2: катет проти кута 30° дорівнює половині гіпотенузи.",
+          "en": "sin 30° = 1/2: the leg opposite the 30° angle is half the hypotenuse."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.leg_from_hypotenuse_cosine",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Катет через гипотенузу и косинус", "uk": "Катет через гіпотенузу й косинус", "en": "Leg from hypotenuse and cosine"},
+      "short": {
+        "ru": "Прилежащий катет равен гипотенузе, умноженной на косинус: adjacent = hypotenuse * cos_a.",
+        "uk": "Прилеглий катет дорівнює гіпотенузі, помноженій на косинус: adjacent = hypotenuse * cos_a.",
+        "en": "The adjacent leg is the hypotenuse times the cosine: adjacent = hypotenuse * cos_a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим прилежащий катет adjacent по гипотенузе hypotenuse и косинусу угла cos_a.",
+          "uk": "Знаходимо прилеглий катет adjacent за гіпотенузою hypotenuse і косинусом кута cos_a.",
+          "en": "We find the adjacent leg adjacent from the hypotenuse hypotenuse and the cosine cos_a."
+        },
+        "why": {
+          "ru": "По определению cos_a = adjacent / hypotenuse, значит adjacent = hypotenuse · cos_a.",
+          "uk": "За означенням cos_a = adjacent / hypotenuse, отже adjacent = hypotenuse · cos_a.",
+          "en": "By definition cos_a = adjacent / hypotenuse, hence adjacent = hypotenuse · cos_a."
+        },
+        "formula": "adjacent = hypotenuse * cos_a"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Катет через гипотенузу и косинус считается по формуле adjacent = hypotenuse * cos_a.",
+          "uk": "Катет через гіпотенузу й косинус обчислюється за формулою adjacent = hypotenuse * cos_a.",
+          "en": "The leg from hypotenuse and cosine follows adjacent = hypotenuse * cos_a."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем гипотенузу на косинус угла.", "uk": "Множимо гіпотенузу на косинус кута.", "en": "Multiply the hypotenuse by the cosine."},
+          {"ru": "Проверка: следующее умножение на cos_a даёт катет по гипотенузе, а деление катета на гипотенузу возвращает cos_a.", "uk": "Перевірка: наступне множення на cos_a дає катет за гіпотенузою, а ділення катета на гіпотенузу повертає cos_a.", "en": "Check: dividing the leg by the hypotenuse returns cos_a."}
+        ]
+      },
+      "angles": {
+        "visual": {
+          "ru": "Косинус — это проекция гипотенузы на направление катета: adjacent = hypotenuse · cos_a.",
+          "uk": "Косинус — це проєкція гіпотенузи на напрям катета: adjacent = hypotenuse · cos_a.",
+          "en": "The cosine is the projection of the hypotenuse onto the leg direction: adjacent = hypotenuse · cos_a."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.leg_from_tangent",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Катет через катет и тангенс", "uk": "Катет через катет і тангенс", "en": "Leg from leg and tangent"},
+      "short": {
+        "ru": "Противолежащий катет равен прилежащему, умноженному на тангенс: opposite = adjacent * tan_a.",
+        "uk": "Протилежний катет дорівнює прилеглому, помноженому на тангенс: opposite = adjacent * tan_a.",
+        "en": "The opposite leg is the adjacent leg times the tangent: opposite = adjacent * tan_a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим противолежащий катет opposite по прилежащему adjacent и тангенсу tan_a.",
+          "uk": "Знаходимо протилежний катет opposite за прилеглим adjacent і тангенсом tan_a.",
+          "en": "We find the opposite leg opposite from the adjacent leg adjacent and the tangent tan_a."
+        },
+        "why": {
+          "ru": "По определению tan_a = opposite / adjacent, значит opposite = adjacent · tan_a.",
+          "uk": "За означенням tan_a = opposite / adjacent, отже opposite = adjacent · tan_a.",
+          "en": "By definition tan_a = opposite / adjacent, hence opposite = adjacent · tan_a."
+        },
+        "formula": "opposite = adjacent * tan_a"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Катет через катет и тангенс считается по формуле opposite = adjacent * tan_a.",
+          "uk": "Катет через катет і тангенс обчислюється за формулою opposite = adjacent * tan_a.",
+          "en": "The leg from a leg and the tangent follows opposite = adjacent * tan_a."
+        },
+        "micro_steps": [
+          {"ru": "Умножаем прилежащий катет на тангенс.", "uk": "Множимо прилеглий катет на тангенс.", "en": "Multiply the adjacent leg by the tangent."},
+          {"ru": "Тангенс можно найти и как sin_a / cos_a, если известны синус и косинус.", "uk": "Тангенс можна знайти й як sin_a / cos_a, якщо відомі синус і косинус.", "en": "The tangent can also be found as sin_a / cos_a when sine and cosine are known."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Тангенс показывает, во сколько раз противолежащий катет больше прилежащего.",
+          "uk": "Тангенс показує, у скільки разів протилежний катет більший за прилеглий.",
+          "en": "The tangent shows how many times larger the opposite leg is than the adjacent one."
+        }
+      }
+    }
+  ]
+}

@@ -13,6 +13,24 @@
       lang_label: 'Язык',
       theme_to_dark: 'Включить тёмную тему',
       theme_to_light: 'Включить светлую тему',
+      studio_title: 'Оформление рабочего стола',
+      studio_subtitle: '3 стиля вёрстки и 6 контрастных цветовых тем — сохраняются на устройстве',
+      style_picker_label: 'Стиль дизайна',
+      style_notebook: 'Тетрадь',
+      style_notebook_desc: 'Тёплые карточки, мягкие тени и учебный ритм.',
+      style_drafting: 'Чертёж',
+      style_drafting_desc: 'Миллиметровка, чёткие углы и метки привязки.',
+      style_editorial: 'Атлас',
+      style_editorial_desc: 'Журнальные линейки, акцентная типографика без рамок.',
+      theme_picker_label: 'Цветовая тема',
+      theme_mode_light: 'Светлая',
+      theme_mode_dark: 'Тёмная',
+      theme_parchment: 'Пергамент',
+      theme_blueprint: 'Синька',
+      theme_botanical: 'Лаборатория',
+      theme_study: 'Кабинет',
+      theme_slate: 'Обсерватория',
+      theme_chalkboard: 'Меловая доска',
       sidebar_meta: 'Локальное приложение · данные не покидают компьютер',
       loading: 'Загружаем…',
       error_title: 'Не получилось загрузить',
@@ -47,6 +65,7 @@
       home_lead: 'LUMEN решает школьные задачи по математике, объясняет каждое действие и независимо проверяет ответ. Без интернета и без подсказок из сети.',
       home_cta_tasks: 'Выбрать задачу',
       home_cta_train: 'Тренироваться',
+      close_confirm: 'Закрыть LUMEN и остановить локальный сервер?',
       home_subjects_title: 'Предметы',
       subject_math_title: 'Математика',
       subject_math_desc: '{rules} правил · {tasks} разобранных задач · 4 темы',
@@ -87,6 +106,7 @@
       solution_back: 'Все задачи',
       solution_given: 'Дано',
       solution_equations: 'Уравнения',
+      solution_inequalities: 'Неравенства',
       solution_find: 'Найти',
       solution_answer: 'Ответ',
       solution_checks: 'Пройдено проверок: {passed} из {total}',
@@ -162,6 +182,24 @@
       lang_label: 'Мова',
       theme_to_dark: 'Увімкнути темну тему',
       theme_to_light: 'Увімкнути світлу тему',
+      studio_title: 'Оформлення робочого столу',
+      studio_subtitle: '3 стилі верстки та 6 контрастних тем — зберігаються на пристрої',
+      style_picker_label: 'Стиль дизайну',
+      style_notebook: 'Зошит',
+      style_notebook_desc: 'Теплі картки, м’які тіні та навчальний ритм.',
+      style_drafting: 'Креслення',
+      style_drafting_desc: 'Міліметрівка, чіткі кути та мітки прив’язки.',
+      style_editorial: 'Атлас',
+      style_editorial_desc: 'Журнальні лінійки, акцентна типографіка без рамок.',
+      theme_picker_label: 'Колірна тема',
+      theme_mode_light: 'Світла',
+      theme_mode_dark: 'Темна',
+      theme_parchment: 'Пергамент',
+      theme_blueprint: 'Синька',
+      theme_botanical: 'Лабораторія',
+      theme_study: 'Кабінет',
+      theme_slate: 'Обсерваторія',
+      theme_chalkboard: 'Крейдяна дошка',
       sidebar_meta: 'Локальний застосунок · дані не залишають комп’ютер',
       loading: 'Завантажуємо…',
       error_title: 'Не вдалося завантажити',
@@ -196,6 +234,7 @@
       home_lead: 'LUMEN розв’язує шкільні задачі з математики, пояснює кожну дію й незалежно перевіряє відповідь. Без інтернету та підказок із мережі.',
       home_cta_tasks: 'Вибрати задачу',
       home_cta_train: 'Тренуватися',
+      close_confirm: 'Закрити LUMEN і зупинити локальний сервер?',
       home_subjects_title: 'Предмети',
       subject_math_title: 'Математика',
       subject_math_desc: '{rules} правил · {tasks} розібраних задач · 4 теми',
@@ -236,6 +275,7 @@
       solution_back: 'Усі задачі',
       solution_given: 'Дано',
       solution_equations: 'Рівняння',
+      solution_inequalities: 'Нерівності',
       solution_find: 'Знайти',
       solution_answer: 'Відповідь',
       solution_checks: 'Пройдено перевірок: {passed} із {total}',
@@ -311,6 +351,24 @@
       lang_label: 'Language',
       theme_to_dark: 'Switch to dark theme',
       theme_to_light: 'Switch to light theme',
+      studio_title: 'Desk appearance',
+      studio_subtitle: '3 layout styles and 6 high-contrast color themes — saved locally',
+      style_picker_label: 'Design style',
+      style_notebook: 'Notebook',
+      style_notebook_desc: 'Warm rounded sheets, soft elevation, textbook rhythm.',
+      style_drafting: 'Drafting',
+      style_drafting_desc: 'Graph paper grid, crisp corners, registration marks.',
+      style_editorial: 'Atlas',
+      style_editorial_desc: 'Editorial rules, bold serif headings, open layout.',
+      theme_picker_label: 'Color theme',
+      theme_mode_light: 'Light',
+      theme_mode_dark: 'Dark',
+      theme_parchment: 'Parchment',
+      theme_blueprint: 'Blueprint',
+      theme_botanical: 'Laboratory',
+      theme_study: 'Study',
+      theme_slate: 'Observatory',
+      theme_chalkboard: 'Chalkboard',
       sidebar_meta: 'Local app · data stays on this computer',
       loading: 'Loading…',
       error_title: 'Could not load',
@@ -345,6 +403,7 @@
       home_lead: 'LUMEN solves school maths problems, explains every move and independently verifies the answer. No internet and no hints from the web.',
       home_cta_tasks: 'Pick a problem',
       home_cta_train: 'Practice a step',
+      close_confirm: 'Close LUMEN and stop the local server?',
       home_subjects_title: 'Subjects',
       subject_math_title: 'Mathematics',
       subject_math_desc: '{rules} rules · {tasks} worked problems · 4 topics',
@@ -385,6 +444,7 @@
       solution_back: 'All problems',
       solution_given: 'Given',
       solution_equations: 'Equations',
+      solution_inequalities: 'Inequalities',
       solution_find: 'Find',
       solution_answer: 'Answer',
       solution_checks: 'Checks passed: {passed} of {total}',
@@ -517,6 +577,56 @@
       custom_issue_value: 'У величины «{symbol}» не указано числовое значение.',
       custom_issue_value_number: 'Значение величины «{symbol}» должно быть числом.',
       custom_issue_duplicate: 'Символ «{symbol}» указан в «Дано» дважды.',
+      custom_eyebrow: 'Рабочий лист · ввод на языке предмета',
+      custom_ready: 'Готово к решению',
+      custom_needs_fix: 'Нужно исправить',
+      custom_checking: 'Проверяю…',
+      custom_solving: 'Решаю…',
+      custom_keypad_title: 'Математическая клавиатура',
+      custom_keypad_show: 'Клавиатура',
+      custom_keypad_hide: 'Скрыть',
+      custom_key_index: 'Подстрочный индекс',
+      custom_key_fraction: 'Дробь',
+      custom_key_sqrt: 'Квадратный корень',
+      custom_key_power: 'Степень',
+      custom_key_backspace: 'Удалить символ',
+      custom_tpl_pythagoras: 'Пифагор',
+      custom_add_row: 'Добавить строку',
+      custom_knowns_empty: 'Пока нет величин — добавьте строку или возьмите готовый пример.',
+      custom_typeset_label: 'Как это увидит решатель',
+      custom_check_err_title: 'Найдите и исправьте ({count}):',
+      custom_error_line: 'Строка {line}: {message}',
+      custom_save_btn: 'Сохранить',
+      custom_saved_toast: 'Задача сохранена в «Моих задачах».',
+      custom_yes_delete: 'Удалить',
+      custom_cancel: 'Отмена',
+      custom_warn_known_find: 'Символ «{symbol}» указан и в «Дано», и в «Найти».',
+      mode_formulas: 'Формулы',
+      mode_similar: 'Похожие задачи',
+      similar_title: 'Похожие задачи',
+      similar_eyebrow: 'Библиотека задач',
+      similar_lead: 'Готовые задачи по темам. Меняйте параметры — условие, ответ и шаги пересчитаются.',
+      similar_search_label: 'Поиск по задачам',
+      similar_search_placeholder: 'Например: процент, дробь, площадь',
+      similar_all_topics: 'Все темы',
+      similar_empty: 'Ничего не найдено. Измените запрос или выберите другую тему.',
+      similar_count: 'Задач: {count}',
+      similar_variants: 'Вариантов: {count}',
+      similar_difficulty: 'Сложность: {level} из 5',
+      similar_solve: 'Решить',
+      similar_back: 'К задачам',
+      similar_params_title: 'Параметры задачи',
+      similar_params_lead: 'Меняйте значения — условие, ответ и шаги пересчитаются.',
+      similar_decrease: 'Уменьшить',
+      similar_increase: 'Увеличить',
+      similar_open_custom: 'Открыть как свою задачу',
+      similar_save_custom: 'В «Мои задачи»',
+      similar_saved: 'Задача сохранена в «Мои задачи».',
+      similar_save_error: 'Не удалось сохранить задачу в браузере.',
+      similar_load_error: 'Не удалось загрузить библиотеку задач.',
+      similar_retry: 'Повторить',
+      similar_statement_title: 'Условие',
+      similar_topic_filter: 'Тема',
     },
     uk: {
       home_cta_custom: 'Ввести власну задачу',
@@ -583,6 +693,56 @@
       custom_issue_value: 'У величини «{symbol}» не вказано числове значення.',
       custom_issue_value_number: 'Значення величини «{symbol}» має бути числом.',
       custom_issue_duplicate: 'Символ «{symbol}» указано в «Дано» двічі.',
+      custom_eyebrow: 'Робочий аркуш · ввід мовою предмета',
+      custom_ready: 'Готово до розв’язування',
+      custom_needs_fix: 'Потрібно виправити',
+      custom_checking: 'Перевіряю…',
+      custom_solving: 'Розв’язую…',
+      custom_keypad_title: 'Математична клавіатура',
+      custom_keypad_show: 'Клавіатура',
+      custom_keypad_hide: 'Сховати',
+      custom_key_index: 'Підрядковий індекс',
+      custom_key_fraction: 'Дріб',
+      custom_key_sqrt: 'Квадратний корінь',
+      custom_key_power: 'Степінь',
+      custom_key_backspace: 'Видалити символ',
+      custom_tpl_pythagoras: 'Піфагор',
+      custom_add_row: 'Додати рядок',
+      custom_knowns_empty: 'Поки немає величин — додайте рядок або візьміть готовий приклад.',
+      custom_typeset_label: 'Як це побачить розв’язувач',
+      custom_check_err_title: 'Знайдіть і виправте ({count}):',
+      custom_error_line: 'Рядок {line}: {message}',
+      custom_save_btn: 'Зберегти',
+      custom_saved_toast: 'Задачу збережено в «Моїх задачах».',
+      custom_yes_delete: 'Видалити',
+      custom_cancel: 'Скасувати',
+      custom_warn_known_find: 'Символ «{symbol}» вказано і в «Дано», і в «Знайти».',
+      mode_formulas: 'Формули',
+      mode_similar: 'Схожі задачі',
+      similar_title: 'Схожі задачі',
+      similar_eyebrow: 'Бібліотека задач',
+      similar_lead: 'Готові задачі за темами. Змінюйте параметри — умова, відповідь і кроки перерахуються.',
+      similar_search_label: 'Пошук за задачами',
+      similar_search_placeholder: 'Наприклад: відсоток, дріб, площа',
+      similar_all_topics: 'Усі теми',
+      similar_empty: 'Нічого не знайдено. Змініть запит або виберіть іншу тему.',
+      similar_count: 'Задач: {count}',
+      similar_variants: 'Варіантів: {count}',
+      similar_difficulty: 'Складність: {level} з 5',
+      similar_solve: 'Розв’язати',
+      similar_back: 'До задач',
+      similar_params_title: 'Параметри задачі',
+      similar_params_lead: 'Змінюйте значення — умова, відповідь і кроки перерахуються.',
+      similar_decrease: 'Зменшити',
+      similar_increase: 'Збільшити',
+      similar_open_custom: 'Відкрити як свою задачу',
+      similar_save_custom: 'У «Мої задачі»',
+      similar_saved: 'Задачу збережено в «Мої задачі».',
+      similar_save_error: 'Не вдалося зберегти задачу в браузері.',
+      similar_load_error: 'Не вдалося завантажити бібліотеку задач.',
+      similar_retry: 'Повторити',
+      similar_statement_title: 'Умова',
+      similar_topic_filter: 'Тема',
     },
     en: {
       home_cta_custom: 'Enter my own problem',
@@ -649,6 +809,56 @@
       custom_issue_value: 'Quantity "{symbol}" has no number value.',
       custom_issue_value_number: 'The value of "{symbol}" must be a number.',
       custom_issue_duplicate: 'Symbol "{symbol}" is listed in Given twice.',
+      custom_eyebrow: 'Worksheet · input in the language of the subject',
+      custom_ready: 'Ready to solve',
+      custom_needs_fix: 'Needs fixing',
+      custom_checking: 'Checking…',
+      custom_solving: 'Solving…',
+      custom_keypad_title: 'Math keypad',
+      custom_keypad_show: 'Keypad',
+      custom_keypad_hide: 'Hide',
+      custom_key_index: 'Subscript index',
+      custom_key_fraction: 'Fraction',
+      custom_key_sqrt: 'Square root',
+      custom_key_power: 'Power',
+      custom_key_backspace: 'Delete character',
+      custom_tpl_pythagoras: 'Pythagoras',
+      custom_add_row: 'Add row',
+      custom_knowns_empty: 'No quantities yet — add a row or pick a ready example.',
+      custom_typeset_label: 'How the solver reads it',
+      custom_check_err_title: 'Fix these ({count}):',
+      custom_error_line: 'Line {line}: {message}',
+      custom_save_btn: 'Save',
+      custom_saved_toast: 'Saved to My problems.',
+      custom_yes_delete: 'Delete',
+      custom_cancel: 'Cancel',
+      custom_warn_known_find: 'Symbol "{symbol}" is listed in both Given and Find.',
+      mode_formulas: 'Formulas',
+      mode_similar: 'Similar problems',
+      similar_title: 'Similar problems',
+      similar_eyebrow: 'Problem library',
+      similar_lead: 'Ready-made problems by topic. Change the parameters — statement, answer and steps are recalculated.',
+      similar_search_label: 'Search problems',
+      similar_search_placeholder: 'For example: percent, fraction, area',
+      similar_all_topics: 'All topics',
+      similar_empty: 'Nothing found. Change the query or pick another topic.',
+      similar_count: 'Problems: {count}',
+      similar_variants: 'Variants: {count}',
+      similar_difficulty: 'Difficulty: {level} of 5',
+      similar_solve: 'Solve',
+      similar_back: 'Back to problems',
+      similar_params_title: 'Problem parameters',
+      similar_params_lead: 'Change the values — statement, answer and steps are recalculated.',
+      similar_decrease: 'Decrease',
+      similar_increase: 'Increase',
+      similar_open_custom: 'Open as my own problem',
+      similar_save_custom: 'To My problems',
+      similar_saved: 'Saved to My problems.',
+      similar_save_error: 'Could not save the problem in the browser.',
+      similar_load_error: 'Could not load the problem library.',
+      similar_retry: 'Retry',
+      similar_statement_title: 'Statement',
+      similar_topic_filter: 'Topic',
     },
   };
   Object.assign(TEXT.ru, CUSTOM_TEXT.ru);
@@ -725,6 +935,44 @@
 
   const LANG_NAMES = { ru: 'Русский', uk: 'Українська', en: 'English' };
 
+  const THEME_OPTIONS = [
+    { id: 'parchment', label: 'theme_parchment', dark: false, bg: '#F4EEE2', accent: '#96470A' },
+    { id: 'blueprint', label: 'theme_blueprint', dark: false, bg: '#EEF3F8', accent: '#13508C' },
+    { id: 'botanical', label: 'theme_botanical', dark: false, bg: '#EFF4F1', accent: '#186446' },
+    { id: 'study', label: 'theme_study', dark: true, bg: '#14110C', accent: '#EFB15C' },
+    { id: 'slate', label: 'theme_slate', dark: true, bg: '#0D141F', accent: '#6DC3F5' },
+    { id: 'chalkboard', label: 'theme_chalkboard', dark: true, bg: '#101A15', accent: '#82D6A7' },
+  ];
+  const THEME_IDS = THEME_OPTIONS.map((option) => option.id);
+  const THEME_SWITCH = {
+    parchment: 'study',
+    study: 'parchment',
+    blueprint: 'slate',
+    slate: 'blueprint',
+    botanical: 'chalkboard',
+    chalkboard: 'botanical',
+  };
+  const STYLE_OPTIONS = [
+    { id: 'notebook', label: 'style_notebook', desc: 'style_notebook_desc' },
+    { id: 'drafting', label: 'style_drafting', desc: 'style_drafting_desc' },
+    { id: 'editorial', label: 'style_editorial', desc: 'style_editorial_desc' },
+  ];
+  const STYLE_IDS = STYLE_OPTIONS.map((option) => option.id);
+
+  function isDarkTheme(theme) {
+    return theme === 'study' || theme === 'slate' || theme === 'chalkboard';
+  }
+
+  function normalizeTheme(raw) {
+    if (raw === 'dark') return 'study';
+    if (raw === 'light') return 'parchment';
+    return THEME_IDS.indexOf(raw) >= 0 ? raw : '';
+  }
+
+  function normalizeStyle(raw) {
+    return STYLE_IDS.indexOf(raw) >= 0 ? raw : '';
+  }
+
   const STATUS_META = {
     verified: { key: 'status_verified', cls: 'ok', icon: 'seal' },
     partially_verified: { key: 'status_partially_verified', cls: 'warn', icon: 'check' },
@@ -736,12 +984,17 @@
   const state = {
     boot: null,
     lang: 'ru',
-    theme: 'light',
+    theme: 'parchment',
+    style: 'notebook',
     route: { name: 'home' },
     catalog: { topic: 'all', query: '' },
     conceptsTopic: 'all',
     solutionDepth: 'detailed',
     custom: null,
+    problemLibrary: null,
+    problemLibraryPromise: null,
+    problemFilter: { topic: 'all', query: '' },
+    customDraft: null,
   };
 
   let renderToken = 0;
@@ -868,14 +1121,530 @@
     return String(value);
   }
 
-  function formatAssignment(values) {
-    return Object.entries(values).map(([name, value]) => name + ' = ' + formatValue(value)).join(', ');
-  }
-
   function formatInterval(interval) {
     const lower = interval.lower === null || interval.lower === undefined ? '−∞' : formatValue(interval.lower);
     const upper = interval.upper === null || interval.upper === undefined ? '+∞' : formatValue(interval.upper);
     return (interval.lower_inclusive ? '[' : '(') + lower + '; ' + upper + (interval.upper_inclusive ? ']' : ')');
+  }
+
+  /* Math formula rendering (ported from AI Studio mathFormula.ts and MathFormula.tsx) */
+
+  const MATH_FUNCTIONS = new Set(['sqrt', 'abs', 'sin', 'cos', 'tan']);
+  const MATH_CMP = { '=': '=', '<': '<', '>': '>', '<=': '≤', '>=': '≥', '!=': '≠' };
+
+  function normalizeFormulaInput(raw) {
+    return String(raw)
+      .replace(/−/g, '-')
+      .replace(/×/g, '*')
+      .replace(/·/g, '*')
+      .replace(/÷/g, '/')
+      .replace(/π/g, 'pi')
+      .replace(/√\(/g, 'sqrt(')
+      .replace(/√([a-zA-Z0-9_]+)/g, 'sqrt($1)')
+      .replace(/≤/g, '<=')
+      .replace(/≥/g, '>=')
+      .replace(/≠/g, '!=')
+      .replace(/²/g, '^2')
+      .replace(/³/g, '^3')
+      .replace(/,/g, '.');
+  }
+
+  function tokenizeFormula(src) {
+    const tokens = [];
+    let i = 0;
+    while (i < src.length) {
+      const ch = src[i];
+      if (/\s/.test(ch)) {
+        i++;
+        continue;
+      }
+      const pos = i + 1;
+      const two = src.slice(i, i + 2);
+      if (two === '<=' || two === '>=' || two === '!=') {
+        tokens.push({ type: 'cmp', value: two, pos });
+        i += 2;
+        continue;
+      }
+      if (ch === '=' || ch === '<' || ch === '>') {
+        tokens.push({ type: 'cmp', value: ch, pos });
+        i++;
+        continue;
+      }
+      if (ch === '(') {
+        tokens.push({ type: 'lparen', pos });
+        i++;
+        continue;
+      }
+      if (ch === ')') {
+        tokens.push({ type: 'rparen', pos });
+        i++;
+        continue;
+      }
+      if ('+-*/^'.includes(ch)) {
+        tokens.push({ type: 'op', value: ch, pos });
+        i++;
+        continue;
+      }
+      if (/[0-9.]/.test(ch)) {
+        let j = i;
+        let dots = 0;
+        while (j < src.length && /[0-9.]/.test(src[j])) {
+          if (src[j] === '.') dots++;
+          j++;
+        }
+        if (dots > 1) {
+          return { tokens: [], error: { message: 'Лишняя десятичная точка, символ ' + pos, position: pos, token: src.slice(i, j) } };
+        }
+        const numVal = src.slice(i, j);
+        if (numVal === '.') {
+          return { tokens: [], error: { message: 'Ожидалась цифра рядом с точкой, символ ' + pos, position: pos, token: '.' } };
+        }
+        tokens.push({ type: 'num', value: numVal, pos });
+        i = j;
+        continue;
+      }
+      if (/[a-zA-Zа-яА-ЯёЁіїєІЇЄ]/.test(ch)) {
+        let j = i;
+        while (j < src.length && /[a-zA-Zа-яА-ЯёЁіїєІЇЄ0-9_]/.test(src[j])) j++;
+        tokens.push({ type: 'ident', value: src.slice(i, j), pos });
+        i = j;
+        continue;
+      }
+      return { tokens: [], error: { message: 'Недопустимый символ «' + ch + '», символ ' + pos, position: pos, token: ch } };
+    }
+    tokens.push({ type: 'eof', pos: src.length + 1 });
+    return { tokens, error: null };
+  }
+
+  function splitSubscript(raw) {
+    const mUnderscore = raw.match(/^([a-zA-Zа-яА-ЯёЁіїєІЇЄ]+)_([a-zA-Z0-9]+)$/);
+    if (mUnderscore) return { name: mUnderscore[1], sub: mUnderscore[2] };
+    const mTrailingNum = raw.match(/^([a-zA-Z])([0-9]+)$/);
+    if (mTrailingNum) return { name: mTrailingNum[1], sub: mTrailingNum[2] };
+    return { name: raw };
+  }
+
+  function insertImplicitMul(tokens) {
+    const out = [];
+    for (let i = 0; i < tokens.length; i++) {
+      const cur = tokens[i];
+      out.push(cur);
+      const next = tokens[i + 1];
+      if (!next || next.type === 'eof') continue;
+      const curCanEnd = cur.type === 'num' || cur.type === 'rparen' ||
+        (cur.type === 'ident' && !MATH_FUNCTIONS.has(cur.value.toLowerCase()));
+      const nextCanStart = next.type === 'ident' || next.type === 'lparen' || next.type === 'num';
+      if (cur.type === 'ident' && MATH_FUNCTIONS.has(cur.value.toLowerCase()) && next.type === 'lparen') continue;
+      if (curCanEnd && nextCanStart && !(cur.type === 'num' && next.type === 'num')) {
+        out.push({ type: 'op', value: '*', pos: next.pos });
+      }
+    }
+    return out;
+  }
+
+  function isMathError(value) {
+    return !!value && typeof value === 'object' && typeof value.message === 'string';
+  }
+
+  function parseMathFormula(rawInput, expectCompare) {
+    const src = normalizeFormulaInput(rawInput).trim();
+    if (!src) return { ast: null, error: null, symbols: [] };
+
+    const lex = tokenizeFormula(src);
+    if (lex.error) return { ast: null, error: lex.error, symbols: [] };
+
+    const tokens = insertImplicitMul(lex.tokens);
+    let idx = 0;
+    const symSet = new Set();
+    const peek = () => tokens[idx];
+    const consume = () => tokens[idx++];
+
+    const parsePrimary = () => {
+      const tok = peek();
+      if (tok.type === 'num') {
+        consume();
+        return { kind: 'num', value: tok.value };
+      }
+      if (tok.type === 'ident') {
+        consume();
+        const lower = tok.value.toLowerCase();
+        if (lower === 'pi') return { kind: 'const', name: 'pi' };
+        if (MATH_FUNCTIONS.has(lower)) {
+          const next = peek();
+          if (next.type !== 'lparen') {
+            return { message: 'После «' + tok.value + '» ожидается «(», символ ' + next.pos, position: next.pos, token: tok.value };
+          }
+          consume();
+          const inner = parseAdd();
+          if (isMathError(inner)) return inner;
+          const close = peek();
+          if (close.type !== 'rparen') {
+            return { message: 'Пропущена закрывающая скобка «)» для ' + tok.value + '(...), символ ' + close.pos, position: close.pos };
+          }
+          consume();
+          return { kind: 'func', name: lower, arg: inner };
+        }
+        const subParts = splitSubscript(tok.value);
+        symSet.add(subParts.sub ? subParts.name + '_' + subParts.sub : subParts.name);
+        return { kind: 'sym', name: subParts.name, sub: subParts.sub };
+      }
+      if (tok.type === 'lparen') {
+        const openPos = tok.pos;
+        consume();
+        if (peek().type === 'rparen') return { message: 'Пустые скобки «()», символ ' + openPos, position: openPos };
+        const inner = parseAdd();
+        if (isMathError(inner)) return inner;
+        const close = peek();
+        if (close.type !== 'rparen') {
+          return { message: 'Не закрыта скобка «(», ожидалась «)», символ ' + close.pos, position: close.pos };
+        }
+        consume();
+        return inner;
+      }
+      if (tok.type === 'rparen') return { message: 'Лишняя скобка «)», символ ' + tok.pos, position: tok.pos };
+      if (tok.type === 'eof') return { message: 'Незавершённое выражение, символ ' + tok.pos, position: tok.pos };
+      return { message: 'Неожиданный элемент, символ ' + tok.pos, position: tok.pos };
+    };
+
+    const parseUnary = () => {
+      const tok = peek();
+      if (tok.type === 'op' && (tok.value === '-' || tok.value === '+')) {
+        consume();
+        const arg = parseUnary();
+        if (isMathError(arg)) return arg;
+        return { kind: 'unary', op: tok.value, arg };
+      }
+      return parsePrimary();
+    };
+
+    const parsePower = () => {
+      const base = parseUnary();
+      if (isMathError(base)) return base;
+      const tok = peek();
+      if (tok.type === 'op' && tok.value === '^') {
+        consume();
+        const exp = parsePower();
+        if (isMathError(exp)) return exp;
+        return { kind: 'binary', op: '^', left: base, right: exp };
+      }
+      return base;
+    };
+
+    const parseMul = () => {
+      let left = parsePower();
+      if (isMathError(left)) return left;
+      while (peek().type === 'op' && /^[*/]$/.test(peek().value)) {
+        const opTok = consume();
+        const right = parsePower();
+        if (isMathError(right)) return right;
+        left = { kind: 'binary', op: opTok.value, left, right };
+      }
+      return left;
+    };
+
+    const parseAdd = () => {
+      let left = parseMul();
+      if (isMathError(left)) return left;
+      while (peek().type === 'op' && /^[+-]$/.test(peek().value)) {
+        const opTok = consume();
+        const right = parseMul();
+        if (isMathError(right)) return right;
+        left = { kind: 'binary', op: opTok.value, left, right };
+      }
+      return left;
+    };
+
+    const left = parseAdd();
+    if (isMathError(left)) return { ast: null, error: left, symbols: Array.from(symSet) };
+
+    let root = left;
+    const cmpTok = peek();
+    if (cmpTok.type === 'cmp') {
+      consume();
+      const right = parseAdd();
+      if (isMathError(right)) return { ast: null, error: right, symbols: Array.from(symSet) };
+      root = { kind: 'compare', op: cmpTok.value, left, right };
+    }
+
+    const endTok = peek();
+    if (endTok.type !== 'eof') {
+      if (endTok.type === 'rparen') {
+        return { ast: null, error: { message: 'Лишняя скобка «)», символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+      }
+      if (endTok.type === 'cmp') {
+        return { ast: null, error: { message: 'Двойной знак сравнения «' + endTok.value + '», символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+      }
+      return { ast: null, error: { message: 'Лишний фрагмент в формуле, символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+    }
+
+    if (expectCompare === 'eq' && root.kind === 'compare' && root.op !== '=') {
+      return { ast: root, error: { message: 'В поле «Уравнения» ожидается знак «=», символ ' + cmpTok.pos, position: cmpTok.pos }, symbols: Array.from(symSet) };
+    }
+    if (expectCompare === 'ineq' && root.kind === 'compare' && root.op === '=') {
+      return { ast: root, error: { message: 'В поле «Неравенства» ожидается <, >, ≤ или ≥, символ ' + cmpTok.pos, position: cmpTok.pos }, symbols: Array.from(symSet) };
+    }
+    if (expectCompare === 'eq' && root.kind !== 'compare') {
+      return { ast: root, error: { message: 'В уравнении не хватает знака «=», символ ' + endTok.pos, position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
+    }
+    if (expectCompare === 'ineq' && root.kind !== 'compare') {
+      return { ast: root, error: { message: 'В неравенстве не хватает знака <, >, ≤ или ≥, символ ' + endTok.pos, position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
+    }
+    return { ast: root, error: null, symbols: Array.from(symSet) };
+  }
+
+  function needsMathParens(parent, child, side) {
+    if (parent.kind === 'binary' && parent.op === '^') {
+      if (side === 'left') return child.kind === 'binary' || child.kind === 'unary';
+      return false;
+    }
+    if (parent.kind === 'binary' && parent.op === '*') {
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+    }
+    if (parent.kind === 'binary' && parent.op === '-' && side === 'right') {
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+    }
+    if (parent.kind === 'unary') {
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+    }
+    return false;
+  }
+
+  function mathRadicalSvg() {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 11 22');
+    svg.setAttribute('class', 'math-sqrt__sign');
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('aria-hidden', 'true');
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', 'M1 12.5 L3.8 19.5 L10 2.2');
+    path.setAttribute('fill', 'none');
+    path.setAttribute('stroke', 'currentColor');
+    path.setAttribute('stroke-width', '1.5');
+    path.setAttribute('stroke-linecap', 'round');
+    path.setAttribute('stroke-linejoin', 'round');
+    path.setAttribute('vector-effect', 'non-scaling-stroke');
+    svg.append(path);
+    return svg;
+  }
+
+  function renderMathNode(node) {
+    if (node.kind === 'num') return h('span', { class: 'math-num' }, node.value);
+    if (node.kind === 'const') return h('span', { class: 'math-const' }, 'π');
+    if (node.kind === 'sym') {
+      return h('span', { class: 'math-sym' }, node.name,
+        node.sub ? h('sub', { class: 'math-sub' }, node.sub) : null);
+    }
+    if (node.kind === 'unary') {
+      const inner = renderMathNode(node.arg);
+      return h('span', { class: 'math-unary' },
+        h('span', { class: 'math-unary__op' }, node.op === '-' ? '−' : '+'),
+        needsMathParens(node, node.arg, 'right') ? ['(', inner, ')'] : inner,
+      );
+    }
+    if (node.kind === 'func') {
+      const inner = renderMathNode(node.arg);
+      if (node.name === 'sqrt') {
+        return h('span', { class: 'math-sqrt' }, mathRadicalSvg(), h('span', { class: 'math-sqrt__body' }, inner));
+      }
+      if (node.name === 'abs') {
+        return h('span', { class: 'math-abs' }, h('span', { class: 'math-bar' }, '|'), inner, h('span', { class: 'math-bar' }, '|'));
+      }
+      return h('span', { class: 'math-func' }, h('span', { class: 'math-func__name' }, node.name), '(', inner, ')');
+    }
+    if (node.kind === 'compare') {
+      return h('span', { class: 'math-compare' },
+        h('span', { class: 'math-compare__side' }, renderMathNode(node.left)),
+        h('span', { class: 'math-cmp' }, MATH_CMP[node.op] || node.op),
+        h('span', { class: 'math-compare__side' }, renderMathNode(node.right)),
+      );
+    }
+    if (node.kind === 'binary') {
+      if (node.op === '/') {
+        return h('span', { class: 'math-frac' },
+          h('span', { class: 'math-frac__num' }, renderMathNode(node.left)),
+          h('span', { class: 'math-frac__den' }, renderMathNode(node.right)),
+        );
+      }
+      const leftPart = needsMathParens(node, node.left, 'left') ? ['(', renderMathNode(node.left), ')'] : renderMathNode(node.left);
+      const rightPart = needsMathParens(node, node.right, 'right') ? ['(', renderMathNode(node.right), ')'] : renderMathNode(node.right);
+      if (node.op === '^') {
+        return h('span', { class: 'math-pow' }, leftPart, h('sup', { class: 'math-sup' }, renderMathNode(node.right)));
+      }
+      if (node.op === '*') {
+        const hideDot = node.left.kind === 'num' &&
+          (node.right.kind === 'sym' || node.right.kind === 'const' || node.right.kind === 'func');
+        return [leftPart, hideDot ? h('span', { class: 'math-mul-gap' }) : h('span', { class: 'math-op math-op--mul' }, '·'), rightPart];
+      }
+      return [leftPart, h('span', { class: 'math-op' }, node.op === '-' ? '−' : '+'), rightPart];
+    }
+    return null;
+  }
+
+  function mathFormula(source, size, className) {
+    if (source === null || source === undefined) return null;
+    const trimmed = String(source).trim();
+    if (!trimmed) return null;
+    const sizeClass = size === 'xl' ? 'math-formula--xl' : size === 'lg' ? 'math-formula--lg' : size === 'sm' ? 'math-formula--sm' : 'math-formula--md';
+    const classes = 'math-formula ' + sizeClass + (className ? ' ' + className : '');
+    const parsed = parseMathFormula(trimmed);
+    if (!parsed.ast) {
+      const fallback = trimmed
+        .replace(/\*/g, ' · ')
+        .replace(/-/g, '−')
+        .replace(/pi/gi, 'π')
+        .replace(/<=/g, '≤')
+        .replace(/>=/g, '≥');
+      return h('span', { class: classes + ' math-formula--fallback' }, fallback);
+    }
+    return h('span', { class: classes }, renderMathNode(parsed.ast));
+  }
+
+  const KEYPAD_VAR_ROW = [
+    { label: 'x', insert: 'x', tone: 'var' },
+    { label: 'y', insert: 'y', tone: 'var' },
+    { label: 'a', insert: 'a', tone: 'var' },
+    { label: 'b', insert: 'b', tone: 'var' },
+    { label: 'c', insert: 'c', tone: 'var' },
+    { label: '_', insert: '_', tone: 'fn', aria: 'index' },
+    { label: 'π', insert: 'pi', tone: 'fn' },
+  ];
+  const KEYPAD_FN_ROW = [
+    { label: '(', insert: '(', tone: 'fn' },
+    { label: ')', insert: ')', tone: 'fn' },
+    { label: 'a/b', insert: '()/()', cursorBack: 4, tone: 'fn', aria: 'fraction' },
+    { label: '√', insert: 'sqrt()', cursorBack: 1, tone: 'fn', aria: 'sqrt' },
+    { label: '^', insert: '^', tone: 'op', aria: 'power' },
+    { label: '≤', insert: '<=', tone: 'op' },
+    { label: '≥', insert: '>=', tone: 'op' },
+  ];
+  const KEYPAD_NUM_ROWS = [
+    [
+      { label: '7', insert: '7', tone: 'num' },
+      { label: '8', insert: '8', tone: 'num' },
+      { label: '9', insert: '9', tone: 'num' },
+      { label: '÷', insert: '/', tone: 'op' },
+      { label: '+', insert: '+', tone: 'op' },
+    ],
+    [
+      { label: '4', insert: '4', tone: 'num' },
+      { label: '5', insert: '5', tone: 'num' },
+      { label: '6', insert: '6', tone: 'num' },
+      { label: '×', insert: '*', tone: 'op' },
+      { label: '−', insert: '-', tone: 'op' },
+    ],
+    [
+      { label: '1', insert: '1', tone: 'num' },
+      { label: '2', insert: '2', tone: 'num' },
+      { label: '3', insert: '3', tone: 'num' },
+      { label: '0', insert: '0', tone: 'num' },
+      { label: ',', insert: '.', tone: 'num' },
+    ],
+  ];
+
+  const CUSTOM_TEMPLATES = {
+    quad: {
+      find: 'x',
+      equations: 'x^2 - 5*x + 6 = 0',
+      inequalities: '',
+      knowns: [],
+    },
+    ineq: {
+      find: 'x',
+      equations: '',
+      inequalities: '3*x - 6 > 0',
+      knowns: [],
+    },
+    pythagoras: {
+      find: 'c',
+      equations: 'c^2 = a^2 + b^2',
+      inequalities: '',
+      knowns: [
+        { symbol: 'a', value: '3', unit: '' },
+        { symbol: 'b', value: '4', unit: '' },
+      ],
+    },
+  };
+
+  function insertAtCursor(el, text, cursorBack) {
+    if (!el) return;
+    const start = el.selectionStart === null || el.selectionStart === undefined ? el.value.length : el.selectionStart;
+    const end = el.selectionEnd === null || el.selectionEnd === undefined ? start : el.selectionEnd;
+    let pos = start;
+    if (cursorBack && start === end && start >= cursorBack) pos = start - cursorBack;
+    el.value = el.value.slice(0, pos) + text + el.value.slice(end);
+    const caret = pos + text.length;
+    try { el.setSelectionRange(caret, caret); } catch (error) { /* поле без поддержки выделения */ }
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.focus();
+  }
+
+  function backspaceAtCursor(el) {
+    if (!el) return;
+    const start = el.selectionStart === null || el.selectionStart === undefined ? el.value.length : el.selectionStart;
+    const end = el.selectionEnd === null || el.selectionEnd === undefined ? start : el.selectionEnd;
+    if (start === end && start === 0) return;
+    const from = start === end ? start - 1 : start;
+    el.value = el.value.slice(0, from) + el.value.slice(end);
+    try { el.setSelectionRange(from, from); } catch (error) { /* поле без поддержки выделения */ }
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.focus();
+  }
+
+  function keypadKey(def, onInsert, onBackspace) {
+    return h('button', {
+      class: 'keypad__key keypad__key--' + (def.tone || 'num') + (def.span ? ' keypad__key--span' + def.span : ''),
+      type: 'button',
+      'aria-label': def.aria ? t('custom_key_' + def.aria) : def.label,
+      onMouseDown: (event) => event.preventDefault(),
+      onClick: () => (def.backspace ? onBackspace() : onInsert(def.insert, def.cursorBack)),
+    }, def.label);
+  }
+
+  function mathKeypad(onInsert, onBackspace, onApplyTemplate, onClose) {
+    const tplChip = (label, id) => h('button', {
+      class: 'keypad__tpl',
+      type: 'button',
+      onMouseDown: (event) => event.preventDefault(),
+      onClick: () => onApplyTemplate(id),
+    }, label);
+    const rows = [];
+    rows.push(h('div', { class: 'keypad__row keypad__row--seven' }, KEYPAD_VAR_ROW.map((def) => keypadKey(def, onInsert, onBackspace))));
+    rows.push(h('div', { class: 'keypad__row keypad__row--seven' }, KEYPAD_FN_ROW.map((def) => keypadKey(def, onInsert, onBackspace))));
+    KEYPAD_NUM_ROWS.forEach((row) => rows.push(h('div', { class: 'keypad__row keypad__row--five' }, row.map((def) => keypadKey(def, onInsert, onBackspace)))));
+    rows.push(h('div', { class: 'keypad__row keypad__row--five' },
+      h('button', {
+        class: 'keypad__key keypad__key--eq keypad__key--span3',
+        type: 'button',
+        'aria-label': '=',
+        onMouseDown: (event) => event.preventDefault(),
+        onClick: () => onInsert(' = '),
+      }, '='),
+      h('button', {
+        class: 'keypad__key keypad__key--num keypad__key--span2',
+        type: 'button',
+        'aria-label': t('custom_key_backspace'),
+        onMouseDown: (event) => event.preventDefault(),
+        onClick: () => onBackspace(),
+      }, '⌫'),
+    ));
+    return h('div', { class: 'keypad', role: 'group', 'aria-label': t('custom_keypad_title') },
+      h('div', { class: 'keypad__head' },
+        h('span', { class: 'keypad__label' }, t('custom_keypad_title')),
+        onClose ? h('button', {
+          class: 'keypad__close',
+          type: 'button',
+          'aria-label': t('custom_keypad_hide'),
+          onClick: onClose,
+        }, icon('close')) : null,
+      ),
+      h('div', { class: 'keypad__tpls' },
+        tplChip('x² − 5x + 6 = 0', 'quad'),
+        tplChip(t('custom_tpl_pythagoras'), 'pythagoras'),
+        tplChip('3x − 6 > 0', 'ineq'),
+      ),
+      rows,
+    );
   }
 
   function statusMeta(status) {
@@ -883,7 +1652,14 @@
   }
 
   function targetPayload(target, extra) {
-    const base = target && target.model ? { model: target.model } : { example_id: target ? target.exampleId : null };
+    let base;
+    if (target && target.model) {
+      base = { model: target.model };
+    } else if (target && target.problemId) {
+      base = { problem_id: target.problemId, params: target.params || {} };
+    } else {
+      base = { example_id: target ? target.exampleId : null };
+    }
     return Object.assign(base, extra || {});
   }
 
@@ -898,6 +1674,7 @@
     if (parts[0] === 'concepts') return { name: 'concepts' };
     if (parts[0] === 'concept' && parts[1]) return { name: 'concept', id: parts[1] };
     if (parts[0] === 'custom') return parts[1] ? { name: 'customProblem', id: parts[1] } : { name: 'custom' };
+    if (parts[0] === 'problems') return parts[1] ? { name: 'problem', id: parts[1] } : { name: 'problems' };
     return { name: 'notfound' };
   }
 
@@ -905,6 +1682,7 @@
     if (route.name === 'task') return 'tasks';
     if (route.name === 'concept') return 'concepts';
     if (route.name === 'custom' || route.name === 'customProblem') return 'tasks';
+    if (route.name === 'problems' || route.name === 'problem') return 'tasks';
     if (route.name === 'home' || route.name === 'tasks' || route.name === 'train' || route.name === 'concepts') return route.name;
     return '';
   }
@@ -944,12 +1722,13 @@
       select.setAttribute('aria-label', t('lang_label'));
     });
     document.querySelectorAll('.js-theme').forEach((button) => {
-      const dark = state.theme === 'dark';
+      const dark = isDarkTheme(state.theme);
       button.replaceChildren(icon(dark ? 'sun' : 'moon'));
       const label = t(dark ? 'theme_to_light' : 'theme_to_dark');
       button.setAttribute('aria-label', label);
       button.title = label;
     });
+    updateThemeStudio();
     const skip = document.getElementById('skip-link');
     if (skip) skip.textContent = t('skip');
     const tagline = document.getElementById('brand-tagline');
@@ -972,10 +1751,46 @@
     });
   }
 
-  function toggleTheme() {
-    state.theme = state.theme === 'dark' ? 'light' : 'dark';
-    storageSet('lumen.theme', state.theme);
+  function applyAppearance() {
     document.documentElement.dataset.theme = state.theme;
+    document.documentElement.dataset.style = state.style;
+  }
+
+  function updateThemeStudio() {
+    document.querySelectorAll('[data-theme-option]').forEach((button) => {
+      const active = button.getAttribute('data-theme-option') === state.theme;
+      button.setAttribute('aria-checked', active ? 'true' : 'false');
+      button.classList.toggle('is-active', active);
+    });
+    document.querySelectorAll('[data-style-option]').forEach((button) => {
+      const active = button.getAttribute('data-style-option') === state.style;
+      button.setAttribute('aria-checked', active ? 'true' : 'false');
+      button.classList.toggle('is-active', active);
+      const mark = button.querySelector('.studio-style__mark');
+      if (mark) mark.replaceChildren(active ? icon('check') : '');
+    });
+  }
+
+  function selectTheme(id) {
+    if (THEME_IDS.indexOf(id) < 0 || id === state.theme) return;
+    state.theme = id;
+    storageSet('lumen.theme', id);
+    applyAppearance();
+    updateShell();
+  }
+
+  function selectStyle(id) {
+    if (STYLE_IDS.indexOf(id) < 0 || id === state.style) return;
+    state.style = id;
+    storageSet('lumen.style', id);
+    applyAppearance();
+    updateShell();
+  }
+
+  function toggleTheme() {
+    state.theme = THEME_SWITCH[state.theme] || 'study';
+    storageSet('lumen.theme', state.theme);
+    applyAppearance();
     updateShell();
   }
 
@@ -1036,7 +1851,7 @@
   function fieldBlock(labelKey, text, mono) {
     return h('div', { class: 'field' },
       h('span', { class: 'field__label' }, t(labelKey)),
-      mono ? h('pre', { class: 'formula' }, text) : h('p', { class: 'field__text' }, text),
+      mono ? h('pre', { class: 'formula formula--math' }, mathFormula(text) || text) : h('p', { class: 'field__text' }, text),
     );
   }
 
@@ -1220,6 +2035,61 @@
     );
   }
 
+  function themeStudioStrip() {
+    const styles = STYLE_OPTIONS.map((option) => {
+      const active = option.id === state.style;
+      return h('button', {
+        type: 'button',
+        class: 'studio-style' + (active ? ' is-active' : ''),
+        role: 'radio',
+        'aria-checked': active ? 'true' : 'false',
+        'data-style-option': option.id,
+        onClick: () => selectStyle(option.id),
+      },
+        h('span', { class: 'studio-style__top' },
+          h('span', { class: 'studio-style__title' }, t(option.label)),
+          h('span', { class: 'studio-style__mark' }, active ? icon('check') : ''),
+        ),
+        h('span', { class: 'studio-style__desc' }, t(option.desc)),
+      );
+    });
+
+    const themes = THEME_OPTIONS.map((option) => {
+      const active = option.id === state.theme;
+      return h('button', {
+        type: 'button',
+        class: 'studio-theme' + (active ? ' is-active' : ''),
+        role: 'radio',
+        'aria-checked': active ? 'true' : 'false',
+        'data-theme-option': option.id,
+        onClick: () => selectTheme(option.id),
+      },
+        h('span', { class: 'studio-theme__swatch', style: 'background:' + option.bg },
+          h('span', { class: 'studio-theme__dot', style: 'background:' + option.accent }),
+        ),
+        h('span', { class: 'studio-theme__text' },
+          h('span', { class: 'studio-theme__name' }, t(option.label)),
+          h('span', { class: 'studio-theme__mode' }, t(option.dark ? 'theme_mode_dark' : 'theme_mode_light')),
+        ),
+      );
+    });
+
+    return h('section', { class: 'studio card-flat', 'aria-labelledby': 'studio-title' },
+      h('div', { class: 'studio__head' },
+        h('h2', { class: 'studio__title', id: 'studio-title' }, t('studio_title')),
+        h('p', { class: 'studio__subtitle' }, t('studio_subtitle')),
+      ),
+      h('div', { class: 'studio__group' },
+        h('p', { class: 'studio__label', id: 'studio-style-label' }, t('style_picker_label')),
+        h('div', { class: 'studio__styles', role: 'radiogroup', 'aria-labelledby': 'studio-style-label' }, styles),
+      ),
+      h('div', { class: 'studio__group' },
+        h('p', { class: 'studio__label', id: 'studio-theme-label' }, t('theme_picker_label')),
+        h('div', { class: 'studio__themes', role: 'radiogroup', 'aria-labelledby': 'studio-theme-label' }, themes),
+      ),
+    );
+  }
+
   function renderHome({ view }) {
     const boot = state.boot;
     const knowledge = boot.knowledge;
@@ -1300,7 +2170,7 @@
       h('p', null, tf('footer_note', { version: boot.app.version })),
     );
 
-    view.replaceChildren(h('div', { class: 'screen' }, hero, subjects, stats, how, platforms, footer));
+    view.replaceChildren(h('div', { class: 'screen' }, hero, themeStudioStrip(), subjects, stats, how, platforms, footer));
   }
 
   /* Tasks catalog */
@@ -1411,14 +2281,22 @@
     if ((statement.knowns || []).length) {
       blocks.push(h('div', { class: 'statement__block' },
         h('h3', null, t('solution_given')),
-        h('ul', { class: 'known-list' }, statement.knowns.map((known) =>
-          h('li', { class: 'known-chip' }, known.symbol + ' = ' + formatValue(known.value) + (known.unit ? ' ' + known.unit : '')))),
+        h('ul', { class: 'known-list' }, statement.knowns.map((known) => {
+          const text = known.symbol + ' = ' + formatValue(known.value);
+          return h('li', { class: 'known-chip' }, mathFormula(text) || text, known.unit ? ' ' + known.unit : null);
+        })),
       ));
     }
     if ((statement.equations || []).length) {
       blocks.push(h('div', { class: 'statement__block statement__block--wide' },
         h('h3', null, t('solution_equations')),
-        h('ul', { class: 'equation-list' }, statement.equations.map((equation) => h('li', null, equation))),
+        h('ul', { class: 'equation-list' }, statement.equations.map((equation) => h('li', null, mathFormula(equation) || equation))),
+      ));
+    }
+    if ((statement.inequalities || []).length) {
+      blocks.push(h('div', { class: 'statement__block statement__block--wide' },
+        h('h3', null, t('solution_inequalities')),
+        h('ul', { class: 'equation-list' }, statement.inequalities.map((inequality) => h('li', null, mathFormula(inequality) || inequality))),
       ));
     }
     const wanted = ((statement.requested_outputs && statement.requested_outputs.length)
@@ -1427,8 +2305,10 @@
     if (wanted.length) {
       blocks.push(h('div', { class: 'statement__block' },
         h('h3', null, t('solution_find')),
-        h('ul', { class: 'known-list' }, wanted.map((item) =>
-          h('li', { class: 'known-chip known-chip--find' }, typeof item === 'string' ? item : (item.symbol || formatValue(item))))),
+        h('ul', { class: 'known-list' }, wanted.map((item) => {
+          const text = typeof item === 'string' ? item : (item.symbol || formatValue(item));
+          return h('li', { class: 'known-chip known-chip--find' }, mathFormula(text) || text);
+        })),
       ));
     }
     return h('section', { class: 'statement card' }, blocks);
@@ -1440,16 +2320,29 @@
     const candidate = solve.candidate || {};
     const report = solve.verification || {};
 
-    const values = [];
+    const answerParts = [];
     if (status !== 'not_solved') {
       const unknown = ((example.statement && example.statement.unknowns) || [])[0];
       const unknownSymbol = (unknown && unknown.symbol) || 'x';
       for (const solution of candidate.solutions || []) {
-        if (solution && solution.values) values.push(formatAssignment(solution.values));
+        if (!solution || !solution.values) continue;
+        for (const [name, value] of Object.entries(solution.values)) {
+          const text = name + ' = ' + formatValue(value);
+          answerParts.push(mathFormula(text) || text);
+        }
       }
       const intervals = candidate.intervals && Array.isArray(candidate.intervals.intervals) ? candidate.intervals.intervals : [];
-      if (intervals.length) values.push(unknownSymbol + ' ∈ ' + intervals.map(formatInterval).join(' ∪ '));
+      if (intervals.length) {
+        answerParts.push(h('span', { class: 'answer__interval' },
+          mathFormula(unknownSymbol) || unknownSymbol,
+          ' ∈ ' + intervals.map(formatInterval).join(' ∪ ')));
+      }
     }
+    const answerValues = [];
+    answerParts.forEach((node, index) => {
+      if (index) answerValues.push('; ');
+      answerValues.push(node);
+    });
 
     const checks = report.checks || [];
     const passed = checks.filter((check) => check.passed).length;
@@ -1466,7 +2359,7 @@
       ),
       status === 'not_solved'
         ? h('p', { class: 'answer__values answer__values--muted' }, t('solution_not_solved_text'))
-        : h('p', { class: 'answer__values' }, values.length ? values.join('; ') : '—'),
+        : h('p', { class: 'answer__values' }, answerValues.length ? answerValues : '—'),
     );
 
     if (status === 'not_solved') {
@@ -1489,6 +2382,7 @@
     const answerSlot = h('div', { class: 'answer-slot', 'aria-live': 'polite' }, answerSkeleton());
     const stepsSlot = h('div', { class: 'steps-slot' });
     const root = h('div', { class: 'screen' },
+      source.topNode || null,
       h('header', { class: 'page-head' },
         h('a', { class: 'back-link', href: source.backHref || '#/tasks' }, icon('arrowLeft'), source.backLabel || t('solution_back')),
         h('div', { class: 'task-heading' },
@@ -1497,6 +2391,7 @@
         ),
       ),
       renderStatement(source),
+      source.middleNode || null,
       answerSlot,
       stepsSlot,
     );
@@ -1518,7 +2413,13 @@
       ? h('a', { class: 'button button--primary', href: '#/train/' + encodeURIComponent(source.exampleId) }, icon('train'), t('solution_train_cta'))
       : null;
     let explainSeq = 0;
-    const ctx = { exampleId: source.exampleId || null, model: source.model || null, alive };
+    const ctx = {
+      exampleId: source.exampleId || null,
+      model: source.model || null,
+      problemId: source.problemId || null,
+      params: source.params || null,
+      alive,
+    };
 
     function drawExplanation(response) {
       const payload = response.payload || {};
@@ -1614,11 +2515,20 @@
     return (name || '').trim() || t('custom_saved_untitled');
   }
 
+  function equationText(equation) {
+    if (typeof equation === 'string') return equation;
+    if (!equation) return '';
+    if (equation.text) return equation.text;
+    if (equation.expression) return equation.expression;
+    if (equation.lhs && equation.rhs) return equation.lhs + ' = ' + equation.rhs;
+    return '';
+  }
+
   function statementFromModel(model) {
     return {
       knowns: model.knowns.map((known) => ({ symbol: known.symbol, value: known.value, unit: known.unit || null })),
-      equations: model.equations.map((equation) => (typeof equation === 'string' ? equation : (equation && equation.text) || '')),
-      inequalities: model.inequalities.slice(),
+      equations: (model.equations || []).map(equationText).filter(Boolean),
+      inequalities: (model.inequalities || []).slice(),
       requested_outputs: model.unknowns.map((unknown) => unknown.symbol),
       unknowns: model.unknowns.map((unknown) => ({ symbol: unknown.symbol })),
     };
@@ -1628,58 +2538,110 @@
     return tf('custom_issue_' + code, params || {});
   }
 
+  function splitFormulaLines(text) {
+    return String(text || '').split('\n')
+      .map((raw, index) => ({ text: raw.trim(), lineNo: index + 1 }))
+      .filter((item) => item.text);
+  }
+
+  function splitSymbolList(text) {
+    return String(text || '').split(/[\s,;]+/).map((item) => item.trim()).filter(Boolean);
+  }
+
   function validateCustomForm(form) {
-    const issues = [];
+    const errors = [];
+    const warnings = [];
     const seen = new Set();
-    const knowns = form.knowns.filter((known) => known.symbol.trim() || String(known.value).trim());
-    knowns.forEach((known, index) => {
-      const symbol = known.symbol.trim();
+    const knowns = [];
+    form.knowns.forEach((known, index) => {
+      const symbol = String(known.symbol || '').trim();
+      const raw = String(known.value == null ? '' : known.value).trim().replace(',', '.');
+      if (!symbol && !raw) return;
       if (!symbol) {
-        issues.push(customIssueText('symbol', { row: index + 1 }));
+        errors.push({ field: 'knowns', row: index, message: customIssueText('symbol', { row: index + 1 }) });
         return;
       }
       if (seen.has(symbol)) {
-        issues.push(customIssueText('duplicate', { symbol }));
+        errors.push({ field: 'knowns', row: index, message: customIssueText('duplicate', { symbol }) });
         return;
       }
       seen.add(symbol);
-      const raw = String(known.value).trim().replace(',', '.');
       if (!raw) {
-        issues.push(customIssueText('value', { symbol }));
+        errors.push({ field: 'knowns', row: index, message: customIssueText('value', { symbol }) });
         return;
       }
       if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(raw)) {
-        issues.push(customIssueText('value_number', { symbol }));
+        errors.push({ field: 'knowns', row: index, message: customIssueText('value_number', { symbol }) });
+        return;
       }
+      knowns.push({ symbol, value: Number(raw), unit: String(known.unit || '').trim() || null });
     });
-    const equations = form.equations.split('\n').map((line) => line.trim()).filter(Boolean);
-    const inequalities = form.inequalities.split('\n').map((line) => line.trim()).filter(Boolean);
-    const unknowns = form.find.split(/[\s,;]+/).map((item) => item.trim()).filter(Boolean);
-    if (!knowns.length && !equations.length && !inequalities.length) {
-      issues.push(customIssueText('empty'));
+    const equationLines = splitFormulaLines(form.equations);
+    const inequalityLines = splitFormulaLines(form.inequalities);
+    const equations = [];
+    equationLines.forEach((item) => {
+      const parsed = parseMathFormula(item.text, 'eq');
+      if (parsed.error) {
+        errors.push({
+          field: 'equations',
+          lineNo: item.lineNo,
+          lineText: normalizeFormulaInput(item.text),
+          message: parsed.error.message,
+          position: parsed.error.position,
+        });
+        return;
+      }
+      equations.push(item.text);
+    });
+    const inequalities = [];
+    inequalityLines.forEach((item) => {
+      const parsed = parseMathFormula(item.text, 'ineq');
+      if (parsed.error) {
+        errors.push({
+          field: 'inequalities',
+          lineNo: item.lineNo,
+          lineText: normalizeFormulaInput(item.text),
+          message: parsed.error.message,
+          position: parsed.error.position,
+        });
+        return;
+      }
+      inequalities.push(item.text);
+    });
+    const unknowns = splitSymbolList(form.find);
+    const knownSet = new Set(knowns.map((known) => known.symbol));
+    unknowns.forEach((symbol) => {
+      if (knownSet.has(symbol)) warnings.push(tf('custom_warn_known_find', { symbol }));
+    });
+    const hasKnownInput = form.knowns.some((known) =>
+      String(known.symbol || '').trim() || String(known.value == null ? '' : known.value).trim());
+    if (!hasKnownInput && !equationLines.length && !inequalityLines.length) {
+      errors.push({ field: 'general', message: customIssueText('empty') });
     }
-    if (!unknowns.length && (equations.length || inequalities.length)) {
-      issues.push(customIssueText('unknowns'));
+    if (!unknowns.length && (equationLines.length || inequalityLines.length)) {
+      errors.push({ field: 'find', message: customIssueText('unknowns') });
     }
-    return { knowns, equations, inequalities, unknowns, issues };
+    return { knowns, equations, inequalities, unknowns, errors, warnings };
   }
 
-  function buildCustomModel(form, title, topicId) {
+  function newCustomProblemId() {
+    return 'custom-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 7);
+  }
+
+  function buildCustomModel(form, title, topicId, problemId) {
+    const parsed = validateCustomForm(form);
     return {
       schema_version: '1',
-      problem_id: 'custom-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 7),
+      problem_id: problemId || newCustomProblemId(),
       domain: 'mathematics',
       topic: topicId,
       level: 'school',
       language: state.lang,
-      knowns: form.knowns.map((known) => ({
-        symbol: known.symbol.trim(),
-        value: Number(String(known.value).trim().replace(',', '.')),
-        unit: (known.unit || '').trim() || null,
-      })),
-      unknowns: form.unknowns.map((symbol) => ({ symbol })),
-      equations: form.equations.slice(),
-      inequalities: form.inequalities.slice(),
+      knowns: parsed.knowns.map((known) => ({ symbol: known.symbol, value: known.value, unit: known.unit })),
+      unknowns: parsed.unknowns.map((symbol) => ({ symbol })),
+      equations: parsed.equations.slice(),
+      inequalities: parsed.inequalities.slice(),
+      requested_outputs: parsed.unknowns.slice(),
     };
   }
 
@@ -1694,19 +2656,32 @@
 
   function renderCustomPreview(slot, form, topicId) {
     const parsed = validateCustomForm(form);
-    const knowns = parsed.knowns.map((known) => {
-      const raw = String(known.value).trim().replace(',', '.');
-      const unit = (known.unit || '').trim();
-      return known.symbol.trim() + ' = ' + (raw || '—') + (unit ? ' ' + unit : '');
+    const rawKnowns = form.knowns
+      .map((known) => ({
+        symbol: String(known.symbol || '').trim(),
+        value: String(known.value == null ? '' : known.value).trim().replace(',', '.'),
+        unit: String(known.unit || '').trim(),
+      }))
+      .filter((known) => known.symbol || known.value);
+    const knowns = rawKnowns.map((known) => {
+      const text = known.symbol + ' = ' + (known.value || '—');
+      return [mathFormula(text) || text, known.unit ? ' ' + known.unit : null];
     });
+    const asMath = (item) => mathFormula(item, 'lg') || item;
+    const equationLines = splitFormulaLines(form.equations).map((item) => item.text);
+    const inequalityLines = splitFormulaLines(form.inequalities).map((item) => item.text);
+    const bad = parsed.errors.length > 0;
     const card = h('section', { class: 'card custom-preview' },
-      h('h3', { class: 'section-title-sm' }, t('custom_preview_title')),
-      parsed.knowns.length || parsed.equations.length || parsed.inequalities.length
+      h('div', { class: 'custom-preview__head' },
+        h('h3', { class: 'section-title-sm' }, t('custom_preview_title')),
+        h('span', { class: 'custom-badge ' + (bad ? 'custom-badge--error' : 'custom-badge--ok') }, bad ? t('custom_needs_fix') : t('custom_ready')),
+      ),
+      rawKnowns.length || equationLines.length || inequalityLines.length || parsed.unknowns.length
         ? h('div', { class: 'statement custom-preview__body' },
             previewChipRow(t('custom_preview_given'), knowns),
-            parsed.unknowns.length ? previewChipRow(t('custom_preview_find'), parsed.unknowns) : null,
-            parsed.equations.length ? previewChipRow(t('custom_preview_equations'), parsed.equations) : null,
-            parsed.inequalities.length ? previewChipRow(t('custom_preview_inequalities'), parsed.inequalities) : null,
+            parsed.unknowns.length ? previewChipRow(t('custom_preview_find'), parsed.unknowns.map(asMath)) : null,
+            equationLines.length ? previewChipRow(t('custom_preview_equations'), equationLines.map(asMath)) : null,
+            inequalityLines.length ? previewChipRow(t('custom_preview_inequalities'), inequalityLines.map(asMath)) : null,
           )
         : h('p', { class: 'muted' }, t('custom_preview_empty')),
     );
@@ -1723,40 +2698,121 @@
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  function renderCustomSaved(slot, onOpen) {
-    const items = loadCustomProblems();
-    const list = h('div', { class: 'custom-saved__list' });
-    if (!items.length) {
-      list.append(h('p', { class: 'muted' }, t('custom_saved_empty')));
-    } else {
-      items.forEach((item, index) => {
-        list.append(h('div', { class: 'custom-saved__row' },
-          h('button', {
-            class: 'custom-saved__open',
-            type: 'button',
-            onClick: () => onOpen(item),
-          }, customTitle(item.title)),
-          h('span', { class: 'custom-saved__meta' }, item.model.topic),
-          h('button', {
-            class: 'button button--quiet',
-            type: 'button',
-            title: t('custom_saved_delete'),
-            'aria-label': t('custom_saved_delete'),
-            onClick: () => {
-              if (!window.confirm(tf('custom_saved_delete_confirm', { name: customTitle(item.title) }))) return;
-              items.splice(index, 1);
-              saveCustomProblems(items);
-              renderCustomSaved(slot, onOpen);
-            },
-          }, icon('close'), t('custom_saved_delete')),
-        ));
-      });
+  function formatCustomDate(stamp) {
+    if (!stamp) return '';
+    const date = new Date(stamp);
+    if (Number.isNaN(date.getTime())) return '';
+    const locale = state.lang === 'uk' ? 'uk-UA' : state.lang === 'en' ? 'en-GB' : 'ru-RU';
+    try {
+      return date.toLocaleDateString(locale, { day: 'numeric', month: 'short', year: 'numeric' });
+    } catch (error) {
+      return date.toLocaleDateString();
     }
+  }
+
+  function renderCustomSaved(slot, onOpen) {
+    let confirmIndex = -1;
+    let notice = null;
+
     const fileInput = h('input', {
       type: 'file',
       accept: 'application/json,.json',
       class: 'visually-hidden-input',
     });
+
+    function drawList() {
+      const items = loadCustomProblems();
+      const list = h('div', { class: 'custom-saved__list' });
+      if (!items.length) {
+        list.append(h('p', { class: 'muted' }, t('custom_saved_empty')));
+      } else {
+        items.forEach((item, index) => {
+          if (confirmIndex === index) {
+            list.append(h('div', { class: 'custom-saved__row' },
+              h('div', { class: 'custom-saved__confirm', role: 'alertdialog' },
+                h('span', null, tf('custom_saved_delete_confirm', { name: customTitle(item.title) })),
+                h('span', { class: 'custom-saved__confirm-actions' },
+                  h('button', {
+                    class: 'button button--danger',
+                    type: 'button',
+                    onClick: () => {
+                      const fresh = loadCustomProblems();
+                      fresh.splice(index, 1);
+                      saveCustomProblems(fresh);
+                      confirmIndex = -1;
+                      drawList();
+                    },
+                  }, t('custom_yes_delete')),
+                  h('button', {
+                    class: 'button button--quiet',
+                    type: 'button',
+                    onClick: () => {
+                      confirmIndex = -1;
+                      drawList();
+                    },
+                  }, t('custom_cancel')),
+                ),
+              ),
+            ));
+            return;
+          }
+          const meta = [topicLabel(item.model.topic), formatCustomDate(item.savedAt)].filter(Boolean).join(' · ');
+          list.append(h('div', { class: 'custom-saved__row' },
+            h('div', { class: 'custom-saved__main' },
+              h('button', {
+                class: 'custom-saved__open',
+                type: 'button',
+                onClick: () => onOpen(item),
+              }, customTitle(item.title)),
+              meta ? h('span', { class: 'custom-saved__meta' }, meta) : null,
+            ),
+            h('button', {
+              class: 'button button--quiet',
+              type: 'button',
+              title: t('custom_saved_delete'),
+              'aria-label': t('custom_saved_delete'),
+              onClick: () => {
+                confirmIndex = index;
+                drawList();
+              },
+            }, icon('close'), t('custom_saved_delete')),
+          ));
+        });
+      }
+      const noticeEl = notice
+        ? h('p', {
+            class: 'custom-saved__notice' + (notice.kind === 'error' ? ' custom-saved__notice--error' : ''),
+            role: notice.kind === 'error' ? 'alert' : 'status',
+          }, notice.text)
+        : null;
+      const card = h('section', { class: 'card custom-saved' },
+        h('div', { class: 'custom-saved__head' },
+          h('h3', { class: 'section-title-sm' }, t('custom_saved_title')),
+          h('div', { class: 'form-row' },
+            h('button', {
+              class: 'button button--quiet',
+              type: 'button',
+              title: t('custom_saved_export_title'),
+              onClick: () => {
+                const current = loadCustomProblems();
+                if (current.length) downloadCustomExport(current);
+              },
+            }, t('custom_saved_export')),
+            h('button', {
+              class: 'button button--quiet',
+              type: 'button',
+              title: t('custom_saved_import_title'),
+              onClick: () => fileInput.click(),
+            }, t('custom_saved_import')),
+          ),
+        ),
+        noticeEl,
+        list,
+        fileInput,
+      );
+      slot.replaceChildren(card);
+    }
+
     fileInput.addEventListener('change', () => {
       const file = fileInput.files && fileInput.files[0];
       if (!file) return;
@@ -1769,38 +2825,531 @@
           if (!valid.length) throw new Error('empty');
           const existing = loadCustomProblems();
           saveCustomProblems(existing.concat(valid));
-          renderCustomSaved(slot, onOpen);
+          notice = { kind: 'ok', text: tf('custom_saved_imported', { count: valid.length }) };
+          confirmIndex = -1;
         } catch (error) {
-          window.alert(t('custom_saved_import_error'));
+          notice = { kind: 'error', text: t('custom_saved_import_error') };
+          confirmIndex = -1;
         }
+        fileInput.value = '';
+        drawList();
       };
       reader.readAsText(file);
     });
-    const card = h('section', { class: 'card custom-saved' },
-      h('div', { class: 'custom-saved__head' },
-        h('h3', { class: 'section-title-sm' }, t('custom_saved_title')),
-        h('div', { class: 'form-row' },
-          h('button', {
-            class: 'button button--quiet',
-            type: 'button',
-            title: t('custom_saved_export_title'),
-            onClick: () => {
-              const items = loadCustomProblems();
-              if (items.length) downloadCustomExport(items);
-            },
-          }, t('custom_saved_export')),
-          h('button', {
-            class: 'button button--quiet',
-            type: 'button',
-            title: t('custom_saved_import_title'),
-            onClick: () => fileInput.click(),
-          }, t('custom_saved_import')),
-        ),
-      ),
-      list,
-      fileInput,
+
+    drawList();
+  }
+
+  /* Problem library: similar problems, variations, custom drafts */
+
+  function modeTabs(active) {
+    const tabs = [
+      { id: 'formulas', href: '#/custom', label: t('mode_formulas') },
+      { id: 'similar', href: '#/problems', label: t('mode_similar') },
+    ];
+    return h('nav', { class: 'mode-tabs', 'aria-label': t('custom_title') },
+      tabs.map((tab) => h('a', {
+        class: 'mode-tab' + (tab.id === active ? ' is-active' : ''),
+        href: tab.href,
+        'aria-current': tab.id === active ? 'page' : null,
+      }, tab.label)),
     );
-    slot.replaceChildren(card);
+  }
+
+  function difficultyBadge(level) {
+    const safe = Math.max(1, Math.min(5, Math.round(Number(level) || 1)));
+    const label = tf('similar_difficulty', { level: safe });
+    return h('span', { class: 'diff-dots', role: 'img', 'aria-label': label, title: label },
+      '●'.repeat(safe) + '○'.repeat(5 - safe));
+  }
+
+  function ensureProblemLibrary() {
+    if (state.problemLibrary) return Promise.resolve(state.problemLibrary);
+    if (!state.problemLibraryPromise) {
+      state.problemLibraryPromise = api('/api/problems').then((payload) => {
+        const packages = Array.isArray(payload && payload.packages) ? payload.packages : [];
+        const list = [];
+        packages.forEach((pkg) => {
+          (pkg.problems || []).forEach((problem) => {
+            if (problem && problem.id && problem.model) {
+              list.push(Object.assign({}, problem, {
+                _package: { topic: pkg.topic || '', domain: pkg.domain || '' },
+              }));
+            }
+          });
+        });
+        state.problemLibrary = list;
+        return list;
+      }).catch((error) => {
+        state.problemLibraryPromise = null;
+        throw error;
+      });
+    }
+    return state.problemLibraryPromise;
+  }
+
+  function problemTopic(problem) {
+    const raw = (problem.model && problem.model.topic) || (problem._package && problem._package.topic) || 'all';
+    return String(raw).split('.')[0] || 'all';
+  }
+
+  function problemSearchText(problem) {
+    const parts = [problem.id];
+    if (problem.title) parts.push(localized(problem.title));
+    if (problem.statement) parts.push(localized(problem.statement));
+    (problem.tags || []).forEach((tag) => parts.push(String(tag)));
+    return parts.join(' ').toLowerCase();
+  }
+
+  function problemMatches(problem, filter) {
+    if (filter.topic && filter.topic !== 'all' && problemTopic(problem) !== filter.topic) return false;
+    const query = String(filter.query || '').trim().toLowerCase();
+    if (!query) return true;
+    const haystack = problemSearchText(problem);
+    return query.split(/\s+/).every((word) => haystack.includes(word));
+  }
+
+  function gcdInt(a, b) {
+    let x = Math.abs(Math.round(a));
+    let y = Math.abs(Math.round(b));
+    while (y) {
+      const next = x % y;
+      x = y;
+      y = next;
+    }
+    return x || 1;
+  }
+
+  function lcmInt(a, b) {
+    return Math.abs(a * b) / gcdInt(a, b);
+  }
+
+  function parseRationalParts(input) {
+    const text = String(input === null || input === undefined ? '' : input).trim();
+    const fraction = text.match(/^([+-]?\d+)\s*\/\s*(\d+)$/);
+    if (fraction) {
+      let num = parseInt(fraction[1], 10);
+      let den = parseInt(fraction[2], 10);
+      if (!den) return null;
+      if (den < 0) {
+        num = -num;
+        den = -den;
+      }
+      return { num, den };
+    }
+    if (/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(text)) {
+      const negative = text.startsWith('-');
+      const body = text.replace(/^[+-]/, '');
+      const pieces = body.split('.');
+      const fractionPart = pieces[1] || '';
+      const digits = parseInt((pieces[0] || '0') + fractionPart, 10) || 0;
+      return { num: negative ? -digits : digits, den: Math.pow(10, fractionPart.length) };
+    }
+    return null;
+  }
+
+  function rationalKey(input) {
+    const parts = parseRationalParts(input);
+    if (!parts || !parts.den) return null;
+    const g = gcdInt(parts.num, parts.den);
+    return (parts.num / g) + '/' + (parts.den / g);
+  }
+
+  function formatScaledDecimal(scaled, digits) {
+    if (digits <= 0) return String(scaled);
+    const factor = Math.pow(10, digits);
+    const sign = scaled < 0 ? '-' : '';
+    const abs = Math.abs(scaled);
+    const whole = Math.floor(abs / factor);
+    const frac = String(abs % factor).padStart(digits, '0').replace(/0+$/, '');
+    return sign + whole + (frac ? '.' + frac : '');
+  }
+
+  function formatRationalScaled(scaled, den) {
+    if (scaled % den === 0) return String(scaled / den);
+    let rest = den;
+    let twos = 0;
+    let fives = 0;
+    while (rest % 2 === 0) {
+      rest /= 2;
+      twos += 1;
+    }
+    while (rest % 5 === 0) {
+      rest /= 5;
+      fives += 1;
+    }
+    const digits = Math.max(twos, fives);
+    if (rest === 1 && digits <= 6) {
+      return formatScaledDecimal(scaled * (Math.pow(10, digits) / den), digits);
+    }
+    const g = gcdInt(scaled, den);
+    return (scaled / g) + '/' + (den / g);
+  }
+
+  function rationalToDecimalText(input) {
+    const parts = parseRationalParts(input);
+    if (!parts) return String(input);
+    let rest = parts.den;
+    let twos = 0;
+    let fives = 0;
+    while (rest % 2 === 0) {
+      rest /= 2;
+      twos += 1;
+    }
+    while (rest % 5 === 0) {
+      rest /= 5;
+      fives += 1;
+    }
+    const digits = Math.max(twos, fives);
+    if (rest === 1 && digits <= 6) {
+      const factor = Math.pow(10, digits) / parts.den;
+      return formatRationalScaled(parts.num * factor, Math.pow(10, digits));
+    }
+    return String(input);
+  }
+
+  function paramValues(parameter) {
+    const pMin = parseRationalParts(parameter.min);
+    const pMax = parseRationalParts(parameter.max);
+    if (!pMin || !pMax) return [String(parameter.min)];
+    const pStep = parseRationalParts(parameter.step);
+    const den = lcmInt(lcmInt(pMin.den, pMax.den), pStep ? pStep.den : 1);
+    const min = pMin.num * (den / pMin.den);
+    const max = pMax.num * (den / pMax.den);
+    const step = pStep && pStep.num > 0 ? pStep.num * (den / pStep.den) : (max > min ? max - min : den);
+    if (step <= 0 || max < min) return [String(parameter.min)];
+    const values = [];
+    for (let cursor = min; cursor <= max && values.length < 2000; cursor += step) {
+      values.push(formatRationalScaled(cursor, den));
+    }
+    return values.length ? values : [String(parameter.min)];
+  }
+
+  function problemVariantsCount(problem) {
+    const parameters = problem.parameters || [];
+    if (!parameters.length) return 1;
+    return parameters.reduce((total, parameter) => total * paramValues(parameter).length, 1);
+  }
+
+  function initialParams(problem) {
+    const params = {};
+    const knowns = (problem.model && problem.model.knowns) || [];
+    (problem.parameters || []).forEach((parameter) => {
+      const values = paramValues(parameter);
+      const known = knowns.find((item) => item.symbol === parameter.symbol);
+      const knownKey = known ? rationalKey(formatValue(known.value)) : null;
+      const matched = knownKey ? values.find((value) => rationalKey(value) === knownKey) : null;
+      params[parameter.symbol] = matched || values[0];
+    });
+    return params;
+  }
+
+  function modelWithParams(problem, params) {
+    const model = JSON.parse(JSON.stringify(problem.model));
+    (problem.parameters || []).forEach((parameter) => {
+      const value = params[parameter.symbol];
+      if (value === undefined || value === null) return;
+      const known = (model.knowns || []).find((item) => item.symbol === parameter.symbol);
+      if (known) known.value = value;
+    });
+    return model;
+  }
+
+  function customDraftFromProblem(problem, params) {
+    const model = modelWithParams(problem, params);
+    const statement = statementFromModel(model);
+    const knowns = (statement.knowns || []).map((known) => ({
+      symbol: known.symbol,
+      value: rationalToDecimalText(formatValue(known.value)),
+      unit: known.unit || '',
+    }));
+    const unknowns = (statement.unknowns || []).map((unknown) => unknown.symbol);
+    return {
+      title: localized(problem.title),
+      topic: model.topic || problemTopic(problem),
+      knowns: knowns.length ? knowns : [{ symbol: '', value: '', unit: '' }],
+      find: unknowns.join(', '),
+      equations: (statement.equations || []).join('\n'),
+      inequalities: (statement.inequalities || []).join('\n'),
+    };
+  }
+
+  function renderProblemsScreen({ view, alive }) {
+    document.title = 'LUMEN — ' + t('similar_title');
+    const filter = state.problemFilter;
+    if (!filter.topic) filter.topic = 'all';
+    if (typeof filter.query !== 'string') filter.query = '';
+
+    const listSlot = h('div', { class: 'problem-list-slot' },
+      h('div', { class: 'problem-grid' }, skeletonCard(3), skeletonCard(3)));
+    const countSlot = h('p', { class: 'muted problem-count', role: 'status' });
+    const chipsSlot = h('div', { class: 'chip-row problem-chips' });
+
+    const searchInput = h('input', {
+      class: 'problem-search__input',
+      type: 'search',
+      id: 'problem-search',
+      autocomplete: 'off',
+      placeholder: t('similar_search_placeholder'),
+      value: filter.query,
+      onInput: (event) => {
+        filter.query = event.target.value;
+        drawList();
+      },
+    });
+
+    const root = h('div', { class: 'screen problems-screen' },
+      h('header', { class: 'page-head' },
+        h('p', { class: 'eyebrow' }, t('similar_eyebrow')),
+        h('h2', { class: 'page-title' }, t('similar_title')),
+        h('p', { class: 'page-lead' }, t('similar_lead')),
+      ),
+      modeTabs('similar'),
+      h('div', { class: 'card problem-toolbar' },
+        h('div', { class: 'input-field problem-search' },
+          h('label', { for: 'problem-search' }, t('similar_search_label')),
+          searchInput,
+        ),
+        chipsSlot,
+      ),
+      countSlot,
+      listSlot,
+    );
+    view.replaceChildren(root);
+
+    function topicOrder(all) {
+      const order = [];
+      const seen = new Set();
+      ((state.boot && state.boot.topics) || []).forEach((topic) => {
+        if (!seen.has(topic.id)) {
+          seen.add(topic.id);
+          order.push(topic.id);
+        }
+      });
+      all.forEach((problem) => {
+        const id = problemTopic(problem);
+        if (id && !seen.has(id)) {
+          seen.add(id);
+          order.push(id);
+        }
+      });
+      return order;
+    }
+
+    function drawChips(all) {
+      const topics = topicOrder(all).filter((id) => all.some((problem) => problemTopic(problem) === id));
+      const options = [{ id: 'all', label: t('similar_all_topics'), count: all.length }].concat(
+        topics.map((id) => ({
+          id,
+          label: topicLabel(id),
+          count: all.filter((problem) => problemTopic(problem) === id).length,
+        })),
+      );
+      chipsSlot.replaceChildren(...options.map((option) => chipButton(option.label + ' · ' + option.count, filter.topic === option.id, () => {
+        filter.topic = option.id;
+        drawChips(all);
+        drawList();
+      })));
+    }
+
+    function problemCard(problem) {
+      const href = '#/problems/' + encodeURIComponent(problem.id);
+      return h('article', { class: 'card problem-card' },
+        h('div', { class: 'problem-card__head' },
+          h('span', { class: 'problem-card__topic' }, topicLabel(problemTopic(problem))),
+          difficultyBadge(problem.difficulty),
+        ),
+        h('h3', { class: 'problem-card__title' }, h('a', { href }, localized(problem.title))),
+        h('p', { class: 'problem-card__statement' }, localized(problem.statement)),
+        h('div', { class: 'problem-card__foot' },
+          h('span', { class: 'problem-card__variants' }, tf('similar_variants', { count: problemVariantsCount(problem) })),
+          h('a', { class: 'button button--primary', href }, t('similar_solve')),
+        ),
+      );
+    }
+
+    function drawList() {
+      const all = state.problemLibrary || [];
+      const visible = all.filter((problem) => problemMatches(problem, filter));
+      countSlot.textContent = tf('similar_count', { count: visible.length });
+      if (!visible.length) {
+        listSlot.replaceChildren(h('div', { class: 'card problem-empty' },
+          h('p', null, t('similar_empty')),
+          h('button', {
+            class: 'button button--ghost',
+            type: 'button',
+            onClick: () => {
+              filter.topic = 'all';
+              filter.query = '';
+              searchInput.value = '';
+              drawChips(all);
+              drawList();
+            },
+          }, t('similar_all_topics')),
+        ));
+        return;
+      }
+      listSlot.replaceChildren(h('div', { class: 'problem-grid' }, visible.map(problemCard)));
+    }
+
+    ensureProblemLibrary().then(() => {
+      if (!alive()) return;
+      drawChips(state.problemLibrary);
+      drawList();
+    }).catch((error) => {
+      if (!alive()) return;
+      countSlot.textContent = '';
+      chipsSlot.replaceChildren();
+      listSlot.replaceChildren(errorCard(error, () => renderRoute()));
+    });
+  }
+
+  async function renderProblemScreen(env, id) {
+    document.title = 'LUMEN — ' + t('similar_title');
+    let problem = null;
+    try {
+      const library = await ensureProblemLibrary();
+      problem = library.find((item) => item.id === id) || null;
+    } catch (error) {
+      if (!env.alive()) return;
+      env.view.replaceChildren(h('div', { class: 'screen' },
+        h('header', { class: 'page-head' },
+          h('a', { class: 'back-link', href: '#/problems' }, icon('arrowLeft'), t('similar_back')),
+          h('h2', { class: 'page-title' }, t('similar_title')),
+        ),
+        errorCard(error, () => renderRoute()),
+      ));
+      return;
+    }
+    if (!env.alive()) return;
+    if (!problem) {
+      env.view.replaceChildren(h('div', { class: 'screen' },
+        h('header', { class: 'page-head' },
+          h('a', { class: 'back-link', href: '#/problems' }, icon('arrowLeft'), t('similar_back')),
+          h('h2', { class: 'page-title' }, t('similar_title')),
+        ),
+        h('div', { class: 'card problem-empty' },
+          h('p', null, t('not_found_text')),
+          h('a', { class: 'button button--primary', href: '#/problems' }, t('similar_back')),
+        ),
+      ));
+      return;
+    }
+
+    let params = initialParams(problem);
+    let noticeSlot = null;
+
+    function setNotice(kind, text) {
+      if (!noticeSlot) return;
+      noticeSlot.className = 'problem-notice' + (kind ? ' problem-notice--' + kind : '');
+      noticeSlot.textContent = text || '';
+    }
+
+    function stepParam(symbol, delta) {
+      const parameter = (problem.parameters || []).find((item) => item.symbol === symbol);
+      if (!parameter) return;
+      const values = paramValues(parameter);
+      let index = values.indexOf(params[symbol]);
+      if (index < 0) index = 0;
+      const next = Math.max(0, Math.min(values.length - 1, index + delta));
+      if (next === index) return;
+      params = Object.assign({}, params, { [symbol]: values[next] });
+      openSolution();
+    }
+
+    function openAsCustom() {
+      state.customDraft = customDraftFromProblem(problem, params);
+      window.location.hash = '#/custom';
+    }
+
+    function saveToMine() {
+      try {
+        const model = modelWithParams(problem, params);
+        const suffix = (problem.parameters || []).map((parameter) => parameter.symbol + '=' + params[parameter.symbol]).join(',');
+        model.problem_id = problem.id + '~' + (suffix || 'base');
+        const items = loadCustomProblems();
+        const existing = items.findIndex((item) => item.model && item.model.problem_id === model.problem_id);
+        const entry = {
+          title: localized(problem.title) + (suffix ? ' (' + suffix + ')' : ''),
+          topic: model.topic || problemTopic(problem),
+          model,
+          savedAt: Date.now(),
+        };
+        if (existing >= 0) items[existing] = entry;
+        else items.push(entry);
+        saveCustomProblems(items);
+        const stored = loadCustomProblems().some((item) => item.model && item.model.problem_id === model.problem_id);
+        if (stored) setNotice('ok', t('similar_saved'));
+        else setNotice('error', t('similar_save_error'));
+      } catch (error) {
+        setNotice('error', (error && error.message) || t('similar_save_error'));
+      }
+    }
+
+    function buildProblemPanel() {
+      const parameters = problem.parameters || [];
+      const chunks = [];
+      if (parameters.length) {
+        const rows = parameters.map((parameter) => {
+          const values = paramValues(parameter);
+          let index = values.indexOf(params[parameter.symbol]);
+          if (index < 0) index = 0;
+          const label = localized(parameter.label) || parameter.symbol;
+          const minus = h('button', {
+            class: 'param-btn',
+            type: 'button',
+            'aria-label': t('similar_decrease') + ': ' + label,
+            disabled: index <= 0,
+            onClick: () => stepParam(parameter.symbol, -1),
+          }, '−');
+          const plus = h('button', {
+            class: 'param-btn',
+            type: 'button',
+            'aria-label': t('similar_increase') + ': ' + label,
+            disabled: index >= values.length - 1,
+            onClick: () => stepParam(parameter.symbol, 1),
+          }, '+');
+          return h('div', { class: 'param-row' },
+            h('span', { class: 'param-label' }, label),
+            h('div', { class: 'param-control' },
+              minus,
+              h('span', { class: 'param-value' }, parameter.symbol + ' = ' + params[parameter.symbol]),
+              plus,
+            ),
+          );
+        });
+        chunks.push(h('section', { class: 'card problem-panel' },
+          h('h3', { class: 'section-title-sm' }, t('similar_params_title')),
+          h('p', { class: 'muted' }, t('similar_params_lead')),
+          h('div', { class: 'param-list' }, rows),
+        ));
+      }
+      chunks.push(h('div', { class: 'problem-actions' },
+        h('button', { class: 'button button--ghost', type: 'button', onClick: openAsCustom }, t('similar_open_custom')),
+        h('button', { class: 'button button--ghost', type: 'button', onClick: saveToMine }, t('similar_save_custom')),
+      ));
+      noticeSlot = h('p', { class: 'problem-notice', role: 'status' });
+      chunks.push(noticeSlot);
+      return h('div', { class: 'problem-controls' }, chunks);
+    }
+
+    function openSolution() {
+      const model = modelWithParams(problem, params);
+      const source = {
+        problemId: problem.id,
+        params: Object.assign({}, params),
+        title: localized(problem.title),
+        topic: problemTopic(problem),
+        statement: statementFromModel(model),
+        backHref: '#/problems',
+        backLabel: t('similar_back'),
+        topNode: modeTabs('similar'),
+        middleNode: buildProblemPanel(),
+      };
+      renderSolutionView({ view: env.view, alive: env.alive }, source);
+    }
+
+    openSolution();
   }
 
   function renderCustomScreen({ view, alive }) {
@@ -1808,14 +3357,25 @@
     document.title = 'LUMEN — ' + t('custom_title');
     const mathTopics = boot.topics.filter((topic) => topic.input_schema);
 
+    const draft = state.customDraft;
+    if (draft) state.customDraft = null;
+    const draftTopic = draft && mathTopics.some((topic) => topic.id === draft.topic) ? draft.topic : null;
     const form = {
-      title: '',
-      topic: (state.custom && state.custom.topic) || (mathTopics[0] ? mathTopics[0].id : 'algebra'),
-      knowns: [{ symbol: '', value: '', unit: '' }],
-      find: '',
-      equations: '',
-      inequalities: '',
+      title: draft ? (draft.title || '') : '',
+      topic: draftTopic || (state.custom && state.custom.topic) || (mathTopics[0] ? mathTopics[0].id : 'algebra'),
+      knowns: draft && draft.knowns && draft.knowns.length ? draft.knowns : [{ symbol: '', value: '', unit: '' }],
+      find: draft ? (draft.find || '') : '',
+      equations: draft ? (draft.equations || '') : '',
+      inequalities: draft ? (draft.inequalities || '') : '',
     };
+
+    let draftId = null;
+    let showAllErrors = false;
+    let notice = null;
+    let busy = null;
+    let keypadOpen = typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 767px)').matches;
+    let activeInput = null;
+    let knownInputs = [];
 
     const titleInput = h('input', {
       type: 'text',
@@ -1825,10 +3385,9 @@
       value: form.title,
       onInput: (event) => {
         form.title = event.target.value;
-        drawPreview();
+        onChange();
       },
     });
-    titleInput.setAttribute('aria-label', t('custom_title_label'));
 
     const topicSelect = h('select', {
       id: 'custom-topic',
@@ -1837,16 +3396,220 @@
         form.topic = event.target.value;
         drawTopicInfo();
         refreshDatalist();
-        drawPreview();
+        drawKnowns();
+        onChange();
       },
     }, mathTopics.map((topic) => h('option', { value: topic.id, selected: topic.id === form.topic }, topic.label[state.lang])));
-    topicSelect.setAttribute('aria-label', t('custom_topic'));
 
+    const symbolDatalist = h('datalist', { id: 'custom-symbols' });
     const givenRows = h('div', { class: 'custom-given__rows' });
+    const presetsSlot = h('div', { class: 'chip-row' });
+    const findChipsSlot = h('div', { class: 'chip-row custom-find-chips' });
+
+    const findInput = h('input', {
+      type: 'text',
+      id: 'custom-find',
+      autocomplete: 'off',
+      placeholder: t('custom_find_placeholder'),
+      value: form.find,
+      onInput: (event) => {
+        form.find = event.target.value;
+        onChange();
+      },
+    });
+
+    const equationsInput = h('textarea', {
+      id: 'custom-equations',
+      rows: '3',
+      autocomplete: 'off',
+      spellcheck: 'false',
+      placeholder: t('custom_equations_placeholder'),
+      onInput: (event) => {
+        form.equations = event.target.value;
+        onChange();
+      },
+    });
+
+    const inequalitiesInput = h('textarea', {
+      id: 'custom-inequalities',
+      rows: '2',
+      autocomplete: 'off',
+      spellcheck: 'false',
+      placeholder: t('custom_inequalities_placeholder'),
+      onInput: (event) => {
+        form.inequalities = event.target.value;
+        onChange();
+      },
+    });
+    equationsInput.addEventListener('focus', () => { activeInput = equationsInput; });
+    inequalitiesInput.addEventListener('focus', () => { activeInput = inequalitiesInput; });
+
+    const equationsTypeset = h('div', { class: 'custom-typeset', 'aria-live': 'polite' });
+    const inequalitiesTypeset = h('div', { class: 'custom-typeset', 'aria-live': 'polite' });
+    const equationsError = h('div', { class: 'custom-error', role: 'alert' });
+    const inequalitiesError = h('div', { class: 'custom-error', role: 'alert' });
+    const findError = h('div', { class: 'custom-error', role: 'alert' });
+    const keypadSlot = h('div', { class: 'custom-keypad-slot' });
+    const statusSlot = h('div', { class: 'custom-status', 'aria-live': 'polite' });
+    const topicInfoSlot = h('div');
+    const previewSlot = h('div', { class: 'custom-preview-slot' });
+    const savedSlot = h('div');
+
+    const keypadToggle = h('button', {
+      class: 'button button--quiet',
+      type: 'button',
+      'aria-expanded': 'false',
+      onClick: () => {
+        keypadOpen = !keypadOpen;
+        drawKeypad();
+      },
+    });
+
+    const solveButton = h('button', {
+      class: 'button button--primary',
+      type: 'button',
+      onClick: () => submitCustom(false),
+    });
+    const checkButton = h('button', {
+      class: 'button button--ghost',
+      type: 'button',
+      onClick: () => submitCustom(true),
+    });
+
+    function currentTopic() {
+      return mathTopics.find((topic) => topic.id === form.topic) || mathTopics[0];
+    }
+
+    function errorBlock(error) {
+      const line = error.lineText || '';
+      const caret = error.position && line
+        ? line + '\n' + ' '.repeat(Math.max(0, error.position - 1)) + '^'
+        : '';
+      const text = error.lineNo && error.lineNo > 1
+        ? tf('custom_error_line', { line: error.lineNo, message: error.message })
+        : error.message;
+      return h('div', { class: 'custom-error__item' },
+        h('span', { class: 'custom-error__msg' }, text),
+        caret ? h('code', { class: 'custom-error__caret', 'aria-hidden': 'true' }, caret) : null,
+      );
+    }
+
+    function drawFieldErrors() {
+      const parsed = validateCustomForm(form);
+      const showKnowns = showAllErrors;
+      knownInputs.forEach((entry, index) => {
+        if (!showKnowns) {
+          entry.errorSlot.replaceChildren();
+          return;
+        }
+        const errors = parsed.errors.filter((error) => error.field === 'knowns' && error.row === index);
+        entry.errorSlot.replaceChildren(...errors.map(errorBlock));
+      });
+      const eqErrors = parsed.errors.filter((error) => error.field === 'equations');
+      const iqErrors = parsed.errors.filter((error) => error.field === 'inequalities');
+      const findErrors = parsed.errors.filter((error) => error.field === 'find');
+      equationsError.replaceChildren(...((showAllErrors || form.equations.trim()) ? eqErrors : []).map(errorBlock));
+      inequalitiesError.replaceChildren(...((showAllErrors || form.inequalities.trim()) ? iqErrors : []).map(errorBlock));
+      findError.replaceChildren(...(showAllErrors ? findErrors : []).map(errorBlock));
+    }
+
+    function typesetBlock(raw, expect) {
+      const nodes = [];
+      splitFormulaLines(raw).forEach((item) => {
+        const parsed = parseMathFormula(item.text, expect);
+        if (parsed.error || !parsed.ast) return;
+        nodes.push(h('div', { class: 'custom-typeset__line' }, mathFormula(item.text, 'lg') || item.text));
+      });
+      if (!nodes.length) return [];
+      return [h('span', { class: 'custom-typeset__label' }, t('custom_typeset_label')), ...nodes];
+    }
+
+    function drawTypeset() {
+      equationsTypeset.replaceChildren(...typesetBlock(form.equations, 'eq'));
+      inequalitiesTypeset.replaceChildren(...typesetBlock(form.inequalities, 'ineq'));
+    }
+
+    function drawSymbolChips() {
+      const topic = currentTopic();
+      const quantities = topic && topic.input_schema.quantities ? topic.input_schema.quantities : [];
+      const selected = new Set(splitSymbolList(form.find));
+      findChipsSlot.replaceChildren(...quantities.map((quantity) => {
+        const button = chipButton(quantity.symbol, selected.has(quantity.symbol), () => {
+          const list = splitSymbolList(form.find);
+          const at = list.indexOf(quantity.symbol);
+          if (at >= 0) list.splice(at, 1); else list.push(quantity.symbol);
+          form.find = list.join(', ');
+          findInput.value = form.find;
+          onChange();
+        });
+        if (quantity.description) button.title = quantity.description;
+        return button;
+      }));
+    }
+
+    function drawPreview() {
+      renderCustomPreview(previewSlot, form, form.topic);
+    }
+
+    function drawButtons() {
+      const solving = busy === 'solve';
+      const checking = busy === 'check';
+      solveButton.disabled = !!busy;
+      checkButton.disabled = !!busy;
+      solveButton.replaceChildren(icon('check'), solving ? t('custom_solving') : t('custom_solve'));
+      checkButton.replaceChildren(checking ? t('custom_checking') : t('custom_check'));
+    }
+
+    function drawStatus() {
+      const parsed = validateCustomForm(form);
+      const parts = [];
+      if (busy) {
+        parts.push(h('p', { class: 'feedback feedback--info', role: 'status' }, busy === 'check' ? t('custom_checking') : t('custom_solving')));
+      } else if (notice) {
+        if (notice.kind === 'ok') {
+          parts.push(h('div', { class: 'feedback feedback--ok', role: 'status' },
+            h('strong', null, notice.text || ''),
+            ...(notice.items || []).map((item) => h('span', { class: 'form-note' }, item)),
+          ));
+        } else if (notice.kind === 'error') {
+          parts.push(h('div', { class: 'feedback feedback--danger', role: 'alert' },
+            notice.title ? h('strong', null, notice.title) : null,
+            notice.text ? h('span', null, notice.text) : null,
+            ...(notice.items && notice.items.length
+              ? [h('ul', { class: 'custom-status__list' }, notice.items.map((item) => h('li', null, item)))]
+              : []),
+          ));
+        } else {
+          parts.push(h('p', { class: 'feedback feedback--info', role: 'status' }, notice.text));
+        }
+      } else if (showAllErrors && parsed.errors.length) {
+        parts.push(h('div', { class: 'feedback feedback--danger', role: 'alert' },
+          h('strong', null, tf('custom_check_err_title', { count: parsed.errors.length })),
+          h('ul', { class: 'custom-status__list' }, parsed.errors.map((error) => h('li', null, error.message))),
+        ));
+      } else if (!parsed.errors.length) {
+        parts.push(h('p', { class: 'feedback feedback--ok custom-status__ready' }, icon('check'), t('custom_ready')));
+      }
+      statusSlot.replaceChildren(...parts);
+      drawButtons();
+    }
+
+    function onChange() {
+      notice = null;
+      showAllErrors = false;
+      drawPreview();
+      drawFieldErrors();
+      drawStatus();
+      drawTypeset();
+      drawSymbolChips();
+    }
 
     function addKnownRow(known) {
       if (!form.knowns.includes(known)) form.knowns.push(known);
-      const row = h('div', { class: 'custom-given__row' });
+      const topic = currentTopic();
+      const withUnits = !!(topic && topic.input_schema.supports_units);
+      const row = h('div', { class: 'custom-given__row' + (withUnits ? ' custom-given__row--units' : '') });
+      const errorSlot = h('div', { class: 'custom-error', role: 'alert' });
       const symbolInput = h('input', {
         type: 'text',
         inputmode: 'text',
@@ -1856,7 +3619,7 @@
         value: known.symbol,
         onInput: (event) => {
           known.symbol = event.target.value;
-          drawPreview();
+          onChange();
         },
       });
       symbolInput.setAttribute('aria-label', t('custom_symbol'));
@@ -1868,7 +3631,7 @@
         value: known.value,
         onInput: (event) => {
           known.value = event.target.value;
-          drawPreview();
+          onChange();
         },
       });
       valueInput.setAttribute('aria-label', t('custom_value'));
@@ -1879,74 +3642,44 @@
         value: known.unit,
         onInput: (event) => {
           known.unit = event.target.value;
-          drawPreview();
+          onChange();
         },
       });
       unitInput.setAttribute('aria-label', t('custom_unit'));
       const removeButton = h('button', {
-        class: 'button button--quiet',
+        class: 'button button--quiet custom-given__remove',
         type: 'button',
         title: t('custom_remove'),
         'aria-label': t('custom_remove'),
         onClick: () => {
-          row.remove();
           form.knowns = form.knowns.filter((item) => item !== known);
-          drawPreview();
+          drawKnowns();
+          onChange();
         },
       }, icon('close'));
       row.append(symbolInput, valueInput);
-      const topic = currentTopic();
-      if (topic && topic.input_schema.supports_units) row.append(unitInput);
+      if (withUnits) row.append(unitInput);
       row.append(removeButton);
-      givenRows.append(row);
+      givenRows.append(h('div', { class: 'custom-given__item' }, row, errorSlot));
+      knownInputs.push({ symbolInput, valueInput, errorSlot });
     }
 
-    const findInput = h('input', {
-      type: 'text',
-      autocomplete: 'off',
-      placeholder: t('custom_find_placeholder'),
-      value: form.find,
-      onInput: (event) => {
-        form.find = event.target.value;
-        drawPreview();
-      },
-    });
-    findInput.setAttribute('aria-label', t('custom_find'));
+    function drawKnowns() {
+      knownInputs = [];
+      givenRows.replaceChildren();
+      if (!form.knowns.length) {
+        givenRows.append(h('p', { class: 'muted' }, t('custom_knowns_empty')));
+        return;
+      }
+      form.knowns.forEach((known) => addKnownRow(known));
+    }
 
-    const equationsInput = h('textarea', {
-      id: 'custom-equations',
-      rows: '3',
-      autocomplete: 'off',
-      spellcheck: 'false',
-      placeholder: t('custom_equations_placeholder'),
-      onInput: (event) => {
-        form.equations = event.target.value;
-        drawPreview();
-      },
-    });
-    equationsInput.setAttribute('aria-label', t('custom_equations'));
-
-    const inequalitiesInput = h('textarea', {
-      id: 'custom-inequalities',
-      rows: '2',
-      autocomplete: 'off',
-      spellcheck: 'false',
-      placeholder: t('custom_inequalities_placeholder'),
-      onInput: (event) => {
-        form.inequalities = event.target.value;
-        drawPreview();
-      },
-    });
-    inequalitiesInput.setAttribute('aria-label', t('custom_inequalities'));
-
-    const topicInfoSlot = h('div');
-    const previewSlot = h('div', { class: 'custom-preview-slot' });
-    const formError = h('p', { class: 'form-error', role: 'alert' });
-    const savedSlot = h('div');
-    const actions = h('div', { class: 'form-row custom-actions' });
-
-    function currentTopic() {
-      return mathTopics.find((topic) => topic.id === form.topic) || mathTopics[0];
+    function addEmptyRow() {
+      form.knowns.push({ symbol: '', value: '', unit: '' });
+      drawKnowns();
+      onChange();
+      const last = knownInputs[knownInputs.length - 1];
+      if (last) last.symbolInput.focus();
     }
 
     function drawTopicInfo() {
@@ -1959,7 +3692,13 @@
       const quantities = schema.quantities.map((quantity) =>
         h('li', { class: 'known-chip', title: quantity.description || '' },
           quantity.symbol + (quantity.description ? ' — ' + quantity.description : '')));
-      const rules = schema.rules.map((rule) => h('li', { class: 'rule-chip' }, rule.expression || rule.id));
+      const rules = schema.rules.map((rule) => {
+        const text = rule.expression || rule.id;
+        return h('li', { class: 'rule-chip custom-rule' },
+          h('span', { class: 'custom-rule__name' }, rule.name || rule.title || rule.id),
+          h('span', { class: 'custom-rule__expr' }, mathFormula(text) || text),
+        );
+      });
       topicInfoSlot.replaceChildren(h('section', { class: 'card custom-topic-info' },
         h('h3', { class: 'section-title-sm' }, t('custom_topic_supports') + ' — ' + topic.label[state.lang]),
         h('div', { class: 'custom-topic-info__grid' },
@@ -1978,23 +3717,23 @@
       ));
     }
 
-    function drawPreview() {
-      renderCustomPreview(previewSlot, form, form.topic);
-    }
-
-    function drawActions(check) {
-      actions.replaceChildren(
-        h('button', {
-          class: 'button button--primary',
-          type: 'button',
-          onClick: () => submitCustom(true),
-        }, icon('check'), t('custom_solve')),
-        h('button', {
-          class: 'button button--ghost',
-          type: 'button',
-          onClick: () => submitCustom(false),
-        }, t('custom_check')),
-      );
+    function drawKeypad() {
+      keypadToggle.setAttribute('aria-expanded', keypadOpen ? 'true' : 'false');
+      keypadToggle.replaceChildren(icon('spark'), keypadOpen ? t('custom_keypad_hide') : t('custom_keypad_show'));
+      if (!keypadOpen) {
+        keypadSlot.replaceChildren();
+        return;
+      }
+      if (!activeInput) activeInput = equationsInput;
+      keypadSlot.replaceChildren(mathKeypad(
+        (token, back) => insertAtCursor(activeInput || equationsInput, token, back),
+        () => backspaceAtCursor(activeInput || equationsInput),
+        (id) => applyTemplate(id),
+        () => {
+          keypadOpen = false;
+          drawKeypad();
+        },
+      ));
     }
 
     function presetButtons() {
@@ -2007,6 +3746,14 @@
           fillFromExample(example.id);
         }));
     }
+
+    const drawPresets = () => presetsSlot.replaceChildren(...presetButtons());
+    const refreshDatalist = () => {
+      const topic = currentTopic();
+      symbolDatalist.replaceChildren((topic ? topic.input_schema.quantities : []).map((quantity) =>
+        h('option', { value: quantity.symbol }, quantity.description || '')));
+      drawPresets();
+    };
 
     function fillFromExample(id) {
       const example = findExample(id);
@@ -2023,107 +3770,132 @@
         unit: known.unit || '',
       }));
       if (!form.knowns.length) form.knowns = [{ symbol: '', value: '', unit: '' }];
-      givenRows.replaceChildren();
-      form.knowns.forEach(addKnownRow);
+      drawKnowns();
       form.equations = (example.statement.equations || []).join('\n');
       equationsInput.value = form.equations;
       form.inequalities = (example.statement.inequalities || []).join('\n');
       inequalitiesInput.value = form.inequalities;
-      drawPreview();
+      draftId = null;
+      onChange();
     }
 
-    function submitCustom(checkOnly) {
-      const parsed = validateCustomForm(form);
+    function applyTemplate(id) {
+      const template = CUSTOM_TEMPLATES[id];
+      if (!template) return;
+      form.find = template.find;
+      findInput.value = form.find;
+      form.equations = template.equations;
+      equationsInput.value = form.equations;
+      form.inequalities = template.inequalities;
+      inequalitiesInput.value = form.inequalities;
+      form.knowns = template.knowns.length
+        ? template.knowns.map((known) => ({ symbol: known.symbol, value: known.value, unit: known.unit || '' }))
+        : [{ symbol: '', value: '', unit: '' }];
+      draftId = null;
+      drawKnowns();
+      onChange();
+    }
+
+    async function submitCustom(checkOnly) {
+      if (busy) return;
       const topic = currentTopic();
-      if (parsed.issues.length) {
-        formError.replaceChildren(h('strong', null, t('custom_check_issues') + ' '));
-        parsed.issues.forEach((issue, index) => {
-          if (index) formError.append(' ');
-          formError.append(issue);
-        });
+      const parsed = validateCustomForm(form);
+      if (parsed.errors.length) {
+        showAllErrors = true;
+        notice = null;
+        drawFieldErrors();
+        drawStatus();
         return;
       }
-      formError.replaceChildren();
-      const model = buildCustomModel(parsed, form.title, topic.id);
-
-      if (checkOnly) {
-        api('/api/model/check', { model }).then((result) => {
-          const issues = (result.issues || []).map((issue) => issue.message || String(issue));
-          const warnings = (result.warnings || []).map((warning) => String(warning));
-          if (issues.length) {
-            formError.replaceChildren(h('strong', null, t('custom_check_issues') + ' '));
-            issues.forEach((issue, index) => {
-              if (index) formError.append(' ');
-              formError.append(issue);
-            });
-            return;
-          }
-          const ok = h('p', { class: 'feedback feedback--ok' }, t('custom_check_ok'));
-          if (warnings.length) {
-            ok.append(h('span', { class: 'form-note' }, warnings.join(' · ')));
-          }
-          formError.replaceChildren(ok);
-        }).catch((error) => {
-          formError.replaceChildren(h('span', null, (error && error.message) || t('error_network')));
-        });
-        return;
-      }
-
       if (!parsed.unknowns.length) {
-        formError.replaceChildren(h('span', null, t('custom_issue_unknowns')));
+        showAllErrors = true;
+        findError.replaceChildren(errorBlock({ message: customIssueText('unknowns'), lineText: '', position: 0 }));
+        drawStatus();
         return;
       }
-
+      if (!topic) return;
+      const model = buildCustomModel(form, form.title, topic.id, draftId || undefined);
+      if (checkOnly) {
+        busy = 'check';
+        notice = null;
+        drawStatus();
+        try {
+          const result = await api('/api/model/check', { model });
+          if (!alive()) return;
+          const issues = (result.issues || []).map((issue) => issue.message || String(issue));
+          const warnings = (result.warnings || []).map((warning) => String(warning)).concat(parsed.warnings);
+          notice = issues.length
+            ? { kind: 'error', title: t('custom_check_issues'), items: issues }
+            : { kind: 'ok', text: t('custom_check_ok'), items: warnings };
+        } catch (error) {
+          if (!alive()) return;
+          notice = { kind: 'error', text: (error && error.message) || t('error_network') };
+        } finally {
+          busy = null;
+          if (alive()) drawStatus();
+        }
+        return;
+      }
+      draftId = model.problem_id;
+      busy = 'solve';
+      notice = null;
+      drawStatus();
       state.custom = { model, title: customTitle(form.title), topic: form.topic };
-      const items = loadCustomProblems();
-      const existingIndex = items.findIndex((item) => item.model.problem_id === model.problem_id);
-      const entry = { title: state.custom.title, topic: form.topic, model };
-      if (existingIndex >= 0) items[existingIndex] = entry; else items.push(entry);
-      saveCustomProblems(items);
-      window.location.hash = '#/custom/' + encodeURIComponent(model.problem_id);
+      try {
+        const items = loadCustomProblems();
+        const existingIndex = items.findIndex((item) => item.model.problem_id === model.problem_id);
+        const entry = { title: state.custom.title, topic: form.topic, model, savedAt: Date.now() };
+        if (existingIndex >= 0) items[existingIndex] = entry; else items.push(entry);
+        saveCustomProblems(items);
+        window.location.hash = '#/custom/' + encodeURIComponent(model.problem_id);
+      } catch (error) {
+        notice = { kind: 'error', text: (error && error.message) || t('error_network') };
+      } finally {
+        busy = null;
+        if (alive()) drawStatus();
+      }
     }
 
-    addKnownRow(form.knowns[0]);
+    drawKnowns();
     drawTopicInfo();
-    drawPreview();
+    refreshDatalist();
+    drawKeypad();
+    onChange();
     renderCustomSaved(savedSlot, (item) => {
       state.custom = { model: item.model, title: customTitle(item.title), topic: item.model.topic };
       window.location.hash = '#/custom/' + encodeURIComponent(item.model.problem_id);
     });
 
-    const symbolDatalist = h('datalist', { id: 'custom-symbols' });
-    const presetsSlot = h('div', { class: 'chip-row' });
-    const drawPresets = () => presetsSlot.replaceChildren(presetButtons());
-    const refreshDatalist = () => {
-      const topic = currentTopic();
-      symbolDatalist.replaceChildren((topic ? topic.input_schema.quantities : []).map((quantity) =>
-        h('option', { value: quantity.symbol }, quantity.description || '')));
-      drawPresets();
-    };
-    refreshDatalist();
-
-    view.replaceChildren(h('div', { class: 'screen' },
+    view.replaceChildren(h('div', { class: 'screen custom-screen' },
       h('header', { class: 'page-head' },
+        h('p', { class: 'eyebrow' }, t('custom_eyebrow')),
         h('h2', { class: 'page-title' }, t('custom_title')),
         h('p', { class: 'page-lead' }, t('custom_lead')),
       ),
-      h('form', {
-        class: 'custom-form',
-        onSubmit: (event) => {
-          event.preventDefault();
-          submitCustom(true);
+      modeTabs('formulas'),
+      h('div', { class: 'custom-layout' },
+        h('form', {
+          class: 'custom-sheet',
+          novalidate: true,
+          onSubmit: (event) => {
+            event.preventDefault();
+            submitCustom(false);
+          },
         },
-      },
-        h('div', { class: 'card custom-form__card' },
-          h('div', { class: 'form-grid' },
-            h('div', { class: 'input-field' },
-              h('label', { for: 'custom-title' }, t('custom_title_label')),
-              titleInput,
-            ),
+          h('div', { class: 'custom-sheet__top' },
             h('div', { class: 'input-field' },
               h('label', { for: 'custom-topic' }, t('custom_topic')),
               topicSelect,
             ),
+            h('div', { class: 'input-field' },
+              h('label', { for: 'custom-title' }, t('custom_title_label')),
+              titleInput,
+            ),
+          ),
+          h('div', { class: 'custom-block custom-presets' },
+            h('h3', { class: 'section-title-sm' }, t('custom_presets_title')),
+            h('p', { class: 'muted' }, t('custom_presets_hint')),
+            presetsSlot,
           ),
           h('fieldset', { class: 'custom-fieldset' },
             h('legend', null, t('custom_given')),
@@ -2131,40 +3903,49 @@
             symbolDatalist,
             givenRows,
             h('button', {
-              class: 'button button--quiet',
+              class: 'button button--quiet custom-add-row',
               type: 'button',
-              onClick: () => addKnownRow({ symbol: '', value: '', unit: '' }),
-            }, icon('plus'), t('custom_add_known')),
+              onClick: () => addEmptyRow(),
+            }, icon('plus'), t('custom_add_row')),
           ),
-          h('div', { class: 'input-field' },
-            h('label', { for: 'custom-find' }, t('custom_find')),
+          h('div', { class: 'custom-block' },
+            h('div', { class: 'custom-block__head' },
+              h('label', { class: 'custom-block__title', for: 'custom-find' }, t('custom_find')),
+            ),
             findInput,
+            findChipsSlot,
             h('p', { class: 'muted' }, t('custom_find_hint')),
+            findError,
           ),
-          h('div', { class: 'form-grid' },
-            h('div', { class: 'input-field' },
-              h('label', { for: 'custom-equations' }, t('custom_equations')),
-              equationsInput,
-              h('p', { class: 'muted' }, t('custom_equations_hint')),
+          h('div', { class: 'custom-block' },
+            h('div', { class: 'custom-block__head' },
+              h('label', { class: 'custom-block__title', for: 'custom-equations' }, t('custom_equations')),
+              keypadToggle,
             ),
-            h('div', { class: 'input-field' },
-              h('label', { for: 'custom-inequalities' }, t('custom_inequalities')),
-              inequalitiesInput,
-              h('p', { class: 'muted' }, t('custom_inequalities_hint')),
-            ),
+            equationsInput,
+            h('p', { class: 'muted' }, t('custom_equations_hint')),
+            equationsTypeset,
+            equationsError,
           ),
-          formError,
-          actions,
+          h('div', { class: 'custom-block' },
+            h('div', { class: 'custom-block__head' },
+              h('label', { class: 'custom-block__title', for: 'custom-inequalities' }, t('custom_inequalities')),
+            ),
+            inequalitiesInput,
+            h('p', { class: 'muted' }, t('custom_inequalities_hint')),
+            inequalitiesTypeset,
+            inequalitiesError,
+          ),
+          keypadSlot,
+          statusSlot,
+          h('div', { class: 'form-row custom-actions' }, solveButton, checkButton),
         ),
-        previewSlot,
-        topicInfoSlot,
-        h('section', { class: 'card custom-presets' },
-          h('h3', { class: 'section-title-sm' }, t('custom_presets_title')),
-          h('p', { class: 'muted' }, t('custom_presets_hint')),
-          presetsSlot,
+        h('aside', { class: 'custom-side' },
+          previewSlot,
+          topicInfoSlot,
+          savedSlot,
         ),
       ),
-      savedSlot,
     ));
   }
 
@@ -2250,7 +4031,7 @@
         h('span', { class: 'hint__label' }, tf('train_hint_label', { level: hint.level })),
         hint.title ? h('strong', null, hint.title) : null,
         h('p', { class: 'hint__text' }, hint.text || ''),
-        hint.formula ? h('pre', { class: 'formula' }, hint.formula) : null,
+        hint.formula ? h('pre', { class: 'formula formula--math' }, mathFormula(hint.formula) || hint.formula) : null,
       ));
     }
 
@@ -2671,6 +4452,12 @@
       case 'customProblem':
         renderCustomProblemScreen(ctx, route.id);
         break;
+      case 'problems':
+        renderProblemsScreen(ctx);
+        break;
+      case 'problem':
+        renderProblemScreen(ctx, route.id);
+        break;
       case 'train':
         renderTrainScreen(ctx, route.id);
         break;
@@ -2693,15 +4480,51 @@
     ));
   }
 
+  const SERVER_PING_MS = 1000;
+
+  function pingServer() {
+    fetch('/api/ping', { cache: 'no-store' }).catch(() => {});
+  }
+
+  function notifyServerClosing() {
+    const payload = JSON.stringify({ source: 'ui' });
+    let sent = false;
+    if (navigator.sendBeacon) {
+      try {
+        sent = navigator.sendBeacon('/api/shutdown', payload);
+      } catch (error) {
+        sent = false;
+      }
+    }
+    if (!sent) {
+      fetch('/api/shutdown', { method: 'POST', keepalive: true, body: payload }).catch(() => {});
+    }
+  }
+
+  function setupServerLifecycle() {
+    pingServer();
+    setInterval(pingServer, SERVER_PING_MS);
+    window.addEventListener('beforeunload', (event) => {
+      const message = t('close_confirm');
+      event.preventDefault();
+      event.returnValue = message;
+      return message;
+    });
+    window.addEventListener('pagehide', () => {
+      notifyServerClosing();
+    });
+  }
+
   async function init() {
+    setupServerLifecycle();
     try {
       const savedLang = storageGet('lumen.lang');
       if (savedLang && TEXT[savedLang]) state.lang = savedLang;
-      const savedTheme = storageGet('lumen.theme');
-      const initialTheme = document.documentElement.dataset.theme;
-      state.theme = savedTheme === 'dark' || savedTheme === 'light'
-        ? savedTheme
-        : (initialTheme === 'dark' ? 'dark' : 'light');
+      const savedTheme = normalizeTheme(storageGet('lumen.theme')) || normalizeTheme(document.documentElement.dataset.theme);
+      state.theme = savedTheme
+        || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'study' : 'parchment');
+      state.style = normalizeStyle(storageGet('lumen.style')) || normalizeStyle(document.documentElement.dataset.style) || 'notebook';
+      applyAppearance();
     } catch (error) {
       state.lang = 'ru';
     }
