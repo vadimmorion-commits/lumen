@@ -1160,8 +1160,66 @@ fn cmd_app(args: &[String]) -> ExitCode {
     }
 }
 
+#[cfg(windows)]
+fn hide_own_console_window() {
+    #[link(name = "kernel32")]
+    extern "system" {
+        fn GetConsoleProcessList(process_list: *mut u32, process_count: u32) -> u32;
+        fn FreeConsole() -> i32;
+        fn SetStdHandle(std_handle: u32, handle: *mut core::ffi::c_void) -> i32;
+        fn CreateFileW(
+            name: *const u16,
+            access: u32,
+            share: u32,
+            security: *mut core::ffi::c_void,
+            disposition: u32,
+            flags: u32,
+            template: *mut core::ffi::c_void,
+        ) -> *mut core::ffi::c_void;
+    }
+    const STD_OUTPUT_HANDLE: u32 = -11i32 as u32;
+    const STD_ERROR_HANDLE: u32 = -12i32 as u32;
+    const GENERIC_WRITE: u32 = 0x4000_0000;
+    const FILE_SHARE_READ_WRITE: u32 = 0x1 | 0x2;
+    const OPEN_EXISTING: u32 = 3;
+    const INVALID_HANDLE_VALUE: *mut core::ffi::c_void = -1isize as *mut core::ffi::c_void;
+    let mut processes = [0u32; 8];
+    let count = unsafe { GetConsoleProcessList(processes.as_mut_ptr(), processes.len() as u32) };
+    // Only detach when this process owns its console (launched by double-click, not from a terminal).
+    if count != 1 {
+        return;
+    }
+    let nul: [u16; 4] = [b'N' as u16, b'U' as u16, b'L' as u16, 0];
+    let nul_handle = unsafe {
+        CreateFileW(
+            nul.as_ptr(),
+            GENERIC_WRITE,
+            FILE_SHARE_READ_WRITE,
+            std::ptr::null_mut(),
+            OPEN_EXISTING,
+            0,
+            std::ptr::null_mut(),
+        )
+    };
+    if !nul_handle.is_null() && nul_handle != INVALID_HANDLE_VALUE {
+        unsafe {
+            SetStdHandle(STD_OUTPUT_HANDLE, nul_handle);
+            SetStdHandle(STD_ERROR_HANDLE, nul_handle);
+        }
+    }
+    unsafe {
+        FreeConsole();
+    }
+}
+
+#[cfg(not(windows))]
+fn hide_own_console_window() {}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
+    if args.is_empty() || args.first().map(String::as_str) == Some("app") {
+        hide_own_console_window();
+    }
     match args.first().map(String::as_str) {
         None => cmd_app(&[]),
         Some("app") => cmd_app(&args[1..]),
