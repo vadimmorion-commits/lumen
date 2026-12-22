@@ -1,0 +1,130 @@
+{
+  "package_id": "physics.explanations.particles",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "particles",
+  "source": "LUMEN physics explanations wave 9",
+  "templates": [
+    {
+      "key": "physics.particles.mass_defect_energy", "domain": "physics", "topic": "particles",
+      "angles": {
+        "plain": { "ru": "При ядерной реакции часть массы превращается в энергию: E = dm·c². Для дефекта массы {dm} это dm·c².", "uk": "Під час ядерної реакції частина маси перетворюється на енергію: E = dm·c². Для дефекту маси {dm} це dm·c².", "en": "In a nuclear reaction part of the mass turns into energy: E = dm·c². For a mass defect {dm} it is dm·c²." },
+        "why": { "ru": "Это формула Эйнштейна E = m·c², применённая к разности масс: если суммарная масса продуктов меньше массы исходных частиц на dm, выделяется энергия dm·c².", "uk": "Це формула Ейнштейна E = m·c², застосована до різниці мас: якщо сумарна маса продуктів менша за масу вихідних частинок на dm, виділяється енергія dm·c².", "en": "This is Einstein's formula E = m·c² applied to the mass difference: if the products are lighter than the reactants by dm, energy dm·c² is released." }
+      },
+      "title": { "ru": "Энергия ядерной реакции по дефекту массы", "uk": "Енергія ядерної реакції за дефектом маси", "en": "Nuclear reaction energy from mass defect" },
+      "short": { "ru": "Энергия реакции: E = dm·c².", "uk": "Енергія реакції: E = dm·c².", "en": "Reaction energy: E = dm·c²." },
+      "detailed": {
+        "what": { "ru": "Находим энергию, выделившуюся при реакции: {result_symbol} = dm·c².", "uk": "Знаходимо енергію, що виділилася під час реакції: {result_symbol} = dm·c².", "en": "Find the energy released in the reaction: {result_symbol} = dm·c²." },
+        "why": { "ru": "Дефект массы dm — это разница между массой исходных частиц и массой продуктов. Она переходит в энергию по формуле E = dm·c².", "uk": "Дефект маси dm — це різниця між масою вихідних частинок і масою продуктів. Вона переходить в енергію за формулою E = dm·c².", "en": "The mass defect dm is the difference between the reactant mass and the product mass. It converts to energy via E = dm·c²." },
+        "formula": "E = dm * c^2",
+        "substitution": "{dm} · c² = {result_value}",
+        "result": { "ru": "Энергия реакции равна {result_value} (в единицах СИ — Дж).", "uk": "Енергія реакції дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The reaction energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему ядерная реакция даёт энергию.", "uk": "Чому ядерна реакція дає енергію.", "en": "Why a nuclear reaction releases energy." },
+        "micro_steps": [
+          { "ru": "Энергия покоя: E = m·c².", "uk": "Енергія спокою: E = m·c².", "en": "Rest energy: E = m·c²." },
+          { "ru": "Разность масс dm — это разность энергий покоя до и после реакции.", "uk": "Різниця мас dm — це різниця енергій спокою до й після реакції.", "en": "The mass difference dm is the rest-energy difference before and after the reaction." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.particles.nucleon_number", "domain": "physics", "topic": "particles",
+      "angles": {
+        "plain": { "ru": "Ядро состоит из протонов и нейтронов. Массовое число — это их общее число: A = Z + N. При Z = {Z} и N = {N} получаем A = Z + N.", "uk": "Ядро складається з протонів і нейтронів. Масове число — це їхня загальна кількість: A = Z + N. За Z = {Z} й N = {N} отримуємо A = Z + N.", "en": "A nucleus consists of protons and neutrons. The mass number is their total count: A = Z + N. At Z = {Z} and N = {N} we get A = Z + N." },
+        "why": { "ru": "Зарядовое число Z — число протонов, N — число нейтронов. Оба относятся к нуклонам, поэтому массовое число ядра равно их сумме.", "uk": "Зарядове число Z — кількість протонів, N — кількість нейтронів. Обидва належать до нуклонів, тому масове число ядра дорівнює їхній сумі.", "en": "The charge number Z counts protons, N counts neutrons. Both are nucleons, so the mass number is their sum." }
+      },
+      "title": { "ru": "Массовое число ядра", "uk": "Масове число ядра", "en": "Mass number of a nucleus" },
+      "short": { "ru": "Массовое число: A = Z + N.", "uk": "Масове число: A = Z + N.", "en": "Mass number: A = Z + N." },
+      "detailed": {
+        "what": { "ru": "Находим массовое число ядра: {result_symbol} = Z + N.", "uk": "Знаходимо масове число ядра: {result_symbol} = Z + N.", "en": "Find the mass number of the nucleus: {result_symbol} = Z + N." },
+        "why": { "ru": "Массовое число A равно числу нуклонов — протонов Z и нейтронов N — в ядре атома.", "uk": "Масове число A дорівнює кількості нуклонів — протонів Z і нейтронів N — в ядрі атома.", "en": "The mass number A equals the number of nucleons — protons Z and neutrons N — in the atomic nucleus." },
+        "formula": "A = Z + N",
+        "substitution": "{Z} + {N} = {result_value}",
+        "result": { "ru": "Массовое число равно {result_value} (безразмерная величина).", "uk": "Масове число дорівнює {result_value} (безрозмірна величина).", "en": "The mass number is {result_value} (dimensionless)." }
+      },
+      "deep": {
+        "intro": { "ru": "Запись нуклида.", "uk": "Запис нукліда.", "en": "Nuclide notation." },
+        "micro_steps": [
+          { "ru": "Z — число протонов (зарядовое число), N — число нейтронов.", "uk": "Z — кількість протонів (зарядове число), N — кількість нейтронів.", "en": "Z is the proton count (charge number), N is the neutron count." },
+          { "ru": "Массовое число: A = Z + N — верхний индекс в записи нуклида.", "uk": "Масове число: A = Z + N — верхній індекс у записі нукліда.", "en": "Mass number: A = Z + N — the superscript in nuclide notation." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.particles.charge_from_protons", "domain": "physics", "topic": "particles",
+      "angles": {
+        "plain": { "ru": "Каждый протон несёт заряд q_e, поэтому заряд ядра равен числу протонов на элементарный заряд: q = Z·q_e. При Z = {Z} это Z·q_e.", "uk": "Кожен протон несе заряд q_e, тому заряд ядра дорівнює кількості протонів, помноженій на елементарний заряд: q = Z·q_e. За Z = {Z} це Z·q_e.", "en": "Each proton carries charge q_e, so the nuclear charge is the proton count times the elementary charge: q = Z·q_e. At Z = {Z} it is Z·q_e." },
+        "why": { "ru": "Заряд ядра определяется только протонами: нейтроны заряда не имеют, а заряд одного протона равен элементарному заряду q_e.", "uk": "Заряд ядра визначається лише протонами: нейтрони заряду не мають, а заряд одного протона дорівнює елементарному заряду q_e.", "en": "The nuclear charge is set by protons alone: neutrons are neutral and one proton carries the elementary charge q_e." }
+      },
+      "title": { "ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge" },
+      "short": { "ru": "Заряд ядра: q = Z·q_e.", "uk": "Заряд ядра: q = Z·q_e.", "en": "Nuclear charge: q = Z·q_e." },
+      "detailed": {
+        "what": { "ru": "Находим заряд ядра: {result_symbol} = Z·q_e.", "uk": "Знаходимо заряд ядра: {result_symbol} = Z·q_e.", "en": "Find the nuclear charge: {result_symbol} = Z·q_e." },
+        "why": { "ru": "Суммарный заряд ядра равен сумме зарядов его протонов; каждый протон даёт заряд q_e.", "uk": "Сумарний заряд ядра дорівнює сумі зарядів його протонів; кожен протон дає заряд q_e.", "en": "The total nuclear charge is the sum of its proton charges; each proton contributes q_e." },
+        "formula": "q = Z * q_e",
+        "substitution": "{Z} · {q_e} = {result_value}",
+        "result": { "ru": "Заряд ядра равен {result_value} (в единицах СИ — Кл).", "uk": "Заряд ядра дорівнює {result_value} (в одиницях СІ — Кл).", "en": "The nuclear charge is {result_value} (SI units — C)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему заряд ядра кратен элементарному.", "uk": "Чому заряд ядра кратний елементарному.", "en": "Why the nuclear charge is a multiple of the elementary one." },
+        "micro_steps": [
+          { "ru": "Заряд одного протона: +q_e, нейтрон нейтрален.", "uk": "Заряд одного протона: +q_e, нейтрон нейтральний.", "en": "One proton carries +q_e, a neutron is neutral." },
+          { "ru": "В ядре Z протонов, значит заряд q = Z·q_e.", "uk": "В ядрі Z протонів, отже заряд q = Z·q_e.", "en": "The nucleus has Z protons, so q = Z·q_e." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.particles.quark_charge", "domain": "physics", "topic": "particles",
+      "angles": {
+        "plain": { "ru": "Протоны и нейтроны состоят из u- и d-кварков. Заряд адрона: Q = (2·u − d)·q_e/3. Для {u} u-кварков и {d} d-кварков это (2u − d)·q_e/3.", "uk": "Протони й нейтрони складаються з u- та d-кварків. Заряд адрона: Q = (2·u − d)·q_e/3. Для {u} u-кварків і {d} d-кварків це (2u − d)·q_e/3.", "en": "Protons and neutrons are made of u and d quarks. The hadron charge: Q = (2·u − d)·q_e/3. For {u} u-quarks and {d} d-quarks it is (2u − d)·q_e/3." },
+        "why": { "ru": "u-кварк имеет заряд +2q_e/3, d-кварк — −q_e/3. Складывая заряды кварков, получаем заряд адрона; у протона (uud) выходит +q_e, у нейтрона (udd) — 0.", "uk": "u-кварк має заряд +2q_e/3, d-кварк — −q_e/3. Додаючи заряди кварків, отримуємо заряд адрона; у протона (uud) виходить +q_e, у нейтрона (udd) — 0.", "en": "The u quark has charge +2q_e/3, the d quark −q_e/3. Adding quark charges gives the hadron charge; for a proton (uud) it is +q_e, for a neutron (udd) 0." }
+      },
+      "title": { "ru": "Заряд адрона из кварков", "uk": "Заряд адрона з кварків", "en": "Hadron charge from quarks" },
+      "short": { "ru": "Заряд адрона: Q = (2u − d)·q_e/3.", "uk": "Заряд адрона: Q = (2u − d)·q_e/3.", "en": "Hadron charge: Q = (2u − d)·q_e/3." },
+      "detailed": {
+        "what": { "ru": "Находим заряд адрона по числу u- и d-кварков: {result_symbol} = (2u − d)·q_e/3.", "uk": "Знаходимо заряд адрона за кількістю u- й d-кварків: {result_symbol} = (2u − d)·q_e/3.", "en": "Find the hadron charge from the u and d quark counts: {result_symbol} = (2u − d)·q_e/3." },
+        "why": { "ru": "Каждый u-кварк даёт +2q_e/3, каждый d-кварк — −q_e/3. Сумма этих зарядов и есть заряд адрона.", "uk": "Кожен u-кварк дає +2q_e/3, кожен d-кварк — −q_e/3. Сума цих зарядів і є заряд адрона.", "en": "Each u quark contributes +2q_e/3, each d quark −q_e/3. Their sum is the hadron charge." },
+        "formula": "Q = (2 * u - d) * q_e / 3",
+        "substitution": "(2·{u} − {d}) · {q_e} / 3 = {result_value}",
+        "result": { "ru": "Заряд адрона равен {result_value} (в единицах СИ — Кл).", "uk": "Заряд адрона дорівнює {result_value} (в одиницях СІ — Кл).", "en": "The hadron charge is {result_value} (SI units — C)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда дробные заряды кварков.", "uk": "Звідки дробові заряди кварків.", "en": "Where the fractional quark charges come from." },
+        "micro_steps": [
+          { "ru": "u-кварк: +2q_e/3, d-кварк: −q_e/3.", "uk": "u-кварк: +2q_e/3, d-кварк: −q_e/3.", "en": "u quark: +2q_e/3, d quark: −q_e/3." },
+          { "ru": "Сумма зарядов всех кварков адрона: Q = (2u − d)·q_e/3.", "uk": "Сума зарядів усіх кварків адрона: Q = (2u − d)·q_e/3.", "en": "Summing all quark charges of the hadron: Q = (2u − d)·q_e/3." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.particles.radioactive_decay", "domain": "physics", "topic": "particles",
+      "angles": {
+        "plain": { "ru": "За каждый период полураспада остаётся половина ядер: N = N0·(1/2)^(t/T). Из {N0} ядер за время {t} при периоде {T_half} остаётся N0·(1/2)^(t/T).", "uk": "За кожен період напіврозпаду залишається половина ядер: N = N0·(1/2)^(t/T). Із {N0} ядер за час {t} за періоду {T_half} залишається N0·(1/2)^(t/T).", "en": "Each half-life leaves half of the nuclei: N = N0·(1/2)^(t/T). Of {N0} nuclei after {t} with half-life {T_half}, N0·(1/2)^(t/T) remain." },
+        "why": { "ru": "Распад каждого ядра — случайное событие с постоянной вероятностью в единицу времени. Из-за этого за равные периоды полураспада распадается одна и та же доля — половина оставшихся.", "uk": "Розпад кожного ядра — випадкова подія зі сталою ймовірністю за одиницю часу. Через це за рівні періоди напіврозпаду розпадається однакова частка — половина тих, що залишилися.", "en": "The decay of each nucleus is random with a constant probability per unit time. Therefore in every half-life the same fraction decays — half of what remains." }
+      },
+      "title": { "ru": "Закон радиоактивного распада", "uk": "Закон радіоактивного розпаду", "en": "Law of radioactive decay" },
+      "short": { "ru": "Радиоактивный распад: N = N0·(1/2)^(t/T).", "uk": "Радіоактивний розпад: N = N0·(1/2)^(t/T).", "en": "Radioactive decay: N = N0·(1/2)^(t/T)." },
+      "detailed": {
+        "what": { "ru": "Находим число нераспавшихся ядер: {result_symbol} = N0·(1/2)^(t/T).", "uk": "Знаходимо кількість ядер, що не розпалися: {result_symbol} = N0·(1/2)^(t/T).", "en": "Find the number of undecayed nuclei: {result_symbol} = N0·(1/2)^(t/T)." },
+        "why": { "ru": "За каждый период полураспада число ядер уменьшается вдвое; t/T_half — сколько периодов прошло, оно стоит в показателе степени.", "uk": "За кожен період напіврозпаду кількість ядер зменшується вдвічі; t/T_half — скільки періодів минуло, воно стоїть у показнику степеня.", "en": "Each half-life halves the number of nuclei; t/T_half is the number of elapsed half-lives and sits in the exponent." },
+        "formula": "N = N0 * (1 / 2) ^ (t / T_half)",
+        "substitution": "{N0} · (1/2)^({t}/{T_half}) = {result_value}",
+        "result": { "ru": "Число нераспавшихся ядер равно {result_value}.", "uk": "Кількість ядер, що не розпалися, дорівнює {result_value}.", "en": "The number of undecayed nuclei is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему половина за период.", "uk": "Чому половина за період.", "en": "Why half per period." },
+        "micro_steps": [
+          { "ru": "За период полураспада T_half остаётся N0/2 ядер.", "uk": "За період напіврозпаду T_half залишається N0/2 ядер.", "en": "After one half-life T_half, N0/2 nuclei remain." },
+          { "ru": "За t/T_half периодов число ядер уменьшается в 2^(t/T_half) раз.", "uk": "За t/T_half періодів кількість ядер зменшується в 2^(t/T_half) разів.", "en": "Over t/T_half periods the count drops by a factor 2^(t/T_half)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

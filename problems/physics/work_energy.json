@@ -1,0 +1,217 @@
+{
+  "package_id": "physics.work_energy.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "work_energy",
+  "source": "LUMEN physics problem corpus, wave 4B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.we.work.1",
+      "title": {"ru": "Механическая работа", "uk": "Механічна робота", "en": "Mechanical work"},
+      "statement": {
+        "ru": "Под действием силы 50 Н тело переместилось на 4 м вдоль направления силы. Найдите работу силы. Ответ дайте в джоулях.",
+        "uk": "Під дією сили 50 Н тіло перемістилося на 4 м уздовж напрямку сили. Знайдіть роботу сили. Відповідь дайте в джоулях.",
+        "en": "Under a force of 50 N a body moved 4 m along the force. Find the work of the force in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-work-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 50, "unit": "N"}, {"symbol": "s", "value": 4, "unit": "m"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "10", "max": "1000", "step": "10"},
+        {"symbol": "s", "label": {"ru": "Перемещение, м", "uk": "Переміщення, м", "en": "Displacement, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"A": "200"},
+      "difficulty": 1,
+      "tags": ["work_energy", "work"]
+    },
+    {
+      "id": "problem.phys.we.work.2",
+      "title": {"ru": "Механическая работа", "uk": "Механічна робота", "en": "Mechanical work"},
+      "statement": {
+        "ru": "Сила 120 Н действует вдоль перемещения на пути 25 м. Найдите совершённую работу. Ответ дайте в джоулях.",
+        "uk": "Сила 120 Н діє вздовж переміщення на шляху 25 м. Знайдіть виконану роботу. Відповідь дайте в джоулях.",
+        "en": "A force of 120 N acts along a displacement of 25 m. Find the work done in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-work-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 120, "unit": "N"}, {"symbol": "s", "value": 25, "unit": "m"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "10", "max": "1000", "step": "10"},
+        {"symbol": "s", "label": {"ru": "Перемещение, м", "uk": "Переміщення, м", "en": "Displacement, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"A": "3000"},
+      "difficulty": 1,
+      "tags": ["work_energy", "work"]
+    },
+    {
+      "id": "problem.phys.we.power.1",
+      "title": {"ru": "Мощность", "uk": "Потужність", "en": "Power"},
+      "statement": {
+        "ru": "За 20 с совершена работа 600 Дж. Найдите мощность. Ответ дайте в ваттах.",
+        "uk": "За 20 с виконано роботу 600 Дж. Знайдіть потужність. Відповідь дайте у ватах.",
+        "en": "A work of 600 J was done in 20 s. Find the power in watts."
+      },
+      "model": {"problem_id": "problem-phys-we-power-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 600, "unit": "J"}, {"symbol": "t", "value": 20, "unit": "s"}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Работа, Дж", "uk": "Робота, Дж", "en": "Work, J"}, "min": "10", "max": "10000", "step": "10"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "600", "step": "1"}
+      ],
+      "expected_answer": {"N": "30"},
+      "difficulty": 1,
+      "tags": ["work_energy", "power"]
+    },
+    {
+      "id": "problem.phys.we.power.2",
+      "title": {"ru": "Мощность", "uk": "Потужність", "en": "Power"},
+      "statement": {
+        "ru": "Работа 2400 Дж выполнена за 1 минуту. Найдите мощность. Ответ дайте в ваттах.",
+        "uk": "Роботу 2400 Дж виконано за 1 хвилину. Знайдіть потужність. Відповідь дайте у ватах.",
+        "en": "A work of 2400 J was done in 1 minute. Find the power in watts."
+      },
+      "model": {"problem_id": "problem-phys-we-power-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 2400, "unit": "J"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Работа, Дж", "uk": "Робота, Дж", "en": "Work, J"}, "min": "10", "max": "10000", "step": "10"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "600", "step": "1"}
+      ],
+      "expected_answer": {"N": "40"},
+      "difficulty": 1,
+      "tags": ["work_energy", "power"]
+    },
+    {
+      "id": "problem.phys.we.work_from_power.1",
+      "title": {"ru": "Работа через мощность", "uk": "Робота через потужність", "en": "Work from power"},
+      "statement": {
+        "ru": "Прибор мощностью 100 Вт работает 60 с. Какую работу он совершает? Ответ дайте в джоулях.",
+        "uk": "Прилад потужністю 100 Вт працює 60 с. Яку роботу він виконує? Відповідь дайте в джоулях.",
+        "en": "A 100 W device runs for 60 s. How much work does it do? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-work-from-power-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 100, "unit": "W"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Мощность, Вт", "uk": "Потужність, Вт", "en": "Power, W"}, "min": "1", "max": "5000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"A": "6000"},
+      "difficulty": 1,
+      "tags": ["work_energy", "power", "work"]
+    },
+    {
+      "id": "problem.phys.we.work_from_power.2",
+      "title": {"ru": "Работа через мощность", "uk": "Робота через потужність", "en": "Work from power"},
+      "statement": {
+        "ru": "Двигатель мощностью 1500 Вт работал 2 минуты. Какую работу он совершил? Ответ дайте в джоулях.",
+        "uk": "Двигун потужністю 1500 Вт працював 2 хвилини. Яку роботу він виконав? Відповідь дайте в джоулях.",
+        "en": "A 1500 W engine ran for 2 minutes. How much work did it do? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-work-from-power-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 1500, "unit": "W"}, {"symbol": "t", "value": 120, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Мощность, Вт", "uk": "Потужність, Вт", "en": "Power, W"}, "min": "1", "max": "5000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"A": "180000"},
+      "difficulty": 1,
+      "tags": ["work_energy", "power", "work"]
+    },
+    {
+      "id": "problem.phys.we.kinetic.1",
+      "title": {"ru": "Кинетическая энергия", "uk": "Кінетична енергія", "en": "Kinetic energy"},
+      "statement": {
+        "ru": "Тело массой 2 кг движется со скоростью 10 м/с. Найдите его кинетическую энергию. Ответ дайте в джоулях.",
+        "uk": "Тіло масою 2 кг рухається зі швидкістю 10 м/с. Знайдіть його кінетичну енергію. Відповідь дайте в джоулях.",
+        "en": "A 2 kg body moves at 10 m/s. Find its kinetic energy in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-kinetic-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "v", "value": 10, "unit": "m/s"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "50", "step": "1"}
+      ],
+      "expected_answer": {"E_k": "100"},
+      "difficulty": 1,
+      "tags": ["work_energy", "kinetic_energy"]
+    },
+    {
+      "id": "problem.phys.we.kinetic.2",
+      "title": {"ru": "Кинетическая энергия", "uk": "Кінетична енергія", "en": "Kinetic energy"},
+      "statement": {
+        "ru": "Тело массой 5 кг движется со скоростью 4 м/с. Найдите его кинетическую энергию. Ответ дайте в джоулях.",
+        "uk": "Тіло масою 5 кг рухається зі швидкістю 4 м/с. Знайдіть його кінетичну енергію. Відповідь дайте в джоулях.",
+        "en": "A 5 kg body moves at 4 m/s. Find its kinetic energy in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-kinetic-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 5, "unit": "kg"}, {"symbol": "v", "value": 4, "unit": "m/s"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "50", "step": "1"}
+      ],
+      "expected_answer": {"E_k": "40"},
+      "difficulty": 1,
+      "tags": ["work_energy", "kinetic_energy"]
+    },
+    {
+      "id": "problem.phys.we.potential.1",
+      "title": {"ru": "Потенциальная энергия", "uk": "Потенціальна енергія", "en": "Potential energy"},
+      "statement": {
+        "ru": "Тело массой 3 кг поднято на высоту 5 м. Найдите его потенциальную энергию. Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в джоулях.",
+        "uk": "Тіло масою 3 кг піднято на висоту 5 м. Знайдіть його потенціальну енергію. Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в джоулях.",
+        "en": "A 3 kg body is raised to a height of 5 m. Find its potential energy. Take g = 9.8 m/s². Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-potential-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 3, "unit": "kg"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "h", "value": 5, "unit": "m"}], "unknowns": [{"symbol": "E_p"}], "equations": [], "requested_outputs": ["E_p"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "g", "label": {"ru": "Ускорение свободного падения, м/с²", "uk": "Прискорення вільного падіння, м/с²", "en": "Gravitational acceleration, m/s²"}, "min": "9.8", "max": "10", "step": "0.1"},
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Height, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"E_p": "147"},
+      "difficulty": 1,
+      "tags": ["work_energy", "potential_energy"]
+    },
+    {
+      "id": "problem.phys.we.potential.2",
+      "title": {"ru": "Потенциальная энергия", "uk": "Потенціальна енергія", "en": "Potential energy"},
+      "statement": {
+        "ru": "Тело массой 0,5 кг поднято на высоту 20 м. Найдите его потенциальную энергию. Ускорение свободного падения примите равным 10 м/с². Ответ дайте в джоулях.",
+        "uk": "Тіло масою 0,5 кг піднято на висоту 20 м. Знайдіть його потенціальну енергію. Прискорення вільного падіння візьміть 10 м/с². Відповідь дайте в джоулях.",
+        "en": "A 0.5 kg body is raised to a height of 20 m. Find its potential energy. Take g = 10 m/s². Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-we-potential-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": "0.5", "unit": "kg"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "h", "value": 20, "unit": "m"}], "unknowns": [{"symbol": "E_p"}], "equations": [], "requested_outputs": ["E_p"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "100", "step": "0.1"},
+        {"symbol": "g", "label": {"ru": "Ускорение свободного падения, м/с²", "uk": "Прискорення вільного падіння, м/с²", "en": "Gravitational acceleration, m/s²"}, "min": "9.8", "max": "10", "step": "0.1"},
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Height, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"E_p": "100"},
+      "difficulty": 1,
+      "tags": ["work_energy", "potential_energy"]
+    },
+    {
+      "id": "problem.phys.we.efficiency.1",
+      "title": {"ru": "Коэффициент полезного действия", "uk": "Коефіцієнт корисної дії", "en": "Efficiency"},
+      "statement": {
+        "ru": "При совершении 400 Дж затраченной работы полезной оказалась работа 300 Дж. Найдите КПД механизма. Ответ дайте в процентах.",
+        "uk": "Під час виконання 400 Дж витраченої роботи корисною виявилася робота 300 Дж. Знайдіть ККД механізму. Відповідь дайте у відсотках.",
+        "en": "Of 400 J of spent work, 300 J was useful. Find the efficiency of the mechanism in percent."
+      },
+      "model": {"problem_id": "problem-phys-we-efficiency-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A_useful", "value": 300, "unit": "J"}, {"symbol": "A_total", "value": 400, "unit": "J"}], "unknowns": [{"symbol": "eta"}], "equations": [], "requested_outputs": ["eta"]},
+      "parameters": [
+        {"symbol": "A_useful", "label": {"ru": "Полезная работа, Дж", "uk": "Корисна робота, Дж", "en": "Useful work, J"}, "min": "10", "max": "400", "step": "10"},
+        {"symbol": "A_total", "label": {"ru": "Затраченная работа, Дж", "uk": "Витрачена робота, Дж", "en": "Spent work, J"}, "min": "400", "max": "1000", "step": "10"}
+      ],
+      "expected_answer": {"eta": "75"},
+      "difficulty": 1,
+      "tags": ["work_energy", "efficiency"]
+    },
+    {
+      "id": "problem.phys.we.efficiency.2",
+      "title": {"ru": "Коэффициент полезного действия", "uk": "Коефіцієнт корисної дії", "en": "Efficiency"},
+      "statement": {
+        "ru": "Из 500 Дж затраченной работы полезной оказалась работа 450 Дж. Найдите КПД. Ответ дайте в процентах.",
+        "uk": "Із 500 Дж витраченої роботи корисною виявилася робота 450 Дж. Знайдіть ККД. Відповідь дайте у відсотках.",
+        "en": "Of 500 J of spent work, 450 J was useful. Find the efficiency in percent."
+      },
+      "model": {"problem_id": "problem-phys-we-efficiency-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A_useful", "value": 450, "unit": "J"}, {"symbol": "A_total", "value": 500, "unit": "J"}], "unknowns": [{"symbol": "eta"}], "equations": [], "requested_outputs": ["eta"]},
+      "parameters": [
+        {"symbol": "A_useful", "label": {"ru": "Полезная работа, Дж", "uk": "Корисна робота, Дж", "en": "Useful work, J"}, "min": "10", "max": "500", "step": "10"},
+        {"symbol": "A_total", "label": {"ru": "Затраченная работа, Дж", "uk": "Витрачена робота, Дж", "en": "Spent work, J"}, "min": "500", "max": "1000", "step": "10"}
+      ],
+      "expected_answer": {"eta": "90"},
+      "difficulty": 1,
+      "tags": ["work_energy", "efficiency"]
+    }
+  ]
+}

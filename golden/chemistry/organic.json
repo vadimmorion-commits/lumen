@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "chem.organic.combustion_oxygen.1",
+      "description": "Метан CH4: n_fuel = 2 моль, x = 1, y = 4 → n_O2 = 4 моль",
+      "model": {"problem_id": "golden-chem-organic-combustion-oxygen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_fuel", "value": 2, "unit": "mol"}, {"symbol": "x", "value": 1}, {"symbol": "y", "value": 4}], "unknowns": [{"symbol": "n_O2"}], "equations": [], "requested_outputs": ["n_O2"]},
+      "expected_status": "verified", "expected_answers": [{"n_O2": "4"}],
+      "required_rule_ids": ["chemistry.organic.combustion_oxygen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.combustion_oxygen.2",
+      "description": "Этан C2H6: n_fuel = 1 моль, x = 2, y = 6 → n_O2 = 3,5 моль",
+      "model": {"problem_id": "golden-chem-organic-combustion-oxygen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_fuel", "value": 1, "unit": "mol"}, {"symbol": "x", "value": 2}, {"symbol": "y", "value": 6}], "unknowns": [{"symbol": "n_O2"}], "equations": [], "requested_outputs": ["n_O2"]},
+      "expected_status": "verified", "expected_answers": [{"n_O2": "3.5"}],
+      "required_rule_ids": ["chemistry.organic.combustion_oxygen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.combustion_oxygen.3",
+      "description": "Обратная задача: n_O2 = 5 моль, n_fuel = 1 моль, x = 3 → y = 8",
+      "model": {"problem_id": "golden-chem-organic-combustion-oxygen-3", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": 5, "unit": "mol"}, {"symbol": "n_fuel", "value": 1, "unit": "mol"}, {"symbol": "x", "value": 3}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "expected_status": "verified", "expected_answers": [{"y": "8"}],
+      "required_rule_ids": ["chemistry.organic.combustion_oxygen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.combustion_oxygen.4",
+      "description": "Обратная задача: n_O2 = 5 моль, n_fuel = 1 моль, y = 8 → x = 3",
+      "model": {"problem_id": "golden-chem-organic-combustion-oxygen-4", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": 5, "unit": "mol"}, {"symbol": "n_fuel", "value": 1, "unit": "mol"}, {"symbol": "y", "value": 8}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "expected_status": "verified", "expected_answers": [{"x": "3"}],
+      "required_rule_ids": ["chemistry.organic.combustion_oxygen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

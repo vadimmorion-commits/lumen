@@ -1,0 +1,74 @@
+{
+  "package_id": "chemistry.classes",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "classes",
+  "source": "LUMEN chemistry wave 5A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.classes.element_mass_fraction",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "classes",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Массовая доля элемента в веществе",
+      "description": "Массовая доля элемента в веществе: w = A_r * 100 / M, где A_r — молярная масса атомов элемента в составе молекулы, M — молярная масса вещества.",
+      "inputs": [
+        {"symbol": "A_r", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса атомов элемента в молекуле"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества"}
+      ],
+      "outputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "1", "description": "Массовая доля элемента, %"}
+      ],
+      "expression": "w = A_r * 100 / M",
+      "preconditions": ["A_r > 0", "M > 0"],
+      "constraints": ["M != 0"],
+      "inverse_forms": ["A_r = w * M / 100", "M = A_r * 100 / w"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.classes.element_mass_fraction",
+      "explanation_data": {"formula": "w = A_r * 100 / M"},
+      "golden_examples": [
+        {"name": "O в SO2: 32 из 64", "inputs": {"A_r": 32, "M": 64}, "expected": {"w": 50}},
+        {"name": "Ca в CaCO3: 40 из 100", "inputs": {"A_r": 40, "M": 100}, "expected": {"w": 40}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.classes.element_mass_in_portion",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "classes",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса элемента в порции вещества",
+      "description": "Масса элемента в порции вещества: m_elem = w * m_substance / 100, где w — массовая доля элемента в процентах, m_substance — масса вещества.",
+      "inputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "1", "description": "Массовая доля элемента, %"},
+        {"symbol": "m_substance", "type": "scalar", "dimension": "mass", "description": "Масса вещества"}
+      ],
+      "outputs": [
+        {"symbol": "m_elem", "type": "scalar", "dimension": "mass", "description": "Масса элемента в порции вещества"}
+      ],
+      "expression": "m_elem = w * m_substance / 100",
+      "preconditions": ["w > 0", "m_substance > 0"],
+      "constraints": ["w != 0", "m_substance != 0"],
+      "inverse_forms": ["w = m_elem * 100 / m_substance", "m_substance = m_elem * 100 / w"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.classes.element_mass_in_portion",
+      "explanation_data": {"formula": "m_elem = w * m_substance / 100"},
+      "golden_examples": [
+        {"name": "200 г вещества, 40 % кислорода", "inputs": {"w": 40, "m_substance": 200}, "expected": {"m_elem": 80}},
+        {"name": "100 г вещества, 20 % элемента", "inputs": {"w": 20, "m_substance": 100}, "expected": {"m_elem": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

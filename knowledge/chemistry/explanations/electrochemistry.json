@@ -1,0 +1,58 @@
+{
+  "package_id": "chemistry.explanations.electrochemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "electrochemistry",
+  "source": "LUMEN chemistry explanations wave 5B",
+  "templates": [
+    {
+      "key": "chemistry.electrochemistry.faraday_mass", "domain": "chemistry", "topic": "electrochemistry",
+      "angles": {
+        "plain": { "ru": "При электролизе через раствор идёт заряд Q = I·t. Один моль электронов несёт заряд F (постоянная Фарадея). Чтобы выделить 1 моль металла, нужно z моль электронов, поэтому масса m = M·I·t/(z·F).", "uk": "Під час електролізу через розчин іде заряд Q = I·t. Один моль електронів несе заряд F (стала Фарадея). Щоб виділити 1 моль металу, потрібно z моль електронів, тому маса m = M·I·t/(z·F).", "en": "During electrolysis a charge Q = I·t flows through the solution. One mole of electrons carries charge F (Faraday's constant). To deposit 1 mole of metal, z moles of electrons are needed, so m = M·I·t/(z·F)." },
+        "why": { "ru": "Закон Фарадея для электролиза: масса выделившегося вещества прямо пропорциональна заряду, прошедшему через раствор (I·t), и обратно пропорциональна заряду иона (z·F).", "uk": "Закон Фарадея для електролізу: маса виділеної речовини прямо пропорційна заряду, що пройшов через розчин (I·t), і обернено пропорційна заряду іона (z·F).", "en": "Faraday's law of electrolysis: the mass deposited is directly proportional to the charge passed (I·t) and inversely proportional to the ion charge (z·F)." }
+      },
+      "title": { "ru": "Закон Фарадея: масса при электролизе", "uk": "Закон Фарадея: маса під час електролізу", "en": "Faraday's law: mass during electrolysis" },
+      "short": { "ru": "Масса при электролизе: m = M·I·t/(z·F).", "uk": "Маса під час електролізу: m = M·I·t/(z·F).", "en": "Mass during electrolysis: m = M·I·t/(z·F)." },
+      "detailed": {
+        "what": { "ru": "Находим массу вещества, выделившегося на электроде: {result_symbol} = M·I·t/(z·F).", "uk": "Знаходимо масу речовини, що виділилася на електроді: {result_symbol} = M·I·t/(z·F).", "en": "Find the mass of substance deposited on the electrode: {result_symbol} = M·I·t/(z·F)." },
+        "why": { "ru": "Заряд I·t делится на z·F — число молей вещества, а умножение на молярную массу M даёт массу.", "uk": "Заряд I·t ділиться на z·F — кількість молей речовини, а множення на молярну масу M дає масу.", "en": "The charge I·t divided by z·F gives the number of moles, and multiplying by molar mass M gives the mass." },
+        "formula": "m = M * I * t / (z * F)",
+        "substitution": "{M} · {I} · {t} / ({z} · {F}) = {result_value}",
+        "result": { "ru": "Масса вещества равна {result_value} (в единицах СИ — кг).", "uk": "Маса речовини дорівнює {result_value} (в одиницях СІ — кг).", "en": "The mass of the substance is {result_value} (SI units — kg)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда в законе Фарадея число z и постоянная F.", "uk": "Звідки в законі Фарадея число z і стала F.", "en": "Where z and the constant F come from in Faraday's law." },
+        "micro_steps": [
+          { "ru": "Заряд при электролизе: q = I·t.", "uk": "Заряд під час електролізу: q = I·t.", "en": "Charge during electrolysis: q = I·t." },
+          { "ru": "Чтобы выделить 1 моль вещества, нужно z·F кулонов.", "uk": "Щоб виділити 1 моль речовини, потрібно z·F кулонів.", "en": "To deposit 1 mole of substance, z·F coulombs are needed." },
+          { "ru": "Значит, число молей равно I·t/(z·F), а масса — M·I·t/(z·F). Подставляем: {substitution}.", "uk": "Отже, кількість молей дорівнює I·t/(z·F), а маса — M·I·t/(z·F). Підставляємо: {substitution}.", "en": "So the number of moles is I·t/(z·F) and the mass is M·I·t/(z·F). Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "chemistry.electrochemistry.faraday_amount", "domain": "chemistry", "topic": "electrochemistry",
+      "angles": {
+        "plain": { "ru": "Заряд I·t, прошедший через раствор, делится на заряд одного моля вещества z·F — получаем количество вещества: n = I·t/(z·F).", "uk": "Заряд I·t, що пройшов через розчин, ділиться на заряд одного моля речовини z·F — отримуємо кількість речовини: n = I·t/(z·F).", "en": "The charge I·t passed through the solution divided by the charge per mole of substance z·F gives the amount of substance: n = I·t/(z·F)." },
+        "why": { "ru": "Один моль электронов несёт заряд F. Для выделения 1 моль вещества нужно z моль электронов, то есть заряд z·F. Поэтому n = I·t/(z·F).", "uk": "Один моль електронів несе заряд F. Для виділення 1 моль речовини потрібно z моль електронів, тобто заряд z·F. Тому n = I·t/(z·F).", "en": "One mole of electrons carries charge F. Depositing 1 mole of substance needs z moles of electrons, i.e. charge z·F. Hence n = I·t/(z·F)." }
+      },
+      "title": { "ru": "Закон Фарадея: количество вещества при электролизе", "uk": "Закон Фарадея: кількість речовини під час електролізу", "en": "Faraday's law: amount of substance during electrolysis" },
+      "short": { "ru": "Количество при электролизе: n = I·t/(z·F).", "uk": "Кількість під час електролізу: n = I·t/(z·F).", "en": "Amount during electrolysis: n = I·t/(z·F)." },
+      "detailed": {
+        "what": { "ru": "Находим количество вещества, образовавшегося при электролизе: {result_symbol} = I·t/(z·F).", "uk": "Знаходимо кількість речовини, що утворилася під час електролізу: {result_symbol} = I·t/(z·F).", "en": "Find the amount of substance formed during electrolysis: {result_symbol} = I·t/(z·F)." },
+        "why": { "ru": "Прошедший заряд I·t равен числу молей электронов, умноженному на F. На 1 моль вещества нужно z моль электронов, поэтому n = I·t/(z·F).", "uk": "Пройдений заряд I·t дорівнює кількості молей електронів, помноженій на F. На 1 моль речовини потрібно z моль електронів, тому n = I·t/(z·F).", "en": "The passed charge I·t equals the moles of electrons times F. One mole of substance needs z moles of electrons, so n = I·t/(z·F)." },
+        "formula": "n = I * t / (z * F)",
+        "substitution": "{I} · {t} / ({z} · {F}) = {result_value}",
+        "result": { "ru": "Количество вещества равно {result_value} (в единицах СИ — моль).", "uk": "Кількість речовини дорівнює {result_value} (в одиницях СІ — моль).", "en": "The amount of substance is {result_value} (SI units — mol)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему в знаменателе z·F.", "uk": "Чому в знаменнику z·F.", "en": "Why z·F is in the denominator." },
+        "micro_steps": [
+          { "ru": "Заряд: q = I·t.", "uk": "Заряд: q = I·t.", "en": "Charge: q = I·t." },
+          { "ru": "На 1 моль вещества нужен заряд z·F.", "uk": "На 1 моль речовини потрібен заряд z·F.", "en": "One mole of substance needs charge z·F." },
+          { "ru": "Значит, n = q/(z·F) = I·t/(z·F). Подставляем: {substitution}.", "uk": "Отже, n = q/(z·F) = I·t/(z·F). Підставляємо: {substitution}.", "en": "So n = q/(z·F) = I·t/(z·F). Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

@@ -283,6 +283,12 @@ fn infer_function(name: &str, args: &[Expr], env: &DimEnv) -> Result<Dimension, 
             ensure_same(&Dimension::dimensionless(), &arg_dim, name)?;
             Ok(angle_dimension())
         }
+        "sind" | "cosd" | "tand" | "asind" | "acosd" | "atand" => {
+            require_arity(name, args, 1, 1)?;
+            let arg_dim = infer(&args[0], env)?;
+            ensure_same(&Dimension::dimensionless(), &arg_dim, name)?;
+            Ok(Dimension::dimensionless())
+        }
         "ln" | "log10" | "exp" => {
             require_arity(name, args, 1, 1)?;
             let arg_dim = infer(&args[0], env)?;

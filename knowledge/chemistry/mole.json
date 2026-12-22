@@ -1,0 +1,136 @@
+{
+  "package_id": "chemistry.mole",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "mole",
+  "source": "LUMEN chemistry wave 5A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.mole.amount_from_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "mole",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество вещества через массу",
+      "description": "Количество вещества равно массе, делённой на молярную массу: n = m / M.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса вещества"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"}
+      ],
+      "expression": "n = m / M",
+      "preconditions": ["m > 0", "M > 0"],
+      "constraints": ["M != 0"],
+      "inverse_forms": ["m = n * M", "M = m / n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.mole.amount_from_mass",
+      "explanation_data": {"formula": "n = m / M"},
+      "golden_examples": [
+        {"name": "36 г при M = 18 г/моль", "inputs": {"m": 36, "M": 18}, "expected": {"n": 2}},
+        {"name": "10 г при M = 40 г/моль", "inputs": {"m": 10, "M": 40}, "expected": {"n": "0.25"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.mole.amount_from_particles",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "mole",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество вещества через число частиц",
+      "description": "Количество вещества равно числу частиц, делённому на постоянную Авогадро: n = N / N_A.",
+      "inputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число частиц"},
+        {"symbol": "N_A", "type": "scalar", "dimension": "1/amount", "description": "Постоянная Авогадро"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"}
+      ],
+      "expression": "n = N / N_A",
+      "preconditions": ["N > 0", "N_A > 0"],
+      "constraints": ["N_A != 0"],
+      "inverse_forms": ["N = n * N_A", "N_A = N / n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.mole.amount_from_particles",
+      "explanation_data": {"formula": "n = N / N_A"},
+      "golden_examples": [
+        {"name": "1,204·10²⁴ частиц", "inputs": {"N": "1.204e24", "N_A": "6.02e23"}, "expected": {"n": 2}},
+        {"name": "3,01·10²³ частиц", "inputs": {"N": "3.01e23", "N_A": "6.02e23"}, "expected": {"n": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.mole.gas_volume",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "mole",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объём газа через количество вещества",
+      "description": "Объём газа при нормальных условиях равен молярному объёму, умноженному на количество вещества: V = V_m * n.",
+      "inputs": [
+        {"symbol": "V_m", "type": "scalar", "dimension": "length^3/amount", "description": "Молярный объём газа"},
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"}
+      ],
+      "outputs": [
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём газа"}
+      ],
+      "expression": "V = V_m * n",
+      "preconditions": ["V_m > 0", "n > 0"],
+      "constraints": ["V_m != 0", "n != 0"],
+      "inverse_forms": ["V_m = V / n", "n = V / V_m"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.mole.gas_volume",
+      "explanation_data": {"formula": "V = V_m * n"},
+      "golden_examples": [
+        {"name": "2 моль при V_m = 22,4 л/моль", "inputs": {"V_m": "22.4", "n": 2}, "expected": {"V": "44.8"}},
+        {"name": "11,2 л при V_m = 22,4 л/моль", "inputs": {"V_m": "22.4", "n": "0.5"}, "expected": {"V": "11.2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.mole.molar_concentration",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "mole",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Молярная концентрация",
+      "description": "Молярная концентрация равна количеству вещества, делённому на объём раствора: c = n / V.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество растворённого вещества"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём раствора"}
+      ],
+      "outputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация"}
+      ],
+      "expression": "c = n / V",
+      "preconditions": ["n > 0", "V > 0"],
+      "constraints": ["V != 0"],
+      "inverse_forms": ["n = c * V", "V = n / c"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.mole.molar_concentration",
+      "explanation_data": {"formula": "c = n / V"},
+      "golden_examples": [
+        {"name": "2 моль в 2 л", "inputs": {"n": 2, "V": 2}, "expected": {"c": 1}},
+        {"name": "0,5 моль в 4 л", "inputs": {"n": "0.5", "V": 4}, "expected": {"c": "0.125"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

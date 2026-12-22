@@ -1,6 +1,7 @@
 pub mod app;
 pub mod golden;
 pub mod problems;
+pub mod scenes;
 
 use std::path::{Path, PathBuf};
 use std::sync::Arc;

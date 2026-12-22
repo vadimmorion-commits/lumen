@@ -1,0 +1,147 @@
+{
+  "package_id": "chemistry.mole.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "mole",
+  "source": "LUMEN chemistry problem corpus, wave 5A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.mole.amount_mass.1",
+      "title": {"ru": "Количество вещества по массе", "uk": "Кількість речовини за масою", "en": "Amount of substance from mass"},
+      "statement": {
+        "ru": "Масса воды 36 г, молярная масса воды 18 г/моль. Найдите количество вещества воды. Ответ дайте в молях.",
+        "uk": "Маса води 36 г, молярна маса води 18 г/моль. Знайдіть кількість речовини води. Відповідь дайте в молях.",
+        "en": "The mass of water is 36 g and its molar mass is 18 g/mol. Find the amount of substance in moles."
+      },
+      "model": {"problem_id": "problem-chem-mole-amount-mass-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 36, "unit": "g"}, {"symbol": "M", "value": 18, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, г", "uk": "Маса, г", "en": "Mass, g"}, "min": "1", "max": "500", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "2", "max": "200", "step": "1"}
+      ],
+      "expected_answer": {"n": "2"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole"]
+    },
+    {
+      "id": "problem.chem.mole.amount_mass.2",
+      "title": {"ru": "Количество вещества по массе", "uk": "Кількість речовини за масою", "en": "Amount of substance from mass"},
+      "statement": {
+        "ru": "Масса вещества 10 г, молярная масса 40 г/моль. Найдите количество вещества. Ответ дайте в молях.",
+        "uk": "Маса речовини 10 г, молярна маса 40 г/моль. Знайдіть кількість речовини. Відповідь дайте в молях.",
+        "en": "The mass of a substance is 10 g and its molar mass is 40 g/mol. Find the amount of substance in moles."
+      },
+      "model": {"problem_id": "problem-chem-mole-amount-mass-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 10, "unit": "g"}, {"symbol": "M", "value": 40, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, г", "uk": "Маса, г", "en": "Mass, g"}, "min": "1", "max": "500", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "2", "max": "200", "step": "1"}
+      ],
+      "expected_answer": {"n": "0.25"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole"]
+    },
+    {
+      "id": "problem.chem.mole.amount_particles.1",
+      "title": {"ru": "Количество вещества по числу частиц", "uk": "Кількість речовини за числом частинок", "en": "Amount of substance from particle count"},
+      "statement": {
+        "ru": "В образце содержится 1,204·10²⁴ молекул. Постоянная Авогадро 6,02·10²³ 1/моль. Найдите количество вещества. Ответ дайте в молях.",
+        "uk": "У зразку міститься 1,204·10²⁴ молекул. Стала Авогадро 6,02·10²³ 1/моль. Знайдіть кількість речовини. Відповідь дайте в молях.",
+        "en": "A sample contains 1.204·10²⁴ molecules. Avogadro's constant is 6.02·10²³ 1/mol. Find the amount of substance in moles."
+      },
+      "model": {"problem_id": "problem-chem-mole-amount-particles-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": "1.204e24"}, {"symbol": "N_A", "value": "6.02e23", "dimension": "1/amount"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Число частиц", "uk": "Число частинок", "en": "Particle count"}, "min": "6.02e22", "max": "6.02e25", "step": "6.02e22"},
+        {"symbol": "N_A", "label": {"ru": "Постоянная Авогадро, 1/моль", "uk": "Стала Авогадро, 1/моль", "en": "Avogadro constant, 1/mol"}, "min": "6e23", "max": "6.02e23", "step": "0.01e23"}
+      ],
+      "expected_answer": {"n": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "mole", "avogadro"]
+    },
+    {
+      "id": "problem.chem.mole.amount_particles.2",
+      "title": {"ru": "Количество вещества по числу частиц", "uk": "Кількість речовини за числом частинок", "en": "Amount of substance from particle count"},
+      "statement": {
+        "ru": "В образце содержится 3,01·10²³ молекул. Постоянная Авогадро 6,02·10²³ 1/моль. Найдите количество вещества. Ответ дайте в молях.",
+        "uk": "У зразку міститься 3,01·10²³ молекул. Стала Авогадро 6,02·10²³ 1/моль. Знайдіть кількість речовини. Відповідь дайте в молях.",
+        "en": "A sample contains 3.01·10²³ molecules. Avogadro's constant is 6.02·10²³ 1/mol. Find the amount of substance in moles."
+      },
+      "model": {"problem_id": "problem-chem-mole-amount-particles-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": "3.01e23"}, {"symbol": "N_A", "value": "6.02e23", "dimension": "1/amount"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Число частиц", "uk": "Число частинок", "en": "Particle count"}, "min": "6.02e22", "max": "6.02e25", "step": "6.02e22"},
+        {"symbol": "N_A", "label": {"ru": "Постоянная Авогадро, 1/моль", "uk": "Стала Авогадро, 1/моль", "en": "Avogadro constant, 1/mol"}, "min": "6e23", "max": "6.02e23", "step": "0.01e23"}
+      ],
+      "expected_answer": {"n": "0.5"},
+      "difficulty": 2,
+      "tags": ["chemistry", "mole", "avogadro"]
+    },
+    {
+      "id": "problem.chem.mole.gas_volume.1",
+      "title": {"ru": "Объём газа по количеству вещества", "uk": "Об'єм газу за кількістю речовини", "en": "Gas volume from amount of substance"},
+      "statement": {
+        "ru": "Количество вещества газа 2 моль, молярный объём 22,4 л/моль. Найдите объём газа. Ответ дайте в кубических метрах.",
+        "uk": "Кількість речовини газу 2 моль, молярний об'єм 22,4 л/моль. Знайдіть об'єм газу. Відповідь дайте в кубічних метрах.",
+        "en": "The amount of gas is 2 mol and the molar volume is 22.4 L/mol. Find the gas volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-mole-gas-volume-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "V_m", "value": "22.4", "unit": "L/mol"}, {"symbol": "n", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "V_m", "label": {"ru": "Молярный объём, л/моль", "uk": "Молярний об'єм, л/моль", "en": "Molar volume, L/mol"}, "min": "22", "max": "22.4", "step": "0.1"}
+      ],
+      "expected_answer": {"V": "0.0448"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole", "gases"]
+    },
+    {
+      "id": "problem.chem.mole.gas_volume.2",
+      "title": {"ru": "Объём газа по количеству вещества", "uk": "Об'єм газу за кількістю речовини", "en": "Gas volume from amount of substance"},
+      "statement": {
+        "ru": "Количество вещества газа 0,5 моль, молярный объём 22,4 л/моль. Найдите объём газа. Ответ дайте в кубических метрах.",
+        "uk": "Кількість речовини газу 0,5 моль, молярний об'єм 22,4 л/моль. Знайдіть об'єм газу. Відповідь дайте в кубічних метрах.",
+        "en": "The amount of gas is 0.5 mol and the molar volume is 22.4 L/mol. Find the gas volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-mole-gas-volume-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "V_m", "value": "22.4", "unit": "L/mol"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "V_m", "label": {"ru": "Молярный объём, л/моль", "uk": "Молярний об'єм, л/моль", "en": "Molar volume, L/mol"}, "min": "22", "max": "22.4", "step": "0.1"}
+      ],
+      "expected_answer": {"V": "0.0112"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole", "gases"]
+    },
+    {
+      "id": "problem.chem.mole.molar_concentration.1",
+      "title": {"ru": "Молярная концентрация", "uk": "Молярна концентрація", "en": "Molar concentration"},
+      "statement": {
+        "ru": "В 2 л раствора содержится 2 моль растворённого вещества. Найдите молярную концентрацию. Ответ дайте в моль/м³.",
+        "uk": "У 2 л розчину міститься 2 моль розчиненої речовини. Знайдіть молярну концентрацію. Відповідь дайте в моль/м³.",
+        "en": "2 mol of solute are dissolved in 2 L of solution. Find the molar concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-mole-molar-concentration-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 2, "unit": "mol"}, {"symbol": "V", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "V", "label": {"ru": "Объём раствора, л", "uk": "Об'єм розчину, л", "en": "Solution volume, L"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"c": "1000"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole", "concentration"]
+    },
+    {
+      "id": "problem.chem.mole.molar_concentration.2",
+      "title": {"ru": "Молярная концентрация", "uk": "Молярна концентрація", "en": "Molar concentration"},
+      "statement": {
+        "ru": "В 4 л раствора содержится 0,5 моль растворённого вещества. Найдите молярную концентрацию. Ответ дайте в моль/м³.",
+        "uk": "У 4 л розчину міститься 0,5 моль розчиненої речовини. Знайдіть молярну концентрацію. Відповідь дайте в моль/м³.",
+        "en": "0.5 mol of solute are dissolved in 4 L of solution. Find the molar concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-mole-molar-concentration-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": "0.5", "unit": "mol"}, {"symbol": "V", "value": 4, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "V", "label": {"ru": "Объём раствора, л", "uk": "Об'єм розчину, л", "en": "Solution volume, L"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"c": "125"},
+      "difficulty": 1,
+      "tags": ["chemistry", "mole", "concentration"]
+    }
+  ]
+}

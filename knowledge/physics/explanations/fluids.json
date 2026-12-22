@@ -1,0 +1,106 @@
+{
+  "package_id": "physics.explanations.fluids",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "fluids",
+  "source": "LUMEN physics explanations wave 4A",
+  "templates": [
+    {
+      "key": "physics.fluids.pressure", "domain": "physics", "topic": "fluids",
+      "angles": {
+        "plain": { "ru": "Одна и та же сила давит сильнее, если приложена к меньшей площади. Давление — это сила, «размазанная» по площади: {F} Н на {S} м².", "uk": "Одна й та сама сила тисне сильніше, якщо прикладена до меншої площі. Тиск — це сила, «розмазана» по площі: {F} Н на {S} м².", "en": "The same force presses harder on a smaller area. Pressure is the force spread over the area: {F} N on {S} m²." },
+        "why": { "ru": "Давление показывает силу, приходящуюся на единицу площади: p = F/S. Единица — паскаль: 1 Па = 1 Н/м². Поэтому гвоздь с острым концом входит легче: та же сила на меньшей площади даёт большее давление.", "uk": "Тиск показує силу, що припадає на одиницю площі: p = F/S. Одиниця — паскаль: 1 Па = 1 Н/м². Тому цвях із гострим кінцем входить легше: та сама сила на меншій площі дає більший тиск.", "en": "Pressure is the force per unit area: p = F/S. The unit is the pascal: 1 Pa = 1 N/m². That is why a sharp nail enters more easily: the same force on a smaller area gives more pressure." }
+      },
+      "title": { "ru": "Давление силы на площадь", "uk": "Тиск сили на площу", "en": "Pressure of a force on an area" },
+      "short": { "ru": "Делим силу на площадь: p = F / S.", "uk": "Ділимо силу на площу: p = F / S.", "en": "Divide the force by the area: p = F / S." },
+      "detailed": {
+        "what": { "ru": "Находим давление: {result_symbol} = {F} / {S}.", "uk": "Знаходимо тиск: {result_symbol} = {F} / {S}.", "en": "Find the pressure: {result_symbol} = {F} / {S}." },
+        "why": { "ru": "Давление равно силе, делённой на площадь опоры. Это сила, приходящаяся на каждый квадратный метр.", "uk": "Тиск дорівнює силі, поділеній на площу опори. Це сила, що припадає на кожен квадратний метр.", "en": "Pressure equals the force divided by the supporting area. It is the force falling on each square metre." },
+        "formula": "p = F / S",
+        "substitution": "{F} / {S} = {result_value}",
+        "result": { "ru": "Давление равно {result_value} (в единицах СИ — Па).", "uk": "Тиск дорівнює {result_value} (в одиницях СІ — Па).", "en": "The pressure is {result_value} (SI units — Pa)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему давление — это сила, делённая на площадь.", "uk": "Розберемо, чому тиск — це сила, поділена на площу.", "en": "Let us see why pressure is force divided by area." },
+        "micro_steps": [
+          { "ru": "Сила {F} Н действует на всю площадь {S} м².", "uk": "Сила {F} Н діє на всю площу {S} м².", "en": "Force {F} N acts on the whole area {S} m²." },
+          { "ru": "На каждый квадратный метр приходится F/S ньютонов — это и есть давление.", "uk": "На кожен квадратний метр припадає F/S ньютонів — це і є тиск.", "en": "Each square metre gets F/S newtons — that is the pressure." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.fluids.force_from_pressure", "domain": "physics", "topic": "fluids",
+      "angles": {
+        "plain": { "ru": "Если на каждый квадратный метр давит {p} ньютонов, а площадь {S} м², то всего сила {p} · {S} ньютонов.", "uk": "Якщо на кожен квадратний метр тисне {p} ньютонів, а площа {S} м², то всього сила {p} · {S} ньютонів.", "en": "If each square metre is pushed by {p} newtons and the area is {S} m², the total force is {p} · {S} newtons." },
+        "why": { "ru": "Из определения давления p = F/S выражаем силу: F = p·S. Давление — сила на единицу площади, поэтому умножаем на площадь.", "uk": "З означення тиску p = F/S виражаємо силу: F = p·S. Тиск — сила на одиницю площі, тому множимо на площу.", "en": "From p = F/S solve for force: F = p·S. Pressure is force per unit area, so multiply by the area." }
+      },
+      "title": { "ru": "Сила давления", "uk": "Сила тиску", "en": "Pressure force" },
+      "short": { "ru": "Умножаем давление на площадь: F = p · S.", "uk": "Множимо тиск на площу: F = p · S.", "en": "Multiply pressure by area: F = p · S." },
+      "detailed": {
+        "what": { "ru": "Находим силу давления: {result_symbol} = {p} · {S}.", "uk": "Знаходимо силу тиску: {result_symbol} = {p} · {S}.", "en": "Find the pressure force: {result_symbol} = {p} · {S}." },
+        "why": { "ru": "Сила давления прямо пропорциональна площади при постоянном давлении: во сколько раз больше площадь, во столько раз больше сила.", "uk": "Сила тиску прямо пропорційна площі за сталого тиску: у скільки разів більша площа, у стільки разів більша сила.", "en": "At constant pressure the force is proportional to the area: the larger the area, the larger the force by the same factor." },
+        "formula": "F = p · S",
+        "substitution": "{p} · {S} = {result_value}",
+        "result": { "ru": "Сила давления равна {result_value} (в единицах СИ — Н).", "uk": "Сила тиску дорівнює {result_value} (в одиницях СІ — Н).", "en": "The pressure force is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, откуда сила через давление и площадь.", "uk": "Покажемо, звідки сила через тиск і площу.", "en": "Let us see where the force-from-pressure formula comes from." },
+        "micro_steps": [
+          { "ru": "По определению p = F/S, значит F = p·S.", "uk": "За означенням p = F/S, отже F = p·S.", "en": "By definition p = F/S, so F = p·S." },
+          { "ru": "Каждый квадратный метр получает {p} Н, всего метров {S}.", "uk": "Кожен квадратний метр отримує {p} Н, всього метрів {S}.", "en": "Each square metre receives {p} N and there are {S} of them." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.fluids.hydrostatic_pressure", "domain": "physics", "topic": "fluids",
+      "angles": {
+        "plain": { "ru": "Жидкость давит на дно своим весом. Столб высотой {h} м и площадью 1 м² имеет массу rho·h, вес rho·h·g — это и есть давление на дно.", "uk": "Рідина тисне на дно своєю вагою. Стовп висотою {h} м і площею 1 м² має масу rho·h, вагу rho·h·g — це і є тиск на дно.", "en": "A liquid presses on the bottom with its weight. A column {h} m high with a 1 m² base has mass rho·h and weight rho·h·g — that is the pressure on the bottom." },
+        "why": { "ru": "Давление столба жидкости зависит только от плотности жидкости, ускорения свободного падения и высоты столба — но не от формы сосуда. Отсюда p = rho·g·h.", "uk": "Тиск стовпа рідини залежить лише від густини рідини, прискорення вільного падіння та висоти стовпа — але не від форми посудини. Звідси p = rho·g·h.", "en": "The pressure of a liquid column depends only on the liquid's density, the free-fall acceleration and the column height — not on the vessel shape. Hence p = rho·g·h." }
+      },
+      "title": { "ru": "Гидростатическое давление", "uk": "Гідростатичний тиск", "en": "Hydrostatic pressure" },
+      "short": { "ru": "Умножаем плотность, g и высоту: p = rho · g · h.", "uk": "Множимо густину, g і висоту: p = rho · g · h.", "en": "Multiply density, g and height: p = rho · g · h." },
+      "detailed": {
+        "what": { "ru": "Находим гидростатическое давление: {result_symbol} = {rho} · {g} · {h}.", "uk": "Знаходимо гідростатичний тиск: {result_symbol} = {rho} · {g} · {h}.", "en": "Find the hydrostatic pressure: {result_symbol} = {rho} · {g} · {h}." },
+        "why": { "ru": "Жидкость давит весом столба над площадкой. Вес столба объёмом V = S·h равен rho·g·S·h, а давление F/S = rho·g·h — площадь сокращается.", "uk": "Рідина тисне вагою стовпа над площадкою. Вага стовпа об'ємом V = S·h дорівнює rho·g·S·h, а тиск F/S = rho·g·h — площа скорочується.", "en": "The liquid presses with the weight of the column above the patch. A column of volume V = S·h weighs rho·g·S·h, so the pressure F/S = rho·g·h — the area cancels." },
+        "formula": "p = rho · g · h",
+        "substitution": "{rho} · {g} · {h} = {result_value}",
+        "result": { "ru": "Давление равно {result_value} (в единицах СИ — Па).", "uk": "Тиск дорівнює {result_value} (в одиницях СІ — Па).", "en": "The pressure is {result_value} (SI units — Pa)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём вывод p = rho·g·h через вес столба жидкости.", "uk": "Розберемо виведення p = rho·g·h через вагу стовпа рідини.", "en": "Let us derive p = rho·g·h from the weight of the liquid column." },
+        "micro_steps": [
+          { "ru": "Возьмём площадку S на глубине {h}. Столб над ней имеет объём V = S·h и массу m = rho·V = rho·S·h.", "uk": "Візьмемо площадку S на глибині {h}. Стовп над нею має об'єм V = S·h і масу m = rho·V = rho·S·h.", "en": "Take a patch S at depth {h}. The column above it has volume V = S·h and mass m = rho·V = rho·S·h." },
+          { "ru": "Вес столба F = m·g = rho·g·S·h. Делим на площадь: p = F/S = rho·g·h — площадь сократилась.", "uk": "Вага стовпа F = m·g = rho·g·S·h. Ділимо на площу: p = F/S = rho·g·h — площа скоротилася.", "en": "The column's weight F = m·g = rho·g·S·h. Divide by the area: p = F/S = rho·g·h — the area cancels." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.fluids.archimedes_force", "domain": "physics", "topic": "fluids",
+      "angles": {
+        "plain": { "ru": "Погружённое тело вытесняет объём {V} жидкости. Жидкость давит снизу сильнее, чем сверху, и разница равна весу вытесненной жидкости: rho · g · V.", "uk": "Занурене тіло витісняє об'єм {V} рідини. Рідина тисне знизу сильніше, ніж зверху, і різниця дорівнює вазі витісненої рідини: rho · g · V.", "en": "A submerged body displaces a volume {V} of liquid. The liquid pushes harder from below than from above, and the difference equals the weight of the displaced liquid: rho · g · V." },
+        "why": { "ru": "Закон Архимеда: на тело в жидкости действует выталкивающая сила, равная весу вытесненной жидкости. Вес = масса · g, а масса вытесненной жидкости = rho · V.", "uk": "Закон Архімеда: на тіло в рідині діє виштовхувальна сила, що дорівнює вазі витісненої рідини. Вага = маса · g, а маса витісненої рідини = rho · V.", "en": "Archimedes' law: a body in a liquid feels a buoyant force equal to the weight of the displaced liquid. Weight = mass · g, and the displaced mass = rho · V." }
+      },
+      "title": { "ru": "Сила Архимеда", "uk": "Сила Архімеда", "en": "Archimedes force" },
+      "short": { "ru": "Вес вытесненной жидкости: F = rho · g · V.", "uk": "Вага витісненої рідини: F = rho · g · V.", "en": "Weight of the displaced liquid: F = rho · g · V." },
+      "detailed": {
+        "what": { "ru": "Находим силу Архимеда: {result_symbol} = {rho} · {g} · {V}.", "uk": "Знаходимо силу Архімеда: {result_symbol} = {rho} · {g} · {V}.", "en": "Find the Archimedes force: {result_symbol} = {rho} · {g} · {V}." },
+        "why": { "ru": "Выталкивающая сила равна весу жидкости в объёме погружённой части тела. Масса этой жидкости rho·V, вес rho·V·g.", "uk": "Виштовхувальна сила дорівнює вазі рідини в об'ємі зануреної частини тіла. Маса цієї рідини rho·V, вага rho·V·g.", "en": "The buoyant force equals the weight of the liquid occupying the volume of the submerged part. That liquid's mass is rho·V and its weight is rho·V·g." },
+        "formula": "F_A = rho · g · V",
+        "substitution": "{rho} · {g} · {V} = {result_value}",
+        "result": { "ru": "Сила Архимеда равна {result_value} (в единицах СИ — Н).", "uk": "Сила Архімеда дорівнює {result_value} (в одиницях СІ — Н).", "en": "The Archimedes force is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему выталкивающая сила равна весу вытесненной жидкости.", "uk": "Розберемо, чому виштовхувальна сила дорівнює вазі витісненої рідини.", "en": "Let us see why the buoyant force equals the weight of the displaced liquid." },
+        "micro_steps": [
+          { "ru": "На нижнюю грань жидкость давит глубже, чем на верхнюю, поэтому снизу давление больше.", "uk": "На нижню грань рідина тисне глибше, ніж на верхню, тому знизу тиск більший.", "en": "The liquid presses deeper on the lower face than on the upper one, so pressure from below is larger." },
+          { "ru": "Разность сил давления равна весу жидкости, которая поместилась бы в объёме тела: m = rho·V, вес = rho·V·g.", "uk": "Різниця сил тиску дорівнює вазі рідини, яка вмістилася б в об'ємі тіла: m = rho·V, вага = rho·V·g.", "en": "The pressure-force difference equals the weight of the liquid that would fit in the body's volume: m = rho·V, weight = rho·V·g." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

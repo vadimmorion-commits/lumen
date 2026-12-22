@@ -1,0 +1,106 @@
+{
+  "package_id": "physics.explanations.optics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "optics",
+  "source": "LUMEN physics explanations wave 4B",
+  "templates": [
+    {
+      "key": "physics.optics.wave_speed", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "За одну секунду мимо точки проходит {nu} полных волн, каждая длиной {lambda} м. Значит, за секунду волна продвигается на {nu} · {lambda} м.", "uk": "За одну секунду повз точку проходить {nu} повних хвиль, кожна довжиною {lambda} м. Отже, за секунду хвиля просувається на {nu} · {lambda} м.", "en": "In one second {nu} whole waves pass a point, each {lambda} m long. So the wave advances {nu} · {lambda} m per second." },
+        "why": { "ru": "Длина волны — расстояние между соседними гребнями, частота — число гребней в секунду. Умножая одно на другое, получаем расстояние, которое волна проходит за секунду, — скорость v = lambda·nu.", "uk": "Довжина хвилі — відстань між сусідніми гребенями, частота — число гребенів за секунду. Множачи одне на друге, отримуємо відстань, яку хвиля проходить за секунду, — швидкість v = lambda·nu.", "en": "Wavelength is the distance between crests, frequency is crests per second. Multiplying gives the distance the wave travels per second — its speed v = lambda·nu." }
+      },
+      "title": { "ru": "Скорость волны", "uk": "Швидкість хвилі", "en": "Wave speed" },
+      "short": { "ru": "Умножаем длину волны на частоту: v = lambda · nu.", "uk": "Множимо довжину хвилі на частоту: v = lambda · nu.", "en": "Multiply wavelength by frequency: v = lambda · nu." },
+      "detailed": {
+        "what": { "ru": "Находим скорость волны: {result_symbol} = {lambda} · {nu}.", "uk": "Знаходимо швидкість хвилі: {result_symbol} = {lambda} · {nu}.", "en": "Find the wave speed: {result_symbol} = {lambda} · {nu}." },
+        "why": { "ru": "Скорость волны равна расстоянию, которое она проходит за одну секунду. За секунду проходит nu длин волн по lambda метров.", "uk": "Швидкість хвилі дорівнює відстані, яку вона проходить за одну секунду. За секунду проходить nu довжин хвиль по lambda метрів.", "en": "Wave speed is the distance it covers in one second. In a second nu wavelengths of lambda metres pass." },
+        "formula": "v = lambda · nu",
+        "substitution": "{lambda} · {nu} = {result_value}",
+        "result": { "ru": "Скорость волны равна {result_value} (в единицах СИ — м/с).", "uk": "Швидкість хвилі дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The wave speed is {result_value} (SI units — m/s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему скорость волны — это длина на частоту.", "uk": "Розберемо, чому швидкість хвилі — це довжина на частоту.", "en": "Let us see why wave speed is wavelength times frequency." },
+        "micro_steps": [
+          { "ru": "Одна волна длиной {lambda} м проходит за время одного периода.", "uk": "Одна хвиля довжиною {lambda} м проходить за час одного періоду.", "en": "One wave of length {lambda} m passes in the time of one period." },
+          { "ru": "За секунду таких периодов {nu}, значит за секунду волна уходит на lambda·nu метров.", "uk": "За секунду таких періодів {nu}, отже за секунду хвиля зміщується на lambda·nu метрів.", "en": "There are {nu} periods per second, so the wave moves lambda·nu metres per second." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.lens_focus", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Тонкая линза собирает лучи так, что выполняется 1/F = 1/d + 1/f. Удобнее считать F = d·f/(d+f).", "uk": "Тонка лінза збирає промені так, що виконується 1/F = 1/d + 1/f. Зручніше рахувати F = d·f/(d+f).", "en": "A thin lens focuses rays so that 1/F = 1/d + 1/f. It is easier to compute F = d·f/(d+f)." },
+        "why": { "ru": "Формула тонкой линзы связывает фокусное расстояние F с расстоянием до предмета d и до изображения f. Решая её относительно F, получаем d·f/(d+f).", "uk": "Формула тонкої лінзи пов'язує фокусну відстань F з відстанню до предмета d і до зображення f. Розв'язуючи її відносно F, отримуємо d·f/(d+f).", "en": "The thin lens formula links the focal length F with the object distance d and image distance f. Solving for F gives d·f/(d+f)." }
+      },
+      "title": { "ru": "Фокусное расстояние линзы", "uk": "Фокусна відстань лінзи", "en": "Focal length of a lens" },
+      "short": { "ru": "F = d · f / (d + f) — из формулы тонкой линзы.", "uk": "F = d · f / (d + f) — з формули тонкої лінзи.", "en": "F = d · f / (d + f) — from the thin lens formula." },
+      "detailed": {
+        "what": { "ru": "Находим фокусное расстояние: {result_symbol} = {d} · {f} / ({d} + {f}).", "uk": "Знаходимо фокусну відстань: {result_symbol} = {d} · {f} / ({d} + {f}).", "en": "Find the focal length: {result_symbol} = {d} · {f} / ({d} + {f})." },
+        "why": { "ru": "Формула тонкой линзы: 1/F = 1/d + 1/f. Складываем дроби и переворачиваем — получаем F = d·f/(d+f).", "uk": "Формула тонкої лінзи: 1/F = 1/d + 1/f. Додаємо дроби й перевертаємо — отримуємо F = d·f/(d+f).", "en": "Thin lens formula: 1/F = 1/d + 1/f. Add the fractions and invert — F = d·f/(d+f)." },
+        "formula": "F = d · f / (d + f)",
+        "substitution": "{d} · {f} / ({d} + {f}) = {result_value}",
+        "result": { "ru": "Фокусное расстояние равно {result_value} (в единицах СИ — м).", "uk": "Фокусна відстань дорівнює {result_value} (в одиницях СІ — м).", "en": "The focal length is {result_value} (SI units — m)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, откуда берётся формула тонкой линзы.", "uk": "Розберемо, звідки береться формула тонкої лінзи.", "en": "Let us see where the thin lens formula comes from." },
+        "micro_steps": [
+          { "ru": "Луч, идущий параллельно оси, после линзы проходит через фокус на расстоянии F.", "uk": "Промінь, що йде паралельно осі, після лінзи проходить через фокус на відстані F.", "en": "A ray parallel to the axis passes through the focus at distance F after the lens." },
+          { "ru": "Из подобия треугольников получается 1/F = 1/d + 1/f; выражаем F.", "uk": "З подібності трикутників виходить 1/F = 1/d + 1/f; виражаємо F.", "en": "Similar triangles give 1/F = 1/d + 1/f; solve for F." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.optical_power", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Оптическая сила показывает, насколько «сильно» линза собирает лучи. Чем меньше фокусное расстояние, тем сильнее линза: D = 1/F.", "uk": "Оптична сила показує, наскільки «сильно» лінза збирає промені. Чим менша фокусна відстань, тим сильніша лінза: D = 1/F.", "en": "Optical power shows how strongly a lens focuses rays. The shorter the focal length, the stronger the lens: D = 1/F." },
+        "why": { "ru": "Оптическую силу измеряют в диоптриях: 1 дптр = 1/м. Линза с фокусом 1 м имеет силу 1 дптр; фокус 0,5 м — уже 2 дптр.", "uk": "Оптичну силу вимірюють у діоптріях: 1 дптр = 1/м. Лінза з фокусом 1 м має силу 1 дптр; фокус 0,5 м — уже 2 дптр.", "en": "Optical power is measured in dioptres: 1 D = 1/m. A lens with a 1 m focus has 1 D; a 0.5 m focus — already 2 D." }
+      },
+      "title": { "ru": "Оптическая сила линзы", "uk": "Оптична сила лінзи", "en": "Optical power of a lens" },
+      "short": { "ru": "Единица, делённая на фокусное расстояние: D = 1 / F.", "uk": "Одиниця, поділена на фокусну відстань: D = 1 / F.", "en": "One divided by the focal length: D = 1 / F." },
+      "detailed": {
+        "what": { "ru": "Находим оптическую силу: {result_symbol} = 1 / {F}.", "uk": "Знаходимо оптичну силу: {result_symbol} = 1 / {F}.", "en": "Find the optical power: {result_symbol} = 1 / {F}." },
+        "why": { "ru": "Оптическая сила связана с фокусным расстоянием обратной зависимостью: чем ближе фокус, тем сильнее преломление.", "uk": "Оптична сила пов'язана з фокусною відстанню оберненою залежністю: чим ближчий фокус, тим сильніше заломлення.", "en": "Optical power is inversely related to focal length: the closer the focus, the stronger the refraction." },
+        "formula": "D = 1 / F",
+        "substitution": "1 / {F} = {result_value}",
+        "result": { "ru": "Оптическая сила равна {result_value} (в единицах СИ — дптр).", "uk": "Оптична сила дорівнює {result_value} (в одиницях СІ — дптр).", "en": "The optical power is {result_value} (SI units — dioptres)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему у более «сильной» линзы фокусное расстояние меньше.", "uk": "Розберемо, чому в «сильнішої» лінзи фокусна відстань менша.", "en": "Let us see why a 'stronger' lens has a shorter focal length." },
+        "micro_steps": [
+          { "ru": "Чем сильнее линза сгибает лучи, тем ближе они сходятся — тем меньше F.", "uk": "Чим сильніше лінза згинає промені, тим ближче вони сходяться — тим менше F.", "en": "The more the lens bends rays, the closer they meet — the smaller F." },
+          { "ru": "Поэтому силу задают как 1/F: рост силы — падение F.", "uk": "Тому силу задають як 1/F: зростання сили — падіння F.", "en": "So power is defined as 1/F: as power grows, F falls." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.magnification", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Линза рисует изображение во столько раз больше предмета, во сколько расстояние до изображения больше расстояния до предмета.", "uk": "Лінза малює зображення у стільки разів більше за предмет, у скільки відстань до зображення більша за відстань до предмета.", "en": "The lens draws the image as many times larger than the object as the image distance is larger than the object distance." },
+        "why": { "ru": "Из подобия треугольников в построении изображения следует k = f/d: увеличение показывает, во сколько раз изображение больше предмета.", "uk": "З подібності трикутників у побудові зображення випливає k = f/d: збільшення показує, у скільки разів зображення більше за предмет.", "en": "Similar triangles in the ray construction give k = f/d: magnification shows how many times larger the image is than the object." }
+      },
+      "title": { "ru": "Линейное увеличение линзы", "uk": "Лінійне збільшення лінзи", "en": "Linear magnification" },
+      "short": { "ru": "Делим расстояние до изображения на расстояние до предмета: k = f / d.", "uk": "Ділимо відстань до зображення на відстань до предмета: k = f / d.", "en": "Divide the image distance by the object distance: k = f / d." },
+      "detailed": {
+        "what": { "ru": "Находим увеличение: {result_symbol} = {f} / {d}.", "uk": "Знаходимо збільшення: {result_symbol} = {f} / {d}.", "en": "Find the magnification: {result_symbol} = {f} / {d}." },
+        "why": { "ru": "Увеличение равно отношению высоты изображения к высоте предмета, а из подобия треугольников — отношению расстояний f/d.", "uk": "Збільшення дорівнює відношенню висоти зображення до висоти предмета, а з подібності трикутників — відношенню відстаней f/d.", "en": "Magnification is the image height over the object height, and by similar triangles it equals f/d." },
+        "formula": "k = f / d",
+        "substitution": "{f} / {d} = {result_value}",
+        "result": { "ru": "Увеличение равно {result_value}.", "uk": "Збільшення дорівнює {result_value}.", "en": "The magnification is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему увеличение равно f/d.", "uk": "Розберемо, чому збільшення дорівнює f/d.", "en": "Let us see why magnification equals f/d." },
+        "micro_steps": [
+          { "ru": "Луч через центр линзы не меняет направления — получаются два подобных треугольника.", "uk": "Промінь через центр лінзи не змінює напрямку — виходять два подібних трикутники.", "en": "A ray through the lens centre keeps its direction — two similar triangles appear." },
+          { "ru": "Их катеты относятся как f к d — это и есть увеличение.", "uk": "Їх катети відносяться як f до d — це і є збільшення.", "en": "Their legs are in ratio f to d — that is the magnification." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

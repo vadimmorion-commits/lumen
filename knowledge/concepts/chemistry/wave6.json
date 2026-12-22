@@ -1,0 +1,28 @@
+{
+  "package_id": "chemistry.concepts.wave6",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "acids_bases",
+  "source": "LUMEN chemistry concepts wave 5C",
+  "concepts": [
+    {
+      "id": "chemistry.acids_bases.ph_from_concentration",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Водородный показатель pH", "uk": "Водневий показник pH", "en": "Hydrogen exponent pH"},
+      "definition": {
+        "ru": "Водородный показатель равен отрицательному десятичному логарифму молярной концентрации ионов водорода (в моль/л): pH = −log10(c).",
+        "uk": "Водневий показник дорівнює від'ємному десятковому логарифму молярної концентрації йонів водню (у моль/л): pH = −log10(c).",
+        "en": "The pH equals the negative base-10 logarithm of the hydrogen ion molar concentration (in mol/L): pH = −log10(c)."
+      },
+      "examples": [
+        {"ru": "c = 0,001 моль/л → pH = 3.", "uk": "c = 0,001 моль/л → pH = 3.", "en": "c = 0.001 mol/L → pH = 3."}
+      ],
+      "prerequisites": ["chemistry.solutions.concentration"],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": ["chemistry.acids_bases.ph_from_concentration"],
+      "source": "LUMEN chemistry concepts wave 5C"
+    }
+  ]
+}

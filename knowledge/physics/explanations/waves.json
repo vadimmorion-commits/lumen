@@ -1,0 +1,154 @@
+{
+  "package_id": "physics.explanations.waves",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "waves",
+  "source": "LUMEN physics explanations wave 7",
+  "templates": [
+    {
+      "key": "physics.waves.frequency_period", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "Период {T} с — это время одного полного колебания. Частота показывает, сколько колебаний в секунду, поэтому она обратна периоду: nu = 1 / T.", "uk": "Період {T} с — це час одного повного коливання. Частота показує, скільки коливань за секунду, тому вона обернена до періоду: nu = 1 / T.", "en": "A period of {T} s is the time of one full oscillation. Frequency shows how many oscillations happen per second, so it is the reciprocal of the period: nu = 1 / T." },
+        "why": { "ru": "Если колебание длится T секунд, то за 1 секунду совершается 1/T колебаний — это и есть частота. Чем короче период, тем выше частота.", "uk": "Якщо коливання триває T секунд, то за 1 секунду відбувається 1/T коливань — це і є частота. Чим коротший період, тим вища частота.", "en": "If one oscillation takes T seconds, then 1/T oscillations happen in 1 second — that is the frequency. The shorter the period, the higher the frequency." }
+      },
+      "title": { "ru": "Частота и период колебаний", "uk": "Частота і період коливань", "en": "Frequency and period" },
+      "short": { "ru": "Частота обратна периоду: nu = 1 / T.", "uk": "Частота обернена до періоду: nu = 1 / T.", "en": "Frequency is the reciprocal of the period: nu = 1 / T." },
+      "detailed": {
+        "what": { "ru": "Находим частоту колебаний: {result_symbol} = 1 / T.", "uk": "Знаходимо частоту коливань: {result_symbol} = 1 / T.", "en": "Find the oscillation frequency: {result_symbol} = 1 / T." },
+        "why": { "ru": "Частота — число колебаний за единицу времени, а период — время одного колебания. Это взаимно обратные величины: nu = 1 / T.", "uk": "Частота — число коливань за одиницю часу, а період — час одного коливання. Це взаємно обернені величини: nu = 1 / T.", "en": "Frequency is the number of oscillations per unit time, and period is the time of one oscillation. They are reciprocals: nu = 1 / T." },
+        "formula": "nu = 1 / T",
+        "substitution": "1 / {T} = {result_value}",
+        "result": { "ru": "Частота равна {result_value} (в единицах СИ — Гц).", "uk": "Частота дорівнює {result_value} (в одиницях СІ — Гц).", "en": "The frequency is {result_value} (SI units — Hz)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём связь частоты и периода.", "uk": "Розберемо зв'язок частоти й періоду.", "en": "Let us look at the link between frequency and period." },
+        "micro_steps": [
+          { "ru": "За время T совершается ровно одно колебание.", "uk": "За час T відбувається рівно одне коливання.", "en": "Exactly one oscillation happens in time T." },
+          { "ru": "Значит, за 1 секунду колебаний будет 1/T.", "uk": "Отже, за 1 секунду коливань буде 1/T.", "en": "Therefore 1/T oscillations happen in 1 second." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.waves.spring_period", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "Груз массой {m} кг на пружине жёсткостью {k} Н/м колеблется с периодом T = 2π√(m/k). Чем тяжелее груз — тем медленнее, чем жёстче пружина — тем быстрее.", "uk": "Вантаж масою {m} кг на пружині жорсткістю {k} Н/м коливається з періодом T = 2π√(m/k). Чим важчий вантаж — тим повільніше, чим жорсткіша пружина — тим швидше.", "en": "A load of mass {m} kg on a spring of stiffness {k} N/m oscillates with period T = 2π√(m/k). Heavier load — slower, stiffer spring — faster." },
+        "why": { "ru": "Возвращающая сила пружины F = k·x даёт ускорение a = −(k/m)·x. Такое движение называется гармоническим, и его период зависит только от отношения m/k: T = 2π√(m/k).", "uk": "Повертальна сила пружини F = k·x дає прискорення a = −(k/m)·x. Такий рух називається гармонічним, і його період залежить лише від відношення m/k: T = 2π√(m/k).", "en": "The spring restoring force F = k·x gives acceleration a = −(k/m)·x. This motion is harmonic, and its period depends only on the ratio m/k: T = 2π√(m/k)." }
+      },
+      "title": { "ru": "Период пружинного маятника", "uk": "Період пружинного маятника", "en": "Period of a spring pendulum" },
+      "short": { "ru": "Период пружинного маятника: T = 2π√(m/k).", "uk": "Період пружинного маятника: T = 2π√(m/k).", "en": "Spring pendulum period: T = 2π√(m/k)." },
+      "detailed": {
+        "what": { "ru": "Находим период колебаний груза на пружине: {result_symbol} = 2π√(m/k).", "uk": "Знаходимо період коливань вантажу на пружині: {result_symbol} = 2π√(m/k).", "en": "Find the period of the load on the spring: {result_symbol} = 2π√(m/k)." },
+        "why": { "ru": "Период гармонических колебаний пружинного маятника определяется массой груза и жёсткостью пружины: T = 2π√(m/k); амплитуда на период не влияет.", "uk": "Період гармонічних коливань пружинного маятника визначається масою вантажу й жорсткістю пружини: T = 2π√(m/k); амплітуда на період не впливає.", "en": "The period of harmonic oscillations of a spring pendulum is set by the mass and the stiffness: T = 2π√(m/k); the amplitude does not affect it." },
+        "formula": "T = 2π√(m/k)",
+        "substitution": "2π√({m}/{k}) = {result_value}",
+        "result": { "ru": "Период равен {result_value} (в единицах СИ — с).", "uk": "Період дорівнює {result_value} (в одиницях СІ — с).", "en": "The period is {result_value} (SI units — s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся 2π√(m/k).", "uk": "Звідки береться 2π√(m/k).", "en": "Where 2π√(m/k) comes from." },
+        "micro_steps": [
+          { "ru": "По второму закону Ньютона: m·a = −k·x, то есть a = −(k/m)·x.", "uk": "За другим законом Ньютона: m·a = −k·x, тобто a = −(k/m)·x.", "en": "Newton's second law: m·a = −k·x, that is a = −(k/m)·x." },
+          { "ru": "Для гармонических колебаний собственная круговая частота ω = √(k/m).", "uk": "Для гармонічних коливань власна колова частота ω = √(k/m).", "en": "For harmonic oscillations the angular frequency is ω = √(k/m)." },
+          { "ru": "Период T = 2π/ω = 2π√(m/k). Подставляем: {substitution}.", "uk": "Період T = 2π/ω = 2π√(m/k). Підставляємо: {substitution}.", "en": "The period is T = 2π/ω = 2π√(m/k). Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.waves.pendulum_period", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "Маятник длиной {l} м при ускорении свободного падения {g} м/с² колеблется с периодом T = 2π√(l/g). Длина важнее массы: чем длиннее нить, тем медленнее колебания.", "uk": "Маятник завдовжки {l} м за прискорення вільного падіння {g} м/с² коливається з періодом T = 2π√(l/g). Довжина важливіша за масу: чим довша нитка, тим повільніші коливання.", "en": "A pendulum of length {l} m at free-fall acceleration {g} m/s² oscillates with period T = 2π√(l/g). Length matters more than mass: the longer the string, the slower the swing." },
+        "why": { "ru": "При малых углах возвращающая сила пропорциональна смещению с коэффициентом g/l, поэтому период малых колебаний T = 2π√(l/g) и не зависит от массы.", "uk": "За малих кутів повертальна сила пропорційна зміщенню з коефіцієнтом g/l, тому період малих коливань T = 2π√(l/g) і не залежить від маси.", "en": "For small angles the restoring force is proportional to displacement with coefficient g/l, so the period of small oscillations is T = 2π√(l/g) and does not depend on mass." }
+      },
+      "title": { "ru": "Период математического маятника", "uk": "Період математичного маятника", "en": "Period of a simple pendulum" },
+      "short": { "ru": "Период малых колебаний: T = 2π√(l/g).", "uk": "Період малих коливань: T = 2π√(l/g).", "en": "Period of small oscillations: T = 2π√(l/g)." },
+      "detailed": {
+        "what": { "ru": "Находим период малых колебаний маятника: {result_symbol} = 2π√(l/g).", "uk": "Знаходимо період малих коливань маятника: {result_symbol} = 2π√(l/g).", "en": "Find the period of small oscillations: {result_symbol} = 2π√(l/g)." },
+        "why": { "ru": "Период математического маятника зависит от длины нити и ускорения свободного падения, но не от массы груза и амплитуды (при малых углах): T = 2π√(l/g).", "uk": "Період математичного маятника залежить від довжини нитки й прискорення вільного падіння, але не від маси вантажу та амплітуди (за малих кутів): T = 2π√(l/g).", "en": "The period of a simple pendulum depends on the string length and free-fall acceleration, not on the mass or (for small angles) the amplitude: T = 2π√(l/g)." },
+        "formula": "T = 2π√(l/g)",
+        "substitution": "2π√({l}/{g}) = {result_value}",
+        "result": { "ru": "Период равен {result_value} (в единицах СИ — с).", "uk": "Період дорівнює {result_value} (в одиницях СІ — с).", "en": "The period is {result_value} (SI units — s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему масса маятника сокращается.", "uk": "Чому маса маятника скорочується.", "en": "Why the mass of the pendulum cancels out." },
+        "micro_steps": [
+          { "ru": "Возвращающая сила при малом угле: F ≈ −m·g·x/l.", "uk": "Повертальна сила за малого кута: F ≈ −m·g·x/l.", "en": "Restoring force at a small angle: F ≈ −m·g·x/l." },
+          { "ru": "Ускорение a = F/m = −(g/l)·x — масса сократилась, круговая частота ω = √(g/l).", "uk": "Прискорення a = F/m = −(g/l)·x — маса скоротилася, колова частота ω = √(g/l).", "en": "Acceleration a = F/m = −(g/l)·x — the mass cancels, angular frequency ω = √(g/l)." },
+          { "ru": "Период T = 2π/ω = 2π√(l/g). Подставляем: {substitution}.", "uk": "Період T = 2π/ω = 2π√(l/g). Підставляємо: {substitution}.", "en": "The period is T = 2π/ω = 2π√(l/g). Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.waves.wavelength_period", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "За один период волна успевает сдвинуться на одну длину. Значит, длина волны — это скорость, умноженная на период: lambda = v · T.", "uk": "За один період хвиля встигає зсунутися на одну довжину. Отже, довжина хвилі — це швидкість, помножена на період: lambda = v · T.", "en": "In one period the wave advances by one wavelength. So the wavelength is speed times period: lambda = v · T." },
+        "why": { "ru": "Длина волны — расстояние между соседними гребнями. Волна проходит его за время одного периода: lambda = v · T (то же, что v = lambda·nu).", "uk": "Довжина хвилі — відстань між сусідніми гребенями. Хвиля проходить її за час одного періоду: lambda = v · T (те саме, що v = lambda·nu).", "en": "The wavelength is the distance between neighbouring crests. The wave travels it in one period: lambda = v · T (the same as v = lambda·nu)." }
+      },
+      "title": { "ru": "Длина волны через период", "uk": "Довжина хвилі через період", "en": "Wavelength from period" },
+      "short": { "ru": "Длина волны: lambda = v · T.", "uk": "Довжина хвилі: lambda = v · T.", "en": "Wavelength: lambda = v · T." },
+      "detailed": {
+        "what": { "ru": "Находим длину волны: {result_symbol} = v · T.", "uk": "Знаходимо довжину хвилі: {result_symbol} = v · T.", "en": "Find the wavelength: {result_symbol} = v · T." },
+        "why": { "ru": "За время одного периода T волна проходит расстояние v·T — это и есть длина волны: lambda = v·T.", "uk": "За час одного періоду T хвиля проходить відстань v·T — це і є довжина хвилі: lambda = v·T.", "en": "In one period T the wave travels the distance v·T — that is the wavelength: lambda = v·T." },
+        "formula": "lambda = v · T",
+        "substitution": "{v} · {T} = {result_value}",
+        "result": { "ru": "Длина волны равна {result_value} (в единицах СИ — м).", "uk": "Довжина хвилі дорівнює {result_value} (в одиницях СІ — м).", "en": "The wavelength is {result_value} (SI units — m)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему длина волны равна v·T.", "uk": "Розберемо, чому довжина хвилі дорівнює v·T.", "en": "Let us see why the wavelength equals v·T." },
+        "micro_steps": [
+          { "ru": "За один период каждая точка среды совершает полное колебание.", "uk": "За один період кожна точка середовища здійснює повне коливання.", "en": "In one period every point of the medium completes one full oscillation." },
+          { "ru": "За это же время волна смещается вперёд на v·T.", "uk": "За цей самий час хвиля зміщується вперед на v·T.", "en": "In the same time the wave advances by v·T." },
+          { "ru": "Это расстояние и есть длина волны. Подставляем: {substitution}.", "uk": "Ця відстань і є довжина хвилі. Підставляємо: {substitution}.", "en": "That distance is the wavelength. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.waves.intensity", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "Мощность {P} Вт распределяется по площади {S} м². Интенсивность — мощность на единицу площади: I = P / S.", "uk": "Потужність {P} Вт розподіляється по площі {S} м². Інтенсивність — потужність на одиницю площі: I = P / S.", "en": "Power {P} W is spread over an area of {S} m². Intensity is power per unit area: I = P / S." },
+        "why": { "ru": "Интенсивность показывает, сколько энергии волна переносит за секунду через 1 м², поэтому это мощность, делённая на площадь: I = P/S.", "uk": "Інтенсивність показує, скільки енергії хвиля переносить за секунду через 1 м², тому це потужність, поділена на площу: I = P/S.", "en": "Intensity shows how much energy the wave carries per second through 1 m², so it is power divided by area: I = P/S." }
+      },
+      "title": { "ru": "Интенсивность волны", "uk": "Інтенсивність хвилі", "en": "Wave intensity" },
+      "short": { "ru": "Интенсивность: I = P / S.", "uk": "Інтенсивність: I = P / S.", "en": "Intensity: I = P / S." },
+      "detailed": {
+        "what": { "ru": "Находим интенсивность волны: {result_symbol} = P / S.", "uk": "Знаходимо інтенсивність хвилі: {result_symbol} = P / S.", "en": "Find the wave intensity: {result_symbol} = P / S." },
+        "why": { "ru": "Одна и та же мощность на меньшей площади даёт большую интенсивность: I = P/S. Поэтому интенсивность сферической волны падает с расстоянием.", "uk": "Та сама потужність на меншій площі дає більшу інтенсивність: I = P/S. Тому інтенсивність сферичної хвилі спадає з відстанню.", "en": "The same power over a smaller area gives a greater intensity: I = P/S. That is why a spherical wave's intensity falls off with distance." },
+        "formula": "I = P / S",
+        "substitution": "{P} / {S} = {result_value}",
+        "result": { "ru": "Интенсивность равна {result_value} (в единицах СИ — Вт/м²).", "uk": "Інтенсивність дорівнює {result_value} (в одиницях СІ — Вт/м²).", "en": "The intensity is {result_value} (SI units — W/m²)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, что такое интенсивность.", "uk": "Розберемо, що таке інтенсивність.", "en": "Let us look at what intensity is." },
+        "micro_steps": [
+          { "ru": "Мощность P — энергия, переносимая волной за 1 секунду.", "uk": "Потужність P — енергія, яку переносить хвиля за 1 секунду.", "en": "Power P is the energy the wave carries in 1 second." },
+          { "ru": "Делим её на площадь S, через которую идёт волна.", "uk": "Ділимо її на площу S, через яку йде хвиля.", "en": "Divide it by the area S the wave passes through." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.waves.resonance_frequency", "domain": "physics", "topic": "waves",
+      "angles": {
+        "plain": { "ru": "В струне или трубе длиной {L} м укладывается половина длины волны: lambda = 2L. При скорости {v} м/с частота nu = v/(2L).", "uk": "У струні або трубі завдовжки {L} м вкладається половина довжини хвилі: lambda = 2L. За швидкості {v} м/с частота nu = v/(2L).", "en": "A string or pipe of length {L} m holds half a wavelength: lambda = 2L. At speed {v} m/s the frequency is nu = v/(2L)." },
+        "why": { "ru": "Основная стоячая волна на закреплённой струне — это полуволна: на длине L укладывается lambda/2 = L. Отсюда nu = v/lambda = v/(2L).", "uk": "Основна стояча хвиля на закріпленій струні — це півхвиля: на довжині L вкладається lambda/2 = L. Звідси nu = v/lambda = v/(2L).", "en": "The fundamental standing wave on a fixed string is a half-wave: lambda/2 = L. Hence nu = v/lambda = v/(2L)." }
+      },
+      "title": { "ru": "Основная частота стоячей волны", "uk": "Основна частота стоячої хвилі", "en": "Fundamental frequency of a standing wave" },
+      "short": { "ru": "Основная частота: nu = v / (2L).", "uk": "Основна частота: nu = v / (2L).", "en": "Fundamental frequency: nu = v / (2L)." },
+      "detailed": {
+        "what": { "ru": "Находим основную частоту стоячей волны: {result_symbol} = v / (2L).", "uk": "Знаходимо основну частоту стоячої хвилі: {result_symbol} = v / (2L).", "en": "Find the fundamental frequency of the standing wave: {result_symbol} = v / (2L)." },
+        "why": { "ru": "Условие стоячей волны: на длине L укладывается половина длины волны, lambda = 2L. Тогда nu = v/lambda = v/(2L).", "uk": "Умова стоячої хвилі: на довжині L вкладається половина довжини хвилі, lambda = 2L. Тоді nu = v/lambda = v/(2L).", "en": "Standing-wave condition: half a wavelength fits in length L, lambda = 2L. Then nu = v/lambda = v/(2L)." },
+        "formula": "nu = v / (2L)",
+        "substitution": "{v} / (2 · {L}) = {result_value}",
+        "result": { "ru": "Частота равна {result_value} (в единицах СИ — Гц).", "uk": "Частота дорівнює {result_value} (в одиницях СІ — Гц).", "en": "The frequency is {result_value} (SI units — Hz)." }
+      },
+      "deep": {
+        "intro": { "ru": "Как из длины струны получается основная частота.", "uk": "Як із довжини струни виходить основна частота.", "en": "How the string length gives the fundamental frequency." },
+        "micro_steps": [
+          { "ru": "На концах струны — узлы, поэтому на длине L помещается половина волны.", "uk": "На кінцях струни — вузли, тому на довжині L міститься половина хвилі.", "en": "The ends of the string are nodes, so half a wave fits into length L." },
+          { "ru": "Значит, lambda = 2L, а частота nu = v/lambda = v/(2L).", "uk": "Отже, lambda = 2L, а частота nu = v/lambda = v/(2L).", "en": "So lambda = 2L and the frequency is nu = v/lambda = v/(2L)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

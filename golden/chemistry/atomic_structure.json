@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "chem.atomic.mass_number.1",
+      "description": "Углерод-12: Z = 6, N = 6 → A = 12",
+      "model": {"problem_id": "golden-chem-atomic-mass-number-1", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 6}, {"symbol": "N", "value": 6}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "12"}],
+      "required_rule_ids": ["chemistry.atomic_structure.mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.atomic.mass_number.2",
+      "description": "Натрий-23: Z = 11, N = 12 → A = 23",
+      "model": {"problem_id": "golden-chem-atomic-mass-number-2", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 11}, {"symbol": "N", "value": 12}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "23"}],
+      "required_rule_ids": ["chemistry.atomic_structure.mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.atomic.mass_number.3",
+      "description": "Обратная задача: A = 23, N = 12 → Z = 11",
+      "model": {"problem_id": "golden-chem-atomic-mass-number-3", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 23}, {"symbol": "N", "value": 12}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "expected_status": "verified", "expected_answers": [{"Z": "11"}],
+      "required_rule_ids": ["chemistry.atomic_structure.mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.atomic.mass_number.4",
+      "description": "Обратная задача: A = 12, Z = 6 → N = 6",
+      "model": {"problem_id": "golden-chem-atomic-mass-number-4", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 12}, {"symbol": "Z", "value": 6}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified", "expected_answers": [{"N": "6"}],
+      "required_rule_ids": ["chemistry.atomic_structure.mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

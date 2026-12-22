@@ -1,0 +1,59 @@
+{
+  "package_id": "chemistry.acids_bases.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "acids_bases",
+  "source": "LUMEN chemistry problem corpus, wave 5C",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.acids.ph.1",
+      "title": {"ru": "pH по концентрации ионов водорода", "uk": "pH за концентрацією йонів водню", "en": "pH from hydrogen ion concentration"},
+      "statement": {
+        "ru": "Концентрация ионов водорода в растворе равна 0,001 моль/л. Найдите водородный показатель pH этого раствора.",
+        "uk": "Концентрація йонів водню в розчині дорівнює 0,001 моль/л. Знайдіть водневий показник pH цього розчину.",
+        "en": "The hydrogen ion concentration in a solution is 0.001 mol/L. Find the pH of this solution."
+      },
+      "model": {"problem_id": "problem-chem-acids-ph-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "0.001"}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "parameters": [
+        {"symbol": "c", "label": {"ru": "Концентрация ионов водорода, моль/л", "uk": "Концентрація йонів водню, моль/л", "en": "Hydrogen ion concentration, mol/L"}, "min": "0.0001", "max": "0.1", "step": "0.0001"}
+      ],
+      "expected_answer": {"pH": "3"},
+      "difficulty": 1,
+      "tags": ["chemistry", "acids_bases"]
+    },
+    {
+      "id": "problem.chem.acids.ph.2",
+      "title": {"ru": "pH по концентрации ионов водорода", "uk": "pH за концентрацією йонів водню", "en": "pH from hydrogen ion concentration"},
+      "statement": {
+        "ru": "Концентрация ионов водорода в растворе равна 0,0001 моль/л. Найдите водородный показатель pH этого раствора.",
+        "uk": "Концентрація йонів водню в розчині дорівнює 0,0001 моль/л. Знайдіть водневий показник pH цього розчину.",
+        "en": "The hydrogen ion concentration in a solution is 0.0001 mol/L. Find the pH of this solution."
+      },
+      "model": {"problem_id": "problem-chem-acids-ph-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "0.0001"}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "parameters": [
+        {"symbol": "c", "label": {"ru": "Концентрация ионов водорода, моль/л", "uk": "Концентрація йонів водню, моль/л", "en": "Hydrogen ion concentration, mol/L"}, "min": "0.0001", "max": "0.1", "step": "0.0001"}
+      ],
+      "expected_answer": {"pH": "4"},
+      "difficulty": 1,
+      "tags": ["chemistry", "acids_bases"]
+    },
+    {
+      "id": "problem.chem.acids.ph.3",
+      "title": {"ru": "Концентрация ионов водорода по pH", "uk": "Концентрація йонів водню за pH", "en": "Hydrogen ion concentration from pH"},
+      "statement": {
+        "ru": "Водородный показатель раствора равен 2. Найдите молярную концентрацию ионов водорода в этом растворе. Ответ дайте в моль/л.",
+        "uk": "Водневий показник розчину дорівнює 2. Знайдіть молярну концентрацію йонів водню в цьому розчині. Відповідь дайте в моль/л.",
+        "en": "The pH of a solution is 2. Find the molar concentration of hydrogen ions in this solution in mol/L."
+      },
+      "model": {"problem_id": "problem-chem-acids-ph-3", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH", "value": 2}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "pH", "label": {"ru": "Водородный показатель pH", "uk": "Водневий показник pH", "en": "pH value"}, "min": "1", "max": "12", "step": "1"}
+      ],
+      "expected_answer": {"c": "0.01"},
+      "difficulty": 2,
+      "tags": ["chemistry", "acids_bases"]
+    }
+  ]
+}

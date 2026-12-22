@@ -1,0 +1,426 @@
+{
+  "cases": [
+    {
+      "id": "alg.linear_root",
+      "description": "Корень линейного уравнения a*x + b = 0",
+      "model": {
+        "problem_id": "golden-alg-linroot",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": -8 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "4" }],
+      "required_rule_ids": ["mathematics.algebra.linear_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_root_sum",
+      "description": "Сумма корней квадратного уравнения по теореме Виета",
+      "model": {
+        "problem_id": "golden-alg-qsum",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -5 }
+        ],
+        "unknowns": [{ "symbol": "sum" }],
+        "equations": [],
+        "requested_outputs": ["sum"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "sum": "5" }],
+      "required_rule_ids": ["mathematics.algebra.quadratic_root_sum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_root_product",
+      "description": "Произведение корней квадратного уравнения по теореме Виета",
+      "model": {
+        "problem_id": "golden-alg-qprod",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "c", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "product" }],
+        "equations": [],
+        "requested_outputs": ["product"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "product": "6" }],
+      "required_rule_ids": ["mathematics.algebra.quadratic_root_product"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.direct_proportion",
+      "description": "Прямая пропорциональность y = k*x",
+      "model": {
+        "problem_id": "golden-alg-dprop",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 3 },
+          { "symbol": "x", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "15" }],
+      "required_rule_ids": ["mathematics.algebra.direct_proportion"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.linear_cost",
+      "description": "Стоимость покупки: total = price * count",
+      "model": {
+        "problem_id": "golden-alg-cost",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "price", "value": 50 },
+          { "symbol": "count", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "total" }],
+        "equations": [],
+        "requested_outputs": ["total"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "total": "150" }],
+      "required_rule_ids": ["mathematics.algebra.linear_cost"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.linear_equation",
+      "description": "Линейное уравнение 3*x - 7 = 2*x + 5",
+      "model": {
+        "problem_id": "golden-eq-linear",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": ["3*x - 7 = 2*x + 5"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "12" }],
+      "required_step_operations": ["move_terms_to_one_side", "collect_like_terms", "solve_linear"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_equation",
+      "description": "Квадратное уравнение x^2 - 5*x + 6 = 0 с двумя корнями",
+      "model": {
+        "problem_id": "golden-eq-quadratic",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": ["x^2 - 5*x + 6 = 0"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }, { "x": "3" }],
+      "required_step_operations": ["move_terms_to_one_side", "collect_like_terms", "solve_quadratic"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.fractional_equation",
+      "description": "Дробно-рациональное уравнение (x + 1)/(x - 2) = 3",
+      "model": {
+        "problem_id": "golden-eq-fractional",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": ["(x + 1)/(x - 2) = 3"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "7/2" }],
+      "required_step_operations": ["move_terms_to_one_side", "clear_denominators", "collect_like_terms", "solve_linear"],
+      "expected_min_steps": 4,
+      "expected_max_steps": 4,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.linear_system",
+      "description": "Система линейных уравнений 2*x + y = 10, x - y = 2",
+      "model": {
+        "problem_id": "golden-eq-system",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": ["2*x + y = 10", "x - y = 2"],
+        "requested_outputs": ["x", "y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "4", "y": "2" }],
+      "required_step_operations": ["build_linear_system", "gaussian_elimination"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.linear_inequality",
+      "description": "Линейное неравенство 2*x - 4 > 0",
+      "model": {
+        "problem_id": "golden-eq-linear-inequality",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "inequalities": ["2*x - 4 > 0"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [],
+      "expected_intervals": [
+        { "lower": "2", "lower_inclusive": false, "upper": null, "upper_inclusive": false }
+      ],
+      "required_step_operations": ["move_terms_to_one_side", "solve_linear_inequality"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_inequality",
+      "description": "Квадратное неравенство x^2 - 5*x + 6 > 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-inequality",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "inequalities": ["x^2 - 5*x + 6 > 0"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [],
+      "expected_intervals": [
+        { "lower": null, "lower_inclusive": false, "upper": "2", "upper_inclusive": false },
+        { "lower": "3", "lower_inclusive": false, "upper": null, "upper_inclusive": false }
+      ],
+      "required_step_operations": ["move_terms_to_one_side", "solve_quadratic_inequality"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.contradiction",
+      "description": "Уравнение x + 1 = x + 2 сводится к противоречию и не имеет корней",
+      "model": {
+        "problem_id": "golden-eq-contradiction",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": ["x + 1 = x + 2"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [],
+      "required_step_operations": ["move_terms_to_one_side", "collect_like_terms", "contradiction"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.no_real_roots",
+      "description": "Квадратное уравнение x^2 + 1 = 0 не имеет действительных корней",
+      "model": {
+        "problem_id": "golden-eq-no-real-roots",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": ["x^2 + 1 = 0"],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [],
+      "required_step_operations": ["solve_quadratic"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.arithmetic_progression_term",
+      "description": "n-й член арифметической прогрессии a_n = a_1 + (n - 1)*d",
+      "model": {
+        "problem_id": "golden-alg-ap-term",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a_1", "value": 2 },
+          { "symbol": "n", "value": 5 },
+          { "symbol": "d", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "a_n" }],
+        "equations": [],
+        "requested_outputs": ["a_n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "a_n": "14" }],
+      "required_rule_ids": ["mathematics.algebra.arithmetic_progression_term"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.arithmetic_progression_sum",
+      "description": "Сумма первых n членов арифметической прогрессии S_n = n*(a_1 + a_n)/2",
+      "model": {
+        "problem_id": "golden-alg-ap-sum",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "n", "value": 5 },
+          { "symbol": "a_1", "value": 2 },
+          { "symbol": "a_n", "value": 14 }
+        ],
+        "unknowns": [{ "symbol": "S_n" }],
+        "equations": [],
+        "requested_outputs": ["S_n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S_n": "40" }],
+      "required_rule_ids": ["mathematics.algebra.arithmetic_progression_sum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_function_value",
+      "description": "Значение квадратичной функции y = a*x^2 + b*x + c",
+      "model": {
+        "problem_id": "golden-alg-quad-func",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": 0 },
+          { "symbol": "c", "value": 0 },
+          { "symbol": "x", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "9" }],
+      "required_rule_ids": ["mathematics.algebra.quadratic_function_value"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_vertex_x",
+      "description": "Абсцисса вершины параболы x_v = -b/(2*a)",
+      "model": {
+        "problem_id": "golden-alg-quad-vertex",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -6 }
+        ],
+        "unknowns": [{ "symbol": "x_v" }],
+        "equations": [],
+        "requested_outputs": ["x_v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x_v": "3" }],
+      "required_rule_ids": ["mathematics.algebra.quadratic_vertex_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "alg.quadratic_discriminant",
+      "description": "Дискриминант квадратного уравнения D = b^2 - 4*a*c",
+      "model": {
+        "problem_id": "golden-alg-quad-disc",
+        "domain": "mathematics",
+        "topic": "algebra",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": 5 },
+          { "symbol": "c", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "D": "1" }],
+      "required_rule_ids": ["mathematics.algebra.quadratic_discriminant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

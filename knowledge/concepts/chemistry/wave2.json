@@ -1,0 +1,28 @@
+{
+  "package_id": "chemistry.concepts.wave2",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "thermochemistry",
+  "source": "LUMEN chemistry concepts wave 5B",
+  "concepts": [
+    {
+      "id": "chemistry.thermochemistry.reaction_heat",
+      "domain": "chemistry",
+      "topic": "thermochemistry",
+      "title": {"ru": "Теплота реакции", "uk": "Теплота реакції", "en": "Heat of reaction"},
+      "definition": {
+        "ru": "Тепловой эффект реакции равен молярной теплоте реакции, умноженной на количество вещества: Q = Q_m·n.",
+        "uk": "Тепловий ефект реакції дорівнює молярній теплоті реакції, помноженій на кількість речовини: Q = Q_m·n.",
+        "en": "The heat of a reaction equals the molar heat times the amount of substance: Q = Q_m·n."
+      },
+      "examples": [
+        {"ru": "Q_m = 285000 Дж/моль, n = 2 моль → Q = 570000 Дж.", "uk": "Q_m = 285000 Дж/моль, n = 2 моль → Q = 570000 Дж.", "en": "Q_m = 285000 J/mol, n = 2 mol → Q = 570000 J."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": ["chemistry.thermochemistry.reaction_heat"],
+      "source": "LUMEN chemistry concepts wave 5B"
+    }
+  ]
+}

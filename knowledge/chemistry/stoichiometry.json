@@ -1,0 +1,110 @@
+{
+  "package_id": "chemistry.stoichiometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "stoichiometry",
+  "source": "LUMEN chemistry wave 5A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.stoichiometry.amount_ratio",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество вещества по уравнению реакции",
+      "description": "Количества веществ относятся как их коэффициенты в уравнении реакции: n2 = n1 * k2 / k1.",
+      "inputs": [
+        {"symbol": "n1", "type": "scalar", "dimension": "amount", "description": "Количество вещества №1"},
+        {"symbol": "k1", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №1 в уравнении"},
+        {"symbol": "k2", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №2 в уравнении"}
+      ],
+      "outputs": [
+        {"symbol": "n2", "type": "scalar", "dimension": "amount", "description": "Количество вещества №2"}
+      ],
+      "expression": "n2 = n1 * k2 / k1",
+      "preconditions": ["n1 > 0", "k1 > 0", "k2 > 0"],
+      "constraints": ["k1 != 0"],
+      "inverse_forms": ["n1 = n2 * k1 / k2", "k1 = n1 * k2 / n2", "k2 = n2 * k1 / n1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.stoichiometry.amount_ratio",
+      "explanation_data": {"formula": "n2 = n1 * k2 / k1"},
+      "golden_examples": [
+        {"name": "2 моль при k1 = 2, k2 = 1", "inputs": {"n1": 2, "k1": 2, "k2": 1}, "expected": {"n2": 1}},
+        {"name": "4 моль при k1 = 1, k2 = 2", "inputs": {"n1": 4, "k1": 1, "k2": 2}, "expected": {"n2": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.stoichiometry.mass_ratio",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса вещества по уравнению реакции",
+      "description": "Масса вещества №2 по массе вещества №1 и уравнению реакции: m2 = m1 * M2 * k2 / (M1 * k1).",
+      "inputs": [
+        {"symbol": "m1", "type": "scalar", "dimension": "mass", "description": "Масса вещества №1"},
+        {"symbol": "M1", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества №1"},
+        {"symbol": "k1", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №1"},
+        {"symbol": "M2", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества №2"},
+        {"symbol": "k2", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №2"}
+      ],
+      "outputs": [
+        {"symbol": "m2", "type": "scalar", "dimension": "mass", "description": "Масса вещества №2"}
+      ],
+      "expression": "m2 = m1 * M2 * k2 / (M1 * k1)",
+      "preconditions": ["m1 > 0", "M1 > 0", "k1 > 0", "M2 > 0", "k2 > 0"],
+      "constraints": ["M1 != 0", "k1 != 0"],
+      "inverse_forms": ["m1 = m2 * M1 * k1 / (M2 * k2)", "M1 = m1 * M2 * k2 / (m2 * k1)", "k1 = m1 * M2 * k2 / (m2 * M1)", "M2 = m2 * M1 * k1 / (m1 * k2)", "k2 = m2 * M1 * k1 / (m1 * M2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.stoichiometry.mass_ratio",
+      "explanation_data": {"formula": "m2 = m1 * M2 * k2 / (M1 * k1)"},
+      "golden_examples": [
+        {"name": "36 г воды → кислород (2H2O → O2)", "inputs": {"m1": 36, "M1": 18, "k1": 2, "M2": 32, "k2": 1}, "expected": {"m2": 32}},
+        {"name": "4 г водорода → вода (2H2 + O2 → 2H2O)", "inputs": {"m1": 4, "M1": 2, "k1": 2, "M2": 18, "k2": 2}, "expected": {"m2": 36}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.stoichiometry.volume_ratio",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объём газа по уравнению реакции",
+      "description": "Объёмы газов при одинаковых условиях относятся как коэффициенты уравнения реакции: V2 = V1 * k2 / k1.",
+      "inputs": [
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Объём газообразного вещества №1"},
+        {"symbol": "k1", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №1"},
+        {"symbol": "k2", "type": "scalar", "dimension": "1", "description": "Коэффициент вещества №2"}
+      ],
+      "outputs": [
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Объём газообразного вещества №2"}
+      ],
+      "expression": "V2 = V1 * k2 / k1",
+      "preconditions": ["V1 > 0", "k1 > 0", "k2 > 0"],
+      "constraints": ["k1 != 0", "k2 != 0"],
+      "inverse_forms": ["V1 = V2 * k1 / k2", "k1 = V1 * k2 / V2", "k2 = V2 * k1 / V1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.stoichiometry.volume_ratio",
+      "explanation_data": {"formula": "V2 = V1 * k2 / k1"},
+      "golden_examples": [
+        {"name": "4 л при k1 = 2, k2 = 1", "inputs": {"V1": 4, "k1": 2, "k2": 1}, "expected": {"V2": 2}},
+        {"name": "2 л при k1 = 1, k2 = 3", "inputs": {"V1": 2, "k1": 1, "k2": 3}, "expected": {"V2": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

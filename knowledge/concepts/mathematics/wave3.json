@@ -100,7 +100,9 @@
         "mathematics.sequences.geometric_ratio",
         "mathematics.sequences.geometric_term_next",
         "mathematics.sequences.geometric_sum_infinite",
-        "mathematics.sequences.geometric_mean"
+        "mathematics.sequences.geometric_mean",
+        "mathematics.sequences.geometric_term_n",
+        "mathematics.sequences.geometric_sum_n"
       ]
     },
     {
@@ -125,7 +127,10 @@
         "mathematics.trigonometry.cosine_from_sine",
         "mathematics.trigonometry.leg_from_hypotenuse_sine",
         "mathematics.trigonometry.leg_from_hypotenuse_cosine",
-        "mathematics.trigonometry.leg_from_tangent"
+        "mathematics.trigonometry.leg_from_tangent",
+        "mathematics.trigonometry.sine_of_angle",
+        "mathematics.trigonometry.cosine_of_angle",
+        "mathematics.trigonometry.tangent_of_angle"
       ],
       "angles": {
         "visual": {"ru": "Прямоугольный треугольник с гипотенузой 1: катеты равны sin и cos, поэтому sin² + cos² = 1.", "uk": "Прямокутний трикутник із гіпотенузою 1: катети дорівнюють sin і cos, тому sin² + cos² = 1.", "en": "A right triangle with hypotenuse 1 has legs sin and cos, so sin² + cos² = 1."}

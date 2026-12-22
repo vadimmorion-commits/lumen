@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "phys.optics.wave.1",
+      "description": "Скорость волны: 2 м и 5 Гц",
+      "model": {"problem_id": "golden-phys-optics-wave-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 2, "unit": "m"}, {"symbol": "nu", "value": 5, "unit": "Hz"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "expected_status": "verified", "expected_answers": [{"v": "10"}],
+      "required_rule_ids": ["physics.optics.wave_speed"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.lens.1",
+      "description": "Фокусное расстояние: 0,3 м и 0,2 м",
+      "model": {"problem_id": "golden-phys-optics-lens-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "0.3", "unit": "m"}, {"symbol": "f", "value": "0.2", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "0.12"}],
+      "required_rule_ids": ["physics.optics.lens_focus"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.power.1",
+      "description": "Оптическая сила: фокус 0,5 м",
+      "model": {"problem_id": "golden-phys-optics-power-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "expected_status": "verified", "expected_answers": [{"D": "2"}],
+      "required_rule_ids": ["physics.optics.optical_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.magnification.1",
+      "description": "Увеличение: 0,6 м и 0,3 м",
+      "model": {"problem_id": "golden-phys-optics-mag-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": "0.6", "unit": "m"}, {"symbol": "d", "value": "0.3", "unit": "m"}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "expected_status": "verified", "expected_answers": [{"k": "2"}],
+      "required_rule_ids": ["physics.optics.magnification"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

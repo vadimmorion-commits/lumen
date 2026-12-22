@@ -1,0 +1,79 @@
+{
+  "package_id": "chemistry.thermochemistry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "thermochemistry",
+  "source": "LUMEN chemistry problem corpus, wave 5B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.thermo.reaction_heat.1",
+      "title": {"ru": "Теплота реакции по молярной теплоте", "uk": "Теплота реакції за молярною теплотою", "en": "Heat of reaction from molar heat"},
+      "statement": {
+        "ru": "Молярная теплота реакции равна 285000 Дж/моль. Найдите теплоту реакции для 2 моль вещества. Ответ дайте в джоулях.",
+        "uk": "Молярна теплота реакції дорівнює 285000 Дж/моль. Знайдіть теплоту реакції для 2 моль речовини. Відповідь дайте в джоулях.",
+        "en": "The molar heat of a reaction is 285000 J/mol. Find the heat of reaction for 2 mol of substance. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-chem-thermo-reaction-heat-1", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q_m", "value": 285000, "unit": "J/mol"}, {"symbol": "n", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "Q_m", "label": {"ru": "Молярная теплота реакции, Дж/моль", "uk": "Молярна теплота реакції, Дж/моль", "en": "Molar heat of reaction, J/mol"}, "min": "100000", "max": "900000", "step": "1000"},
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"Q": "570000"},
+      "difficulty": 1,
+      "tags": ["chemistry", "thermochemistry"]
+    },
+    {
+      "id": "problem.chem.thermo.reaction_heat.2",
+      "title": {"ru": "Теплота реакции по молярной теплоте", "uk": "Теплота реакції за молярною теплотою", "en": "Heat of reaction from molar heat"},
+      "statement": {
+        "ru": "При сгорании 0,5 моль вещества выделяется теплота. Молярная теплота реакции равна 890000 Дж/моль. Найдите теплоту реакции. Ответ дайте в джоулях.",
+        "uk": "Під час згоряння 0,5 моль речовини виділяється теплота. Молярна теплота реакції дорівнює 890000 Дж/моль. Знайдіть теплоту реакції. Відповідь дайте в джоулях.",
+        "en": "Burning 0.5 mol of a substance releases heat. The molar heat of the reaction is 890000 J/mol. Find the heat of reaction in joules."
+      },
+      "model": {"problem_id": "problem-chem-thermo-reaction-heat-2", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q_m", "value": 890000, "unit": "J/mol"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "Q_m", "label": {"ru": "Молярная теплота реакции, Дж/моль", "uk": "Молярна теплота реакції, Дж/моль", "en": "Molar heat of reaction, J/mol"}, "min": "100000", "max": "900000", "step": "1000"},
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "0.5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"Q": "445000"},
+      "difficulty": 1,
+      "tags": ["chemistry", "thermochemistry"]
+    },
+    {
+      "id": "problem.chem.thermo.reaction_heat.3",
+      "title": {"ru": "Количество вещества по теплоте реакции", "uk": "Кількість речовини за теплотою реакції", "en": "Amount of substance from heat of reaction"},
+      "statement": {
+        "ru": "В реакции выделилось 570000 Дж теплоты. Молярная теплота реакции равна 285000 Дж/моль. Найдите количество прореагировавшего вещества в молях.",
+        "uk": "У реакції виділилося 570000 Дж теплоти. Молярна теплота реакції дорівнює 285000 Дж/моль. Знайдіть кількість речовини, що прореагувала, у молях.",
+        "en": "A reaction released 570000 J of heat. The molar heat of the reaction is 285000 J/mol. Find the amount of substance that reacted, in moles."
+      },
+      "model": {"problem_id": "problem-chem-thermo-reaction-heat-3", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 570000, "unit": "J"}, {"symbol": "Q_m", "value": 285000, "unit": "J/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Теплота реакции, Дж", "uk": "Теплота реакції, Дж", "en": "Heat of reaction, J"}, "min": "100000", "max": "900000", "step": "1000"},
+        {"symbol": "Q_m", "label": {"ru": "Молярная теплота реакции, Дж/моль", "uk": "Молярна теплота реакції, Дж/моль", "en": "Molar heat of reaction, J/mol"}, "min": "100000", "max": "900000", "step": "1000"}
+      ],
+      "expected_answer": {"n": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "thermochemistry"]
+    },
+    {
+      "id": "problem.chem.thermo.reaction_heat.4",
+      "title": {"ru": "Молярная теплота реакции", "uk": "Молярна теплота реакції", "en": "Molar heat of reaction"},
+      "statement": {
+        "ru": "Для 0,5 моль вещества теплота реакции составила 445000 Дж. Найдите молярную теплоту реакции. Ответ дайте в Дж/моль.",
+        "uk": "Для 0,5 моль речовини теплота реакції становила 445000 Дж. Знайдіть молярну теплоту реакції. Відповідь дайте в Дж/моль.",
+        "en": "For 0.5 mol of substance the heat of reaction is 445000 J. Find the molar heat of reaction in J/mol."
+      },
+      "model": {"problem_id": "problem-chem-thermo-reaction-heat-4", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 445000, "unit": "J"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "Q_m"}], "equations": [], "requested_outputs": ["Q_m"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Теплота реакции, Дж", "uk": "Теплота реакції, Дж", "en": "Heat of reaction, J"}, "min": "100000", "max": "900000", "step": "1000"},
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "0.5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"Q_m": "890000"},
+      "difficulty": 2,
+      "tags": ["chemistry", "thermochemistry"]
+    }
+  ]
+}

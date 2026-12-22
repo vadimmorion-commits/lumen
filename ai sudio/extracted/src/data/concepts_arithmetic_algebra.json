@@ -1,0 +1,142 @@
+{
+  "package_id": "mathematics.concepts.arithmetic_algebra",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics explanations wave 1",
+  "concepts": [
+    {
+      "id": "mathematics.concept.addition", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Сложение", "uk": "Додавання", "en": "Addition" },
+      "definition": { "ru": "Действие, которое объединяет числа в сумму: a + b.", "uk": "Дія, що об'єднує числа в суму: a + b.", "en": "The operation that combines numbers into a sum: a + b." },
+      "examples": [{ "ru": "4 + 10 = 14", "uk": "4 + 10 = 14", "en": "4 + 10 = 14" }],
+      "prerequisites": [], "related": ["mathematics.concept.subtraction"],
+      "rule_ids": ["mathematics.arithmetic.average_two"]
+    },
+    {
+      "id": "mathematics.concept.subtraction", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Вычитание", "uk": "Віднімання", "en": "Subtraction" },
+      "definition": { "ru": "Действие, обратное сложению: a − b показывает, сколько осталось от a после вычитания b.", "uk": "Дія, обернена до додавання: a − b показує, скільки залишилось від a після віднімання b.", "en": "The inverse of addition: a − b is what remains of a after taking away b." },
+      "examples": [{ "ru": "10 − 4 = 6", "uk": "10 − 4 = 6", "en": "10 − 4 = 6" }],
+      "prerequisites": ["mathematics.concept.addition"], "related": [],
+      "rule_ids": []
+    },
+    {
+      "id": "mathematics.concept.multiplication", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Умножение", "uk": "Множення", "en": "Multiplication" },
+      "definition": { "ru": "Сокращённая запись сложения одинаковых слагаемых: a · b — это a, сложенное b раз.", "uk": "Скорочений запис додавання однакових доданків: a · b — це a, додане b разів.", "en": "Repeated addition of the same number: a · b is a added b times." },
+      "examples": [{ "ru": "3 · 4 = 12", "uk": "3 · 4 = 12", "en": "3 · 4 = 12" }],
+      "prerequisites": ["mathematics.concept.addition"], "related": ["mathematics.concept.division", "mathematics.concept.powers"],
+      "rule_ids": ["mathematics.algebra.linear_cost", "mathematics.arithmetic.average_two"]
+    },
+    {
+      "id": "mathematics.concept.division", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Деление", "uk": "Ділення", "en": "Division" },
+      "definition": { "ru": "Действие, обратное умножению: a : b находит число, которое при умножении на b даёт a. Делить на ноль нельзя.", "uk": "Дія, обернена до множення: a : b знаходить число, яке при множенні на b дає a. Ділити на нуль не можна.", "en": "The inverse of multiplication: a : b finds the number that gives a when multiplied by b. Division by zero is not allowed." },
+      "examples": [{ "ru": "12 : 4 = 3", "uk": "12 : 4 = 3", "en": "12 : 4 = 3" }],
+      "prerequisites": ["mathematics.concept.multiplication"], "related": ["mathematics.concept.fractions"],
+      "rule_ids": ["mathematics.arithmetic.average_two"]
+    },
+    {
+      "id": "mathematics.concept.fractions", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Дроби", "uk": "Дроби", "en": "Fractions" },
+      "definition": { "ru": "Дробь a/b означает деление целого на b равных частей и взятие a таких частей. Чтобы найти часть от целого, целое умножают на дробь.", "uk": "Дріб a/b означає ділення цілого на b рівних частин і взяття a таких частин. Щоб знайти частину від цілого, ціле множать на дріб.", "en": "A fraction a/b means dividing a whole into b equal parts and taking a of them. To find a fraction of a whole, multiply the whole by the fraction." },
+      "examples": [{ "ru": "3/4 от 240: 240 · 3/4 = 180", "uk": "3/4 від 240: 240 · 3/4 = 180", "en": "3/4 of 240: 240 · 3/4 = 180" }],
+      "prerequisites": ["mathematics.concept.division", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.percent", "mathematics.concept.proportion"],
+      "rule_ids": ["mathematics.arithmetic.fraction_of_whole", "mathematics.arithmetic.proportion"]
+    },
+    {
+      "id": "mathematics.concept.percent", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Проценты", "uk": "Відсотки", "en": "Percents" },
+      "definition": { "ru": "Один процент — это одна сотая целого. Чтобы найти p процентов от числа, число умножают на p и делят на 100.", "uk": "Один відсоток — це одна сота цілого. Щоб знайти p відсотків від числа, число множать на p і ділять на 100.", "en": "One percent is one hundredth of a whole. To find p percent of a number, multiply it by p and divide by 100." },
+      "examples": [{ "ru": "15% от 200: 200 · 15 / 100 = 30", "uk": "15% від 200: 200 · 15 / 100 = 30", "en": "15% of 200: 200 · 15 / 100 = 30" }],
+      "prerequisites": ["mathematics.concept.fractions"], "related": ["mathematics.concept.proportion"],
+      "rule_ids": ["mathematics.arithmetic.percent_of_number"]
+    },
+    {
+      "id": "mathematics.concept.proportion", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Пропорция", "uk": "Пропорція", "en": "Proportion" },
+      "definition": { "ru": "Равенство двух отношений a/b = c/d. Основное свойство: a · d = b · c, поэтому неизвестный член находят перекрёстным умножением.", "uk": "Рівність двох відношень a/b = c/d. Основна властивість: a · d = b · c, тому невідомий член знаходять перехресним множенням.", "en": "An equality of two ratios a/b = c/d. Its main property is a · d = b · c, so an unknown term is found by cross-multiplication." },
+      "examples": [{ "ru": "2/3 = 4/d, значит d = 3 · 4 / 2 = 6", "uk": "2/3 = 4/d, отже d = 3 · 4 / 2 = 6", "en": "2/3 = 4/d, so d = 3 · 4 / 2 = 6" }],
+      "prerequisites": ["mathematics.concept.fractions", "mathematics.concept.division"],
+      "related": ["mathematics.concept.percent"],
+      "rule_ids": ["mathematics.arithmetic.proportion", "mathematics.algebra.direct_proportion"]
+    },
+    {
+      "id": "mathematics.concept.powers", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Степени", "uk": "Степені", "en": "Powers" },
+      "definition": { "ru": "Степень a^n — это произведение n множителей, каждый из которых равен a. Например, a² = a · a.", "uk": "Степінь a^n — це добуток n множників, кожен з яких дорівнює a. Наприклад, a² = a · a.", "en": "A power a^n is the product of n factors, each equal to a. For example, a² = a · a." },
+      "examples": [{ "ru": "12² = 12 · 12 = 144", "uk": "12² = 12 · 12 = 144", "en": "12² = 12 · 12 = 144" }],
+      "prerequisites": ["mathematics.concept.multiplication"], "related": ["mathematics.concept.roots", "mathematics.concept.square"],
+      "rule_ids": ["mathematics.arithmetic.square"]
+    },
+    {
+      "id": "mathematics.concept.roots", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Корни", "uk": "Корені", "en": "Roots" },
+      "definition": { "ru": "Квадратный корень из a — число, квадрат которого равен a. Кубический корень из a — число, куб которого равен a.", "uk": "Квадратний корінь з a — число, квадрат якого дорівнює a. Кубічний корінь з a — число, куб якого дорівнює a.", "en": "The square root of a is the number whose square is a. The cube root of a is the number whose cube is a." },
+      "examples": [{ "ru": "√144 = 12, потому что 12² = 144; ∛27 = 3, потому что 3³ = 27", "uk": "√144 = 12, бо 12² = 144; ∛27 = 3, бо 3³ = 27", "en": "√144 = 12 because 12² = 144; ∛27 = 3 because 3³ = 27" }],
+      "prerequisites": ["mathematics.concept.powers"], "related": ["mathematics.concept.pythagoras"],
+      "rule_ids": ["mathematics.arithmetic.square_root", "mathematics.arithmetic.cube_root"]
+    },
+    {
+      "id": "mathematics.concept.linear_equation", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Линейное уравнение", "uk": "Лінійне рівняння", "en": "Linear equation" },
+      "definition": { "ru": "Уравнение вида a·x + b = 0. Неизвестное переносят в одну сторону, известное — в другую, меняя знак, затем делят на коэффициент при x.", "uk": "Рівняння виду a·x + b = 0. Невідоме переносять в один бік, відоме — в інший, змінюючи знак, потім ділять на коефіцієнт при x.", "en": "An equation of the form a·x + b = 0. Move the unknown to one side and the number to the other, change the sign, then divide by the coefficient of x." },
+      "examples": [{ "ru": "2·x − 8 = 0, значит x = 8 / 2 = 4", "uk": "2·x − 8 = 0, отже x = 8 / 2 = 4", "en": "2·x − 8 = 0, so x = 8 / 2 = 4" }],
+      "prerequisites": ["mathematics.concept.addition", "mathematics.concept.subtraction", "mathematics.concept.multiplication", "mathematics.concept.division"],
+      "related": ["mathematics.concept.quadratic_equation", "mathematics.concept.rational_equation", "mathematics.concept.linear_system", "mathematics.concept.inequality"],
+      "rule_ids": ["mathematics.algebra.linear_root"]
+    },
+    {
+      "id": "mathematics.concept.quadratic_equation", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Квадратное уравнение", "uk": "Квадратне рівняння", "en": "Quadratic equation" },
+      "definition": { "ru": "Уравнение вида a·x² + b·x + c = 0. Корни находят через дискриминант D = b² − 4·a·c; по теореме Виета сумма корней равна −b/a, а произведение — c/a.", "uk": "Рівняння виду a·x² + b·x + c = 0. Корені знаходять через дискримінант D = b² − 4·a·c; за теоремою Вієта сума коренів дорівнює −b/a, а добуток — c/a.", "en": "An equation of the form a·x² + b·x + c = 0. Roots come from the discriminant D = b² − 4·a·c; by Vieta's formulas the sum of roots is −b/a and the product is c/a." },
+      "examples": [{ "ru": "x² − 7·x + 12 = 0: корни 3 и 4, их сумма 7, произведение 12", "uk": "x² − 7·x + 12 = 0: корені 3 і 4, їх сума 7, добуток 12", "en": "x² − 7·x + 12 = 0: roots 3 and 4, their sum is 7 and product is 12" }],
+      "prerequisites": ["mathematics.concept.linear_equation", "mathematics.concept.powers", "mathematics.concept.roots"],
+      "related": ["mathematics.concept.linear_equation", "mathematics.concept.rational_equation"],
+      "rule_ids": ["mathematics.algebra.quadratic_root_sum", "mathematics.algebra.quadratic_root_product"]
+    },
+    {
+      "id": "mathematics.concept.rational_equation", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Дробно-рациональное уравнение", "uk": "Дробово-раціональне рівняння", "en": "Rational equation" },
+      "definition": { "ru": "Уравнение с неизвестным в знаменателе. Сначала находят область допустимых значений (знаменатель не равен нулю), затем умножают обе части на общий знаменатель и проверяют найденные корни по ОДЗ.", "uk": "Рівняння з невідомим у знаменнику. Спершу знаходять область допустимих значень (знаменник не дорівнює нулю), потім множать обидві частини на спільний знаменник і перевіряють знайдені корені за ОДЗ.", "en": "An equation with the unknown in the denominator. First find the domain (the denominator is not zero), then multiply both sides by the common denominator and check the roots against the domain." },
+      "examples": [{ "ru": "2/(x − 2) = 1, ОДЗ: x ≠ 2; 2 = x − 2, значит x = 4", "uk": "2/(x − 2) = 1, ОДЗ: x ≠ 2; 2 = x − 2, отже x = 4", "en": "2/(x − 2) = 1, domain: x ≠ 2; 2 = x − 2, so x = 4" }],
+      "prerequisites": ["mathematics.concept.fractions", "mathematics.concept.linear_equation"],
+      "related": ["mathematics.concept.quadratic_equation"], "rule_ids": []
+    },
+    {
+      "id": "mathematics.concept.linear_system", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Система линейных уравнений", "uk": "Система лінійних рівнянь", "en": "System of linear equations" },
+      "definition": { "ru": "Несколько линейных уравнений с общими неизвестными. Решение — набор значений, который удовлетворяет каждому уравнению; его находят подстановкой или методом Гаусса (исключением переменных).", "uk": "Кілька лінійних рівнянь зі спільними невідомими. Розв'язок — набір значень, який задовольняє кожне рівняння; його знаходять підстановкою або методом Гаусса (виключенням змінних).", "en": "Several linear equations with shared unknowns. A solution is a set of values that satisfies every equation; it is found by substitution or Gaussian elimination." },
+      "examples": [{ "ru": "x + y = 5 и 2x − y = 1: решение x = 2, y = 3", "uk": "x + y = 5 і 2x − y = 1: розв'язок x = 2, y = 3", "en": "x + y = 5 and 2x − y = 1: the solution is x = 2, y = 3" }],
+      "prerequisites": ["mathematics.concept.linear_equation"], "related": ["mathematics.concept.inequality"], "rule_ids": []
+    },
+    {
+      "id": "mathematics.concept.inequality", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Неравенство", "uk": "Нерівність", "en": "Inequality" },
+      "definition": { "ru": "Запись со знаками <, >, ≤, ≥. Её решают как уравнение, но при умножении или делении на отрицательное число знак неравенства меняется на противоположный.", "uk": "Запис зі знаками <, >, ≤, ≥. Її розв'язують як рівняння, але при множенні або діленні на від'ємне число знак нерівності змінюється на протилежний.", "en": "A statement with signs <, >, ≤, ≥. Solve it like an equation, but multiplying or dividing by a negative number flips the inequality sign." },
+      "examples": [{ "ru": "5 − 2x > 1: −2x > −4, x < 2", "uk": "5 − 2x > 1: −2x > −4, x < 2", "en": "5 − 2x > 1: −2x > −4, x < 2" }],
+      "prerequisites": ["mathematics.concept.linear_equation"], "related": ["mathematics.concept.linear_system"], "rule_ids": []
+    },
+    {
+      "id": "mathematics.concept.arithmetic_progression", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Арифметическая прогрессия", "uk": "Арифметична прогресія", "en": "Arithmetic progression" },
+      "definition": { "ru": "Последовательность, в которой каждый следующий член получается прибавлением одной и той же разности d: a_n = a_1 + (n − 1)·d, а сумма первых n членов равна S_n = n·(a_1 + a_n)/2.", "uk": "Послідовність, у якій кожен наступний член утворюється додаванням однієї й тієї самої різниці d: a_n = a_1 + (n − 1)·d, а сума перших n членів дорівнює S_n = n·(a_1 + a_n)/2.", "en": "A sequence where each next term adds the same difference d: a_n = a_1 + (n − 1)·d, and the sum of the first n terms is S_n = n·(a_1 + a_n)/2." },
+      "examples": [{ "ru": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40", "uk": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40", "en": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40" }],
+      "prerequisites": ["mathematics.concept.addition", "mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.linear_equation"],
+      "rule_ids": ["mathematics.algebra.arithmetic_progression_term", "mathematics.algebra.arithmetic_progression_sum"]
+    },
+    {
+      "id": "mathematics.concept.quadratic_function", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Квадратичная функция", "uk": "Квадратична функція", "en": "Quadratic function" },
+      "definition": { "ru": "Функция вида y = a·x² + b·x + c при a ≠ 0; её график — парабола с вершиной при x_v = −b/(2a), а число корней уравнения y = 0 определяется дискриминантом D = b² − 4ac.", "uk": "Функція виду y = a·x² + b·x + c при a ≠ 0; її графік — парабола з вершиною при x_v = −b/(2a), а число коренів рівняння y = 0 визначає дискримінант D = b² − 4ac.", "en": "A function y = a·x² + b·x + c with a ≠ 0; its graph is a parabola with vertex at x_v = −b/(2a), and the discriminant D = b² − 4ac determines how many roots y = 0 has." },
+      "examples": [{ "ru": "y = x² − 6x: x_v = 6/2 = 3, при x = 3 значение y = 9 − 18 = −9", "uk": "y = x² − 6x: x_v = 6/2 = 3, при x = 3 значення y = 9 − 18 = −9", "en": "y = x² − 6x: x_v = 6/2 = 3, at x = 3 the value is y = 9 − 18 = −9" }],
+      "prerequisites": ["mathematics.concept.quadratic_equation", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.quadratic_equation"],
+      "rule_ids": ["mathematics.algebra.quadratic_function_value", "mathematics.algebra.quadratic_vertex_x", "mathematics.algebra.quadratic_discriminant"]
+    }
+  ]
+}

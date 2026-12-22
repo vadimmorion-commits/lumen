@@ -178,6 +178,92 @@
           "en": "The geometric mean of two numbers is the root of their product: between 4 and 9 it is 6."
         }
       }
+    },
+    {
+      "key": "math.sequences.geometric_term_n",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "n-й член геометрической прогрессии", "uk": "n-й член геометричної прогресії", "en": "n-th term of a geometric progression"},
+      "short": {
+        "ru": "Любой член геометрической прогрессии: b_n = b_1 · q^(n − 1).",
+        "uk": "Будь-який член геометричної прогресії: b_n = b_1 · q^(n − 1).",
+        "en": "Any term of a geometric progression: b_n = b_1 · q^(n − 1)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим член b_n по первому члену b_1, знаменателю q и номеру n.",
+          "uk": "Знаходимо член b_n за першим членом b_1, знаменником q і номером n.",
+          "en": "We find the term b_n from the first term b_1, the ratio q and the index n."
+        },
+        "why": {
+          "ru": "Каждый следующий член получается умножением предыдущего на q, поэтому до n-го члена нужно сделать n − 1 умножений: b_n = b_1 · q^(n − 1).",
+          "uk": "Кожен наступний член отримують множенням попереднього на q, тому до n-го члена потрібно зробити n − 1 множень: b_n = b_1 · q^(n − 1).",
+          "en": "Each term is the previous one multiplied by q, so reaching the n-th term takes n − 1 multiplications: b_n = b_1 · q^(n − 1)."
+        },
+        "formula": "b_n = b_1 * q ^ (n - 1)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "n-й член геометрической прогрессии считается по формуле b_n = b_1 * q ^ (n - 1).",
+          "uk": "n-й член геометричної прогресії обчислюється за формулою b_n = b_1 * q ^ (n - 1).",
+          "en": "The n-th term of a geometric progression follows b_n = b_1 * q ^ (n - 1)."
+        },
+        "micro_steps": [
+          {"ru": "Берём первый член b_1.", "uk": "Беремо перший член b_1.", "en": "Take the first term b_1."},
+          {"ru": "Возводим знаменатель в степень n − 1.", "uk": "Підносимо знаменник до степеня n − 1.", "en": "Raise the ratio to the power n − 1."},
+          {"ru": "Перемножаем — получаем b_n. Обратно: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1.", "uk": "Перемножуємо — отримуємо b_n. Назад: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1.", "en": "Multiply to get b_n. Inversely: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Геометрическая прогрессия — это проценты, которые начисляются на уже накопленное: b_1 · q · q · … ровно n − 1 раз.",
+          "uk": "Геометрична прогресія — це проценти, що нараховуються на вже накопичене: b_1 · q · q · … рівно n − 1 разів.",
+          "en": "A geometric progression is like compound interest: b_1 · q · q · … exactly n − 1 times."
+        }
+      }
+    },
+    {
+      "key": "math.sequences.geometric_sum_n",
+      "domain": "mathematics",
+      "topic": "sequences",
+      "title": {"ru": "Сумма первых n членов геометрической прогрессии", "uk": "Сума перших n членів геометричної прогресії", "en": "Sum of the first n terms of a geometric progression"},
+      "short": {
+        "ru": "Сумма первых n членов: S_n = (b_n · q − b_1) / (q − 1).",
+        "uk": "Сума перших n членів: S_n = (b_n · q − b_1) / (q − 1).",
+        "en": "The sum of the first n terms: S_n = (b_n · q − b_1) / (q − 1)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим сумму S_n по первому члену b_1, последнему члену b_n и знаменателю q.",
+          "uk": "Знаходимо суму S_n за першим членом b_1, останнім членом b_n і знаменником q.",
+          "en": "We find the sum S_n from the first term b_1, the last term b_n and the ratio q."
+        },
+        "why": {
+          "ru": "Если умножить сумму S = b_1 + b_2 + … + b_n на q и вычесть S, все средние члены сократятся и останется b_n · q − b_1; отсюда S_n = (b_n · q − b_1) / (q − 1). Это равно b_1 · (q^n − 1) / (q − 1).",
+          "uk": "Якщо помножити суму S = b_1 + b_2 + … + b_n на q і відняти S, усі середні члени скорочуються і залишається b_n · q − b_1; звідси S_n = (b_n · q − b_1) / (q − 1). Це дорівнює b_1 · (q^n − 1) / (q − 1).",
+          "en": "Multiplying the sum S by q and subtracting S cancels all middle terms, leaving b_n · q − b_1; hence S_n = (b_n · q − b_1) / (q − 1), which equals b_1 · (q^n − 1) / (q − 1)."
+        },
+        "formula": "S_n = (b_n * q - b_1) / (q - 1)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сумма первых n членов считается по формуле S_n = (b_n * q - b_1) / (q - 1).",
+          "uk": "Сума перших n членів обчислюється за формулою S_n = (b_n * q - b_1) / (q - 1).",
+          "en": "The sum of the first n terms follows S_n = (b_n * q - b_1) / (q - 1)."
+        },
+        "micro_steps": [
+          {"ru": "Если неизвестен b_n, сначала находим его по формуле n-го члена b_n = b_1 · q^(n − 1).", "uk": "Якщо невідомий b_n, спочатку знаходимо його за формулою n-го члена b_n = b_1 · q^(n − 1).", "en": "If b_n is unknown, first find it with b_n = b_1 · q^(n − 1)."},
+          {"ru": "Умножаем b_n на q и вычитаем b_1.", "uk": "Множимо b_n на q і віднімаємо b_1.", "en": "Multiply b_n by q and subtract b_1."},
+          {"ru": "Делим на q − 1 (при q ≠ 1) — получаем S_n.", "uk": "Ділимо на q − 1 (при q ≠ 1) — отримуємо S_n.", "en": "Divide by q − 1 (for q ≠ 1) to get S_n."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Сумма геометрической прогрессии — это всё, что накопили взносы: первый, второй, …, n-й вместе.",
+          "uk": "Сума геометричної прогресії — це все, що накопичили внески: перший, другий, …, n-й разом.",
+          "en": "The sum of a geometric progression is everything the contributions accumulated: first, second, …, n-th together."
+        }
+      }
     }
   ]
 }

@@ -137,6 +137,69 @@
       "expected_min_steps": 1,
       "expected_max_steps": 1,
       "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.cylinder_lateral_area",
+      "description": "Боковая поверхность цилиндра S_side = 2*pi*r*h",
+      "model": {
+        "problem_id": "golden-ster-cylinder-lateral-area",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry.cylinder",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }, { "symbol": "h", "value": 5 }],
+        "unknowns": [{ "symbol": "S_side" }],
+        "equations": [],
+        "requested_outputs": ["S_side"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S_side": "30*pi" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cylinder_lateral_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.sphere_surface_area",
+      "description": "Площадь поверхности сферы S = 4*pi*r^2",
+      "model": {
+        "problem_id": "golden-ster-sphere-surface-area",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "36*pi" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.sphere_surface_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.cone_slant_height",
+      "description": "Образующая конуса l = sqrt(r^2 + h^2)",
+      "model": {
+        "problem_id": "golden-ster-cone-slant-height",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry.cone",
+        "level": "basic",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }, { "symbol": "h", "value": 4 }],
+        "unknowns": [{ "symbol": "l" }],
+        "equations": [],
+        "requested_outputs": ["l"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "l": "5" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cone_slant_height"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

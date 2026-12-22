@@ -1,0 +1,99 @@
+{
+  "package_id": "chemistry.concepts.wave1",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "mole",
+  "source": "LUMEN chemistry concepts wave 5B",
+  "concepts": [
+    {
+      "id": "chemistry.mole.amount",
+      "domain": "chemistry",
+      "topic": "mole",
+      "title": { "ru": "Количество вещества и моль", "uk": "Кількість речовини і моль", "en": "Amount of substance and the mole" },
+      "definition": { "ru": "Моль — порция вещества, содержащая 6,02·10²³ частиц (постоянная Авогадро N_A). Количество вещества n связывает массу m, молярную массу M, число частиц N, объём газа V и молярный объём V_m: n = m / M, n = N / N_A, V = V_m · n, c = n / V.", "uk": "Моль — порція речовини, що містить 6,02·10²³ частинок (стала Авогадро N_A). Кількість речовини n пов'язує масу m, молярну масу M, число частинок N, об'єм газу V і молярний об'єм V_m: n = m / M, n = N / N_A, V = V_m · n, c = n / V.", "en": "A mole is a portion of substance containing 6.02·10²³ particles (Avogadro's constant N_A). Amount n links mass m, molar mass M, particle count N, gas volume V and molar volume V_m: n = m / M, n = N / N_A, V = V_m · n, c = n / V." },
+      "examples": [
+        { "ru": "36 г воды (M = 18 г/моль) — это n = 36 / 18 = 2 моль.", "uk": "36 г води (M = 18 г/моль) — це n = 36 / 18 = 2 моль.", "en": "36 g of water (M = 18 g/mol) is n = 36 / 18 = 2 mol." },
+        { "ru": "2 моль газа при молярном объёме 22,4 л/моль занимают 44,8 л.", "uk": "2 моль газу при молярному об'ємі 22,4 л/моль займають 44,8 л.", "en": "2 mol of gas at a molar volume of 22.4 L/mol occupy 44.8 L." }
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.solutions.concentration", "chemistry.stoichiometry.reaction"],
+      "rule_ids": [
+        "chemistry.mole.amount_from_mass",
+        "chemistry.mole.amount_from_particles",
+        "chemistry.mole.gas_volume",
+        "chemistry.mole.molar_concentration"
+      ],
+      "source": "LUMEN chemistry wave 5B"
+    },
+    {
+      "id": "chemistry.solutions.concentration",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": { "ru": "Растворы и концентрация", "uk": "Розчини і концентрація", "en": "Solutions and concentration" },
+      "definition": { "ru": "Массовая доля w показывает, сколько процентов массы раствора приходится на растворённое вещество: w = m_solute · 100 / m_solution. Молярная концентрация c = n / V, или c = m / (M · V). При разбавлении количество вещества не меняется, поэтому c1 · V1 = c2 · V2.", "uk": "Масова частка w показує, скільки відсотків маси розчину припадає на розчинену речовину: w = m_solute · 100 / m_solution. Молярна концентрація c = n / V, або c = m / (M · V). При розбавленні кількість речовини не змінюється, тому c1 · V1 = c2 · V2.", "en": "Mass fraction w shows what percent of the solution's mass is the solute: w = m_solute · 100 / m_solution. Molar concentration is c = n / V, or c = m / (M · V). Dilution keeps the amount of solute constant, so c1 · V1 = c2 · V2." },
+      "examples": [
+        { "ru": "5 г соли в 100 г раствора — w = 5 %.", "uk": "5 г солі в 100 г розчину — w = 5 %.", "en": "5 g of salt in 100 g of solution gives w = 5 %." },
+        { "ru": "2 моль вещества в 2 л раствора — c = 1 моль/л.", "uk": "2 моль речовини в 2 л розчину — c = 1 моль/л.", "en": "2 mol of solute in 2 L of solution gives c = 1 mol/L." }
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": [
+        "chemistry.solutions.mass_fraction",
+        "chemistry.solutions.molar_concentration_from_mass",
+        "chemistry.solutions.dilution"
+      ],
+      "source": "LUMEN chemistry wave 5B"
+    },
+    {
+      "id": "chemistry.stoichiometry.reaction",
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "title": { "ru": "Стехиометрия: расчёты по уравнению реакции", "uk": "Стехіометрія: розрахунки за рівнянням реакції", "en": "Stoichiometry: calculations from a reaction equation" },
+      "definition": { "ru": "По уравнению реакции количества веществ относятся как их коэффициенты: n2 = n1 · k2 / k1. Зная молярные массы, можно переходить от масс к количествам и обратно: m2 = m1 · M2 · k2 / (M1 · k1).", "uk": "За рівнянням реакції кількості речовин відносяться як їхні коефіцієнти: n2 = n1 · k2 / k1. Знаючи молярні маси, можна переходити від мас до кількостей і назад: m2 = m1 · M2 · k2 / (M1 · k1).", "en": "In a balanced reaction, amounts relate as their coefficients: n2 = n1 · k2 / k1. With molar masses you can convert between masses and amounts: m2 = m1 · M2 · k2 / (M1 · k1)." },
+      "examples": [
+        { "ru": "Если в реакции 2H₂ + O₂ → 2H₂O сгорело 2 моль H₂, то кислорода нужно 1 моль.", "uk": "Якщо в реакції 2H₂ + O₂ → 2H₂O згоріло 2 моль H₂, то кисню потрібно 1 моль.", "en": "If 2 mol of H₂ burns in 2H₂ + O₂ → 2H₂O, then 1 mol of oxygen is needed." }
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.gases.state_change"],
+      "rule_ids": [
+        "chemistry.stoichiometry.amount_ratio",
+        "chemistry.stoichiometry.mass_ratio",
+        "chemistry.stoichiometry.volume_ratio"
+      ],
+      "source": "LUMEN chemistry wave 5B"
+    },
+    {
+      "id": "chemistry.gases.state_change",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": { "ru": "Газовые законы для химических расчётов", "uk": "Газові закони для хімічних розрахунків", "en": "Gas laws for chemistry calculations" },
+      "definition": { "ru": "При постоянной температуре объём газа обратно пропорционален давлению (закон Бойля—Мариотта): V2 = V1 · P1 / P2. При постоянном давлении объём пропорционален абсолютной температуре (закон Гей-Люссака): V2 = V1 · T2 / T1. При постоянном объёме давление пропорционально температуре (закон Шарля): P2 = P1 · T2 / T1.", "uk": "При сталій температурі об'єм газу обернено пропорційний тиску (закон Бойля—Маріотта): V2 = V1 · P1 / P2. При сталому тиску об'єм пропорційний абсолютній температурі (закон Гей-Люссака): V2 = V1 · T2 / T1. При сталому об'ємі тиск пропорційний температурі (закон Шарля): P2 = P1 · T2 / T1.", "en": "At constant temperature, gas volume is inversely proportional to pressure (Boyle–Mariotte): V2 = V1 · P1 / P2. At constant pressure, volume is proportional to absolute temperature (Gay-Lussac): V2 = V1 · T2 / T1. At constant volume, pressure is proportional to temperature (Charles): P2 = P1 · T2 / T1." },
+      "examples": [
+        { "ru": "2 л газа при 100 кПа сжали до 200 кПа — объём стал 1 л.", "uk": "2 л газу при 100 кПа стиснули до 200 кПа — об'єм став 1 л.", "en": "2 L of gas at 100 kPa compressed to 200 kPa becomes 1 L." }
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": [
+        "chemistry.gases.isothermal",
+        "chemistry.gases.isobaric",
+        "chemistry.gases.isochoric"
+      ],
+      "source": "LUMEN chemistry wave 5B"
+    },
+    {
+      "id": "chemistry.classes.oxides",
+      "domain": "chemistry",
+      "topic": "classes",
+      "title": { "ru": "Классы неорганических веществ и массовая доля элемента", "uk": "Класи неорганічних речовин і масова частка елемента", "en": "Classes of inorganic substances and mass fraction of an element" },
+      "definition": { "ru": "Оксиды, кислоты, основания и соли — основные классы неорганических веществ. Массовая доля элемента в веществе w = A_r · 100 / M, где A_r — молярная масса атомов элемента в формуле вещества, M — молярная масса всего вещества.", "uk": "Оксиди, кислоти, основи і солі — основні класи неорганічних речовин. Масова частка елемента в речовині w = A_r · 100 / M, де A_r — молярна маса атомів елемента у формулі речовини, M — молярна маса всієї речовини.", "en": "Oxides, acids, bases and salts are the main classes of inorganic substances. The mass fraction of an element is w = A_r · 100 / M, where A_r is the molar mass of the element's atoms in the formula and M is the molar mass of the whole substance." },
+      "examples": [
+        { "ru": "В воде H₂O массовая доля водорода w = 2·1 · 100 / 18 ≈ 11,1 %.", "uk": "У воді H₂O масова частка водню w = 2·1 · 100 / 18 ≈ 11,1 %.", "en": "In water H₂O the mass fraction of hydrogen is w = 2·1 · 100 / 18 ≈ 11.1 %." }
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": ["chemistry.classes.element_mass_fraction", "chemistry.classes.element_mass_in_portion"],
+      "source": "LUMEN chemistry wave 5B"
+    }
+  ]
+}

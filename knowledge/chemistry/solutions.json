@@ -1,0 +1,107 @@
+{
+  "package_id": "chemistry.solutions",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "solutions",
+  "source": "LUMEN chemistry wave 5A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.solutions.mass_fraction",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Массовая доля растворённого вещества",
+      "description": "Массовая доля показывает, сколько процентов массы раствора составляет растворённое вещество: w = m_solute * 100 / m_solution.",
+      "inputs": [
+        {"symbol": "m_solute", "type": "scalar", "dimension": "mass", "description": "Масса растворённого вещества"},
+        {"symbol": "m_solution", "type": "scalar", "dimension": "mass", "description": "Масса раствора"}
+      ],
+      "outputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "1", "description": "Массовая доля, %"}
+      ],
+      "expression": "w = m_solute * 100 / m_solution",
+      "preconditions": ["m_solute > 0", "m_solution > 0"],
+      "constraints": ["m_solution != 0"],
+      "inverse_forms": ["m_solute = w * m_solution / 100", "m_solution = m_solute * 100 / w"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.mass_fraction",
+      "explanation_data": {"formula": "w = m_solute * 100 / m_solution"},
+      "golden_examples": [
+        {"name": "5 г соли в 100 г раствора", "inputs": {"m_solute": 5, "m_solution": 100}, "expected": {"w": 5}},
+        {"name": "20 г соли в 250 г раствора", "inputs": {"m_solute": 20, "m_solution": 250}, "expected": {"w": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.molar_concentration_from_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Молярная концентрация через массу",
+      "description": "Молярная концентрация раствора равна массе вещества, делённой на произведение его молярной массы и объёма раствора: c = m / (M * V).",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса растворённого вещества"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём раствора"}
+      ],
+      "outputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация"}
+      ],
+      "expression": "c = m / (M * V)",
+      "preconditions": ["m > 0", "M > 0", "V > 0"],
+      "constraints": ["M != 0", "V != 0"],
+      "inverse_forms": ["m = c * M * V", "M = m / (c * V)", "V = m / (c * M)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.molar_concentration_from_mass",
+      "explanation_data": {"formula": "c = m / (M * V)"},
+      "golden_examples": [
+        {"name": "20 г при M = 100 г/моль в 2 л", "inputs": {"m": 20, "M": 100, "V": 2}, "expected": {"c": "0.1"}},
+        {"name": "40 г при M = 40 г/моль в 1 л", "inputs": {"m": 40, "M": 40, "V": 1}, "expected": {"c": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.dilution",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Разбавление раствора",
+      "description": "При разбавлении количество растворённого вещества не меняется: c1 * V1 = c2 * V2, откуда c2 = c1 * V1 / V2.",
+      "inputs": [
+        {"symbol": "c1", "type": "scalar", "dimension": "amount/length^3", "description": "Начальная концентрация"},
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Начальный объём раствора"},
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Конечный объём раствора"}
+      ],
+      "outputs": [
+        {"symbol": "c2", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация после разбавления"}
+      ],
+      "expression": "c2 = c1 * V1 / V2",
+      "preconditions": ["c1 > 0", "V1 > 0", "V2 > 0"],
+      "constraints": ["c1 != 0", "V1 != 0", "V2 != 0"],
+      "inverse_forms": ["c1 = c2 * V2 / V1", "V1 = c2 * V2 / c1", "V2 = c1 * V1 / c2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.dilution",
+      "explanation_data": {"formula": "c2 = c1 * V1 / V2"},
+      "golden_examples": [
+        {"name": "1000 → ? при V1 = 0,1 л, V2 = 1 л", "inputs": {"c1": 1000, "V1": "0.1", "V2": 1}, "expected": {"c2": 100}},
+        {"name": "100 → ? при V1 = 0,5 л, V2 = 2 л", "inputs": {"c1": 100, "V1": "0.5", "V2": 2}, "expected": {"c2": 25}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

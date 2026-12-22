@@ -861,9 +861,81 @@
       similar_topic_filter: 'Topic',
     },
   };
+
+  const SCENE_TEXT = {
+    ru: {
+      mode_scenes: 'Сцены-шаблоны',
+      scenes_title: 'Сцены-шаблоны',
+      scenes_eyebrow: 'Геометрия на рисунке',
+      scenes_lead: 'Выберите чертёж, отметьте что дано и что найти — LUMEN нарисует подписи и решит задачу с проверкой.',
+      scenes_back: 'К сценам',
+      scenes_count: 'Сценариев: {count}',
+      scenes_given: 'Дано',
+      scenes_find: 'Найти',
+      scenes_target_label: 'Что найти',
+      scenes_given_hint: 'Измените значения — рисунок и решение пересчитаются.',
+      scenes_solve: 'Решить',
+      scenes_value_error: 'Введите положительное число для {symbol}',
+      scenes_not_found: 'Сцена не найдена.',
+      scenes_empty: 'Сцен пока нет.',
+      scenes_subject_planimetry: 'Планиметрия',
+      scenes_subject_stereometry: 'Стереометрия',
+      scenes_aria: 'Чертёж сцены: {title}',
+      scenes_open: 'Открыть сцену',
+      scenes_notes: 'Правила сцены',
+      scenes_value_unknown: '?',
+    },
+    uk: {
+      mode_scenes: 'Сцени-шаблони',
+      scenes_title: 'Сцени-шаблони',
+      scenes_eyebrow: 'Геометрія на рисунку',
+      scenes_lead: 'Виберіть креслення, позначте що дано і що знайти — LUMEN намалює підписи і розв’яже задачу з перевіркою.',
+      scenes_back: 'До сцен',
+      scenes_count: 'Сценаріїв: {count}',
+      scenes_given: 'Дано',
+      scenes_find: 'Знайти',
+      scenes_target_label: 'Що знайти',
+      scenes_given_hint: 'Змініть значення — рисунок і розв’язок перерахуються.',
+      scenes_solve: 'Розв’язати',
+      scenes_value_error: 'Введіть додатне число для {symbol}',
+      scenes_not_found: 'Сцену не знайдено.',
+      scenes_empty: 'Сцен поки немає.',
+      scenes_subject_planimetry: 'Планіметрія',
+      scenes_subject_stereometry: 'Стереометрія',
+      scenes_aria: 'Креслення сцени: {title}',
+      scenes_open: 'Відкрити сцену',
+      scenes_notes: 'Правила сцени',
+      scenes_value_unknown: '?',
+    },
+    en: {
+      mode_scenes: 'Scene templates',
+      scenes_title: 'Scene templates',
+      scenes_eyebrow: 'Geometry on a drawing',
+      scenes_lead: 'Pick a drawing, mark what is given and what to find — LUMEN labels the figure and solves the problem with verification.',
+      scenes_back: 'Back to scenes',
+      scenes_count: 'Scenarios: {count}',
+      scenes_given: 'Given',
+      scenes_find: 'Find',
+      scenes_target_label: 'What to find',
+      scenes_given_hint: 'Change the values — the drawing and the solution are recalculated.',
+      scenes_solve: 'Solve',
+      scenes_value_error: 'Enter a positive number for {symbol}',
+      scenes_not_found: 'Scene not found.',
+      scenes_empty: 'No scenes yet.',
+      scenes_subject_planimetry: 'Planimetry',
+      scenes_subject_stereometry: 'Stereometry',
+      scenes_aria: 'Scene drawing: {title}',
+      scenes_open: 'Open scene',
+      scenes_notes: 'Scene rules',
+      scenes_value_unknown: '?',
+    },
+  };
   Object.assign(TEXT.ru, CUSTOM_TEXT.ru);
   Object.assign(TEXT.uk, CUSTOM_TEXT.uk);
   Object.assign(TEXT.en, CUSTOM_TEXT.en);
+  Object.assign(TEXT.ru, SCENE_TEXT.ru);
+  Object.assign(TEXT.uk, SCENE_TEXT.uk);
+  Object.assign(TEXT.en, SCENE_TEXT.en);
 
   const ICONS = {
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/><path d="M10 19v-4.5h4V19"/></svg>',
@@ -1657,6 +1729,10 @@
       base = { model: target.model };
     } else if (target && target.problemId) {
       base = { problem_id: target.problemId, params: target.params || {} };
+    } else if (target && target.scene) {
+      base = { scene_id: target.scene.sceneId, findable: target.scene.findableId };
+      if (target.scene.given) base.given = target.scene.given;
+      if (target.scene.equations !== undefined) base.equations = target.scene.equations;
     } else {
       base = { example_id: target ? target.exampleId : null };
     }
@@ -1675,6 +1751,7 @@
     if (parts[0] === 'concept' && parts[1]) return { name: 'concept', id: parts[1] };
     if (parts[0] === 'custom') return parts[1] ? { name: 'customProblem', id: parts[1] } : { name: 'custom' };
     if (parts[0] === 'problems') return parts[1] ? { name: 'problem', id: parts[1] } : { name: 'problems' };
+    if (parts[0] === 'scenes') return parts[1] ? { name: 'scene', id: parts[1] } : { name: 'scenes' };
     return { name: 'notfound' };
   }
 
@@ -1683,6 +1760,7 @@
     if (route.name === 'concept') return 'concepts';
     if (route.name === 'custom' || route.name === 'customProblem') return 'tasks';
     if (route.name === 'problems' || route.name === 'problem') return 'tasks';
+    if (route.name === 'scenes' || route.name === 'scene') return 'tasks';
     if (route.name === 'home' || route.name === 'tasks' || route.name === 'train' || route.name === 'concepts') return route.name;
     return '';
   }
@@ -2407,6 +2485,7 @@
     }
     if (!alive()) return;
     drawAnswer(answerSlot, solve, source);
+    if (typeof source.onSolved === 'function') source.onSolved(solve);
 
     const solved = solve.verification_status !== 'not_solved';
     const trainCta = source.exampleId
@@ -2418,6 +2497,7 @@
       model: source.model || null,
       problemId: source.problemId || null,
       params: source.params || null,
+      scene: source.scene || null,
       alive,
     };
 
@@ -2845,6 +2925,7 @@
   function modeTabs(active) {
     const tabs = [
       { id: 'formulas', href: '#/custom', label: t('mode_formulas') },
+      { id: 'scenes', href: '#/scenes', label: t('mode_scenes') },
       { id: 'similar', href: '#/problems', label: t('mode_similar') },
     ];
     return h('nav', { class: 'mode-tabs', 'aria-label': t('custom_title') },
@@ -3345,6 +3426,294 @@
         backLabel: t('similar_back'),
         topNode: modeTabs('similar'),
         middleNode: buildProblemPanel(),
+      };
+      renderSolutionView({ view: env.view, alive: env.alive }, source);
+    }
+
+    openSolution();
+  }
+
+  /* Geometry scenes: #/scenes and #/scene/:id */
+
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+
+  function svgNode(tag, attrs, ...children) {
+    const node = document.createElementNS(SVG_NS, tag);
+    Object.entries(attrs || {}).forEach(([key, value]) => {
+      if (value === null || value === undefined || value === false) return;
+      node.setAttribute(key, String(value));
+    });
+    children.forEach((child) => {
+      (Array.isArray(child) ? child : [child]).forEach((item) => {
+        if (item === null || item === undefined || item === false) return;
+        node.append(item);
+      });
+    });
+    return node;
+  }
+
+  function sceneGroups() {
+    const scenes = state.boot && state.boot.scenes;
+    return scenes && Array.isArray(scenes.topics) ? scenes.topics : [];
+  }
+
+  function findScene(id) {
+    for (const group of sceneGroups()) {
+      for (const scene of group.scenes || []) {
+        if (scene.scene_id === id) return { scene, group };
+      }
+    }
+    return null;
+  }
+
+  function sceneSubjectLabel(subject) {
+    return subject === 'stereometry' ? t('scenes_subject_stereometry') : t('scenes_subject_planimetry');
+  }
+
+  function sceneNumber(value) {
+    const raw = String(value === null || value === undefined ? '' : value).replace(',', '.').trim();
+    if (!raw) return null;
+    const num = Number(raw);
+    return Number.isFinite(num) ? num : null;
+  }
+
+  function sceneGivenValues(findable) {
+    const given = (findable && findable.given) || {};
+    const result = {};
+    Object.keys(given).forEach((symbol) => { result[symbol] = String(given[symbol]); });
+    return result;
+  }
+
+  function sceneMeasureState(scene, findable, givenValues, solvedValues) {
+    return (scene.measures || []).map((measure) => {
+      const symbol = measure.symbol;
+      let value = null;
+      let kind = 'other';
+      if (symbol === findable.symbol) {
+        const solved = solvedValues ? solvedValues[symbol] : undefined;
+        if (solved !== undefined && solved !== null) {
+          value = formatValue(solved);
+          kind = 'solved';
+        } else {
+          value = t('scenes_value_unknown');
+          kind = 'find';
+        }
+      } else if (givenValues && givenValues[symbol] !== undefined && givenValues[symbol] !== null && givenValues[symbol] !== '') {
+        value = String(givenValues[symbol]);
+        kind = 'given';
+      }
+      return { measure, symbol, value, kind };
+    });
+  }
+
+  function renderSceneSvg(scene, findable, givenValues, solvedValues) {
+    const view = scene.view || { width: 420, height: 300 };
+    const svg = svgNode('svg', {
+      class: 'scene-svg',
+      viewBox: '0 0 ' + view.width + ' ' + view.height,
+      role: 'img',
+      'aria-label': tf('scenes_aria', { title: localized(scene.title) }),
+    });
+    (scene.shapes || []).forEach((shape) => {
+      const cls = 'scene-shape' + (shape.dashed ? ' scene-shape--aux' : '');
+      if (shape.kind === 'circle') {
+        svg.append(svgNode('circle', { class: cls, cx: shape.cx, cy: shape.cy, r: shape.r }));
+      } else if (shape.kind === 'segment' && (shape.points || []).length >= 2) {
+        const a = shape.points[0];
+        const b = shape.points[1];
+        svg.append(svgNode('line', { class: cls, x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
+      } else if (shape.kind === 'polygon' && (shape.points || []).length >= 2) {
+        svg.append(svgNode('polygon', {
+          class: cls,
+          points: shape.points.map((point) => point.x + ',' + point.y).join(' '),
+        }));
+      }
+    });
+    (scene.labels || []).forEach((label) => {
+      svg.append(svgNode('text', {
+        class: 'scene-label',
+        x: label.at ? label.at.x : 0,
+        y: label.at ? label.at.y : 0,
+        'text-anchor': label.anchor || 'middle',
+        'font-size': label.size || 15,
+      }, label.text));
+    });
+    sceneMeasureState(scene, findable, givenValues, solvedValues).forEach((entry) => {
+      const at = entry.measure.at;
+      if (!at || entry.value === null) return;
+      svg.append(svgNode('text', {
+        class: 'scene-value scene-value--' + entry.kind,
+        x: at.x,
+        y: at.y,
+        'text-anchor': 'middle',
+      }, entry.symbol + ' = ' + entry.value));
+    });
+    return svg;
+  }
+
+  function renderScenesScreen({ view }) {
+    document.title = 'LUMEN — ' + t('scenes_title');
+    const cards = [];
+    sceneGroups().forEach((group) => {
+      (group.scenes || []).forEach((scene) => {
+        const findables = scene.findable || [];
+        const first = findables[0] || { symbol: '', given: {} };
+        cards.push(h('a', { class: 'card scene-card', href: '#/scene/' + encodeURIComponent(scene.scene_id) },
+          h('div', { class: 'scene-card__thumb', 'aria-hidden': 'true' },
+            renderSceneSvg(scene, first, sceneGivenValues(first), null)),
+          h('div', { class: 'scene-card__body' },
+            h('span', { class: 'scene-badge' }, sceneSubjectLabel(scene.subject)),
+            h('h3', { class: 'scene-card__title' }, localized(scene.title)),
+            h('p', { class: 'scene-card__desc' }, localized(scene.description)),
+            h('span', { class: 'muted scene-card__count' }, tf('scenes_count', { count: findables.length })),
+          ),
+        ));
+      });
+    });
+    view.replaceChildren(h('div', { class: 'screen scenes-screen' },
+      h('header', { class: 'page-head' },
+        h('p', { class: 'eyebrow' }, t('scenes_eyebrow')),
+        h('h2', { class: 'page-title' }, t('scenes_title')),
+        h('p', { class: 'page-lead' }, t('scenes_lead')),
+      ),
+      modeTabs('scenes'),
+      cards.length
+        ? h('div', { class: 'scene-grid' }, cards)
+        : h('div', { class: 'card problem-empty' }, h('p', null, t('scenes_empty'))),
+    ));
+  }
+
+  function renderSceneScreen(env, id) {
+    document.title = 'LUMEN — ' + t('scenes_title');
+    const found = findScene(id);
+    if (!found || !(found.scene.findable || []).length) {
+      env.view.replaceChildren(h('div', { class: 'screen scenes-screen' },
+        h('header', { class: 'page-head' },
+          h('a', { class: 'back-link', href: '#/scenes' }, icon('arrowLeft'), t('scenes_back')),
+          h('h2', { class: 'page-title' }, t('scenes_title')),
+        ),
+        h('div', { class: 'card problem-empty' },
+          h('p', null, t(found ? 'scenes_empty' : 'scenes_not_found')),
+          h('a', { class: 'button button--primary', href: '#/scenes' }, t('scenes_back')),
+        ),
+      ));
+      return;
+    }
+    const scene = found.scene;
+    const findables = scene.findable;
+    const drafts = new Map();
+    let activeId = findables[0].id;
+    let solvedValues = null;
+    let svgSlotRef = null;
+    let errorSlotRef = null;
+
+    function activeFindable() {
+      return findables.find((item) => item.id === activeId) || findables[0];
+    }
+
+    function currentInputs(findable) {
+      if (!drafts.has(findable.id)) drafts.set(findable.id, sceneGivenValues(findable));
+      return drafts.get(findable.id);
+    }
+
+    function refreshFigure(findable, inputs) {
+      if (!svgSlotRef) return;
+      svgSlotRef.replaceChildren(renderSceneSvg(scene, findable, inputs, solvedValues));
+    }
+
+    function buildPanel(findable, inputs) {
+      const svgSlot = h('div', { class: 'scene-figure' },
+        renderSceneSvg(scene, findable, inputs, solvedValues));
+      const errorSlot = h('p', { class: 'scene-error', role: 'alert' });
+      svgSlotRef = svgSlot;
+      errorSlotRef = errorSlot;
+      const fields = Object.keys(findable.given || {}).map((symbol) => {
+        const inputId = 'scene-given-' + findable.id + '-' + symbol;
+        const input = h('input', {
+          class: 'scene-input',
+          type: 'number',
+          step: 'any',
+          min: '0',
+          id: inputId,
+          value: inputs[symbol],
+          onInput: (event) => {
+            inputs[symbol] = event.target.value;
+            refreshFigure(findable, inputs);
+          },
+          onChange: () => openSolution(),
+        });
+        return h('div', { class: 'input-field scene-given__field' },
+          h('label', { for: inputId }, symbol),
+          input,
+        );
+      });
+      const chips = findables.map((item) => chipButton(localized(item.label), item.id === findable.id, () => {
+        if (item.id === activeId) return;
+        activeId = item.id;
+        solvedValues = null;
+        openSolution();
+      }));
+      return h('section', { class: 'card scene-panel' },
+        svgSlot,
+        h('div', { class: 'scene-panel__side' },
+          h('h3', { class: 'section-title-sm' }, t('scenes_target_label')),
+          h('div', { class: 'chip-row scene-targets', role: 'group' }, chips),
+          h('h3', { class: 'section-title-sm' }, t('scenes_given')),
+          h('div', { class: 'scene-given' }, fields),
+          h('p', { class: 'muted scene-hint' }, t('scenes_given_hint')),
+          errorSlot,
+          h('button', {
+            class: 'button button--primary scene-solve',
+            type: 'button',
+            onClick: () => openSolution(),
+          }, icon('spark'), t('scenes_solve')),
+        ),
+      );
+    }
+
+    function openSolution() {
+      const findable = activeFindable();
+      const inputs = currentInputs(findable);
+      const numeric = {};
+      let error = '';
+      Object.keys(inputs).forEach((symbol) => {
+        if (error) return;
+        const value = sceneNumber(inputs[symbol]);
+        if (value === null || value <= 0) {
+          error = tf('scenes_value_error', { symbol });
+        } else {
+          numeric[symbol] = value;
+        }
+      });
+      if (error) {
+        if (errorSlotRef) errorSlotRef.textContent = error;
+        return;
+      }
+      solvedValues = null;
+      const source = {
+        scene: {
+          sceneId: scene.scene_id,
+          findableId: findable.id,
+          given: numeric,
+          equations: findable.equations || [],
+        },
+        title: localized(scene.title),
+        topic: found.group.topic || scene.topic,
+        statement: {
+          knowns: Object.keys(numeric).map((symbol) => ({ symbol, value: numeric[symbol] })),
+          equations: (findable.equations || []).slice(),
+          requested_outputs: [findable.symbol],
+          unknowns: [{ symbol: findable.symbol }],
+        },
+        backHref: '#/scenes',
+        backLabel: t('scenes_back'),
+        topNode: modeTabs('scenes'),
+        middleNode: buildPanel(findable, inputs),
+        onSolved: (solve) => {
+          const solution = ((solve.candidate || {}).solutions || [])[0];
+          solvedValues = solution && solution.values ? solution.values : null;
+          refreshFigure(activeFindable(), currentInputs(activeFindable()));
+        },
       };
       renderSolutionView({ view: env.view, alive: env.alive }, source);
     }
@@ -4457,6 +4826,12 @@
         break;
       case 'problem':
         renderProblemScreen(ctx, route.id);
+        break;
+      case 'scenes':
+        renderScenesScreen(ctx);
+        break;
+      case 'scene':
+        renderSceneScreen(ctx, route.id);
         break;
       case 'train':
         renderTrainScreen(ctx, route.id);

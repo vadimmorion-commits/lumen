@@ -1,0 +1,202 @@
+{
+  "package_id": "physics.explanations.mechanics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "mechanics",
+  "source": "LUMEN physics explanations wave 4A",
+  "templates": [
+    {
+      "key": "physics.mechanics.speed", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Скорость отвечает на вопрос «сколько метров пути приходится на одну секунду». Делим путь {s} на время {t} и узнаём, сколько метров проходит тело за секунду.", "uk": "Швидкість відповідає на питання «скільки метрів шляху припадає на одну секунду». Ділимо шлях {s} на час {t} і дізнаємося, скільки метрів проходить тіло за секунду.", "en": "Speed answers 'how many metres of path per second'. Divide the path {s} by the time {t} to learn how many metres the body covers each second." },
+        "why": { "ru": "При равномерном движении путь и время растут пропорционально: за вдвое большее время тело проходит вдвое больший путь. Отношение s/t постоянно — это и есть скорость. Размерность: метр / секунда.", "uk": "При рівномірному русі шлях і час зростають пропорційно: за вдвічі більший час тіло проходить удвічі більший шлях. Відношення s/t стале — це і є швидкість. Розмірність: метр / секунда.", "en": "In uniform motion path and time grow proportionally: twice the time means twice the path. The ratio s/t is constant — that is the speed. Its dimension is metre per second." }
+      },
+      "title": { "ru": "Скорость равномерного движения", "uk": "Швидкість рівномірного руху", "en": "Speed of uniform motion" },
+      "short": { "ru": "Делим путь на время: v = s / t.", "uk": "Ділимо шлях на час: v = s / t.", "en": "Divide the path by the time: v = s / t." },
+      "detailed": {
+        "what": { "ru": "Находим скорость равномерного движения: {result_symbol} = {s} / {t}.", "uk": "Знаходимо швидкість рівномірного руху: {result_symbol} = {s} / {t}.", "en": "Find the speed of uniform motion: {result_symbol} = {s} / {t}." },
+        "why": { "ru": "Скорость показывает путь за единицу времени. При равномерном движении путь пропорционален времени, поэтому скорость равна отношению пути ко времени.", "uk": "Швидкість показує шлях за одиницю часу. При рівномірному русі шлях пропорційний часу, тому швидкість дорівнює відношенню шляху до часу.", "en": "Speed shows the path per unit of time. In uniform motion the path is proportional to time, so speed is the path divided by the time." },
+        "formula": "v = s / t",
+        "substitution": "{s} / {t} = {result_value}",
+        "result": { "ru": "Скорость равна {result_value} (в единицах СИ — м/с).", "uk": "Швидкість дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The speed is {result_value} (SI units — m/s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему скорость — это именно путь, делённый на время.", "uk": "Розберемо, чому швидкість — це саме шлях, поділений на час.", "en": "Let us see why speed is the path divided by the time." },
+        "micro_steps": [
+          { "ru": "За время {t} тело проходит путь {s}. Значит, за одну секунду оно проходит {s}/{t} метров.", "uk": "За час {t} тіло проходить шлях {s}. Отже, за одну секунду воно проходить {s}/{t} метрів.", "en": "In time {t} the body covers path {s}. So in one second it covers {s}/{t} metres." },
+          { "ru": "Скорость и есть число метров за секунду, поэтому v = s/t с размерностью м/с.", "uk": "Швидкість і є числом метрів за секунду, тому v = s/t з розмірністю м/с.", "en": "Speed is exactly the number of metres per second, so v = s/t with dimension m/s." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.distance", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Каждую секунду тело проходит {v} метров. За {t} секунд оно пройдёт {v} метров {t} раз — то есть {v} · {t}.", "uk": "Кожної секунди тіло проходить {v} метрів. За {t} секунд воно пройде {v} метрів {t} разів — тобто {v} · {t}.", "en": "Each second the body covers {v} metres. In {t} seconds it will cover {v} metres {t} times — that is {v} · {t}." },
+        "why": { "ru": "Путь при постоянной скорости прямо пропорционален времени: s = v·t. Это та же формула скорости v = s/t, только выраженная относительно пути.", "uk": "Шлях за сталої швидкості прямо пропорційний часу: s = v·t. Це та сама формула швидкості v = s/t, лише виражена відносно шляху.", "en": "At constant speed the path is directly proportional to time: s = v·t. It is the same speed formula v = s/t solved for the path." }
+      },
+      "title": { "ru": "Путь при равномерном движении", "uk": "Шлях при рівномірному русі", "en": "Distance in uniform motion" },
+      "short": { "ru": "Умножаем скорость на время: s = v · t.", "uk": "Множимо швидкість на час: s = v · t.", "en": "Multiply speed by time: s = v · t." },
+      "detailed": {
+        "what": { "ru": "Находим путь при равномерном движении: {result_symbol} = {v} · {t}.", "uk": "Знаходимо шлях при рівномірному русі: {result_symbol} = {v} · {t}.", "en": "Find the distance in uniform motion: {result_symbol} = {v} · {t}." },
+        "why": { "ru": "Скорость показывает, сколько метров проходится за секунду. Чтобы получить весь путь, умножаем скорость на число секунд.", "uk": "Швидкість показує, скільки метрів проходиться за секунду. Щоб отримати весь шлях, множимо швидкість на кількість секунд.", "en": "Speed shows how many metres are covered per second. To get the whole path, multiply speed by the number of seconds." },
+        "formula": "s = v · t",
+        "substitution": "{v} · {t} = {result_value}",
+        "result": { "ru": "Путь равен {result_value} (в единицах СИ — м).", "uk": "Шлях дорівнює {result_value} (в одиницях СІ — м).", "en": "The distance is {result_value} (SI units — m)." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, откуда берётся путь как произведение скорости на время.", "uk": "Покажемо, звідки береться шлях як добуток швидкості на час.", "en": "Let us see why distance is speed times time." },
+        "micro_steps": [
+          { "ru": "За одну секунду тело проходит {v} метров.", "uk": "За одну секунду тіло проходить {v} метрів.", "en": "In one second the body covers {v} metres." },
+          { "ru": "Таких секунд {t}, поэтому путь равен {v} · {t} метров.", "uk": "Таких секунд {t}, тому шлях дорівнює {v} · {t} метрів.", "en": "There are {t} such seconds, so the path is {v} · {t} metres." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.time_from_distance", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Сколько раз путь {s} содержит в себе «секундный» отрезок {v}? Ровно {s} / {v} раз — столько секунд и едем.", "uk": "Скільки разів шлях {s} містить у собі «секундний» відрізок {v}? Рівно {s} / {v} разів — стільки секунд і їдемо.", "en": "How many times does the path {s} contain the 'one-second' segment {v}? Exactly {s} / {v} times — that many seconds." },
+        "why": { "ru": "Время — это путь, делённый на скорость: t = s/v. Формула следует из v = s/t, если выразить время.", "uk": "Час — це шлях, поділений на швидкість: t = s/v. Формула випливає з v = s/t, якщо виразити час.", "en": "Time is the path divided by the speed: t = s/v. It follows from v = s/t solved for time." }
+      },
+      "title": { "ru": "Время движения", "uk": "Час руху", "en": "Time of motion" },
+      "short": { "ru": "Делим путь на скорость: t = s / v.", "uk": "Ділимо шлях на швидкість: t = s / v.", "en": "Divide the path by the speed: t = s / v." },
+      "detailed": {
+        "what": { "ru": "Находим время движения по пути и скорости: {result_symbol} = {s} / {v}.", "uk": "Знаходимо час руху за шляхом і швидкістю: {result_symbol} = {s} / {v}.", "en": "Find the time of motion from path and speed: {result_symbol} = {s} / {v}." },
+        "why": { "ru": "За единицу времени тело проходит {v} метров. Чтобы узнать, сколько времени уйдёт на {s} метров, делим путь на скорость.", "uk": "За одиницю часу тіло проходить {v} метрів. Щоб дізнатися, скільки часу піде на {s} метрів, ділимо шлях на швидкість.", "en": "The body covers {v} metres per unit of time. To learn how long {s} metres take, divide the path by the speed." },
+        "formula": "t = s / v",
+        "substitution": "{s} / {v} = {result_value}",
+        "result": { "ru": "Время равно {result_value} (в единицах СИ — с).", "uk": "Час дорівнює {result_value} (в одиницях СІ — с).", "en": "The time is {result_value} (SI units — s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему время — это путь, делённый на скорость.", "uk": "Розберемо, чому час — це шлях, поділений на швидкість.", "en": "Let us see why time is the path divided by the speed." },
+        "micro_steps": [
+          { "ru": "Из формулы скорости v = s/t выразим t: умножим обе части на t и разделим на v.", "uk": "З формули швидкості v = s/t виразимо t: помножимо обидві частини на t і поділимо на v.", "en": "From the speed formula v = s/t solve for t: multiply both sides by t and divide by v." },
+          { "ru": "Получаем t = s / v — путь делим на скорость.", "uk": "Отримуємо t = s / v — шлях ділимо на швидкість.", "en": "We get t = s / v — path divided by speed." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.gravity_force", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Земля притягивает каждый килограмм с силой около {g} ньютонов. Если масса {m} кг, умножаем: {m} · {g}.", "uk": "Земля притягує кожен кілограм із силою близько {g} ньютонів. Якщо маса {m} кг, множимо: {m} · {g}.", "en": "Earth pulls every kilogram with about {g} newtons. For a mass of {m} kg we multiply: {m} · {g}." },
+        "why": { "ru": "По второму закону Ньютона сила равна массе на ускорение. Свободное падение идёт с ускорением g, значит сила тяжести F = m·g.", "uk": "За другим законом Ньютона сила дорівнює масі на прискорення. Вільне падіння відбувається з прискоренням g, отже сила тяжіння F = m·g.", "en": "By Newton's second law force is mass times acceleration. Free fall has acceleration g, so gravity is F = m·g." }
+      },
+      "title": { "ru": "Сила тяжести", "uk": "Сила тяжіння", "en": "Force of gravity" },
+      "short": { "ru": "Умножаем массу на ускорение свободного падения: F = m·g.", "uk": "Множимо масу на прискорення вільного падіння: F = m·g.", "en": "Multiply the mass by the gravitational acceleration: F = m·g." },
+      "detailed": {
+        "what": { "ru": "Находим силу тяжести: {result_symbol} = {m} · {g}.", "uk": "Знаходимо силу тяжіння: {result_symbol} = {m} · {g}.", "en": "Find the force of gravity: {result_symbol} = {m} · {g}." },
+        "why": { "ru": "Сила тяжести прямо пропорциональна массе: во сколько раз больше масса, во столько раз больше сила. Множитель пропорциональности — ускорение свободного падения g.", "uk": "Сила тяжіння прямо пропорційна масі: у скільки разів більша маса, у стільки разів більша сила. Множник пропорційності — прискорення вільного падіння g.", "en": "Gravity is directly proportional to mass: as many times heavier, as many times stronger. The factor is the free-fall acceleration g." },
+        "formula": "F = m · g",
+        "substitution": "{m} · {g} = {result_value}",
+        "result": { "ru": "Сила тяжести равна {result_value} (в единицах СИ — Н).", "uk": "Сила тяжіння дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force of gravity is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему сила тяжести равна произведению массы на g.", "uk": "Розберемо, чому сила тяжіння дорівнює добутку маси на g.", "en": "Let us see why gravity equals mass times g." },
+        "micro_steps": [
+          { "ru": "Второй закон Ньютона: F = m·a. Для свободного падения a = g ≈ 9,8 м/с².", "uk": "Другий закон Ньютона: F = m·a. Для вільного падіння a = g ≈ 9,8 м/с².", "en": "Newton's second law: F = m·a. For free fall a = g ≈ 9.8 m/s²." },
+          { "ru": "Подставляем a = g и получаем F = m·g.", "uk": "Підставляємо a = g і отримуємо F = m·g.", "en": "Substitute a = g to get F = m·g." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.spring_force", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Пружина сопротивляется растяжению тем сильнее, чем сильнее её растянули. Жёсткость {k} говорит, сколько ньютонов на метр, а удлинение {x} — на сколько метров растянули.", "uk": "Пружина опирається розтягу тим сильніше, чим сильніше її розтягнули. Жорсткість {k} каже, скільки ньютонів на метр, а видовження {x} — на скільки метрів розтягнули.", "en": "A spring resists stretching more the further it is stretched. Stiffness {k} says how many newtons per metre, and extension {x} says how many metres it was stretched." },
+        "why": { "ru": "Закон Гука: сила упругости прямо пропорциональна удлинению, F = k·x. Знак «минус» в строгой записи показывает, что сила направлена к положению равновесия; мы считаем модуль.", "uk": "Закон Гука: сила пружності прямо пропорційна видовженню, F = k·x. Знак «мінус» у строгому записі показує, що сила напрямлена до положення рівноваги; ми рахуємо модуль.", "en": "Hooke's law: elastic force is directly proportional to extension, F = k·x. The minus sign in the strict form shows the force points back to equilibrium; here we take the magnitude." }
+      },
+      "title": { "ru": "Сила упругости (закон Гука)", "uk": "Сила пружності (закон Гука)", "en": "Elastic force (Hooke's law)" },
+      "short": { "ru": "Умножаем жёсткость на удлинение: F = k·x.", "uk": "Множимо жорсткість на видовження: F = k·x.", "en": "Multiply stiffness by extension: F = k·x." },
+      "detailed": {
+        "what": { "ru": "Находим силу упругости: {result_symbol} = {k} · {x}.", "uk": "Знаходимо силу пружності: {result_symbol} = {k} · {x}.", "en": "Find the elastic force: {result_symbol} = {k} · {x}." },
+        "why": { "ru": "В пределах упругости сила пружины пропорциональна удлинению: удлинили вдвое — сила вдвое больше. Коэффициент пропорциональности — жёсткость k (Н/м).", "uk": "У межах пружності сила пружини пропорційна видовженню: видовжили вдвічі — сила вдвічі більша. Коефіцієнт пропорційності — жорсткість k (Н/м).", "en": "Within the elastic limit spring force is proportional to extension: double the stretch, double the force. The factor is stiffness k (N/m)." },
+        "formula": "F = k · x",
+        "substitution": "{k} · {x} = {result_value}",
+        "result": { "ru": "Сила упругости равна {result_value} (в единицах СИ — Н).", "uk": "Сила пружності дорівнює {result_value} (в одиницях СІ — Н).", "en": "The elastic force is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём закон Гука на смысл размерности.", "uk": "Розберемо закон Гука на сенс розмірності.", "en": "Let us look at Hooke's law through its units." },
+        "micro_steps": [
+          { "ru": "Жёсткость {k} Н/м означает: чтобы растянуть пружину на 1 м, нужна сила {k} Н.", "uk": "Жорсткість {k} Н/м означає: щоб розтягнути пружину на 1 м, потрібна сила {k} Н.", "en": "Stiffness {k} N/m means: stretching the spring by 1 m needs a force of {k} N." },
+          { "ru": "Растянули на {x} м — сила во столько же раз больше: F = k·x.", "uk": "Розтягнули на {x} м — сила у стільки ж разів більша: F = k·x.", "en": "Stretched by {x} m — the force is that many times bigger: F = k·x." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.density", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Плотность — это масса одного кубического метра вещества. Если {m} кг занимают {V} м³, то в одном кубометре {m}/{V} килограммов.", "uk": "Густина — це маса одного кубічного метра речовини. Якщо {m} кг займають {V} м³, то в одному кубометрі {m}/{V} кілограмів.", "en": "Density is the mass of one cubic metre of a substance. If {m} kg occupy {V} m³, one cubic metre holds {m}/{V} kilograms." },
+        "why": { "ru": "Одинаковые объёмы разных веществ имеют разную массу. Отношение m/V для данного вещества постоянно при данной температуре и давлении — это и есть плотность, единица кг/м³.", "uk": "Однакові об'єми різних речовин мають різну масу. Відношення m/V для даної речовини стале за даної температури й тиску — це і є густина, одиниця кг/м³.", "en": "Equal volumes of different substances have different masses. The ratio m/V for a given substance is constant at fixed temperature and pressure — that is density, in kg/m³." }
+      },
+      "title": { "ru": "Плотность вещества", "uk": "Густина речовини", "en": "Density of a substance" },
+      "short": { "ru": "Делим массу на объём: rho = m / V.", "uk": "Ділимо масу на об'єм: rho = m / V.", "en": "Divide mass by volume: rho = m / V." },
+      "detailed": {
+        "what": { "ru": "Находим плотность: {result_symbol} = {m} / {V}.", "uk": "Знаходимо густину: {result_symbol} = {m} / {V}.", "en": "Find the density: {result_symbol} = {m} / {V}." },
+        "why": { "ru": "Плотность показывает массу единицы объёма. Это отношение массы к объёму, размерность кг/м³.", "uk": "Густина показує масу одиниці об'єму. Це відношення маси до об'єму, розмірність кг/м³.", "en": "Density shows the mass of a unit of volume. It is mass divided by volume, with dimension kg/m³." },
+        "formula": "rho = m / V",
+        "substitution": "{m} / {V} = {result_value}",
+        "result": { "ru": "Плотность равна {result_value} (в единицах СИ — кг/м³).", "uk": "Густина дорівнює {result_value} (в одиницях СІ — кг/м³).", "en": "The density is {result_value} (SI units — kg/m³)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему плотность — это масса, делённая на объём.", "uk": "Розберемо, чому густина — це маса, поділена на об'єм.", "en": "Let us see why density is mass divided by volume." },
+        "micro_steps": [
+          { "ru": "Масса {m} кг распределена по объёму {V} м³.", "uk": "Маса {m} кг розподілена по об'єму {V} м³.", "en": "Mass {m} kg is spread over volume {V} m³." },
+          { "ru": "Значит, на каждый кубометр приходится m/V килограммов.", "uk": "Отже, на кожен кубометр припадає m/V кілограмів.", "en": "So each cubic metre holds m/V kilograms." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.mass_from_density", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "В каждом кубометре вещества {rho} кг. Вещества {V} кубометров — значит масса {rho} · {V} килограммов.", "uk": "У кожному кубометрі речовини {rho} кг. Речовини {V} кубометрів — отже маса {rho} · {V} кілограмів.", "en": "Each cubic metre holds {rho} kg. There are {V} cubic metres, so the mass is {rho} · {V} kilograms." },
+        "why": { "ru": "Из определения плотности rho = m/V выражаем массу: m = rho·V. Плотность — это масса единицы объёма, поэтому умножаем её на объём.", "uk": "З означення густини rho = m/V виражаємо масу: m = rho·V. Густина — це маса одиниці об'єму, тому множимо її на об'єм.", "en": "From the definition rho = m/V solve for mass: m = rho·V. Density is mass per unit volume, so multiply it by the volume." }
+      },
+      "title": { "ru": "Масса через плотность и объём", "uk": "Маса через густину й об'єм", "en": "Mass from density and volume" },
+      "short": { "ru": "Умножаем плотность на объём: m = rho · V.", "uk": "Множимо густину на об'єм: m = rho · V.", "en": "Multiply density by volume: m = rho · V." },
+      "detailed": {
+        "what": { "ru": "Находим массу по плотности и объёму: {result_symbol} = {rho} · {V}.", "uk": "Знаходимо масу за густиною й об'ємом: {result_symbol} = {rho} · {V}.", "en": "Find the mass from density and volume: {result_symbol} = {rho} · {V}." },
+        "why": { "ru": "Масса пропорциональна объёму при постоянной плотности: во сколько раз больше объём, во столько раз больше масса.", "uk": "Маса пропорційна об'єму за сталої густини: у скільки разів більший об'єм, у стільки разів більша маса.", "en": "At fixed density mass is proportional to volume: the larger the volume, the larger the mass by the same factor." },
+        "formula": "m = rho · V",
+        "substitution": "{rho} · {V} = {result_value}",
+        "result": { "ru": "Масса равна {result_value} (в единицах СИ — кг).", "uk": "Маса дорівнює {result_value} (в одиницях СІ — кг).", "en": "The mass is {result_value} (SI units — kg)." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, откуда формула массы через плотность.", "uk": "Покажемо, звідки формула маси через густину.", "en": "Let us see where the mass-from-density formula comes from." },
+        "micro_steps": [
+          { "ru": "По определению rho = m/V, то есть m = rho·V.", "uk": "За означенням rho = m/V, тобто m = rho·V.", "en": "By definition rho = m/V, that is m = rho·V." },
+          { "ru": "Каждый кубометр весит {rho} кг, всего кубометров {V}.", "uk": "Кожен кубометр важить {rho} кг, всього кубометрів {V}.", "en": "Each cubic metre weighs {rho} kg and there are {V} cubic metres." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.mechanics.volume_from_density", "domain": "physics", "topic": "mechanics",
+      "angles": {
+        "plain": { "ru": "Сколько кубометров нужно, чтобы набрать массу {m}, если каждый кубометр весит {rho} кг? Делим массу на плотность: {m}/{rho}.", "uk": "Скільки кубометрів потрібно, щоб набрати масу {m}, якщо кожен кубометр важить {rho} кг? Ділимо масу на густину: {m}/{rho}.", "en": "How many cubic metres are needed to get mass {m} if each cubic metre weighs {rho} kg? Divide the mass by the density: {m}/{rho}." },
+        "why": { "ru": "Из m = rho·V выражаем объём: V = m/rho. Плотность — это «сколько кг в одном кубометре», поэтому делим массу на плотность.", "uk": "З m = rho·V виражаємо об'єм: V = m/rho. Густина — це «скільки кг в одному кубометрі», тому ділимо масу на густину.", "en": "From m = rho·V solve for volume: V = m/rho. Density is 'how many kg per cubic metre', so divide mass by density." }
+      },
+      "title": { "ru": "Объём через массу и плотность", "uk": "Об'єм через масу й густину", "en": "Volume from mass and density" },
+      "short": { "ru": "Делим массу на плотность: V = m / rho.", "uk": "Ділимо масу на густину: V = m / rho.", "en": "Divide mass by density: V = m / rho." },
+      "detailed": {
+        "what": { "ru": "Находим объём по массе и плотности: {result_symbol} = {m} / {rho}.", "uk": "Знаходимо об'єм за масою й густиною: {result_symbol} = {m} / {rho}.", "en": "Find the volume from mass and density: {result_symbol} = {m} / {rho}." },
+        "why": { "ru": "Масса пропорциональна объёму: m = rho·V. Делим обе части на rho и получаем V = m/rho.", "uk": "Маса пропорційна об'єму: m = rho·V. Ділимо обидві частини на rho й отримуємо V = m/rho.", "en": "Mass is proportional to volume: m = rho·V. Divide both sides by rho to get V = m/rho." },
+        "formula": "V = m / rho",
+        "substitution": "{m} / {rho} = {result_value}",
+        "result": { "ru": "Объём равен {result_value} (в единицах СИ — м³).", "uk": "Об'єм дорівнює {result_value} (в одиницях СІ — м³).", "en": "The volume is {result_value} (SI units — m³)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему объём — это масса, делённая на плотность.", "uk": "Розберемо, чому об'єм — це маса, поділена на густину.", "en": "Let us see why volume is mass divided by density." },
+        "micro_steps": [
+          { "ru": "Из m = rho·V делим обе части на rho: V = m/rho.", "uk": "З m = rho·V ділимо обидві частини на rho: V = m/rho.", "en": "From m = rho·V divide both sides by rho: V = m/rho." },
+          { "ru": "Каждый кубометр даёт {rho} кг, значит кубометров нужно {m}/{rho}.", "uk": "Кожен кубометр дає {rho} кг, отже кубометрів потрібно {m}/{rho}.", "en": "Each cubic metre gives {rho} kg, so we need {m}/{rho} cubic metres." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

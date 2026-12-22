@@ -1,0 +1,144 @@
+{
+  "package_id": "physics.particles.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "particles",
+  "source": "LUMEN physics problem corpus, wave 9",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.particles.mass_defect.1",
+      "title": {"ru": "Энергия ядерной реакции", "uk": "Енергія ядерної реакції", "en": "Nuclear reaction energy"},
+      "statement": {
+        "ru": "При ядерной реакции дефект массы составил 0,001 кг. Какая энергия выделилась? Скорость света равна 3·10⁸ м/с. Ответ дайте в джоулях.",
+        "uk": "Під час ядерної реакції дефект маси становив 0,001 кг. Яка енергія виділилася? Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в джоулях.",
+        "en": "In a nuclear reaction the mass defect is 0.001 kg. How much energy is released? The speed of light is 3·10⁸ m/s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-particles-mass-defect-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "dm", "value": "0.001", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "dm", "label": {"ru": "Дефект массы, кг", "uk": "Дефект маси, кг", "en": "Mass defect, kg"}, "min": "0.001", "max": "0.01", "step": "0.001"}
+      ],
+      "expected_answer": {"E": "9e13"},
+      "difficulty": 1,
+      "tags": ["particles", "nuclear", "mass_defect"]
+    },
+    {
+      "id": "problem.phys.particles.mass_defect.2",
+      "title": {"ru": "Дефект массы по энергии", "uk": "Дефект маси за енергією", "en": "Mass defect from energy"},
+      "statement": {
+        "ru": "При ядерной реакции выделилась энергия 9·10¹³ Дж. Каков дефект массы? Скорость света равна 3·10⁸ м/с. Ответ дайте в килограммах.",
+        "uk": "Під час ядерної реакції виділилася енергія 9·10¹³ Дж. Який дефект маси? Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в кілограмах.",
+        "en": "A nuclear reaction releases 9·10¹³ J of energy. What is the mass defect? The speed of light is 3·10⁸ m/s. Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-phys-particles-mass-defect-2", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "E", "value": "9e13", "unit": "J"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "dm"}], "equations": [], "requested_outputs": ["dm"]},
+      "parameters": [
+        {"symbol": "E", "label": {"ru": "Энергия реакции, Дж", "uk": "Енергія реакції, Дж", "en": "Reaction energy, J"}, "min": "9e12", "max": "9e14", "step": "9e12"}
+      ],
+      "expected_answer": {"dm": "0.001"},
+      "difficulty": 1,
+      "tags": ["particles", "nuclear", "mass_defect"]
+    },
+    {
+      "id": "problem.phys.particles.nucleon.1",
+      "title": {"ru": "Массовое число ядра", "uk": "Масове число ядра", "en": "Nuclear mass number"},
+      "statement": {
+        "ru": "В ядре атома углерода 6 протонов и 6 нейтронов. Найдите массовое число этого ядра.",
+        "uk": "У ядрі атома вуглецю 6 протонів і 6 нейтронів. Знайдіть масове число цього ядра.",
+        "en": "The nucleus of a carbon atom contains 6 protons and 6 neutrons. Find the mass number of this nucleus."
+      },
+      "model": {"problem_id": "problem-phys-particles-nucleon-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 6}, {"symbol": "N", "value": 6}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Число протонів", "en": "Number of protons"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "N", "label": {"ru": "Число нейтронов", "uk": "Число нейтронів", "en": "Number of neutrons"}, "min": "1", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"A": "12"},
+      "difficulty": 1,
+      "tags": ["particles", "atomic_nucleus"]
+    },
+    {
+      "id": "problem.phys.particles.charge.1",
+      "title": {"ru": "Заряд ядра атома", "uk": "Заряд ядра атома", "en": "Charge of an atomic nucleus"},
+      "statement": {
+        "ru": "В ядре атома гелия 2 протона. Найдите заряд этого ядра. Элементарный заряд равен 1,602·10⁻¹⁹ Кл. Ответ дайте в кулонах.",
+        "uk": "У ядрі атома гелію 2 протони. Знайдіть заряд цього ядра. Елементарний заряд дорівнює 1,602·10⁻¹⁹ Кл. Відповідь дайте в кулонах.",
+        "en": "The nucleus of a helium atom contains 2 protons. Find the charge of this nucleus. The elementary charge is 1.602·10⁻¹⁹ C. Give the answer in coulombs."
+      },
+      "model": {"problem_id": "problem-phys-particles-charge-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 2}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Число протонів", "en": "Number of protons"}, "min": "1", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"q": "3.204353268e-19"},
+      "difficulty": 1,
+      "tags": ["particles", "atomic_nucleus", "charge"]
+    },
+    {
+      "id": "problem.phys.particles.charge.2",
+      "title": {"ru": "Число протонов по заряду ядра", "uk": "Число протонів за зарядом ядра", "en": "Proton number from nuclear charge"},
+      "statement": {
+        "ru": "Заряд ядра атома равен 3,204·10⁻¹⁹ Кл. Сколько протонов в этом ядре? Элементарный заряд равен 1,602·10⁻¹⁹ Кл.",
+        "uk": "Заряд ядра атома дорівнює 3,204·10⁻¹⁹ Кл. Скільки протонів у цьому ядрі? Елементарний заряд дорівнює 1,602·10⁻¹⁹ Кл.",
+        "en": "The charge of an atomic nucleus is 3.204·10⁻¹⁹ C. How many protons are in this nucleus? The elementary charge is 1.602·10⁻¹⁹ C."
+      },
+      "model": {"problem_id": "problem-phys-particles-charge-2", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": "3.204353268e-19", "unit": "C"}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "parameters": [
+        {"symbol": "q", "label": {"ru": "Заряд ядра, Кл", "uk": "Заряд ядра, Кл", "en": "Nuclear charge, C"}, "min": "1.6e-19", "max": "1.6e-18", "step": "1.6e-19"}
+      ],
+      "expected_answer": {"Z": "2"},
+      "difficulty": 2,
+      "tags": ["particles", "atomic_nucleus", "charge"]
+    },
+    {
+      "id": "problem.phys.particles.quark.1",
+      "title": {"ru": "Заряд протона из кварков", "uk": "Заряд протона з кварків", "en": "Proton charge from quarks"},
+      "statement": {
+        "ru": "Протон состоит из двух u-кварков и одного d-кварка. Заряд u-кварка равен +2e/3, d-кварка — −e/3, где e = 1,602·10⁻¹⁹ Кл. Найдите заряд протона. Ответ дайте в кулонах.",
+        "uk": "Протон складається з двох u-кварків і одного d-кварка. Заряд u-кварка дорівнює +2e/3, d-кварка — −e/3, де e = 1,602·10⁻¹⁹ Кл. Знайдіть заряд протона. Відповідь дайте в кулонах.",
+        "en": "A proton consists of two u quarks and one d quark. The u quark charge is +2e/3 and the d quark charge is −e/3, where e = 1.602·10⁻¹⁹ C. Find the charge of the proton. Give the answer in coulombs."
+      },
+      "model": {"problem_id": "problem-phys-particles-quark-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "u", "value": 2}, {"symbol": "d", "value": 1}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "u", "label": {"ru": "Число u-кварков", "uk": "Число u-кварків", "en": "Number of u quarks"}, "min": "2", "max": "4", "step": "1"},
+        {"symbol": "d", "label": {"ru": "Число d-кварков", "uk": "Число d-кварків", "en": "Number of d quarks"}, "min": "1", "max": "2", "step": "1"}
+      ],
+      "expected_answer": {"Q": "5.34058878e-20"},
+      "difficulty": 2,
+      "tags": ["particles", "quarks"]
+    },
+    {
+      "id": "problem.phys.particles.decay.1",
+      "title": {"ru": "Радиоактивный распад", "uk": "Радіоактивний розпад", "en": "Radioactive decay"},
+      "statement": {
+        "ru": "Период полураспада изотопа равен 10 с. В начальный момент было 1000 ядер. Сколько ядер останется нераспавшимися через 30 с?",
+        "uk": "Період напіврозпаду ізотопу дорівнює 10 с. У початковий момент було 1000 ядер. Скільки ядер залишиться нерозпалими через 30 с?",
+        "en": "The half-life of an isotope is 10 s. Initially there were 1000 nuclei. How many nuclei remain undecayed after 30 s?"
+      },
+      "model": {"problem_id": "problem-phys-particles-decay-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "N0", "value": 1000}, {"symbol": "t", "value": 30, "unit": "s"}, {"symbol": "T_half", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "parameters": [
+        {"symbol": "N0", "label": {"ru": "Начальное число ядер", "uk": "Початкове число ядер", "en": "Initial number of nuclei"}, "min": "100", "max": "1000", "step": "100"},
+        {"symbol": "t", "label": {"ru": "Время наблюдения, с", "uk": "Час спостереження, с", "en": "Observation time, s"}, "min": "10", "max": "60", "step": "10"},
+        {"symbol": "T_half", "label": {"ru": "Период полураспада, с", "uk": "Період напіврозпаду, с", "en": "Half-life, s"}, "min": "5", "max": "20", "step": "5"}
+      ],
+      "expected_answer": {"N": "125"},
+      "difficulty": 2,
+      "tags": ["particles", "radioactive_decay"]
+    },
+    {
+      "id": "problem.phys.particles.decay.2",
+      "title": {"ru": "Время радиоактивного распада", "uk": "Час радіоактивного розпаду", "en": "Radioactive decay time"},
+      "statement": {
+        "ru": "Период полураспада изотопа равен 10 с. Из 1000 ядер осталось 125 нераспавшихся. Сколько времени прошло? Ответ дайте в секундах.",
+        "uk": "Період напіврозпаду ізотопу дорівнює 10 с. З 1000 ядер залишилося 125 нерозпалимих. Скільки часу минуло? Відповідь дайте в секундах.",
+        "en": "The half-life of an isotope is 10 s. Out of 1000 nuclei, 125 remain undecayed. How much time has passed? Give the answer in seconds."
+      },
+      "model": {"problem_id": "problem-phys-particles-decay-2", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "N0", "value": 1000}, {"symbol": "N", "value": 125}, {"symbol": "T_half", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Оставшееся число ядер", "uk": "Залишкова кількість ядер", "en": "Remaining nuclei"}, "min": "50", "max": "500", "step": "50"},
+        {"symbol": "T_half", "label": {"ru": "Период полураспада, с", "uk": "Період напіврозпаду, с", "en": "Half-life, s"}, "min": "5", "max": "20", "step": "5"}
+      ],
+      "expected_answer": {"t": "30"},
+      "difficulty": 3,
+      "tags": ["particles", "radioactive_decay"]
+    }
+  ]
+}

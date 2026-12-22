@@ -174,6 +174,67 @@ impl UnitRegistry {
             &["Ω", "ohm", "ohms"],
             Unit::linear("Ω", resistance, Scale::one()),
         );
+        let magnetic_flux_density =
+            Dimension::parse("mass/(time^2*current)").expect("dimension");
+        let magnetic_flux =
+            Dimension::parse("mass*length^2/(time^2*current)").expect("dimension");
+        let inductance =
+            Dimension::parse("mass*length^2/(time^2*current^2)").expect("dimension");
+        registry.register(
+            &["T", "tesla", "teslas"],
+            Unit {
+                symbol: "T".into(),
+                dimension: magnetic_flux_density,
+                scale: Scale::one(),
+                offset: Scale::zero(),
+                affine: false,
+                prefixable: true,
+            },
+        );
+        registry.register(
+            &["Wb", "weber", "webers"],
+            Unit {
+                symbol: "Wb".into(),
+                dimension: magnetic_flux,
+                scale: Scale::one(),
+                offset: Scale::zero(),
+                affine: false,
+                prefixable: true,
+            },
+        );
+        registry.register(
+            &["H", "henry", "henries"],
+            Unit {
+                symbol: "H".into(),
+                dimension: inductance,
+                scale: Scale::one(),
+                offset: Scale::zero(),
+                affine: false,
+                prefixable: true,
+            },
+        );
+        registry.register(
+            &["eV", "electronvolt", "electronvolts"],
+            Unit {
+                symbol: "eV".into(),
+                dimension: energy,
+                scale: Scale::Approx(1.602176634e-19),
+                offset: Scale::zero(),
+                affine: false,
+                prefixable: true,
+            },
+        );
+        registry.register(
+            &["u", "amu", "dalton", "Da"],
+            Unit {
+                symbol: "u".into(),
+                dimension: mass,
+                scale: Scale::Approx(1.66053906660e-27),
+                offset: Scale::zero(),
+                affine: false,
+                prefixable: false,
+            },
+        );
         registry.register(
             &["L", "l", "liter", "liters", "litre", "litres"],
             Unit {

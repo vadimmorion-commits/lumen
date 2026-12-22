@@ -1,0 +1,138 @@
+{
+  "package_id": "physics.quantum",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum",
+  "source": "LUMEN physics wave 9",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.quantum.photon_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Энергия фотона",
+      "description": "Энергия кванта света пропорциональна его частоте: E = h * nu.",
+      "inputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"},
+        {"symbol": "nu", "type": "scalar", "dimension": "1/time", "description": "Частота излучения"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия фотона"}
+      ],
+      "expression": "E = h * nu",
+      "preconditions": ["h > 0", "nu > 0"],
+      "constraints": ["h != 0", "nu != 0", "E > 0"],
+      "inverse_forms": ["h = E / nu", "nu = E / h"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum.photon_energy",
+      "explanation_data": {"formula": "E = h * nu"},
+      "golden_examples": [
+        {"name": "h = 1, nu = 5", "inputs": {"h": 1, "nu": 5}, "expected": {"E": 5}},
+        {"name": "h = 0,5, nu = 8", "inputs": {"h": "0.5", "nu": 8}, "expected": {"E": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum.photoelectric_effect",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Фотоэффект: уравнение Эйнштейна",
+      "description": "Максимальная кинетическая энергия фотоэлектрона равна энергии фотона минус работа выхода: E_k = h * nu - A.",
+      "inputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"},
+        {"symbol": "nu", "type": "scalar", "dimension": "1/time", "description": "Частота падающего света"},
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа выхода электрона"}
+      ],
+      "outputs": [
+        {"symbol": "E_k", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Максимальная кинетическая энергия фотоэлектрона"}
+      ],
+      "expression": "E_k = h * nu - A",
+      "preconditions": ["h > 0", "nu > 0", "A > 0", "h * nu >= A"],
+      "constraints": ["h != 0", "nu != 0", "E_k >= 0"],
+      "inverse_forms": ["h = (E_k + A) / nu", "nu = (E_k + A) / h", "A = h * nu - E_k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum.photoelectric_effect",
+      "explanation_data": {"formula": "E_k = h * nu - A"},
+      "golden_examples": [
+        {"name": "h = 1, nu = 10, A = 4", "inputs": {"h": 1, "nu": 10, "A": 4}, "expected": {"E_k": 6}},
+        {"name": "h = 1, nu = 5, A = 2", "inputs": {"h": 1, "nu": 5, "A": 2}, "expected": {"E_k": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum.red_cutoff",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Красная граница фотоэффекта",
+      "description": "Минимальная частота света, при которой возможен фотоэффект: nu_min = A / h.",
+      "inputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа выхода электрона"},
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"}
+      ],
+      "outputs": [
+        {"symbol": "nu_min", "type": "scalar", "dimension": "1/time", "description": "Красная граница фотоэффекта"}
+      ],
+      "expression": "nu_min = A / h",
+      "preconditions": ["A > 0", "h > 0"],
+      "constraints": ["h != 0", "A != 0", "nu_min != 0"],
+      "inverse_forms": ["A = nu_min * h", "h = A / nu_min"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum.red_cutoff",
+      "explanation_data": {"formula": "nu_min = A / h"},
+      "golden_examples": [
+        {"name": "h = 1, A = 4", "inputs": {"h": 1, "A": 4}, "expected": {"nu_min": 4}},
+        {"name": "h = 0,5, A = 3", "inputs": {"h": "0.5", "A": 3}, "expected": {"nu_min": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum.de_broglie",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Длина волны де Бройля",
+      "description": "Длина волны движущейся частицы: lambda = h / (m * v).",
+      "inputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость частицы"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны де Бройля"}
+      ],
+      "expression": "lambda = h / (m * v)",
+      "preconditions": ["h > 0", "m > 0", "v > 0"],
+      "constraints": ["h != 0", "m != 0", "v != 0", "lambda != 0"],
+      "inverse_forms": ["h = lambda * m * v", "m = h / (lambda * v)", "v = h / (lambda * m)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum.de_broglie",
+      "explanation_data": {"formula": "lambda = h / (m * v)"},
+      "golden_examples": [
+        {"name": "h = 1, m = 2, v = 5", "inputs": {"h": 1, "m": 2, "v": 5}, "expected": {"lambda": "0.1"}},
+        {"name": "h = 1, m = 4, v = 5", "inputs": {"h": 1, "m": 4, "v": 5}, "expected": {"lambda": "0.05"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

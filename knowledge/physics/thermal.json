@@ -1,0 +1,137 @@
+{
+  "package_id": "physics.thermal",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermal",
+  "source": "LUMEN physics wave 4B",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.thermal.heat_quantity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermal",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество теплоты при нагревании",
+      "description": "Теплота для нагревания тела массой m на dT градусов: Q = c * m * dT.",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "length^2/(time^2*temperature)", "description": "Удельная теплоёмкость"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса тела"},
+        {"symbol": "dT", "type": "scalar", "dimension": "temperature", "description": "Изменение температуры"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество теплоты"}
+      ],
+      "expression": "Q = c * m * dT",
+      "preconditions": ["c > 0", "m > 0", "dT > 0"],
+      "constraints": ["m != 0", "c != 0"],
+      "inverse_forms": ["c = Q / (m * dT)", "m = Q / (c * dT)", "dT = Q / (c * m)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermal.heat_quantity",
+      "explanation_data": {"formula": "Q = c * m * dT"},
+      "golden_examples": [
+        {"name": "Вода: 4200, 2 кг, 10 °C", "inputs": {"c": 4200, "m": 2, "dT": 10}, "expected": {"Q": 84000}},
+        {"name": "Вода: 4200, 0,5 кг, 20 °C", "inputs": {"c": 4200, "m": "0.5", "dT": 20}, "expected": {"Q": 42000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermal.melting_heat",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermal",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Теплота плавления",
+      "description": "Теплота, нужная для плавления тела массой m: Q = lambda * m.",
+      "inputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length^2/time^2", "description": "Удельная теплота плавления"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса тела"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество теплоты"}
+      ],
+      "expression": "Q = lambda * m",
+      "preconditions": ["lambda > 0", "m > 0"],
+      "constraints": ["lambda != 0", "m != 0"],
+      "inverse_forms": ["lambda = Q / m", "m = Q / lambda"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermal.melting_heat",
+      "explanation_data": {"formula": "Q = lambda * m"},
+      "golden_examples": [
+        {"name": "Лёд: 340000 Дж/кг, 0,5 кг", "inputs": {"lambda": 340000, "m": "0.5"}, "expected": {"Q": 170000}},
+        {"name": "Лёд: 340000 Дж/кг, 2 кг", "inputs": {"lambda": 340000, "m": 2}, "expected": {"Q": 680000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermal.fuel_combustion",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermal",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Теплота сгорания топлива",
+      "description": "Теплота, которая выделяется при полном сгорании топлива массой m: Q = q * m, где q — удельная теплота сгорания топлива.",
+      "inputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "length^2/time^2", "description": "Удельная теплота сгорания топлива"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса топлива"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество выделившейся теплоты"}
+      ],
+      "expression": "Q = q * m",
+      "preconditions": ["q > 0", "m > 0"],
+      "constraints": ["q != 0", "m != 0"],
+      "inverse_forms": ["q = Q / m", "m = Q / q"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermal.fuel_combustion",
+      "explanation_data": {"formula": "Q = q * m"},
+      "golden_examples": [
+        {"name": "Каменный уголь: 29000000 Дж/кг, 2 кг", "inputs": {"q": 29000000, "m": 2}, "expected": {"Q": 58000000}},
+        {"name": "Бензин: 46000000 Дж/кг, 0,5 кг", "inputs": {"q": 46000000, "m": "0.5"}, "expected": {"Q": 23000000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermal.vaporization_heat",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermal",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Теплота парообразования",
+      "description": "Теплота, нужная для превращения жидкости массой m в пар при температуре кипения: Q = L * m, где L — удельная теплота парообразования.",
+      "inputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "length^2/time^2", "description": "Удельная теплота парообразования"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса жидкости"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество теплоты"}
+      ],
+      "expression": "Q = L * m",
+      "preconditions": ["L > 0", "m > 0"],
+      "constraints": ["L != 0", "m != 0"],
+      "inverse_forms": ["L = Q / m", "m = Q / L"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermal.vaporization_heat",
+      "explanation_data": {"formula": "Q = L * m"},
+      "golden_examples": [
+        {"name": "Вода: 2260000 Дж/кг, 0,5 кг", "inputs": {"L": 2260000, "m": "0.5"}, "expected": {"Q": 1130000}},
+        {"name": "Вода: 2260000 Дж/кг, 2 кг", "inputs": {"L": 2260000, "m": 2}, "expected": {"Q": 4520000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

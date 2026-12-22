@@ -1,0 +1,91 @@
+{
+  "package_id": "chemistry.explanations.gases",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "gases",
+  "source": "LUMEN chemistry explanations wave 5A",
+  "templates": [
+    {
+      "key": "chemistry.gases.isothermal",
+      "domain": "chemistry",
+      "topic": "gases",
+      "angles": {
+        "plain": {"ru": "Если температура газа не меняется, то при сжатии давление растёт во столько же раз, во сколько уменьшается объём. Произведение P · V остаётся постоянным.", "uk": "Якщо температура газу не змінюється, то під час стиснення тиск зростає у стільки ж разів, у скільки зменшується об'єм. Добуток P · V залишається сталим.", "en": "If the gas temperature stays constant, compressing it raises the pressure as many times as the volume falls. The product P · V stays constant."},
+        "why": {"ru": "Молекулы чаще ударяются о стенки, когда объём меньше, поэтому давление обратно пропорционально объёму.", "uk": "Молекули частіше вдаряються об стінки, коли об'єм менший, тому тиск обернено пропорційний об'єму.", "en": "Molecules hit the walls more often when the volume is smaller, so pressure is inversely proportional to volume."},
+        "dimension": {"ru": "Размерности: [м³] · [Па] / [Па] = [м³].", "uk": "Розмірності: [м³] · [Па] / [Па] = [м³].", "en": "Dimensions: [m³] · [Pa] / [Pa] = [m³]."}
+      },
+      "title": {"ru": "Закон Бойля — Мариотта", "uk": "Закон Бойля — Маріотта", "en": "Boyle–Mariotte law"},
+      "short": {"ru": "При постоянной температуре: V2 = V1 * P1 / P2.", "uk": "За сталої температури: V2 = V1 * P1 / P2.", "en": "At constant temperature: V2 = V1 * P1 / P2."},
+      "detailed": {
+        "what": {"ru": "Находим объём V2 после изменения давления при постоянной температуре.", "uk": "Знаходимо об'єм V2 після зміни тиску за сталої температури.", "en": "We find the volume V2 after a pressure change at constant temperature."},
+        "why": {"ru": "Из P1 * V1 = P2 * V2 выражаем V2 = V1 * P1 / P2.", "uk": "З P1 * V1 = P2 * V2 виражаємо V2 = V1 * P1 / P2.", "en": "From P1 * V1 = P2 * V2 we get V2 = V1 * P1 / P2."},
+        "formula": "V2 = V1 * P1 / P2",
+        "substitution": "V2 = {V1} * {P1} / {P2}",
+        "result": {"ru": "Получаем V2 = {result_value} м³.", "uk": "Отримуємо V2 = {result_value} м³.", "en": "We get V2 = {result_value} m³."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем закон: P1 * V1 = P2 * V2.", "uk": "Запишемо закон: P1 * V1 = P2 * V2.", "en": "Write the law: P1 * V1 = P2 * V2."},
+          {"ru": "Выразим конечный объём: V2 = V1 * P1 / P2.", "uk": "Виразимо кінцевий об'єм: V2 = V1 * P1 / P2.", "en": "Express the final volume: V2 = V1 * P1 / P2."},
+          {"ru": "Подставим значения и получим V2 = {result_value} м³.", "uk": "Підставимо значення й отримаємо V2 = {result_value} м³.", "en": "Substitute the values and get V2 = {result_value} m³."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.gases.isobaric",
+      "domain": "chemistry",
+      "topic": "gases",
+      "angles": {
+        "plain": {"ru": "При постоянном давлении газ расширяется при нагревании: во сколько раз растёт абсолютная температура, во столько раз растёт объём.", "uk": "За сталого тиску газ розширюється під час нагрівання: у скільки разів зростає абсолютна температура, у стільки разів зростає об'єм.", "en": "At constant pressure a gas expands when heated: the volume grows as many times as the absolute temperature does."},
+        "why": {"ru": "Закон Гей-Люссака: V1 / T1 = V2 / T2 при P = const.", "uk": "Закон Гей-Люссака: V1 / T1 = V2 / T2 за P = const.", "en": "Gay-Lussac's law: V1 / T1 = V2 / T2 at P = const."},
+        "dimension": {"ru": "Размерности: [м³] · [К] / [К] = [м³]. Температура обязательно абсолютная (в кельвинах).", "uk": "Розмірності: [м³] · [К] / [К] = [м³]. Температура обов'язково абсолютна (у кельвінах).", "en": "Dimensions: [m³] · [K] / [K] = [m³]. The temperature must be absolute (in kelvins)."}
+      },
+      "title": {"ru": "Закон Гей-Люссака (изобарный процесс)", "uk": "Закон Гей-Люссака (ізобарний процес)", "en": "Gay-Lussac's law (isobaric process)"},
+      "short": {"ru": "При постоянном давлении: V2 = V1 * T2 / T1.", "uk": "За сталого тиску: V2 = V1 * T2 / T1.", "en": "At constant pressure: V2 = V1 * T2 / T1."},
+      "detailed": {
+        "what": {"ru": "Находим объём V2 после нагревания или охлаждения газа при постоянном давлении.", "uk": "Знаходимо об'єм V2 після нагрівання або охолодження газу за сталого тиску.", "en": "We find the volume V2 after heating or cooling the gas at constant pressure."},
+        "why": {"ru": "Из пропорции V1 / T1 = V2 / T2 выражаем V2 = V1 * T2 / T1.", "uk": "З пропорції V1 / T1 = V2 / T2 виражаємо V2 = V1 * T2 / T1.", "en": "From the proportion V1 / T1 = V2 / T2 we get V2 = V1 * T2 / T1."},
+        "formula": "V2 = V1 * T2 / T1",
+        "substitution": "V2 = {V1} * {T2} / {T1}",
+        "result": {"ru": "Получаем V2 = {result_value} м³.", "uk": "Отримуємо V2 = {result_value} м³.", "en": "We get V2 = {result_value} m³."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем закон: V1 / T1 = V2 / T2.", "uk": "Запишемо закон: V1 / T1 = V2 / T2.", "en": "Write the law: V1 / T1 = V2 / T2."},
+          {"ru": "Выразим конечный объём: V2 = V1 * T2 / T1.", "uk": "Виразимо кінцевий об'єм: V2 = V1 * T2 / T1.", "en": "Express the final volume: V2 = V1 * T2 / T1."},
+          {"ru": "Подставим значения и получим V2 = {result_value} м³.", "uk": "Підставимо значення й отримаємо V2 = {result_value} м³.", "en": "Substitute the values and get V2 = {result_value} m³."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.gases.isochoric",
+      "domain": "chemistry",
+      "topic": "gases",
+      "angles": {
+        "plain": {"ru": "Если объём газа не меняется, то при нагревании давление растёт пропорционально абсолютной температуре.", "uk": "Якщо об'єм газу не змінюється, то під час нагрівання тиск зростає пропорційно абсолютній температурі.", "en": "If the gas volume stays constant, heating raises the pressure in proportion to the absolute temperature."},
+        "why": {"ru": "Закон Шарля: P1 / T1 = P2 / T2 при V = const.", "uk": "Закон Шарля: P1 / T1 = P2 / T2 за V = const.", "en": "Charles's law: P1 / T1 = P2 / T2 at V = const."},
+        "dimension": {"ru": "Размерности: [Па] · [К] / [К] = [Па]. Температура обязательно абсолютная (в кельвинах).", "uk": "Розмірності: [Па] · [К] / [К] = [Па]. Температура обов'язково абсолютна (у кельвінах).", "en": "Dimensions: [Pa] · [K] / [K] = [Pa]. The temperature must be absolute (in kelvins)."}
+      },
+      "title": {"ru": "Закон Шарля (изохорный процесс)", "uk": "Закон Шарля (ізохорний процес)", "en": "Charles's law (isochoric process)"},
+      "short": {"ru": "При постоянном объёме: P2 = P1 * T2 / T1.", "uk": "За сталого об'єму: P2 = P1 * T2 / T1.", "en": "At constant volume: P2 = P1 * T2 / T1."},
+      "detailed": {
+        "what": {"ru": "Находим давление P2 после изменения температуры при постоянном объёме.", "uk": "Знаходимо тиск P2 після зміни температури за сталого об'єму.", "en": "We find the pressure P2 after a temperature change at constant volume."},
+        "why": {"ru": "Из пропорции P1 / T1 = P2 / T2 выражаем P2 = P1 * T2 / T1.", "uk": "З пропорції P1 / T1 = P2 / T2 виражаємо P2 = P1 * T2 / T1.", "en": "From the proportion P1 / T1 = P2 / T2 we get P2 = P1 * T2 / T1."},
+        "formula": "P2 = P1 * T2 / T1",
+        "substitution": "P2 = {P1} * {T2} / {T1}",
+        "result": {"ru": "Получаем P2 = {result_value} Па.", "uk": "Отримуємо P2 = {result_value} Па.", "en": "We get P2 = {result_value} Pa."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем закон: P1 / T1 = P2 / T2.", "uk": "Запишемо закон: P1 / T1 = P2 / T2.", "en": "Write the law: P1 / T1 = P2 / T2."},
+          {"ru": "Выразим конечное давление: P2 = P1 * T2 / T1.", "uk": "Виразимо кінцевий тиск: P2 = P1 * T2 / T1.", "en": "Express the final pressure: P2 = P1 * T2 / T1."},
+          {"ru": "Подставим значения и получим P2 = {result_value} Па.", "uk": "Підставимо значення й отримаємо P2 = {result_value} Па.", "en": "Substitute the values and get P2 = {result_value} Pa."}
+        ]
+      }
+    }
+  ]
+}

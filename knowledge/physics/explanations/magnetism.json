@@ -1,0 +1,154 @@
+{
+  "package_id": "physics.explanations.magnetism",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "magnetism",
+  "source": "LUMEN physics explanations wave 6",
+  "templates": [
+    {
+      "key": "physics.magnetism.ampere_force", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "На каждый метр проводника с током {I} А в поле {B} Тл действует сила {B} · {I} Н. Длина {l} м — умножаем ещё на неё: F = B · I · l.", "uk": "На кожен метр провідника зі струмом {I} А в полі {B} Тл діє сила {B} · {I} Н. Довжина {l} м — множимо ще на неї: F = B · I · l.", "en": "Each metre of a conductor carrying {I} A in a {B} T field feels a force of {B} · {I} N. The length is {l} m, so multiply by it: F = B · I · l." },
+        "why": { "ru": "Сила Ампера пропорциональна индукции поля, силе тока и длине проводника. Всё это в одной формуле: F = B · I · l (когда проводник перпендикулярен линиям).", "uk": "Сила Ампера пропорційна індукції поля, силі струму й довжині провідника. Усе це в одній формулі: F = B · I · l (коли провідник перпендикулярний до ліній).", "en": "The Ampere force is proportional to the field induction, the current and the conductor length. All in one formula: F = B · I · l (when the conductor is perpendicular to the lines)." }
+      },
+      "title": { "ru": "Сила Ампера", "uk": "Сила Ампера", "en": "Ampere force" },
+      "short": { "ru": "Перемножаем индукцию, силу тока и длину: F = B · I · l.", "uk": "Перемножуємо індукцію, силу струму й довжину: F = B · I · l.", "en": "Multiply induction, current and length: F = B · I · l." },
+      "detailed": {
+        "what": { "ru": "Находим силу, действующую на проводник: {result_symbol} = {B} · {I} · {l}.", "uk": "Знаходимо силу, що діє на провідник: {result_symbol} = {B} · {I} · {l}.", "en": "Find the force acting on the conductor: {result_symbol} = {B} · {I} · {l}." },
+        "why": { "ru": "Чем сильнее поле и ток и чем длиннее проводник в поле, тем больше сила Ампера: F = B·I·l.", "uk": "Чим сильніше поле й струм і чим довший провідник у полі, тим більша сила Ампера: F = B·I·l.", "en": "The stronger the field and current and the longer the conductor in the field, the greater the Ampere force: F = B·I·l." },
+        "formula": "F = B · I · l",
+        "substitution": "{B} · {I} · {l} = {result_value}",
+        "result": { "ru": "Сила равна {result_value} (в единицах СИ — Н).", "uk": "Сила дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём формулу силы Ампера по множителям.", "uk": "Розберемо формулу сили Ампера за множниками.", "en": "Let us look at the Ampere force formula factor by factor." },
+        "micro_steps": [
+          { "ru": "Индукция B показывает, с какой силой поле действует на единицу длины при единичном токе.", "uk": "Індукція B показує, з якою силою поле діє на одиницю довжини за одиничного струму.", "en": "Induction B shows what force the field exerts per unit length at unit current." },
+          { "ru": "Умножаем на силу тока I и длину l: F = B · I · l.", "uk": "Множимо на силу струму I й довжину l: F = B · I · l.", "en": "Multiply by the current I and the length l: F = B · I · l." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.magnetism.lorentz_force", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "Заряд {q} Кл летит со скоростью {v} м/с поперёк поля {B} Тл. Магнитная сила — это произведение заряда, индукции и скорости: F = q · B · v.", "uk": "Заряд {q} Кл летить зі швидкістю {v} м/с поперек поля {B} Тл. Магнітна сила — це добуток заряду, індукції та швидкості: F = q · B · v.", "en": "A charge of {q} C flies at {v} m/s across a {B} T field. The magnetic force is the product of charge, induction and speed: F = q · B · v." },
+        "why": { "ru": "Сила Лоренца — та же сила Ампера, но для одного движущегося заряда: ток заменяется на q·v, и получаем F = q·B·v.", "uk": "Сила Лоренца — та сама сила Ампера, але для одного рухомого заряду: струм замінюється на q·v, і отримуємо F = q·B·v.", "en": "The Lorentz force is the same Ampere force for one moving charge: current is replaced by q·v, giving F = q·B·v." }
+      },
+      "title": { "ru": "Сила Лоренца", "uk": "Сила Лоренца", "en": "Lorentz force" },
+      "short": { "ru": "Перемножаем заряд, индукцию и скорость: F = q · B · v.", "uk": "Перемножуємо заряд, індукцію та швидкість: F = q · B · v.", "en": "Multiply charge, induction and speed: F = q · B · v." },
+      "detailed": {
+        "what": { "ru": "Находим магнитную силу Лоренца: {result_symbol} = {q} · {B} · {v}.", "uk": "Знаходимо магнітну силу Лоренца: {result_symbol} = {q} · {B} · {v}.", "en": "Find the magnetic Lorentz force: {result_symbol} = {q} · {B} · {v}." },
+        "why": { "ru": "На движущийся заряд поле действует силой, пропорциональной заряду, индукции и скорости: F = q·B·v.", "uk": "На рухомий заряд поле діє силою, пропорційною заряду, індукції та швидкості: F = q·B·v.", "en": "The field acts on a moving charge with a force proportional to charge, induction and speed: F = q·B·v." },
+        "formula": "F = q · B · v",
+        "substitution": "{q} · {B} · {v} = {result_value}",
+        "result": { "ru": "Сила равна {result_value} (в единицах СИ — Н).", "uk": "Сила дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force is {result_value} (SI units — N)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём магнитную составляющую силы Лоренца.", "uk": "Розберемо магнітну складову сили Лоренца.", "en": "Let us look at the magnetic part of the Lorentz force." },
+        "micro_steps": [
+          { "ru": "Быстрый заряд — это ток: заряд q, прошедший путь за время, эквивалентен силе тока q·v.", "uk": "Швидкий заряд — це струм: заряд q, що пройшов шлях за час, еквівалентний силі струму q·v.", "en": "A fast charge is a current: charge q moving a distance in a time is equivalent to current q·v." },
+          { "ru": "Подставляем этот ток в силу Ампера: F = B · (q · v) = q · B · v.", "uk": "Підставляємо цей струм у силу Ампера: F = B · (q · v) = q · B · v.", "en": "Substitute this current into the Ampere force: F = B · (q · v) = q · B · v." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.magnetism.magnetic_flux", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "Магнитный поток — сколько линий индукции пронизывает площадку: поток = индукция · площадь, Phi = B · S.", "uk": "Магнітний потік — скільки ліній індукції пронизує площадку: потік = індукція · площа, Phi = B · S.", "en": "Magnetic flux is how many induction lines cross an area: flux = induction · area, Phi = B · S." },
+        "why": { "ru": "Индукция B — это плотность потока на 1 м². Умножаем на площадь S и получаем весь поток: Phi = B·S.", "uk": "Індукція B — це густина потоку на 1 м². Множимо на площу S й отримуємо весь потік: Phi = B·S.", "en": "Induction B is the flux density per 1 m². Multiply by the area S to get the whole flux: Phi = B·S." }
+      },
+      "title": { "ru": "Магнитный поток", "uk": "Магнітний потік", "en": "Magnetic flux" },
+      "short": { "ru": "Умножаем индукцию на площадь: Phi = B · S.", "uk": "Множимо індукцію на площу: Phi = B · S.", "en": "Multiply induction by area: Phi = B · S." },
+      "detailed": {
+        "what": { "ru": "Находим магнитный поток через площадку: {result_symbol} = {B} · {S}.", "uk": "Знаходимо магнітний потік через площадку: {result_symbol} = {B} · {S}.", "en": "Find the magnetic flux through the area: {result_symbol} = {B} · {S}." },
+        "why": { "ru": "Поток пропорционален индукции и площади площадки: Phi = B·S (площадка перпендикулярна линиям).", "uk": "Потік пропорційний індукції та площі площадки: Phi = B·S (площадка перпендикулярна до ліній).", "en": "Flux is proportional to induction and area: Phi = B·S (the area is perpendicular to the lines)." },
+        "formula": "Phi = B · S",
+        "substitution": "{B} · {S} = {result_value}",
+        "result": { "ru": "Поток равен {result_value} (в единицах СИ — Вб).", "uk": "Потік дорівнює {result_value} (в одиницях СІ — Вб).", "en": "The flux is {result_value} (SI units — Wb)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как площадь и индукция дают поток.", "uk": "Розберемо, як площа та індукція дають потік.", "en": "Let us see how area and induction give the flux." },
+        "micro_steps": [
+          { "ru": "Проведём через площадку 1 м²: число линий индукции равно B.", "uk": "Проведемо через площадку 1 м²: число ліній індукції дорівнює B.", "en": "For an area of 1 m² the number of induction lines equals B." },
+          { "ru": "Для площади S поток в S раз больше: Phi = B · S.", "uk": "Для площі S потік у S разів більший: Phi = B · S.", "en": "For area S the flux is S times larger: Phi = B · S." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.magnetism.induction_emf", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "Если поток через виток изменился на {Phi} Вб за {t} с, в одном витке возникает ЭДС {Phi}/{t} В, а в {N} витках — в N раз больше.", "uk": "Якщо потік через виток змінився на {Phi} Вб за {t} с, в одному витку виникає ЕРС {Phi}/{t} В, а в {N} витках — у N разів більше.", "en": "If the flux through one turn changes by {Phi} Wb in {t} s, one turn gets an EMF of {Phi}/{t} V, and {N} turns get N times more." },
+        "why": { "ru": "Закон Фарадея: ЭДС индукции равна скорости изменения магнитного потока через контур, умноженной на число витков: E = N·Phi/t.", "uk": "Закон Фарадея: ЕРС індукції дорівнює швидкості зміни магнітного потоку через контур, помноженій на число витків: E = N·Phi/t.", "en": "Faraday's law: the induced EMF equals the rate of change of magnetic flux through the loop times the number of turns: E = N·Phi/t." }
+      },
+      "title": { "ru": "ЭДС электромагнитной индукции", "uk": "ЕРС електромагнітної індукції", "en": "Electromagnetic induction EMF" },
+      "short": { "ru": "Делим изменение потока на время и умножаем на витки: E = N · Phi / t.", "uk": "Ділимо зміну потоку на час і множимо на витки: E = N · Phi / t.", "en": "Divide the flux change by time and multiply by turns: E = N · Phi / t." },
+      "detailed": {
+        "what": { "ru": "Находим ЭДС индукции: {result_symbol} = {N} · {Phi} / {t}.", "uk": "Знаходимо ЕРС індукції: {result_symbol} = {N} · {Phi} / {t}.", "en": "Find the induced EMF: {result_symbol} = {N} · {Phi} / {t}." },
+        "why": { "ru": "Чем быстрее меняется поток и чем больше витков, тем больше ЭДС: E = N·Phi/t.", "uk": "Чим швидше змінюється потік і чим більше витків, тим більша ЕРС: E = N·Phi/t.", "en": "The faster the flux changes and the more turns there are, the larger the EMF: E = N·Phi/t." },
+        "formula": "E = N · Phi / t",
+        "substitution": "{N} · {Phi} / {t} = {result_value}",
+        "result": { "ru": "ЭДС равна {result_value} (в единицах СИ — В).", "uk": "ЕРС дорівнює {result_value} (в одиницях СІ — В).", "en": "The EMF is {result_value} (SI units — V)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём закон электромагнитной индукции.", "uk": "Розберемо закон електромагнітної індукції.", "en": "Let us look at Faraday's law of induction." },
+        "micro_steps": [
+          { "ru": "Один виток при изменении потока за время t даёт ЭДС, равную скорости изменения потока Phi/t.", "uk": "Один виток при зміні потоку за час t дає ЕРС, що дорівнює швидкості зміни потоку Phi/t.", "en": "One turn with flux changing in time t gives an EMF equal to the rate of flux change Phi/t." },
+          { "ru": "Витки соединены последовательно, поэтому ЭДС умножается на N: E = N·Phi/t.", "uk": "Витки з'єднані послідовно, тому ЕРС множиться на N: E = N·Phi/t.", "en": "The turns are in series, so the EMF is multiplied by N: E = N·Phi/t." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.magnetism.self_induction_emf", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "Ток в катушке меняется на {I} А за {t} с. Катушка индуктивностью {L} Гн «сопротивляется» этому: возникает ЭДС самоиндукции L · I / t.", "uk": "Струм у котушці змінюється на {I} А за {t} с. Котушка індуктивністю {L} Гн «опирається» цьому: виникає ЕРС самоіндукції L · I / t.", "en": "The current in a coil changes by {I} A in {t} s. The coil of inductance {L} H resists this: a self-induction EMF L · I / t appears." },
+        "why": { "ru": "Индуктивность L — это «магнитная инерция» контура: ЭДС самоиндукции пропорциональна скорости изменения тока: E = L·I/t.", "uk": "Індуктивність L — це «магнітна інерція» контуру: ЕРС самоіндукції пропорційна швидкості зміни струму: E = L·I/t.", "en": "Inductance L is the magnetic inertia of a circuit: the self-induction EMF is proportional to the rate of current change: E = L·I/t." }
+      },
+      "title": { "ru": "ЭДС самоиндукции", "uk": "ЕРС самоіндукції", "en": "Self-induction EMF" },
+      "short": { "ru": "Умножаем индуктивность на изменение тока и делим на время: E = L · I / t.", "uk": "Множимо індуктивність на зміну струму й ділимо на час: E = L · I / t.", "en": "Multiply inductance by the current change and divide by time: E = L · I / t." },
+      "detailed": {
+        "what": { "ru": "Находим ЭДС самоиндукции: {result_symbol} = {L} · {I} / {t}.", "uk": "Знаходимо ЕРС самоіндукції: {result_symbol} = {L} · {I} / {t}.", "en": "Find the self-induction EMF: {result_symbol} = {L} · {I} / {t}." },
+        "why": { "ru": "Чем больше индуктивность и быстрее меняется ток, тем больше наведённая ЭДС: E = L·I/t.", "uk": "Чим більша індуктивність і швидше змінюється струм, тим більша наведена ЕРС: E = L·I/t.", "en": "The larger the inductance and the faster the current changes, the larger the induced EMF: E = L·I/t." },
+        "formula": "E = L · I / t",
+        "substitution": "{L} · {I} / {t} = {result_value}",
+        "result": { "ru": "ЭДС равна {result_value} (в единицах СИ — В).", "uk": "ЕРС дорівнює {result_value} (в одиницях СІ — В).", "en": "The EMF is {result_value} (SI units — V)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему катушка создаёт ЭДС при изменении тока.", "uk": "Розберемо, чому котушка створює ЕРС при зміні струму.", "en": "Let us see why a coil creates an EMF when the current changes." },
+        "micro_steps": [
+          { "ru": "Собственный магнитный поток катушки пропорционален току: Phi = L·I.", "uk": "Власний магнітний потік котушки пропорційний струму: Phi = L·I.", "en": "A coil's own magnetic flux is proportional to the current: Phi = L·I." },
+          { "ru": "По закону Фарадея ЭДС равна скорости изменения потока: E = (L·I)/t.", "uk": "За законом Фарадея ЕРС дорівнює швидкості зміни потоку: E = (L·I)/t.", "en": "By Faraday's law the EMF equals the rate of flux change: E = (L·I)/t." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.magnetism.magnetic_energy", "domain": "physics", "topic": "magnetism",
+      "angles": {
+        "plain": { "ru": "В катушке индуктивностью {L} Гн с током {I} А запасена энергия магнитного поля: половина произведения индуктивности на квадрат тока, W = L · I² / 2.", "uk": "У котушці індуктивністю {L} Гн зі струмом {I} А запасена енергія магнітного поля: половина добутку індуктивності на квадрат струму, W = L · I² / 2.", "en": "A coil of inductance {L} H carrying {I} A stores magnetic field energy: half the inductance times the current squared, W = L · I² / 2." },
+        "why": { "ru": "Магнитное поле, как и электрическое, хранит энергию. Для катушки она равна L·I²/2 — по аналогии с энергией конденсатора C·U²/2.", "uk": "Магнітне поле, як і електричне, зберігає енергію. Для котушки вона дорівнює L·I²/2 — за аналогією з енергією конденсатора C·U²/2.", "en": "A magnetic field, like an electric one, stores energy. For a coil it is L·I²/2 — analogous to a capacitor's energy C·U²/2." }
+      },
+      "title": { "ru": "Энергия магнитного поля тока", "uk": "Енергія магнітного поля струму", "en": "Energy of a magnetic field" },
+      "short": { "ru": "Энергия катушки: W = L · I² / 2.", "uk": "Енергія котушки: W = L · I² / 2.", "en": "Coil energy: W = L · I² / 2." },
+      "detailed": {
+        "what": { "ru": "Находим энергию магнитного поля: {result_symbol} = {L} · {I}² / 2.", "uk": "Знаходимо енергію магнітного поля: {result_symbol} = {L} · {I}² / 2.", "en": "Find the magnetic field energy: {result_symbol} = {L} · {I}² / 2." },
+        "why": { "ru": "Энергия пропорциональна индуктивности и квадрату силы тока: W = L·I²/2.", "uk": "Енергія пропорційна індуктивності та квадрату сили струму: W = L·I²/2.", "en": "The energy is proportional to inductance and to the square of the current: W = L·I²/2." },
+        "formula": "W = L · I² / 2",
+        "substitution": "{L} · {I}² / 2 = {result_value}",
+        "result": { "ru": "Энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём формулу энергии магнитного поля.", "uk": "Розберемо формулу енергії магнітного поля.", "en": "Let us look at the magnetic field energy formula." },
+        "micro_steps": [
+          { "ru": "При нарастании тока катушка создаёт ЭДС, против которой совершается работа.", "uk": "Під час наростання струму котушка створює ЕРС, проти якої виконується робота.", "en": "As the current grows the coil creates an EMF against which work is done." },
+          { "ru": "Эта работа и запасается как энергия магнитного поля: W = L·I²/2.", "uk": "Ця робота й запасається як енергія магнітного поля: W = L·I²/2.", "en": "This work is stored as magnetic field energy: W = L·I²/2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

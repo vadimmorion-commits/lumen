@@ -522,6 +522,107 @@
       "status": "verified",
       "source": "LUMEN mathematics wave 2",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.circle_diameter",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Диаметр окружности",
+      "description": "Диаметр равен удвоенному радиусу: d = 2 * r.",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус" }
+      ],
+      "outputs": [
+        { "symbol": "d", "type": "scalar", "description": "Диаметр" }
+      ],
+      "expression": "d = 2 * r",
+      "preconditions": ["r > 0"],
+      "constraints": ["r != 0"],
+      "inverse_forms": ["r = d / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.circle_diameter",
+      "explanation_data": { "rule": "d = 2 * r" },
+      "golden_examples": [
+        {
+          "name": "Радиус 5",
+          "inputs": { "r": 5 },
+          "expected": { "d": 10 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.rectangle_diagonal",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Диагональ прямоугольника",
+      "description": "Диагональ прямоугольника по теореме Пифагора: d = sqrt(a^2 + b^2).",
+      "inputs": [
+        { "symbol": "a", "type": "scalar", "description": "Первая сторона" },
+        { "symbol": "b", "type": "scalar", "description": "Вторая сторона" }
+      ],
+      "outputs": [
+        { "symbol": "d", "type": "scalar", "description": "Диагональ" }
+      ],
+      "expression": "d = sqrt(a ^ 2 + b ^ 2)",
+      "preconditions": ["a > 0", "b > 0"],
+      "constraints": ["a != 0", "b != 0"],
+      "inverse_forms": ["a = sqrt(d ^ 2 - b ^ 2)", "b = sqrt(d ^ 2 - a ^ 2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.rectangle_diagonal",
+      "explanation_data": { "rule": "d = sqrt(a^2 + b^2)" },
+      "golden_examples": [
+        {
+          "name": "Стороны 6 и 8",
+          "inputs": { "a": 6, "b": 8 },
+          "expected": { "d": 10 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.geometry.planimetry.tangent_length",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Длина касательной к окружности",
+      "description": "Касательная, радиус и отрезок до точки образуют прямоугольный треугольник: PT = sqrt(OP^2 - r^2).",
+      "inputs": [
+        { "symbol": "r", "type": "scalar", "description": "Радиус окружности" },
+        { "symbol": "OP", "type": "scalar", "description": "Расстояние от точки P до центра O" }
+      ],
+      "outputs": [
+        { "symbol": "PT", "type": "scalar", "description": "Длина касательной из точки P" }
+      ],
+      "expression": "PT = sqrt(OP ^ 2 - r ^ 2)",
+      "preconditions": ["r > 0", "OP > r"],
+      "constraints": ["r != 0", "OP != r"],
+      "inverse_forms": ["OP = sqrt(PT ^ 2 + r ^ 2)", "r = sqrt(OP ^ 2 - PT ^ 2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.geometry.tangent_length",
+      "explanation_data": { "rule": "PT = sqrt(OP^2 - r^2)" },
+      "golden_examples": [
+        {
+          "name": "Радиус 6, расстояние 10",
+          "inputs": { "r": 6, "OP": 10 },
+          "expected": { "PT": 8 }
+        }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
     }
   ]
 }

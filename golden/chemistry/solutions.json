@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "chem.sol.mass_fraction.1",
+      "description": "Массовая доля: 5 г соли в 100 г раствора → w = 5 %",
+      "model": {"problem_id": "golden-chem-sol-mass-fraction-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m_solute", "value": 5, "unit": "g"}, {"symbol": "m_solution", "value": 100, "unit": "g"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "5"}],
+      "required_rule_ids": ["chemistry.solutions.mass_fraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.sol.mass_fraction.2",
+      "description": "Массовая доля: 20 г соли в 250 г раствора → w = 8 %",
+      "model": {"problem_id": "golden-chem-sol-mass-fraction-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m_solute", "value": 20, "unit": "g"}, {"symbol": "m_solution", "value": 250, "unit": "g"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "8"}],
+      "required_rule_ids": ["chemistry.solutions.mass_fraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.sol.conc_mass.1",
+      "description": "Молярная концентрация по массе: 36 г вещества (M = 18 г/моль) в 2 л раствора → c = 1000 моль/м³",
+      "model": {"problem_id": "golden-chem-sol-conc-mass-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 36, "unit": "g"}, {"symbol": "M", "value": 18, "unit": "g/mol"}, {"symbol": "V", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "1000"}],
+      "required_rule_ids": ["chemistry.solutions.molar_concentration_from_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.sol.conc_mass.2",
+      "description": "Молярная концентрация по массе: 20 г вещества (M = 40 г/моль) в 1 л раствора → c = 500 моль/м³",
+      "model": {"problem_id": "golden-chem-sol-conc-mass-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 20, "unit": "g"}, {"symbol": "M", "value": 40, "unit": "g/mol"}, {"symbol": "V", "value": 1, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "500"}],
+      "required_rule_ids": ["chemistry.solutions.molar_concentration_from_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.sol.dilution.1",
+      "description": "Разбавление: 1000 моль/м³ в 0,1 л разбавили до 1 л → c2 = 100 моль/м³",
+      "model": {"problem_id": "golden-chem-sol-dilution-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "c1", "value": 1000, "unit": "mol/m^3"}, {"symbol": "V1", "value": "0.1", "unit": "L"}, {"symbol": "V2", "value": 1, "unit": "L"}], "unknowns": [{"symbol": "c2"}], "equations": [], "requested_outputs": ["c2"]},
+      "expected_status": "verified", "expected_answers": [{"c2": "100"}],
+      "required_rule_ids": ["chemistry.solutions.dilution"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.sol.dilution.2",
+      "description": "Разбавление: 100 моль/м³ в 0,5 л разбавили до 2 л → c2 = 25 моль/м³",
+      "model": {"problem_id": "golden-chem-sol-dilution-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "c1", "value": 100, "unit": "mol/m^3"}, {"symbol": "V1", "value": "0.5", "unit": "L"}, {"symbol": "V2", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c2"}], "equations": [], "requested_outputs": ["c2"]},
+      "expected_status": "verified", "expected_answers": [{"c2": "25"}],
+      "required_rule_ids": ["chemistry.solutions.dilution"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "package_id": "physics.electricity",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electricity",
+  "source": "LUMEN physics wave 4B",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.electricity.charge",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Заряд через силу тока и время",
+      "description": "Заряд, прошедший через поперечное сечение, равен току, умноженному на время: Q = I * t.",
+      "inputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "current*time", "description": "Электрический заряд"}
+      ],
+      "expression": "Q = I * t",
+      "preconditions": ["I > 0", "t > 0"],
+      "constraints": ["I != 0", "t != 0"],
+      "inverse_forms": ["I = Q / t", "t = Q / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.charge",
+      "explanation_data": {"formula": "Q = I * t"},
+      "golden_examples": [
+        {"name": "Ток 2 А за 60 с", "inputs": {"I": 2, "t": 60}, "expected": {"Q": 120}},
+        {"name": "Ток 0,5 А за 120 с", "inputs": {"I": "0.5", "t": 120}, "expected": {"Q": 60}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.current_from_charge",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила тока через заряд и время",
+      "description": "Сила тока равна заряду, делённому на время: I = Q / t.",
+      "inputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "current*time", "description": "Электрический заряд"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"}
+      ],
+      "expression": "I = Q / t",
+      "preconditions": ["Q > 0", "t > 0"],
+      "constraints": ["t != 0"],
+      "inverse_forms": ["Q = I * t", "t = Q / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.current_from_charge",
+      "explanation_data": {"formula": "I = Q / t"},
+      "golden_examples": [
+        {"name": "Заряд 120 Кл за 60 с", "inputs": {"Q": 120, "t": 60}, "expected": {"I": 2}},
+        {"name": "Заряд 60 Кл за 120 с", "inputs": {"Q": 60, "t": 120}, "expected": {"I": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.voltage",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Напряжение через работу и заряд",
+      "description": "Напряжение равно работе поля над зарядом, делённой на заряд: U = A / Q.",
+      "inputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа поля"},
+        {"symbol": "Q", "type": "scalar", "dimension": "current*time", "description": "Электрический заряд"}
+      ],
+      "outputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение"}
+      ],
+      "expression": "U = A / Q",
+      "preconditions": ["A > 0", "Q > 0"],
+      "constraints": ["Q != 0"],
+      "inverse_forms": ["A = U * Q", "Q = A / U"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.voltage",
+      "explanation_data": {"formula": "U = A / Q"},
+      "golden_examples": [
+        {"name": "Работа 12 Дж над зарядом 2 Кл", "inputs": {"A": 12, "Q": 2}, "expected": {"U": 6}},
+        {"name": "Работа 60 Дж над зарядом 10 Кл", "inputs": {"A": 60, "Q": 10}, "expected": {"U": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.ohm_current",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила тока (закон Ома)",
+      "description": "Сила тока на участке цепи равна напряжению, делённому на сопротивление: I = U / R.",
+      "inputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление"}
+      ],
+      "outputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"}
+      ],
+      "expression": "I = U / R",
+      "preconditions": ["U > 0", "R > 0"],
+      "constraints": ["R != 0"],
+      "inverse_forms": ["U = I * R", "R = U / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.ohm_current",
+      "explanation_data": {"formula": "I = U / R"},
+      "golden_examples": [
+        {"name": "6 В на 3 Ом", "inputs": {"U": 6, "R": 3}, "expected": {"I": 2}},
+        {"name": "220 В на 44 Ом", "inputs": {"U": 220, "R": 44}, "expected": {"I": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.resistance_from_ohm",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сопротивление по закону Ома",
+      "description": "Сопротивление равно напряжению, делённому на силу тока: R = U / I.",
+      "inputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"}
+      ],
+      "outputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление"}
+      ],
+      "expression": "R = U / I",
+      "preconditions": ["U > 0", "I > 0"],
+      "constraints": ["I != 0"],
+      "inverse_forms": ["U = I * R", "I = U / R"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.resistance_from_ohm",
+      "explanation_data": {"formula": "R = U / I"},
+      "golden_examples": [
+        {"name": "6 В при 2 А", "inputs": {"U": 6, "I": 2}, "expected": {"R": 3}},
+        {"name": "220 В при 5 А", "inputs": {"U": 220, "I": 5}, "expected": {"R": 44}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.ohm_voltage",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Напряжение по закону Ома",
+      "description": "Напряжение равно произведению силы тока на сопротивление: U = I * R.",
+      "inputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление"}
+      ],
+      "outputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение"}
+      ],
+      "expression": "U = I * R",
+      "preconditions": ["I > 0", "R > 0"],
+      "constraints": ["I != 0", "R != 0"],
+      "inverse_forms": ["I = U / R", "R = U / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.ohm_voltage",
+      "explanation_data": {"formula": "U = I * R"},
+      "golden_examples": [
+        {"name": "2 А через 3 Ом", "inputs": {"I": 2, "R": 3}, "expected": {"U": 6}},
+        {"name": "5 А через 44 Ом", "inputs": {"I": 5, "R": 44}, "expected": {"U": 220}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.electric_power",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Мощность тока",
+      "description": "Мощность тока равна произведению напряжения на силу тока: P = U * I.",
+      "inputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length^2/time^3", "description": "Мощность тока"}
+      ],
+      "expression": "P = U * I",
+      "preconditions": ["U > 0", "I > 0"],
+      "constraints": ["U != 0", "I != 0"],
+      "inverse_forms": ["U = P / I", "I = P / U"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.electric_power",
+      "explanation_data": {"formula": "P = U * I"},
+      "golden_examples": [
+        {"name": "220 В и 2 А", "inputs": {"U": 220, "I": 2}, "expected": {"P": 440}},
+        {"name": "12 В и 0,5 А", "inputs": {"U": 12, "I": "0.5"}, "expected": {"P": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.electric_work",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Работа тока через мощность",
+      "description": "Работа тока равна произведению мощности на время: A = P * t.",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length^2/time^3", "description": "Мощность тока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа тока"}
+      ],
+      "expression": "A = P * t",
+      "preconditions": ["P > 0", "t > 0"],
+      "constraints": ["P != 0", "t != 0"],
+      "inverse_forms": ["P = A / t", "t = A / P"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.electric_work",
+      "explanation_data": {"formula": "A = P * t"},
+      "golden_examples": [
+        {"name": "Лампа 60 Вт за 10 с", "inputs": {"P": 60, "t": 10}, "expected": {"A": 600}},
+        {"name": "Прибор 440 Вт за 5 с", "inputs": {"P": 440, "t": 5}, "expected": {"A": 2200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.joule_heat",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество теплоты (закон Джоуля-Ленца)",
+      "description": "Теплота, выделяемая током в проводнике: Q = I^2 * R * t.",
+      "inputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество теплоты"}
+      ],
+      "expression": "Q = I^2 * R * t",
+      "preconditions": ["I > 0", "R > 0", "t > 0"],
+      "constraints": ["I != 0", "R != 0", "t != 0"],
+      "inverse_forms": ["I = sqrt(Q / (R * t))", "R = Q / (I^2 * t)", "t = Q / (I^2 * R)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.joule_heat",
+      "explanation_data": {"formula": "Q = I^2 * R * t"},
+      "golden_examples": [
+        {"name": "2 А, 5 Ом, 3 с", "inputs": {"I": 2, "R": 5, "t": 3}, "expected": {"Q": 60}},
+        {"name": "3 А, 10 Ом, 2 с", "inputs": {"I": 3, "R": 10, "t": 2}, "expected": {"Q": 180}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.series_resistance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сопротивление при последовательном соединении",
+      "description": "Общее сопротивление двух последовательно соединённых проводников: R = R1 + R2.",
+      "inputs": [
+        {"symbol": "R1", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление первого"},
+        {"symbol": "R2", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление второго"}
+      ],
+      "outputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Общее сопротивление"}
+      ],
+      "expression": "R = R1 + R2",
+      "preconditions": ["R1 > 0", "R2 > 0"],
+      "constraints": [],
+      "inverse_forms": ["R1 = R - R2", "R2 = R - R1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.series_resistance",
+      "explanation_data": {"formula": "R = R1 + R2"},
+      "golden_examples": [
+        {"name": "2 Ом и 3 Ом", "inputs": {"R1": 2, "R2": 3}, "expected": {"R": 5}},
+        {"name": "10 Ом и 40 Ом", "inputs": {"R1": 10, "R2": 40}, "expected": {"R": 50}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electricity.parallel_resistance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electricity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сопротивление при параллельном соединении",
+      "description": "Общее сопротивление двух параллельно соединённых проводников: R_par = R1 * R2 / (R1 + R2).",
+      "inputs": [
+        {"symbol": "R1", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление первого"},
+        {"symbol": "R2", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление второго"}
+      ],
+      "outputs": [
+        {"symbol": "R_par", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Общее сопротивление параллельного участка"}
+      ],
+      "expression": "R_par = R1 * R2 / (R1 + R2)",
+      "preconditions": ["R1 > 0", "R2 > 0"],
+      "constraints": ["R1 + R2 != 0"],
+      "inverse_forms": ["R1 = R_par * R2 / (R2 - R_par)", "R2 = R_par * R1 / (R1 - R_par)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electricity.parallel_resistance",
+      "explanation_data": {"formula": "R_par = R1 * R2 / (R1 + R2)"},
+      "golden_examples": [
+        {"name": "2 Ом и 2 Ом", "inputs": {"R1": 2, "R2": 2}, "expected": {"R_par": 1}},
+        {"name": "3 Ом и 6 Ом", "inputs": {"R1": 3, "R2": 6}, "expected": {"R_par": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

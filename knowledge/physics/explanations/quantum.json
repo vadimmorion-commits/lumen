@@ -1,0 +1,106 @@
+{
+  "package_id": "physics.explanations.quantum",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum",
+  "source": "LUMEN physics explanations wave 9",
+  "templates": [
+    {
+      "key": "physics.quantum.photon_energy", "domain": "physics", "topic": "quantum",
+      "angles": {
+        "plain": { "ru": "Свет несёт энергию порциями — фотонами. Энергия одного фотона пропорциональна частоте: E = h·nu. При частоте {nu} и постоянной Планка {h} энергия равна h·nu.", "uk": "Світло несе енергію порціями — фотонами. Енергія одного фотона пропорційна частоті: E = h·nu. За частоти {nu} й сталої Планка {h} енергія дорівнює h·nu.", "en": "Light carries energy in portions — photons. The energy of one photon is proportional to frequency: E = h·nu. At frequency {nu} and Planck constant {h} the energy is h·nu." },
+        "why": { "ru": "Постоянная Планка h связывает энергию кванта с его частотой. Чем выше частота (короче волна), тем больше энергия фотона: E = h·nu.", "uk": "Стала Планка h пов'язує енергію кванта з його частотою. Що вища частота (коротша хвиля), то більша енергія фотона: E = h·nu.", "en": "Planck's constant h links the quantum energy to its frequency. The higher the frequency (shorter the wave), the greater the photon energy: E = h·nu." }
+      },
+      "title": { "ru": "Энергия фотона", "uk": "Енергія фотона", "en": "Photon energy" },
+      "short": { "ru": "Энергия фотона: E = h·nu.", "uk": "Енергія фотона: E = h·nu.", "en": "Photon energy: E = h·nu." },
+      "detailed": {
+        "what": { "ru": "Находим энергию одного фотона: {result_symbol} = h·nu.", "uk": "Знаходимо енергію одного фотона: {result_symbol} = h·nu.", "en": "Find the energy of one photon: {result_symbol} = h·nu." },
+        "why": { "ru": "Это основная формула квантовой физики: энергия кванта света прямо пропорциональна его частоте с коэффициентом h.", "uk": "Це основна формула квантової фізики: енергія кванта світла прямо пропорційна його частоті з коефіцієнтом h.", "en": "This is the basic quantum formula: the energy of a light quantum is directly proportional to its frequency with coefficient h." },
+        "formula": "E = h * nu",
+        "substitution": "{h} · {nu} = {result_value}",
+        "result": { "ru": "Энергия фотона равна {result_value} (в единицах СИ — Дж).", "uk": "Енергія фотона дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The photon energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся формула энергии фотона.", "uk": "Звідки береться формула енергії фотона.", "en": "Where the photon energy formula comes from." },
+        "micro_steps": [
+          { "ru": "Планк предположил, что энергия излучается порциями: E = h·nu.", "uk": "Планк припустив, що енергія випромінюється порціями: E = h·nu.", "en": "Planck suggested that energy is emitted in portions: E = h·nu." },
+          { "ru": "Эйнштейн применил это к свету: фотон — порция с энергией h·nu.", "uk": "Ейнштейн застосував це до світла: фотон — порція з енергією h·nu.", "en": "Einstein applied this to light: a photon is a portion with energy h·nu." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum.photoelectric_effect", "domain": "physics", "topic": "quantum",
+      "angles": {
+        "plain": { "ru": "Фотон выбивает электрон из металла, если его энергии хватает на работу выхода A. Остаток уходит в кинетическую энергию: E_k = h·nu − A. При {nu} и A = {A} получаем h·nu − A.", "uk": "Фотон вибиває електрон із металу, якщо його енергії вистачає на роботу виходу A. Залишок іде в кінетичну енергію: E_k = h·nu − A. За {nu} й A = {A} отримуємо h·nu − A.", "en": "A photon knocks an electron out of a metal if its energy covers the work function A. The remainder becomes kinetic energy: E_k = h·nu − A. At {nu} and A = {A} we get h·nu − A." },
+        "why": { "ru": "Закон сохранения энергии: энергия фотона h·nu частично тратится на выход электрона из металла (работа выхода A), а остаток — кинетическая энергия электрона. Если h·nu < A, фотоэффекта нет.", "uk": "Закон збереження енергії: енергія фотона h·nu частково витрачається на вихід електрона з металу (робота виходу A), а залишок — кінетична енергія електрона. Якщо h·nu < A, фотоефекту немає.", "en": "Conservation of energy: the photon energy h·nu is partly spent on releasing the electron from the metal (work function A), and the rest is the electron's kinetic energy. If h·nu < A, there is no photoelectric effect." }
+      },
+      "title": { "ru": "Фотоэффект: уравнение Эйнштейна", "uk": "Фотоефект: рівняння Ейнштейна", "en": "Photoelectric effect: Einstein's equation" },
+      "short": { "ru": "Фотоэффект: E_k = h·nu − A.", "uk": "Фотоефект: E_k = h·nu − A.", "en": "Photoelectric effect: E_k = h·nu − A." },
+      "detailed": {
+        "what": { "ru": "Находим максимальную кинетическую энергию фотоэлектрона: {result_symbol} = h·nu − A.", "uk": "Знаходимо максимальну кінетичну енергію фотоелектрона: {result_symbol} = h·nu − A.", "en": "Find the maximum kinetic energy of the photoelectron: {result_symbol} = h·nu − A." },
+        "why": { "ru": "Электрон покидает металл с максимальной энергией, когда вся энергия фотона h·nu идёт на работу выхода A и кинетическую энергию.", "uk": "Електрон залишає метал з максимальною енергією, коли вся енергія фотона h·nu йде на роботу виходу A й кінетичну енергію.", "en": "The electron leaves the metal with maximum energy when the whole photon energy h·nu goes into the work function A and kinetic energy." },
+        "formula": "E_k = h * nu - A",
+        "substitution": "{h} · {nu} − {A} = {result_value}",
+        "result": { "ru": "Максимальная кинетическая энергия фотоэлектрона равна {result_value} (в единицах СИ — Дж).", "uk": "Максимальна кінетична енергія фотоелектрона дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The maximum kinetic energy of the photoelectron is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему фотоэффект не зависит от яркости, а зависит от частоты.", "uk": "Чому фотоефект не залежить від яскравості, а залежить від частоти.", "en": "Why the photoelectric effect depends on frequency, not brightness." },
+        "micro_steps": [
+          { "ru": "Один фотон выбивает один электрон: энергия фотона E = h·nu.", "uk": "Один фотон вибиває один електрон: енергія фотона E = h·nu.", "en": "One photon knocks out one electron: photon energy E = h·nu." },
+          { "ru": "Часть энергии уходит на работу выхода A, остаток — кинетическая энергия.", "uk": "Частина енергії йде на роботу виходу A, залишок — кінетична енергія.", "en": "Part of the energy goes to the work function A, the rest is kinetic energy." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum.red_cutoff", "domain": "physics", "topic": "quantum",
+      "angles": {
+        "plain": { "ru": "Фотоэффект начинается, когда энергия фотона равна работе выхода: h·nu = A. Отсюда минимальная (красная) частота: nu_min = A/h. При A = {A} и h = {h} это A/h.", "uk": "Фотоефект починається, коли енергія фотона дорівнює роботі виходу: h·nu = A. Звідси мінімальна (червона) частота: nu_min = A/h. За A = {A} й h = {h} це A/h.", "en": "The photoelectric effect starts when the photon energy equals the work function: h·nu = A. Hence the minimum (red) frequency: nu_min = A/h. At A = {A} and h = {h} it is A/h." },
+        "why": { "ru": "Красная граница — это порог: при частоте ниже nu_min энергии фотона не хватает на работу выхода, как бы ярко свет ни светил.", "uk": "Червона межа — це поріг: за частоти нижчої за nu_min енергії фотона не вистачає на роботу виходу, хоч би як яскраво світило світло.", "en": "The red cutoff is the threshold: below nu_min the photon energy is insufficient for the work function, however bright the light is." }
+      },
+      "title": { "ru": "Красная граница фотоэффекта", "uk": "Червона межа фотоефекту", "en": "Photoelectric red cutoff" },
+      "short": { "ru": "Красная граница: nu_min = A/h.", "uk": "Червона межа: nu_min = A/h.", "en": "Red cutoff: nu_min = A/h." },
+      "detailed": {
+        "what": { "ru": "Находим минимальную частоту света, при которой возможен фотоэффект: {result_symbol} = A/h.", "uk": "Знаходимо мінімальну частоту світла, за якої можливий фотоефект: {result_symbol} = A/h.", "en": "Find the minimum light frequency at which the photoelectric effect is possible: {result_symbol} = A/h." },
+        "why": { "ru": "На пороге фотоэффекта кинетическая энергия электрона равна нулю, поэтому вся энергия фотона уходит на работу выхода: h·nu_min = A.", "uk": "На порозі фотоефекту кінетична енергія електрона дорівнює нулю, тому вся енергія фотона йде на роботу виходу: h·nu_min = A.", "en": "At the threshold the electron's kinetic energy is zero, so the whole photon energy goes to the work function: h·nu_min = A." },
+        "formula": "nu_min = A / h",
+        "substitution": "{A} / {h} = {result_value}",
+        "result": { "ru": "Красная граница равна {result_value} (в единицах СИ — Гц).", "uk": "Червона межа дорівнює {result_value} (в одиницях СІ — Гц).", "en": "The red cutoff is {result_value} (SI units — Hz)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему существует минимальная частота.", "uk": "Чому існує мінімальна частота.", "en": "Why a minimum frequency exists." },
+        "micro_steps": [
+          { "ru": "Условие фотоэффекта: h·nu ≥ A.", "uk": "Умова фотоефекту: h·nu ≥ A.", "en": "Condition for the photoelectric effect: h·nu ≥ A." },
+          { "ru": "На границе h·nu = A, значит nu_min = A/h.", "uk": "На межі h·nu = A, отже nu_min = A/h.", "en": "At the cutoff h·nu = A, so nu_min = A/h." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum.de_broglie", "domain": "physics", "topic": "quantum",
+      "angles": {
+        "plain": { "ru": "Частица ведёт себя как волна: её длина волны lambda = h/(m·v). Для массы {m} и скорости {v} это h/(m·v).", "uk": "Частинка поводиться як хвиля: її довжина хвилі lambda = h/(m·v). Для маси {m} й швидкості {v} це h/(m·v).", "en": "A particle behaves like a wave: its wavelength is lambda = h/(m·v). For mass {m} and speed {v} it is h/(m·v)." },
+        "why": { "ru": "Де Бройль предположил, что частице с импульсом p = m·v соответствует волна с длиной lambda = h/p. Из этого выросли волновая механика и квантовая теория.", "uk": "Де Бройль припустив, що частинці з імпульсом p = m·v відповідає хвиля з довжиною lambda = h/p. Із цього виросли хвильова механіка й квантова теорія.", "en": "De Broglie proposed that a particle with momentum p = m·v corresponds to a wave with wavelength lambda = h/p. Wave mechanics and quantum theory grew from this." }
+      },
+      "title": { "ru": "Длина волны де Бройля", "uk": "Довжина хвилі де Бройля", "en": "De Broglie wavelength" },
+      "short": { "ru": "Волна де Бройля: lambda = h/(m·v).", "uk": "Хвиля де Бройля: lambda = h/(m·v).", "en": "De Broglie wavelength: lambda = h/(m·v)." },
+      "detailed": {
+        "what": { "ru": "Находим длину волны движущейся частицы: {result_symbol} = h/(m·v).", "uk": "Знаходимо довжину хвилі рухомої частинки: {result_symbol} = h/(m·v).", "en": "Find the wavelength of a moving particle: {result_symbol} = h/(m·v)." },
+        "why": { "ru": "Каждой частице с импульсом p = m·v соответствует волна де Бройля длиной lambda = h/p. Поэтому электрон может давать дифракцию, как свет.", "uk": "Кожній частинці з імпульсом p = m·v відповідає хвиля де Бройля довжиною lambda = h/p. Тому електрон може давати дифракцію, як світло.", "en": "Every particle with momentum p = m·v corresponds to a de Broglie wave of length lambda = h/p. That is why an electron can diffract like light." },
+        "formula": "lambda = h / (m * v)",
+        "substitution": "{h} / ({m} · {v}) = {result_value}",
+        "result": { "ru": "Длина волны де Бройля равна {result_value} (в единицах СИ — м).", "uk": "Довжина хвилі де Бройля дорівнює {result_value} (в одиницях СІ — м).", "en": "The de Broglie wavelength is {result_value} (SI units — m)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему электрон — тоже волна.", "uk": "Чому електрон — теж хвиля.", "en": "Why an electron is also a wave." },
+        "micro_steps": [
+          { "ru": "Импульс частицы: p = m·v.", "uk": "Імпульс частинки: p = m·v.", "en": "Particle momentum: p = m·v." },
+          { "ru": "Гипотеза де Бройля: lambda = h/p.", "uk": "Гіпотеза де Бройля: lambda = h/p.", "en": "De Broglie's hypothesis: lambda = h/p." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

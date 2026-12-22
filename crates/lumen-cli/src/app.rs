@@ -19,6 +19,7 @@ use serde_json::{json, Value as JsonValue};
 
 use crate::golden::{golden_files, GoldenCase, GoldenFile};
 use crate::problems::{apply_parameters, load_problem_library, ProblemLibrary};
+use crate::scenes::{load_scene_library, scenes_payload, SceneLibrary};
 use crate::{
     domain_for_id, domain_for_problem, load_all_knowledge, solve_and_verify, status_label,
     SolveOutcome, DOMAIN_IDS,
@@ -35,11 +36,28 @@ const STYLES_CSS: &str = include_str!("../../../ui/styles.css");
 const APP_JS: &str = include_str!("../../../ui/app.js");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 4] = [
+const TOPIC_ORDER: [&str; 21] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
     "geometry_stereometry",
+    "fractions",
+    "percent",
+    "powers_roots",
+    "sequences",
+    "trigonometry",
+    "word_problems",
+    "mechanics",
+    "fluids",
+    "work_energy",
+    "thermal",
+    "electricity",
+    "optics",
+    "mole",
+    "solutions",
+    "stoichiometry",
+    "gases",
+    "classes",
 ];
 
 #[derive(Debug, Default)]
@@ -52,6 +70,7 @@ pub struct AppState {
     knowledge: KnowledgeSnapshot,
     examples: Vec<GoldenCase>,
     problems: ProblemLibrary,
+    scenes: SceneLibrary,
     bootstrap: JsonValue,
     activity: Mutex<ServerActivity>,
 }
@@ -70,11 +89,14 @@ impl AppState {
         }
         let problems = load_problem_library(root)
             .map_err(|error| format!("cannot load problem library: {error}"))?;
-        let bootstrap = build_bootstrap(&knowledge, &examples, &problems);
+        let scenes = load_scene_library(root)
+            .map_err(|error| format!("cannot load scene library: {error}"))?;
+        let bootstrap = build_bootstrap(&knowledge, &examples, &problems, &scenes);
         Ok(Self {
             knowledge,
             examples,
             problems,
+            scenes,
             bootstrap,
             activity: Mutex::new(ServerActivity::default()),
         })
@@ -150,6 +172,25 @@ fn topic_label(topic: &str) -> JsonValue {
         "word_problems" => {
             json!({"ru": "Текстовые задачи", "uk": "Текстові задачі", "en": "Word problems"})
         }
+        "mechanics" => json!({"ru": "Механика", "uk": "Механіка", "en": "Mechanics"}),
+        "fluids" => json!({"ru": "Жидкости", "uk": "Рідини", "en": "Fluids"}),
+        "work_energy" => {
+            json!({"ru": "Работа и энергия", "uk": "Робота та енергія", "en": "Work and energy"})
+        }
+        "thermal" => {
+            json!({"ru": "Тепловые явления", "uk": "Теплові явища", "en": "Thermal phenomena"})
+        }
+        "electricity" => json!({"ru": "Электричество", "uk": "Електрика", "en": "Electricity"}),
+        "optics" => json!({"ru": "Оптика", "uk": "Оптика", "en": "Optics"}),
+        "mole" => json!({"ru": "Количество вещества", "uk": "Кількість речовини", "en": "Amount of substance"}),
+        "solutions" => json!({"ru": "Растворы", "uk": "Розчини", "en": "Solutions"}),
+        "stoichiometry" => {
+            json!({"ru": "Стехиометрия", "uk": "Стехіометрія", "en": "Stoichiometry"})
+        }
+        "gases" => json!({"ru": "Газовые законы", "uk": "Газові закони", "en": "Gas laws"}),
+        "classes" => {
+            json!({"ru": "Классы веществ", "uk": "Класи речовин", "en": "Classes of substances"})
+        }
         other => json!({"ru": other, "uk": other, "en": other}),
     }
 }
@@ -224,6 +265,7 @@ fn build_bootstrap(
     knowledge: &KnowledgeSnapshot,
     examples: &[GoldenCase],
     problems: &ProblemLibrary,
+    scenes: &SceneLibrary,
 ) -> JsonValue {
     let mut topic_counts: BTreeMap<String, usize> = BTreeMap::new();
     let mut topic_domains: BTreeMap<String, String> = BTreeMap::new();
@@ -416,6 +458,7 @@ fn build_bootstrap(
         "topics": topics,
         "examples": examples_json,
         "concepts": concepts_json,
+        "scenes": scenes_payload(scenes),
     })
 }
 
@@ -525,10 +568,68 @@ fn parse_inline_model(request: &JsonValue) -> Result<Option<ProblemModel>, ApiEr
     Ok(Some(model))
 }
 
+fn scene_request_model(state: &AppState, request: &JsonValue) -> Result<ProblemModel, ApiError> {
+    let scene_id = request
+        .get("scene_id")
+        .and_then(JsonValue::as_str)
+        .map(str::trim)
+        .filter(|value| !value.is_empty())
+        .ok_or_else(|| ApiError::bad_request("scene_id is required"))?;
+    let findable_id = request
+        .get("findable")
+        .and_then(JsonValue::as_str)
+        .map(str::trim)
+        .filter(|value| !value.is_empty())
+        .ok_or_else(|| ApiError::bad_request("findable is required"))?;
+    let empty = serde_json::Map::new();
+    let given = match request.get("given") {
+        None | Some(JsonValue::Null) => &empty,
+        Some(JsonValue::Object(map)) => map,
+        Some(_) => return Err(ApiError::bad_request("given must be a JSON object")),
+    };
+    let equations: Option<Vec<String>> = match request.get("equations") {
+        None | Some(JsonValue::Null) => None,
+        Some(JsonValue::Array(items)) => Some(
+            items
+                .iter()
+                .map(|item| item.as_str().map(str::to_string))
+                .collect::<Option<Vec<_>>>()
+                .ok_or_else(|| ApiError::bad_request("equations must be an array of strings"))?,
+        ),
+        Some(_) => return Err(ApiError::bad_request("equations must be an array of strings")),
+    };
+    state
+        .scenes
+        .scene_model(
+            scene_id,
+            findable_id,
+            if given.is_empty() { None } else { Some(given) },
+            equations.as_deref(),
+        )
+        .map_err(|error| {
+            if error.is_not_found() {
+                ApiError::not_found(error.message().to_string())
+            } else {
+                ApiError::bad_request(error.message().to_string())
+            }
+        })
+}
+
+fn api_scene_model(state: &AppState, request: &JsonValue) -> Result<JsonValue, ApiError> {
+    let model = scene_request_model(state, request)?;
+    Ok(json!({
+        "model": serde_json::to_value(&model).unwrap_or(JsonValue::Null),
+    }))
+}
+
 fn resolve_target<'a>(
     state: &'a AppState,
     request: &JsonValue,
 ) -> Result<SolveTarget<'a>, ApiError> {
+    if request.get("scene_id").is_some() {
+        let model = scene_request_model(state, request)?;
+        return Ok(SolveTarget::Model(model));
+    }
     if let Some(problem_id) = request.get("problem_id").and_then(JsonValue::as_str) {
         let problem = state
             .problems
@@ -884,6 +985,17 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
         ("GET", "/api/problems") => {
             ApiResponse::json(&json!({"packages": state.problems.packages}))
         }
+        ("GET", "/api/scenes") => ApiResponse::json(&scenes_payload(&state.scenes)),
+        ("POST", "/api/scenes/model") => {
+            let request = match parse_body(body) {
+                Ok(request) => request,
+                Err(error) => return ApiResponse::error(error.status, &error.message),
+            };
+            match api_scene_model(state, &request) {
+                Ok(value) => ApiResponse::json(&value),
+                Err(error) => ApiResponse::error(error.status, &error.message),
+            }
+        }
         ("POST", "/api/solve")
         | ("POST", "/api/explain")
         | ("POST", "/api/tutorial")
@@ -913,7 +1025,9 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
             | "/api/health"
             | "/api/ping"
             | "/api/shutdown"
-            | "/api/problems",
+            | "/api/problems"
+            | "/api/scenes"
+            | "/api/scenes/model",
         ) => ApiResponse::error(405, "method not allowed"),
         _ => ApiResponse::error(404, "not found"),
     }
@@ -1262,15 +1376,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 12);
+        assert_eq!(packages.len(), 33);
         let mut total = 0usize;
         for package in packages {
-            assert_eq!(package["domain"], "mathematics");
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 67);
+        assert_eq!(total, 250);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")
@@ -1397,5 +1510,129 @@ mod tests {
         let response = dispatch(&state, "GET", "/", b"");
         assert_eq!(response.status, 200);
         assert!(String::from_utf8_lossy(&response.body).contains("LUMEN"));
+    }
+
+    #[test]
+    fn scenes_endpoint_lists_library() {
+        let state = state();
+        let response = dispatch(&state, "GET", "/api/scenes", b"");
+        assert_eq!(response.status, 200);
+        let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
+        assert_eq!(body["total"].as_u64(), Some(10));
+        let topics = body["topics"].as_array().expect("topics array");
+        assert!(!topics.is_empty());
+        let mut scenes = 0usize;
+        for topic in topics {
+            let list = topic["scenes"].as_array().unwrap();
+            assert!(!list.is_empty());
+            scenes += list.len();
+            for scene in list {
+                assert!(scene["scene_id"].is_string());
+                assert!(!scene["findable"].as_array().unwrap().is_empty());
+                assert!(scene["title"]["ru"].is_string());
+                assert!(scene["title"]["uk"].is_string());
+                assert!(scene["title"]["en"].is_string());
+            }
+        }
+        assert_eq!(scenes, 10);
+        let bootstrap = dispatch(&state, "GET", "/api/bootstrap", b"");
+        let bootstrap: JsonValue = serde_json::from_slice(&bootstrap.body).unwrap();
+        assert_eq!(bootstrap["scenes"]["total"].as_u64(), Some(10));
+    }
+
+    #[test]
+    fn scene_model_endpoint_builds_model_and_solves() {
+        let state = state();
+        let (status, body) = post(
+            &state,
+            "/api/scenes/model",
+            &json!({
+                "scene_id": "scene.rect_area",
+                "findable": "f-S",
+                "given": {"a": 10, "b": 3}
+            }),
+        );
+        assert_eq!(status, 200);
+        let knowns = body["model"]["knowns"].as_array().expect("knowns");
+        let a = knowns.iter().find(|item| item["symbol"] == "a").unwrap();
+        let b = knowns.iter().find(|item| item["symbol"] == "b").unwrap();
+        assert_eq!(a["value"].as_f64(), Some(10.0));
+        assert_eq!(b["value"].as_f64(), Some(3.0));
+        assert_eq!(body["model"]["unknowns"][0]["symbol"], "S");
+
+        let (status, solved) = post(
+            &state,
+            "/api/solve",
+            &json!({
+                "scene_id": "scene.rect_area",
+                "findable": "f-S",
+                "given": {"a": 10, "b": 3}
+            }),
+        );
+        assert_eq!(status, 200);
+        assert_eq!(solved["verification_status"], "verified");
+        let value = solved["candidate"]["solutions"][0]["values"]["S"]
+            .as_f64()
+            .expect("S value");
+        assert!((value - 30.0).abs() < 1e-9, "unexpected S = {value}");
+    }
+
+    #[test]
+    fn scene_solve_uses_rules_for_cylinder_volume() {
+        let state = state();
+        let (status, body) = post(
+            &state,
+            "/api/solve",
+            &json!({"scene_id": "scene.cylinder_volume", "findable": "f-V"}),
+        );
+        assert_eq!(status, 200);
+        assert_eq!(body["verification_status"], "verified");
+        let raw = &body["candidate"]["solutions"][0]["values"]["V"];
+        let expected = 45.0 * std::f64::consts::PI;
+        let ok = match raw {
+            JsonValue::Number(number) => number
+                .as_f64()
+                .is_some_and(|value| (value - expected).abs() < 1e-6),
+            JsonValue::String(text) => {
+                text == "45*pi"
+                    || text
+                        .parse::<f64>()
+                        .is_ok_and(|value| (value - expected).abs() < 1e-6)
+            }
+            JsonValue::Object(map) => map
+                .get("$float")
+                .and_then(|float| float.get("value"))
+                .and_then(JsonValue::as_f64)
+                .is_some_and(|value| (value - expected).abs() < 1e-6),
+            _ => false,
+        };
+        assert!(ok, "unexpected V = {raw}, expected 45*pi");
+    }
+
+    #[test]
+    fn scene_endpoint_errors() {
+        let state = state();
+        let (status, _) = post(
+            &state,
+            "/api/scenes/model",
+            &json!({"scene_id": "scene.missing", "findable": "f-S"}),
+        );
+        assert_eq!(status, 404);
+        let (status, _) = post(
+            &state,
+            "/api/scenes/model",
+            &json!({"scene_id": "scene.rect_area", "findable": "f-nope"}),
+        );
+        assert_eq!(status, 404);
+        let (status, _) = post(
+            &state,
+            "/api/solve",
+            &json!({"scene_id": "scene.rect_area", "findable": "f-S", "given": {"a": -5}}),
+        );
+        assert_eq!(status, 400);
+        let (status, _) = post(&state, "/api/scenes/model", &json!({"findable": "f-S"}));
+        assert_eq!(status, 400);
+        let response = dispatch(&state, "GET", "/api/scenes/model", b"");
+        assert_eq!(response.status, 405);
     }
 }

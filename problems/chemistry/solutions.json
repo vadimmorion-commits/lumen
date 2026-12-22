@@ -1,0 +1,117 @@
+{
+  "package_id": "chemistry.solutions.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "solutions",
+  "source": "LUMEN chemistry problem corpus, wave 5A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.sol.mass_fraction.1",
+      "title": {"ru": "Массовая доля растворённого вещества", "uk": "Масова частка розчиненої речовини", "en": "Mass fraction of a solute"},
+      "statement": {
+        "ru": "В 100 г раствора содержится 5 г соли. Найдите массовую долю соли. Ответ дайте в процентах.",
+        "uk": "У 100 г розчину міститься 5 г солі. Знайдіть масову частку солі. Відповідь дайте у відсотках.",
+        "en": "100 g of solution contain 5 g of salt. Find the mass fraction of the salt in percent."
+      },
+      "model": {"problem_id": "problem-chem-sol-mass-fraction-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m_solute", "value": 5, "unit": "g"}, {"symbol": "m_solution", "value": 100, "unit": "g"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "m_solute", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Solute mass, g"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "m_solution", "label": {"ru": "Масса раствора, г", "uk": "Маса розчину, г", "en": "Solution mass, g"}, "min": "10", "max": "500", "step": "10"}
+      ],
+      "expected_answer": {"w": "5"},
+      "difficulty": 1,
+      "tags": ["chemistry", "solutions"]
+    },
+    {
+      "id": "problem.chem.sol.mass_fraction.2",
+      "title": {"ru": "Массовая доля растворённого вещества", "uk": "Масова частка розчиненої речовини", "en": "Mass fraction of a solute"},
+      "statement": {
+        "ru": "В 250 г раствора содержится 20 г сахара. Найдите массовую долю сахара. Ответ дайте в процентах.",
+        "uk": "У 250 г розчину міститься 20 г цукру. Знайдіть масову частку цукру. Відповідь дайте у відсотках.",
+        "en": "250 g of solution contain 20 g of sugar. Find the mass fraction of the sugar in percent."
+      },
+      "model": {"problem_id": "problem-chem-sol-mass-fraction-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m_solute", "value": 20, "unit": "g"}, {"symbol": "m_solution", "value": 250, "unit": "g"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "m_solute", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Solute mass, g"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "m_solution", "label": {"ru": "Масса раствора, г", "uk": "Маса розчину, г", "en": "Solution mass, g"}, "min": "10", "max": "500", "step": "10"}
+      ],
+      "expected_answer": {"w": "8"},
+      "difficulty": 1,
+      "tags": ["chemistry", "solutions"]
+    },
+    {
+      "id": "problem.chem.sol.conc_mass.1",
+      "title": {"ru": "Молярная концентрация по массе вещества", "uk": "Молярна концентрація за масою речовини", "en": "Molar concentration from mass"},
+      "statement": {
+        "ru": "В 2 л раствора растворено 36 г вещества с молярной массой 18 г/моль. Найдите молярную концентрацию. Ответ дайте в моль/м³.",
+        "uk": "У 2 л розчину розчинено 36 г речовини з молярною масою 18 г/моль. Знайдіть молярну концентрацію. Відповідь дайте в моль/м³.",
+        "en": "36 g of a substance with molar mass 18 g/mol are dissolved in 2 L of solution. Find the molar concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-sol-conc-mass-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 36, "unit": "g"}, {"symbol": "M", "value": 18, "unit": "g/mol"}, {"symbol": "V", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Solute mass, g"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "V", "label": {"ru": "Объём раствора, л", "uk": "Об'єм розчину, л", "en": "Solution volume, L"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"c": "1000"},
+      "difficulty": 2,
+      "tags": ["chemistry", "solutions", "concentration"]
+    },
+    {
+      "id": "problem.chem.sol.conc_mass.2",
+      "title": {"ru": "Молярная концентрация по массе вещества", "uk": "Молярна концентрація за масою речовини", "en": "Molar concentration from mass"},
+      "statement": {
+        "ru": "В 1 л раствора растворено 20 г вещества с молярной массой 40 г/моль. Найдите молярную концентрацию. Ответ дайте в моль/м³.",
+        "uk": "У 1 л розчину розчинено 20 г речовини з молярною масою 40 г/моль. Знайдіть молярну концентрацію. Відповідь дайте в моль/м³.",
+        "en": "20 g of a substance with molar mass 40 g/mol are dissolved in 1 L of solution. Find the molar concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-sol-conc-mass-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 20, "unit": "g"}, {"symbol": "M", "value": 40, "unit": "g/mol"}, {"symbol": "V", "value": 1, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Solute mass, g"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "V", "label": {"ru": "Объём раствора, л", "uk": "Об'єм розчину, л", "en": "Solution volume, L"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"c": "500"},
+      "difficulty": 2,
+      "tags": ["chemistry", "solutions", "concentration"]
+    },
+    {
+      "id": "problem.chem.sol.dilution.1",
+      "title": {"ru": "Разбавление раствора", "uk": "Розбавлення розчину", "en": "Solution dilution"},
+      "statement": {
+        "ru": "Раствор с концентрацией 1000 моль/м³ объёмом 0,1 л разбавили до объёма 1 л. Найдите новую концентрацию. Ответ дайте в моль/м³.",
+        "uk": "Розчин з концентрацією 1000 моль/м³ об'ємом 0,1 л розбавили до об'єму 1 л. Знайдіть нову концентрацію. Відповідь дайте в моль/м³.",
+        "en": "0.1 L of a solution with concentration 1000 mol/m³ was diluted to 1 L. Find the new concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-sol-dilution-1", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "c1", "value": 1000, "unit": "mol/m^3"}, {"symbol": "V1", "value": "0.1", "unit": "L"}, {"symbol": "V2", "value": 1, "unit": "L"}], "unknowns": [{"symbol": "c2"}], "equations": [], "requested_outputs": ["c2"]},
+      "parameters": [
+        {"symbol": "c1", "label": {"ru": "Начальная концентрация, моль/м³", "uk": "Початкова концентрація, моль/м³", "en": "Initial concentration, mol/m³"}, "min": "100", "max": "2000", "step": "100"},
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.1", "max": "2", "step": "0.1"},
+        {"symbol": "V2", "label": {"ru": "Конечный объём, л", "uk": "Кінцевий об'єм, л", "en": "Final volume, L"}, "min": "0.2", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"c2": "100"},
+      "difficulty": 2,
+      "tags": ["chemistry", "solutions", "dilution"]
+    },
+    {
+      "id": "problem.chem.sol.dilution.2",
+      "title": {"ru": "Разбавление раствора", "uk": "Розбавлення розчину", "en": "Solution dilution"},
+      "statement": {
+        "ru": "Раствор с концентрацией 100 моль/м³ объёмом 0,5 л разбавили до объёма 2 л. Найдите новую концентрацию. Ответ дайте в моль/м³.",
+        "uk": "Розчин з концентрацією 100 моль/м³ об'ємом 0,5 л розбавили до об'єму 2 л. Знайдіть нову концентрацію. Відповідь дайте в моль/м³.",
+        "en": "0.5 L of a solution with concentration 100 mol/m³ was diluted to 2 L. Find the new concentration in mol/m³."
+      },
+      "model": {"problem_id": "problem-chem-sol-dilution-2", "domain": "chemistry", "topic": "solutions", "level": "school", "language": "ru", "knowns": [{"symbol": "c1", "value": 100, "unit": "mol/m^3"}, {"symbol": "V1", "value": "0.5", "unit": "L"}, {"symbol": "V2", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c2"}], "equations": [], "requested_outputs": ["c2"]},
+      "parameters": [
+        {"symbol": "c1", "label": {"ru": "Начальная концентрация, моль/м³", "uk": "Початкова концентрація, моль/м³", "en": "Initial concentration, mol/m³"}, "min": "100", "max": "2000", "step": "100"},
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.1", "max": "2", "step": "0.1"},
+        {"symbol": "V2", "label": {"ru": "Конечный объём, л", "uk": "Кінцевий об'єм, л", "en": "Final volume, L"}, "min": "0.2", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"c2": "25"},
+      "difficulty": 2,
+      "tags": ["chemistry", "solutions", "dilution"]
+    }
+  ]
+}

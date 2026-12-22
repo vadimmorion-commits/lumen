@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "id": "phys.thermal.heat.1",
+      "description": "Нагревание воды: 4200 Дж/(кг·К), 2 кг, 10 К",
+      "model": {"problem_id": "golden-phys-thermal-heat-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "84000"}],
+      "required_rule_ids": ["physics.thermal.heat_quantity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.heat.2",
+      "description": "Нагревание воды: 4200 Дж/(кг·К), 0,5 кг, 20 К",
+      "model": {"problem_id": "golden-phys-thermal-heat-2", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "m", "value": "0.5", "unit": "kg"}, {"symbol": "dT", "value": 20, "unit": "K"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "42000"}],
+      "required_rule_ids": ["physics.thermal.heat_quantity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.melting.1",
+      "description": "Плавление льда: 340000 Дж/кг, 0,5 кг",
+      "model": {"problem_id": "golden-phys-thermal-melting-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 340000, "unit": "J/kg"}, {"symbol": "m", "value": "0.5", "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "170000"}],
+      "required_rule_ids": ["physics.thermal.melting_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.melting.2",
+      "description": "Плавление льда: 340000 Дж/кг, 2 кг",
+      "model": {"problem_id": "golden-phys-thermal-melting-2", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 340000, "unit": "J/kg"}, {"symbol": "m", "value": 2, "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "680000"}],
+      "required_rule_ids": ["physics.thermal.melting_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.heat.inverse_m",
+      "description": "Масса воды по теплоте нагревания: 84000 Дж, 4200 Дж/(кг·К), 10 К → 2 кг",
+      "model": {"problem_id": "golden-phys-thermal-heat-inverse-m", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 84000, "unit": "J"}, {"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "2"}],
+      "required_rule_ids": ["physics.thermal.heat_quantity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.heat.inverse_c",
+      "description": "Удельная теплоёмкость по теплоте нагревания: 84000 Дж, 2 кг, 10 К → 4200 Дж/(кг·К)",
+      "model": {"problem_id": "golden-phys-thermal-heat-inverse-c", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 84000, "unit": "J"}, {"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "4200"}],
+      "required_rule_ids": ["physics.thermal.heat_quantity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.melting.inverse_m",
+      "description": "Масса льда по теплоте плавления: 680000 Дж, 340000 Дж/кг → 2 кг",
+      "model": {"problem_id": "golden-phys-thermal-melting-inverse-m", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 680000, "unit": "J"}, {"symbol": "lambda", "value": 340000, "unit": "J/kg"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "2"}],
+      "required_rule_ids": ["physics.thermal.melting_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.combustion.1",
+      "description": "Сгорание угля: 29000000 Дж/кг, 2 кг → 58000000 Дж",
+      "model": {"problem_id": "golden-phys-thermal-combustion-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": 29000000, "unit": "J/kg"}, {"symbol": "m", "value": 2, "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "58000000"}],
+      "required_rule_ids": ["physics.thermal.fuel_combustion"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermal.vaporization.1",
+      "description": "Парообразование воды: 2260000 Дж/кг, 0,5 кг → 1130000 Дж",
+      "model": {"problem_id": "golden-phys-thermal-vaporization-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": 2260000, "unit": "J/kg"}, {"symbol": "m", "value": "0.5", "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "1130000"}],
+      "required_rule_ids": ["physics.thermal.vaporization_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "package_id": "chemistry.gases.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "gases",
+  "source": "LUMEN chemistry problem corpus, wave 5A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.gases.isothermal.1",
+      "title": {"ru": "Изотермический процесс (закон Бойля—Мариотта)", "uk": "Ізотермічний процес (закон Бойля—Маріотта)", "en": "Isothermal process (Boyle–Mariotte law)"},
+      "statement": {
+        "ru": "Газ объёмом 2 л при давлении 100 кПа изотермически сжали до 200 кПа. Найдите конечный объём. Ответ дайте в кубических метрах.",
+        "uk": "Газ об'ємом 2 л при тиску 100 кПа ізотермічно стиснули до 200 кПа. Знайдіть кінцевий об'єм. Відповідь дайте в кубічних метрах.",
+        "en": "A gas of volume 2 L at 100 kPa is compressed isothermally to 200 kPa. Find the final volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-gases-isothermal-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "P2", "value": 200000, "unit": "Pa"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.5", "max": "20", "step": "0.5"},
+        {"symbol": "P1", "label": {"ru": "Начальное давление, Па", "uk": "Початковий тиск, Па", "en": "Initial pressure, Pa"}, "min": "50000", "max": "200000", "step": "10000"},
+        {"symbol": "P2", "label": {"ru": "Конечное давление, Па", "uk": "Кінцевий тиск, Па", "en": "Final pressure, Pa"}, "min": "50000", "max": "400000", "step": "10000"}
+      ],
+      "expected_answer": {"V2": "0.001"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    },
+    {
+      "id": "problem.chem.gases.isothermal.2",
+      "title": {"ru": "Изотермический процесс (закон Бойля—Мариотта)", "uk": "Ізотермічний процес (закон Бойля—Маріотта)", "en": "Isothermal process (Boyle–Mariotte law)"},
+      "statement": {
+        "ru": "Газ объёмом 5 л при давлении 200 кПа изотермически расширили до 100 кПа. Найдите конечный объём. Ответ дайте в кубических метрах.",
+        "uk": "Газ об'ємом 5 л при тиску 200 кПа ізотермічно розширили до 100 кПа. Знайдіть кінцевий об'єм. Відповідь дайте в кубічних метрах.",
+        "en": "A gas of volume 5 L at 200 kPa is expanded isothermally to 100 kPa. Find the final volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-gases-isothermal-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 5, "unit": "L"}, {"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "P2", "value": 100000, "unit": "Pa"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.5", "max": "20", "step": "0.5"},
+        {"symbol": "P1", "label": {"ru": "Начальное давление, Па", "uk": "Початковий тиск, Па", "en": "Initial pressure, Pa"}, "min": "50000", "max": "200000", "step": "10000"},
+        {"symbol": "P2", "label": {"ru": "Конечное давление, Па", "uk": "Кінцевий тиск, Па", "en": "Final pressure, Pa"}, "min": "50000", "max": "400000", "step": "10000"}
+      ],
+      "expected_answer": {"V2": "0.01"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    },
+    {
+      "id": "problem.chem.gases.isobaric.1",
+      "title": {"ru": "Изобарный процесс (закон Гей-Люссака)", "uk": "Ізобарний процес (закон Гей-Люссака)", "en": "Isobaric process (Gay-Lussac law)"},
+      "statement": {
+        "ru": "Газ объёмом 2 л при температуре 300 К нагрели при постоянном давлении до 600 К. Найдите конечный объём. Ответ дайте в кубических метрах.",
+        "uk": "Газ об'ємом 2 л при температурі 300 К нагріли за сталого тиску до 600 К. Знайдіть кінцевий об'єм. Відповідь дайте в кубічних метрах.",
+        "en": "A gas of volume 2 L at 300 K is heated at constant pressure to 600 K. Find the final volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-gases-isobaric-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 600, "unit": "K"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.5", "max": "20", "step": "0.5"},
+        {"symbol": "T1", "label": {"ru": "Начальная температура, К", "uk": "Початкова температура, К", "en": "Initial temperature, K"}, "min": "200", "max": "400", "step": "10"},
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "200", "max": "800", "step": "10"}
+      ],
+      "expected_answer": {"V2": "0.004"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    },
+    {
+      "id": "problem.chem.gases.isobaric.2",
+      "title": {"ru": "Изобарный процесс (закон Гей-Люссака)", "uk": "Ізобарний процес (закон Гей-Люссака)", "en": "Isobaric process (Gay-Lussac law)"},
+      "statement": {
+        "ru": "Газ объёмом 3 л при температуре 300 К охладили при постоянном давлении до 200 К. Найдите конечный объём. Ответ дайте в кубических метрах.",
+        "uk": "Газ об'ємом 3 л при температурі 300 К охолодили за сталого тиску до 200 К. Знайдіть кінцевий об'єм. Відповідь дайте в кубічних метрах.",
+        "en": "A gas of volume 3 L at 300 K is cooled at constant pressure to 200 K. Find the final volume in cubic metres."
+      },
+      "model": {"problem_id": "problem-chem-gases-isobaric-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 3, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 200, "unit": "K"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Начальный объём, л", "uk": "Початковий об'єм, л", "en": "Initial volume, L"}, "min": "0.5", "max": "20", "step": "0.5"},
+        {"symbol": "T1", "label": {"ru": "Начальная температура, К", "uk": "Початкова температура, К", "en": "Initial temperature, K"}, "min": "200", "max": "400", "step": "10"},
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "200", "max": "800", "step": "10"}
+      ],
+      "expected_answer": {"V2": "0.002"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    },
+    {
+      "id": "problem.chem.gases.isochoric.1",
+      "title": {"ru": "Изохорный процесс (закон Шарля)", "uk": "Ізохорний процес (закон Шарля)", "en": "Isochoric process (Charles law)"},
+      "statement": {
+        "ru": "Газ при давлении 100 кПа и температуре 300 К нагрели при постоянном объёме до 600 К. Найдите конечное давление. Ответ дайте в паскалях.",
+        "uk": "Газ при тиску 100 кПа і температурі 300 К нагріли за сталого об'єму до 600 К. Знайдіть кінцевий тиск. Відповідь дайте в паскалях.",
+        "en": "A gas at 100 kPa and 300 K is heated at constant volume to 600 K. Find the final pressure in pascals."
+      },
+      "model": {"problem_id": "problem-chem-gases-isochoric-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 600, "unit": "K"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "parameters": [
+        {"symbol": "P1", "label": {"ru": "Начальное давление, Па", "uk": "Початковий тиск, Па", "en": "Initial pressure, Pa"}, "min": "50000", "max": "200000", "step": "10000"},
+        {"symbol": "T1", "label": {"ru": "Начальная температура, К", "uk": "Початкова температура, К", "en": "Initial temperature, K"}, "min": "200", "max": "400", "step": "10"},
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "200", "max": "800", "step": "10"}
+      ],
+      "expected_answer": {"P2": "200000"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    },
+    {
+      "id": "problem.chem.gases.isochoric.2",
+      "title": {"ru": "Изохорный процесс (закон Шарля)", "uk": "Ізохорний процес (закон Шарля)", "en": "Isochoric process (Charles law)"},
+      "statement": {
+        "ru": "Газ при давлении 200 кПа и температуре 300 К охладили при постоянном объёме до 150 К. Найдите конечное давление. Ответ дайте в паскалях.",
+        "uk": "Газ при тиску 200 кПа і температурі 300 К охолодили за сталого об'єму до 150 К. Знайдіть кінцевий тиск. Відповідь дайте в паскалях.",
+        "en": "A gas at 200 kPa and 300 K is cooled at constant volume to 150 K. Find the final pressure in pascals."
+      },
+      "model": {"problem_id": "problem-chem-gases-isochoric-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 150, "unit": "K"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "parameters": [
+        {"symbol": "P1", "label": {"ru": "Начальное давление, Па", "uk": "Початковий тиск, Па", "en": "Initial pressure, Pa"}, "min": "50000", "max": "200000", "step": "10000"},
+        {"symbol": "T1", "label": {"ru": "Начальная температура, К", "uk": "Початкова температура, К", "en": "Initial temperature, K"}, "min": "200", "max": "400", "step": "10"},
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "100", "max": "800", "step": "10"}
+      ],
+      "expected_answer": {"P2": "100000"},
+      "difficulty": 1,
+      "tags": ["chemistry", "gases"]
+    }
+  ]
+}

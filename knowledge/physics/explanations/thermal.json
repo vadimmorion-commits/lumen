@@ -1,0 +1,106 @@
+{
+  "package_id": "physics.explanations.thermal",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermal",
+  "source": "LUMEN physics explanations wave 4B",
+  "templates": [
+    {
+      "key": "physics.thermal.heat_quantity", "domain": "physics", "topic": "thermal",
+      "angles": {
+        "plain": { "ru": "Чтобы нагреть {m} кг вещества на {dT} градусов, каждому килограмму нужно c джоулей на каждый градус. Перемножаем c · m · dT.", "uk": "Щоб нагріти {m} кг речовини на {dT} градусів, кожному кілограму потрібно c джоулів на кожен градус. Перемножуємо c · m · dT.", "en": "To heat {m} kg of a substance by {dT} degrees, each kilogram needs c joules per degree. Multiply c · m · dT." },
+        "why": { "ru": "Удельная теплоёмкость c показывает, сколько джоулей нужно одному килограмму для нагрева на один градус. Значит, для m килограммов на dT градусов нужно c·m·dT.", "uk": "Питома теплоємність c показує, скільки джоулів потрібно одному кілограму для нагріву на один градус. Отже, для m кілограмів на dT градусів потрібно c·m·dT.", "en": "Specific heat c shows how many joules one kilogram needs to warm by one degree. So m kilograms by dT degrees need c·m·dT." }
+      },
+      "title": { "ru": "Количество теплоты при нагревании", "uk": "Кількість теплоти при нагріванні", "en": "Heat needed for warming" },
+      "short": { "ru": "Умножаем теплоёмкость на массу и нагрев: Q = c · m · dT.", "uk": "Множимо теплоємність на масу і нагрів: Q = c · m · dT.", "en": "Multiply specific heat by mass and warming: Q = c · m · dT." },
+      "detailed": {
+        "what": { "ru": "Находим количество теплоты: {result_symbol} = {c} · {m} · {dT}.", "uk": "Знаходимо кількість теплоти: {result_symbol} = {c} · {m} · {dT}.", "en": "Find the heat: {result_symbol} = {c} · {m} · {dT}." },
+        "why": { "ru": "Теплота пропорциональна массе и нагреву: вдвое больше воды или вдвое больший нагрев требуют вдвое больше теплоты.", "uk": "Теплота пропорційна масі та нагріву: вдвічі більше води або вдвічі більший нагрів потребують вдвічі більше теплоти.", "en": "Heat is proportional to mass and warming: twice the water or twice the warming needs twice the heat." },
+        "formula": "Q = c · m · dT",
+        "substitution": "{c} · {m} · {dT} = {result_value}",
+        "result": { "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).", "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём смысл каждого множителя в Q = c·m·dT.", "uk": "Розберемо сенс кожного множника у Q = c·m·dT.", "en": "Let us see the meaning of each factor in Q = c·m·dT." },
+        "micro_steps": [
+          { "ru": "Один килограмм на один градус требует c джоулей — это определение удельной теплоёмкости.", "uk": "Один кілограм на один градус вимагає c джоулів — це означення питомої теплоємності.", "en": "One kilogram by one degree needs c joules — that is the definition of specific heat." },
+          { "ru": "У нас {m} кг и нагрев {dT} градусов, поэтому c умножаем на m и на dT.", "uk": "У нас {m} кг і нагрів {dT} градусів, тому c множимо на m і на dT.", "en": "We have {m} kg and a warming of {dT} degrees, so multiply c by m and by dT." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermal.melting_heat", "domain": "physics", "topic": "thermal",
+      "angles": {
+        "plain": { "ru": "Чтобы расплавить вещество, нужно разрушить кристаллическую решётку каждого килограмма. Лямбда говорит, сколько джоулей на килограмм, масса {m} — сколько килограммов.", "uk": "Щоб розплавити речовину, треба зруйнувати кристалічну ґратку кожного кілограма. Лямбда каже, скільки джоулів на кілограм, маса {m} — скільки кілограмів.", "en": "Melting a substance means breaking each kilogram's crystal lattice. Lambda says how many joules per kilogram, mass {m} — how many kilograms." },
+        "why": { "ru": "Во время плавления температура не растёт — вся теплота идёт на разрушение связей. Удельная теплота плавления lambda показывает теплоту на 1 кг, поэтому Q = lambda·m.", "uk": "Під час плавлення температура не зростає — вся теплота йде на руйнування зв'язків. Питома теплота плавлення lambda показує теплоту на 1 кг, тому Q = lambda·m.", "en": "During melting the temperature does not rise — all heat goes into breaking bonds. Specific heat of fusion lambda gives the heat per 1 kg, so Q = lambda·m." }
+      },
+      "title": { "ru": "Теплота плавления", "uk": "Теплота плавлення", "en": "Heat of melting" },
+      "short": { "ru": "Умножаем удельную теплоту плавления на массу: Q = lambda · m.", "uk": "Множимо питому теплоту плавлення на масу: Q = lambda · m.", "en": "Multiply the specific heat of fusion by the mass: Q = lambda · m." },
+      "detailed": {
+        "what": { "ru": "Находим теплоту плавления: {result_symbol} = {lambda} · {m}.", "uk": "Знаходимо теплоту плавлення: {result_symbol} = {lambda} · {m}.", "en": "Find the melting heat: {result_symbol} = {lambda} · {m}." },
+        "why": { "ru": "Плавление каждого килограмма требует lambda джоулей. Масса {m} кг — значит, теплота lambda·m.", "uk": "Плавлення кожного кілограма вимагає lambda джоулів. Маса {m} кг — отже, теплота lambda·m.", "en": "Melting each kilogram needs lambda joules. The mass is {m} kg, so the heat is lambda·m." },
+        "formula": "Q = lambda · m",
+        "substitution": "{lambda} · {m} = {result_value}",
+        "result": { "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).", "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему при плавлении теплота не поднимает температуру.", "uk": "Розберемо, чому при плавленні теплота не підвищує температуру.", "en": "Let us see why melting heat does not raise the temperature." },
+        "micro_steps": [
+          { "ru": "Вся подводимая теплота идёт на разрыв связей между молекулами, а не на скорость молекул.", "uk": "Уся теплота, що підводиться, йде на розрив зв'язків між молекулами, а не на швидкість молекул.", "en": "All incoming heat goes into breaking bonds between molecules, not into molecular speed." },
+          { "ru": "Поэтому температура стоит на точке плавления, а на каждый килограмм нужно lambda джоулей.", "uk": "Тому температура стоїть на точці плавлення, а на кожен кілограм потрібно lambda джоулів.", "en": "So the temperature stays at the melting point, and each kilogram needs lambda joules." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermal.fuel_combustion", "domain": "physics", "topic": "thermal",
+      "angles": {
+        "plain": { "ru": "При сгорании каждого килограмма топлива выделяется q джоулей. Масса {m} кг — значит, теплота q · m.", "uk": "Під час згоряння кожного кілограма пального виділяється q джоулів. Маса {m} кг — отже, теплота q · m.", "en": "Burning each kilogram of fuel releases q joules. The mass is {m} kg, so the heat is q · m." },
+        "why": { "ru": "Удельная теплота сгорания q — сколько теплоты даёт 1 кг топлива при полном сгорании. Для массы m теплота умножается на массу: Q = q·m.", "uk": "Питома теплота згоряння q — скільки теплоти дає 1 кг пального при повному згорянні. Для маси m теплота множиться на масу: Q = q·m.", "en": "Specific heat of combustion q is how much heat 1 kg of fuel gives when fully burnt. For mass m the heat is multiplied by mass: Q = q·m." }
+      },
+      "title": { "ru": "Теплота сгорания топлива", "uk": "Теплота згоряння пального", "en": "Heat of fuel combustion" },
+      "short": { "ru": "Умножаем удельную теплоту сгорания на массу: Q = q · m.", "uk": "Множимо питому теплоту згоряння на масу: Q = q · m.", "en": "Multiply the specific heat of combustion by the mass: Q = q · m." },
+      "detailed": {
+        "what": { "ru": "Находим выделившуюся теплоту: {result_symbol} = {q} · {m}.", "uk": "Знаходимо виділену теплоту: {result_symbol} = {q} · {m}.", "en": "Find the released heat: {result_symbol} = {q} · {m}." },
+        "why": { "ru": "Теплота сгорания пропорциональна массе топлива: вдвое больше угля — вдвое больше теплоты.", "uk": "Теплота згоряння пропорційна масі пального: удвічі більше вугілля — удвічі більше теплоти.", "en": "Combustion heat is proportional to fuel mass: twice the coal gives twice the heat." },
+        "formula": "Q = q · m",
+        "substitution": "{q} · {m} = {result_value}",
+        "result": { "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).", "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, откуда берётся формула теплоты сгорания.", "uk": "Розберемо, звідки береться формула теплоти згоряння.", "en": "Let us see where the combustion heat formula comes from." },
+        "micro_steps": [
+          { "ru": "Удельная теплота сгорания q характеризует топливо: столько джоулей даёт 1 кг при полном сгорании.", "uk": "Питома теплота згоряння q характеризує пальне: стільки джоулів дає 1 кг при повному згорянні.", "en": "Specific heat of combustion q characterises the fuel: it is how many joules 1 kg gives when fully burnt." },
+          { "ru": "Для массы {m} кг теплота в m раз больше: Q = q · m.", "uk": "Для маси {m} кг теплота в m разів більша: Q = q · m.", "en": "For mass {m} kg the heat is m times larger: Q = q · m." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermal.vaporization_heat", "domain": "physics", "topic": "thermal",
+      "angles": {
+        "plain": { "ru": "Чтобы превратить каждый килограмм кипящей жидкости в пар, нужно L джоулей. Масса {m} кг — значит, теплота L · m.", "uk": "Щоб перетворити кожен кілограм киплячої рідини на пару, потрібно L джоулів. Маса {m} кг — отже, теплота L · m.", "en": "To turn each kilogram of boiling liquid into steam, L joules are needed. The mass is {m} kg, so the heat is L · m." },
+        "why": { "ru": "При кипении температура не меняется — теплота идёт на отрыв молекул от жидкости. Удельная теплота парообразования L показывает затраты на 1 кг, поэтому Q = L·m.", "uk": "Під час кипіння температура не змінюється — теплота йде на відрив молекул від рідини. Питома теплота пароутворення L показує витрати на 1 кг, тому Q = L·m.", "en": "During boiling the temperature stays constant — heat goes into pulling molecules out of the liquid. Specific heat of vaporization L gives the cost per 1 kg, so Q = L·m." }
+      },
+      "title": { "ru": "Теплота парообразования", "uk": "Теплота пароутворення", "en": "Heat of vaporization" },
+      "short": { "ru": "Умножаем удельную теплоту парообразования на массу: Q = L · m.", "uk": "Множимо питому теплоту пароутворення на масу: Q = L · m.", "en": "Multiply the specific heat of vaporization by the mass: Q = L · m." },
+      "detailed": {
+        "what": { "ru": "Находим теплоту парообразования: {result_symbol} = {L} · {m}.", "uk": "Знаходимо теплоту пароутворення: {result_symbol} = {L} · {m}.", "en": "Find the vaporization heat: {result_symbol} = {L} · {m}." },
+        "why": { "ru": "Парообразование каждого килограмма требует L джоулей. Масса {m} кг — значит, теплота L·m.", "uk": "Пароутворення кожного кілограма вимагає L джоулів. Маса {m} кг — отже, теплота L·m.", "en": "Vaporizing each kilogram needs L joules. The mass is {m} kg, so the heat is L·m." },
+        "formula": "Q = L · m",
+        "substitution": "{L} · {m} = {result_value}",
+        "result": { "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).", "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему при кипении теплота не поднимает температуру.", "uk": "Розберемо, чому під час кипіння теплота не підвищує температуру.", "en": "Let us see why boiling heat does not raise the temperature." },
+        "micro_steps": [
+          { "ru": "При температуре кипения вся подводимая теплота идёт на разрыв связей между молекулами и образование пара.", "uk": "За температури кипіння вся теплота, що підводиться, йде на розрив зв'язків між молекулами й утворення пари.", "en": "At the boiling point all incoming heat goes into breaking bonds between molecules and forming steam." },
+          { "ru": "Удельная теплота парообразования L говорит, сколько джоулей нужно на 1 кг, поэтому Q = L · m.", "uk": "Питома теплота пароутворення L каже, скільки джоулів потрібно на 1 кг, тому Q = L · m.", "en": "Specific heat of vaporization L tells how many joules 1 kg needs, so Q = L · m." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

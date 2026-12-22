@@ -1,0 +1,151 @@
+{
+  "package_id": "physics.magnetism.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "magnetism",
+  "source": "LUMEN physics problem corpus, wave 6",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.magnetism.ampere.1",
+      "title": {"ru": "Сила Ампера на проводник", "uk": "Сила Ампера на провідник", "en": "Ampere force on a conductor"},
+      "statement": {
+        "ru": "Проводник длиной 0,5 м с током 4 А находится в магнитном поле с индукцией 0,2 Тл перпендикулярно линиям индукции. Какая сила действует на проводник? Ответ дайте в ньютонах.",
+        "uk": "Провідник завдовжки 0,5 м зі струмом 4 А перебуває в магнітному полі з індукцією 0,2 Тл перпендикулярно до ліній індукції. Яка сила діє на провідник? Відповідь дайте в ньютонах.",
+        "en": "A 0.5 m conductor carrying 4 A sits in a 0.2 T magnetic field perpendicular to the field lines. What force acts on the conductor? Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-ampere-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "0.2", "unit": "T"}, {"symbol": "I", "value": 4, "unit": "A"}, {"symbol": "l", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Магнитная индукция, Тл", "uk": "Магнітна індукція, Тл", "en": "Magnetic induction, T"}, "min": "0.01", "max": "2", "step": "0.01"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "l", "label": {"ru": "Длина проводника, м", "uk": "Довжина провідника, м", "en": "Length, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "0.4"},
+      "difficulty": 1,
+      "tags": ["magnetism", "ampere_force"]
+    },
+    {
+      "id": "problem.phys.magnetism.lorentz.1",
+      "title": {"ru": "Сила Лоренца на заряд", "uk": "Сила Лоренца на заряд", "en": "Lorentz force on a charge"},
+      "statement": {
+        "ru": "Заряд 0,001 Кл движется со скоростью 100 м/с перпендикулярно линиям магнитного поля с индукцией 0,5 Тл. Найдите силу Лоренца, действующую на заряд. Ответ дайте в ньютонах.",
+        "uk": "Заряд 0,001 Кл рухається зі швидкістю 100 м/с перпендикулярно до ліній магнітного поля з індукцією 0,5 Тл. Знайдіть силу Лоренца, що діє на заряд. Відповідь дайте в ньютонах.",
+        "en": "A charge of 0.001 C moves at 100 m/s perpendicular to a 0.5 T magnetic field. Find the Lorentz force on the charge. Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-lorentz-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": "0.001", "unit": "C"}, {"symbol": "B", "value": "0.5", "unit": "T"}, {"symbol": "v", "value": 100, "unit": "m/s"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "q", "label": {"ru": "Заряд, Кл", "uk": "Заряд, Кл", "en": "Charge, C"}, "min": "0.001", "max": "1", "step": "0.001"},
+        {"symbol": "B", "label": {"ru": "Магнитная индукция, Тл", "uk": "Магнітна індукція, Тл", "en": "Magnetic induction, T"}, "min": "0.01", "max": "2", "step": "0.01"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"F": "0.05"},
+      "difficulty": 1,
+      "tags": ["magnetism", "lorentz_force"]
+    },
+    {
+      "id": "problem.phys.magnetism.flux.1",
+      "title": {"ru": "Магнитный поток через контур", "uk": "Магнітний потік через контур", "en": "Magnetic flux through a loop"},
+      "statement": {
+        "ru": "Контур площадью 0,04 м² находится в магнитном поле с индукцией 0,5 Тл перпендикулярно линиям индукции. Найдите магнитный поток через контур. Ответ дайте в веберах.",
+        "uk": "Контур площею 0,04 м² перебуває в магнітному полі з індукцією 0,5 Тл перпендикулярно до ліній індукції. Знайдіть магнітний потік через контур. Відповідь дайте у веберах.",
+        "en": "A loop of area 0.04 m² sits in a 0.5 T magnetic field perpendicular to the field lines. Find the magnetic flux through the loop. Give the answer in webers."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-flux-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "0.5", "unit": "T"}, {"symbol": "S", "value": "0.04", "unit": "m^2"}], "unknowns": [{"symbol": "Phi"}], "equations": [], "requested_outputs": ["Phi"]},
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Магнитная индукция, Тл", "uk": "Магнітна індукція, Тл", "en": "Magnetic induction, T"}, "min": "0.01", "max": "2", "step": "0.01"},
+        {"symbol": "S", "label": {"ru": "Площадь контура, м²", "uk": "Площа контуру, м²", "en": "Loop area, m²"}, "min": "0.01", "max": "10", "step": "0.01"}
+      ],
+      "expected_answer": {"Phi": "0.02"},
+      "difficulty": 1,
+      "tags": ["magnetism", "magnetic_flux"]
+    },
+    {
+      "id": "problem.phys.magnetism.flux.2",
+      "title": {"ru": "Индукция по магнитному потоку", "uk": "Індукція за магнітним потоком", "en": "Field from magnetic flux"},
+      "statement": {
+        "ru": "Магнитный поток через контур площадью 0,04 м² равен 0,02 Вб. Линии индукции перпендикулярны плоскости контура. Найдите магнитную индукцию поля. Ответ дайте в теслах.",
+        "uk": "Магнітний потік через контур площею 0,04 м² дорівнює 0,02 Вб. Лінії індукції перпендикулярні до площини контуру. Знайдіть магнітну індукцію поля. Відповідь дайте в теслах.",
+        "en": "The magnetic flux through a loop of area 0.04 m² is 0.02 Wb. The field lines are perpendicular to the loop plane. Find the magnetic induction. Give the answer in teslas."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-flux-2", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "Phi", "value": "0.02", "unit": "Wb"}, {"symbol": "S", "value": "0.04", "unit": "m^2"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "parameters": [
+        {"symbol": "Phi", "label": {"ru": "Магнитный поток, Вб", "uk": "Магнітний потік, Вб", "en": "Magnetic flux, Wb"}, "min": "0.001", "max": "5", "step": "0.001"},
+        {"symbol": "S", "label": {"ru": "Площадь контура, м²", "uk": "Площа контуру, м²", "en": "Loop area, m²"}, "min": "0.01", "max": "10", "step": "0.01"}
+      ],
+      "expected_answer": {"B": "0.5"},
+      "difficulty": 2,
+      "tags": ["magnetism", "magnetic_flux", "inverse"]
+    },
+    {
+      "id": "problem.phys.magnetism.induction.1",
+      "title": {"ru": "ЭДС индукции в катушке", "uk": "ЕРС індукції в котушці", "en": "Induction EMF in a coil"},
+      "statement": {
+        "ru": "Магнитный поток через катушку из 100 витков изменился на 0,01 Вб за 0,1 с. Найдите ЭДС индукции. Ответ дайте в вольтах.",
+        "uk": "Магнітний потік через котушку зі 100 витків змінився на 0,01 Вб за 0,1 с. Знайдіть ЕРС індукції. Відповідь дайте у вольтах.",
+        "en": "The magnetic flux through a 100-turn coil changed by 0.01 Wb in 0.1 s. Find the induced EMF. Give the answer in volts."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-induction-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 100}, {"symbol": "Phi", "value": "0.01", "unit": "Wb"}, {"symbol": "t", "value": "0.1", "unit": "s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Число витков", "uk": "Число витків", "en": "Turns"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "Phi", "label": {"ru": "Изменение магнитного потока, Вб", "uk": "Зміна магнітного потоку, Вб", "en": "Flux change, Wb"}, "min": "0.001", "max": "5", "step": "0.001"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "0.01", "max": "60", "step": "0.01"}
+      ],
+      "expected_answer": {"E": "10"},
+      "difficulty": 2,
+      "tags": ["magnetism", "induction"]
+    },
+    {
+      "id": "problem.phys.magnetism.self_inductance.1",
+      "title": {"ru": "ЭДС самоиндукции", "uk": "ЕРС самоіндукції", "en": "Self-induction EMF"},
+      "statement": {
+        "ru": "Сила тока в катушке индуктивностью 0,5 Гн изменилась на 4 А за 0,1 с. Найдите ЭДС самоиндукции. Ответ дайте в вольтах.",
+        "uk": "Сила струму в котушці індуктивністю 0,5 Гн змінилася на 4 А за 0,1 с. Знайдіть ЕРС самоіндукції. Відповідь дайте у вольтах.",
+        "en": "The current in a 0.5 H coil changed by 4 A in 0.1 s. Find the self-induction EMF. Give the answer in volts."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-self-inductance-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.5", "unit": "H"}, {"symbol": "I", "value": 4, "unit": "A"}, {"symbol": "t", "value": "0.1", "unit": "s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Индуктивность, Гн", "uk": "Індуктивність, Гн", "en": "Inductance, H"}, "min": "0.01", "max": "10", "step": "0.01"},
+        {"symbol": "I", "label": {"ru": "Изменение силы тока, А", "uk": "Зміна сили струму, А", "en": "Current change, A"}, "min": "0.1", "max": "100", "step": "0.1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "0.01", "max": "60", "step": "0.01"}
+      ],
+      "expected_answer": {"E": "20"},
+      "difficulty": 2,
+      "tags": ["magnetism", "self_induction"]
+    },
+    {
+      "id": "problem.phys.magnetism.energy.1",
+      "title": {"ru": "Энергия магнитного поля катушки", "uk": "Енергія магнітного поля котушки", "en": "Magnetic field energy of a coil"},
+      "statement": {
+        "ru": "Катушка индуктивностью 0,5 Гн обтекается током силой 4 А. Какова энергия магнитного поля катушки? Ответ дайте в джоулях.",
+        "uk": "Котушку індуктивністю 0,5 Гн обтікає струм силою 4 А. Яка енергія магнітного поля котушки? Відповідь дайте в джоулях.",
+        "en": "A 0.5 H coil carries a current of 4 A. What is the energy of the coil's magnetic field? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-energy-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.5", "unit": "H"}, {"symbol": "I", "value": 4, "unit": "A"}], "unknowns": [{"symbol": "W"}], "equations": [], "requested_outputs": ["W"]},
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Индуктивность, Гн", "uk": "Індуктивність, Гн", "en": "Inductance, H"}, "min": "0.01", "max": "10", "step": "0.01"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "100", "step": "0.1"}
+      ],
+      "expected_answer": {"W": "4"},
+      "difficulty": 1,
+      "tags": ["magnetism", "magnetic_energy"]
+    },
+    {
+      "id": "problem.phys.magnetism.energy.2",
+      "title": {"ru": "Сила тока по энергии магнитного поля", "uk": "Сила струму за енергією магнітного поля", "en": "Current from magnetic field energy"},
+      "statement": {
+        "ru": "Энергия магнитного поля катушки индуктивностью 0,5 Гн равна 4 Дж. Какова сила тока в катушке? Ответ дайте в амперах.",
+        "uk": "Енергія магнітного поля котушки індуктивністю 0,5 Гн дорівнює 4 Дж. Яка сила струму в котушці? Відповідь дайте в амперах.",
+        "en": "The magnetic field energy of a 0.5 H coil is 4 J. What is the current in the coil? Give the answer in amperes."
+      },
+      "model": {"problem_id": "problem-phys-magnetism-energy-2", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "W", "value": 4, "unit": "J"}, {"symbol": "L", "value": "0.5", "unit": "H"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "W", "label": {"ru": "Энергия магнитного поля, Дж", "uk": "Енергія магнітного поля, Дж", "en": "Magnetic field energy, J"}, "min": "0.01", "max": "1000", "step": "0.01"},
+        {"symbol": "L", "label": {"ru": "Индуктивность, Гн", "uk": "Індуктивність, Гн", "en": "Inductance, H"}, "min": "0.01", "max": "10", "step": "0.01"}
+      ],
+      "expected_answer": {"I": "4"},
+      "difficulty": 2,
+      "tags": ["magnetism", "magnetic_energy", "inverse"]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "package_id": "physics.waves.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "waves",
+  "source": "LUMEN physics problem corpus, wave 7",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.waves.frequency.1",
+      "title": {"ru": "Частота колебаний по периоду", "uk": "Частота коливань за періодом", "en": "Frequency from period"},
+      "statement": {
+        "ru": "Период колебаний маятника равен 2 с. Найдите частоту колебаний. Ответ дайте в герцах.",
+        "uk": "Період коливань маятника дорівнює 2 с. Знайдіть частоту коливань. Відповідь дайте в герцах.",
+        "en": "The period of a pendulum is 2 s. Find the oscillation frequency. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-waves-frequency-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "T", "value": 2, "unit": "s"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Период колебаний, с", "uk": "Період коливань, с", "en": "Period, s"}, "min": "0.2", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"nu": "0.5"},
+      "difficulty": 1,
+      "tags": ["waves", "oscillations", "frequency"]
+    },
+    {
+      "id": "problem.phys.waves.frequency.2",
+      "title": {"ru": "Частота быстрых колебаний", "uk": "Частота швидких коливань", "en": "Frequency of fast oscillations"},
+      "statement": {
+        "ru": "Колеблющееся тело совершает одно колебание за 0,25 с. Найдите частоту колебаний. Ответ дайте в герцах.",
+        "uk": "Тіло, що коливається, здійснює одне коливання за 0,25 с. Знайдіть частоту коливань. Відповідь дайте в герцах.",
+        "en": "An oscillating body completes one oscillation in 0.25 s. Find the oscillation frequency. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-waves-frequency-2", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "T", "value": "0.25", "unit": "s"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Период колебаний, с", "uk": "Період коливань, с", "en": "Period, s"}, "min": "0.05", "max": "5", "step": "0.05"}
+      ],
+      "expected_answer": {"nu": "4"},
+      "difficulty": 1,
+      "tags": ["waves", "oscillations", "frequency"]
+    },
+    {
+      "id": "problem.phys.waves.spring.1",
+      "title": {"ru": "Период пружинного маятника", "uk": "Період пружинного маятника", "en": "Period of a spring pendulum"},
+      "statement": {
+        "ru": "Груз массой 1 кг колеблется на пружине жёсткостью 10 Н/м. Найдите период колебаний груза. Ответ дайте в секундах.",
+        "uk": "Вантаж масою 1 кг коливається на пружині жорсткістю 10 Н/м. Знайдіть період коливань вантажу. Відповідь дайте в секундах.",
+        "en": "A 1 kg load oscillates on a spring of stiffness 10 N/m. Find the period of oscillation. Give the answer in seconds."
+      },
+      "model": {"problem_id": "problem-phys-waves-spring-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "k", "value": 10, "unit": "N/m"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса груза, кг", "uk": "Маса вантажу, кг", "en": "Load mass, kg"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "k", "label": {"ru": "Жёсткость пружины, Н/м", "uk": "Жорсткість пружини, Н/м", "en": "Spring stiffness, N/m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"T": "1.98691765315922"},
+      "difficulty": 2,
+      "tags": ["waves", "oscillations", "spring_pendulum"]
+    },
+    {
+      "id": "problem.phys.waves.pendulum.1",
+      "title": {"ru": "Период математического маятника", "uk": "Період математичного маятника", "en": "Period of a simple pendulum"},
+      "statement": {
+        "ru": "Математический маятник длиной 1 м колеблется у поверхности Земли, где ускорение свободного падения равно 9,8 м/с². Найдите период малых колебаний маятника. Ответ дайте в секундах.",
+        "uk": "Математичний маятник завдовжки 1 м коливається біля поверхні Землі, де прискорення вільного падіння дорівнює 9,8 м/с². Знайдіть період малих коливань маятника. Відповідь дайте в секундах.",
+        "en": "A simple pendulum 1 m long oscillates near the Earth's surface, where the free-fall acceleration is 9.8 m/s². Find the period of small oscillations. Give the answer in seconds."
+      },
+      "model": {"problem_id": "problem-phys-waves-pendulum-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "l", "value": 1, "unit": "m"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "parameters": [
+        {"symbol": "l", "label": {"ru": "Длина нити, м", "uk": "Довжина нитки, м", "en": "String length, m"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "g", "label": {"ru": "Ускорение свободного падения, м/с²", "uk": "Прискорення вільного падіння, м/с²", "en": "Free-fall acceleration, m/s²"}, "min": "1.6", "max": "12", "step": "0.2"}
+      ],
+      "expected_answer": {"T": "2.00708992315449"},
+      "difficulty": 2,
+      "tags": ["waves", "oscillations", "pendulum"]
+    },
+    {
+      "id": "problem.phys.waves.wavelength.1",
+      "title": {"ru": "Длина звуковой волны", "uk": "Довжина звукової хвилі", "en": "Wavelength of a sound wave"},
+      "statement": {
+        "ru": "Звуковая волна распространяется в воздухе со скоростью 340 м/с. Период колебаний частиц воздуха равен 0,01 с. Найдите длину волны. Ответ дайте в метрах.",
+        "uk": "Звукова хвиля поширюється в повітрі зі швидкістю 340 м/с. Період коливань частинок повітря дорівнює 0,01 с. Знайдіть довжину хвилі. Відповідь дайте в метрах.",
+        "en": "A sound wave travels through air at 340 m/s. The period of air particle oscillations is 0.01 s. Find the wavelength. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-waves-wavelength-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "T", "value": "0.01", "unit": "s"}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость волны, м/с", "uk": "Швидкість хвилі, м/с", "en": "Wave speed, m/s"}, "min": "100", "max": "1500", "step": "10"},
+        {"symbol": "T", "label": {"ru": "Период колебаний, с", "uk": "Період коливань, с", "en": "Period, s"}, "min": "0.001", "max": "0.1", "step": "0.001"}
+      ],
+      "expected_answer": {"lambda": "3.4"},
+      "difficulty": 1,
+      "tags": ["waves", "wavelength"]
+    },
+    {
+      "id": "problem.phys.waves.intensity.1",
+      "title": {"ru": "Интенсивность волны", "uk": "Інтенсивність хвилі", "en": "Wave intensity"},
+      "statement": {
+        "ru": "Волна переносит мощность 100 Вт через площадку площадью 2 м², расположенную перпендикулярно направлению распространения. Найдите интенсивность волны. Ответ дайте в Вт/м².",
+        "uk": "Хвиля переносить потужність 100 Вт через площадку площею 2 м², розташовану перпендикулярно до напряму поширення. Знайдіть інтенсивність хвилі. Відповідь дайте у Вт/м².",
+        "en": "A wave carries 100 W of power through an area of 2 m² perpendicular to the direction of propagation. Find the wave intensity. Give the answer in W/m²."
+      },
+      "model": {"problem_id": "problem-phys-waves-intensity-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 100, "unit": "W"}, {"symbol": "S", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Мощность волны, Вт", "uk": "Потужність хвилі, Вт", "en": "Wave power, W"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "S", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"I": "50"},
+      "difficulty": 1,
+      "tags": ["waves", "intensity"]
+    },
+    {
+      "id": "problem.phys.waves.resonance.1",
+      "title": {"ru": "Основная частота струны", "uk": "Основна частота струни", "en": "Fundamental frequency of a string"},
+      "statement": {
+        "ru": "Струна длиной 1 м закреплена с двух концов. Скорость волны в струне равна 340 м/с. Найдите основную частоту колебаний струны. Ответ дайте в герцах.",
+        "uk": "Струна завдовжки 1 м закріплена з двох кінців. Швидкість хвилі в струні дорівнює 340 м/с. Знайдіть основну частоту коливань струни. Відповідь дайте в герцах.",
+        "en": "A 1 m string is fixed at both ends. The wave speed in the string is 340 m/s. Find the fundamental frequency of the string. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-waves-resonance-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "L", "value": 1, "unit": "m"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость волны, м/с", "uk": "Швидкість хвилі, м/с", "en": "Wave speed, m/s"}, "min": "50", "max": "1000", "step": "10"},
+        {"symbol": "L", "label": {"ru": "Длина струны, м", "uk": "Довжина струни, м", "en": "String length, m"}, "min": "0.1", "max": "3", "step": "0.1"}
+      ],
+      "expected_answer": {"nu": "170"},
+      "difficulty": 2,
+      "tags": ["waves", "standing_wave", "resonance"]
+    },
+    {
+      "id": "problem.phys.waves.resonance.2",
+      "title": {"ru": "Основная частота трубы", "uk": "Основна частота труби", "en": "Fundamental frequency of a pipe"},
+      "statement": {
+        "ru": "Труба длиной 0,5 м открыта с двух концов. Скорость звука в воздухе равна 200 м/с. Найдите основную частоту звучания трубы. Ответ дайте в герцах.",
+        "uk": "Труба завдовжки 0,5 м відкрита з двох кінців. Швидкість звуку в повітрі дорівнює 200 м/с. Знайдіть основну частоту звучання труби. Відповідь дайте в герцах.",
+        "en": "A 0.5 m pipe is open at both ends. The speed of sound in air is 200 m/s. Find the fundamental frequency of the pipe. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-waves-resonance-2", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 200, "unit": "m/s"}, {"symbol": "L", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость звука, м/с", "uk": "Швидкість звуку, м/с", "en": "Sound speed, m/s"}, "min": "50", "max": "1000", "step": "10"},
+        {"symbol": "L", "label": {"ru": "Длина трубы, м", "uk": "Довжина труби, м", "en": "Pipe length, m"}, "min": "0.1", "max": "3", "step": "0.1"}
+      ],
+      "expected_answer": {"nu": "200"},
+      "difficulty": 2,
+      "tags": ["waves", "standing_wave", "resonance"]
+    }
+  ]
+}

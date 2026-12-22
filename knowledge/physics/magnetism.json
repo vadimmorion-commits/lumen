@@ -1,0 +1,202 @@
+{
+  "package_id": "physics.magnetism",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "magnetism",
+  "source": "LUMEN physics wave 6",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.magnetism.ampere_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила Ампера",
+      "description": "Сила, действующая на проводник с током в магнитном поле (проводник перпендикулярен линиям индукции): F = B * I * l.",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Магнитная индукция"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока в проводнике"},
+        {"symbol": "l", "type": "scalar", "dimension": "length", "description": "Длина проводника"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила Ампера"}
+      ],
+      "expression": "F = B * I * l",
+      "preconditions": ["B > 0", "I > 0", "l > 0"],
+      "constraints": ["B != 0", "I != 0", "l != 0"],
+      "inverse_forms": ["B = F / (I * l)", "I = F / (B * l)", "l = F / (B * I)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.ampere_force",
+      "explanation_data": {"formula": "F = B * I * l"},
+      "golden_examples": [
+        {"name": "B = 0,5 Тл, I = 4 А, l = 2 м", "inputs": {"B": "0.5", "I": 4, "l": 2}, "expected": {"F": 4}},
+        {"name": "B = 0,2 Тл, I = 5 А, l = 0,5 м", "inputs": {"B": "0.2", "I": 5, "l": "0.5"}, "expected": {"F": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.magnetism.lorentz_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила Лоренца",
+      "description": "Магнитная составляющая силы Лоренца, действующая на заряд, движущийся перпендикулярно линиям магнитной индукции: F = q * B * v.",
+      "inputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд частицы"},
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Магнитная индукция"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость частицы"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила Лоренца"}
+      ],
+      "expression": "F = q * B * v",
+      "preconditions": ["q > 0", "B > 0", "v > 0"],
+      "constraints": ["q != 0", "B != 0", "v != 0"],
+      "inverse_forms": ["q = F / (B * v)", "B = F / (q * v)", "v = F / (q * B)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.lorentz_force",
+      "explanation_data": {"formula": "F = q * B * v"},
+      "golden_examples": [
+        {"name": "q = 0,001 Кл, B = 0,5 Тл, v = 100 м/с", "inputs": {"q": "0.001", "B": "0.5", "v": 100}, "expected": {"F": "0.05"}},
+        {"name": "q = 2 Кл, B = 3 Тл, v = 4 м/с", "inputs": {"q": 2, "B": 3, "v": 4}, "expected": {"F": 24}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.magnetism.magnetic_flux",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Магнитный поток",
+      "description": "Магнитный поток через площадку, перпендикулярную линиям индукции: Phi = B * S.",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Магнитная индукция"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь контура"}
+      ],
+      "outputs": [
+        {"symbol": "Phi", "type": "scalar", "dimension": "mass*length^2/(time^2*current)", "description": "Магнитный поток"}
+      ],
+      "expression": "Phi = B * S",
+      "preconditions": ["B > 0", "S > 0"],
+      "constraints": ["B != 0", "S != 0"],
+      "inverse_forms": ["B = Phi / S", "S = Phi / B"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.magnetic_flux",
+      "explanation_data": {"formula": "Phi = B * S"},
+      "golden_examples": [
+        {"name": "B = 0,5 Тл, S = 2 м²", "inputs": {"B": "0.5", "S": 2}, "expected": {"Phi": 1}},
+        {"name": "B = 0,2 Тл, S = 0,05 м²", "inputs": {"B": "0.2", "S": "0.05"}, "expected": {"Phi": "0.01"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.magnetism.induction_emf",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "ЭДС электромагнитной индукции",
+      "description": "ЭДС индукции в контуре из N витков при изменении магнитного потока на Phi за время t: E = N * Phi / t (закон Фарадея).",
+      "inputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число витков контура"},
+        {"symbol": "Phi", "type": "scalar", "dimension": "mass*length^2/(time^2*current)", "description": "Изменение магнитного потока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время изменения потока"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "ЭДС индукции"}
+      ],
+      "expression": "E = N * Phi / t",
+      "preconditions": ["N > 0", "Phi > 0", "t > 0"],
+      "constraints": ["N != 0", "Phi != 0", "t != 0"],
+      "inverse_forms": ["N = E * t / Phi", "Phi = E * t / N", "t = N * Phi / E"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.induction_emf",
+      "explanation_data": {"formula": "E = N * Phi / t"},
+      "golden_examples": [
+        {"name": "N = 100, Phi = 0,01 Вб, t = 0,1 с", "inputs": {"N": 100, "Phi": "0.01", "t": "0.1"}, "expected": {"E": 10}},
+        {"name": "N = 50, Phi = 0,2 Вб, t = 2 с", "inputs": {"N": 50, "Phi": "0.2", "t": 2}, "expected": {"E": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.magnetism.self_induction_emf",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "ЭДС самоиндукции",
+      "description": "ЭДС самоиндукции при изменении силы тока на I за время t в катушке индуктивностью L: E = L * I / t.",
+      "inputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "mass*length^2/(time^2*current^2)", "description": "Индуктивность катушки"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Изменение силы тока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время изменения тока"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "ЭДС самоиндукции"}
+      ],
+      "expression": "E = L * I / t",
+      "preconditions": ["L > 0", "I > 0", "t > 0"],
+      "constraints": ["L != 0", "I != 0", "t != 0"],
+      "inverse_forms": ["L = E * t / I", "I = E * t / L", "t = L * I / E"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.self_induction_emf",
+      "explanation_data": {"formula": "E = L * I / t"},
+      "golden_examples": [
+        {"name": "L = 0,5 Гн, I = 4 А, t = 0,1 с", "inputs": {"L": "0.5", "I": 4, "t": "0.1"}, "expected": {"E": 20}},
+        {"name": "L = 2 Гн, I = 3 А, t = 6 с", "inputs": {"L": 2, "I": 3, "t": 6}, "expected": {"E": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.magnetism.magnetic_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "magnetism",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Энергия магнитного поля тока",
+      "description": "Энергия магнитного поля катушки с током: W = L * I^2 / 2.",
+      "inputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "mass*length^2/(time^2*current^2)", "description": "Индуктивность катушки"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"}
+      ],
+      "outputs": [
+        {"symbol": "W", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия магнитного поля"}
+      ],
+      "expression": "W = L * I ^ 2 / 2",
+      "preconditions": ["L > 0", "I > 0"],
+      "constraints": ["L != 0", "I != 0"],
+      "inverse_forms": ["L = 2 * W / I ^ 2", "I = sqrt(2 * W / L)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.magnetism.magnetic_energy",
+      "explanation_data": {"formula": "W = L * I^2 / 2"},
+      "golden_examples": [
+        {"name": "L = 0,5 Гн, I = 4 А", "inputs": {"L": "0.5", "I": 4}, "expected": {"W": 4}},
+        {"name": "L = 2 Гн, I = 3 А", "inputs": {"L": 2, "I": 3}, "expected": {"W": 9}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 6",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

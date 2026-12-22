@@ -1,0 +1,34 @@
+{
+  "package_id": "chemistry.explanations.acids_bases",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "acids_bases",
+  "source": "LUMEN chemistry explanations wave 5C",
+  "templates": [
+    {
+      "key": "chemistry.acids_bases.ph_from_concentration", "domain": "chemistry", "topic": "acids_bases",
+      "angles": {
+        "plain": { "ru": "pH — это насколько кислый раствор. Он показывает, в какую отрицательную степень десятки возвести, чтобы получить концентрацию ионов водорода: pH = −log10(c). Для c = {c} моль/л это −log10(c).", "uk": "pH — це наскільки кислий розчин. Він показує, у який від'ємний степінь десятки піднести, щоб отримати концентрацію йонів водню: pH = −log10(c). Для c = {c} моль/л це −log10(c).", "en": "pH tells how acidic a solution is. It is the negative power of ten that gives the hydrogen ion concentration: pH = −log10(c). For c = {c} mol/L it is −log10(c)." },
+        "why": { "ru": "Концентрации ионов водорода удобно выражать через десятичный логарифм: pH = −log10(c), где c — молярная концентрация H⁺ в моль/л. Меньше pH — более кислая среда.", "uk": "Концентрації йонів водню зручно виражати через десятковий логарифм: pH = −log10(c), де c — молярна концентрація H⁺ у моль/л. Менше pH — кислотніше середовище.", "en": "Hydrogen ion concentrations are conveniently expressed via the base-10 logarithm: pH = −log10(c), where c is the molar concentration of H⁺ in mol/L. Lower pH means a more acidic medium." }
+      },
+      "title": { "ru": "Водородный показатель pH", "uk": "Водневий показник pH", "en": "Hydrogen exponent pH" },
+      "short": { "ru": "pH = −log10(c).", "uk": "pH = −log10(c).", "en": "pH = −log10(c)." },
+      "detailed": {
+        "what": { "ru": "Находим водородный показатель: {result_symbol} = −log10(c).", "uk": "Знаходимо водневий показник: {result_symbol} = −log10(c).", "en": "Find the pH value: {result_symbol} = −log10(c)." },
+        "why": { "ru": "pH определяется как отрицательный десятичный логарифм молярной концентрации ионов водорода, выраженной в моль/л.", "uk": "pH визначається як від'ємний десятковий логарифм молярної концентрації йонів водню, вираженої в моль/л.", "en": "pH is defined as the negative base-10 logarithm of the hydrogen ion molar concentration in mol/L." },
+        "formula": "pH = -log10(c)",
+        "substitution": "−log10({c}) = {result_value}",
+        "result": { "ru": "Водородный показатель равен {result_value}.", "uk": "Водневий показник дорівнює {result_value}.", "en": "The pH value is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему pH — это логарифм.", "uk": "Чому pH — це логарифм.", "en": "Why pH is a logarithm." },
+        "micro_steps": [
+          { "ru": "pH = −log10(c), где c в моль/л.", "uk": "pH = −log10(c), де c у моль/л.", "en": "pH = −log10(c), where c is in mol/L." },
+          { "ru": "Пример: c = 0,001 = 10⁻³ моль/л → pH = 3.", "uk": "Приклад: c = 0,001 = 10⁻³ моль/л → pH = 3.", "en": "Example: c = 0.001 = 10⁻³ mol/L → pH = 3." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

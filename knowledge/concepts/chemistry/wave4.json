@@ -1,0 +1,28 @@
+{
+  "package_id": "chemistry.concepts.wave4",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "atomic_structure",
+  "source": "LUMEN chemistry concepts wave 5C",
+  "concepts": [
+    {
+      "id": "chemistry.atomic_structure.mass_number",
+      "domain": "chemistry",
+      "topic": "atomic_structure",
+      "title": {"ru": "Массовое число", "uk": "Масове число", "en": "Mass number"},
+      "definition": {
+        "ru": "Массовое число A равно сумме числа протонов Z и числа нейтронов N в ядре атома: A = Z + N.",
+        "uk": "Масове число A дорівнює сумі кількості протонів Z і кількості нейтронів N у ядрі атома: A = Z + N.",
+        "en": "The mass number A equals the sum of protons Z and neutrons N in an atomic nucleus: A = Z + N."
+      },
+      "examples": [
+        {"ru": "Углерод-12: Z = 6, N = 6 → A = 12.", "uk": "Вуглець-12: Z = 6, N = 6 → A = 12.", "en": "Carbon-12: Z = 6, N = 6 → A = 12."}
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": ["chemistry.atomic_structure.mass_number"],
+      "source": "LUMEN chemistry concepts wave 5C"
+    }
+  ]
+}

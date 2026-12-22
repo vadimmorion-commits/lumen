@@ -1,0 +1,197 @@
+{
+  "package_id": "physics.waves",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "waves",
+  "source": "LUMEN physics wave 7",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.waves.frequency_period",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Частота и период колебаний",
+      "description": "Частота колебаний — величина, обратная периоду: nu = 1 / T.",
+      "inputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период колебаний"}
+      ],
+      "outputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "1/time", "description": "Частота колебаний"}
+      ],
+      "expression": "nu = 1 / T",
+      "preconditions": ["T > 0"],
+      "constraints": ["T != 0", "nu != 0"],
+      "inverse_forms": ["T = 1 / nu"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.frequency_period",
+      "explanation_data": {"formula": "nu = 1 / T"},
+      "golden_examples": [
+        {"name": "Период 2 с", "inputs": {"T": 2}, "expected": {"nu": "0.5"}},
+        {"name": "Период 0,5 с", "inputs": {"T": "0.5"}, "expected": {"nu": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.waves.spring_period",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Период пружинного маятника",
+      "description": "Период колебаний груза на пружине: T = 2 * pi * sqrt(m / k).",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса груза"},
+        {"symbol": "k", "type": "scalar", "dimension": "mass/time^2", "description": "Жёсткость пружины"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период колебаний"}
+      ],
+      "expression": "T = 2 * pi * sqrt(m / k)",
+      "preconditions": ["m > 0", "k > 0"],
+      "constraints": ["m != 0", "k != 0", "T != 0"],
+      "inverse_forms": ["m = k * T ^ 2 / (4 * pi ^ 2)", "k = 4 * pi ^ 2 * m / T ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.spring_period",
+      "explanation_data": {"formula": "T = 2 * pi * sqrt(m / k)"},
+      "golden_examples": [
+        {"name": "m = 1 кг, k = 10 Н/м", "inputs": {"m": 1, "k": 10}, "expected": {"T": "1.98691765315922"}},
+        {"name": "m = 2 кг, k = 50 Н/м", "inputs": {"m": 2, "k": 50}, "expected": {"T": "1.25663706143592"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.waves.pendulum_period",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Период математического маятника",
+      "description": "Период малых колебаний математического маятника: T = 2 * pi * sqrt(l / g).",
+      "inputs": [
+        {"symbol": "l", "type": "scalar", "dimension": "length", "description": "Длина нити маятника"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период колебаний"}
+      ],
+      "expression": "T = 2 * pi * sqrt(l / g)",
+      "preconditions": ["l > 0", "g > 0"],
+      "constraints": ["l != 0", "g != 0", "T != 0"],
+      "inverse_forms": ["l = g * T ^ 2 / (4 * pi ^ 2)", "g = 4 * pi ^ 2 * l / T ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.pendulum_period",
+      "explanation_data": {"formula": "T = 2 * pi * sqrt(l / g)"},
+      "golden_examples": [
+        {"name": "l = 1 м, g = 9,8 м/с^2", "inputs": {"l": 1, "g": "9.8"}, "expected": {"T": "2.00708992315449"}},
+        {"name": "l = 2,45 м, g = 9,8 м/с^2", "inputs": {"l": "2.45", "g": "9.8"}, "expected": {"T": "3.14159265358979"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.waves.wavelength_period",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Длина волны через период",
+      "description": "Длина волны равна произведению скорости волны на период колебаний: lambda = v * T.",
+      "inputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость распространения волны"},
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период колебаний"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны"}
+      ],
+      "expression": "lambda = v * T",
+      "preconditions": ["v > 0", "T > 0"],
+      "constraints": ["v != 0", "T != 0", "lambda != 0"],
+      "inverse_forms": ["v = lambda / T", "T = lambda / v"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.wavelength_period",
+      "explanation_data": {"formula": "lambda = v * T"},
+      "golden_examples": [
+        {"name": "v = 340 м/с, T = 0,01 с", "inputs": {"v": 340, "T": "0.01"}, "expected": {"lambda": "3.4"}},
+        {"name": "v = 2 м/с, T = 0,5 с", "inputs": {"v": 2, "T": "0.5"}, "expected": {"lambda": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.waves.intensity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Интенсивность волны",
+      "description": "Интенсивность волны равна мощности, переносимой через единицу площади: I = P / S.",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length^2/time^3", "description": "Мощность волны"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь, через которую проходит волна"}
+      ],
+      "outputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "mass/time^3", "description": "Интенсивность волны"}
+      ],
+      "expression": "I = P / S",
+      "preconditions": ["P > 0", "S > 0"],
+      "constraints": ["S != 0", "I != 0", "P != 0"],
+      "inverse_forms": ["P = I * S", "S = P / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.intensity",
+      "explanation_data": {"formula": "I = P / S"},
+      "golden_examples": [
+        {"name": "P = 100 Вт, S = 2 м^2", "inputs": {"P": 100, "S": 2}, "expected": {"I": 50}},
+        {"name": "P = 60 Вт, S = 4 м^2", "inputs": {"P": 60, "S": 4}, "expected": {"I": 15}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.waves.resonance_frequency",
+      "version": 1,
+      "domain": "physics",
+      "topic": "waves",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Основная частота стоячей волны",
+      "description": "Основная частота стоячей волны в струне или трубе, закреплённой с двух концов: nu = v / (2 * L).",
+      "inputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость волны в среде"},
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Длина струны или трубы"}
+      ],
+      "outputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "1/time", "description": "Основная частота колебаний"}
+      ],
+      "expression": "nu = v / (2 * L)",
+      "preconditions": ["v > 0", "L > 0"],
+      "constraints": ["L != 0", "nu != 0", "v != 0"],
+      "inverse_forms": ["v = 2 * L * nu", "L = v / (2 * nu)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.waves.resonance_frequency",
+      "explanation_data": {"formula": "nu = v / (2 * L)"},
+      "golden_examples": [
+        {"name": "v = 340 м/с, L = 1 м", "inputs": {"v": 340, "L": 1}, "expected": {"nu": 170}},
+        {"name": "v = 200 м/с, L = 0,5 м", "inputs": {"v": 200, "L": "0.5"}, "expected": {"nu": 200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 7",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LUMEN — понятный разбор задач</title>
+    <meta
+      name="description"
+      content="LUMEN — автономный учебный помощник: решает задачи по математике с наглядными чертежами и графиками, объясняет каждый шаг и независимо проверяет ответ."
+    />
+    <meta property="og:title" content="LUMEN — понятный разбор задач" />
+    <meta
+      property="og:description"
+      content="Автономный учебный помощник по математике: чертежи, графики, пошаговые объяснения и независимая проверка."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('lumen.theme');
+          var map = { light: 'parchment', dark: 'study' };
+          if (saved && map[saved]) saved = map[saved];
+          var valid = ['parchment', 'study', 'blueprint', 'slate', 'botanical', 'chalkboard'];
+          var theme = saved && valid.indexOf(saved) !== -1
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'study' : 'parchment');
+          var isDark = theme === 'study' || theme === 'slate' || theme === 'chalkboard';
+          document.documentElement.dataset.theme = theme;
+          if (isDark) document.documentElement.classList.add('dark');
+          var savedStyle = localStorage.getItem('lumen.style');
+          var validStyles = ['notebook', 'drafting', 'editorial'];
+          document.documentElement.dataset.style =
+            savedStyle && validStyles.indexOf(savedStyle) !== -1 ? savedStyle : 'notebook';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

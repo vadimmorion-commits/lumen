@@ -1,0 +1,118 @@
+{
+  "package_id": "physics.concepts.wave3",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "magnetism",
+  "source": "LUMEN physics concepts wave 6",
+  "concepts": [
+    {
+      "id": "physics.magnetism.ampere_force",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Сила Ампера", "uk": "Сила Ампера", "en": "Ampere force"},
+      "definition": {
+        "ru": "Сила, с которой магнитное поле действует на проводник с током. Когда проводник перпендикулярен линиям индукции, F = B · I · l: сила равна произведению индукции B, силы тока I и длины проводника l.",
+        "uk": "Сила, з якою магнітне поле діє на провідник зі струмом. Коли провідник перпендикулярний до ліній індукції, F = B · I · l: сила дорівнює добутку індукції B, сили струму I й довжини провідника l.",
+        "en": "The force with which a magnetic field acts on a current-carrying conductor. When the conductor is perpendicular to the field lines, F = B · I · l: the force equals the product of induction B, current I and length l."
+      },
+      "examples": [
+        {"ru": "Поле 0,2 Тл, ток 4 А, длина 0,5 м → сила 0,4 Н.", "uk": "Поле 0,2 Тл, струм 4 А, довжина 0,5 м → сила 0,4 Н.", "en": "A 0.2 T field, 4 A current, 0.5 m length → force 0.4 N."}
+      ],
+      "prerequisites": ["physics.electricity.ohm_law"],
+      "related": ["physics.magnetism.lorentz_force", "physics.magnetism.magnetic_flux"],
+      "rule_ids": ["physics.magnetism.ampere_force"],
+      "source": "LUMEN physics concepts wave 6"
+    },
+    {
+      "id": "physics.magnetism.lorentz_force",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Сила Лоренца", "uk": "Сила Лоренца", "en": "Lorentz force"},
+      "definition": {
+        "ru": "Сила, действующая на движущийся заряд со стороны магнитного поля. Магнитная составляющая при движении поперёк линий индукции равна F = q · B · v.",
+        "uk": "Сила, що діє на рухомий заряд з боку магнітного поля. Магнітна складова при русі поперек ліній індукції дорівнює F = q · B · v.",
+        "en": "The force that a magnetic field exerts on a moving charge. The magnetic part for motion across the field lines is F = q · B · v."
+      },
+      "examples": [
+        {"ru": "Заряд 0,001 Кл, индукция 0,5 Тл, скорость 100 м/с → сила 0,05 Н.", "uk": "Заряд 0,001 Кл, індукція 0,5 Тл, швидкість 100 м/с → сила 0,05 Н.", "en": "A 0.001 C charge, 0.5 T induction, 100 m/s speed → force 0.05 N."}
+      ],
+      "prerequisites": ["physics.electricity.charge", "physics.magnetism.ampere_force"],
+      "related": ["physics.magnetism.magnetic_flux"],
+      "rule_ids": ["physics.magnetism.lorentz_force"],
+      "source": "LUMEN physics concepts wave 6"
+    },
+    {
+      "id": "physics.magnetism.magnetic_flux",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Магнитный поток", "uk": "Магнітний потік", "en": "Magnetic flux"},
+      "definition": {
+        "ru": "Величина, показывающая, сколько линий магнитной индукции пронизывает площадку. Для площадки площадью S, перпендикулярной линиям, Phi = B · S; измеряется в веберах (Вб).",
+        "uk": "Величина, що показує, скільки ліній магнітної індукції пронизує площадку. Для площадки площею S, перпендикулярної до ліній, Phi = B · S; вимірюється у веберах (Вб).",
+        "en": "A quantity showing how many magnetic induction lines cross an area. For an area S perpendicular to the lines, Phi = B · S; measured in webers (Wb)."
+      },
+      "examples": [
+        {"ru": "Индукция 0,5 Тл, площадь 0,04 м² → поток 0,02 Вб.", "uk": "Індукція 0,5 Тл, площа 0,04 м² → потік 0,02 Вб.", "en": "Induction 0.5 T, area 0.04 m² → flux 0.02 Wb."}
+      ],
+      "prerequisites": ["physics.magnetism.ampere_force"],
+      "related": ["physics.magnetism.induction_emf"],
+      "rule_ids": ["physics.magnetism.magnetic_flux"],
+      "source": "LUMEN physics concepts wave 6"
+    },
+    {
+      "id": "physics.magnetism.induction_emf",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Электромагнитная индукция", "uk": "Електромагнітна індукція", "en": "Electromagnetic induction"},
+      "definition": {
+        "ru": "Возникновение ЭДС в контуре при изменении магнитного потока через него. По закону Фарадея для N витков E = N · Phi / t, где Phi — изменение потока за время t.",
+        "uk": "Виникнення ЕРС у контурі при зміні магнітного потоку через нього. За законом Фарадея для N витків E = N · Phi / t, де Phi — зміна потоку за час t.",
+        "en": "The appearance of an EMF in a loop when the magnetic flux through it changes. By Faraday's law for N turns E = N · Phi / t, where Phi is the flux change in time t."
+      },
+      "examples": [
+        {"ru": "100 витков, поток изменился на 0,01 Вб за 0,1 с → ЭДС 10 В.", "uk": "100 витків, потік змінився на 0,01 Вб за 0,1 с → ЕРС 10 В.", "en": "100 turns, flux changed by 0.01 Wb in 0.1 s → EMF 10 V."}
+      ],
+      "prerequisites": ["physics.magnetism.magnetic_flux"],
+      "related": ["physics.magnetism.self_induction_emf"],
+      "rule_ids": ["physics.magnetism.induction_emf"],
+      "source": "LUMEN physics concepts wave 6"
+    },
+    {
+      "id": "physics.magnetism.self_induction_emf",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Самоиндукция", "uk": "Самоіндукція", "en": "Self-induction"},
+      "definition": {
+        "ru": "Появление ЭДС в катушке при изменении собственного тока в ней. Катушка индуктивностью L при изменении тока на I за время t создаёт ЭДС самоиндукции E = L · I / t.",
+        "uk": "Поява ЕРС у котушці при зміні власного струму в ній. Котушка індуктивністю L при зміні струму на I за час t створює ЕРС самоіндукції E = L · I / t.",
+        "en": "The appearance of an EMF in a coil when its own current changes. A coil of inductance L with a current change I in time t creates a self-induction EMF E = L · I / t."
+      },
+      "examples": [
+        {"ru": "Индуктивность 0,5 Гн, ток изменился на 4 А за 0,1 с → ЭДС 20 В.", "uk": "Індуктивність 0,5 Гн, струм змінився на 4 А за 0,1 с → ЕРС 20 В.", "en": "Inductance 0.5 H, current changed by 4 A in 0.1 s → EMF 20 V."}
+      ],
+      "prerequisites": ["physics.magnetism.induction_emf"],
+      "related": ["physics.magnetism.magnetic_energy"],
+      "rule_ids": ["physics.magnetism.self_induction_emf"],
+      "source": "LUMEN physics concepts wave 6"
+    },
+    {
+      "id": "physics.magnetism.magnetic_energy",
+      "domain": "physics",
+      "topic": "magnetism",
+      "title": {"ru": "Энергия магнитного поля", "uk": "Енергія магнітного поля", "en": "Magnetic field energy"},
+      "definition": {
+        "ru": "Энергия, запасённая в магнитном поле катушки с током. Она равна W = L · I² / 2, где L — индуктивность, I — сила тока.",
+        "uk": "Енергія, запасена в магнітному полі котушки зі струмом. Вона дорівнює W = L · I² / 2, де L — індуктивність, I — сила струму.",
+        "en": "The energy stored in the magnetic field of a current-carrying coil. It equals W = L · I² / 2, where L is inductance and I is current."
+      },
+      "examples": [
+        {"ru": "Индуктивность 0,5 Гн, ток 4 А → энергия 4 Дж.", "uk": "Індуктивність 0,5 Гн, струм 4 А → енергія 4 Дж.", "en": "Inductance 0.5 H, current 4 A → energy 4 J."}
+      ],
+      "prerequisites": ["physics.work_energy.work", "physics.magnetism.self_induction_emf"],
+      "related": ["physics.electricity.joule_heat"],
+      "rule_ids": ["physics.magnetism.magnetic_energy"],
+      "source": "LUMEN physics concepts wave 6"
+    }
+  ]
+}

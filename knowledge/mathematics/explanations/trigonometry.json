@@ -304,6 +304,135 @@
           "en": "The tangent shows how many times larger the opposite leg is than the adjacent one."
         }
       }
+    },
+    {
+      "key": "math.trigonometry.sine_of_angle",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Синус острого угла (в градусах)", "uk": "Синус гострого кута (у градусах)", "en": "Sine of an acute angle (in degrees)"},
+      "short": {
+        "ru": "Синус острого угла определяется его градусной мерой: sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2, sin 90° = 1.",
+        "uk": "Синус гострого кута визначається його градусною мірою: sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2, sin 90° = 1.",
+        "en": "The sine of an acute angle is set by its degree measure: sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2, sin 90° = 1."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим синус sin_a по острому углу alpha в градусах.",
+          "uk": "Знаходимо синус sin_a за гострим кутом alpha у градусах.",
+          "en": "We find the sine sin_a from the acute angle alpha in degrees."
+        },
+        "why": {
+          "ru": "Синус — функция угла: в прямоугольном треугольнике отношение противолежащего катета к гипотенузе зависит только от величины угла. Для табличных углов значения точные: sin α = sind(α).",
+          "uk": "Синус — функція кута: у прямокутному трикутнику відношення протилежного катета до гіпотенузи залежить лише від величини кута. Для табличних кутів значення точні: sin α = sind(α).",
+          "en": "Sine is a function of the angle: in a right triangle the opposite-leg-to-hypotenuse ratio depends only on the angle. For standard angles the values are exact: sin α = sind(α)."
+        },
+        "formula": "sin_a = sind(alpha)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Синус острого угла в градусах считается как sin_a = sind(alpha).",
+          "uk": "Синус гострого кута в градусах обчислюється як sin_a = sind(alpha).",
+          "en": "The sine of an acute angle in degrees follows sin_a = sind(alpha)."
+        },
+        "micro_steps": [
+          {"ru": "Берём угол alpha в градусах (0 < alpha ≤ 90).", "uk": "Беремо кут alpha у градусах (0 < alpha ≤ 90).", "en": "Take the angle alpha in degrees (0 < alpha ≤ 90)."},
+          {"ru": "Для 30°, 45°, 60°, 90° подставляем табличное значение: 1/2, √2/2, √3/2, 1.", "uk": "Для 30°, 45°, 60°, 90° підставляємо табличне значення: 1/2, √2/2, √3/2, 1.", "en": "For 30°, 45°, 60°, 90° use the table value: 1/2, √2/2, √3/2, 1."},
+          {"ru": "Обратно: по синусу угол находят через арксинус: alpha = asind(sin_a).", "uk": "Назад: за синусом кут знаходять через арксинус: alpha = asind(sin_a).", "en": "Inversely: the angle from the sine is alpha = asind(sin_a)."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Угол 30° и гипотенуза 10 дают противолежащий катет 5 — потому что sin 30° = 1/2.",
+          "uk": "Кут 30° і гіпотенуза 10 дають протилежний катет 5 — бо sin 30° = 1/2.",
+          "en": "An angle of 30° with hypotenuse 10 gives the opposite leg 5, because sin 30° = 1/2."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.cosine_of_angle",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Косинус острого угла (в градусах)", "uk": "Косинус гострого кута (у градусах)", "en": "Cosine of an acute angle (in degrees)"},
+      "short": {
+        "ru": "Косинус острого угла определяется его градусной мерой: cos 60° = 1/2, cos 30° = √3/2, cos 90° = 0.",
+        "uk": "Косинус гострого кута визначається його градусною мірою: cos 60° = 1/2, cos 30° = √3/2, cos 90° = 0.",
+        "en": "The cosine of an acute angle is set by its degree measure: cos 60° = 1/2, cos 30° = √3/2, cos 90° = 0."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим косинус cos_a по острому углу alpha в градусах.",
+          "uk": "Знаходимо косинус cos_a за гострим кутом alpha у градусах.",
+          "en": "We find the cosine cos_a from the acute angle alpha in degrees."
+        },
+        "why": {
+          "ru": "Косинус — функция угла: отношение прилежащего катета к гипотенузе зависит только от угла. Для табличных углов значения точные: cos α = cosd(α).",
+          "uk": "Косинус — функція кута: відношення прилеглого катета до гіпотенузи залежить лише від кута. Для табличних кутів значення точні: cos α = cosd(α).",
+          "en": "Cosine is a function of the angle: the adjacent-leg-to-hypotenuse ratio depends only on the angle. For standard angles the values are exact: cos α = cosd(α)."
+        },
+        "formula": "cos_a = cosd(alpha)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Косинус острого угла в градусах считается как cos_a = cosd(alpha).",
+          "uk": "Косинус гострого кута в градусах обчислюється як cos_a = cosd(alpha).",
+          "en": "The cosine of an acute angle in degrees follows cos_a = cosd(alpha)."
+        },
+        "micro_steps": [
+          {"ru": "Берём угол alpha в градусах (0 < alpha ≤ 90).", "uk": "Беремо кут alpha у градусах (0 < alpha ≤ 90).", "en": "Take the angle alpha in degrees (0 < alpha ≤ 90)."},
+          {"ru": "Для 60°, 30°, 90° подставляем табличное значение: 1/2, √3/2, 0.", "uk": "Для 60°, 30°, 90° підставляємо табличне значення: 1/2, √3/2, 0.", "en": "For 60°, 30°, 90° use the table value: 1/2, √3/2, 0."},
+          {"ru": "Обратно: угол по косинусу — через арккосинус: alpha = acosd(cos_a).", "uk": "Назад: кут за косинусом — через арккосинус: alpha = acosd(cos_a).", "en": "Inversely: the angle from the cosine is alpha = acosd(cos_a)."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Косинус — это синус дополнительного угла: cos α = sin(90° − α).",
+          "uk": "Косинус — це синус доповняльного кута: cos α = sin(90° − α).",
+          "en": "Cosine is the sine of the complementary angle: cos α = sin(90° − α)."
+        }
+      }
+    },
+    {
+      "key": "math.trigonometry.tangent_of_angle",
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "title": {"ru": "Тангенс острого угла (в градусах)", "uk": "Тангенс гострого кута (у градусах)", "en": "Tangent of an acute angle (in degrees)"},
+      "short": {
+        "ru": "Тангенс острого угла определяется его градусной мерой: tg 45° = 1, tg 30° = √3/3, tg 60° = √3.",
+        "uk": "Тангенс гострого кута визначається його градусною мірою: tg 45° = 1, tg 30° = √3/3, tg 60° = √3.",
+        "en": "The tangent of an acute angle is set by its degree measure: tan 45° = 1, tan 30° = √3/3, tan 60° = √3."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим тангенс tan_a по острому углу alpha в градусах.",
+          "uk": "Знаходимо тангенс tan_a за гострим кутом alpha у градусах.",
+          "en": "We find the tangent tan_a from the acute angle alpha in degrees."
+        },
+        "why": {
+          "ru": "Тангенс равен отношению синуса к косинусу того же угла, поэтому зависит только от угла и определён для 0° ≤ α < 90°: tg α = tand(α).",
+          "uk": "Тангенс дорівнює відношенню синуса до косинуса того самого кута, тому залежить лише від кута й визначений для 0° ≤ α < 90°: tg α = tand(α).",
+          "en": "The tangent is sine divided by cosine of the same angle, so it depends only on the angle and is defined for 0° ≤ α < 90°: tan α = tand(α)."
+        },
+        "formula": "tan_a = tand(alpha)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Тангенс острого угла в градусах считается как tan_a = tand(alpha).",
+          "uk": "Тангенс гострого кута в градусах обчислюється як tan_a = tand(alpha).",
+          "en": "The tangent of an acute angle in degrees follows tan_a = tand(alpha)."
+        },
+        "micro_steps": [
+          {"ru": "Берём угол alpha в градусах (0 < alpha < 90).", "uk": "Беремо кут alpha у градусах (0 < alpha < 90).", "en": "Take the angle alpha in degrees (0 < alpha < 90)."},
+          {"ru": "Для 45° тангенс равен 1, для 30° и 60° — √3/3 и √3.", "uk": "Для 45° тангенс дорівнює 1, для 30° і 60° — √3/3 і √3.", "en": "For 45° the tangent is 1, for 30° and 60° — √3/3 and √3."},
+          {"ru": "Обратно: угол по тангенсу — через арктангенс: alpha = atand(tan_a).", "uk": "Назад: кут за тангенсом — через арктангенс: alpha = atand(tan_a).", "en": "Inversely: the angle from the tangent is alpha = atand(tan_a)."}
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Тангенс 45° равен 1: у равнобедренного прямоугольного треугольника катеты равны.",
+          "uk": "Тангенс 45° дорівнює 1: у рівнобедреного прямокутного трикутника катети рівні.",
+          "en": "The tangent of 45° is 1: in an isosceles right triangle the legs are equal."
+        }
+      }
     }
   ]
 }

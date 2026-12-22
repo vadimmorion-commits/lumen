@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "chem.gases.isothermal.1",
+      "description": "Изотермический процесс: 2 л при 100 кПа сжали до 200 кПа → V2 = 1 л = 0,001 м³",
+      "model": {"problem_id": "golden-chem-gases-isothermal-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "P2", "value": 200000, "unit": "Pa"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.001"}],
+      "required_rule_ids": ["chemistry.gases.isothermal"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.isothermal.2",
+      "description": "Изотермический процесс: 5 л при 200 кПа расширили до 100 кПа → V2 = 10 л = 0,01 м³",
+      "model": {"problem_id": "golden-chem-gases-isothermal-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 5, "unit": "L"}, {"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "P2", "value": 100000, "unit": "Pa"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.01"}],
+      "required_rule_ids": ["chemistry.gases.isothermal"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.isobaric.1",
+      "description": "Изобарный процесс: 2 л при 300 К нагрели до 600 К → V2 = 4 л = 0,004 м³",
+      "model": {"problem_id": "golden-chem-gases-isobaric-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 600, "unit": "K"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.004"}],
+      "required_rule_ids": ["chemistry.gases.isobaric"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.isobaric.2",
+      "description": "Изобарный процесс: 3 л при 300 К охладили до 200 К → V2 = 2 л = 0,002 м³",
+      "model": {"problem_id": "golden-chem-gases-isobaric-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 3, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 200, "unit": "K"}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.002"}],
+      "required_rule_ids": ["chemistry.gases.isobaric"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.isochoric.1",
+      "description": "Изохорный процесс: 100 кПа при 300 К нагрели до 600 К → P2 = 200 кПа = 200000 Па",
+      "model": {"problem_id": "golden-chem-gases-isochoric-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 600, "unit": "K"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "expected_status": "verified", "expected_answers": [{"P2": "200000"}],
+      "required_rule_ids": ["chemistry.gases.isochoric"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.isochoric.2",
+      "description": "Изохорный процесс: 200 кПа при 300 К охладили до 150 К → P2 = 100 кПа = 100000 Па",
+      "model": {"problem_id": "golden-chem-gases-isochoric-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 150, "unit": "K"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "expected_status": "verified", "expected_answers": [{"P2": "100000"}],
+      "required_rule_ids": ["chemistry.gases.isochoric"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

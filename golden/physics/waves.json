@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "id": "phys.waves.frequency.1",
+      "description": "Частота по периоду: T = 2 с → 0,5 Гц",
+      "model": {"problem_id": "golden-phys-waves-frequency-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "T", "value": 2, "unit": "s"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "expected_status": "verified", "expected_answers": [{"nu": "0.5"}],
+      "required_rule_ids": ["physics.waves.frequency_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.frequency.inverse_T",
+      "description": "Период по частоте: nu = 5 Гц → 0,2 с",
+      "model": {"problem_id": "golden-phys-waves-frequency-inverse-t", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "nu", "value": 5, "unit": "Hz"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "0.2"}],
+      "required_rule_ids": ["physics.waves.frequency_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.spring.1",
+      "description": "Период пружинного маятника: m = 1 кг, k = 10 Н/м → 1,98692 с",
+      "model": {"problem_id": "golden-phys-waves-spring-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "k", "value": 10, "unit": "N/m"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "1.98691765315922"}],
+      "required_rule_ids": ["physics.waves.spring_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.spring.inverse_k",
+      "description": "Жёсткость по периоду: m = 1 кг, T = 2 с → 9,8696 Н/м",
+      "model": {"problem_id": "golden-phys-waves-spring-inverse-k", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "T", "value": 2, "unit": "s"}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "expected_status": "verified", "expected_answers": [{"k": "9.86960440108936"}],
+      "required_rule_ids": ["physics.waves.spring_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.pendulum.1",
+      "description": "Период маятника: l = 1 м, g = 9,8 м/с² → 2,00709 с",
+      "model": {"problem_id": "golden-phys-waves-pendulum-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "l", "value": 1, "unit": "m"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "2.00708992315449"}],
+      "required_rule_ids": ["physics.waves.pendulum_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.pendulum.inverse_l",
+      "description": "Длина нити по периоду: T = 2 с, g = 9,8 м/с² → 0,99295 м",
+      "model": {"problem_id": "golden-phys-waves-pendulum-inverse-l", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "T", "value": 2, "unit": "s"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "l"}], "equations": [], "requested_outputs": ["l"]},
+      "expected_status": "verified", "expected_answers": [{"l": "0.99294759969491"}],
+      "required_rule_ids": ["physics.waves.pendulum_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.wavelength.1",
+      "description": "Длина волны: v = 340 м/с, T = 0,01 с → 3,4 м",
+      "model": {"problem_id": "golden-phys-waves-wavelength-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "T", "value": "0.01", "unit": "s"}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "3.4"}],
+      "required_rule_ids": ["physics.waves.wavelength_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.intensity.1",
+      "description": "Интенсивность волны: P = 100 Вт, S = 2 м² → 50 Вт/м²",
+      "model": {"problem_id": "golden-phys-waves-intensity-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 100, "unit": "W"}, {"symbol": "S", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "50"}],
+      "required_rule_ids": ["physics.waves.intensity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.intensity.inverse_S",
+      "description": "Площадь по интенсивности: P = 100 Вт, I = 40 Вт/м² → 2,5 м²",
+      "model": {"problem_id": "golden-phys-waves-intensity-inverse-s", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 100, "unit": "W"}, {"symbol": "I", "value": 40, "unit": "W/m^2"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified", "expected_answers": [{"S": "2.5"}],
+      "required_rule_ids": ["physics.waves.intensity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.waves.resonance.1",
+      "description": "Основная частота струны: v = 340 м/с, L = 1 м → 170 Гц",
+      "model": {"problem_id": "golden-phys-waves-resonance-1", "domain": "physics", "topic": "waves", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "L", "value": 1, "unit": "m"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "expected_status": "verified", "expected_answers": [{"nu": "170"}],
+      "required_rule_ids": ["physics.waves.resonance_frequency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "package_id": "physics.explanations.work_energy",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "work_energy",
+  "source": "LUMEN physics explanations wave 4B",
+  "templates": [
+    {
+      "key": "physics.work_energy.work", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Работа — это «сколько силы потратили на сколько метров». Тянем с силой {F} ньютон по пути {s} метр — перемножаем.", "uk": "Робота — це «скільки сили витратили на скільки метрів». Тягнемо із силою {F} ньютон шляхом {s} метр — перемножуємо.", "en": "Work is 'how much force over how many metres'. Pulling with {F} newtons over {s} metres — multiply." },
+        "why": { "ru": "Работа показывает, сколько энергии передано телу перемещением. Сила в 1 Н на пути 1 м совершает работу 1 джоуль, отсюда A = F·s и единица Дж = Н·м.", "uk": "Робота показує, скільки енергії передано тілу переміщенням. Сила 1 Н на шляху 1 м виконує роботу 1 джоуль, звідси A = F·s і одиниця Дж = Н·м.", "en": "Work shows how much energy the displacement transferred. A force of 1 N over 1 m does 1 joule, hence A = F·s and the unit J = N·m." }
+      },
+      "title": { "ru": "Механическая работа", "uk": "Механічна робота", "en": "Mechanical work" },
+      "short": { "ru": "Умножаем силу на перемещение: A = F · s.", "uk": "Множимо силу на переміщення: A = F · s.", "en": "Multiply force by displacement: A = F · s." },
+      "detailed": {
+        "what": { "ru": "Находим механическую работу: {result_symbol} = {F} · {s}.", "uk": "Знаходимо механічну роботу: {result_symbol} = {F} · {s}.", "en": "Find the mechanical work: {result_symbol} = {F} · {s}." },
+        "why": { "ru": "Работа равна произведению силы на перемещение по направлению силы. Если сила не перемещает тело, работы нет.", "uk": "Робота дорівнює добутку сили на переміщення за напрямом сили. Якщо сила не переміщує тіло, роботи немає.", "en": "Work equals force times displacement along the force. If the force does not move the body, there is no work." },
+        "formula": "A = F · s",
+        "substitution": "{F} · {s} = {result_value}",
+        "result": { "ru": "Работа равна {result_value} (в единицах СИ — Дж).", "uk": "Робота дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The work is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему работа — это сила, умноженная на перемещение.", "uk": "Розберемо, чому робота — це сила, помножена на переміщення.", "en": "Let us see why work is force times displacement." },
+        "micro_steps": [
+          { "ru": "Сила {F} Н действует на всём пути {s} м.", "uk": "Сила {F} Н діє на всьому шляху {s} м.", "en": "Force {F} N acts along the whole path {s} m." },
+          { "ru": "Каждый метр пути сила «вкладывает» {F} джоулей, всего F·s.", "uk": "Кожен метр шляху сила «вкладає» {F} джоулів, усього F·s.", "en": "Each metre of path the force 'deposits' {F} joules, F·s in total." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.work_energy.power", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Мощность — это скорость выполнения работы: сколько джоулей за одну секунду. Работу {A} делим на время {t}.", "uk": "Потужність — це швидкість виконання роботи: скільки джоулів за одну секунду. Роботу {A} ділимо на час {t}.", "en": "Power is the rate of doing work: joules per second. Divide the work {A} by the time {t}." },
+        "why": { "ru": "Одинаковая работа, сделанная быстрее, требует большей мощности. Поэтому мощность — работа, делённая на время: N = A/t, единица ватт (Дж/с).", "uk": "Однакова робота, зроблена швидше, потребує більшої потужності. Тому потужність — робота, поділена на час: N = A/t, одиниця ват (Дж/с).", "en": "The same work done faster needs more power. So power is work divided by time: N = A/t, unit watt (J/s)." }
+      },
+      "title": { "ru": "Мощность", "uk": "Потужність", "en": "Power" },
+      "short": { "ru": "Делим работу на время: N = A / t.", "uk": "Ділимо роботу на час: N = A / t.", "en": "Divide work by time: N = A / t." },
+      "detailed": {
+        "what": { "ru": "Находим мощность: {result_symbol} = {A} / {t}.", "uk": "Знаходимо потужність: {result_symbol} = {A} / {t}.", "en": "Find the power: {result_symbol} = {A} / {t}." },
+        "why": { "ru": "Мощность показывает работу за единицу времени. Это отношение работы к времени, единица — ватт.", "uk": "Потужність показує роботу за одиницю часу. Це відношення роботи до часу, одиниця — ват.", "en": "Power shows work per unit of time. It is work divided by time, unit — watt." },
+        "formula": "N = A / t",
+        "substitution": "{A} / {t} = {result_value}",
+        "result": { "ru": "Мощность равна {result_value} (в единицах СИ — Вт).", "uk": "Потужність дорівнює {result_value} (в одиницях СІ — Вт).", "en": "The power is {result_value} (SI units — W)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, откуда мощность как работа, делённая на время.", "uk": "Розберемо, звідки потужність як робота, поділена на час.", "en": "Let us see where power as work over time comes from." },
+        "micro_steps": [
+          { "ru": "Работа {A} Дж выполнена за {t} секунд.", "uk": "Робота {A} Дж виконана за {t} секунд.", "en": "Work {A} J was done in {t} seconds." },
+          { "ru": "Значит, за одну секунду выполняется A/t джоулей — это мощность.", "uk": "Отже, за одну секунду виконується A/t джоулів — це потужність.", "en": "So one second of work is A/t joules — that is the power." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.work_energy.work_from_power", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Прибор мощностью {N} ватт каждую секунду совершает {N} джоулей работы. За {t} секунд — {N} · {t}.", "uk": "Прилад потужністю {N} ват щосекунди виконує {N} джоулів роботи. За {t} секунд — {N} · {t}.", "en": "A device of {N} watts does {N} joules of work each second. In {t} seconds — {N} · {t}." },
+        "why": { "ru": "Из N = A/t выражаем работу: A = N·t. Мощность — работа за секунду, поэтому умножаем её на число секунд.", "uk": "З N = A/t виражаємо роботу: A = N·t. Потужність — робота за секунду, тому множимо її на кількість секунд.", "en": "From N = A/t solve for work: A = N·t. Power is work per second, so multiply by the seconds." }
+      },
+      "title": { "ru": "Работа через мощность и время", "uk": "Робота через потужність і час", "en": "Work from power and time" },
+      "short": { "ru": "Умножаем мощность на время: A = N · t.", "uk": "Множимо потужність на час: A = N · t.", "en": "Multiply power by time: A = N · t." },
+      "detailed": {
+        "what": { "ru": "Находим работу по мощности и времени: {result_symbol} = {N} · {t}.", "uk": "Знаходимо роботу за потужністю і часом: {result_symbol} = {N} · {t}.", "en": "Find the work from power and time: {result_symbol} = {N} · {t}." },
+        "why": { "ru": "Работа прямо пропорциональна времени при постоянной мощности: вдвое дольше работает — вдвое больше работы.", "uk": "Робота прямо пропорційна часу за сталої потужності: працює вдвічі довше — вдвічі більша робота.", "en": "At constant power work is proportional to time: twice as long means twice the work." },
+        "formula": "A = N · t",
+        "substitution": "{N} · {t} = {result_value}",
+        "result": { "ru": "Работа равна {result_value} (в единицах СИ — Дж).", "uk": "Робота дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The work is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем вывод A = N·t из определения мощности.", "uk": "Покажемо виведення A = N·t з означення потужності.", "en": "Let us derive A = N·t from the definition of power." },
+        "micro_steps": [
+          { "ru": "Мощность N = A/t, значит A = N·t.", "uk": "Потужність N = A/t, отже A = N·t.", "en": "Power N = A/t, so A = N·t." },
+          { "ru": "Каждая секунда добавляет {N} Дж, секунд {t}.", "uk": "Кожна секунда додає {N} Дж, секунд {t}.", "en": "Each second adds {N} J and there are {t} seconds." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.work_energy.kinetic_energy", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Быстрое тело «запасло» энергию движения. Масса {m} кг, скорость {v} м/с: перемножаем и делим пополам.", "uk": "Швидке тіло «запасло» енергію руху. Маса {m} кг, швидкість {v} м/с: перемножуємо і ділимо навпіл.", "en": "A fast body has stored energy of motion. Mass {m} kg, speed {v} m/s: multiply and halve." },
+        "why": { "ru": "Чтобы разогнать тело массой m до скорости v, надо совершить работу m·v²/2 — она и запасается как кинетическая энергия. Скорость входит в квадрате: вдвое быстрее — вчетверо больше энергии.", "uk": "Що розігнати тіло масою m до швидкості v, треба виконати роботу m·v²/2 — вона і запасається як кінетична енергія. Швидкість входить у квадраті: вдвічі швидше — вчетверо більша енергія.", "en": "Accelerating a body of mass m to speed v requires work m·v²/2 — stored as kinetic energy. Speed is squared: twice as fast means four times the energy." }
+      },
+      "title": { "ru": "Кинетическая энергия", "uk": "Кінетична енергія", "en": "Kinetic energy" },
+      "short": { "ru": "Половина произведения массы на квадрат скорости: E = m·v²/2.", "uk": "Половина добутку маси на квадрат швидкості: E = m·v²/2.", "en": "Half of mass times speed squared: E = m·v²/2." },
+      "detailed": {
+        "what": { "ru": "Находим кинетическую энергию: {result_symbol} = {m} · {v}² / 2.", "uk": "Знаходимо кінетичну енергію: {result_symbol} = {m} · {v}² / 2.", "en": "Find the kinetic energy: {result_symbol} = {m} · {v}² / 2." },
+        "why": { "ru": "Кинетическая энергия равна работе, которую совершила сила, разогнав тело из состояния покоя до скорости v: A = m·v²/2.", "uk": "Кінетична енергія дорівнює роботі, яку виконала сила, розігнавши тіло зі стану спокою до швидкості v: A = m·v²/2.", "en": "Kinetic energy equals the work the force did to accelerate the body from rest to speed v: A = m·v²/2." },
+        "formula": "E = m · v² / 2",
+        "substitution": "{m} · {v}² / 2 = {result_value}",
+        "result": { "ru": "Кинетическая энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Кінетична енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The kinetic energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему в формуле скорости стоит квадрат и половина.", "uk": "Розберемо, чому у формулі швидкості стоїть квадрат і половина.", "en": "Let us see why the formula has speed squared and a half." },
+        "micro_steps": [
+          { "ru": "Работа разгона A = F·s, а по второму закону Ньютона и формуле пути v² = 2·a·s.", "uk": "Робота розгону A = F·s, а за другим законом Ньютона і формулою шляху v² = 2·a·s.", "en": "The accelerating work A = F·s, and by Newton's second law with the path formula v² = 2·a·s." },
+          { "ru": "Подставляем F = m·a: A = m·a·s = m·v²/2 — половина и квадрат появляются из этой двойки.", "uk": "Підставляємо F = m·a: A = m·a·s = m·v²/2 — половина і квадрат з'являються з цієї двойки.", "en": "Substitute F = m·a: A = m·a·s = m·v²/2 — the half and the square come from that two." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.work_energy.potential_energy", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Подняли тело массой {m} кг на высоту {h} м — потратили работу против силы тяжести m·g на каждый метр.", "uk": "Підняли тіло масою {m} кг на висоту {h} м — витратили роботу проти сили тяжіння m·g на кожен метр.", "en": "We lifted a body of {m} kg to a height of {h} m — the work spent is m·g per each metre." },
+        "why": { "ru": "Чтобы поднять тело, нужно приложить силу, равную силе тяжести m·g, на пути h. Работа m·g·h запасается как потенциальная энергия.", "uk": "Щоб підняти тіло, треба прикласти силу, що дорівнює силі тяжіння m·g, на шляху h. Робота m·g·h запасається як потенційна енергія.", "en": "To lift a body you apply a force equal to gravity m·g over the path h. The work m·g·h is stored as potential energy." }
+      },
+      "title": { "ru": "Потенциальная энергия", "uk": "Потенційна енергія", "en": "Potential energy" },
+      "short": { "ru": "Умножаем массу, g и высоту: E = m · g · h.", "uk": "Множимо масу, g і висоту: E = m · g · h.", "en": "Multiply mass, g and height: E = m · g · h." },
+      "detailed": {
+        "what": { "ru": "Находим потенциальную энергию: {result_symbol} = {m} · {g} · {h}.", "uk": "Знаходимо потенційну енергію: {result_symbol} = {m} · {g} · {h}.", "en": "Find the potential energy: {result_symbol} = {m} · {g} · {h}." },
+        "why": { "ru": "Потенциальная энергия тела над нулевым уровнем равна работе подъёма: силу m·g приложили на пути h, значит E = m·g·h.", "uk": "Потенційна енергія тіла над нульовим рівнем дорівнює роботі підйому: силу m·g приклали на шляху h, отже E = m·g·h.", "en": "The potential energy above the zero level equals the lifting work: force m·g applied over path h, so E = m·g·h." },
+        "formula": "E = m · g · h",
+        "substitution": "{m} · {g} · {h} = {result_value}",
+        "result": { "ru": "Потенциальная энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Потенційна енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The potential energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём связь потенциальной энергии с работой подъёма.", "uk": "Розберемо зв'язок потенційної енергії з роботою підйому.", "en": "Let us connect potential energy with the lifting work." },
+        "micro_steps": [
+          { "ru": "Сила тяжести тела — m·g, её надо «преодолеть» на высоте h.", "uk": "Сила тяжіння тіла — m·g, її треба «подолати» на висоті h.", "en": "The body's gravity is m·g and it must be overcome over the height h." },
+          { "ru": "Работа подъёма A = m·g·h — она и есть запасённая потенциальная энергия.", "uk": "Робота підйому A = m·g·h — вона і є запасена потенційна енергія.", "en": "The lifting work A = m·g·h is exactly the stored potential energy." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.work_energy.efficiency", "domain": "physics", "topic": "work_energy",
+      "angles": {
+        "plain": { "ru": "Часть затраченной работы пошла в дело ({A_useful} Дж), часть — на трение и нагрев. Делим полезное на затраченное и умножаем на 100.", "uk": "Частина витраченої роботи пішла в діло ({A_useful} Дж), частина — на тертя й нагрів. Ділимо корисне на витрачене й множимо на 100.", "en": "Part of the spent work went into the job ({A_useful} J), part into friction and heat. Divide useful by spent and multiply by 100." },
+        "why": { "ru": "КПД показывает долю полезной работы от затраченной. Он всегда меньше 100 %: часть энергии всегда теряется на трение, нагрев, звук.", "uk": "ККД показує частку корисної роботи від витраченої. Він завжди менший за 100 %: частина енергії завжди втрачається на тертя, нагрів, звук.", "en": "Efficiency shows the share of useful work in the spent work. It is always below 100 %: some energy is always lost to friction, heat and sound." }
+      },
+      "title": { "ru": "КПД механизма", "uk": "ККД механізму", "en": "Efficiency of a mechanism" },
+      "short": { "ru": "Полезную делим на затраченную и умножаем на 100: eta = A_полезн · 100 / A_затр.", "uk": "Корисну ділимо на витрачену й множимо на 100: eta = A_корисна · 100 / A_витрачена.", "en": "Divide useful by spent and multiply by 100: eta = A_useful · 100 / A_total." },
+      "detailed": {
+        "what": { "ru": "Находим КПД: {result_symbol} = {A_useful} · 100 / {A_total}.", "uk": "Знаходимо ККД: {result_symbol} = {A_useful} · 100 / {A_total}.", "en": "Find the efficiency: {result_symbol} = {A_useful} · 100 / {A_total}." },
+        "why": { "ru": "КПД — отношение полезной работы к затраченной, выраженное в процентах. Полезная работа всегда не больше затраченной, поэтому КПД не превышает 100 %.", "uk": "ККД — відношення корисної роботи до витраченої, у відсотках. Корисна робота завжди не більша за витрачену, тому ККД не перевищує 100 %.", "en": "Efficiency is useful work over spent work, in percent. Useful work never exceeds spent work, so efficiency is at most 100 %." },
+        "formula": "eta = A_useful · 100 / A_total",
+        "substitution": "{A_useful} · 100 / {A_total} = {result_value}",
+        "result": { "ru": "КПД равен {result_value} %.", "uk": "ККД дорівнює {result_value} %.", "en": "The efficiency is {result_value} %." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, что означает КПД и почему он не бывает 100 %.", "uk": "Розберемо, що означає ККД і чому він не буває 100 %.", "en": "Let us see what efficiency means and why it is never 100 %." },
+        "micro_steps": [
+          { "ru": "Затраченная работа {A_total} Дж — это всё, что мы вложили.", "uk": "Витрачена робота {A_total} Дж — це все, що ми вклали.", "en": "The spent work {A_total} J is everything we put in." },
+          { "ru": "Полезная часть {A_useful} Дж пошла на само дело; доля и есть КПД.", "uk": "Корисна частина {A_useful} Дж пішла на саму діло; частка і є ККД.", "en": "The useful part {A_useful} J went into the job itself; that share is the efficiency." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

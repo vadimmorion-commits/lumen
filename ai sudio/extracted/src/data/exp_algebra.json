@@ -1,0 +1,310 @@
+{
+  "package_id": "mathematics.explanations.algebra",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "algebra",
+  "source": "LUMEN mathematics explanations wave 1",
+  "templates": [
+    {
+      "key": "math.algebra.linear_root", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Корень линейного уравнения", "uk": "Корінь лінійного рівняння", "en": "Root of a linear equation" },
+      "short": { "ru": "Выражаем x из уравнения a·x + b = 0.", "uk": "Виражаємо x з рівняння a·x + b = 0.", "en": "Solve a·x + b = 0 for x." },
+      "detailed": {
+        "what": { "ru": "Находим корень уравнения a·x + b = 0 при a = {a}, b = {b}: {result_symbol} = −b / a.", "uk": "Знаходимо корінь рівняння a·x + b = 0 при a = {a}, b = {b}: {result_symbol} = −b / a.", "en": "Find the root of a·x + b = 0 with a = {a}, b = {b}: {result_symbol} = −b / a." },
+        "why": { "ru": "Переносим свободный член b в правую часть со знаком минус: a·x = −b. Затем делим обе части на коэффициент a (он не равен нулю) и получаем x = −b / a.", "uk": "Переносимо вільний член b у праву частину зі знаком мінус: a·x = −b. Потім ділимо обидві частини на коефіцієнт a (він не дорівнює нулю) і отримуємо x = −b / a.", "en": "Move the constant term b to the right side with the opposite sign: a·x = −b. Then divide both sides by the coefficient a (non-zero) to get x = −b / a." },
+        "formula": "x = −b / a",
+        "substitution": "x = −({b}) / {a} = {result_value}",
+        "result": { "ru": "Корень равен {result_value}.", "uk": "Корінь дорівнює {result_value}.", "en": "The root is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Линейное уравнение решается в два шага: перенести число и разделить на коэффициент.", "uk": "Лінійне рівняння розв'язується за два кроки: перенести число і поділити на коефіцієнт.", "en": "A linear equation is solved in two steps: move the number and divide by the coefficient." },
+        "micro_steps": [
+          { "ru": "Уравнение a·x + b = 0 при {a} и {b}: переносим {b} вправо, меняя знак, получаем {a}·x = −({b}).", "uk": "Рівняння a·x + b = 0 при {a} і {b}: переносимо {b} вправо, змінюючи знак, отримуємо {a}·x = −({b}).", "en": "For a·x + b = 0 with {a} and {b}: move {b} to the right and flip the sign to get {a}·x = −({b})." },
+          { "ru": "Делим обе части на коэффициент {a}: x = −({b}) / {a}.", "uk": "Ділимо обидві частини на коефіцієнт {a}: x = −({b}) / {a}.", "en": "Divide both sides by the coefficient {a}: x = −({b}) / {a}." },
+          { "ru": "Вычисляем: {substitution}; проверка подстановкой подтверждает корень.", "uk": "Обчислюємо: {substitution}; перевірка підстановкою підтверджує корінь.", "en": "Compute: {substitution}; substituting back confirms the root." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.quadratic_root_sum", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Сумма корней квадратного уравнения", "uk": "Сума коренів квадратного рівняння", "en": "Sum of roots of a quadratic equation" },
+      "short": { "ru": "По теореме Виета сумма корней равна −b/a.", "uk": "За теоремою Вієта сума коренів дорівнює −b/a.", "en": "By Vieta's formulas the sum of roots is −b/a." },
+      "detailed": {
+        "what": { "ru": "Находим сумму корней уравнения a·x² + b·x + c = 0 при a = {a}, b = {b}: {result_symbol} = −b / a.", "uk": "Знаходимо суму коренів рівняння a·x² + b·x + c = 0 при a = {a}, b = {b}: {result_symbol} = −b / a.", "en": "Find the sum of roots of a·x² + b·x + c = 0 with a = {a}, b = {b}: {result_symbol} = −b / a." },
+        "why": { "ru": "Если x₁ и x₂ — корни, то a·x² + b·x + c = a·(x − x₁)·(x − x₂). Сравнивая коэффициенты, получаем x₁ + x₂ = −b/a.", "uk": "Якщо x₁ і x₂ — корені, то a·x² + b·x + c = a·(x − x₁)·(x − x₂). Порівнюючи коефіцієнти, отримуємо x₁ + x₂ = −b/a.", "en": "If x₁ and x₂ are roots, then a·x² + b·x + c = a·(x − x₁)·(x − x₂). Comparing coefficients gives x₁ + x₂ = −b/a." },
+        "formula": "sum = −b / a",
+        "substitution": "−({b}) / {a} = {result_value}",
+        "result": { "ru": "Сумма корней равна {result_value}.", "uk": "Сума коренів дорівнює {result_value}.", "en": "The sum of the roots is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Теорема Виета связывает корни с коэффициентами без вычисления дискриминанта.", "uk": "Теорема Вієта пов'язує корені з коефіцієнтами без обчислення дискримінанта.", "en": "Vieta's formulas link the roots to the coefficients without computing the discriminant." },
+        "micro_steps": [
+          { "ru": "Раскрываем a·(x − x₁)·(x − x₂) = a·x² − a·(x₁ + x₂)·x + a·x₁·x₂.", "uk": "Розкриваємо a·(x − x₁)·(x − x₂) = a·x² − a·(x₁ + x₂)·x + a·x₁·x₂.", "en": "Expand a·(x − x₁)·(x − x₂) = a·x² − a·(x₁ + x₂)·x + a·x₁·x₂." },
+          { "ru": "Сравниваем коэффициент при x: −a·(x₁ + x₂) = b, значит x₁ + x₂ = −b/a.", "uk": "Порівнюємо коефіцієнт при x: −a·(x₁ + x₂) = b, отже x₁ + x₂ = −b/a.", "en": "Compare the coefficient of x: −a·(x₁ + x₂) = b, so x₁ + x₂ = −b/a." },
+          { "ru": "Подставляем коэффициенты: {substitution}.", "uk": "Підставляємо коефіцієнти: {substitution}.", "en": "Substitute the coefficients: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.quadratic_root_product", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Произведение корней квадратного уравнения", "uk": "Добуток коренів квадратного рівняння", "en": "Product of roots of a quadratic equation" },
+      "short": { "ru": "По теореме Виета произведение корней равно c/a.", "uk": "За теоремою Вієта добуток коренів дорівнює c/a.", "en": "By Vieta's formulas the product of roots is c/a." },
+      "detailed": {
+        "what": { "ru": "Находим произведение корней уравнения a·x² + b·x + c = 0 при a = {a}, c = {c}: {result_symbol} = c / a.", "uk": "Знаходимо добуток коренів рівняння a·x² + b·x + c = 0 при a = {a}, c = {c}: {result_symbol} = c / a.", "en": "Find the product of roots of a·x² + b·x + c = 0 with a = {a}, c = {c}: {result_symbol} = c / a." },
+        "why": { "ru": "Сравнивая свободный член в разложении a·(x − x₁)·(x − x₂) с c, получаем a·x₁·x₂ = c, откуда x₁·x₂ = c/a.", "uk": "Порівнюючи вільний член у розкладі a·(x − x₁)·(x − x₂) з c, отримуємо a·x₁·x₂ = c, звідки x₁·x₂ = c/a.", "en": "Comparing the constant term of a·(x − x₁)·(x − x₂) with c gives a·x₁·x₂ = c, hence x₁·x₂ = c/a." },
+        "formula": "product = c / a",
+        "substitution": "{c} / {a} = {result_value}",
+        "result": { "ru": "Произведение корней равно {result_value}.", "uk": "Добуток коренів дорівнює {result_value}.", "en": "The product of the roots is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Второе соотношение Виета — для произведения корней.", "uk": "Друге співвідношення Вієта — для добутку коренів.", "en": "The second Vieta relation is for the product of the roots." },
+        "micro_steps": [
+          { "ru": "Раскрываем a·(x − x₁)·(x − x₂) и находим свободный член a·x₁·x₂.", "uk": "Розкриваємо a·(x − x₁)·(x − x₂) і знаходимо вільний член a·x₁·x₂.", "en": "Expand a·(x − x₁)·(x − x₂) and find the constant term a·x₁·x₂." },
+          { "ru": "Он равен c, поэтому x₁·x₂ = c/a.", "uk": "Він дорівнює c, тому x₁·x₂ = c/a.", "en": "It equals c, so x₁·x₂ = c/a." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.direct_proportion", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Прямая пропорциональность", "uk": "Пряма пропорційність", "en": "Direct proportionality" },
+      "short": { "ru": "Умножаем коэффициент пропорциональности на значение переменной.", "uk": "Множимо коефіцієнт пропорційності на значення змінної.", "en": "Multiply the proportionality coefficient by the variable value." },
+      "detailed": {
+        "what": { "ru": "Находим y при k = {k} и x = {x}: {result_symbol} = k · x.", "uk": "Знаходимо y при k = {k} і x = {x}: {result_symbol} = k · x.", "en": "Find y for k = {k} and x = {x}: {result_symbol} = k · x." },
+        "why": { "ru": "Прямая пропорциональность задаётся формулой y = k·x: во сколько раз увеличивается x, во столько же раз увеличивается y, а k — постоянное отношение y/x.", "uk": "Пряма пропорційність задається формулою y = k·x: у скільки разів збільшується x, у стільки ж разів збільшується y, а k — стале відношення y/x.", "en": "Direct proportionality is y = k·x: y grows as many times as x, and k is the constant ratio y/x." },
+        "formula": "y = k · x",
+        "substitution": "{k} · {x} = {result_value}",
+        "result": { "ru": "При k = {k} и x = {x} получаем y = {result_value}.", "uk": "При k = {k} і x = {x} отримуємо y = {result_value}.", "en": "For k = {k} and x = {x} we get y = {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Проверим, что зависимость действительно прямая.", "uk": "Перевіримо, що залежність справді пряма.", "en": "Let us check that the dependence is really direct." },
+        "micro_steps": [
+          { "ru": "В прямой пропорциональности y/x = k для любых значений.", "uk": "У прямій пропорційності y/x = k для будь-яких значень.", "en": "In direct proportionality y/x = k for any values." },
+          { "ru": "Значит, чтобы найти y, нужно умножить k на x.", "uk": "Отже, щоб знайти y, потрібно помножити k на x.", "en": "So to find y, multiply k by x." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.linear_cost", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Стоимость покупки", "uk": "Вартість покупки", "en": "Total cost" },
+      "short": { "ru": "Умножаем цену на количество.", "uk": "Множимо ціну на кількість.", "en": "Multiply the price by the quantity." },
+      "detailed": {
+        "what": { "ru": "Находим стоимость при цене {price} и количестве {count}: {result_symbol} = price · count.", "uk": "Знаходимо вартість при ціні {price} і кількості {count}: {result_symbol} = price · count.", "en": "Find the total cost for price {price} and quantity {count}: {result_symbol} = price · count." },
+        "why": { "ru": "Если каждый из count предметов стоит price, то общая стоимость — это price, сложенное count раз, то есть произведение price · count.", "uk": "Якщо кожен із count предметів коштує price, то загальна вартість — це price, додане count разів, тобто добуток price · count.", "en": "If each of count items costs price, the total is price added count times, that is the product price · count." },
+        "formula": "total = price · count",
+        "substitution": "{price} · {count} = {result_value}",
+        "result": { "ru": "Общая стоимость равна {result_value}.", "uk": "Загальна вартість дорівнює {result_value}.", "en": "The total cost is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Это задача на смысл умножения.", "uk": "Це задача на сенс множення.", "en": "This is a problem about the meaning of multiplication." },
+        "micro_steps": [
+          { "ru": "Цена за единицу {price}, количество единиц {count}.", "uk": "Ціна за одиницю {price}, кількість одиниць {count}.", "en": "Unit price is {price}, the quantity is {count}." },
+          { "ru": "Складывать {price} {count} раз — то же самое, что умножить.", "uk": "Додавати {price} {count} разів — те саме, що помножити.", "en": "Adding {price} {count} times is the same as multiplying." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.arithmetic_progression_term", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "n-й член арифметической прогрессии", "uk": "n-й член арифметичної прогресії", "en": "n-th term of an arithmetic progression" },
+      "short": {
+        "ru": "Первый член плюс (n − 1) разностей: a_n = a_1 + (n − 1)·d.",
+        "uk": "Перший член плюс (n − 1) різниць: a_n = a_1 + (n − 1)·d.",
+        "en": "The first term plus (n − 1) differences: a_n = a_1 + (n − 1)·d."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим член арифметической прогрессии с номером {n}: {result_symbol} = a_1 + (n − 1)·d, где a_1 = {a_1}, d = {d}.",
+          "uk": "Знаходимо член арифметичної прогресії з номером {n}: {result_symbol} = a_1 + (n − 1)·d, де a_1 = {a_1}, d = {d}.",
+          "en": "We find the arithmetic progression term number {n}: {result_symbol} = a_1 + (n − 1)·d, with a_1 = {a_1}, d = {d}."
+        },
+        "why": {
+          "ru": "Каждый следующий член получается прибавлением разности d, поэтому от первого до n-го члена нужно сделать n − 1 шагов.",
+          "uk": "Кожен наступний член утворюється додаванням різниці d, тому від першого до n-го члена треба зробити n − 1 кроків.",
+          "en": "Each next term adds the common difference d, so from the first to the n-th term there are n − 1 steps."
+        },
+        "formula": "a_n = a_1 + (n − 1)·d",
+        "substitution": "{a_1} + ({n} − 1)·{d} = {result_value}",
+        "result": {
+          "ru": "Член прогрессии равен {result_value}.",
+          "uk": "Член прогресії дорівнює {result_value}.",
+          "en": "The progression term is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Арифметическая прогрессия меняется на одну и ту же разность d на каждом шаге.",
+          "uk": "Арифметична прогресія змінюється на одну й ту саму різницю d на кожному кроці.",
+          "en": "An arithmetic progression changes by the same difference d at every step."
+        },
+        "micro_steps": [
+          { "ru": "Разность прогрессии d = {d}.", "uk": "Різниця прогресії d = {d}.", "en": "The common difference is d = {d}." },
+          { "ru": "От первого члена a_1 = {a_1} до члена с номером {n} ровно {n} − 1 шагов.", "uk": "Від першого члена a_1 = {a_1} до члена з номером {n} рівно {n} − 1 кроків.", "en": "From the first term a_1 = {a_1} to term number {n} there are {n} − 1 steps." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.arithmetic_progression_sum", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Сумма первых n членов арифметической прогрессии", "uk": "Сума перших n членів арифметичної прогресії", "en": "Sum of the first n terms of an arithmetic progression" },
+      "short": {
+        "ru": "Полусумма первого и последнего членов, умноженная на n: S_n = n·(a_1 + a_n)/2.",
+        "uk": "Півсума першого й останнього членів, помножена на n: S_n = n·(a_1 + a_n)/2.",
+        "en": "Half the sum of the first and last terms times n: S_n = n·(a_1 + a_n)/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим сумму первых {n} членов прогрессии: {result_symbol} = n·(a_1 + a_n)/2, где n = {n}, a_1 = {a_1}, a_n = {a_n}.",
+          "uk": "Знаходимо суму перших {n} членів прогресії: {result_symbol} = n·(a_1 + a_n)/2, де n = {n}, a_1 = {a_1}, a_n = {a_n}.",
+          "en": "We find the sum of the first {n} progression terms: {result_symbol} = n·(a_1 + a_n)/2, with n = {n}, a_1 = {a_1}, a_n = {a_n}."
+        },
+        "why": {
+          "ru": "Если сложить члены прогрессии попарно с концов, каждая пара даёт a_1 + a_n, а пар ровно n/2.",
+          "uk": "Якщо додати члени прогресії попарно з кінців, кожна пара дає a_1 + a_n, а пар рівно n/2.",
+          "en": "Pairing terms from both ends gives a_1 + a_n per pair, and there are n/2 pairs."
+        },
+        "formula": "S_n = n·(a_1 + a_n)/2",
+        "substitution": "{n}·({a_1} + {a_n})/2 = {result_value}",
+        "result": {
+          "ru": "Сумма равна {result_value}.",
+          "uk": "Сума дорівнює {result_value}.",
+          "en": "The sum is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сумму арифметической прогрессии удобно считать по первому и последнему члену.",
+          "uk": "Суму арифметичної прогресії зручно рахувати за першим і останнім членом.",
+          "en": "It is convenient to compute an arithmetic progression sum from the first and last terms."
+        },
+        "micro_steps": [
+          { "ru": "Первый член a_1 = {a_1}, последний a_n = {a_n}.", "uk": "Перший член a_1 = {a_1}, останній a_n = {a_n}.", "en": "The first term is a_1 = {a_1}, the last is a_n = {a_n}." },
+          { "ru": "Средний член равен (a_1 + a_n)/2, а членов всего {n}.", "uk": "Середній член дорівнює (a_1 + a_n)/2, а членів усього {n}.", "en": "The average term is (a_1 + a_n)/2, and there are {n} terms." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.quadratic_function_value", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Значение квадратичной функции", "uk": "Значення квадратичної функції", "en": "Value of a quadratic function" },
+      "short": {
+        "ru": "Подставляем x в y = a·x² + b·x + c.",
+        "uk": "Підставляємо x у y = a·x² + b·x + c.",
+        "en": "Substitute x into y = a·x² + b·x + c."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем значение квадратичной функции: {result_symbol} = a·x² + b·x + c, где a = {a}, b = {b}, c = {c}, x = {x}.",
+          "uk": "Обчислюємо значення квадратичної функції: {result_symbol} = a·x² + b·x + c, де a = {a}, b = {b}, c = {c}, x = {x}.",
+          "en": "We evaluate the quadratic function: {result_symbol} = a·x² + b·x + c, with a = {a}, b = {b}, c = {c}, x = {x}."
+        },
+        "why": {
+          "ru": "Значение функции — это результат подстановки аргумента x в её формулу.",
+          "uk": "Значення функції — це результат підстановки аргументу x у її формулу.",
+          "en": "The value of a function is the result of substituting the argument x into its formula."
+        },
+        "formula": "y = a·x² + b·x + c",
+        "substitution": "{a}·({x})² + {b}·({x}) + {c} = {result_value}",
+        "result": {
+          "ru": "Значение функции равно {result_value}.",
+          "uk": "Значення функції дорівнює {result_value}.",
+          "en": "The function value is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Квадратичная функция задаёт параболу; подстановка x даёт высоту точки на ней.",
+          "uk": "Квадратична функція задає параболу; підстановка x дає висоту точки на ній.",
+          "en": "A quadratic function defines a parabola; substituting x gives the height of a point on it."
+        },
+        "micro_steps": [
+          { "ru": "Сначала возводим x = {x} в квадрат.", "uk": "Спочатку підносимо x = {x} до квадрата.", "en": "First square x = {x}." },
+          { "ru": "Умножаем на a = {a}, прибавляем b·x с b = {b} и c = {c}.", "uk": "Множимо на a = {a}, додаємо b·x з b = {b} і c = {c}.", "en": "Multiply by a = {a}, add b·x with b = {b} and c = {c}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.quadratic_vertex_x", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Абсцисса вершины параболы", "uk": "Абсциса вершини параболи", "en": "X-coordinate of the parabola vertex" },
+      "short": {
+        "ru": "Вершина параболы лежит при x = −b/(2a).",
+        "uk": "Вершина параболи лежить при x = −b/(2a).",
+        "en": "The parabola vertex is at x = −b/(2a)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим абсциссу вершины параболы: {result_symbol} = −b/(2a), где b = {b}, a = {a}.",
+          "uk": "Знаходимо абсцису вершини параболи: {result_symbol} = −b/(2a), де b = {b}, a = {a}.",
+          "en": "We find the x-coordinate of the parabola vertex: {result_symbol} = −b/(2a), with b = {b}, a = {a}."
+        },
+        "why": {
+          "ru": "Вершина находится посередине между корнями уравнения a·x² + b·x + c = 0, а их сумма равна −b/a.",
+          "uk": "Вершина розташована посередині між коренями рівняння a·x² + b·x + c = 0, а їх сума дорівнює −b/a.",
+          "en": "The vertex sits midway between the roots of a·x² + b·x + c = 0, whose sum is −b/a."
+        },
+        "formula": "x_v = −b/(2a)",
+        "substitution": "−({b})/(2·{a}) = {result_value}",
+        "result": {
+          "ru": "Абсцисса вершины равна {result_value}.",
+          "uk": "Абсциса вершини дорівнює {result_value}.",
+          "en": "The vertex x-coordinate is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Вершина параболы — точка, где функция меняет направление роста.",
+          "uk": "Вершина параболи — точка, де функція змінює напрям зростання.",
+          "en": "The vertex of a parabola is the point where the function changes direction."
+        },
+        "micro_steps": [
+          { "ru": "Коэффициенты: a = {a}, b = {b}.", "uk": "Коефіцієнти: a = {a}, b = {b}.", "en": "Coefficients: a = {a}, b = {b}." },
+          { "ru": "Берём −b и делим на 2a.", "uk": "Беремо −b і ділимо на 2a.", "en": "Take −b and divide by 2a." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.algebra.quadratic_discriminant", "domain": "mathematics", "topic": "algebra",
+      "title": { "ru": "Дискриминант квадратного уравнения", "uk": "Дискримінант квадратного рівняння", "en": "Discriminant of a quadratic equation" },
+      "short": {
+        "ru": "D = b² − 4ac показывает число корней уравнения.",
+        "uk": "D = b² − 4ac показує число коренів рівняння.",
+        "en": "D = b² − 4ac tells how many roots the equation has."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем дискриминант: {result_symbol} = b² − 4ac, где b = {b}, a = {a}, c = {c}.",
+          "uk": "Обчислюємо дискримінант: {result_symbol} = b² − 4ac, де b = {b}, a = {a}, c = {c}.",
+          "en": "We compute the discriminant: {result_symbol} = b² − 4ac, with b = {b}, a = {a}, c = {c}."
+        },
+        "why": {
+          "ru": "Знак дискриминанта определяет число корней: D > 0 — два, D = 0 — один, D < 0 — ни одного.",
+          "uk": "Знак дискримінанта визначає число коренів: D > 0 — два, D = 0 — один, D < 0 — жодного.",
+          "en": "The sign of the discriminant defines the number of roots: D > 0 gives two, D = 0 gives one, D < 0 gives none."
+        },
+        "formula": "D = b² − 4ac",
+        "substitution": "({b})² − 4·{a}·{c} = {result_value}",
+        "result": {
+          "ru": "Дискриминант равен {result_value}.",
+          "uk": "Дискримінант дорівнює {result_value}.",
+          "en": "The discriminant is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Дискриминант — часть формулы корней квадратного уравнения.",
+          "uk": "Дискримінант — частина формули коренів квадратного рівняння.",
+          "en": "The discriminant is the part of the quadratic formula under the square root."
+        },
+        "micro_steps": [
+          { "ru": "Возводим b = {b} в квадрат.", "uk": "Підносимо b = {b} до квадрата.", "en": "Square b = {b}." },
+          { "ru": "Вычитаем 4·a·c при a = {a}, c = {c}.", "uk": "Віднімаємо 4·a·c при a = {a}, c = {c}.", "en": "Subtract 4·a·c with a = {a}, c = {c}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

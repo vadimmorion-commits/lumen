@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "id": "phys.fluids.pressure.1",
+      "description": "Давление: 600 Н на 0,002 м²",
+      "model": {"problem_id": "golden-phys-fluids-pressure-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 600, "unit": "N"}, {"symbol": "S", "value": "0.002", "unit": "m^2"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "300000"}],
+      "required_rule_ids": ["physics.fluids.pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.pressure.2",
+      "description": "Давление: 100 Н на 0,5 м²",
+      "model": {"problem_id": "golden-phys-fluids-pressure-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 100, "unit": "N"}, {"symbol": "S", "value": "0.5", "unit": "m^2"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "200"}],
+      "required_rule_ids": ["physics.fluids.pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.force.1",
+      "description": "Сила давления: 200 Па на 0,5 м²",
+      "model": {"problem_id": "golden-phys-fluids-force-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "p", "value": 200, "unit": "Pa"}, {"symbol": "S", "value": "0.5", "unit": "m^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "100"}],
+      "required_rule_ids": ["physics.fluids.force_from_pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.hydrostatic.1",
+      "description": "Гидростатическое давление: вода, 9,8, 10 м",
+      "model": {"problem_id": "golden-phys-fluids-hydro-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "h", "value": 10, "unit": "m"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "98000"}],
+      "required_rule_ids": ["physics.fluids.hydrostatic_pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.hydrostatic.2",
+      "description": "Гидростатическое давление: вода, g = 10, 2 м",
+      "model": {"problem_id": "golden-phys-fluids-hydro-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "h", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "20000"}],
+      "required_rule_ids": ["physics.fluids.hydrostatic_pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.archimedes.1",
+      "description": "Сила Архимеда: вода, 9,8, 0,002 м³",
+      "model": {"problem_id": "golden-phys-fluids-archimedes-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "V", "value": "0.002", "unit": "m^3"}], "unknowns": [{"symbol": "F_A"}], "equations": [], "requested_outputs": ["F_A"]},
+      "expected_status": "verified", "expected_answers": [{"F_A": "19.6"}],
+      "required_rule_ids": ["physics.fluids.archimedes_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.fluids.archimedes.2",
+      "description": "Сила Архимеда: вода, g = 10, 0,5 м³",
+      "model": {"problem_id": "golden-phys-fluids-archimedes-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "V", "value": "0.5", "unit": "m^3"}], "unknowns": [{"symbol": "F_A"}], "equations": [], "requested_outputs": ["F_A"]},
+      "expected_status": "verified", "expected_answers": [{"F_A": "5000"}],
+      "required_rule_ids": ["physics.fluids.archimedes_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

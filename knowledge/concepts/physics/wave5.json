@@ -1,0 +1,118 @@
+{
+  "package_id": "physics.concepts.wave5",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "relativity",
+  "source": "LUMEN physics concepts wave 8",
+  "concepts": [
+    {
+      "id": "physics.relativity.time_dilation",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Замедление времени", "uk": "Уповільнення часу", "en": "Time dilation"},
+      "definition": {
+        "ru": "В движущейся системе отсчёта время идёт медленнее: Delta_t = Delta_t0 / √(1 − (v/c)²), где Delta_t0 — собственное время.",
+        "uk": "У рухомій системі відліку час іде повільніше: Delta_t = Delta_t0 / √(1 − (v/c)²), де Delta_t0 — власний час.",
+        "en": "In a moving frame time runs slower: Delta_t = Delta_t0 / √(1 − (v/c)²), where Delta_t0 is proper time."
+      },
+      "examples": [
+        {"ru": "v = 0,6c, Delta_t0 = 4 с → Delta_t = 5 с.", "uk": "v = 0,6c, Delta_t0 = 4 с → Delta_t = 5 с.", "en": "v = 0.6c, Delta_t0 = 4 s → Delta_t = 5 s."}
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.relativity.length_contraction", "physics.relativity.velocity_addition"],
+      "rule_ids": ["physics.relativity.time_dilation"],
+      "source": "LUMEN physics concepts wave 8"
+    },
+    {
+      "id": "physics.relativity.length_contraction",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Сокращение длины", "uk": "Скорочення довжини", "en": "Length contraction"},
+      "definition": {
+        "ru": "Длина тела вдоль направления движения в неподвижной системе меньше собственной длины: l = l0·√(1 − (v/c)²).",
+        "uk": "Довжина тіла вздовж напряму руху в нерухомій системі менша за власну довжину: l = l0·√(1 − (v/c)²).",
+        "en": "The length of a body along its motion in the stationary frame is less than its proper length: l = l0·√(1 − (v/c)²)."
+      },
+      "examples": [
+        {"ru": "l0 = 10 м, v = 0,6c → l = 8 м.", "uk": "l0 = 10 м, v = 0,6c → l = 8 м.", "en": "l0 = 10 m, v = 0.6c → l = 8 m."}
+      ],
+      "prerequisites": ["physics.relativity.time_dilation"],
+      "related": ["physics.relativity.velocity_addition"],
+      "rule_ids": ["physics.relativity.length_contraction"],
+      "source": "LUMEN physics concepts wave 8"
+    },
+    {
+      "id": "physics.relativity.mass_energy",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Эквивалентность массы и энергии", "uk": "Еквівалентність маси та енергії", "en": "Mass–energy equivalence"},
+      "definition": {
+        "ru": "Энергия покоя тела равна его массе, умноженной на квадрат скорости света: E = m·c².",
+        "uk": "Енергія спокою тіла дорівнює його масі, помноженій на квадрат швидкості світла: E = m·c².",
+        "en": "The rest energy of a body equals its mass times the speed of light squared: E = m·c²."
+      },
+      "examples": [
+        {"ru": "m = 2 кг, c = 3·10⁸ м/с → E = 1,8·10¹⁷ Дж.", "uk": "m = 2 кг, c = 3·10⁸ м/с → E = 1,8·10¹⁷ Дж.", "en": "m = 2 kg, c = 3·10⁸ m/s → E = 1.8·10¹⁷ J."}
+      ],
+      "prerequisites": ["physics.work_energy.work"],
+      "related": ["physics.relativity.total_energy"],
+      "rule_ids": ["physics.relativity.mass_energy"],
+      "source": "LUMEN physics concepts wave 8"
+    },
+    {
+      "id": "physics.relativity.relativistic_momentum",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Релятивистский импульс", "uk": "Релятивістський імпульс", "en": "Relativistic momentum"},
+      "definition": {
+        "ru": "Импульс тела на релятивистских скоростях: p = m·v / √(1 − (v/c)²). При v → c он неограниченно растёт.",
+        "uk": "Імпульс тіла на релятивістських швидкостях: p = m·v / √(1 − (v/c)²). При v → c він необмежено зростає.",
+        "en": "The momentum of a body at relativistic speeds: p = m·v / √(1 − (v/c)²). As v → c it grows without bound."
+      },
+      "examples": [
+        {"ru": "m = 1 кг, v = 0,6c → p = 0,75·c кг·м/с.", "uk": "m = 1 кг, v = 0,6c → p = 0,75·c кг·м/с.", "en": "m = 1 kg, v = 0.6c → p = 0.75·c kg·m/s."}
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.relativity.total_energy", "physics.relativity.mass_energy"],
+      "rule_ids": ["physics.relativity.relativistic_momentum"],
+      "source": "LUMEN physics concepts wave 8"
+    },
+    {
+      "id": "physics.relativity.velocity_addition",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Релятивистское сложение скоростей", "uk": "Релятивістське додавання швидкостей", "en": "Relativistic velocity addition"},
+      "definition": {
+        "ru": "Скорость тела в неподвижной системе при сложении скоростей: u = (u1 + v)/(1 + u1·v/c²). Результат всегда меньше c.",
+        "uk": "Швидкість тіла в нерухомій системі при додаванні швидкостей: u = (u1 + v)/(1 + u1·v/c²). Результат завжди менший за c.",
+        "en": "The velocity of a body in the stationary frame when adding velocities: u = (u1 + v)/(1 + u1·v/c²). The result is always below c."
+      },
+      "examples": [
+        {"ru": "u1 = 0,5c, v = 0,5c → u = 0,8c.", "uk": "u1 = 0,5c, v = 0,5c → u = 0,8c.", "en": "u1 = 0.5c, v = 0.5c → u = 0.8c."}
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.relativity.time_dilation"],
+      "rule_ids": ["physics.relativity.velocity_addition"],
+      "source": "LUMEN physics concepts wave 8"
+    },
+    {
+      "id": "physics.relativity.total_energy",
+      "domain": "physics",
+      "topic": "relativity",
+      "title": {"ru": "Полная релятивистская энергия", "uk": "Повна релятивістська енергія", "en": "Total relativistic energy"},
+      "definition": {
+        "ru": "Полная энергия свободного тела: E = √((m·c²)² + (p·c)²). Она объединяет энергию покоя и кинетическую энергию.",
+        "uk": "Повна енергія вільного тіла: E = √((m·c²)² + (p·c)²). Вона об'єднує енергію спокою й кінетичну енергію.",
+        "en": "The total energy of a free body: E = √((m·c²)² + (p·c)²). It combines rest energy and kinetic energy."
+      },
+      "examples": [
+        {"ru": "m = 2 кг, p = 3, c = 1 → E = √13 ≈ 3,61.", "uk": "m = 2 кг, p = 3, c = 1 → E = √13 ≈ 3,61.", "en": "m = 2 kg, p = 3, c = 1 → E = √13 ≈ 3.61."}
+      ],
+      "prerequisites": ["physics.relativity.mass_energy", "physics.relativity.relativistic_momentum"],
+      "related": ["physics.relativity.time_dilation"],
+      "rule_ids": ["physics.relativity.total_energy"],
+      "source": "LUMEN physics concepts wave 8"
+    }
+  ]
+}

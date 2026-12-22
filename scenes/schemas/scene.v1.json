@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lumen.local/schemas/scene.v1.json",
+  "title": "LUMEN problem scene package v1",
+  "description": "Пакет сцен-шаблонов: чертёж, величины, сценарии «дано → найти» и уравнения или правила.",
+  "type": "object",
+  "required": ["package_id", "version", "schema_version", "domain", "topic", "scenes"],
+  "properties": {
+    "package_id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]*$" },
+    "version": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "domain": { "type": "string", "enum": ["mathematics"] },
+    "topic": { "type": "string", "pattern": "^[a-z][a-z0-9_.]*$" },
+    "source": { "type": "string" },
+    "license": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["scene_id", "title", "description", "subject", "view", "shapes", "labels", "measures", "findable"],
+        "properties": {
+          "scene_id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]*$" },
+          "title": { "$ref": "#/definitions/localizedText" },
+          "description": { "$ref": "#/definitions/localizedText" },
+          "subject": { "type": "string", "enum": ["planimetry", "stereometry"] },
+          "view": {
+            "type": "object",
+            "required": ["width", "height"],
+            "properties": {
+              "width": { "type": "integer", "minimum": 1, "maximum": 4096 },
+              "height": { "type": "integer", "minimum": 1, "maximum": 4096 }
+            },
+            "additionalProperties": false
+          },
+          "shapes": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/definitions/shape" }
+          },
+          "labels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "text", "at"],
+              "properties": {
+                "id": { "type": "string" },
+                "text": { "type": "string" },
+                "at": { "$ref": "#/definitions/point" },
+                "anchor": { "type": "string", "enum": ["start", "middle", "end"] },
+                "size": { "type": "integer", "minimum": 8, "maximum": 96 }
+              },
+              "additionalProperties": false
+            }
+          },
+          "measures": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "symbol", "caption"],
+              "properties": {
+                "id": { "type": "string" },
+                "symbol": { "$ref": "#/definitions/symbol" },
+                "caption": { "$ref": "#/definitions/localizedText" },
+                "at": { "$ref": "#/definitions/point" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "findable": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "symbol", "label", "given", "equations"],
+              "properties": {
+                "id": { "type": "string" },
+                "symbol": { "$ref": "#/definitions/symbol" },
+                "label": { "$ref": "#/definitions/localizedText" },
+                "topic": {
+                  "type": "string",
+                  "description": "Подтема модели (например geometry_stereometry.cylinder), если она уже основной темы пакета."
+                },
+                "given": {
+                  "type": "object",
+                  "minProperties": 1,
+                  "additionalProperties": { "type": ["number", "string"] }
+                },
+                "equations": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 },
+                  "description": "Пустой список — задача решается правилами выбранной темы."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "notes": { "$ref": "#/definitions/localizedText" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "definitions": {
+    "symbol": {
+      "type": "string",
+      "pattern": "^[A-Za-zΑ-Ωα-ω][A-Za-zΑ-Ωα-ω0-9_]*$"
+    },
+    "localizedText": {
+      "type": "object",
+      "required": ["ru", "uk", "en"],
+      "properties": {
+        "ru": { "type": "string", "minLength": 1 },
+        "uk": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "point": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" }
+      },
+      "additionalProperties": false
+    },
+    "shape": {
+      "type": "object",
+      "required": ["id", "kind"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string", "enum": ["polygon", "circle", "segment"] },
+        "points": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/point" },
+          "minItems": 1
+        },
+        "cx": { "type": "number" },
+        "cy": { "type": "number" },
+        "r": { "type": "number" },
+        "dashed": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "package_id": "chemistry.explanations.stoichiometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "stoichiometry",
+  "source": "LUMEN chemistry explanations wave 5A",
+  "templates": [
+    {
+      "key": "chemistry.stoichiometry.amount_ratio",
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "angles": {
+        "plain": {"ru": "Коэффициенты в уравнении реакции говорят, в каких мольных пропорциях реагируют вещества. Если коэффициенты 2 и 1, то на 2 моль первого вещества приходится 1 моль второго.", "uk": "Коефіцієнти в рівнянні реакції кажуть, у яких мольних пропорціях реагують речовини. Якщо коефіцієнти 2 і 1, то на 2 моль першої речовини припадає 1 моль другої.", "en": "The coefficients in a reaction equation tell the molar proportions of the substances. For coefficients 2 and 1, 2 moles of the first substance correspond to 1 mole of the second."},
+        "why": {"ru": "Отношение количеств веществ равно отношению коэффициентов: n2 / n1 = k2 / k1.", "uk": "Відношення кількостей речовин дорівнює відношенню коефіцієнтів: n2 / n1 = k2 / k1.", "en": "The ratio of amounts equals the ratio of coefficients: n2 / n1 = k2 / k1."},
+        "dimension": {"ru": "Размерности: [моль] · [1] / [1] = [моль].", "uk": "Розмірності: [моль] · [1] / [1] = [моль].", "en": "Dimensions: [mol] · [1] / [1] = [mol]."}
+      },
+      "title": {"ru": "Количество вещества по уравнению реакции", "uk": "Кількість речовини за рівнянням реакції", "en": "Amount of substance from a reaction equation"},
+      "short": {"ru": "Количества веществ относятся как коэффициенты: n2 = n1 * k2 / k1.", "uk": "Кількості речовин відносяться як коефіцієнти: n2 = n1 * k2 / k1.", "en": "Amounts relate as the coefficients: n2 = n1 * k2 / k1."},
+      "detailed": {
+        "what": {"ru": "Находим количество вещества n2 по известному n1 и коэффициентам уравнения k1 и k2.", "uk": "Знаходимо кількість речовини n2 за відомим n1 і коефіцієнтами рівняння k1 і k2.", "en": "We find the amount n2 from the known n1 and the equation coefficients k1 and k2."},
+        "why": {"ru": "Уравнение реакции задаёт пропорцию: сколько молей одного вещества приходится на один моль другого.", "uk": "Рівняння реакції задає пропорцію: скільки молів однієї речовини припадає на один моль іншої.", "en": "The reaction equation sets the proportion: how many moles of one substance correspond to one mole of another."},
+        "formula": "n2 = n1 * k2 / k1",
+        "substitution": "n2 = {n1} * {k2} / {k1}",
+        "result": {"ru": "Получаем n2 = {result_value} моль.", "uk": "Отримуємо n2 = {result_value} моль.", "en": "We get n2 = {result_value} mol."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем пропорцию по уравнению: n2 / n1 = k2 / k1.", "uk": "Запишемо пропорцію за рівнянням: n2 / n1 = k2 / k1.", "en": "Write the proportion from the equation: n2 / n1 = k2 / k1."},
+          {"ru": "Выразим неизвестное: n2 = n1 * k2 / k1.", "uk": "Виразимо невідоме: n2 = n1 * k2 / k1.", "en": "Express the unknown: n2 = n1 * k2 / k1."},
+          {"ru": "Подставим значения и получим n2 = {result_value} моль.", "uk": "Підставимо значення й отримаємо n2 = {result_value} моль.", "en": "Substitute the values and get n2 = {result_value} mol."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.stoichiometry.mass_ratio",
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "angles": {
+        "plain": {"ru": "Масса вещества — это моли, умноженные на молярную массу. Поэтому отношение масс равно отношению произведений коэффициента на молярную массу.", "uk": "Маса речовини — це молі, помножені на молярну масу. Тому відношення мас дорівнює відношенню добутків коефіцієнта на молярну масу.", "en": "Mass is moles times molar mass. So the ratio of masses equals the ratio of coefficient times molar mass products."},
+        "why": {"ru": "Подставляем n1 = m1 / M1 и n2 = m2 / M2 в пропорцию n2 / n1 = k2 / k1 и выражаем m2.", "uk": "Підставляємо n1 = m1 / M1 і n2 = m2 / M2 у пропорцію n2 / n1 = k2 / k1 і виражаємо m2.", "en": "Substitute n1 = m1 / M1 and n2 = m2 / M2 into the proportion n2 / n1 = k2 / k1 and solve for m2."},
+        "dimension": {"ru": "Размерности: [г] · [г/моль] / [г/моль] = [г].", "uk": "Розмірності: [г] · [г/моль] / [г/моль] = [г].", "en": "Dimensions: [g] · [g/mol] / [g/mol] = [g]."}
+      },
+      "title": {"ru": "Масса вещества по уравнению реакции", "uk": "Маса речовини за рівнянням реакції", "en": "Mass from a reaction equation"},
+      "short": {"ru": "Масса вещества №2: m2 = m1 * M2 * k2 / (M1 * k1).", "uk": "Маса речовини №2: m2 = m1 * M2 * k2 / (M1 * k1).", "en": "Mass of substance 2: m2 = m1 * M2 * k2 / (M1 * k1)."},
+      "detailed": {
+        "what": {"ru": "Находим массу продукта m2 по массе реагента m1 и уравнению реакции.", "uk": "Знаходимо масу продукту m2 за масою реагенту m1 і рівнянням реакції.", "en": "We find the product mass m2 from the reactant mass m1 and the reaction equation."},
+        "why": {"ru": "Сначала масса переводится в моли, потом моли пересчитываются по коэффициентам, потом снова в массу.", "uk": "Спочатку маса переводиться в молі, потім молі перераховуються за коефіцієнтами, потім знову в масу.", "en": "First the mass becomes moles, then the moles are rescaled by the coefficients, then converted back to mass."},
+        "formula": "m2 = m1 * M2 * k2 / (M1 * k1)",
+        "substitution": "m2 = {m1} * {M2} * {k2} / ({M1} * {k1})",
+        "result": {"ru": "Получаем m2 = {result_value}.", "uk": "Отримуємо m2 = {result_value}.", "en": "We get m2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Найдём количество вещества реагирующего вещества: n1 = m1 / M1.", "uk": "Знайдемо кількість речовини реагуючої речовини: n1 = m1 / M1.", "en": "Find the amount of the reacting substance: n1 = m1 / M1."},
+          {"ru": "Пересчитаем по коэффициентам: n2 = n1 * k2 / k1.", "uk": "Перерахуємо за коефіцієнтами: n2 = n1 * k2 / k1.", "en": "Rescale by the coefficients: n2 = n1 * k2 / k1."},
+          {"ru": "Найдём массу: m2 = n2 * M2 = {result_value}.", "uk": "Знайдемо масу: m2 = n2 * M2 = {result_value}.", "en": "Find the mass: m2 = n2 * M2 = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.stoichiometry.volume_ratio",
+      "domain": "chemistry",
+      "topic": "stoichiometry",
+      "angles": {
+        "plain": {"ru": "Для газов при одинаковых условиях равные объёмы содержат равное число молекул. Поэтому объёмы газов относятся так же, как их коэффициенты в уравнении реакции.", "uk": "Для газів за однакових умов рівні об'єми містять однакове число молекул. Тому об'єми газів відносяться так само, як їхні коефіцієнти в рівнянні реакції.", "en": "For gases at the same conditions, equal volumes hold equal numbers of molecules. So gas volumes relate exactly as their coefficients in the reaction equation."},
+        "why": {"ru": "По уравнению V2 / V1 = k2 / k1. Выражаем объём второго газа: V2 = V1 * k2 / k1.", "uk": "За рівнянням V2 / V1 = k2 / k1. Виражаємо об'єм другого газу: V2 = V1 * k2 / k1.", "en": "From the equation V2 / V1 = k2 / k1. Solve for the second gas volume: V2 = V1 * k2 / k1."},
+        "dimension": {"ru": "Размерности: [л] · 1 / 1 = [л] — коэффициенты безразмерны.", "uk": "Розмірності: [л] · 1 / 1 = [л] — коефіцієнти безрозмірні.", "en": "Dimensions: [L] · 1 / 1 = [L] — coefficients are dimensionless."}
+      },
+      "title": {"ru": "Объём газа по уравнению реакции", "uk": "Об'єм газу за рівнянням реакції", "en": "Gas volume from a reaction equation"},
+      "short": {"ru": "Объём газа №2: V2 = V1 * k2 / k1.", "uk": "Об'єм газу №2: V2 = V1 * k2 / k1.", "en": "Volume of gas 2: V2 = V1 * k2 / k1."},
+      "detailed": {
+        "what": {"ru": "Находим объём газообразного вещества №2 V2 по объёму вещества №1 V1 и коэффициентам уравнения.", "uk": "Знаходимо об'єм газоподібної речовини №2 V2 за об'ємом речовини №1 V1 і коефіцієнтами рівняння.", "en": "We find the volume of gaseous substance 2, V2, from the volume of substance 1, V1, and the equation coefficients."},
+        "why": {"ru": "Объёмы газов при одинаковых условиях пропорциональны количествам вещества, а они относятся как коэффициенты.", "uk": "Об'єми газів за однакових умов пропорційні кількостям речовини, а вони відносяться як коефіцієнти.", "en": "Gas volumes at the same conditions are proportional to amounts of substance, which relate as the coefficients."},
+        "formula": "V2 = V1 * k2 / k1",
+        "substitution": "V2 = {V1} * {k2} / {k1}",
+        "result": {"ru": "Получаем V2 = {result_value}.", "uk": "Отримуємо V2 = {result_value}.", "en": "We get V2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем пропорцию по уравнению: V2 / V1 = k2 / k1.", "uk": "Запишемо пропорцію за рівнянням: V2 / V1 = k2 / k1.", "en": "Write the proportion from the equation: V2 / V1 = k2 / k1."},
+          {"ru": "Выразим неизвестное: V2 = V1 * k2 / k1.", "uk": "Виразимо невідоме: V2 = V1 * k2 / k1.", "en": "Express the unknown: V2 = V1 * k2 / k1."},
+          {"ru": "Подставим значения и получим V2 = {result_value}.", "uk": "Підставимо значення й отримаємо V2 = {result_value}.", "en": "Substitute the values and get V2 = {result_value}."}
+        ]
+      }
+    }
+  ]
+}

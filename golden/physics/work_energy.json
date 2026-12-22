@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "id": "phys.work_energy.work.1",
+      "description": "Работа: 50 Н на пути 4 м",
+      "model": {"problem_id": "golden-phys-we-work-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 50, "unit": "N"}, {"symbol": "s", "value": 4, "unit": "m"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "200"}],
+      "required_rule_ids": ["physics.work_energy.work"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.work.2",
+      "description": "Работа: 20 Н на пути 15 м",
+      "model": {"problem_id": "golden-phys-we-work-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 20, "unit": "N"}, {"symbol": "s", "value": 15, "unit": "m"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "300"}],
+      "required_rule_ids": ["physics.work_energy.work"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.power.1",
+      "description": "Мощность: 600 Дж за 20 с",
+      "model": {"problem_id": "golden-phys-we-power-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 600, "unit": "J"}, {"symbol": "t", "value": 20, "unit": "s"}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified", "expected_answers": [{"N": "30"}],
+      "required_rule_ids": ["physics.work_energy.power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.work_from_power.1",
+      "description": "Работа через мощность: 100 Вт за 60 с",
+      "model": {"problem_id": "golden-phys-we-work-power-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 100, "unit": "W"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "6000"}],
+      "required_rule_ids": ["physics.work_energy.work_from_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.kinetic.1",
+      "description": "Кинетическая энергия: 2 кг, 10 м/с",
+      "model": {"problem_id": "golden-phys-we-kinetic-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "v", "value": 10, "unit": "m/s"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "expected_status": "verified", "expected_answers": [{"E_k": "100"}],
+      "required_rule_ids": ["physics.work_energy.kinetic_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.kinetic.2",
+      "description": "Кинетическая энергия: 5 кг, 4 м/с",
+      "model": {"problem_id": "golden-phys-we-kinetic-2", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 5, "unit": "kg"}, {"symbol": "v", "value": 4, "unit": "m/s"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "expected_status": "verified", "expected_answers": [{"E_k": "40"}],
+      "required_rule_ids": ["physics.work_energy.kinetic_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.potential.1",
+      "description": "Потенциальная энергия: 3 кг, 9,8, 5 м",
+      "model": {"problem_id": "golden-phys-we-potential-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 3, "unit": "kg"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "h", "value": 5, "unit": "m"}], "unknowns": [{"symbol": "E_p"}], "equations": [], "requested_outputs": ["E_p"]},
+      "expected_status": "verified", "expected_answers": [{"E_p": "147"}],
+      "required_rule_ids": ["physics.work_energy.potential_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.work_energy.efficiency.1",
+      "description": "КПД: 300 Дж из 400 Дж",
+      "model": {"problem_id": "golden-phys-we-efficiency-1", "domain": "physics", "topic": "work_energy", "level": "school", "language": "ru", "knowns": [{"symbol": "A_useful", "value": 300, "unit": "J"}, {"symbol": "A_total", "value": 400, "unit": "J"}], "unknowns": [{"symbol": "eta"}], "equations": [], "requested_outputs": ["eta"]},
+      "expected_status": "verified", "expected_answers": [{"eta": "75"}],
+      "required_rule_ids": ["physics.work_energy.efficiency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

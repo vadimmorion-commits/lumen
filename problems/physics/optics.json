@@ -1,0 +1,145 @@
+{
+  "package_id": "physics.optics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "optics",
+  "source": "LUMEN physics problem corpus, wave 4B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.optics.wave.1",
+      "title": {"ru": "Скорость волны", "uk": "Швидкість хвилі", "en": "Wave speed"},
+      "statement": {
+        "ru": "Длина волны 2 м, частота 5 Гц. Найдите скорость волны. Ответ дайте в метрах в секунду.",
+        "uk": "Довжина хвилі 2 м, частота 5 Гц. Знайдіть швидкість хвилі. Відповідь дайте в метрах за секунду.",
+        "en": "A wave has wavelength 2 m and frequency 5 Hz. Find its speed in metres per second."
+      },
+      "model": {"problem_id": "problem-phys-optics-wave-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 2, "unit": "m"}, {"symbol": "nu", "value": 5, "unit": "Hz"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "lambda", "label": {"ru": "Длина волны, м", "uk": "Довжина хвилі, м", "en": "Wavelength, m"}, "min": "0.1", "max": "100", "step": "0.1"},
+        {"symbol": "nu", "label": {"ru": "Частота, Гц", "uk": "Частота, Гц", "en": "Frequency, Hz"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"v": "10"},
+      "difficulty": 1,
+      "tags": ["optics", "waves"]
+    },
+    {
+      "id": "problem.phys.optics.wave.2",
+      "title": {"ru": "Скорость волны", "uk": "Швидкість хвилі", "en": "Wave speed"},
+      "statement": {
+        "ru": "Длина волны 0,5 м, частота 600 Гц. Найдите скорость волны. Ответ дайте в метрах в секунду.",
+        "uk": "Довжина хвилі 0,5 м, частота 600 Гц. Знайдіть швидкість хвилі. Відповідь дайте в метрах за секунду.",
+        "en": "A wave has wavelength 0.5 m and frequency 600 Hz. Find its speed in metres per second."
+      },
+      "model": {"problem_id": "problem-phys-optics-wave-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": "0.5", "unit": "m"}, {"symbol": "nu", "value": 600, "unit": "Hz"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "lambda", "label": {"ru": "Длина волны, м", "uk": "Довжина хвилі, м", "en": "Wavelength, m"}, "min": "0.1", "max": "100", "step": "0.1"},
+        {"symbol": "nu", "label": {"ru": "Частота, Гц", "uk": "Частота, Гц", "en": "Frequency, Hz"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"v": "300"},
+      "difficulty": 1,
+      "tags": ["optics", "waves"]
+    },
+    {
+      "id": "problem.phys.optics.lens.1",
+      "title": {"ru": "Фокусное расстояние линзы", "uk": "Фокусна відстань лінзи", "en": "Focal length of a lens"},
+      "statement": {
+        "ru": "Предмет находится на расстоянии 0,3 м от собирающей линзы, его действительное изображение — на расстоянии 0,2 м от линзы. Найдите фокусное расстояние линзы. Ответ дайте в метрах.",
+        "uk": "Предмет розташований на відстані 0,3 м від збиральної лінзи, його дійсне зображення — на відстані 0,2 м від лінзи. Знайдіть фокусну відстань лінзи. Відповідь дайте в метрах.",
+        "en": "An object is 0.3 m from a converging lens and its real image is 0.2 m from the lens. Find the focal length in metres."
+      },
+      "model": {"problem_id": "problem-phys-optics-lens-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "0.3", "unit": "m"}, {"symbol": "f", "value": "0.2", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "d", "label": {"ru": "Расстояние до предмета, м", "uk": "Відстань до предмета, м", "en": "Object distance, m"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "f", "label": {"ru": "Расстояние до изображения, м", "uk": "Відстань до зображення, м", "en": "Image distance, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "0.12"},
+      "difficulty": 2,
+      "tags": ["optics", "lens"]
+    },
+    {
+      "id": "problem.phys.optics.lens.2",
+      "title": {"ru": "Фокусное расстояние линзы", "uk": "Фокусна відстань лінзи", "en": "Focal length of a lens"},
+      "statement": {
+        "ru": "Предмет находится на расстоянии 0,6 м от линзы, его изображение — на расстоянии 0,3 м от линзы. Найдите фокусное расстояние линзы. Ответ дайте в метрах.",
+        "uk": "Предмет розташований на відстані 0,6 м від лінзи, його зображення — на відстані 0,3 м від лінзи. Знайдіть фокусну відстань лінзи. Відповідь дайте в метрах.",
+        "en": "An object is 0.6 m from a lens and its image is 0.3 m from the lens. Find the focal length in metres."
+      },
+      "model": {"problem_id": "problem-phys-optics-lens-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "0.6", "unit": "m"}, {"symbol": "f", "value": "0.3", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "d", "label": {"ru": "Расстояние до предмета, м", "uk": "Відстань до предмета, м", "en": "Object distance, m"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "f", "label": {"ru": "Расстояние до изображения, м", "uk": "Відстань до зображення, м", "en": "Image distance, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "0.2"},
+      "difficulty": 2,
+      "tags": ["optics", "lens"]
+    },
+    {
+      "id": "problem.phys.optics.power.1",
+      "title": {"ru": "Оптическая сила линзы", "uk": "Оптична сила лінзи", "en": "Optical power of a lens"},
+      "statement": {
+        "ru": "Фокусное расстояние линзы 0,5 м. Найдите её оптическую силу. Ответ дайте в диоптриях.",
+        "uk": "Фокусна відстань лінзи 0,5 м. Знайдіть її оптичну силу. Відповідь дайте в діоптріях.",
+        "en": "A lens has a focal length of 0.5 m. Find its optical power in dioptres."
+      },
+      "model": {"problem_id": "problem-phys-optics-power-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Фокусное расстояние, м", "uk": "Фокусна відстань, м", "en": "Focal length, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"D": "2"},
+      "difficulty": 1,
+      "tags": ["optics", "optical_power"]
+    },
+    {
+      "id": "problem.phys.optics.power.2",
+      "title": {"ru": "Оптическая сила линзы", "uk": "Оптична сила лінзи", "en": "Optical power of a lens"},
+      "statement": {
+        "ru": "Фокусное расстояние линзы 0,25 м. Найдите её оптическую силу. Ответ дайте в диоптриях.",
+        "uk": "Фокусна відстань лінзи 0,25 м. Знайдіть її оптичну силу. Відповідь дайте в діоптріях.",
+        "en": "A lens has a focal length of 0.25 m. Find its optical power in dioptres."
+      },
+      "model": {"problem_id": "problem-phys-optics-power-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": "0.25", "unit": "m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Фокусное расстояние, м", "uk": "Фокусна відстань, м", "en": "Focal length, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"D": "4"},
+      "difficulty": 1,
+      "tags": ["optics", "optical_power"]
+    },
+    {
+      "id": "problem.phys.optics.magnification.1",
+      "title": {"ru": "Увеличение линзы", "uk": "Збільшення лінзи", "en": "Lens magnification"},
+      "statement": {
+        "ru": "Предмет находится на расстоянии 0,3 м от линзы, изображение — на расстоянии 0,6 м. Найдите линейное увеличение линзы.",
+        "uk": "Предмет розташований на відстані 0,3 м від лінзи, зображення — на відстані 0,6 м. Знайдіть лінійне збільшення лінзи.",
+        "en": "An object is 0.3 m from a lens and the image is 0.6 m from the lens. Find the linear magnification."
+      },
+      "model": {"problem_id": "problem-phys-optics-magnification-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": "0.6", "unit": "m"}, {"symbol": "d", "value": "0.3", "unit": "m"}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "parameters": [
+        {"symbol": "f", "label": {"ru": "Расстояние до изображения, м", "uk": "Відстань до зображення, м", "en": "Image distance, m"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "d", "label": {"ru": "Расстояние до предмета, м", "uk": "Відстань до предмета, м", "en": "Object distance, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"k": "2"},
+      "difficulty": 1,
+      "tags": ["optics", "magnification"]
+    },
+    {
+      "id": "problem.phys.optics.magnification.2",
+      "title": {"ru": "Увеличение линзы", "uk": "Збільшення лінзи", "en": "Lens magnification"},
+      "statement": {
+        "ru": "Предмет находится на расстоянии 0,4 м от линзы, изображение — на расстоянии 0,2 м. Найдите линейное увеличение линзы.",
+        "uk": "Предмет розташований на відстані 0,4 м від лінзи, зображення — на відстані 0,2 м. Знайдіть лінійне збільшення лінзи.",
+        "en": "An object is 0.4 m from a lens and the image is 0.2 m from the lens. Find the linear magnification."
+      },
+      "model": {"problem_id": "problem-phys-optics-magnification-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": "0.2", "unit": "m"}, {"symbol": "d", "value": "0.4", "unit": "m"}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "parameters": [
+        {"symbol": "f", "label": {"ru": "Расстояние до изображения, м", "uk": "Відстань до зображення, м", "en": "Image distance, m"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "d", "label": {"ru": "Расстояние до предмета, м", "uk": "Відстань до предмета, м", "en": "Object distance, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"k": "0.5"},
+      "difficulty": 1,
+      "tags": ["optics", "magnification"]
+    }
+  ]
+}

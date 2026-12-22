@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "id": "phys.mech.speed.1",
+      "description": "Скорость: путь 100 м за 20 с, в СИ",
+      "model": {"problem_id": "golden-phys-mech-speed-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 100, "unit": "m"}, {"symbol": "t", "value": 20, "unit": "s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "expected_status": "verified", "expected_answers": [{"v": "5"}],
+      "required_rule_ids": ["physics.mechanics.speed"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.speed.km",
+      "description": "Скорость с переводом единиц: 36 км за 2 ч = 5 м/с",
+      "model": {"problem_id": "golden-phys-mech-speed-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 36, "unit": "km"}, {"symbol": "t", "value": 2, "unit": "h"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "expected_status": "verified", "expected_answers": [{"v": "5"}],
+      "required_rule_ids": ["physics.mechanics.speed"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.distance.1",
+      "description": "Путь: 15 м/с за 12 с",
+      "model": {"problem_id": "golden-phys-mech-distance-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 15, "unit": "m/s"}, {"symbol": "t", "value": 12, "unit": "s"}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "expected_status": "verified", "expected_answers": [{"s": "180"}],
+      "required_rule_ids": ["physics.mechanics.distance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.distance.kmh",
+      "description": "Путь с переводом единиц: 36 км/ч за 2 мин = 1200 м",
+      "model": {"problem_id": "golden-phys-mech-distance-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 36, "unit": "km/h"}, {"symbol": "t", "value": 2, "unit": "min"}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "expected_status": "verified", "expected_answers": [{"s": "1200"}],
+      "required_rule_ids": ["physics.mechanics.distance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.time.1",
+      "description": "Время: 540 м со скоростью 15 м/с",
+      "model": {"problem_id": "golden-phys-mech-time-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 540, "unit": "m"}, {"symbol": "v", "value": 15, "unit": "m/s"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "expected_status": "verified", "expected_answers": [{"t": "36"}],
+      "required_rule_ids": ["physics.mechanics.time_from_distance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.gravity.1",
+      "description": "Сила тяжести: 4 кг, g = 9,8",
+      "model": {"problem_id": "golden-phys-mech-gravity-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 4, "unit": "kg"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "39.2"}],
+      "required_rule_ids": ["physics.mechanics.gravity_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.spring.1",
+      "description": "Закон Гука: 250 Н/м, 0,04 м",
+      "model": {"problem_id": "golden-phys-mech-spring-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 250, "unit": "N/m"}, {"symbol": "x", "value": "0.04", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "10"}],
+      "required_rule_ids": ["physics.mechanics.spring_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.density.1",
+      "description": "Плотность: 540 кг, 0,2 м³",
+      "model": {"problem_id": "golden-phys-mech-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 540, "unit": "kg"}, {"symbol": "V", "value": "0.2", "unit": "m^3"}], "unknowns": [{"symbol": "rho"}], "equations": [], "requested_outputs": ["rho"]},
+      "expected_status": "verified", "expected_answers": [{"rho": "2700"}],
+      "required_rule_ids": ["physics.mechanics.density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.mass_from_density.1",
+      "description": "Масса: 800 кг/м³, 0,0125 м³",
+      "model": {"problem_id": "golden-phys-mech-mass-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 800, "unit": "kg/m^3"}, {"symbol": "V", "value": "0.0125", "unit": "m^3"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "10"}],
+      "required_rule_ids": ["physics.mechanics.mass_from_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.volume_from_density.1",
+      "description": "Объём: 5,4 кг, 2700 кг/м³",
+      "model": {"problem_id": "golden-phys-mech-volume-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": "5.4", "unit": "kg"}, {"symbol": "rho", "value": 2700, "unit": "kg/m^3"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "expected_status": "verified", "expected_answers": [{"V": "0.002"}],
+      "required_rule_ids": ["physics.mechanics.volume_from_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mech.unsolved.1",
+      "description": "Неизвестная величина, которую не выводит ни одно правило физики",
+      "model": {"problem_id": "golden-phys-mech-unsolved-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "x", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "expected_status": "not_solved", "expected_failure_reason": "no_applicable_rule"
+    }
+  ]
+}

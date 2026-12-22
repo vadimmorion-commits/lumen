@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "phys.quantum.photon.1",
+      "description": "Энергия фотона: nu = 5·10¹⁴ Гц → 3,313·10⁻¹⁹ Дж",
+      "model": {"problem_id": "golden-phys-quantum-photon-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "5e14", "unit": "Hz"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "3.313035075e-19"}],
+      "required_rule_ids": ["physics.quantum.photon_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.photon.inverse_nu",
+      "description": "Частота фотона по энергии: E = 3,313·10⁻¹⁹ Дж → 5·10¹⁴ Гц",
+      "model": {"problem_id": "golden-phys-quantum-photon-inverse-nu", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "E", "value": "3.313035075e-19", "unit": "J"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "expected_status": "verified", "expected_answers": [{"nu": "5e14"}],
+      "required_rule_ids": ["physics.quantum.photon_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.photoelectric.1",
+      "description": "Фотоэффект: nu = 10¹⁵ Гц, A = 3,3·10⁻¹⁹ Дж → E_k = 3,326·10⁻¹⁹ Дж",
+      "model": {"problem_id": "golden-phys-quantum-photoelectric-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "1e15", "unit": "Hz"}, {"symbol": "A", "value": "3.3e-19", "unit": "J"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "expected_status": "verified", "expected_answers": [{"E_k": "3.32607015e-19"}],
+      "required_rule_ids": ["physics.quantum.photoelectric_effect"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.photoelectric.inverse_A",
+      "description": "Работа выхода: nu = 10¹⁵ Гц, E_k = 2·10⁻¹⁹ Дж → A = 4,626·10⁻¹⁹ Дж",
+      "model": {"problem_id": "golden-phys-quantum-photoelectric-inverse-a", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "1e15", "unit": "Hz"}, {"symbol": "E_k", "value": "2e-19", "unit": "J"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "4.62607015e-19"}],
+      "required_rule_ids": ["physics.quantum.photoelectric_effect"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.red_cutoff.1",
+      "description": "Красная граница: A = 3,3·10⁻¹⁹ Дж → nu_min = 4,98·10¹⁴ Гц",
+      "model": {"problem_id": "golden-phys-quantum-red-cutoff-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": "3.3e-19", "unit": "J"}, {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}], "unknowns": [{"symbol": "nu_min"}], "equations": [], "requested_outputs": ["nu_min"]},
+      "expected_status": "verified", "expected_answers": [{"nu_min": "4.98032759281910e14"}],
+      "required_rule_ids": ["physics.quantum.red_cutoff"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.de_broglie.1",
+      "description": "Длина волны де Бройля: m = 9,11·10⁻³¹ кг, v = 10⁶ м/с → 7,27·10⁻¹⁰ м",
+      "model": {"problem_id": "golden-phys-quantum-de-broglie-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "m", "value": "9.11e-31", "unit": "kg"}, {"symbol": "v", "value": "1e6", "unit": "m/s"}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "7.27340301866081e-10"}],
+      "required_rule_ids": ["physics.quantum.de_broglie"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

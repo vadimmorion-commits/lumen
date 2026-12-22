@@ -1,0 +1,96 @@
+{
+  "package_id": "chemistry.classes.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "classes",
+  "source": "LUMEN chemistry problem corpus, wave 5A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.classes.mass_fraction.1",
+      "title": {"ru": "Массовая доля элемента в веществе", "uk": "Масова частка елемента в речовині", "en": "Mass fraction of an element in a substance"},
+      "statement": {
+        "ru": "Молярная масса атомов кислорода в формуле вещества 32 г/моль, молярная масса вещества 64 г/моль. Найдите массовую долю кислорода. Ответ дайте в процентах.",
+        "uk": "Молярна маса атомів Оксигену у формулі речовини 32 г/моль, молярна маса речовини 64 г/моль. Знайдіть масову частку Оксигену. Відповідь дайте у відсотках.",
+        "en": "The molar mass of the oxygen atoms in a formula is 32 g/mol and the molar mass of the substance is 64 g/mol. Find the mass fraction of oxygen in percent."
+      },
+      "model": {"problem_id": "problem-chem-classes-mass-fraction-1", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 32, "unit": "g/mol"}, {"symbol": "M", "value": 64, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "A_r", "label": {"ru": "Молярная масса атомов элемента, г/моль", "uk": "Молярна маса атомів елемента, г/моль", "en": "Molar mass of the element atoms, g/mol"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса вещества, г/моль", "uk": "Молярна маса речовини, г/моль", "en": "Molar mass of the substance, g/mol"}, "min": "2", "max": "500", "step": "1"}
+      ],
+      "expected_answer": {"w": "50"},
+      "difficulty": 2,
+      "tags": ["chemistry", "classes"]
+    },
+    {
+      "id": "problem.chem.classes.mass_fraction.2",
+      "title": {"ru": "Массовая доля элемента в веществе", "uk": "Масова частка елемента в речовині", "en": "Mass fraction of an element in a substance"},
+      "statement": {
+        "ru": "Молярная масса атомов кальция в формуле вещества 40 г/моль, молярная масса вещества 100 г/моль. Найдите массовую долю кальция. Ответ дайте в процентах.",
+        "uk": "Молярна маса атомів Кальцію у формулі речовини 40 г/моль, молярна маса речовини 100 г/моль. Знайдіть масову частку Кальцію. Відповідь дайте у відсотках.",
+        "en": "The molar mass of the calcium atoms in a formula is 40 g/mol and the molar mass of the substance is 100 g/mol. Find the mass fraction of calcium in percent."
+      },
+      "model": {"problem_id": "problem-chem-classes-mass-fraction-2", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 40, "unit": "g/mol"}, {"symbol": "M", "value": 100, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "A_r", "label": {"ru": "Молярная масса атомов элемента, г/моль", "uk": "Молярна маса атомів елемента, г/моль", "en": "Molar mass of the element atoms, g/mol"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M", "label": {"ru": "Молярная масса вещества, г/моль", "uk": "Молярна маса речовини, г/моль", "en": "Molar mass of the substance, g/mol"}, "min": "2", "max": "500", "step": "1"}
+      ],
+      "expected_answer": {"w": "40"},
+      "difficulty": 2,
+      "tags": ["chemistry", "classes"]
+    },
+    {
+      "id": "problem.chem.classes.mass_fraction.3",
+      "title": {"ru": "Молярная масса вещества по массовой доле", "uk": "Молярна маса речовини за масовою часткою", "en": "Molar mass from mass fraction"},
+      "statement": {
+        "ru": "Массовая доля кислорода в веществе равна 40 %, а молярная масса атомов кислорода в его формуле 16 г/моль. Найдите молярную массу вещества. Ответ дайте в кг/моль.",
+        "uk": "Масова частка Оксигену в речовині дорівнює 40 %, а молярна маса атомів Оксигену в її формулі 16 г/моль. Знайдіть молярну масу речовини. Відповідь дайте в кг/моль.",
+        "en": "The mass fraction of oxygen in a substance is 40 %, and the molar mass of the oxygen atoms in its formula is 16 g/mol. Find the molar mass of the substance in kg/mol."
+      },
+      "model": {"problem_id": "problem-chem-classes-mass-fraction-3", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 16, "unit": "g/mol"}, {"symbol": "w", "value": 40}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "parameters": [
+        {"symbol": "A_r", "label": {"ru": "Молярная масса атомов элемента, г/моль", "uk": "Молярна маса атомів елемента, г/моль", "en": "Molar mass of the element atoms, g/mol"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "w", "label": {"ru": "Массовая доля, %", "uk": "Масова частка, %", "en": "Mass fraction, %"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"M": "0.04"},
+      "difficulty": 2,
+      "tags": ["chemistry", "classes", "inverse"]
+    },
+    {
+      "id": "problem.chem.classes.element_mass.1",
+      "title": {"ru": "Масса кислорода в порции вещества", "uk": "Маса Оксигену в порції речовини", "en": "Mass of oxygen in a portion of a substance"},
+      "statement": {
+        "ru": "Какова масса кислорода в 200 г вещества, если массовая доля кислорода в нём 40 %? Ответ дайте в килограммах.",
+        "uk": "Яка маса Оксигену в 200 г речовини, якщо масова частка Оксигену в ній 40 %? Відповідь дайте в кілограмах.",
+        "en": "What is the mass of oxygen in 200 g of a substance if the mass fraction of oxygen in it is 40 %? Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-classes-element-mass-1", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "w", "value": 40}, {"symbol": "m_substance", "value": 200, "unit": "g"}], "unknowns": [{"symbol": "m_elem"}], "equations": [], "requested_outputs": ["m_elem"]},
+      "parameters": [
+        {"symbol": "w", "label": {"ru": "Массовая доля, %", "uk": "Масова частка, %", "en": "Mass fraction, %"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "m_substance", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Mass of the substance, g"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"m_elem": "0.08"},
+      "difficulty": 1,
+      "tags": ["chemistry", "classes"]
+    },
+    {
+      "id": "problem.chem.classes.element_mass.2",
+      "title": {"ru": "Масса вещества по массе кислорода", "uk": "Маса речовини за масою Оксигену", "en": "Mass of a substance from the mass of oxygen"},
+      "statement": {
+        "ru": "В некоторой порции вещества содержится 80 г кислорода, что составляет 40 % её массы. Какова масса этой порции? Ответ дайте в килограммах.",
+        "uk": "У деякій порції речовини міститься 80 г Оксигену, що становить 40 % її маси. Яка маса цієї порції? Відповідь дайте в кілограмах.",
+        "en": "A portion of a substance contains 80 g of oxygen, which is 40 % of its mass. What is the mass of this portion? Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-classes-element-mass-2", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "m_elem", "value": 80, "unit": "g"}, {"symbol": "w", "value": 40}], "unknowns": [{"symbol": "m_substance"}], "equations": [], "requested_outputs": ["m_substance"]},
+      "parameters": [
+        {"symbol": "m_elem", "label": {"ru": "Масса элемента, г", "uk": "Маса елемента, г", "en": "Mass of the element, g"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "w", "label": {"ru": "Массовая доля, %", "uk": "Масова частка, %", "en": "Mass fraction, %"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"m_substance": "0.2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "classes", "inverse"]
+    }
+  ]
+}

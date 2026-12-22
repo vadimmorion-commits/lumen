@@ -112,6 +112,60 @@
       "expected_answer": { "V": "36*pi" },
       "difficulty": 2,
       "tags": ["sphere", "volume", "pi"]
+    },
+    {
+      "id": "problem.scene.cube_volume.1",
+      "title": { "ru": "Объём куба (сцена)", "uk": "Об'єм куба (сцена)", "en": "Volume of a cube (scene)" },
+      "statement": {
+        "ru": "Ребро куба равно 4 см. Найдите объём куба.",
+        "uk": "Ребро куба дорівнює 4 см. Знайдіть об'єм куба.",
+        "en": "The edge of a cube is 4 cm. Find the volume of the cube."
+      },
+      "model": {
+        "problem_id": "problem-scene-cube-volume-1",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 4 }],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": ["V = a ^ 3"],
+        "requested_outputs": ["V"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Ребро", "uk": "Ребро", "en": "Edge" }, "min": "1", "max": "12", "step": "1" }
+      ],
+      "expected_answer": { "V": "64" },
+      "difficulty": 1,
+      "template": "scene.cube_volume",
+      "tags": ["scene", "cube", "volume"]
+    },
+    {
+      "id": "problem.scene.sphere_area.1",
+      "title": { "ru": "Площадь сферы (сцена)", "uk": "Площа сфери (сцена)", "en": "Surface area of a sphere (scene)" },
+      "statement": {
+        "ru": "Найдите площадь поверхности сферы радиуса 2 см. Ответ запишите через π.",
+        "uk": "Знайдіть площу поверхні сфери радіуса 2 см. Відповідь запишіть через π.",
+        "en": "Find the surface area of a sphere with radius 2 cm. Give the answer in terms of π."
+      },
+      "model": {
+        "problem_id": "problem-scene-sphere-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 2 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "r", "label": { "ru": "Радиус", "uk": "Радіус", "en": "Radius" }, "min": "1", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "S": "16*pi" },
+      "difficulty": 2,
+      "template": "scene.sphere_area",
+      "tags": ["scene", "sphere", "area", "pi"]
     }
   ]
 }

@@ -1,0 +1,206 @@
+{
+  "package_id": "physics.concepts.wave2",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "work_energy",
+  "source": "LUMEN physics concepts wave 4B",
+  "concepts": [
+    {
+      "id": "physics.work_energy.work",
+      "domain": "physics",
+      "topic": "work_energy",
+      "title": { "ru": "Механическая работа", "uk": "Механічна робота", "en": "Mechanical work" },
+      "definition": { "ru": "Работа силы, направленной вдоль перемещения, равна произведению силы на путь: A = F * s. Измеряется в джоулях: 1 Дж = 1 Н * 1 м. Если сила перпендикулярна перемещению, работа равна нулю.", "uk": "Робота сили, напрямленої вздовж переміщення, дорівнює добутку сили на шлях: A = F * s. Вимірюється в джоулях: 1 Дж = 1 Н * 1 м. Якщо сила перпендикулярна до переміщення, робота дорівнює нулю.", "en": "The work of a force directed along the displacement equals the force times the path: A = F * s. It is measured in joules: 1 J = 1 N * 1 m. If the force is perpendicular to the displacement, the work is zero." },
+      "examples": [
+        { "ru": "Сила 50 Н на пути 4 м совершает работу 50 * 4 = 200 Дж.", "uk": "Сила 50 Н на шляху 4 м виконує роботу 50 * 4 = 200 Дж.", "en": "A force of 50 N over a path of 4 m does 50 * 4 = 200 J of work." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.work_energy.power", "physics.work_energy.kinetic_energy", "physics.work_energy.efficiency"],
+      "rule_ids": ["physics.work_energy.work"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.work_energy.power",
+      "domain": "physics",
+      "topic": "work_energy",
+      "title": { "ru": "Мощность", "uk": "Потужність", "en": "Power" },
+      "definition": { "ru": "Мощность показывает, какая работа совершается за единицу времени: N = A / t. Измеряется в ваттах: 1 Вт = 1 Дж / 1 с. Обратно: работа равна мощности, умноженной на время, A = N * t.", "uk": "Потужність показує, яка робота виконується за одиницю часу: N = A / t. Вимірюється у ватах: 1 Вт = 1 Дж / 1 с. Навпаки: робота дорівнює потужності, помноженій на час, A = N * t.", "en": "Power shows how much work is done per unit of time: N = A / t. It is measured in watts: 1 W = 1 J / 1 s. Conversely, work equals power times time: A = N * t." },
+      "examples": [
+        { "ru": "Работа 600 Дж за 20 с — мощность 600 / 20 = 30 Вт.", "uk": "Робота 600 Дж за 20 с — потужність 600 / 20 = 30 Вт.", "en": "600 J of work in 20 s gives a power of 600 / 20 = 30 W." }
+      ],
+      "prerequisites": ["physics.work_energy.work"],
+      "related": ["physics.electricity.electric_power"],
+      "rule_ids": ["physics.work_energy.power", "physics.work_energy.work_from_power"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.work_energy.kinetic_energy",
+      "domain": "physics",
+      "topic": "work_energy",
+      "title": { "ru": "Кинетическая энергия", "uk": "Кінетична енергія", "en": "Kinetic energy" },
+      "definition": { "ru": "Энергия движения тела: E_k = m * v^2 / 2. Зависит от массы и квадрата скорости, поэтому при удвоении скорости энергия растёт вчетверо. Из неё выражают массу m = 2 * E_k / v^2 и скорость v = sqrt(2 * E_k / m).", "uk": "Енергія руху тіла: E_k = m * v^2 / 2. Залежить від маси й квадрата швидкості, тому при подвоєнні швидкості енергія зростає вчетверо. З неї виражають масу m = 2 * E_k / v^2 і швидкість v = sqrt(2 * E_k / m).", "en": "The energy of a moving body: E_k = m * v^2 / 2. It depends on mass and the square of speed, so doubling the speed quadruples the energy. From it one finds mass m = 2 * E_k / v^2 and speed v = sqrt(2 * E_k / m)." },
+      "examples": [
+        { "ru": "Тело массой 2 кг со скоростью 10 м/с имеет E_k = 2 * 100 / 2 = 100 Дж.", "uk": "Тіло масою 2 кг зі швидкістю 10 м/с має E_k = 2 * 100 / 2 = 100 Дж.", "en": "A 2 kg body moving at 10 m/s has E_k = 2 * 100 / 2 = 100 J." }
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.work_energy.work", "physics.work_energy.potential_energy"],
+      "rule_ids": ["physics.work_energy.kinetic_energy"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.work_energy.potential_energy",
+      "domain": "physics",
+      "topic": "work_energy",
+      "title": { "ru": "Потенциальная энергия", "uk": "Потенціальна енергія", "en": "Potential energy" },
+      "definition": { "ru": "Энергия тела, поднятого над опорой: E_p = m * g * h. Растёт с массой, ускорением свободного падения и высотой. Обратные формулы: m = E_p / (g * h), h = E_p / (m * g), g = E_p / (m * h).", "uk": "Енергія тіла, піднятого над опорою: E_p = m * g * h. Зростає з масою, прискоренням вільного падіння й висотою. Обернені формули: m = E_p / (g * h), h = E_p / (m * g), g = E_p / (m * h).", "en": "The energy of a body raised above a support: E_p = m * g * h. It grows with mass, gravitational acceleration and height. Inverse formulas: m = E_p / (g * h), h = E_p / (m * g), g = E_p / (m * h)." },
+      "examples": [
+        { "ru": "Тело массой 3 кг на высоте 5 м при g = 9,8 м/с² имеет E_p = 3 * 9,8 * 5 = 147 Дж.", "uk": "Тіло масою 3 кг на висоті 5 м при g = 9,8 м/с² має E_p = 3 * 9,8 * 5 = 147 Дж.", "en": "A 3 kg body at a height of 5 m with g = 9.8 m/s² has E_p = 3 * 9.8 * 5 = 147 J." }
+      ],
+      "prerequisites": ["physics.work_energy.work", "physics.mechanics.gravity"],
+      "related": ["physics.work_energy.kinetic_energy"],
+      "rule_ids": ["physics.work_energy.potential_energy"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.work_energy.efficiency",
+      "domain": "physics",
+      "topic": "work_energy",
+      "title": { "ru": "Коэффициент полезного действия", "uk": "Коефіцієнт корисної дії", "en": "Efficiency" },
+      "definition": { "ru": "КПД показывает, какая доля затраченной работы пошла с пользой: eta = A_useful * 100 / A_total, в процентах. Из неё находят полезную работу A_useful = eta * A_total / 100 и затраченную A_total = A_useful * 100 / eta.", "uk": "ККД показує, яка частка витраченої роботи пішла з користю: eta = A_useful * 100 / A_total, у відсотках. З неї знаходять корисну роботу A_useful = eta * A_total / 100 і витрачену A_total = A_useful * 100 / eta.", "en": "Efficiency shows what fraction of the spent work was useful: eta = A_useful * 100 / A_total, in percent. From it one finds useful work A_useful = eta * A_total / 100 and spent work A_total = A_useful * 100 / eta." },
+      "examples": [
+        { "ru": "Из 400 Дж затрачено 300 Дж полезно — КПД 300 * 100 / 400 = 75 %.", "uk": "З 400 Дж витрачено 300 Дж корисно — ККД 300 * 100 / 400 = 75 %.", "en": "Of 400 J spent, 300 J is useful — efficiency 300 * 100 / 400 = 75 %." }
+      ],
+      "prerequisites": ["physics.work_energy.work"],
+      "related": [],
+      "rule_ids": ["physics.work_energy.efficiency"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.thermal.heat_quantity",
+      "domain": "physics",
+      "topic": "thermal",
+      "title": { "ru": "Количество теплоты при нагревании", "uk": "Кількість теплоти при нагріванні", "en": "Heat needed for heating" },
+      "definition": { "ru": "Чтобы нагреть тело массой m на dT градусов, нужно Q = c * m * dT, где c — удельная теплоёмкость вещества (для воды 4200 Дж/(кг·К)). Из формулы находят c = Q / (m * dT), m = Q / (c * dT), dT = Q / (c * m).", "uk": "Щоб нагріти тіло масою m на dT градусів, потрібно Q = c * m * dT, де c — питома теплоємність речовини (для води 4200 Дж/(кг·К)). З формули знаходять c = Q / (m * dT), m = Q / (c * dT), dT = Q / (c * m).", "en": "To heat a body of mass m by dT degrees one needs Q = c * m * dT, where c is the specific heat capacity (4200 J/(kg·K) for water). From the formula one finds c = Q / (m * dT), m = Q / (c * dT), dT = Q / (c * m)." },
+      "examples": [
+        { "ru": "Вода 2 кг, c = 4200, нагрев на 10 К: Q = 4200 * 2 * 10 = 84 000 Дж.", "uk": "Вода 2 кг, c = 4200, нагрів на 10 К: Q = 4200 * 2 * 10 = 84 000 Дж.", "en": "Water 2 kg, c = 4200, heated by 10 K: Q = 4200 * 2 * 10 = 84 000 J." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.thermal.melting", "physics.electricity.joule_heat"],
+      "rule_ids": ["physics.thermal.heat_quantity", "physics.thermal.fuel_combustion"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.thermal.melting",
+      "domain": "physics",
+      "topic": "thermal",
+      "title": { "ru": "Теплота плавления", "uk": "Теплота плавлення", "en": "Heat of melting" },
+      "definition": { "ru": "При плавлении температура не меняется, а теплота идёт на разрушение кристаллической решётки: Q = lambda * m, где lambda — удельная теплота плавления (для льда 330 000 Дж/кг). Обратно: lambda = Q / m, m = Q / lambda.", "uk": "Під час плавлення температура не змінюється, а теплота йде на руйнування кристалічних ґрат: Q = lambda * m, де lambda — питома теплота плавлення (для льоду 330 000 Дж/кг). Навпаки: lambda = Q / m, m = Q / lambda.", "en": "During melting the temperature stays constant and the heat breaks the crystal lattice: Q = lambda * m, where lambda is the specific heat of melting (330 000 J/kg for ice). Inverse: lambda = Q / m, m = Q / lambda." },
+      "examples": [
+        { "ru": "Лёд 0,5 кг, lambda = 340 000 Дж/кг: Q = 340 000 * 0,5 = 170 000 Дж.", "uk": "Лід 0,5 кг, lambda = 340 000 Дж/кг: Q = 340 000 * 0,5 = 170 000 Дж.", "en": "Ice 0.5 kg, lambda = 340 000 J/kg: Q = 340 000 * 0.5 = 170 000 J." }
+      ],
+      "prerequisites": ["physics.thermal.heat_quantity"],
+      "related": [],
+      "rule_ids": ["physics.thermal.melting_heat", "physics.thermal.vaporization_heat"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.electricity.charge",
+      "domain": "physics",
+      "topic": "electricity",
+      "title": { "ru": "Заряд, сила тока и напряжение", "uk": "Заряд, сила струму й напруга", "en": "Charge, current and voltage" },
+      "definition": { "ru": "Сила тока — заряд, прошедший через сечение за секунду: I = Q / t (1 А = 1 Кл / 1 с). Напряжение — работа поля по переносу единицы заряда: U = A / Q (1 В = 1 Дж / 1 Кл). Обратно: Q = I * t, A = U * Q.", "uk": "Сила струму — заряд, що пройшов через переріз за секунду: I = Q / t (1 А = 1 Кл / 1 с). Напруга — робота поля з перенесення одиниці заряду: U = A / Q (1 В = 1 Дж / 1 Кл). Навпаки: Q = I * t, A = U * Q.", "en": "Current is the charge passing a cross-section per second: I = Q / t (1 A = 1 C / 1 s). Voltage is the work of the field moving a unit charge: U = A / Q (1 V = 1 J / 1 C). Inverse: Q = I * t, A = U * Q." },
+      "examples": [
+        { "ru": "Ток 2 А за 60 с переносит заряд 2 * 60 = 120 Кл.", "uk": "Струм 2 А за 60 с переносить заряд 2 * 60 = 120 Кл.", "en": "A current of 2 A in 60 s carries a charge of 2 * 60 = 120 C." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.electricity.ohm_law", "physics.work_energy.work"],
+      "rule_ids": ["physics.electricity.charge", "physics.electricity.current_from_charge", "physics.electricity.voltage"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.electricity.ohm_law",
+      "domain": "physics",
+      "topic": "electricity",
+      "title": { "ru": "Закон Ома для участка цепи", "uk": "Закон Ома для ділянки кола", "en": "Ohm's law for a circuit section" },
+      "definition": { "ru": "Сила тока прямо пропорциональна напряжению и обратно пропорциональна сопротивлению: I = U / R. Отсюда U = I * R и R = U / I. Сопротивление измеряется в омах: 1 Ом = 1 В / 1 А.", "uk": "Сила струму прямо пропорційна напрузі й обернено пропорційна опору: I = U / R. Звідси U = I * R і R = U / I. Опір вимірюється в омах: 1 Ом = 1 В / 1 А.", "en": "Current is directly proportional to voltage and inversely proportional to resistance: I = U / R. Hence U = I * R and R = U / I. Resistance is measured in ohms: 1 ohm = 1 V / 1 A." },
+      "examples": [
+        { "ru": "Напряжение 6 В на резисторе 3 Ом даёт ток 6 / 3 = 2 А.", "uk": "Напруга 6 В на резисторі 3 Ом дає струм 6 / 3 = 2 А.", "en": "A voltage of 6 V across a 3 ohm resistor gives a current of 6 / 3 = 2 A." }
+      ],
+      "prerequisites": ["physics.electricity.charge"],
+      "related": ["physics.electricity.electric_power", "physics.electricity.joule_heat"],
+      "rule_ids": ["physics.electricity.ohm_current", "physics.electricity.resistance_from_ohm", "physics.electricity.ohm_voltage"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.electricity.electric_power",
+      "domain": "physics",
+      "topic": "electricity",
+      "title": { "ru": "Мощность и работа тока", "uk": "Потужність і робота струму", "en": "Electric power and work" },
+      "definition": { "ru": "Мощность тока равна произведению напряжения на силу тока: P = U * I (в ваттах). Работа тока — мощность, умноженная на время: A = P * t (в джоулях). Обратно из мощности находят U = P / I и I = P / U.", "uk": "Потужність струму дорівнює добутку напруги на силу струму: P = U * I (у ватах). Робота струму — потужність, помножена на час: A = P * t (у джоулях). Навпаки з потужності знаходять U = P / I і I = P / U.", "en": "Electric power equals voltage times current: P = U * I (in watts). Electric work is power times time: A = P * t (in joules). Conversely, U = P / I and I = P / U." },
+      "examples": [
+        { "ru": "Лампа 220 В и 2 А потребляет 220 * 2 = 440 Вт.", "uk": "Лампа 220 В і 2 А споживає 220 * 2 = 440 Вт.", "en": "A 220 V, 2 A lamp consumes 220 * 2 = 440 W." }
+      ],
+      "prerequisites": ["physics.electricity.ohm_law", "physics.work_energy.power"],
+      "related": ["physics.electricity.joule_heat"],
+      "rule_ids": ["physics.electricity.electric_power", "physics.electricity.electric_work"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.electricity.joule_heat",
+      "domain": "physics",
+      "topic": "electricity",
+      "title": { "ru": "Закон Джоуля — Ленца", "uk": "Закон Джоуля — Ленца", "en": "Joule–Lenz law" },
+      "definition": { "ru": "Количество теплоты, выделяемое проводником с током: Q = I^2 * R * t. Растёт с квадратом силы тока, сопротивлением и временем. Обратно: I = sqrt(Q / (R * t)), R = Q / (I^2 * t), t = Q / (I^2 * R).", "uk": "Кількість теплоти, що виділяє провідник зі струмом: Q = I^2 * R * t. Зростає з квадратом сили струму, опором і часом. Навпаки: I = sqrt(Q / (R * t)), R = Q / (I^2 * t), t = Q / (I^2 * R).", "en": "The heat released by a current-carrying conductor: Q = I^2 * R * t. It grows with the square of current, resistance and time. Inverse: I = sqrt(Q / (R * t)), R = Q / (I^2 * t), t = Q / (I^2 * R)." },
+      "examples": [
+        { "ru": "Ток 2 А через 5 Ом за 3 с: Q = 4 * 5 * 3 = 60 Дж.", "uk": "Струм 2 А через 5 Ом за 3 с: Q = 4 * 5 * 3 = 60 Дж.", "en": "2 A through 5 ohms for 3 s: Q = 4 * 5 * 3 = 60 J." }
+      ],
+      "prerequisites": ["physics.electricity.electric_power", "physics.thermal.heat_quantity"],
+      "related": [],
+      "rule_ids": ["physics.electricity.joule_heat"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.electricity.resistance_connection",
+      "domain": "physics",
+      "topic": "electricity",
+      "title": { "ru": "Сопротивление при соединении проводников", "uk": "Опір при з'єднанні провідників", "en": "Resistance in series and parallel" },
+      "definition": { "ru": "При последовательном соединении сопротивления складываются: R = R1 + R2. При параллельном общее сопротивление меньше каждого: R_par = R1 * R2 / (R1 + R2).", "uk": "За послідовного з'єднання опори додаються: R = R1 + R2. За паралельного загальний опір менший за кожен: R_par = R1 * R2 / (R1 + R2).", "en": "In series resistances add up: R = R1 + R2. In parallel the total is less than each one: R_par = R1 * R2 / (R1 + R2)." },
+      "examples": [
+        { "ru": "3 Ом и 6 Ом параллельно дают 3 * 6 / (3 + 6) = 2 Ом.", "uk": "3 Ом і 6 Ом паралельно дають 3 * 6 / (3 + 6) = 2 Ом.", "en": "3 ohms and 6 ohms in parallel give 3 * 6 / (3 + 6) = 2 ohms." }
+      ],
+      "prerequisites": ["physics.electricity.ohm_law"],
+      "related": [],
+      "rule_ids": ["physics.electricity.series_resistance", "physics.electricity.parallel_resistance"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.optics.waves",
+      "domain": "physics",
+      "topic": "optics",
+      "title": { "ru": "Волна: скорость, длина и частота", "uk": "Хвиля: швидкість, довжина й частота", "en": "Wave: speed, wavelength and frequency" },
+      "definition": { "ru": "За один период волна смещается на длину волны lambda, поэтому скорость волны v = lambda * nu, где nu — частота в герцах. Обратно: lambda = v / nu, nu = v / lambda. Свет в вакууме распространяется со скоростью около 3 * 10^8 м/с.", "uk": "За один період хвиля зміщується на довжину хвилі lambda, тому швидкість хвилі v = lambda * nu, де nu — частота в герцах. Навпаки: lambda = v / nu, nu = v / lambda. Світло у вакуумі поширюється зі швидкістю близько 3 * 10^8 м/с.", "en": "In one period a wave advances by one wavelength lambda, so wave speed v = lambda * nu, where nu is the frequency in hertz. Inverse: lambda = v / nu, nu = v / lambda. Light in vacuum travels at about 3 * 10^8 m/s." },
+      "examples": [
+        { "ru": "Длина волны 2 м при частоте 5 Гц — скорость 2 * 5 = 10 м/с.", "uk": "Довжина хвилі 2 м за частоти 5 Гц — швидкість 2 * 5 = 10 м/с.", "en": "A wavelength of 2 m at 5 Hz gives a speed of 2 * 5 = 10 m/s." }
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.optics.lens"],
+      "rule_ids": ["physics.optics.wave_speed"],
+      "source": "LUMEN physics concepts wave 4B"
+    },
+    {
+      "id": "physics.optics.lens",
+      "domain": "physics",
+      "topic": "optics",
+      "title": { "ru": "Тонкая линза", "uk": "Тонка лінза", "en": "Thin lens" },
+      "definition": { "ru": "Фокусное расстояние линзы: F = d * f / (d + f), где d — расстояние от предмета до линзы, f — от линзы до изображения. Оптическая сила D = 1 / F (в диоптриях). Линейное увеличение k = f / d. Обратно: d = F * f / (f - F), f = F * d / (d - F).", "uk": "Фокусна відстань лінзи: F = d * f / (d + f), де d — відстань від предмета до лінзи, f — від лінзи до зображення. Оптична сила D = 1 / F (у діоптріях). Лінійне збільшення k = f / d. Навпаки: d = F * f / (f - F), f = F * d / (d - F).", "en": "Lens focal length: F = d * f / (d + f), where d is the object distance and f the image distance. Optical power D = 1 / F (in dioptres). Linear magnification k = f / d. Inverse: d = F * f / (f - F), f = F * d / (d - F)." },
+      "examples": [
+        { "ru": "Предмет на 0,3 м, изображение на 0,2 м: F = 0,3 * 0,2 / 0,5 = 0,12 м.", "uk": "Предмет на 0,3 м, зображення на 0,2 м: F = 0,3 * 0,2 / 0,5 = 0,12 м.", "en": "Object at 0.3 m, image at 0.2 m: F = 0.3 * 0.2 / 0.5 = 0.12 m." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.optics.waves"],
+      "rule_ids": ["physics.optics.lens_focus", "physics.optics.optical_power", "physics.optics.magnification"],
+      "source": "LUMEN physics concepts wave 4B"
+    }
+  ]
+}

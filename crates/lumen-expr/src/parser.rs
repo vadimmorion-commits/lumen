@@ -347,7 +347,8 @@ impl Parser {
                 Ok(Expr::Pow(Box::new(base), Box::new(exponent)))
             }
             "floor" | "ceil" | "round" | "sin" | "cos" | "tan" | "asin" | "acos" | "atan"
-            | "ln" | "log10" | "exp" | "sign" => {
+            | "sind" | "cosd" | "tand" | "asind" | "acosd" | "atand" | "ln" | "log10" | "exp"
+            | "sign" => {
                 expect_arity(&name, 1, 1, args.len())?;
                 Ok(Expr::Func(name, args))
             }

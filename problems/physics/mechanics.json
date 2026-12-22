@@ -1,0 +1,281 @@
+{
+  "package_id": "physics.mechanics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "mechanics",
+  "source": "LUMEN physics problem corpus, wave 4A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.mech.speed.1",
+      "title": {"ru": "Скорость велосипедиста", "uk": "Швидкість велосипедиста", "en": "Cyclist's speed"},
+      "statement": {
+        "ru": "Велосипедист проехал путь 100 м за 20 с. Найдите его скорость. Ответ дайте в единицах СИ.",
+        "uk": "Велосипедист проїхав шлях 100 м за 20 с. Знайдіть його швидкість. Відповідь дайте в одиницях СІ.",
+        "en": "A cyclist covered a path of 100 m in 20 s. Find the speed. Give the answer in SI units."
+      },
+      "model": {"problem_id": "problem-phys-mech-speed-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 100, "unit": "m"}, {"symbol": "t", "value": 20, "unit": "s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "s", "label": {"ru": "Путь, м", "uk": "Шлях, м", "en": "Path, m"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "120", "step": "1"}
+      ],
+      "expected_answer": {"v": "5"},
+      "difficulty": 1,
+      "tags": ["kinematics", "speed", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.speed.2",
+      "title": {"ru": "Скорость поезда", "uk": "Швидкість потяга", "en": "Train speed"},
+      "statement": {
+        "ru": "Поезд прошёл путь 540 м за 36 с. Найдите скорость поезда. Ответ дайте в единицах СИ.",
+        "uk": "Потяг пройшов шлях 540 м за 36 с. Знайдіть швидкість потяга. Відповідь дайте в одиницях СІ.",
+        "en": "A train covered a path of 540 m in 36 s. Find the train's speed. Give the answer in SI units."
+      },
+      "model": {"problem_id": "problem-phys-mech-speed-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 540, "unit": "m"}, {"symbol": "t", "value": 36, "unit": "s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "s", "label": {"ru": "Путь, м", "uk": "Шлях, м", "en": "Path, m"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "120", "step": "1"}
+      ],
+      "expected_answer": {"v": "15"},
+      "difficulty": 1,
+      "tags": ["kinematics", "speed", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.distance.1",
+      "title": {"ru": "Путь за равномерное движение", "uk": "Шлях за рівномірний рух", "en": "Distance in uniform motion"},
+      "statement": {
+        "ru": "Тело движется со скоростью 15 м/с в течение 12 с. Какой путь оно пройдёт?",
+        "uk": "Тіло рухається зі швидкістю 15 м/с протягом 12 с. Який шлях воно пройде?",
+        "en": "A body moves at 15 m/s for 12 s. What distance does it cover?"
+      },
+      "model": {"problem_id": "problem-phys-mech-distance-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 15, "unit": "m/s"}, {"symbol": "t", "value": 12, "unit": "s"}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "120", "step": "1"}
+      ],
+      "expected_answer": {"s": "180"},
+      "difficulty": 1,
+      "tags": ["kinematics", "distance", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.distance.2",
+      "title": {"ru": "Путь за равномерное движение", "uk": "Шлях за рівномірний рух", "en": "Distance in uniform motion"},
+      "statement": {
+        "ru": "Автобус едет со скоростью 10 м/с 30 с. Какой путь он пройдёт?",
+        "uk": "Автобус їде зі швидкістю 10 м/с 30 с. Який шлях він пройде?",
+        "en": "A bus travels at 10 m/s for 30 s. What distance does it cover?"
+      },
+      "model": {"problem_id": "problem-phys-mech-distance-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 10, "unit": "m/s"}, {"symbol": "t", "value": 30, "unit": "s"}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "120", "step": "1"}
+      ],
+      "expected_answer": {"s": "300"},
+      "difficulty": 1,
+      "tags": ["kinematics", "distance", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.time.1",
+      "title": {"ru": "Время в пути", "uk": "Час у дорозі", "en": "Time of travel"},
+      "statement": {
+        "ru": "Сколько времени займёт путь 540 м при скорости 15 м/с?",
+        "uk": "Скільки часу займе шлях 540 м за швидкості 15 м/с?",
+        "en": "How long does a 540 m path take at 15 m/s?"
+      },
+      "model": {"problem_id": "problem-phys-mech-time-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 540, "unit": "m"}, {"symbol": "v", "value": 15, "unit": "m/s"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "parameters": [
+        {"symbol": "s", "label": {"ru": "Путь, м", "uk": "Шлях, м", "en": "Path, m"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"t": "36"},
+      "difficulty": 1,
+      "tags": ["kinematics", "time", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.time.2",
+      "title": {"ru": "Время в пути", "uk": "Час у дорозі", "en": "Time of travel"},
+      "statement": {
+        "ru": "Пешеход идёт со скоростью 5 м/с и должен пройти 100 м. Сколько времени ему понадобится?",
+        "uk": "Пішохід іде зі швидкістю 5 м/с і має пройти 100 м. Скільки часу йому знадобиться?",
+        "en": "A walker moves at 5 m/s and has to cover 100 m. How long will it take?"
+      },
+      "model": {"problem_id": "problem-phys-mech-time-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "s", "value": 100, "unit": "m"}, {"symbol": "v", "value": 5, "unit": "m/s"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "parameters": [
+        {"symbol": "s", "label": {"ru": "Путь, м", "uk": "Шлях, м", "en": "Path, m"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"t": "20"},
+      "difficulty": 1,
+      "tags": ["kinematics", "time", "uniform_motion"]
+    },
+    {
+      "id": "problem.phys.mech.gravity.1",
+      "title": {"ru": "Сила тяжести", "uk": "Сила тяжіння", "en": "Force of gravity"},
+      "statement": {
+        "ru": "Найдите силу тяжести, действующую на тело массой 4 кг. Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в ньютонах.",
+        "uk": "Знайдіть силу тяжіння, що діє на тіло масою 4 кг. Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в ньютонах.",
+        "en": "Find the force of gravity on a 4 kg body. Take g = 9.8 m/s². Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-mech-gravity-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 4, "unit": "kg"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"F": "39.2"},
+      "difficulty": 1,
+      "tags": ["dynamics", "gravity", "force"]
+    },
+    {
+      "id": "problem.phys.mech.gravity.2",
+      "title": {"ru": "Сила тяжести", "uk": "Сила тяжіння", "en": "Force of gravity"},
+      "statement": {
+        "ru": "Найдите силу тяжести, действующую на мешок массой 10 кг. Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в ньютонах.",
+        "uk": "Знайдіть силу тяжіння, що діє на мішок масою 10 кг. Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в ньютонах.",
+        "en": "Find the force of gravity on a 10 kg sack. Take g = 9.8 m/s². Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-mech-gravity-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 10, "unit": "kg"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"F": "98"},
+      "difficulty": 1,
+      "tags": ["dynamics", "gravity", "force"]
+    },
+    {
+      "id": "problem.phys.mech.spring.1",
+      "title": {"ru": "Сила упругости пружины", "uk": "Сила пружності пружини", "en": "Spring elastic force"},
+      "statement": {
+        "ru": "Пружина жёсткостью 250 Н/м растянута на 0,04 м. Найдите силу упругости. Ответ дайте в ньютонах.",
+        "uk": "Пружина жорсткістю 250 Н/м розтягнута на 0,04 м. Знайдіть силу пружності. Відповідь дайте в ньютонах.",
+        "en": "A spring of stiffness 250 N/m is stretched by 0.04 m. Find the elastic force in newtons."
+      },
+      "model": {"problem_id": "problem-phys-mech-spring-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 250, "unit": "N/m"}, {"symbol": "x", "value": "0.04", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Жёсткость, Н/м", "uk": "Жорсткість, Н/м", "en": "Stiffness, N/m"}, "min": "50", "max": "1000", "step": "10"},
+        {"symbol": "x", "label": {"ru": "Удлинение, м", "uk": "Видовження, м", "en": "Extension, m"}, "min": "0.01", "max": "0.5", "step": "0.01"}
+      ],
+      "expected_answer": {"F": "10"},
+      "difficulty": 1,
+      "tags": ["dynamics", "hooke_law", "elasticity"]
+    },
+    {
+      "id": "problem.phys.mech.spring.2",
+      "title": {"ru": "Сила упругости пружины", "uk": "Сила пружності пружини", "en": "Spring elastic force"},
+      "statement": {
+        "ru": "Пружина жёсткостью 100 Н/м растянута на 0,05 м. Найдите силу упругости. Ответ дайте в ньютонах.",
+        "uk": "Пружина жорсткістю 100 Н/м розтягнута на 0,05 м. Знайдіть силу пружності. Відповідь дайте в ньютонах.",
+        "en": "A spring of stiffness 100 N/m is stretched by 0.05 m. Find the elastic force in newtons."
+      },
+      "model": {"problem_id": "problem-phys-mech-spring-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 100, "unit": "N/m"}, {"symbol": "x", "value": "0.05", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Жёсткость, Н/м", "uk": "Жорсткість, Н/м", "en": "Stiffness, N/m"}, "min": "50", "max": "1000", "step": "10"},
+        {"symbol": "x", "label": {"ru": "Удлинение, м", "uk": "Видовження, м", "en": "Extension, m"}, "min": "0.01", "max": "0.5", "step": "0.01"}
+      ],
+      "expected_answer": {"F": "5"},
+      "difficulty": 1,
+      "tags": ["dynamics", "hooke_law", "elasticity"]
+    },
+    {
+      "id": "problem.phys.mech.density.1",
+      "title": {"ru": "Плотность вещества", "uk": "Густина речовини", "en": "Density of a substance"},
+      "statement": {
+        "ru": "Масса тела 540 кг, его объём 0,2 м³. Найдите плотность вещества. Ответ дайте в кг/м³.",
+        "uk": "Маса тіла 540 кг, його об'єм 0,2 м³. Знайдіть густину речовини. Відповідь дайте в кг/м³.",
+        "en": "A body has mass 540 kg and volume 0.2 m³. Find the density in kg/m³."
+      },
+      "model": {"problem_id": "problem-phys-mech-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 540, "unit": "kg"}, {"symbol": "V", "value": "0.2", "unit": "m^3"}], "unknowns": [{"symbol": "rho"}], "equations": [], "requested_outputs": ["rho"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "V", "label": {"ru": "Объём, м³", "uk": "Об'єм, м³", "en": "Volume, m³"}, "min": "0.05", "max": "2", "step": "0.05"}
+      ],
+      "expected_answer": {"rho": "2700"},
+      "difficulty": 2,
+      "tags": ["density", "matter"]
+    },
+    {
+      "id": "problem.phys.mech.density.2",
+      "title": {"ru": "Плотность вещества", "uk": "Густина речовини", "en": "Density of a substance"},
+      "statement": {
+        "ru": "Масса тела 800 кг, его объём 1 м³. Найдите плотность вещества. Ответ дайте в кг/м³.",
+        "uk": "Маса тіла 800 кг, його об'єм 1 м³. Знайдіть густину речовини. Відповідь дайте в кг/м³.",
+        "en": "A body has mass 800 kg and volume 1 m³. Find the density in kg/m³."
+      },
+      "model": {"problem_id": "problem-phys-mech-density-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 800, "unit": "kg"}, {"symbol": "V", "value": 1, "unit": "m^3"}], "unknowns": [{"symbol": "rho"}], "equations": [], "requested_outputs": ["rho"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "V", "label": {"ru": "Объём, м³", "uk": "Об'єм, м³", "en": "Volume, m³"}, "min": "0.05", "max": "2", "step": "0.05"}
+      ],
+      "expected_answer": {"rho": "800"},
+      "difficulty": 2,
+      "tags": ["density", "matter"]
+    },
+    {
+      "id": "problem.phys.mech.mass_density.1",
+      "title": {"ru": "Масса через плотность", "uk": "Маса через густину", "en": "Mass from density"},
+      "statement": {
+        "ru": "Деталь из вещества плотностью 800 кг/м³ занимает объём 0,0125 м³. Найдите её массу. Ответ дайте в кг.",
+        "uk": "Деталь із речовини густиною 800 кг/м³ займає об'єм 0,0125 м³. Знайдіть її масу. Відповідь дайте в кг.",
+        "en": "A part made of a substance of density 800 kg/m³ occupies 0.0125 m³. Find its mass in kg."
+      },
+      "model": {"problem_id": "problem-phys-mech-mass-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 800, "unit": "kg/m^3"}, {"symbol": "V", "value": "0.0125", "unit": "m^3"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность, кг/м³", "uk": "Густина, кг/м³", "en": "Density, kg/m³"}, "min": "500", "max": "11000", "step": "100"},
+        {"symbol": "V", "label": {"ru": "Объём, м³", "uk": "Об'єм, м³", "en": "Volume, m³"}, "min": "0.0025", "max": "2", "step": "0.0025"}
+      ],
+      "expected_answer": {"m": "10"},
+      "difficulty": 1,
+      "tags": ["density", "mass"]
+    },
+    {
+      "id": "problem.phys.mech.mass_density.2",
+      "title": {"ru": "Масса через плотность", "uk": "Маса через густину", "en": "Mass from density"},
+      "statement": {
+        "ru": "Алюминиевая деталь плотностью 2700 кг/м³ занимает объём 0,2 м³. Найдите её массу. Ответ дайте в кг.",
+        "uk": "Алюмінієва деталь густиною 2700 кг/м³ займає об'єм 0,2 м³. Знайдіть її масу. Відповідь дайте в кг.",
+        "en": "An aluminium part of density 2700 kg/m³ occupies 0.2 m³. Find its mass in kg."
+      },
+      "model": {"problem_id": "problem-phys-mech-mass-density-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 2700, "unit": "kg/m^3"}, {"symbol": "V", "value": "0.2", "unit": "m^3"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность, кг/м³", "uk": "Густина, кг/м³", "en": "Density, kg/m³"}, "min": "500", "max": "11000", "step": "100"},
+        {"symbol": "V", "label": {"ru": "Объём, м³", "uk": "Об'єм, м³", "en": "Volume, m³"}, "min": "0.0025", "max": "2", "step": "0.0025"}
+      ],
+      "expected_answer": {"m": "540"},
+      "difficulty": 1,
+      "tags": ["density", "mass"]
+    },
+    {
+      "id": "problem.phys.mech.volume_density.1",
+      "title": {"ru": "Объём через плотность", "uk": "Об'єм через густину", "en": "Volume from density"},
+      "statement": {
+        "ru": "Какой объём занимает тело массой 5,4 кг из вещества плотностью 2700 кг/м³? Ответ дайте в м³.",
+        "uk": "Який об'єм займає тіло масою 5,4 кг із речовини густиною 2700 кг/м³? Відповідь дайте в м³.",
+        "en": "What volume does a 5.4 kg body of density 2700 kg/m³ occupy? Give the answer in m³."
+      },
+      "model": {"problem_id": "problem-phys-mech-volume-density-1", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": "5.4", "unit": "kg"}, {"symbol": "rho", "value": 2700, "unit": "kg/m^3"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "50", "step": "0.1"},
+        {"symbol": "rho", "label": {"ru": "Плотность, кг/м³", "uk": "Густина, кг/м³", "en": "Density, kg/m³"}, "min": "500", "max": "11300", "step": "100"}
+      ],
+      "expected_answer": {"V": "0.002"},
+      "difficulty": 1,
+      "tags": ["density", "volume"]
+    },
+    {
+      "id": "problem.phys.mech.volume_density.2",
+      "title": {"ru": "Объём через плотность", "uk": "Об'єм через густину", "en": "Volume from density"},
+      "statement": {
+        "ru": "Какой объём занимает тело массой 540 кг из вещества плотностью 2700 кг/м³? Ответ дайте в м³.",
+        "uk": "Який об'єм займає тіло масою 540 кг із речовини густиною 2700 кг/м³? Відповідь дайте в м³.",
+        "en": "What volume does a 540 kg body of density 2700 kg/m³ occupy? Give the answer in m³."
+      },
+      "model": {"problem_id": "problem-phys-mech-volume-density-2", "domain": "physics", "topic": "mechanics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 540, "unit": "kg"}, {"symbol": "rho", "value": 2700, "unit": "kg/m^3"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "1", "max": "5000", "step": "0.1"},
+        {"symbol": "rho", "label": {"ru": "Плотность, кг/м³", "uk": "Густина, кг/м³", "en": "Density, kg/m³"}, "min": "500", "max": "11300", "step": "100"}
+      ],
+      "expected_answer": {"V": "0.2"},
+      "difficulty": 1,
+      "tags": ["density", "volume"]
+    }
+  ]
+}

@@ -239,6 +239,96 @@
       "status": "verified",
       "source": "LUMEN mathematics wave 3",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.sine_of_angle",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Синус острого угла (в градусах)",
+      "description": "Синус острого угла прямоугольного треугольника определяется его градусной мерой: sin α. Для табличных углов значения точные: sin 30° = 1/2, sin 90° = 1, sin 45° = √2/2 ≈ 0,7071, sin 60° = √3/2 ≈ 0,8660.",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "description": "Острый угол треугольника в градусах"}
+      ],
+      "outputs": [
+        {"symbol": "sin_a", "type": "scalar", "description": "Синус угла"}
+      ],
+      "expression": "sin_a = sind(alpha)",
+      "preconditions": ["alpha > 0", "alpha <= 90"],
+      "constraints": ["alpha != 0"],
+      "inverse_forms": ["alpha = asind(sin_a)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.sine_of_angle",
+      "explanation_data": {"rule": "sin_a = sind(alpha)"},
+      "golden_examples": [
+        {"name": "alpha = 30", "inputs": {"alpha": 30}, "expected": {"sin_a": "1/2"}},
+        {"name": "alpha = 90", "inputs": {"alpha": 90}, "expected": {"sin_a": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.cosine_of_angle",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Косинус острого угла (в градусах)",
+      "description": "Косинус острого угла прямоугольного треугольника определяется его градусной мерой: cos α. Для табличных углов значения точные: cos 60° = 1/2, cos 90° = 0, cos 45° = √2/2 ≈ 0,7071, cos 30° = √3/2 ≈ 0,8660.",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "description": "Острый угол треугольника в градусах"}
+      ],
+      "outputs": [
+        {"symbol": "cos_a", "type": "scalar", "description": "Косинус угла"}
+      ],
+      "expression": "cos_a = cosd(alpha)",
+      "preconditions": ["alpha > 0", "alpha <= 90"],
+      "constraints": ["alpha != 0"],
+      "inverse_forms": ["alpha = acosd(cos_a)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.cosine_of_angle",
+      "explanation_data": {"rule": "cos_a = cosd(alpha)"},
+      "golden_examples": [
+        {"name": "alpha = 60", "inputs": {"alpha": 60}, "expected": {"cos_a": "1/2"}},
+        {"name": "alpha = 30", "inputs": {"alpha": 30}, "expected": {"cos_a": "0.8660254037844387"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.trigonometry.tangent_of_angle",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "trigonometry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Тангенс острого угла (в градусах)",
+      "description": "Тангенс острого угла прямоугольного треугольника определяется его градусной мерой: tg α. Для табличных углов значения точные: tg 45° = 1, tg 30° = √3/3 ≈ 0,5774, tg 60° = √3 ≈ 1,7321.",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "description": "Острый угол треугольника в градусах"}
+      ],
+      "outputs": [
+        {"symbol": "tan_a", "type": "scalar", "description": "Тангенс угла"}
+      ],
+      "expression": "tan_a = tand(alpha)",
+      "preconditions": ["alpha > 0", "alpha < 90"],
+      "constraints": ["alpha != 90"],
+      "inverse_forms": ["alpha = atand(tan_a)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.trigonometry.tangent_of_angle",
+      "explanation_data": {"rule": "tan_a = tand(alpha)"},
+      "golden_examples": [
+        {"name": "alpha = 45", "inputs": {"alpha": 45}, "expected": {"tan_a": 1}},
+        {"name": "alpha = 30", "inputs": {"alpha": 30}, "expected": {"tan_a": "0.5773502691896257"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 7",
+      "license": "CC-BY-4.0"
     }
   ]
 }

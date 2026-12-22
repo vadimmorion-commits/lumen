@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "id": "phys.particles.mass_defect.1",
+      "description": "Энергия по дефекту массы: dm = 0,001 кг → 9·10¹³ Дж",
+      "model": {"problem_id": "golden-phys-particles-mass-defect-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "dm", "value": "0.001", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "9e13"}],
+      "required_rule_ids": ["physics.particles.mass_defect_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.mass_defect.inverse_dm",
+      "description": "Дефект массы по энергии: E = 9·10¹³ Дж → dm = 0,001 кг",
+      "model": {"problem_id": "golden-phys-particles-mass-defect-inverse-dm", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "E", "value": "9e13", "unit": "J"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "dm"}], "equations": [], "requested_outputs": ["dm"]},
+      "expected_status": "verified", "expected_answers": [{"dm": "0.001"}],
+      "required_rule_ids": ["physics.particles.mass_defect_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.nucleon.1",
+      "description": "Массовое число углерода: Z = 6, N = 6 → A = 12",
+      "model": {"problem_id": "golden-phys-particles-nucleon-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 6}, {"symbol": "N", "value": 6}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "12"}],
+      "required_rule_ids": ["physics.particles.nucleon_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.charge.1",
+      "description": "Заряд ядра гелия: Z = 2 → 3,204·10⁻¹⁹ Кл",
+      "model": {"problem_id": "golden-phys-particles-charge-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 2}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "expected_status": "verified", "expected_answers": [{"q": "3.204353268e-19"}],
+      "required_rule_ids": ["physics.particles.charge_from_protons"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.charge.inverse_Z",
+      "description": "Число протонов по заряду: q = 3,204·10⁻¹⁹ Кл → Z = 2",
+      "model": {"problem_id": "golden-phys-particles-charge-inverse-z", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": "3.204353268e-19", "unit": "C"}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "expected_status": "verified", "expected_answers": [{"Z": "2"}],
+      "required_rule_ids": ["physics.particles.charge_from_protons"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.quark.1",
+      "description": "Заряд протона из кварков: u = 2, d = 1 → e/3 = 5,34·10⁻²⁰ Кл",
+      "model": {"problem_id": "golden-phys-particles-quark-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "u", "value": 2}, {"symbol": "d", "value": 1}, {"symbol": "q_e", "value": "1.602176634e-19", "unit": "C"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "5.34058878e-20"}],
+      "required_rule_ids": ["physics.particles.quark_charge"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.decay.1",
+      "description": "Радиоактивный распад: N0 = 1000, t = 30 с, T = 10 с → N = 125",
+      "model": {"problem_id": "golden-phys-particles-decay-1", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "N0", "value": 1000}, {"symbol": "t", "value": 30, "unit": "s"}, {"symbol": "T_half", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified", "expected_answers": [{"N": "125"}],
+      "required_rule_ids": ["physics.particles.radioactive_decay"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.particles.decay.inverse_t",
+      "description": "Время распада: N0 = 1000, N = 125, T = 10 с → t = 30 с",
+      "model": {"problem_id": "golden-phys-particles-decay-inverse-t", "domain": "physics", "topic": "particles", "level": "school", "language": "ru", "knowns": [{"symbol": "N0", "value": 1000}, {"symbol": "N", "value": 125}, {"symbol": "T_half", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "expected_status": "verified", "expected_answers": [{"t": "30"}],
+      "required_rule_ids": ["physics.particles.radioactive_decay"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

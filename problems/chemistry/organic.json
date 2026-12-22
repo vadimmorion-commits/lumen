@@ -1,0 +1,101 @@
+{
+  "package_id": "chemistry.organic.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "organic",
+  "source": "LUMEN chemistry problem corpus, wave 5C",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.organic.combustion_oxygen.1",
+      "title": {"ru": "Кислород на сгорание метана", "uk": "Кисень на згоряння метану", "en": "Oxygen for burning methane"},
+      "statement": {
+        "ru": "Сколько молей кислорода нужно для полного сгорания 2 моль метана CH4 (x = 1, y = 4)? Ответ дайте в молях.",
+        "uk": "Скільки молей кисню потрібно для повного згоряння 2 моль метану CH4 (x = 1, y = 4)? Відповідь дайте в молях.",
+        "en": "How many moles of oxygen are needed for complete combustion of 2 mol of methane CH4 (x = 1, y = 4)? Give the answer in moles."
+      },
+      "model": {"problem_id": "problem-chem-organic-combustion-oxygen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_fuel", "value": 2, "unit": "mol"}, {"symbol": "x", "value": 1}, {"symbol": "y", "value": 4}], "unknowns": [{"symbol": "n_O2"}], "equations": [], "requested_outputs": ["n_O2"]},
+      "parameters": [
+        {"symbol": "n_fuel", "label": {"ru": "Количество углеводорода, моль", "uk": "Кількість вуглеводню, моль", "en": "Amount of hydrocarbon, mol"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Число атомов C", "uk": "Кількість атомів C", "en": "Number of C atoms"}, "min": "1", "max": "5", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Число атомов H", "uk": "Кількість атомів H", "en": "Number of H atoms"}, "min": "2", "max": "12", "step": "1"}
+      ],
+      "expected_answer": {"n_O2": "4"},
+      "difficulty": 1,
+      "tags": ["chemistry", "organic"]
+    },
+    {
+      "id": "problem.chem.organic.combustion_oxygen.2",
+      "title": {"ru": "Кислород на сгорание этана", "uk": "Кисень на згоряння етану", "en": "Oxygen for burning ethane"},
+      "statement": {
+        "ru": "Сколько молей кислорода нужно для полного сгорания 1 моль этана C2H6 (x = 2, y = 6)? Ответ дайте в молях.",
+        "uk": "Скільки молей кисню потрібно для повного згоряння 1 моль етану C2H6 (x = 2, y = 6)? Відповідь дайте в молях.",
+        "en": "How many moles of oxygen are needed for complete combustion of 1 mol of ethane C2H6 (x = 2, y = 6)? Give the answer in moles."
+      },
+      "model": {"problem_id": "problem-chem-organic-combustion-oxygen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_fuel", "value": 1, "unit": "mol"}, {"symbol": "x", "value": 2}, {"symbol": "y", "value": 6}], "unknowns": [{"symbol": "n_O2"}], "equations": [], "requested_outputs": ["n_O2"]},
+      "parameters": [
+        {"symbol": "n_fuel", "label": {"ru": "Количество углеводорода, моль", "uk": "Кількість вуглеводню, моль", "en": "Amount of hydrocarbon, mol"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Число атомов C", "uk": "Кількість атомів C", "en": "Number of C atoms"}, "min": "1", "max": "5", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Число атомов H", "uk": "Кількість атомів H", "en": "Number of H atoms"}, "min": "2", "max": "12", "step": "1"}
+      ],
+      "expected_answer": {"n_O2": "3.5"},
+      "difficulty": 1,
+      "tags": ["chemistry", "organic"]
+    },
+    {
+      "id": "problem.chem.organic.combustion_oxygen.3",
+      "title": {"ru": "Формула углеводорода по кислороду", "uk": "Формула вуглеводню за киснем", "en": "Hydrocarbon formula from oxygen"},
+      "statement": {
+        "ru": "На сгорание 3 моль углеводорода состава CxH6 потребовалось 10,5 моль кислорода. Найдите число атомов углерода x в молекуле.",
+        "uk": "На згоряння 3 моль вуглеводню складу CxH6 знадобилося 10,5 моль кисню. Знайдіть кількість атомів вуглецю x у молекулі.",
+        "en": "Burning 3 mol of a hydrocarbon CxH6 required 10.5 mol of oxygen. Find the number of carbon atoms x in the molecule."
+      },
+      "model": {"problem_id": "problem-chem-organic-combustion-oxygen-3", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": "10.5", "unit": "mol"}, {"symbol": "n_fuel", "value": 3, "unit": "mol"}, {"symbol": "y", "value": 6}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "n_O2", "label": {"ru": "Количество кислорода, моль", "uk": "Кількість кисню, моль", "en": "Amount of oxygen, mol"}, "min": "8", "max": "30", "step": "0.5"},
+        {"symbol": "n_fuel", "label": {"ru": "Количество углеводорода, моль", "uk": "Кількість вуглеводню, моль", "en": "Amount of hydrocarbon, mol"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Число атомов H", "uk": "Кількість атомів H", "en": "Number of H atoms"}, "min": "2", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"x": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "organic"]
+    },
+    {
+      "id": "problem.chem.organic.combustion_oxygen.4",
+      "title": {"ru": "Формула углеводорода по кислороду", "uk": "Формула вуглеводню за киснем", "en": "Hydrocarbon formula from oxygen"},
+      "statement": {
+        "ru": "На сгорание 2 моль углеводорода состава C2Hy потребовалось 7 моль кислорода. Найдите число атомов водорода y в молекуле.",
+        "uk": "На згоряння 2 моль вуглеводню складу C2Hy знадобилося 7 моль кисню. Знайдіть кількість атомів водню y у молекулі.",
+        "en": "Burning 2 mol of a hydrocarbon C2Hy required 7 mol of oxygen. Find the number of hydrogen atoms y in the molecule."
+      },
+      "model": {"problem_id": "problem-chem-organic-combustion-oxygen-4", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": 7, "unit": "mol"}, {"symbol": "n_fuel", "value": 2, "unit": "mol"}, {"symbol": "x", "value": 2}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "parameters": [
+        {"symbol": "n_O2", "label": {"ru": "Количество кислорода, моль", "uk": "Кількість кисню, моль", "en": "Amount of oxygen, mol"}, "min": "7", "max": "20", "step": "0.5"},
+        {"symbol": "n_fuel", "label": {"ru": "Количество углеводорода, моль", "uk": "Кількість вуглеводню, моль", "en": "Amount of hydrocarbon, mol"}, "min": "1", "max": "2", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Число атомов C", "uk": "Кількість атомів C", "en": "Number of C atoms"}, "min": "1", "max": "2", "step": "1"}
+      ],
+      "expected_answer": {"y": "6"},
+      "difficulty": 2,
+      "tags": ["chemistry", "organic"]
+    },
+    {
+      "id": "problem.chem.organic.combustion_oxygen.5",
+      "title": {"ru": "Количество углеводорода по кислороду", "uk": "Кількість вуглеводню за киснем", "en": "Hydrocarbon amount from oxygen"},
+      "statement": {
+        "ru": "Для полного сгорания углеводорода CH4 израсходовано 4 моль кислорода. Найдите количество вещества сгоревшего метана. Ответ дайте в молях.",
+        "uk": "Для повного згоряння вуглеводню CH4 витрачено 4 моль кисню. Знайдіть кількість речовини згорілого метану. Відповідь дайте в молях.",
+        "en": "Complete combustion of CH4 used 4 mol of oxygen. Find the amount of methane burned in moles."
+      },
+      "model": {"problem_id": "problem-chem-organic-combustion-oxygen-5", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": 4, "unit": "mol"}, {"symbol": "x", "value": 1}, {"symbol": "y", "value": 4}], "unknowns": [{"symbol": "n_fuel"}], "equations": [], "requested_outputs": ["n_fuel"]},
+      "parameters": [
+        {"symbol": "n_O2", "label": {"ru": "Количество кислорода, моль", "uk": "Кількість кисню, моль", "en": "Amount of oxygen, mol"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Число атомов C", "uk": "Кількість атомів C", "en": "Number of C atoms"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Число атомов H", "uk": "Кількість атомів H", "en": "Number of H atoms"}, "min": "2", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"n_fuel": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "organic"]
+    }
+  ]
+}

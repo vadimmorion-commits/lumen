@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "id": "chem.mole.amount_mass.1",
+      "description": "Количество вещества по массе: 36 г воды, M = 18 г/моль → n = 2 моль",
+      "model": {"problem_id": "golden-chem-mole-amount-mass-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 36, "unit": "g"}, {"symbol": "M", "value": 18, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "2"}],
+      "required_rule_ids": ["chemistry.mole.amount_from_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.amount_mass.2",
+      "description": "Количество вещества по массе: 10 г, M = 40 г/моль → n = 0,25 моль",
+      "model": {"problem_id": "golden-chem-mole-amount-mass-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 10, "unit": "g"}, {"symbol": "M", "value": 40, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "0.25"}],
+      "required_rule_ids": ["chemistry.mole.amount_from_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.amount_particles.1",
+      "description": "Количество вещества по числу частиц: 1,204·10²⁴ частиц → n = 2 моль",
+      "model": {"problem_id": "golden-chem-mole-amount-particles-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": "1.204e24"}, {"symbol": "N_A", "value": "6.02e23", "dimension": "1/amount"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "2"}],
+      "required_rule_ids": ["chemistry.mole.amount_from_particles"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.amount_particles.2",
+      "description": "Количество вещества по числу частиц: 3,01·10²³ частиц → n = 0,5 моль",
+      "model": {"problem_id": "golden-chem-mole-amount-particles-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": "3.01e23"}, {"symbol": "N_A", "value": "6.02e23", "dimension": "1/amount"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "0.5"}],
+      "required_rule_ids": ["chemistry.mole.amount_from_particles"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.gas_volume.1",
+      "description": "Объём газа: 2 моль при V_m = 22,4 л/моль → V = 44,8 л = 0,0448 м³",
+      "model": {"problem_id": "golden-chem-mole-gas-volume-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "V_m", "value": "22.4", "unit": "L/mol"}, {"symbol": "n", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "expected_status": "verified", "expected_answers": [{"V": "0.0448"}],
+      "required_rule_ids": ["chemistry.mole.gas_volume"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.gas_volume.2",
+      "description": "Объём газа: 0,5 моль при V_m = 22,4 л/моль → V = 11,2 л = 0,0112 м³",
+      "model": {"problem_id": "golden-chem-mole-gas-volume-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "V_m", "value": "22.4", "unit": "L/mol"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "expected_status": "verified", "expected_answers": [{"V": "0.0112"}],
+      "required_rule_ids": ["chemistry.mole.gas_volume"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.concentration.1",
+      "description": "Молярная концентрация: 2 моль в 2 л → c = 1000 моль/м³",
+      "model": {"problem_id": "golden-chem-mole-concentration-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 2, "unit": "mol"}, {"symbol": "V", "value": 2, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "1000"}],
+      "required_rule_ids": ["chemistry.mole.molar_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.concentration.2",
+      "description": "Молярная концентрация: 0,5 моль в 4 л → c = 125 моль/м³",
+      "model": {"problem_id": "golden-chem-mole-concentration-2", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": "0.5", "unit": "mol"}, {"symbol": "V", "value": 4, "unit": "L"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "125"}],
+      "required_rule_ids": ["chemistry.mole.molar_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.mole.unsolved.1",
+      "description": "Неизвестная величина, которую не выводит ни одно правило химии",
+      "model": {"problem_id": "golden-chem-mole-unsolved-1", "domain": "chemistry", "topic": "mole", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 36, "unit": "g"}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "expected_status": "not_solved", "expected_failure_reason": "no_applicable_rule"
+    }
+  ]
+}

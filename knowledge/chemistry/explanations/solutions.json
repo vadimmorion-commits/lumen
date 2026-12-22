@@ -1,0 +1,91 @@
+{
+  "package_id": "chemistry.explanations.solutions",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "solutions",
+  "source": "LUMEN chemistry explanations wave 5A",
+  "templates": [
+    {
+      "key": "chemistry.solutions.mass_fraction",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "angles": {
+        "plain": {"ru": "Массовая доля — это доля массы раствора, приходящаяся на растворённое вещество, выраженная в процентах. Делим массу вещества на массу раствора и умножаем на 100.", "uk": "Масова частка — це частка маси розчину, що припадає на розчинену речовину, у відсотках. Ділимо масу речовини на масу розчину й множимо на 100.", "en": "Mass fraction is the share of the solution's mass taken by the solute, in percent. Divide the solute mass by the solution mass and multiply by 100."},
+        "why": {"ru": "Сравнивать растворы удобно по доле вещества: 5 г соли в 100 г и 50 г соли в 1000 г — это один и тот же раствор.", "uk": "Порівнювати розчини зручно за часткою речовини: 5 г солі в 100 г і 50 г солі в 1000 г — це той самий розчин.", "en": "Solutions are easy to compare by the solute share: 5 g of salt in 100 g and 50 g in 1000 g are the same solution."},
+        "dimension": {"ru": "Размерности: [масса] · 100 / [масса] = [1], то есть проценты — безразмерная величина.", "uk": "Розмірності: [маса] · 100 / [маса] = [1], тобто відсотки — безрозмірна величина.", "en": "Dimensions: [mass] · 100 / [mass] = [1], so percent is dimensionless."}
+      },
+      "title": {"ru": "Массовая доля растворённого вещества", "uk": "Масова частка розчиненої речовини", "en": "Mass fraction of solute"},
+      "short": {"ru": "Массовая доля: w = m_solute * 100 / m_solution, в процентах.", "uk": "Масова частка: w = m_solute * 100 / m_solution, у відсотках.", "en": "Mass fraction: w = m_solute * 100 / m_solution, in percent."},
+      "detailed": {
+        "what": {"ru": "Находим массовую долю w по массе растворённого вещества m_solute и массе раствора m_solution.", "uk": "Знаходимо масову частку w за масою розчиненої речовини m_solute і масою розчину m_solution.", "en": "We find the mass fraction w from the solute mass m_solute and the solution mass m_solution."},
+        "why": {"ru": "Доля показывает, какая часть массы раствора приходится на вещество; проценты получаются умножением доли на 100.", "uk": "Частка показує, яка частина маси розчину припадає на речовину; відсотки отримують множенням частки на 100.", "en": "The share shows what part of the solution mass is the solute; percent comes from multiplying the share by 100."},
+        "formula": "w = m_solute * 100 / m_solution",
+        "substitution": "w = {m_solute} * 100 / {m_solution}",
+        "result": {"ru": "Получаем w = {result_value} %.", "uk": "Отримуємо w = {result_value} %.", "en": "We get w = {result_value} %."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем формулу: w = m_solute * 100 / m_solution.", "uk": "Запишемо формулу: w = m_solute * 100 / m_solution.", "en": "Write the formula: w = m_solute * 100 / m_solution."},
+          {"ru": "Подставим значения: w = {m_solute} * 100 / {m_solution}.", "uk": "Підставимо значення: w = {m_solute} * 100 / {m_solution}.", "en": "Substitute the values: w = {m_solute} * 100 / {m_solution}."},
+          {"ru": "Вычислим и получим w = {result_value} %.", "uk": "Обчислимо й отримаємо w = {result_value} %.", "en": "Compute and get w = {result_value} %."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.solutions.molar_concentration_from_mass",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "angles": {
+        "plain": {"ru": "Сначала масса вещества переводится в моли делением на молярную массу, затем моли делятся на объём раствора.", "uk": "Спочатку маса речовини переводиться в молі діленням на молярну масу, потім молі діляться на об'єм розчину.", "en": "First the solute mass is converted to moles by dividing by the molar mass, then the moles are divided by the solution volume."},
+        "why": {"ru": "Формула c = m / (M * V) — это последовательность n = m / M и c = n / V, записанная одним выражением.", "uk": "Формула c = m / (M * V) — це послідовність n = m / M і c = n / V, записана одним виразом.", "en": "The formula c = m / (M * V) is the sequence n = m / M and c = n / V written as one expression."},
+        "dimension": {"ru": "Размерности: [масса] / ([масса/моль] · [м³]) = [моль/м³].", "uk": "Розмірності: [маса] / ([маса/моль] · [м³]) = [моль/м³].", "en": "Dimensions: [mass] / ([mass/mol] · [m³]) = [mol/m³]."}
+      },
+      "title": {"ru": "Молярная концентрация через массу", "uk": "Молярна концентрація через масу", "en": "Molar concentration from mass"},
+      "short": {"ru": "Молярная концентрация: c = m / (M * V).", "uk": "Молярна концентрація: c = m / (M * V).", "en": "Molar concentration: c = m / (M * V)."},
+      "detailed": {
+        "what": {"ru": "Находим молярную концентрацию c по массе вещества m, его молярной массе M и объёму раствора V.", "uk": "Знаходимо молярну концентрацію c за масою речовини m, її молярною масою M і об'ємом розчину V.", "en": "We find the molar concentration c from the solute mass m, its molar mass M and the solution volume V."},
+        "why": {"ru": "Сначала масса превращается в количество вещества, а затем количество делится на объём.", "uk": "Спочатку маса перетворюється на кількість речовини, а потім кількість ділиться на об'єм.", "en": "First the mass becomes an amount of substance, then the amount is divided by the volume."},
+        "formula": "c = m / (M * V)",
+        "substitution": "c = {m} / ({M} * {V})",
+        "result": {"ru": "Получаем c = {result_value} моль/м³.", "uk": "Отримуємо c = {result_value} моль/м³.", "en": "We get c = {result_value} mol/m³."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Найдём количество вещества: n = m / M.", "uk": "Знайдемо кількість речовини: n = m / M.", "en": "Find the amount of substance: n = m / M."},
+          {"ru": "Разделим его на объём раствора: c = n / V.", "uk": "Поділимо його на об'єм розчину: c = n / V.", "en": "Divide it by the solution volume: c = n / V."},
+          {"ru": "Вместе это c = m / (M * V) = {result_value} моль/м³.", "uk": "Разом це c = m / (M * V) = {result_value} моль/м³.", "en": "Together c = m / (M * V) = {result_value} mol/m³."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.solutions.dilution",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "angles": {
+        "plain": {"ru": "При разбавлении добавляют только растворитель, поэтому количество растворённого вещества не меняется. Значит, c1 * V1 = c2 * V2.", "uk": "Під час розбавлення додають лише розчинник, тому кількість розчиненої речовини не змінюється. Отже, c1 * V1 = c2 * V2.", "en": "Dilution adds only solvent, so the amount of solute does not change. Therefore c1 * V1 = c2 * V2."},
+        "why": {"ru": "Во сколько раз вырос объём, во столько раз упала концентрация — это и есть формула разбавления.", "uk": "У скільки разів зріс об'єм, у стільки разів упала концентрація — це й є формула розбавлення.", "en": "The volume grows as many times as the concentration falls — that is the dilution formula."},
+        "dimension": {"ru": "Размерности: [моль/м³] · [м³] / [м³] = [моль/м³].", "uk": "Розмірності: [моль/м³] · [м³] / [м³] = [моль/м³].", "en": "Dimensions: [mol/m³] · [m³] / [m³] = [mol/m³]."}
+      },
+      "title": {"ru": "Разбавление раствора", "uk": "Розбавлення розчину", "en": "Diluting a solution"},
+      "short": {"ru": "После разбавления: c2 = c1 * V1 / V2.", "uk": "Після розбавлення: c2 = c1 * V1 / V2.", "en": "After dilution: c2 = c1 * V1 / V2."},
+      "detailed": {
+        "what": {"ru": "Находим концентрацию c2 после разбавления по начальной концентрации c1 и объёмам V1 и V2.", "uk": "Знаходимо концентрацію c2 після розбавлення за початковою концентрацією c1 і об'ємами V1 і V2.", "en": "We find the concentration c2 after dilution from the initial concentration c1 and the volumes V1 and V2."},
+        "why": {"ru": "Количество вещества до и после разбавления одинаково: c1 * V1 = c2 * V2, откуда и следует формула.", "uk": "Кількість речовини до і після розбавлення однакова: c1 * V1 = c2 * V2, звідки й випливає формула.", "en": "The amount of solute before and after dilution is the same: c1 * V1 = c2 * V2, which gives the formula."},
+        "formula": "c2 = c1 * V1 / V2",
+        "substitution": "c2 = {c1} * {V1} / {V2}",
+        "result": {"ru": "Получаем c2 = {result_value} моль/м³.", "uk": "Отримуємо c2 = {result_value} моль/м³.", "en": "We get c2 = {result_value} mol/m³."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем сохранение количества вещества: c1 * V1 = c2 * V2.", "uk": "Запишемо збереження кількості речовини: c1 * V1 = c2 * V2.", "en": "Write the conservation of the solute amount: c1 * V1 = c2 * V2."},
+          {"ru": "Выразим конечную концентрацию: c2 = c1 * V1 / V2.", "uk": "Виразимо кінцеву концентрацію: c2 = c1 * V1 / V2.", "en": "Express the final concentration: c2 = c1 * V1 / V2."},
+          {"ru": "Подставим значения и получим c2 = {result_value} моль/м³.", "uk": "Підставимо значення й отримаємо c2 = {result_value} моль/м³.", "en": "Substitute the values and get c2 = {result_value} mol/m³."}
+        ]
+      }
+    }
+  ]
+}

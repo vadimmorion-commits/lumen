@@ -1,0 +1,225 @@
+{
+  "package_id": "scenes.geometry_planimetry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "geometry_planimetry",
+  "source": "LUMEN scene corpus, wave 6",
+  "license": "CC-BY-4.0",
+  "scenes": [
+    {
+      "scene_id": "scene.rect_area",
+      "title": { "ru": "Площадь прямоугольника", "uk": "Площа прямокутника", "en": "Rectangle area" },
+      "description": {
+        "ru": "Прямоугольник со сторонами a и b. Отметьте, какие размеры даны и что нужно найти.",
+        "uk": "Прямокутник зі сторонами a і b. Позначте, які розміри дано та що треба знайти.",
+        "en": "A rectangle with sides a and b. Mark which sizes are given and what to find."
+      },
+      "subject": "planimetry",
+      "view": { "width": 420, "height": 300 },
+      "shapes": [
+        { "id": "rect", "kind": "polygon", "points": [{ "x": 90, "y": 80 }, { "x": 330, "y": 80 }, { "x": 330, "y": 220 }, { "x": 90, "y": 220 }] },
+        { "id": "side-a", "kind": "segment", "points": [{ "x": 90, "y": 240 }, { "x": 330, "y": 240 }], "dashed": true },
+        { "id": "side-b", "kind": "segment", "points": [{ "x": 60, "y": 80 }, { "x": 60, "y": 220 }], "dashed": true }
+      ],
+      "labels": [
+        { "id": "A", "text": "A", "at": { "x": 84, "y": 74 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 336, "y": 74 }, "anchor": "start" },
+        { "id": "C", "text": "C", "at": { "x": 336, "y": 232 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 84, "y": 232 }, "anchor": "end" }
+      ],
+      "measures": [
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 210, "y": 262 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 42, "y": 155 } },
+        { "id": "m-P", "symbol": "P", "caption": { "ru": "Периметр P", "uk": "Периметр P", "en": "Perimeter P" }, "at": { "x": 350, "y": 278 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 210, "y": 155 } }
+      ],
+      "findable": [
+        { "id": "f-S", "symbol": "S", "label": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "given": { "a": 8, "b": 5 }, "equations": ["S = a * b"] },
+        { "id": "f-a", "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "given": { "b": 5, "S": 40 }, "equations": ["S = a * b"] },
+        { "id": "f-b", "symbol": "b", "label": { "ru": "Сторона b", "uk": "Сторона b", "en": "Side b" }, "given": { "a": 8, "S": 40 }, "equations": ["S = a * b"] },
+        { "id": "f-P", "symbol": "P", "label": { "ru": "Периметр P", "uk": "Периметр P", "en": "Perimeter P" }, "given": { "a": 8, "b": 5 }, "equations": ["P = 2 * (a + b)"] },
+        { "id": "f-P-from-S", "symbol": "P", "label": { "ru": "Периметр по площади", "uk": "Периметр за площею", "en": "Perimeter from area" }, "given": { "a": 8, "S": 40 }, "equations": [] }
+      ],
+      "notes": {
+        "ru": "Правила: S = a*b, P = 2*(a+b). Сцена подставляет нужные уравнения автоматически.",
+        "uk": "Правила: S = a*b, P = 2*(a+b). Сцена підставляє потрібні рівняння автоматично.",
+        "en": "Rules: S = a*b and P = 2*(a+b). The scene inserts the right equations automatically."
+      }
+    },
+    {
+      "scene_id": "scene.right_triangle_pythagoras",
+      "title": { "ru": "Прямоугольный треугольник (Пифагор)", "uk": "Прямокутний трикутник (Піфагор)", "en": "Right triangle (Pythagoras)" },
+      "description": {
+        "ru": "Прямоугольный треугольник: катеты a и b, гипотенуза c. Отметьте, что дано — решатель найдёт остальное.",
+        "uk": "Прямокутний трикутник: катети a і b, гіпотенуза c. Позначте, що дано — розв'язувач знайде решту.",
+        "en": "A right triangle: legs a and b, hypotenuse c. Mark what is given; the solver finds the rest."
+      },
+      "subject": "planimetry",
+      "view": { "width": 420, "height": 320 },
+      "shapes": [
+        { "id": "tri", "kind": "polygon", "points": [{ "x": 100, "y": 250 }, { "x": 100, "y": 90 }, { "x": 320, "y": 250 }] },
+        { "id": "right-angle", "kind": "polygon", "points": [{ "x": 100, "y": 230 }, { "x": 120, "y": 230 }, { "x": 120, "y": 250 }] }
+      ],
+      "labels": [
+        { "id": "B", "text": "B", "at": { "x": 94, "y": 80 }, "anchor": "end" },
+        { "id": "A", "text": "A", "at": { "x": 94, "y": 258 }, "anchor": "end" },
+        { "id": "C", "text": "C", "at": { "x": 326, "y": 258 }, "anchor": "start" }
+      ],
+      "measures": [
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Катет a (AB)", "uk": "Катет a (AB)", "en": "Leg a (AB)" }, "at": { "x": 60, "y": 175 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Катет b (AC)", "uk": "Катет b (AC)", "en": "Leg b (AC)" }, "at": { "x": 210, "y": 280 } },
+        { "id": "m-c", "symbol": "c", "caption": { "ru": "Гипотенуза c (BC)", "uk": "Гіпотенуза c (BC)", "en": "Hypotenuse c (BC)" }, "at": { "x": 240, "y": 150 } }
+      ],
+      "findable": [
+        { "id": "f-c", "symbol": "c", "label": { "ru": "Гипотенуза c", "uk": "Гіпотенуза c", "en": "Hypotenuse c" }, "given": { "a": 6, "b": 8 }, "equations": [] },
+        { "id": "f-a", "symbol": "a", "label": { "ru": "Катет a", "uk": "Катет a", "en": "Leg a" }, "given": { "b": 8, "c": 10 }, "equations": [] },
+        { "id": "f-b", "symbol": "b", "label": { "ru": "Катет b", "uk": "Катет b", "en": "Leg b" }, "given": { "a": 6, "c": 10 }, "equations": [] }
+      ],
+      "notes": {
+        "ru": "Теорема Пифагора: c^2 = a^2 + b^2. Можно найти любую из трёх величин по двум другим.",
+        "uk": "Теорема Піфагора: c^2 = a^2 + b^2. Можна знайти будь-яку з трьох величин за двома іншими.",
+        "en": "Pythagorean theorem: c^2 = a^2 + b^2. Any of the three can be found from the other two."
+      }
+    },
+    {
+      "scene_id": "scene.circle_area",
+      "title": { "ru": "Площадь круга", "uk": "Площа круга", "en": "Circle area" },
+      "description": {
+        "ru": "Круг с центром O и радиусом r. Дано — радиус или диаметр, найти — площадь.",
+        "uk": "Круг із центром O і радіусом r. Дано — радіус або діаметр, знайти — площу.",
+        "en": "A circle with center O and radius r. Given the radius or diameter, find the area."
+      },
+      "subject": "planimetry",
+      "view": { "width": 420, "height": 340 },
+      "shapes": [
+        { "id": "circle", "kind": "circle", "points": [{ "x": 210, "y": 170 }], "cx": 210, "cy": 170, "r": 120 },
+        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 170 }, { "x": 330, "y": 170 }], "dashed": true }
+      ],
+      "labels": [
+        { "id": "O", "text": "O", "at": { "x": 204, "y": 188 }, "anchor": "middle" }
+      ],
+      "measures": [
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 270, "y": 192 } },
+        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диаметр d", "uk": "Діаметр d", "en": "Diameter d" }, "at": { "x": 210, "y": 38 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 210, "y": 140 } }
+      ],
+      "findable": [
+        { "id": "f-S", "symbol": "S", "label": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "given": { "r": 5 }, "equations": ["S = pi * r ^ 2"] },
+        { "id": "f-r-from-d", "symbol": "r", "label": { "ru": "Радиус по диаметру", "uk": "Радіус за діаметром", "en": "Radius from diameter" }, "given": { "d": 14 }, "equations": [] },
+        { "id": "f-S-from-d", "symbol": "S", "label": { "ru": "Площадь по диаметру", "uk": "Площа за діаметром", "en": "Area from diameter" }, "given": { "d": 14 }, "equations": [] }
+      ],
+      "notes": {
+        "ru": "Правила: S = pi*r^2, d = 2*r. Диаметр пересчитывается автоматически.",
+        "uk": "Правила: S = pi*r^2, d = 2*r. Діаметр перераховується автоматично.",
+        "en": "Rules: S = pi*r^2 and d = 2*r. The diameter is converted automatically."
+      }
+    },
+    {
+      "scene_id": "scene.tangent_circle",
+      "title": { "ru": "Касательная к окружности", "uk": "Дотична до кола", "en": "Tangent to a circle" },
+      "description": {
+        "ru": "Окружность с центром O, касательная из внешней точки P, точка касания T. Радиус OT перпендикулярен касательной.",
+        "uk": "Коло з центром O, дотична із зовнішньої точки P, точка дотику T. Радіус OT перпендикулярний до дотичної.",
+        "en": "A circle with center O, a tangent from an external point P, tangent point T. The radius OT is perpendicular to the tangent."
+      },
+      "subject": "planimetry",
+      "view": { "width": 460, "height": 340 },
+      "shapes": [
+        { "id": "circle", "kind": "circle", "points": [{ "x": 170, "y": 170 }], "cx": 170, "cy": 170, "r": 100 },
+        { "id": "radius-OT", "kind": "segment", "points": [{ "x": 170, "y": 170 }, { "x": 263, "y": 99 }] },
+        { "id": "tangent-PT", "kind": "segment", "points": [{ "x": 263, "y": 99 }, { "x": 400, "y": 260 }] },
+        { "id": "hyp-OP", "kind": "segment", "points": [{ "x": 170, "y": 170 }, { "x": 400, "y": 260 }], "dashed": true },
+        { "id": "right-angle", "kind": "polygon", "points": [{ "x": 245, "y": 113 }, { "x": 259, "y": 99 }, { "x": 273, "y": 113 }] }
+      ],
+      "labels": [
+        { "id": "O", "text": "O", "at": { "x": 152, "y": 176 }, "anchor": "end" },
+        { "id": "T", "text": "T", "at": { "x": 268, "y": 88 }, "anchor": "start" },
+        { "id": "P", "text": "P", "at": { "x": 408, "y": 272 }, "anchor": "start" }
+      ],
+      "measures": [
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r (OT)", "uk": "Радіус r (OT)", "en": "Radius r (OT)" }, "at": { "x": 185, "y": 115 } },
+        { "id": "m-PT", "symbol": "PT", "caption": { "ru": "Касательная PT", "uk": "Дотична PT", "en": "Tangent PT" }, "at": { "x": 372, "y": 170 } },
+        { "id": "m-OP", "symbol": "OP", "caption": { "ru": "Расстояние OP", "uk": "Відстань OP", "en": "Distance OP" }, "at": { "x": 300, "y": 248 } }
+      ],
+      "findable": [
+        { "id": "f-PT", "symbol": "PT", "label": { "ru": "Касательная PT", "uk": "Дотична PT", "en": "Tangent PT" }, "given": { "r": 6, "OP": 10 }, "equations": [] },
+        { "id": "f-OP", "symbol": "OP", "label": { "ru": "Расстояние OP", "uk": "Відстань OP", "en": "Distance OP" }, "given": { "r": 6, "PT": 8 }, "equations": [] }
+      ],
+      "notes": {
+        "ru": "Свойство касательной: PT^2 = OP^2 − r^2 (по теореме Пифагора в треугольнике OTP).",
+        "uk": "Властивість дотичної: PT^2 = OP^2 − r^2 (за теоремою Піфагора в трикутнику OTP).",
+        "en": "Tangent property: PT^2 = OP^2 − r^2 (Pythagorean theorem in triangle OTP)."
+      }
+    },
+    {
+      "scene_id": "scene.square_area",
+      "title": { "ru": "Площадь квадрата", "uk": "Площа квадрата", "en": "Square area" },
+      "description": {
+        "ru": "Квадрат со стороной a. Дано — сторона или площадь, найти — вторую величину.",
+        "uk": "Квадрат зі стороною a. Дано — сторона або площа, знайти — другу величину.",
+        "en": "A square with side a. Given the side or the area, find the other quantity."
+      },
+      "subject": "planimetry",
+      "view": { "width": 380, "height": 300 },
+      "shapes": [
+        { "id": "square", "kind": "polygon", "points": [{ "x": 110, "y": 70 }, { "x": 290, "y": 70 }, { "x": 290, "y": 250 }, { "x": 110, "y": 250 }] }
+      ],
+      "labels": [
+        { "id": "A", "text": "A", "at": { "x": 104, "y": 64 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 296, "y": 64 }, "anchor": "start" },
+        { "id": "C", "text": "C", "at": { "x": 296, "y": 264 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 104, "y": 264 }, "anchor": "end" }
+      ],
+      "measures": [
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "at": { "x": 200, "y": 285 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 200, "y": 160 } }
+      ],
+      "findable": [
+        { "id": "f-S", "symbol": "S", "label": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "given": { "a": 7 }, "equations": ["S = a ^ 2"] },
+        { "id": "f-a", "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "given": { "S": 49 }, "equations": ["S = a ^ 2"] }
+      ],
+      "notes": {
+        "ru": "Правило: S = a^2. Из площади извлекается сторона (a > 0).",
+        "uk": "Правило: S = a^2. З площі можна знайти сторону (a > 0).",
+        "en": "Rule: S = a^2. The side is always recovered from the area (a > 0)."
+      }
+    },
+    {
+      "scene_id": "scene.rect_diagonal",
+      "title": { "ru": "Диагональ прямоугольника", "uk": "Діагональ прямокутника", "en": "Rectangle diagonal" },
+      "description": {
+        "ru": "Прямоугольник со сторонами a и b, диагональ d. Диагональ делит прямоугольник на два равных прямоугольных треугольника.",
+        "uk": "Прямокутник зі сторонами a і b, діагональ d. Діагональ ділить прямокутник на два рівні прямокутні трикутники.",
+        "en": "A rectangle with sides a and b, diagonal d. The diagonal splits it into two equal right triangles."
+      },
+      "subject": "planimetry",
+      "view": { "width": 440, "height": 300 },
+      "shapes": [
+        { "id": "rect", "kind": "polygon", "points": [{ "x": 80, "y": 70 }, { "x": 360, "y": 70 }, { "x": 360, "y": 230 }, { "x": 80, "y": 230 }] },
+        { "id": "diagonal", "kind": "segment", "points": [{ "x": 80, "y": 230 }, { "x": 360, "y": 70 }] }
+      ],
+      "labels": [
+        { "id": "A", "text": "A", "at": { "x": 74, "y": 64 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 366, "y": 64 }, "anchor": "start" },
+        { "id": "C", "text": "C", "at": { "x": 366, "y": 244 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 74, "y": 244 }, "anchor": "end" }
+      ],
+      "measures": [
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 220, "y": 255 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 38, "y": 150 } },
+        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диагональ d (BD)", "uk": "Діагональ d (BD)", "en": "Diagonal d (BD)" }, "at": { "x": 270, "y": 95 } }
+      ],
+      "findable": [
+        { "id": "f-d", "symbol": "d", "label": { "ru": "Диагональ d", "uk": "Діагональ d", "en": "Diagonal d" }, "given": { "a": 6, "b": 8 }, "equations": [] },
+        { "id": "f-a", "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "given": { "b": 8, "d": 10 }, "equations": [] },
+        { "id": "f-b", "symbol": "b", "label": { "ru": "Сторона b", "uk": "Сторона b", "en": "Side b" }, "given": { "a": 6, "d": 10 }, "equations": [] }
+      ],
+      "notes": {
+        "ru": "Диагональ — гипотенуза прямоугольного треугольника: d^2 = a^2 + b^2.",
+        "uk": "Діагональ — гіпотенуза прямокутного трикутника: d^2 = a^2 + b^2.",
+        "en": "The diagonal is the hypotenuse of a right triangle: d^2 = a^2 + b^2."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "package_id": "chemistry.atomic_structure.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "atomic_structure",
+  "source": "LUMEN chemistry problem corpus, wave 5C",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.atomic.mass_number.1",
+      "title": {"ru": "Массовое число углерода-12", "uk": "Масове число вуглецю-12", "en": "Mass number of carbon-12"},
+      "statement": {
+        "ru": "В ядре атома углерода-12 содержится 6 протонов и 6 нейтронов. Найдите массовое число этого ядра.",
+        "uk": "В ядрі атома вуглецю-12 міститься 6 протонів і 6 нейтронів. Знайдіть масове число цього ядра.",
+        "en": "The carbon-12 nucleus contains 6 protons and 6 neutrons. Find the mass number of this nucleus."
+      },
+      "model": {"problem_id": "problem-chem-atomic-mass-number-1", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 6}, {"symbol": "N", "value": 6}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Кількість протонів", "en": "Number of protons"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "N", "label": {"ru": "Число нейтронов", "uk": "Кількість нейтронів", "en": "Number of neutrons"}, "min": "1", "max": "30", "step": "1"}
+      ],
+      "expected_answer": {"A": "12"},
+      "difficulty": 1,
+      "tags": ["chemistry", "atomic_structure"]
+    },
+    {
+      "id": "problem.chem.atomic.mass_number.2",
+      "title": {"ru": "Массовое число натрия-23", "uk": "Масове число натрію-23", "en": "Mass number of sodium-23"},
+      "statement": {
+        "ru": "Ядро атома натрия содержит 11 протонов и 12 нейтронов. Найдите массовое число ядра.",
+        "uk": "Ядро атома натрію містить 11 протонів і 12 нейтронів. Знайдіть масове число ядра.",
+        "en": "A sodium nucleus contains 11 protons and 12 neutrons. Find the mass number of the nucleus."
+      },
+      "model": {"problem_id": "problem-chem-atomic-mass-number-2", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 11}, {"symbol": "N", "value": 12}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Кількість протонів", "en": "Number of protons"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "N", "label": {"ru": "Число нейтронов", "uk": "Кількість нейтронів", "en": "Number of neutrons"}, "min": "1", "max": "30", "step": "1"}
+      ],
+      "expected_answer": {"A": "23"},
+      "difficulty": 1,
+      "tags": ["chemistry", "atomic_structure"]
+    },
+    {
+      "id": "problem.chem.atomic.mass_number.3",
+      "title": {"ru": "Число протонов по массовому числу", "uk": "Кількість протонів за масовим числом", "en": "Proton count from mass number"},
+      "statement": {
+        "ru": "Массовое число ядра равно 35, число нейтронов в нём равно 18. Найдите число протонов в ядре.",
+        "uk": "Масове число ядра дорівнює 35, кількість нейтронів у ньому дорівнює 18. Знайдіть кількість протонів у ядрі.",
+        "en": "The mass number of a nucleus is 35 and it contains 18 neutrons. Find the number of protons in the nucleus."
+      },
+      "model": {"problem_id": "problem-chem-atomic-mass-number-3", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 35}, {"symbol": "N", "value": 18}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Массовое число", "uk": "Масове число", "en": "Mass number"}, "min": "31", "max": "60", "step": "1"},
+        {"symbol": "N", "label": {"ru": "Число нейтронов", "uk": "Кількість нейтронів", "en": "Number of neutrons"}, "min": "1", "max": "30", "step": "1"}
+      ],
+      "expected_answer": {"Z": "17"},
+      "difficulty": 2,
+      "tags": ["chemistry", "atomic_structure"]
+    },
+    {
+      "id": "problem.chem.atomic.mass_number.4",
+      "title": {"ru": "Число нейтронов по массовому числу", "uk": "Кількість нейтронів за масовим числом", "en": "Neutron count from mass number"},
+      "statement": {
+        "ru": "Массовое число ядра натрия-23 равно 23, число протонов в ядре равно 11. Найдите число нейтронов.",
+        "uk": "Масове число ядра натрію-23 дорівнює 23, кількість протонів у ядрі дорівнює 11. Знайдіть кількість нейтронів.",
+        "en": "The mass number of a sodium-23 nucleus is 23 and it contains 11 protons. Find the number of neutrons."
+      },
+      "model": {"problem_id": "problem-chem-atomic-mass-number-4", "domain": "chemistry", "topic": "atomic_structure", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 23}, {"symbol": "Z", "value": 11}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Массовое число", "uk": "Масове число", "en": "Mass number"}, "min": "21", "max": "60", "step": "1"},
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Кількість протонів", "en": "Number of protons"}, "min": "1", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"N": "12"},
+      "difficulty": 2,
+      "tags": ["chemistry", "atomic_structure"]
+    }
+  ]
+}

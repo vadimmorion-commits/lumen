@@ -1,0 +1,161 @@
+{
+  "package_id": "chemistry.stoichiometry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "stoichiometry",
+  "source": "LUMEN chemistry problem corpus, wave 5A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.stoich.amount.1",
+      "title": {"ru": "Расчёт по уравнению реакции: количество вещества", "uk": "Розрахунок за рівнянням реакції: кількість речовини", "en": "Reaction stoichiometry: amount of substance"},
+      "statement": {
+        "ru": "По уравнению реакции из 2 моль вещества №1 (коэффициент 2) образуется вещество №2 (коэффициент 1). Найдите количество вещества №2. Ответ дайте в молях.",
+        "uk": "За рівнянням реакції з 2 моль речовини №1 (коефіцієнт 2) утворюється речовина №2 (коефіцієнт 1). Знайдіть кількість речовини №2. Відповідь дайте в молях.",
+        "en": "In a reaction, 2 mol of substance 1 (coefficient 2) produce substance 2 (coefficient 1). Find the amount of substance 2 in moles."
+      },
+      "model": {"problem_id": "problem-chem-stoich-amount-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 2, "unit": "mol"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "parameters": [
+        {"symbol": "n1", "label": {"ru": "Количество вещества №1, моль", "uk": "Кількість речовини №1, моль", "en": "Amount of substance 1, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"n2": "1"},
+      "difficulty": 1,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.amount.2",
+      "title": {"ru": "Расчёт по уравнению реакции: количество вещества", "uk": "Розрахунок за рівнянням реакції: кількість речовини", "en": "Reaction stoichiometry: amount of substance"},
+      "statement": {
+        "ru": "По уравнению реакции из 4 моль вещества №1 (коэффициент 1) образуется вещество №2 (коэффициент 2). Найдите количество вещества №2. Ответ дайте в молях.",
+        "uk": "За рівнянням реакції з 4 моль речовини №1 (коефіцієнт 1) утворюється речовина №2 (коефіцієнт 2). Знайдіть кількість речовини №2. Відповідь дайте в молях.",
+        "en": "In a reaction, 4 mol of substance 1 (coefficient 1) produce substance 2 (coefficient 2). Find the amount of substance 2 in moles."
+      },
+      "model": {"problem_id": "problem-chem-stoich-amount-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 4, "unit": "mol"}, {"symbol": "k1", "value": 1}, {"symbol": "k2", "value": 2}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "parameters": [
+        {"symbol": "n1", "label": {"ru": "Количество вещества №1, моль", "uk": "Кількість речовини №1, моль", "en": "Amount of substance 1, mol"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"n2": "8"},
+      "difficulty": 1,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.mass.1",
+      "title": {"ru": "Расчёт по уравнению реакции: масса продукта", "uk": "Розрахунок за рівнянням реакції: маса продукту", "en": "Reaction stoichiometry: mass of product"},
+      "statement": {
+        "ru": "В реакцию вступило 36 г вещества №1 с молярной массой 18 г/моль (коэффициент 2). Образуется вещество №2 с молярной массой 32 г/моль (коэффициент 1). Найдите массу вещества №2. Ответ дайте в килограммах.",
+        "uk": "У реакцію вступило 36 г речовини №1 з молярною масою 18 г/моль (коефіцієнт 2). Утворюється речовина №2 з молярною масою 32 г/моль (коефіцієнт 1). Знайдіть масу речовини №2. Відповідь дайте в кілограмах.",
+        "en": "36 g of substance 1 with molar mass 18 g/mol (coefficient 2) react to form substance 2 with molar mass 32 g/mol (coefficient 1). Find the mass of substance 2 in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-stoich-mass-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 36, "unit": "g"}, {"symbol": "M1", "value": 18, "unit": "g/mol"}, {"symbol": "k1", "value": 2}, {"symbol": "M2", "value": 32, "unit": "g/mol"}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "m2"}], "equations": [], "requested_outputs": ["m2"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса вещества №1, г", "uk": "Маса речовини №1, г", "en": "Mass of substance 1, g"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M1", "label": {"ru": "Молярная масса №1, г/моль", "uk": "Молярна маса №1, г/моль", "en": "Molar mass 1, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "M2", "label": {"ru": "Молярная масса №2, г/моль", "uk": "Молярна маса №2, г/моль", "en": "Molar mass 2, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"m2": "0.032"},
+      "difficulty": 3,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.mass.2",
+      "title": {"ru": "Расчёт по уравнению реакции: масса продукта", "uk": "Розрахунок за рівнянням реакції: маса продукту", "en": "Reaction stoichiometry: mass of product"},
+      "statement": {
+        "ru": "В реакцию вступило 4 г водорода с молярной массой 2 г/моль (коэффициент 2). Образуется вода с молярной массой 18 г/моль (коэффициент 2). Найдите массу воды. Ответ дайте в килограммах.",
+        "uk": "У реакцію вступило 4 г водню з молярною масою 2 г/моль (коефіцієнт 2). Утворюється вода з молярною масою 18 г/моль (коефіцієнт 2). Знайдіть масу води. Відповідь дайте в кілограмах.",
+        "en": "4 g of hydrogen with molar mass 2 g/mol (coefficient 2) react to form water with molar mass 18 g/mol (coefficient 2). Find the mass of water in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-stoich-mass-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 4, "unit": "g"}, {"symbol": "M1", "value": 2, "unit": "g/mol"}, {"symbol": "k1", "value": 2}, {"symbol": "M2", "value": 18, "unit": "g/mol"}, {"symbol": "k2", "value": 2}], "unknowns": [{"symbol": "m2"}], "equations": [], "requested_outputs": ["m2"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса вещества №1, г", "uk": "Маса речовини №1, г", "en": "Mass of substance 1, g"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M1", "label": {"ru": "Молярная масса №1, г/моль", "uk": "Молярна маса №1, г/моль", "en": "Molar mass 1, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "M2", "label": {"ru": "Молярная масса №2, г/моль", "uk": "Молярна маса №2, г/моль", "en": "Molar mass 2, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"m2": "0.036"},
+      "difficulty": 3,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.amount.3",
+      "title": {"ru": "Расчёт по уравнению реакции: количество исходного вещества", "uk": "Розрахунок за рівнянням реакції: кількість вихідної речовини", "en": "Reaction stoichiometry: amount of reactant"},
+      "statement": {
+        "ru": "Образовалось 8 моль вещества №2 (коэффициент 4). Сколько моль вещества №1 (коэффициент 2) вступило в реакцию? Ответ дайте в молях.",
+        "uk": "Утворилося 8 моль речовини №2 (коефіцієнт 4). Скільки моль речовини №1 (коефіцієнт 2) вступило в реакцію? Відповідь дайте в молях.",
+        "en": "8 mol of substance 2 (coefficient 4) was formed. How many moles of substance 1 (coefficient 2) reacted? Give the answer in moles."
+      },
+      "model": {"problem_id": "problem-chem-stoich-amount-3", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n2", "value": 8, "unit": "mol"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 4}], "unknowns": [{"symbol": "n1"}], "equations": [], "requested_outputs": ["n1"]},
+      "parameters": [
+        {"symbol": "n2", "label": {"ru": "Количество вещества №2, моль", "uk": "Кількість речовини №2, моль", "en": "Amount of substance 2, mol"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"n1": "4"},
+      "difficulty": 2,
+      "tags": ["chemistry", "stoichiometry", "inverse"]
+    },
+    {
+      "id": "problem.chem.stoich.mass.3",
+      "title": {"ru": "Разложение воды: объём кислорода", "uk": "Розклад води: маса кисню", "en": "Decomposition of water: mass of oxygen"},
+      "statement": {
+        "ru": "В реакции 2H2O → 2H2 + O2 разложилось 18 г воды (молярная масса 18 г/моль, коэффициент 2). Найдите массу выделившегося кислорода (молярная масса 32 г/моль, коэффициент 1). Ответ дайте в килограммах.",
+        "uk": "У реакції 2H2O → 2H2 + O2 розклалося 18 г води (молярна маса 18 г/моль, коефіцієнт 2). Знайдіть масу кисню, що виділився (молярна маса 32 г/моль, коефіцієнт 1). Відповідь дайте в кілограмах.",
+        "en": "In the reaction 2H2O → 2H2 + O2, 18 g of water decomposed (molar mass 18 g/mol, coefficient 2). Find the mass of oxygen released (molar mass 32 g/mol, coefficient 1). Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-stoich-mass-3", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 18, "unit": "g"}, {"symbol": "M1", "value": 18, "unit": "g/mol"}, {"symbol": "k1", "value": 2}, {"symbol": "M2", "value": 32, "unit": "g/mol"}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "m2"}], "equations": [], "requested_outputs": ["m2"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса вещества №1, г", "uk": "Маса речовини №1, г", "en": "Mass of substance 1, g"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "M1", "label": {"ru": "Молярная масса №1, г/моль", "uk": "Молярна маса №1, г/моль", "en": "Molar mass 1, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "M2", "label": {"ru": "Молярная масса №2, г/моль", "uk": "Молярна маса №2, г/моль", "en": "Molar mass 2, g/mol"}, "min": "2", "max": "200", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"m2": "0.016"},
+      "difficulty": 3,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.volume.1",
+      "title": {"ru": "Объём кислорода по уравнению реакции", "uk": "Об'єм кисню за рівнянням реакції", "en": "Volume of oxygen from the reaction equation"},
+      "statement": {
+        "ru": "В реакции 2H2 + O2 → 2H2O сгорело 2 л водорода (коэффициент 2). Какой объём кислорода (коэффициент 1) вступил в реакцию? Ответ дайте в литрах.",
+        "uk": "У реакції 2H2 + O2 → 2H2O згоріло 2 л водню (коефіцієнт 2). Який об'єм кисню (коефіцієнт 1) вступив у реакцію? Відповідь дайте в літрах.",
+        "en": "In the reaction 2H2 + O2 → 2H2O, 2 L of hydrogen (coefficient 2) burned. What volume of oxygen (coefficient 1) reacted? Give the answer in litres."
+      },
+      "model": {"problem_id": "problem-chem-stoich-volume-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Объём вещества №1, л", "uk": "Об'єм речовини №1, л", "en": "Volume of substance 1, L"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"V2": "0.001"},
+      "difficulty": 2,
+      "tags": ["chemistry", "stoichiometry"]
+    },
+    {
+      "id": "problem.chem.stoich.volume.2",
+      "title": {"ru": "Объём аммиака по уравнению реакции", "uk": "Об'єм аміаку за рівнянням реакції", "en": "Volume of ammonia from the reaction equation"},
+      "statement": {
+        "ru": "В реакции N2 + 3H2 → 2NH3 прореагировал 1 л азота (коэффициент 1). Какой объём аммиака (коэффициент 2) образовался? Ответ дайте в литрах.",
+        "uk": "У реакції N2 + 3H2 → 2NH3 прореагував 1 л азоту (коефіцієнт 1). Який об'єм аміаку (коефіцієнт 2) утворився? Відповідь дайте в літрах.",
+        "en": "In the reaction N2 + 3H2 → 2NH3, 1 L of nitrogen (coefficient 1) reacted. What volume of ammonia (coefficient 2) was formed? Give the answer in litres."
+      },
+      "model": {"problem_id": "problem-chem-stoich-volume-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 1, "unit": "L"}, {"symbol": "k1", "value": 1}, {"symbol": "k2", "value": 2}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "parameters": [
+        {"symbol": "V1", "label": {"ru": "Объём вещества №1, л", "uk": "Об'єм речовини №1, л", "en": "Volume of substance 1, L"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "k1", "label": {"ru": "Коэффициент №1", "uk": "Коефіцієнт №1", "en": "Coefficient 1"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент №2", "uk": "Коефіцієнт №2", "en": "Coefficient 2"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"V2": "0.002"},
+      "difficulty": 2,
+      "tags": ["chemistry", "stoichiometry"]
+    }
+  ]
+}

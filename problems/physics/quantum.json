@@ -1,0 +1,110 @@
+{
+  "package_id": "physics.quantum.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum",
+  "source": "LUMEN physics problem corpus, wave 9",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.quantum.photon.1",
+      "title": {"ru": "Энергия фотона", "uk": "Енергія фотона", "en": "Photon energy"},
+      "statement": {
+        "ru": "Частота электромагнитного излучения равна 5·10¹⁴ Гц. Найдите энергию одного фотона. Постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в джоулях.",
+        "uk": "Частота електромагнітного випромінювання дорівнює 5·10¹⁴ Гц. Знайдіть енергію одного фотона. Стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в джоулях.",
+        "en": "The frequency of electromagnetic radiation is 5·10¹⁴ Hz. Find the energy of one photon. Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-quantum-photon-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "5e14", "unit": "Hz"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "nu", "label": {"ru": "Частота излучения, Гц", "uk": "Частота випромінювання, Гц", "en": "Radiation frequency, Hz"}, "min": "1e14", "max": "1e15", "step": "1e14"}
+      ],
+      "expected_answer": {"E": "3.313035075e-19"},
+      "difficulty": 1,
+      "tags": ["quantum", "photon"]
+    },
+    {
+      "id": "problem.phys.quantum.photon.2",
+      "title": {"ru": "Частота по энергии фотона", "uk": "Частота за енергією фотона", "en": "Frequency from photon energy"},
+      "statement": {
+        "ru": "Энергия фотона равна 6,626·10⁻¹⁹ Дж. Найдите частоту излучения. Постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в герцах.",
+        "uk": "Енергія фотона дорівнює 6,626·10⁻¹⁹ Дж. Знайдіть частоту випромінювання. Стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в герцах.",
+        "en": "A photon has energy 6.626·10⁻¹⁹ J. Find the radiation frequency. Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-quantum-photon-2", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "E", "value": "6.62607015e-19", "unit": "J"}], "unknowns": [{"symbol": "nu"}], "equations": [], "requested_outputs": ["nu"]},
+      "parameters": [
+        {"symbol": "E", "label": {"ru": "Энергия фотона, Дж", "uk": "Енергія фотона, Дж", "en": "Photon energy, J"}, "min": "1e-19", "max": "1e-18", "step": "1e-19"}
+      ],
+      "expected_answer": {"nu": "1e15"},
+      "difficulty": 1,
+      "tags": ["quantum", "photon"]
+    },
+    {
+      "id": "problem.phys.quantum.photoelectric.1",
+      "title": {"ru": "Фотоэффект: кинетическая энергия электрона", "uk": "Фотоефект: кінетична енергія електрона", "en": "Photoelectric effect: electron kinetic energy"},
+      "statement": {
+        "ru": "Металл освещают светом частотой 10¹⁵ Гц. Работа выхода электрона из металла равна 3,3·10⁻¹⁹ Дж. Найдите максимальную кинетическую энергию фотоэлектрона. Постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в джоулях.",
+        "uk": "Метал освітлюють світлом частотою 10¹⁵ Гц. Робота виходу електрона з металу дорівнює 3,3·10⁻¹⁹ Дж. Знайдіть максимальну кінетичну енергію фотоелектрона. Стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в джоулях.",
+        "en": "A metal is illuminated by light of frequency 10¹⁵ Hz. The work function of the metal is 3.3·10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectron. Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-quantum-photoelectric-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "1e15", "unit": "Hz"}, {"symbol": "A", "value": "3.3e-19", "unit": "J"}], "unknowns": [{"symbol": "E_k"}], "equations": [], "requested_outputs": ["E_k"]},
+      "parameters": [
+        {"symbol": "nu", "label": {"ru": "Частота света, Гц", "uk": "Частота світла, Гц", "en": "Light frequency, Hz"}, "min": "5e14", "max": "2e15", "step": "1e14"},
+        {"symbol": "A", "label": {"ru": "Работа выхода, Дж", "uk": "Робота виходу, Дж", "en": "Work function, J"}, "min": "1e-19", "max": "5e-19", "step": "1e-20"}
+      ],
+      "expected_answer": {"E_k": "3.32607015e-19"},
+      "difficulty": 2,
+      "tags": ["quantum", "photoelectric_effect"]
+    },
+    {
+      "id": "problem.phys.quantum.photoelectric.2",
+      "title": {"ru": "Фотоэффект: работа выхода", "uk": "Фотоефект: робота виходу", "en": "Photoelectric effect: work function"},
+      "statement": {
+        "ru": "При освещении металла светом частотой 10¹⁵ Гц максимальная кинетическая энергия фотоэлектронов равна 2·10⁻¹⁹ Дж. Найдите работу выхода электронов из металла. Постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в джоулях.",
+        "uk": "При освітленні металу світлом частотою 10¹⁵ Гц максимальна кінетична енергія фотоелектронів дорівнює 2·10⁻¹⁹ Дж. Знайдіть роботу виходу електронів з металу. Стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в джоулях.",
+        "en": "When a metal is illuminated by light of frequency 10¹⁵ Hz, the maximum kinetic energy of photoelectrons is 2·10⁻¹⁹ J. Find the work function of the metal. Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-quantum-photoelectric-2", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "nu", "value": "1e15", "unit": "Hz"}, {"symbol": "E_k", "value": "2e-19", "unit": "J"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "nu", "label": {"ru": "Частота света, Гц", "uk": "Частота світла, Гц", "en": "Light frequency, Hz"}, "min": "5e14", "max": "2e15", "step": "1e14"},
+        {"symbol": "E_k", "label": {"ru": "Кинетическая энергия, Дж", "uk": "Кінетична енергія, Дж", "en": "Kinetic energy, J"}, "min": "1e-19", "max": "3e-19", "step": "1e-20"}
+      ],
+      "expected_answer": {"A": "4.62607015e-19"},
+      "difficulty": 2,
+      "tags": ["quantum", "photoelectric_effect"]
+    },
+    {
+      "id": "problem.phys.quantum.red_cutoff.1",
+      "title": {"ru": "Красная граница фотоэффекта", "uk": "Червона межа фотоефекту", "en": "Photoelectric threshold frequency"},
+      "statement": {
+        "ru": "Работа выхода электрона из металла равна 3,3·10⁻¹⁹ Дж. Найдите красную границу фотоэффекта — минимальную частоту света, вызывающего фотоэффект. Постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в герцах.",
+        "uk": "Робота виходу електрона з металу дорівнює 3,3·10⁻¹⁹ Дж. Знайдіть червону межу фотоефекту — мінімальну частоту світла, що спричиняє фотоефект. Стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в герцах.",
+        "en": "The work function of a metal is 3.3·10⁻¹⁹ J. Find the photoelectric threshold frequency — the minimum light frequency that causes the effect. Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-quantum-red-cutoff-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": "3.3e-19", "unit": "J"}, {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}], "unknowns": [{"symbol": "nu_min"}], "equations": [], "requested_outputs": ["nu_min"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Работа выхода, Дж", "uk": "Робота виходу, Дж", "en": "Work function, J"}, "min": "1e-19", "max": "5e-19", "step": "1e-20"}
+      ],
+      "expected_answer": {"nu_min": "4.98032759281910e14"},
+      "difficulty": 2,
+      "tags": ["quantum", "photoelectric_effect"]
+    },
+    {
+      "id": "problem.phys.quantum.de_broglie.1",
+      "title": {"ru": "Длина волны де Бройля электрона", "uk": "Довжина хвилі де Бройля електрона", "en": "de Broglie wavelength of an electron"},
+      "statement": {
+        "ru": "Электрон движется со скоростью 10⁶ м/с. Найдите длину волны де Бройля этого электрона. Масса электрона 9,11·10⁻³¹ кг, постоянная Планка 6,626·10⁻³⁴ Дж·с. Ответ дайте в метрах.",
+        "uk": "Електрон рухається зі швидкістю 10⁶ м/с. Знайдіть довжину хвилі де Бройля цього електрона. Маса електрона 9,11·10⁻³¹ кг, стала Планка 6,626·10⁻³⁴ Дж·с. Відповідь дайте в метрах.",
+        "en": "An electron moves at 10⁶ m/s. Find the de Broglie wavelength of the electron. The electron mass is 9.11·10⁻³¹ kg and Planck's constant is 6.626·10⁻³⁴ J·s. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-quantum-de-broglie-1", "domain": "physics", "topic": "quantum", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"}, {"symbol": "m", "value": "9.11e-31", "unit": "kg"}, {"symbol": "v", "value": "1e6", "unit": "m/s"}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса частицы, кг", "uk": "Маса частинки, кг", "en": "Particle mass, kg"}, "min": "9e-31", "max": "9.5e-31", "step": "1e-32"},
+        {"symbol": "v", "label": {"ru": "Скорость частицы, м/с", "uk": "Швидкість частинки, м/с", "en": "Particle speed, m/s"}, "min": "1e6", "max": "1e7", "step": "1e5"}
+      ],
+      "expected_answer": {"lambda": "7.27340301866081e-10"},
+      "difficulty": 2,
+      "tags": ["quantum", "de_broglie", "wave_particle_duality"]
+    }
+  ]
+}

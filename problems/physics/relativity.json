@@ -1,0 +1,162 @@
+{
+  "package_id": "physics.relativity.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "relativity",
+  "source": "LUMEN physics problem corpus, wave 8",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.relativity.time_dilation.1",
+      "title": {"ru": "Замедление времени на корабле", "uk": "Уповільнення часу на кораблі", "en": "Time dilation on a spaceship"},
+      "statement": {
+        "ru": "Космический корабль движется относительно Земли со скоростью 1,8·10⁸ м/с. На корабле прошло 4 с собственного времени. Сколько времени прошло на Земле? Скорость света равна 3·10⁸ м/с. Ответ дайте в секундах.",
+        "uk": "Космічний корабель рухається відносно Землі зі швидкістю 1,8·10⁸ м/с. На кораблі минуло 4 с власного часу. Скільки часу минуло на Землі? Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в секундах.",
+        "en": "A spaceship moves relative to Earth at 1.8·10⁸ m/s. On board, 4 s of proper time have passed. How much time has passed on Earth? The speed of light is 3·10⁸ m/s. Give the answer in seconds."
+      },
+      "model": {"problem_id": "problem-phys-relativity-time-dilation-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "Delta_t0", "value": 4, "unit": "s"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "Delta_t"}], "equations": [], "requested_outputs": ["Delta_t"]},
+      "parameters": [
+        {"symbol": "Delta_t0", "label": {"ru": "Собственное время, с", "uk": "Власний час, с", "en": "Proper time, s"}, "min": "1", "max": "10", "step": "0.5"},
+        {"symbol": "v", "label": {"ru": "Скорость корабля, м/с", "uk": "Швидкість корабля, м/с", "en": "Spaceship speed, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"}
+      ],
+      "expected_answer": {"Delta_t": "5"},
+      "difficulty": 2,
+      "tags": ["relativity", "time_dilation"]
+    },
+    {
+      "id": "problem.phys.relativity.time_dilation.2",
+      "title": {"ru": "Скорость по замедлению времени", "uk": "Швидкість за уповільненням часу", "en": "Speed from time dilation"},
+      "statement": {
+        "ru": "На движущемся космическом корабле прошло 4 с, а на Земле за это время прошло 5 с. Найдите скорость корабля относительно Земли. Скорость света равна 3·10⁸ м/с. Ответ дайте в м/с.",
+        "uk": "На рухомому космічному кораблі минуло 4 с, а на Землі за цей час минуло 5 с. Знайдіть швидкість корабля відносно Землі. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в м/с.",
+        "en": "On a moving spaceship 4 s passed, while on Earth 5 s passed in the same period. Find the spaceship's speed relative to Earth. The speed of light is 3·10⁸ m/s. Give the answer in m/s."
+      },
+      "model": {"problem_id": "problem-phys-relativity-time-dilation-2", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "Delta_t0", "value": 4, "unit": "s"}, {"symbol": "Delta_t", "value": 5, "unit": "s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "Delta_t0", "label": {"ru": "Собственное время, с", "uk": "Власний час, с", "en": "Proper time, s"}, "min": "1", "max": "4", "step": "0.5"},
+        {"symbol": "Delta_t", "label": {"ru": "Время на Земле, с", "uk": "Час на Землі, с", "en": "Time on Earth, s"}, "min": "5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"v": "1.8e8"},
+      "difficulty": 3,
+      "tags": ["relativity", "time_dilation"]
+    },
+    {
+      "id": "problem.phys.relativity.length_contraction.1",
+      "title": {"ru": "Сокращение длины стержня", "uk": "Скорочення довжини стрижня", "en": "Length contraction of a rod"},
+      "statement": {
+        "ru": "Стержень имеет собственную длину 10 м и движется со скоростью 1,8·10⁸ м/с вдоль своей длины. Какой длины стержень измеряет неподвижный наблюдатель? Скорость света равна 3·10⁸ м/с. Ответ дайте в метрах.",
+        "uk": "Стрижень має власну довжину 10 м і рухається зі швидкістю 1,8·10⁸ м/с уздовж своєї довжини. Яку довжину стрижня вимірює нерухомий спостерігач? Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в метрах.",
+        "en": "A rod has a proper length of 10 m and moves at 1.8·10⁸ m/s along its length. What length does a stationary observer measure? The speed of light is 3·10⁸ m/s. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-relativity-length-contraction-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "l0", "value": 10, "unit": "m"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "l"}], "equations": [], "requested_outputs": ["l"]},
+      "parameters": [
+        {"symbol": "l0", "label": {"ru": "Собственная длина, м", "uk": "Власна довжина, м", "en": "Proper length, m"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "v", "label": {"ru": "Скорость стержня, м/с", "uk": "Швидкість стрижня, м/с", "en": "Rod speed, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"}
+      ],
+      "expected_answer": {"l": "8"},
+      "difficulty": 2,
+      "tags": ["relativity", "length_contraction"]
+    },
+    {
+      "id": "problem.phys.relativity.length_contraction.2",
+      "title": {"ru": "Собственная длина движущегося стержня", "uk": "Власна довжина рухомого стрижня", "en": "Proper length of a moving rod"},
+      "statement": {
+        "ru": "Неподвижный наблюдатель измеряет длину стержня, движущегося со скоростью 1,8·10⁸ м/с, и получает 8 м. Какова собственная длина стержня? Скорость света равна 3·10⁸ м/с. Ответ дайте в метрах.",
+        "uk": "Нерухомий спостерігач вимірює довжину стрижня, що рухається зі швидкістю 1,8·10⁸ м/с, і отримує 8 м. Яка власна довжина стрижня? Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в метрах.",
+        "en": "A stationary observer measures the length of a rod moving at 1.8·10⁸ m/s and gets 8 m. What is the proper length of the rod? The speed of light is 3·10⁸ m/s. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-relativity-length-contraction-2", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "l", "value": 8, "unit": "m"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "l0"}], "equations": [], "requested_outputs": ["l0"]},
+      "parameters": [
+        {"symbol": "l", "label": {"ru": "Измеренная длина, м", "uk": "Виміряна довжина, м", "en": "Measured length, m"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "v", "label": {"ru": "Скорость стержня, м/с", "uk": "Швидкість стрижня, м/с", "en": "Rod speed, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"}
+      ],
+      "expected_answer": {"l0": "10"},
+      "difficulty": 2,
+      "tags": ["relativity", "length_contraction"]
+    },
+    {
+      "id": "problem.phys.relativity.mass_energy.1",
+      "title": {"ru": "Энергия покоя тела", "uk": "Енергія спокою тіла", "en": "Rest energy of a body"},
+      "statement": {
+        "ru": "Найдите энергию покоя тела массой 2 кг. Скорость света равна 3·10⁸ м/с. Ответ дайте в джоулях.",
+        "uk": "Знайдіть енергію спокою тіла масою 2 кг. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в джоулях.",
+        "en": "Find the rest energy of a body of mass 2 kg. The speed of light is 3·10⁸ m/s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-relativity-mass-energy-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса тела, кг", "uk": "Маса тіла, кг", "en": "Body mass, kg"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"E": "1.8e17"},
+      "difficulty": 1,
+      "tags": ["relativity", "mass_energy"]
+    },
+    {
+      "id": "problem.phys.relativity.mass_energy.2",
+      "title": {"ru": "Масса по энергии покоя", "uk": "Маса за енергією спокою", "en": "Mass from rest energy"},
+      "statement": {
+        "ru": "Энергия покоя тела равна 1,8·10¹⁷ Дж. Найдите массу тела. Скорость света равна 3·10⁸ м/с. Ответ дайте в килограммах.",
+        "uk": "Енергія спокою тіла дорівнює 1,8·10¹⁷ Дж. Знайдіть масу тіла. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в кілограмах.",
+        "en": "The rest energy of a body is 1.8·10¹⁷ J. Find the mass of the body. The speed of light is 3·10⁸ m/s. Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-phys-relativity-mass-energy-2", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "E", "value": "1.8e17", "unit": "J"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "E", "label": {"ru": "Энергия покоя, Дж", "uk": "Енергія спокою, Дж", "en": "Rest energy, J"}, "min": "1e16", "max": "1e18", "step": "1e16"}
+      ],
+      "expected_answer": {"m": "2"},
+      "difficulty": 1,
+      "tags": ["relativity", "mass_energy"]
+    },
+    {
+      "id": "problem.phys.relativity.momentum.1",
+      "title": {"ru": "Релятивистский импульс тела", "uk": "Релятивістський імпульс тіла", "en": "Relativistic momentum"},
+      "statement": {
+        "ru": "Тело массой 1 кг движется со скоростью 1,8·10⁸ м/с. Найдите релятивистский импульс тела. Скорость света равна 3·10⁸ м/с. Ответ дайте в кг·м/с.",
+        "uk": "Тіло масою 1 кг рухається зі швидкістю 1,8·10⁸ м/с. Знайдіть релятивістський імпульс тіла. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в кг·м/с.",
+        "en": "A body of mass 1 kg moves at 1.8·10⁸ m/s. Find its relativistic momentum. The speed of light is 3·10⁸ m/s. Give the answer in kg·m/s."
+      },
+      "model": {"problem_id": "problem-phys-relativity-momentum-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса тела, кг", "uk": "Маса тіла, кг", "en": "Body mass, kg"}, "min": "0.1", "max": "10", "step": "0.1"},
+        {"symbol": "v", "label": {"ru": "Скорость тела, м/с", "uk": "Швидкість тіла, м/с", "en": "Body speed, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"}
+      ],
+      "expected_answer": {"p": "2.25e8"},
+      "difficulty": 2,
+      "tags": ["relativity", "momentum"]
+    },
+    {
+      "id": "problem.phys.relativity.velocity_addition.1",
+      "title": {"ru": "Релятивистское сложение скоростей", "uk": "Релятивістське додавання швидкостей", "en": "Relativistic velocity addition"},
+      "statement": {
+        "ru": "Космический корабль движется относительно Земли со скоростью 1,5·10⁸ м/с, а ракета стартует с корабля в том же направлении со скоростью 1,5·10⁸ м/с относительно корабля. Найдите скорость ракеты относительно Земли. Скорость света равна 3·10⁸ м/с. Ответ дайте в м/с.",
+        "uk": "Космічний корабель рухається відносно Землі зі швидкістю 1,5·10⁸ м/с, а ракета стартує з корабля в тому самому напрямку зі швидкістю 1,5·10⁸ м/с відносно корабля. Знайдіть швидкість ракети відносно Землі. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в м/с.",
+        "en": "A spaceship moves relative to Earth at 1.5·10⁸ m/s, and a rocket launches from it in the same direction at 1.5·10⁸ m/s relative to the ship. Find the rocket's speed relative to Earth. The speed of light is 3·10⁸ m/s. Give the answer in m/s."
+      },
+      "model": {"problem_id": "problem-phys-relativity-velocity-addition-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "u1", "value": "1.5e8", "unit": "m/s"}, {"symbol": "v", "value": "1.5e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "u"}], "equations": [], "requested_outputs": ["u"]},
+      "parameters": [
+        {"symbol": "u1", "label": {"ru": "Скорость ракеты относительно корабля, м/с", "uk": "Швидкість ракети відносно корабля, м/с", "en": "Rocket speed relative to the ship, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"},
+        {"symbol": "v", "label": {"ru": "Скорость корабля, м/с", "uk": "Швидкість корабля, м/с", "en": "Spaceship speed, m/s"}, "min": "0.3e8", "max": "2.7e8", "step": "0.3e8"}
+      ],
+      "expected_answer": {"u": "2.4e8"},
+      "difficulty": 3,
+      "tags": ["relativity", "velocity_addition"]
+    },
+    {
+      "id": "problem.phys.relativity.total_energy.1",
+      "title": {"ru": "Полная энергия по массе и импульсу", "uk": "Повна енергія за масою та імпульсом", "en": "Total energy from mass and momentum"},
+      "statement": {
+        "ru": "Тело массой 1 кг имеет импульс 1·10⁸ кг·м/с. Найдите полную релятивистскую энергию тела. Скорость света равна 3·10⁸ м/с. Ответ дайте в джоулях.",
+        "uk": "Тіло масою 1 кг має імпульс 1·10⁸ кг·м/с. Знайдіть повну релятивістську енергію тіла. Швидкість світла дорівнює 3·10⁸ м/с. Відповідь дайте в джоулях.",
+        "en": "A body of mass 1 kg has a momentum of 1·10⁸ kg·m/s. Find the total relativistic energy of the body. The speed of light is 3·10⁸ m/s. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-relativity-total-energy-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "p", "value": "1e8", "unit": "kg*m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса тела, кг", "uk": "Маса тіла, кг", "en": "Body mass, kg"}, "min": "0.5", "max": "5", "step": "0.5"},
+        {"symbol": "p", "label": {"ru": "Импульс тела, кг·м/с", "uk": "Імпульс тіла, кг·м/с", "en": "Body momentum, kg·m/s"}, "min": "0.5e8", "max": "5e8", "step": "0.5e8"}
+      ],
+      "expected_answer": {"E": "9.48683298050514e16"},
+      "difficulty": 3,
+      "tags": ["relativity", "total_energy"]
+    }
+  ]
+}

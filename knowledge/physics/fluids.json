@@ -1,0 +1,138 @@
+{
+  "package_id": "physics.fluids",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "fluids",
+  "source": "LUMEN physics wave 4A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.fluids.pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "fluids",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Давление силы на площадь",
+      "description": "Давление равно силе, делённой на площадь опоры: p = F / S.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила давления"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление"}
+      ],
+      "expression": "p = F / S",
+      "preconditions": ["F > 0", "S > 0"],
+      "constraints": ["S != 0"],
+      "inverse_forms": ["F = p * S", "S = F / p"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.fluids.pressure",
+      "explanation_data": {"formula": "p = F / S"},
+      "golden_examples": [
+        {"name": "Сила 600 Н на 0,002 м²", "inputs": {"F": 600, "S": "0.002"}, "expected": {"p": 300000}},
+        {"name": "Сила 100 Н на 0,5 м²", "inputs": {"F": 100, "S": "0.5"}, "expected": {"p": 200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.fluids.force_from_pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "fluids",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила давления через давление и площадь",
+      "description": "Сила давления равна произведению давления на площадь: F = p * S.",
+      "inputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила давления"}
+      ],
+      "expression": "F = p * S",
+      "preconditions": ["p > 0", "S > 0"],
+      "constraints": ["p != 0"],
+      "inverse_forms": ["p = F / S", "S = F / p"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.fluids.force_from_pressure",
+      "explanation_data": {"formula": "F = p * S"},
+      "golden_examples": [
+        {"name": "Давление 101325 Па на 1,5 м²", "inputs": {"p": 101325, "S": "1.5"}, "expected": {"F": "151987.5"}},
+        {"name": "Давление 200 Па на 0,5 м²", "inputs": {"p": 200, "S": "0.5"}, "expected": {"F": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.fluids.hydrostatic_pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "fluids",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Гидростатическое давление столба жидкости",
+      "description": "Давление столба жидкости равно rho * g * h.",
+      "inputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность жидкости"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота столба"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление столба жидкости"}
+      ],
+      "expression": "p = rho * g * h",
+      "preconditions": ["rho > 0", "g > 0", "h > 0"],
+      "constraints": ["g != 0", "h != 0"],
+      "inverse_forms": ["rho = p / (g * h)", "g = p / (rho * h)", "h = p / (rho * g)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.fluids.hydrostatic_pressure",
+      "explanation_data": {"formula": "p = rho * g * h"},
+      "golden_examples": [
+        {"name": "Вода: 1000 кг/м³, 9,8 м/с², 10 м", "inputs": {"rho": 1000, "g": "9.8", "h": 10}, "expected": {"p": 98000}},
+        {"name": "Вода: 1000 кг/м³, 10 м/с², 2 м", "inputs": {"rho": 1000, "g": 10, "h": 2}, "expected": {"p": 20000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.fluids.archimedes_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "fluids",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила Архимеда",
+      "description": "Выталкивающая сила равна весу вытесненной жидкости: F_A = rho * g * V.",
+      "inputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность жидкости"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём вытесненной жидкости"}
+      ],
+      "outputs": [
+        {"symbol": "F_A", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила Архимеда"}
+      ],
+      "expression": "F_A = rho * g * V",
+      "preconditions": ["rho > 0", "g > 0", "V > 0"],
+      "constraints": ["g != 0", "V != 0"],
+      "inverse_forms": ["rho = F_A / (g * V)", "g = F_A / (rho * V)", "V = F_A / (rho * g)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.fluids.archimedes_force",
+      "explanation_data": {"formula": "F_A = rho * g * V"},
+      "golden_examples": [
+        {"name": "Вода: 1000 кг/м³, 9,8 м/с², 0,002 м³", "inputs": {"rho": 1000, "g": "9.8", "V": "0.002"}, "expected": {"F_A": "19.6"}},
+        {"name": "Вода: 1000 кг/м³, 10 м/с², 0,5 м³", "inputs": {"rho": 1000, "g": 10, "V": "0.5"}, "expected": {"F_A": 5000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -318,6 +318,160 @@
           { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "math.geometry.circle_diameter",
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "title": {
+        "ru": "Диаметр окружности",
+        "uk": "Діаметр кола",
+        "en": "Diameter of a circle"
+      },
+      "short": {
+        "ru": "Диаметр вдвое больше радиуса.",
+        "uk": "Діаметр удвічі більший за радіус.",
+        "en": "The diameter is twice the radius."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим диаметр окружности по радиусу {r}: {result_symbol} = 2 · r.",
+          "uk": "Знаходимо діаметр кола за радіусом {r}: {result_symbol} = 2 · r.",
+          "en": "Find the circle diameter from the radius {r}: {result_symbol} = 2 · r."
+        },
+        "why": {
+          "ru": "Диаметр проходит через центр и состоит из двух радиусов, поэтому d = 2·r.",
+          "uk": "Діаметр проходить через центр і складається з двох радіусів, тому d = 2·r.",
+          "en": "The diameter passes through the center and consists of two radii, so d = 2·r."
+        },
+        "formula": "d = 2 · r",
+        "substitution": "2 · {r} = {result_value}",
+        "result": {
+          "ru": "Диаметр окружности равен {result_value}.",
+          "uk": "Діаметр кола дорівнює {result_value}.",
+          "en": "The circle diameter is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему диаметр — это два радиуса.",
+          "uk": "Чому діаметр — це два радіуси.",
+          "en": "Why the diameter is two radii."
+        },
+        "micro_steps": [
+          { "ru": "Радиус соединяет центр с точкой окружности.", "uk": "Радіус сполучає центр із точкою кола.", "en": "A radius joins the center to a point of the circle." },
+          { "ru": "Диаметр — отрезок через центр между двумя точками окружности.", "uk": "Діаметр — відрізок через центр між двома точками кола.", "en": "A diameter is a segment through the center between two points of the circle." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.rectangle_diagonal",
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "title": { "ru": "Диагональ прямоугольника", "uk": "Діагональ прямокутника", "en": "Diagonal of a rectangle" },
+      "short": {
+        "ru": "Диагональ находится по теореме Пифагора: d = √(a² + b²).",
+        "uk": "Діагональ знаходиться за теоремою Піфагора: d = √(a² + b²).",
+        "en": "The diagonal follows from the Pythagorean theorem: d = √(a² + b²)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим диагональ прямоугольника по сторонам {a} и {b}: {result_symbol} = √(a² + b²).",
+          "uk": "Знаходимо діагональ прямокутника за сторонами {a} і {b}: {result_symbol} = √(a² + b²).",
+          "en": "Find the rectangle diagonal from the sides {a} and {b}: {result_symbol} = √(a² + b²)."
+        },
+        "why": {
+          "ru": "Диагональ делит прямоугольник на два прямоугольных треугольника со сторонами-катетами a и b, поэтому d² = a² + b².",
+          "uk": "Діагональ ділить прямокутник на два прямокутні трикутники з катетами a і b, тому d² = a² + b².",
+          "en": "The diagonal splits the rectangle into two right triangles with legs a and b, so d² = a² + b²."
+        },
+        "formula": "d = √(a² + b²)",
+        "substitution": "√({a}² + {b}²) = {result_value}",
+        "result": {
+          "ru": "Диагональ прямоугольника равна {result_value}.",
+          "uk": "Діагональ прямокутника дорівнює {result_value}.",
+          "en": "The rectangle diagonal is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему диагональ прямоугольника — это гипотенуза." ,
+          "uk": "Чому діагональ прямокутника — це гіпотенуза.",
+          "en": "Why the rectangle diagonal is a hypotenuse."
+        },
+        "micro_steps": [
+          {
+            "ru": "Диагональ соединяет противоположные вершины прямоугольника.",
+            "uk": "Діагональ сполучає протилежні вершини прямокутника.",
+            "en": "The diagonal joins opposite vertices of the rectangle."
+          },
+          {
+            "ru": "Углы прямоугольника прямые, поэтому диагональ — гипотенуза треугольника с катетами a и b.",
+            "uk": "Кути прямокутника прямі, тому діагональ — гіпотенуза трикутника з катетами a і b.",
+            "en": "The rectangle angles are right, so the diagonal is the hypotenuse of a triangle with legs a and b."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.tangent_length",
+      "domain": "mathematics",
+      "topic": "geometry_planimetry",
+      "title": { "ru": "Касательная к окружности", "uk": "Дотична до кола", "en": "Tangent to a circle" },
+      "short": {
+        "ru": "Касательная перпендикулярна радиусу: PT = √(OP² − r²).",
+        "uk": "Дотична перпендикулярна радіусу: PT = √(OP² − r²).",
+        "en": "The tangent is perpendicular to the radius: PT = √(OP² − r²)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим длину касательной PT при радиусе {r} и расстоянии {OP}: {result_symbol} = √(OP² − r²).",
+          "uk": "Знаходимо довжину дотичної PT при радіусі {r} і відстані {OP}: {result_symbol} = √(OP² − r²).",
+          "en": "Find the tangent length PT for radius {r} and distance {OP}: {result_symbol} = √(OP² − r²)."
+        },
+        "why": {
+          "ru": "Радиус в точку касания перпендикулярен касательной, поэтому треугольник OPT прямоугольный с гипотенузой OP.",
+          "uk": "Радіус у точку дотику перпендикулярний дотичній, тому трикутник OPT прямокутний з гіпотенузою OP.",
+          "en": "The radius to the tangency point is perpendicular to the tangent, so triangle OPT is right with hypotenuse OP."
+        },
+        "formula": "PT = √(OP² − r²)",
+        "substitution": "√({OP}² − {r}²) = {result_value}",
+        "result": {
+          "ru": "Длина касательной равна {result_value}.",
+          "uk": "Довжина дотичної дорівнює {result_value}.",
+          "en": "The tangent length is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему касательная считается по теореме Пифагора.",
+          "uk": "Чому дотична обчислюється за теоремою Піфагора.",
+          "en": "Why the tangent is computed with the Pythagorean theorem."
+        },
+        "micro_steps": [
+          {
+            "ru": "Радиус OT перпендикулярен касательной PT в точке касания.",
+            "uk": "Радіус OT перпендикулярний дотичній PT у точці дотику.",
+            "en": "Radius OT is perpendicular to tangent PT at the point of tangency."
+          },
+          {
+            "ru": "В прямоугольном треугольнике OPT гипотенуза — OP, катеты — r и PT.",
+            "uk": "У прямокутному трикутнику OPT гіпотенуза — OP, катети — r і PT.",
+            "en": "In the right triangle OPT the hypotenuse is OP and the legs are r and PT."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
     }
   ]
 }

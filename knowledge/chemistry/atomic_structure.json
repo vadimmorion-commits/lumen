@@ -1,0 +1,43 @@
+{
+  "package_id": "chemistry.atomic_structure",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "atomic_structure",
+  "source": "LUMEN chemistry wave 5C",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.atomic_structure.mass_number",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "atomic_structure",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Массовое число атома",
+      "description": "Массовое число равно сумме числа протонов и числа нейтронов в ядре: A = Z + N.",
+      "inputs": [
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Число протонов (зарядовое число)"},
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число нейтронов"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "1", "description": "Массовое число"}
+      ],
+      "expression": "A = Z + N",
+      "preconditions": ["Z > 0", "N > 0"],
+      "constraints": ["Z > 0", "N > 0"],
+      "inverse_forms": ["Z = A - N", "N = A - Z"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.atomic_structure.mass_number",
+      "explanation_data": {"formula": "A = Z + N"},
+      "golden_examples": [
+        {"name": "Углерод-12: Z = 6, N = 6 → A = 12", "inputs": {"Z": 6, "N": 6}, "expected": {"A": 12}},
+        {"name": "Натрий-23: Z = 11, N = 12 → A = 23", "inputs": {"Z": 11, "N": 12}, "expected": {"A": 23}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5C",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

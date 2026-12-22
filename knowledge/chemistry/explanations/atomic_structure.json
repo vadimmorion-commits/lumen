@@ -1,0 +1,34 @@
+{
+  "package_id": "chemistry.explanations.atomic_structure",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "atomic_structure",
+  "source": "LUMEN chemistry explanations wave 5C",
+  "templates": [
+    {
+      "key": "chemistry.atomic_structure.mass_number", "domain": "chemistry", "topic": "atomic_structure",
+      "angles": {
+        "plain": { "ru": "Ядро атома собрано из протонов и нейтронов. Массовое число A — это сколько всего частиц в ядре: число протонов Z плюс число нейтронов N. При Z = {Z} и N = {N} это Z + N.", "uk": "Ядро атома зібране з протонів і нейтронів. Масове число A — це скільки всього частинок у ядрі: кількість протонів Z плюс кількість нейтронів N. За Z = {Z} й N = {N} це Z + N.", "en": "A nucleus is built from protons and neutrons. The mass number A is the total number of particles in the nucleus: protons Z plus neutrons N. At Z = {Z} and N = {N} it is Z + N." },
+        "why": { "ru": "Массовое число — верхний индекс в записи нуклида (например, ¹²C). Оно равно сумме протонов и нейтронов: A = Z + N.", "uk": "Масове число — верхній індекс у записі нукліда (наприклад, ¹²C). Воно дорівнює сумі протонів і нейтронів: A = Z + N.", "en": "The mass number is the superscript in nuclide notation (e.g. ¹²C). It equals the sum of protons and neutrons: A = Z + N." }
+      },
+      "title": { "ru": "Массовое число атома", "uk": "Масове число атома", "en": "Mass number of an atom" },
+      "short": { "ru": "Массовое число: A = Z + N.", "uk": "Масове число: A = Z + N.", "en": "Mass number: A = Z + N." },
+      "detailed": {
+        "what": { "ru": "Находим массовое число ядра: {result_symbol} = Z + N.", "uk": "Знаходимо масове число ядра: {result_symbol} = Z + N.", "en": "Find the mass number of the nucleus: {result_symbol} = Z + N." },
+        "why": { "ru": "Массовое число равно общему числу нуклонов — протонов и нейтронов — в ядре атома.", "uk": "Масове число дорівнює загальній кількості нуклонів — протонів і нейтронів — у ядрі атома.", "en": "The mass number equals the total number of nucleons — protons and neutrons — in the atomic nucleus." },
+        "formula": "A = Z + N",
+        "substitution": "{Z} + {N} = {result_value}",
+        "result": { "ru": "Массовое число равно {result_value}.", "uk": "Масове число дорівнює {result_value}.", "en": "The mass number is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Из чего складывается массовое число.", "uk": "З чого складається масове число.", "en": "What the mass number is made of." },
+        "micro_steps": [
+          { "ru": "Z — число протонов, N — число нейтронов.", "uk": "Z — кількість протонів, N — кількість нейтронів.", "en": "Z is the proton count, N the neutron count." },
+          { "ru": "Оба вида частиц — нуклоны, поэтому A = Z + N.", "uk": "Обидва види частинок — нуклони, тому A = Z + N.", "en": "Both particle types are nucleons, so A = Z + N." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

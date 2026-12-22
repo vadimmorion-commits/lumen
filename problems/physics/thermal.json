@@ -1,0 +1,151 @@
+{
+  "package_id": "physics.thermal.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermal",
+  "source": "LUMEN physics problem corpus, wave 4B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.thermal.heat.1",
+      "title": {"ru": "Нагревание воды", "uk": "Нагрівання води", "en": "Heating water"},
+      "statement": {
+        "ru": "Какое количество теплоты нужно, чтобы нагреть 2 кг воды на 10 К? Удельная теплоёмкость воды 4200 Дж/(кг·К). Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти потрібно, щоб нагріти 2 кг води на 10 К? Питома теплоємність води 4200 Дж/(кг·К). Відповідь дайте в джоулях.",
+        "en": "How much heat is needed to warm 2 kg of water by 10 K? The specific heat of water is 4200 J/(kg·K). Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-heat-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "c", "label": {"ru": "Удельная теплоёмкость, Дж/(кг·К)", "uk": "Питома теплоємність, Дж/(кг·К)", "en": "Specific heat, J/(kg·K)"}, "min": "460", "max": "4200", "step": "10"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "50", "step": "0.1"},
+        {"symbol": "dT", "label": {"ru": "Изменение температуры, К", "uk": "Зміна температури, К", "en": "Temperature change, K"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"Q": "84000"},
+      "difficulty": 1,
+      "tags": ["thermal", "heat_quantity"]
+    },
+    {
+      "id": "problem.phys.thermal.heat.2",
+      "title": {"ru": "Нагревание воды", "uk": "Нагрівання води", "en": "Heating water"},
+      "statement": {
+        "ru": "Какое количество теплоты нужно, чтобы нагреть 1,5 кг воды на 80 К? Удельная теплоёмкость воды 4200 Дж/(кг·К). Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти потрібно, щоб нагріти 1,5 кг води на 80 К? Питома теплоємність води 4200 Дж/(кг·К). Відповідь дайте в джоулях.",
+        "en": "How much heat is needed to warm 1.5 kg of water by 80 K? The specific heat of water is 4200 J/(kg·K). Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-heat-2", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "m", "value": "1.5", "unit": "kg"}, {"symbol": "dT", "value": 80, "unit": "K"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "c", "label": {"ru": "Удельная теплоёмкость, Дж/(кг·К)", "uk": "Питома теплоємність, Дж/(кг·К)", "en": "Specific heat, J/(kg·K)"}, "min": "460", "max": "4200", "step": "10"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "50", "step": "0.1"},
+        {"symbol": "dT", "label": {"ru": "Изменение температуры, К", "uk": "Зміна температури, К", "en": "Temperature change, K"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"Q": "504000"},
+      "difficulty": 1,
+      "tags": ["thermal", "heat_quantity"]
+    },
+    {
+      "id": "problem.phys.thermal.melting.1",
+      "title": {"ru": "Плавление льда", "uk": "Плавлення льоду", "en": "Melting ice"},
+      "statement": {
+        "ru": "Какое количество теплоты нужно, чтобы полностью расплавить 2 кг льда при температуре плавления? Удельная теплота плавления льда 330 000 Дж/кг. Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти потрібно, щоб повністю розплавити 2 кг льоду за температури плавлення? Питома теплота плавлення льоду 330 000 Дж/кг. Відповідь дайте в джоулях.",
+        "en": "How much heat is needed to melt 2 kg of ice at its melting point? The specific heat of melting of ice is 330 000 J/kg. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-melting-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 330000, "unit": "J/kg"}, {"symbol": "m", "value": 2, "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "lambda", "label": {"ru": "Удельная теплота плавления, Дж/кг", "uk": "Питома теплота плавлення, Дж/кг", "en": "Specific heat of melting, J/kg"}, "min": "10000", "max": "400000", "step": "1000"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "100", "step": "0.1"}
+      ],
+      "expected_answer": {"Q": "660000"},
+      "difficulty": 1,
+      "tags": ["thermal", "melting"]
+    },
+    {
+      "id": "problem.phys.thermal.melting.2",
+      "title": {"ru": "Плавление вещества", "uk": "Плавлення речовини", "en": "Melting a substance"},
+      "statement": {
+        "ru": "Какое количество теплоты нужно, чтобы расплавить 0,4 кг вещества при температуре плавления? Удельная теплота плавления вещества 250 000 Дж/кг. Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти потрібно, щоб розплавити 0,4 кг речовини за температури плавлення? Питома теплота плавлення речовини 250 000 Дж/кг. Відповідь дайте в джоулях.",
+        "en": "How much heat is needed to melt 0.4 kg of a substance at its melting point? Its specific heat of melting is 250 000 J/kg. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-melting-2", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda", "value": 250000, "unit": "J/kg"}, {"symbol": "m", "value": "0.4", "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "lambda", "label": {"ru": "Удельная теплота плавления, Дж/кг", "uk": "Питома теплота плавлення, Дж/кг", "en": "Specific heat of melting, J/kg"}, "min": "10000", "max": "400000", "step": "1000"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "100", "step": "0.1"}
+      ],
+      "expected_answer": {"Q": "100000"},
+      "difficulty": 1,
+      "tags": ["thermal", "melting"]
+    },
+    {
+      "id": "problem.phys.thermal.heat.3",
+      "title": {"ru": "Масса воды по теплоте нагревания", "uk": "Маса води за теплотою нагрівання", "en": "Mass of water from the heat of heating"},
+      "statement": {
+        "ru": "При нагревании воды на 10 К было затрачено 84 000 Дж теплоты. Какова масса воды? Удельная теплоёмкость воды 4200 Дж/(кг·К). Ответ дайте в килограммах.",
+        "uk": "Під час нагрівання води на 10 К було витрачено 84 000 Дж теплоти. Яка маса води? Питома теплоємність води 4200 Дж/(кг·К). Відповідь дайте в кілограмах.",
+        "en": "Heating water by 10 K required 84,000 J of heat. What is the mass of the water? The specific heat of water is 4200 J/(kg·K). Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-phys-thermal-heat-3", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 84000, "unit": "J"}, {"symbol": "c", "value": 4200, "unit": "J/(kg*K)"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Количество теплоты, Дж", "uk": "Кількість теплоти, Дж", "en": "Heat, J"}, "min": "1000", "max": "10000000", "step": "1000"},
+        {"symbol": "c", "label": {"ru": "Удельная теплоёмкость, Дж/(кг·К)", "uk": "Питома теплоємність, Дж/(кг·К)", "en": "Specific heat, J/(kg·K)"}, "min": "460", "max": "4200", "step": "10"},
+        {"symbol": "dT", "label": {"ru": "Изменение температуры, К", "uk": "Зміна температури, К", "en": "Temperature change, K"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"m": "2"},
+      "difficulty": 2,
+      "tags": ["thermal", "heat_quantity", "inverse"]
+    },
+    {
+      "id": "problem.phys.thermal.heat.4",
+      "title": {"ru": "Удельная теплоёмкость вещества", "uk": "Питома теплоємність речовини", "en": "Specific heat of a substance"},
+      "statement": {
+        "ru": "Для нагревания 2 кг вещества на 10 К потребовалось 84 000 Дж теплоты. Найдите удельную теплоёмкость вещества. Ответ дайте в Дж/(кг·К).",
+        "uk": "Для нагрівання 2 кг речовини на 10 К знадобилося 84 000 Дж теплоти. Знайдіть питому теплоємність речовини. Відповідь дайте в Дж/(кг·К).",
+        "en": "Heating 2 kg of a substance by 10 K took 84,000 J of heat. Find the specific heat of the substance. Give the answer in J/(kg·K)."
+      },
+      "model": {"problem_id": "problem-phys-thermal-heat-4", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 84000, "unit": "J"}, {"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "dT", "value": 10, "unit": "K"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Количество теплоты, Дж", "uk": "Кількість теплоти, Дж", "en": "Heat, J"}, "min": "1000", "max": "10000000", "step": "1000"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "50", "step": "0.1"},
+        {"symbol": "dT", "label": {"ru": "Изменение температуры, К", "uk": "Зміна температури, К", "en": "Temperature change, K"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"c": "4200"},
+      "difficulty": 2,
+      "tags": ["thermal", "heat_quantity", "inverse"]
+    },
+    {
+      "id": "problem.phys.thermal.combustion.1",
+      "title": {"ru": "Сгорание каменного угля", "uk": "Згоряння кам'яного вугілля", "en": "Burning coal"},
+      "statement": {
+        "ru": "Какое количество теплоты выделится при полном сгорании 2 кг каменного угля? Удельная теплота сгорания угля 29 000 000 Дж/кг. Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти виділиться під час повного згоряння 2 кг кам'яного вугілля? Питома теплота згоряння вугілля 29 000 000 Дж/кг. Відповідь дайте в джоулях.",
+        "en": "How much heat is released when 2 kg of coal burns completely? The specific heat of combustion of coal is 29,000,000 J/kg. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-combustion-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": 29000000, "unit": "J/kg"}, {"symbol": "m", "value": 2, "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "q", "label": {"ru": "Удельная теплота сгорания, Дж/кг", "uk": "Питома теплота згоряння, Дж/кг", "en": "Specific heat of combustion, J/kg"}, "min": "1000000", "max": "50000000", "step": "1000000"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "100", "step": "0.1"}
+      ],
+      "expected_answer": {"Q": "58000000"},
+      "difficulty": 1,
+      "tags": ["thermal", "combustion"]
+    },
+    {
+      "id": "problem.phys.thermal.vaporization.1",
+      "title": {"ru": "Парообразование воды", "uk": "Пароутворення води", "en": "Vaporization of water"},
+      "statement": {
+        "ru": "Какое количество теплоты нужно, чтобы превратить 0,5 кг воды при температуре кипения в пар? Удельная теплота парообразования воды 2 260 000 Дж/кг. Ответ дайте в джоулях.",
+        "uk": "Яку кількість теплоти потрібно, щоб перетворити 0,5 кг води за температури кипіння на пару? Питома теплота пароутворення води 2 260 000 Дж/кг. Відповідь дайте в джоулях.",
+        "en": "How much heat is needed to turn 0.5 kg of water at its boiling point into steam? The specific heat of vaporization of water is 2,260,000 J/kg. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-thermal-vaporization-1", "domain": "physics", "topic": "thermal", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": 2260000, "unit": "J/kg"}, {"symbol": "m", "value": "0.5", "unit": "kg"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Удельная теплота парообразования, Дж/кг", "uk": "Питома теплота пароутворення, Дж/кг", "en": "Specific heat of vaporization, J/kg"}, "min": "100000", "max": "3000000", "step": "10000"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.1", "max": "100", "step": "0.1"}
+      ],
+      "expected_answer": {"Q": "1130000"},
+      "difficulty": 1,
+      "tags": ["thermal", "vaporization"]
+    }
+  ]
+}

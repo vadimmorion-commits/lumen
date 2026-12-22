@@ -353,6 +353,69 @@
       "expected_min_steps": 1,
       "expected_max_steps": 1,
       "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.circle_diameter",
+      "description": "Диаметр окружности по радиусу: d = 2*r",
+      "model": {
+        "problem_id": "golden-plan-circle-diameter",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "basic",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 5 }],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "d": "10" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.circle_diameter"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.rectangle_diagonal",
+      "description": "Диагональ прямоугольника по теореме Пифагора d = sqrt(a^2 + b^2)",
+      "model": {
+        "problem_id": "golden-plan-rectangle-diagonal",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "basic",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 6 }, { "symbol": "b", "value": 8 }],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "d": "10" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.rectangle_diagonal"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "plan.tangent_length",
+      "description": "Длина касательной PT = sqrt(OP^2 - r^2)",
+      "model": {
+        "problem_id": "golden-plan-tangent-length",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "basic",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 6 }, { "symbol": "OP", "value": 10 }],
+        "unknowns": [{ "symbol": "PT" }],
+        "equations": [],
+        "requested_outputs": ["PT"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "PT": "8" }],
+      "required_rule_ids": ["mathematics.geometry.planimetry.tangent_length"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

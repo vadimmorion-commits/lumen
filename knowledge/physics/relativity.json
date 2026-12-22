@@ -1,0 +1,223 @@
+{
+  "package_id": "physics.relativity",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "relativity",
+  "source": "LUMEN physics wave 8",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.relativity.time_dilation",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Замедление времени",
+      "description": "Собственное время движущегося объекта меньше времени покоящегося наблюдателя: Delta_t = Delta_t0 / sqrt(1 - (v/c)^2).",
+      "inputs": [
+        {"symbol": "Delta_t0", "type": "scalar", "dimension": "time", "description": "Собственное время (в движущейся системе отсчёта)"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость движения"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "Delta_t", "type": "scalar", "dimension": "time", "description": "Время в неподвижной системе отсчёта"}
+      ],
+      "expression": "Delta_t = Delta_t0 / sqrt(1 - (v / c) ^ 2)",
+      "preconditions": ["Delta_t0 > 0", "v > 0", "c > 0", "v < c"],
+      "constraints": ["Delta_t > 0", "Delta_t != 0", "c != 0", "1 - (Delta_t0 / Delta_t) ^ 2 > 0"],
+      "inverse_forms": [
+        "Delta_t0 = Delta_t * sqrt(1 - (v / c) ^ 2)",
+        "v = c * sqrt(1 - (Delta_t0 / Delta_t) ^ 2)",
+        "c = v / sqrt(1 - (Delta_t0 / Delta_t) ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.time_dilation",
+      "explanation_data": {"formula": "Delta_t = Delta_t0 / sqrt(1 - (v/c)^2)"},
+      "golden_examples": [
+        {"name": "v = 0,6c, Delta_t0 = 4 с", "inputs": {"Delta_t0": 4, "v": "0.6", "c": 1}, "expected": {"Delta_t": 5}},
+        {"name": "v = 0,8c, Delta_t0 = 6 с", "inputs": {"Delta_t0": 6, "v": "0.8", "c": 1}, "expected": {"Delta_t": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.relativity.length_contraction",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сокращение длины",
+      "description": "Длина движущегося тела вдоль направления движения меньше собственной длины: l = l0 * sqrt(1 - (v/c)^2).",
+      "inputs": [
+        {"symbol": "l0", "type": "scalar", "dimension": "length", "description": "Собственная длина тела в его системе отсчёта"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость движения"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "l", "type": "scalar", "dimension": "length", "description": "Длина в неподвижной системе отсчёта"}
+      ],
+      "expression": "l = l0 * sqrt(1 - (v / c) ^ 2)",
+      "preconditions": ["l0 > 0", "v > 0", "c > 0", "v < c"],
+      "constraints": ["l > 0", "l0 != 0", "c != 0", "1 - (l / l0) ^ 2 > 0"],
+      "inverse_forms": [
+        "l0 = l / sqrt(1 - (v / c) ^ 2)",
+        "v = c * sqrt(1 - (l / l0) ^ 2)",
+        "c = v / sqrt(1 - (l / l0) ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.length_contraction",
+      "explanation_data": {"formula": "l = l0 * sqrt(1 - (v/c)^2)"},
+      "golden_examples": [
+        {"name": "l0 = 10 м, v = 0,6c", "inputs": {"l0": 10, "v": "0.6", "c": 1}, "expected": {"l": 8}},
+        {"name": "l0 = 20 м, v = 0,8c", "inputs": {"l0": 20, "v": "0.8", "c": 1}, "expected": {"l": 12}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.relativity.mass_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Эквивалентность массы и энергии",
+      "description": "Энергия покоя тела равна его массе, умноженной на квадрат скорости света: E = m * c^2.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса тела"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия покоя"}
+      ],
+      "expression": "E = m * c ^ 2",
+      "preconditions": ["m > 0", "c > 0"],
+      "constraints": ["m != 0", "c != 0", "E > 0"],
+      "inverse_forms": ["m = E / c ^ 2", "c = sqrt(E / m)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.mass_energy",
+      "explanation_data": {"formula": "E = m * c^2"},
+      "golden_examples": [
+        {"name": "m = 2 кг, c = 3", "inputs": {"m": 2, "c": 3}, "expected": {"E": 18}},
+        {"name": "m = 5 кг, c = 2", "inputs": {"m": 5, "c": 2}, "expected": {"E": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.relativity.relativistic_momentum",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Релятивистский импульс",
+      "description": "Импульс тела с учётом релятивистского эффекта: p = m * v / sqrt(1 - (v/c)^2).",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса тела"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость тела"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass*length/time", "description": "Релятивистский импульс"}
+      ],
+      "expression": "p = m * v / sqrt(1 - (v / c) ^ 2)",
+      "preconditions": ["m > 0", "v > 0", "c > 0", "v < c"],
+      "constraints": ["p > 0", "v != 0", "c != 0", "p ^ 2 - (m * v) ^ 2 > 0"],
+      "inverse_forms": [
+        "m = p * sqrt(1 - (v / c) ^ 2) / v",
+        "v = p / sqrt(m ^ 2 + (p / c) ^ 2)",
+        "c = v * p / sqrt(p ^ 2 - (m * v) ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.relativistic_momentum",
+      "explanation_data": {"formula": "p = m * v / sqrt(1 - (v/c)^2)"},
+      "golden_examples": [
+        {"name": "m = 1 кг, v = 0,6c", "inputs": {"m": 1, "v": "0.6", "c": 1}, "expected": {"p": "0.75"}},
+        {"name": "m = 2 кг, v = 0,6c", "inputs": {"m": 2, "v": "0.6", "c": 1}, "expected": {"p": "1.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.relativity.velocity_addition",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Релятивистское сложение скоростей",
+      "description": "Скорость тела в неподвижной системе при сложении скоростей в СТО: u = (u1 + v) / (1 + u1 * v / c^2).",
+      "inputs": [
+        {"symbol": "u1", "type": "scalar", "dimension": "length/time", "description": "Скорость тела в движущейся системе отсчёта"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость движущейся системы отсчёта"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "u", "type": "scalar", "dimension": "length/time", "description": "Скорость тела в неподвижной системе отсчёта"}
+      ],
+      "expression": "u = (u1 + v) / (1 + u1 * v / c ^ 2)",
+      "preconditions": ["u1 > 0", "v > 0", "c > 0", "u1 < c", "v < c"],
+      "constraints": ["u > 0", "c != 0", "u1 + v - u > 0", "1 - u * u1 / c ^ 2 > 0", "1 - u * v / c ^ 2 > 0"],
+      "inverse_forms": [
+        "v = (u - u1) / (1 - u * u1 / c ^ 2)",
+        "u1 = (u - v) / (1 - u * v / c ^ 2)",
+        "c = sqrt(u * u1 * v / (u1 + v - u))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.velocity_addition",
+      "explanation_data": {"formula": "u = (u1 + v) / (1 + u1*v/c^2)"},
+      "golden_examples": [
+        {"name": "u1 = 0,5c, v = 0,5c", "inputs": {"u1": "0.5", "v": "0.5", "c": 1}, "expected": {"u": "0.8"}},
+        {"name": "u1 = 1, v = 1, c = 2", "inputs": {"u1": 1, "v": 1, "c": 2}, "expected": {"u": "1.6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.relativity.total_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "relativity",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Полная релятивистская энергия",
+      "description": "Полная энергия свободного тела связана с его импульсом и массой: E = sqrt((m * c^2)^2 + (p * c)^2).",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса тела"},
+        {"symbol": "p", "type": "scalar", "dimension": "mass*length/time", "description": "Импульс тела"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Полная энергия тела"}
+      ],
+      "expression": "E = sqrt((m * c ^ 2) ^ 2 + (p * c) ^ 2)",
+      "preconditions": ["m > 0", "p > 0", "c > 0"],
+      "constraints": ["E > 0", "E ^ 2 - (p * c) ^ 2 > 0", "E ^ 2 - (m * c ^ 2) ^ 2 > 0"],
+      "inverse_forms": [
+        "m = sqrt(E ^ 2 - (p * c) ^ 2) / c ^ 2",
+        "p = sqrt(E ^ 2 - (m * c ^ 2) ^ 2) / c",
+        "c = sqrt((sqrt(p ^ 4 + 4 * m ^ 2 * E ^ 2) - p ^ 2) / (2 * m ^ 2))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.relativity.total_energy",
+      "explanation_data": {"formula": "E = sqrt((m*c^2)^2 + (p*c)^2)"},
+      "golden_examples": [
+        {"name": "m = 2 кг, p = 3, c = 1", "inputs": {"m": 2, "p": 3, "c": 1}, "expected": {"E": "3.60555127546399"}},
+        {"name": "m = 3 кг, p = 4, c = 1", "inputs": {"m": 3, "p": 4, "c": 1}, "expected": {"E": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 8",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

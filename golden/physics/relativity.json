@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "id": "phys.relativity.time_dilation.1",
+      "description": "Замедление времени: Delta_t0 = 4 с, v = 1,8·10⁸ м/с → 5 с",
+      "model": {"problem_id": "golden-phys-relativity-time-dilation-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "Delta_t0", "value": 4, "unit": "s"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "Delta_t"}], "equations": [], "requested_outputs": ["Delta_t"]},
+      "expected_status": "verified", "expected_answers": [{"Delta_t": "5"}],
+      "required_rule_ids": ["physics.relativity.time_dilation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.time_dilation.inverse_v",
+      "description": "Скорость по замедлению времени: Delta_t0 = 4 с, Delta_t = 5 с, c = 3·10⁸ м/с → 1,8·10⁸ м/с",
+      "model": {"problem_id": "golden-phys-relativity-time-dilation-inverse-v", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "Delta_t0", "value": 4, "unit": "s"}, {"symbol": "Delta_t", "value": 5, "unit": "s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "expected_status": "verified", "expected_answers": [{"v": "1.8e8"}],
+      "required_rule_ids": ["physics.relativity.time_dilation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.length_contraction.1",
+      "description": "Сокращение длины: l0 = 10 м, v = 1,8·10⁸ м/с → 8 м",
+      "model": {"problem_id": "golden-phys-relativity-length-contraction-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "l0", "value": 10, "unit": "m"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "l"}], "equations": [], "requested_outputs": ["l"]},
+      "expected_status": "verified", "expected_answers": [{"l": "8"}],
+      "required_rule_ids": ["physics.relativity.length_contraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.length_contraction.inverse_l0",
+      "description": "Собственная длина: l = 8 м, v = 1,8·10⁸ м/с → 10 м",
+      "model": {"problem_id": "golden-phys-relativity-length-contraction-inverse-l0", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "l", "value": 8, "unit": "m"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "l0"}], "equations": [], "requested_outputs": ["l0"]},
+      "expected_status": "verified", "expected_answers": [{"l0": "10"}],
+      "required_rule_ids": ["physics.relativity.length_contraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.mass_energy.1",
+      "description": "Энергия покоя: m = 2 кг, c = 3·10⁸ м/с → 1,8·10¹⁷ Дж",
+      "model": {"problem_id": "golden-phys-relativity-mass-energy-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "1.8e17"}],
+      "required_rule_ids": ["physics.relativity.mass_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.mass_energy.inverse_m",
+      "description": "Масса по энергии покоя: E = 1,8·10¹⁷ Дж, c = 3·10⁸ м/с → 2 кг",
+      "model": {"problem_id": "golden-phys-relativity-mass-energy-inverse-m", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "E", "value": "1.8e17", "unit": "J"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "2"}],
+      "required_rule_ids": ["physics.relativity.mass_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.momentum.1",
+      "description": "Релятивистский импульс: m = 1 кг, v = 1,8·10⁸ м/с → 2,25·10⁸ кг·м/с",
+      "model": {"problem_id": "golden-phys-relativity-momentum-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "2.25e8"}],
+      "required_rule_ids": ["physics.relativity.relativistic_momentum"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.momentum.inverse_c",
+      "description": "Скорость света по импульсу: m = 1 кг, v = 1,8·10⁸ м/с, p = 2,25·10⁸ → 3·10⁸ м/с",
+      "model": {"problem_id": "golden-phys-relativity-momentum-inverse-c", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "v", "value": "1.8e8", "unit": "m/s"}, {"symbol": "p", "value": "2.25e8", "unit": "kg*m/s"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "3e8"}],
+      "required_rule_ids": ["physics.relativity.relativistic_momentum"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.velocity_addition.1",
+      "description": "Сложение скоростей: u1 = 1,5·10⁸ м/с, v = 1,5·10⁸ м/с → 2,4·10⁸ м/с",
+      "model": {"problem_id": "golden-phys-relativity-velocity-addition-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "u1", "value": "1.5e8", "unit": "m/s"}, {"symbol": "v", "value": "1.5e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "u"}], "equations": [], "requested_outputs": ["u"]},
+      "expected_status": "verified", "expected_answers": [{"u": "2.4e8"}],
+      "required_rule_ids": ["physics.relativity.velocity_addition"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.velocity_addition.inverse_v",
+      "description": "Скорость системы отсчёта: u = 2,4·10⁸ м/с, u1 = 1,5·10⁸ м/с → 1,5·10⁸ м/с",
+      "model": {"problem_id": "golden-phys-relativity-velocity-addition-inverse-v", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "u", "value": "2.4e8", "unit": "m/s"}, {"symbol": "u1", "value": "1.5e8", "unit": "m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "expected_status": "verified", "expected_answers": [{"v": "1.5e8"}],
+      "required_rule_ids": ["physics.relativity.velocity_addition"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.total_energy.1",
+      "description": "Полная энергия: m = 1 кг, p = 10⁸ кг·м/с, c = 3·10⁸ м/с → 9,4868·10¹⁶ Дж",
+      "model": {"problem_id": "golden-phys-relativity-total-energy-1", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "p", "value": "1e8", "unit": "kg*m/s"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "9.48683298050514e16"}],
+      "required_rule_ids": ["physics.relativity.total_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.relativity.total_energy.inverse_p",
+      "description": "Импульс по полной энергии: m = 1 кг, E = 9,4868·10¹⁶ Дж → 10⁸ кг·м/с",
+      "model": {"problem_id": "golden-phys-relativity-total-energy-inverse-p", "domain": "physics", "topic": "relativity", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 1, "unit": "kg"}, {"symbol": "E", "value": "9.48683298050514e16", "unit": "J"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "expected_status": "verified", "expected_answers": [{"p": "1e8"}],
+      "required_rule_ids": ["physics.relativity.total_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

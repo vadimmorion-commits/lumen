@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "id": "phys.magnetism.ampere.1",
+      "description": "Сила Ампера: B = 0,5 Тл, I = 4 А, l = 2 м → 4 Н",
+      "model": {"problem_id": "golden-phys-magnetism-ampere-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "0.5", "unit": "T"}, {"symbol": "I", "value": 4, "unit": "A"}, {"symbol": "l", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "4"}],
+      "required_rule_ids": ["physics.magnetism.ampere_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.ampere.inverse_B",
+      "description": "Индукция по силе Ампера: F = 4 Н, I = 4 А, l = 2 м → 0,5 Тл",
+      "model": {"problem_id": "golden-phys-magnetism-ampere-inverse-b", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 4, "unit": "N"}, {"symbol": "I", "value": 4, "unit": "A"}, {"symbol": "l", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "0.5"}],
+      "required_rule_ids": ["physics.magnetism.ampere_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.lorentz.1",
+      "description": "Сила Лоренца: q = 0,001 Кл, B = 0,5 Тл, v = 100 м/с → 0,05 Н",
+      "model": {"problem_id": "golden-phys-magnetism-lorentz-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "q", "value": "0.001", "unit": "C"}, {"symbol": "B", "value": "0.5", "unit": "T"}, {"symbol": "v", "value": 100, "unit": "m/s"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "0.05"}],
+      "required_rule_ids": ["physics.magnetism.lorentz_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.flux.1",
+      "description": "Магнитный поток: B = 0,5 Тл, S = 2 м² → 1 Вб",
+      "model": {"problem_id": "golden-phys-magnetism-flux-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "0.5", "unit": "T"}, {"symbol": "S", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "Phi"}], "equations": [], "requested_outputs": ["Phi"]},
+      "expected_status": "verified", "expected_answers": [{"Phi": "1"}],
+      "required_rule_ids": ["physics.magnetism.magnetic_flux"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.flux.inverse_S",
+      "description": "Площадь по магнитному потоку: Phi = 1 Вб, B = 0,5 Тл → 2 м²",
+      "model": {"problem_id": "golden-phys-magnetism-flux-inverse-s", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "Phi", "value": 1, "unit": "Wb"}, {"symbol": "B", "value": "0.5", "unit": "T"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified", "expected_answers": [{"S": "2"}],
+      "required_rule_ids": ["physics.magnetism.magnetic_flux"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.induction.1",
+      "description": "ЭДС индукции: N = 100, Phi = 0,01 Вб, t = 0,1 с → 10 В",
+      "model": {"problem_id": "golden-phys-magnetism-induction-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 100}, {"symbol": "Phi", "value": "0.01", "unit": "Wb"}, {"symbol": "t", "value": "0.1", "unit": "s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "10"}],
+      "required_rule_ids": ["physics.magnetism.induction_emf"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.self_inductance.1",
+      "description": "ЭДС самоиндукции: L = 0,5 Гн, I = 4 А, t = 0,1 с → 20 В",
+      "model": {"problem_id": "golden-phys-magnetism-self-inductance-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.5", "unit": "H"}, {"symbol": "I", "value": 4, "unit": "A"}, {"symbol": "t", "value": "0.1", "unit": "s"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "20"}],
+      "required_rule_ids": ["physics.magnetism.self_induction_emf"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.energy.1",
+      "description": "Энергия магнитного поля: L = 0,5 Гн, I = 4 А → 4 Дж",
+      "model": {"problem_id": "golden-phys-magnetism-energy-1", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.5", "unit": "H"}, {"symbol": "I", "value": 4, "unit": "A"}], "unknowns": [{"symbol": "W"}], "equations": [], "requested_outputs": ["W"]},
+      "expected_status": "verified", "expected_answers": [{"W": "4"}],
+      "required_rule_ids": ["physics.magnetism.magnetic_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.magnetism.energy.inverse_I",
+      "description": "Ток по энергии магнитного поля: W = 4 Дж, L = 0,5 Гн → 4 А",
+      "model": {"problem_id": "golden-phys-magnetism-energy-inverse-i", "domain": "physics", "topic": "magnetism", "level": "school", "language": "ru", "knowns": [{"symbol": "W", "value": 4, "unit": "J"}, {"symbol": "L", "value": "0.5", "unit": "H"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "4"}],
+      "required_rule_ids": ["physics.magnetism.magnetic_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

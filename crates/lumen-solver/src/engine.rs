@@ -560,6 +560,7 @@ struct Producer {
     expression: Expr,
     expression_text: String,
     required: Vec<String>,
+    direct: bool,
 }
 
 fn build_producers(rules: &[&Rule], domain: &str) -> Vec<Producer> {
@@ -589,6 +590,7 @@ fn build_producers(rules: &[&Rule], domain: &str) -> Vec<Producer> {
                     expression_text: expression.to_string(),
                     expression,
                     required,
+                    direct: true,
                 });
             }
         }
@@ -609,6 +611,7 @@ fn build_producers(rules: &[&Rule], domain: &str) -> Vec<Producer> {
                     expression_text: expression.to_string(),
                     expression,
                     required,
+                    direct: false,
                 });
             }
         }
@@ -618,6 +621,7 @@ fn build_producers(rules: &[&Rule], domain: &str) -> Vec<Producer> {
             .required
             .len()
             .cmp(&left.required.len())
+            .then(right.direct.cmp(&left.direct))
             .then(left.rule_index.cmp(&right.rule_index))
             .then_with(|| left.target.cmp(&right.target))
             .then_with(|| left.expression_text.cmp(&right.expression_text))

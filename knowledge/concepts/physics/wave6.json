@@ -1,0 +1,82 @@
+{
+  "package_id": "physics.concepts.wave6",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum",
+  "source": "LUMEN physics concepts wave 9",
+  "concepts": [
+    {
+      "id": "physics.quantum.photon_energy",
+      "domain": "physics",
+      "topic": "quantum",
+      "title": {"ru": "Энергия фотона", "uk": "Енергія фотона", "en": "Photon energy"},
+      "definition": {
+        "ru": "Энергия кванта света прямо пропорциональна его частоте: E = h·nu, где h — постоянная Планка.",
+        "uk": "Енергія кванта світла прямо пропорційна його частоті: E = h·nu, де h — стала Планка.",
+        "en": "The energy of a light quantum is directly proportional to its frequency: E = h·nu, where h is Planck's constant."
+      },
+      "examples": [
+        {"ru": "h = 6,63·10⁻³⁴ Дж·с, nu = 5·10¹⁴ Гц → E ≈ 3,3·10⁻¹⁹ Дж.", "uk": "h = 6,63·10⁻³⁴ Дж·с, nu = 5·10¹⁴ Гц → E ≈ 3,3·10⁻¹⁹ Дж.", "en": "h = 6.63·10⁻³⁴ J·s, nu = 5·10¹⁴ Hz → E ≈ 3.3·10⁻¹⁹ J."}
+      ],
+      "prerequisites": ["physics.optics.waves"],
+      "related": ["physics.quantum.photoelectric_effect", "physics.quantum.de_broglie"],
+      "rule_ids": ["physics.quantum.photon_energy"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.quantum.photoelectric_effect",
+      "domain": "physics",
+      "topic": "quantum",
+      "title": {"ru": "Фотоэффект", "uk": "Фотоефект", "en": "Photoelectric effect"},
+      "definition": {
+        "ru": "Вырывание электронов из вещества светом. Уравнение Эйнштейна: E_k = h·nu − A, где A — работа выхода.",
+        "uk": "Виривання електронів із речовини світлом. Рівняння Ейнштейна: E_k = h·nu − A, де A — робота виходу.",
+        "en": "The ejection of electrons from matter by light. Einstein's equation: E_k = h·nu − A, where A is the work function."
+      },
+      "examples": [
+        {"ru": "h = 6,63·10⁻³⁴ Дж·с, nu = 1·10¹⁵ Гц, A = 3,3·10⁻¹⁹ Дж → E_k ≈ 3,3·10⁻¹⁹ Дж.", "uk": "h = 6,63·10⁻³⁴ Дж·с, nu = 1·10¹⁵ Гц, A = 3,3·10⁻¹⁹ Дж → E_k ≈ 3,3·10⁻¹⁹ Дж.", "en": "h = 6.63·10⁻³⁴ J·s, nu = 1·10¹⁵ Hz, A = 3.3·10⁻¹⁹ J → E_k ≈ 3.3·10⁻¹⁹ J."}
+      ],
+      "prerequisites": ["physics.quantum.photon_energy"],
+      "related": ["physics.quantum.red_cutoff"],
+      "rule_ids": ["physics.quantum.photoelectric_effect"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.quantum.red_cutoff",
+      "domain": "physics",
+      "topic": "quantum",
+      "title": {"ru": "Красная граница фотоэффекта", "uk": "Червона межа фотоефекту", "en": "Photoelectric red cutoff"},
+      "definition": {
+        "ru": "Минимальная частота света, при которой ещё возможен фотоэффект: nu_min = A/h.",
+        "uk": "Мінімальна частота світла, за якої ще можливий фотоефект: nu_min = A/h.",
+        "en": "The minimum light frequency at which the photoelectric effect is still possible: nu_min = A/h."
+      },
+      "examples": [
+        {"ru": "A = 3,3·10⁻¹⁹ Дж, h = 6,63·10⁻³⁴ Дж·с → nu_min ≈ 5·10¹⁴ Гц.", "uk": "A = 3,3·10⁻¹⁹ Дж, h = 6,63·10⁻³⁴ Дж·с → nu_min ≈ 5·10¹⁴ Гц.", "en": "A = 3.3·10⁻¹⁹ J, h = 6.63·10⁻³⁴ J·s → nu_min ≈ 5·10¹⁴ Hz."}
+      ],
+      "prerequisites": ["physics.quantum.photoelectric_effect"],
+      "related": ["physics.quantum.photon_energy"],
+      "rule_ids": ["physics.quantum.red_cutoff"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.quantum.de_broglie",
+      "domain": "physics",
+      "topic": "quantum",
+      "title": {"ru": "Длина волны де Бройля", "uk": "Довжина хвилі де Бройля", "en": "De Broglie wavelength"},
+      "definition": {
+        "ru": "Каждой движущейся частице соответствует волна с длиной lambda = h/(m·v), где m — масса, v — скорость.",
+        "uk": "Кожній рухомій частинці відповідає хвиля з довжиною lambda = h/(m·v), де m — маса, v — швидкість.",
+        "en": "Every moving particle corresponds to a wave of wavelength lambda = h/(m·v), where m is mass and v is speed."
+      },
+      "examples": [
+        {"ru": "Электрон: m = 9,1·10⁻³¹ кг, v = 1·10⁶ м/с → lambda ≈ 7,3·10⁻¹⁰ м.", "uk": "Електрон: m = 9,1·10⁻³¹ кг, v = 1·10⁶ м/с → lambda ≈ 7,3·10⁻¹⁰ м.", "en": "Electron: m = 9.1·10⁻³¹ kg, v = 1·10⁶ m/s → lambda ≈ 7.3·10⁻¹⁰ m."}
+      ],
+      "prerequisites": ["physics.quantum.photon_energy", "physics.mechanics.uniform_motion"],
+      "related": ["physics.quantum.photoelectric_effect"],
+      "rule_ids": ["physics.quantum.de_broglie"],
+      "source": "LUMEN physics concepts wave 9"
+    }
+  ]
+}

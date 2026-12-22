@@ -1,0 +1,118 @@
+{
+  "package_id": "physics.concepts.wave4",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "waves",
+  "source": "LUMEN physics concepts wave 7",
+  "concepts": [
+    {
+      "id": "physics.waves.frequency_period",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Частота и период колебаний", "uk": "Частота і період коливань", "en": "Frequency and period"},
+      "definition": {
+        "ru": "Период T — время одного полного колебания, частота nu — число колебаний за секунду. Они взаимно обратны: nu = 1 / T.",
+        "uk": "Період T — час одного повного коливання, частота nu — число коливань за секунду. Вони взаємно обернені: nu = 1 / T.",
+        "en": "Period T is the time of one full oscillation; frequency nu is the number of oscillations per second. They are reciprocals: nu = 1 / T."
+      },
+      "examples": [
+        {"ru": "Период 2 с → частота 0,5 Гц.", "uk": "Період 2 с → частота 0,5 Гц.", "en": "Period 2 s → frequency 0.5 Hz."}
+      ],
+      "prerequisites": ["physics.optics.waves"],
+      "related": ["physics.waves.spring_period", "physics.waves.pendulum_period"],
+      "rule_ids": ["physics.waves.frequency_period"],
+      "source": "LUMEN physics concepts wave 7"
+    },
+    {
+      "id": "physics.waves.spring_period",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Период пружинного маятника", "uk": "Період пружинного маятника", "en": "Period of a spring pendulum"},
+      "definition": {
+        "ru": "Период колебаний груза на пружине зависит от массы m и жёсткости k: T = 2π√(m/k). Амплитуда на период не влияет.",
+        "uk": "Період коливань вантажу на пружині залежить від маси m і жорсткості k: T = 2π√(m/k). Амплітуда на період не впливає.",
+        "en": "The period of a load on a spring depends on the mass m and stiffness k: T = 2π√(m/k). The amplitude does not affect it."
+      },
+      "examples": [
+        {"ru": "m = 1 кг, k = 10 Н/м → T ≈ 1,99 с.", "uk": "m = 1 кг, k = 10 Н/м → T ≈ 1,99 с.", "en": "m = 1 kg, k = 10 N/m → T ≈ 1.99 s."}
+      ],
+      "prerequisites": ["physics.waves.frequency_period", "physics.mechanics.hooke_law"],
+      "related": ["physics.waves.pendulum_period"],
+      "rule_ids": ["physics.waves.spring_period"],
+      "source": "LUMEN physics concepts wave 7"
+    },
+    {
+      "id": "physics.waves.pendulum_period",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Период математического маятника", "uk": "Період математичного маятника", "en": "Period of a simple pendulum"},
+      "definition": {
+        "ru": "Период малых колебаний маятника зависит от длины нити l и ускорения свободного падения g: T = 2π√(l/g). Масса груза на период не влияет.",
+        "uk": "Період малих коливань маятника залежить від довжини нитки l і прискорення вільного падіння g: T = 2π√(l/g). Маса вантажу на період не впливає.",
+        "en": "The period of small pendulum oscillations depends on the string length l and free-fall acceleration g: T = 2π√(l/g). The mass does not affect it."
+      },
+      "examples": [
+        {"ru": "l = 1 м, g = 9,8 м/с² → T ≈ 2,01 с.", "uk": "l = 1 м, g = 9,8 м/с² → T ≈ 2,01 с.", "en": "l = 1 m, g = 9.8 m/s² → T ≈ 2.01 s."}
+      ],
+      "prerequisites": ["physics.waves.frequency_period", "physics.mechanics.gravity"],
+      "related": ["physics.waves.spring_period"],
+      "rule_ids": ["physics.waves.pendulum_period"],
+      "source": "LUMEN physics concepts wave 7"
+    },
+    {
+      "id": "physics.waves.wavelength_period",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Длина волны через период", "uk": "Довжина хвилі через період", "en": "Wavelength from period"},
+      "definition": {
+        "ru": "Длина волны — расстояние, которое волна проходит за один период: lambda = v·T, где v — скорость волны, T — период колебаний.",
+        "uk": "Довжина хвилі — відстань, яку хвиля проходить за один період: lambda = v·T, де v — швидкість хвилі, T — період коливань.",
+        "en": "Wavelength is the distance a wave travels in one period: lambda = v·T, where v is the wave speed and T the period."
+      },
+      "examples": [
+        {"ru": "v = 340 м/с, T = 0,01 с → lambda = 3,4 м.", "uk": "v = 340 м/с, T = 0,01 с → lambda = 3,4 м.", "en": "v = 340 m/s, T = 0.01 s → lambda = 3.4 m."}
+      ],
+      "prerequisites": ["physics.optics.waves", "physics.waves.frequency_period"],
+      "related": ["physics.waves.resonance_frequency"],
+      "rule_ids": ["physics.waves.wavelength_period"],
+      "source": "LUMEN physics concepts wave 7"
+    },
+    {
+      "id": "physics.waves.intensity",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Интенсивность волны", "uk": "Інтенсивність хвилі", "en": "Wave intensity"},
+      "definition": {
+        "ru": "Интенсивность волны — мощность, переносимая через единицу площади, перпендикулярной направлению распространения: I = P / S.",
+        "uk": "Інтенсивність хвилі — потужність, яку переносять через одиницю площі, перпендикулярної до напряму поширення: I = P / S.",
+        "en": "Wave intensity is the power carried through a unit area perpendicular to the propagation direction: I = P / S."
+      },
+      "examples": [
+        {"ru": "P = 100 Вт, S = 2 м² → I = 50 Вт/м².", "uk": "P = 100 Вт, S = 2 м² → I = 50 Вт/м².", "en": "P = 100 W, S = 2 m² → I = 50 W/m²."}
+      ],
+      "prerequisites": ["physics.work_energy.power"],
+      "related": ["physics.optics.waves"],
+      "rule_ids": ["physics.waves.intensity"],
+      "source": "LUMEN physics concepts wave 7"
+    },
+    {
+      "id": "physics.waves.resonance_frequency",
+      "domain": "physics",
+      "topic": "waves",
+      "title": {"ru": "Основная частота стоячей волны", "uk": "Основна частота стоячої хвилі", "en": "Fundamental frequency of a standing wave"},
+      "definition": {
+        "ru": "Основная частота стоячей волны в струне или трубе, закреплённой с двух концов: на длине L укладывается половина длины волны, поэтому nu = v / (2L).",
+        "uk": "Основна частота стоячої хвилі в струні або трубі, закріпленій з двох кінців: на довжині L вкладається половина довжини хвилі, тому nu = v / (2L).",
+        "en": "The fundamental frequency of a standing wave in a string or pipe fixed at both ends: half a wavelength fits in length L, so nu = v / (2L)."
+      },
+      "examples": [
+        {"ru": "v = 340 м/с, L = 1 м → nu = 170 Гц.", "uk": "v = 340 м/с, L = 1 м → nu = 170 Гц.", "en": "v = 340 m/s, L = 1 m → nu = 170 Hz."}
+      ],
+      "prerequisites": ["physics.waves.wavelength_period", "physics.waves.frequency_period"],
+      "related": ["physics.optics.waves"],
+      "rule_ids": ["physics.waves.resonance_frequency"],
+      "source": "LUMEN physics concepts wave 7"
+    }
+  ]
+}

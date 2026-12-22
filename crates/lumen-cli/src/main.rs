@@ -23,6 +23,8 @@ golden [--root <dir>] [--filter <text>] [--json]\n                              
 Run the golden corpus golden/<subject>/*.json (mathematics, physics, chemistry).\n  \
 problems [--root <dir>] [--filter <text>] [--verify]\n                                      \
 List the problem library problems/<subject>/*.json; --verify solves the base case, checks expected answers and probes parameter edges.\n  \
+scenes [--root <dir>] [--filter <text>] [--verify]\n                                      \
+List the geometry scene templates scenes/<subject>/*.json; --verify solves every findable target with the engine.\n  \
 explain <model.json> [--root <dir>] [--depth short|detailed|deep] [--language ru|uk|en]\n          \
 [--step N] [--focus <text>] [--concept <id>] [--json]\n                                      \
 Explain the solution step by step; --step deepens a step and refreshes its prerequisite concepts; --concept explains a concept.\n  \
@@ -1028,6 +1030,112 @@ fn cmd_problems(args: &[String]) -> ExitCode {
     }
 }
 
+fn cmd_scenes(args: &[String]) -> ExitCode {
+    let root = take_option(args, "--root")
+        .map(PathBuf::from)
+        .unwrap_or_else(find_workspace_root);
+    let filter = take_option(args, "--filter");
+    let verify = args.iter().any(|argument| argument == "--verify");
+    let library = match lumen_cli::scenes::load_scene_library(&root) {
+        Ok(library) => library,
+        Err(error) => {
+            eprintln!("cannot load scenes: {error}");
+            return ExitCode::from(1);
+        }
+    };
+    if library.packages.is_empty() {
+        eprintln!(
+            "no scene packages found under {}",
+            root.join("scenes").display()
+        );
+        return ExitCode::from(1);
+    }
+    let matches_filter = |text: &str| match &filter {
+        Some(filter) => text.contains(filter.as_str()),
+        None => true,
+    };
+    if !verify {
+        let mut total = 0usize;
+        for package in &library.packages {
+            for scene in &package.scenes {
+                if !matches_filter(&scene.scene_id) && !matches_filter(&package.topic) {
+                    continue;
+                }
+                total += 1;
+                let targets: Vec<&str> = scene
+                    .findable
+                    .iter()
+                    .map(|findable| findable.symbol.as_str())
+                    .collect();
+                println!(
+                    "{} [{}:{}] {} (найти: {})",
+                    scene.scene_id,
+                    package.domain,
+                    package.topic,
+                    scene.title.get("ru").unwrap_or(""),
+                    targets.join(", ")
+                );
+            }
+            println!(
+                "package {}@{}: {} scene(s)",
+                package.package_id,
+                package.version,
+                package.scenes.len()
+            );
+        }
+        println!("scenes: {total} total");
+        return ExitCode::SUCCESS;
+    }
+    let knowledge = match lumen_cli::load_all_knowledge(&root) {
+        Ok(knowledge) => knowledge,
+        Err(error) => {
+            eprintln!("cannot load knowledge: {error}");
+            return ExitCode::from(1);
+        }
+    };
+    let limits = Limits::default();
+    let mut passed = 0usize;
+    let mut failed = 0usize;
+    for package in &library.packages {
+        for scene in &package.scenes {
+            if !matches_filter(&scene.scene_id) && !matches_filter(&package.topic) {
+                continue;
+            }
+            let mut failures: Vec<String> = Vec::new();
+            for findable in &scene.findable {
+                match library.scene_model(&scene.scene_id, &findable.id, None, None) {
+                    Ok(model) => {
+                        if let Err(error) = verify_problem_model(&model, &knowledge, &limits, None) {
+                            failures.push(format!("{} ({}): {error}", findable.id, findable.symbol));
+                        }
+                    }
+                    Err(error) => failures.push(format!("{}: {}", findable.id, error.message())),
+                }
+            }
+            if failures.is_empty() {
+                passed += 1;
+                println!(
+                    "PASS {} ({} findable target(s))",
+                    scene.scene_id,
+                    scene.findable.len()
+                );
+            } else {
+                failed += 1;
+                println!("FAIL {}", scene.scene_id);
+                for failure in &failures {
+                    println!("  {failure}");
+                }
+            }
+        }
+    }
+    println!("scenes verification: {passed} passed, {failed} failed");
+    if failed > 0 || passed == 0 {
+        ExitCode::from(1)
+    } else {
+        ExitCode::SUCCESS
+    }
+}
+
 fn cmd_app(args: &[String]) -> ExitCode {
     let root = take_option(args, "--root")
         .map(PathBuf::from)
@@ -1065,6 +1173,7 @@ fn main() -> ExitCode {
         Some("validate-knowledge") => cmd_validate_knowledge(&args[1..]),
         Some("golden") => cmd_golden(&args[1..]),
         Some("problems") => cmd_problems(&args[1..]),
+        Some("scenes") => cmd_scenes(&args[1..]),
         Some("explain") => cmd_explain(&args[1..]),
         Some("tutorial") => cmd_tutorial(&args[1..]),
         Some(other) => {

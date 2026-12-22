@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "chem.acids.ph.1",
+      "description": "pH: c = 0,001 моль/л → pH = 3",
+      "model": {"problem_id": "golden-chem-acids-ph-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "0.001"}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "3"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids.ph.2",
+      "description": "pH: c = 0,0001 моль/л → pH = 4",
+      "model": {"problem_id": "golden-chem-acids-ph-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "0.0001"}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "4"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids.ph.3",
+      "description": "Обратная задача: pH = 2 → c = 0,01 моль/л",
+      "model": {"problem_id": "golden-chem-acids-ph-3", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH", "value": 2}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "0.01"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids.ph.4",
+      "description": "Обратная задача: pH = 3 → c = 0,001 моль/л",
+      "model": {"problem_id": "golden-chem-acids-ph-4", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH", "value": 3}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "0.001"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "package_id": "chemistry.electrochemistry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "electrochemistry",
+  "source": "LUMEN chemistry problem corpus, wave 5B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.electro.faraday_mass.1",
+      "title": {"ru": "Масса вещества при электролизе", "uk": "Маса речовини під час електролізу", "en": "Mass of substance during electrolysis"},
+      "statement": {
+        "ru": "При электролизе через раствор соли серебра (M = 108 г/моль, z = 1) шёл ток 2 А в течение 9650 с. Найдите массу серебра, выделившегося на катоде. Постоянная Фарадея равна 96500 Кл/моль. Ответ дайте в килограммах.",
+        "uk": "Під час електролізу через розчин солі срібла (M = 108 г/моль, z = 1) йшов струм 2 А протягом 9650 с. Знайдіть масу срібла, що виділилося на катоді. Стала Фарадея дорівнює 96500 Кл/моль. Відповідь дайте в кілограмах.",
+        "en": "During electrolysis of a silver salt solution (M = 108 g/mol, z = 1) a current of 2 A flowed for 9650 s. Find the mass of silver deposited on the cathode. Faraday's constant is 96500 C/mol. Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-electro-faraday-mass-1", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 108, "unit": "g/mol"}, {"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 9650, "unit": "s"}, {"symbol": "z", "value": 1}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "20", "max": "200", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время электролиза, с", "uk": "Час електролізу, с", "en": "Electrolysis time, s"}, "min": "1000", "max": "20000", "step": "500"}
+      ],
+      "expected_answer": {"m": "0.0216"},
+      "difficulty": 2,
+      "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    },
+    {
+      "id": "problem.chem.electro.faraday_mass.2",
+      "title": {"ru": "Масса вещества при электролизе", "uk": "Маса речовини під час електролізу", "en": "Mass of substance during electrolysis"},
+      "statement": {
+        "ru": "При электролизе раствора соли двухвалентного металла (M = 40 г/моль, z = 2) током 2 А за 48250 с на катоде выделилось вещество. Найдите его массу. Постоянная Фарадея равна 96500 Кл/моль. Ответ дайте в килограммах.",
+        "uk": "Під час електролізу розчину солі двовалентного металу (M = 40 г/моль, z = 2) струмом 2 А за 48250 с на катоді виділилася речовина. Знайдіть її масу. Стала Фарадея дорівнює 96500 Кл/моль. Відповідь дайте в кілограмах.",
+        "en": "During electrolysis of a divalent metal salt solution (M = 40 g/mol, z = 2) with a 2 A current for 48250 s a substance deposited on the cathode. Find its mass. Faraday's constant is 96500 C/mol. Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-chem-electro-faraday-mass-2", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 40, "unit": "g/mol"}, {"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 48250, "unit": "s"}, {"symbol": "z", "value": 2}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "20", "max": "200", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время электролиза, с", "uk": "Час електролізу, с", "en": "Electrolysis time, s"}, "min": "1000", "max": "50000", "step": "500"}
+      ],
+      "expected_answer": {"m": "0.02"},
+      "difficulty": 2,
+      "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    },
+    {
+      "id": "problem.chem.electro.faraday_mass.3",
+      "title": {"ru": "Молярная масса по закону Фарадея", "uk": "Молярна маса за законом Фарадея", "en": "Molar mass from Faraday's law"},
+      "statement": {
+        "ru": "При электролизе за 9650 с током 2 А на катоде выделилось 21,6 г одновалентного металла (z = 1). Найдите его молярную массу. Постоянная Фарадея равна 96500 Кл/моль. Ответ дайте в кг/моль.",
+        "uk": "Під час електролізу за 9650 с струмом 2 А на катоді виділилося 21,6 г одновалентного металу (z = 1). Знайдіть його молярну масу. Стала Фарадея дорівнює 96500 Кл/моль. Відповідь дайте в кг/моль.",
+        "en": "During electrolysis with a 2 A current for 9650 s, 21.6 g of a monovalent metal (z = 1) deposited on the cathode. Find its molar mass in kg/mol. Faraday's constant is 96500 C/mol."
+      },
+      "model": {"problem_id": "problem-chem-electro-faraday-mass-3", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": "21.6", "unit": "g"}, {"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 9650, "unit": "s"}, {"symbol": "z", "value": 1}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса вещества, г", "uk": "Маса речовини, г", "en": "Mass of substance, g"}, "min": "1", "max": "100", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время электролиза, с", "uk": "Час електролізу, с", "en": "Electrolysis time, s"}, "min": "1000", "max": "20000", "step": "500"}
+      ],
+      "expected_answer": {"M": "0.108"},
+      "difficulty": 3,
+      "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    },
+    {
+      "id": "problem.chem.electro.faraday_amount.1",
+      "title": {"ru": "Количество вещества при электролизе", "uk": "Кількість речовини під час електролізу", "en": "Amount of substance during electrolysis"},
+      "statement": {
+        "ru": "Электролиз длился 9650 с при силе тока 5 А. Ионы одновалентного металла (z = 1) восстанавливаются на катоде. Найдите количество вещества, выделившегося на катоде. Постоянная Фарадея равна 96500 Кл/моль. Ответ дайте в молях.",
+        "uk": "Електроліз тривав 9650 с за сили струму 5 А. Іони одновалентного металу (z = 1) відновлюються на катоді. Знайдіть кількість речовини, що виділилася на катоді. Стала Фарадея дорівнює 96500 Кл/моль. Відповідь дайте в молях.",
+        "en": "Electrolysis lasted 9650 s at 5 A. Ions of a monovalent metal (z = 1) are reduced at the cathode. Find the amount of substance deposited on the cathode in moles. Faraday's constant is 96500 C/mol."
+      },
+      "model": {"problem_id": "problem-chem-electro-faraday-amount-1", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 5, "unit": "A"}, {"symbol": "t", "value": 9650, "unit": "s"}, {"symbol": "z", "value": 1}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время электролиза, с", "uk": "Час електролізу, с", "en": "Electrolysis time, s"}, "min": "1000", "max": "50000", "step": "500"}
+      ],
+      "expected_answer": {"n": "0.5"},
+      "difficulty": 1,
+      "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    },
+    {
+      "id": "problem.chem.electro.faraday_amount.2",
+      "title": {"ru": "Количество вещества при электролизе", "uk": "Кількість речовини під час електролізу", "en": "Amount of substance during electrolysis"},
+      "statement": {
+        "ru": "При электролизе тока 2 А в течение 96500 с на катоде восстанавливаются ионы двухвалентного металла (z = 2). Найдите количество вещества, выделившегося на катоде. Постоянная Фарадея равна 96500 Кл/моль. Ответ дайте в молях.",
+        "uk": "Під час електролізу струму 2 А протягом 96500 с на катоді відновлюються іони двовалентного металу (z = 2). Знайдіть кількість речовини, що виділилася на катоді. Стала Фарадея дорівнює 96500 Кл/моль. Відповідь дайте в молях.",
+        "en": "During electrolysis at 2 A for 96500 s, ions of a divalent metal (z = 2) are reduced at the cathode. Find the amount of substance deposited on the cathode in moles. Faraday's constant is 96500 C/mol."
+      },
+      "model": {"problem_id": "problem-chem-electro-faraday-amount-2", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 96500, "unit": "s"}, {"symbol": "z", "value": 2}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время электролиза, с", "uk": "Час електролізу, с", "en": "Electrolysis time, s"}, "min": "1000", "max": "100000", "step": "500"}
+      ],
+      "expected_answer": {"n": "1"},
+      "difficulty": 2,
+      "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    }
+  ]
+}

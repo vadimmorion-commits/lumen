@@ -1,0 +1,42 @@
+{
+  "package_id": "chemistry.acids_bases",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "acids_bases",
+  "source": "LUMEN chemistry wave 5C",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.acids_bases.ph_from_concentration",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Водородный показатель pH",
+      "description": "Водородный показатель равен отрицательному десятичному логарифму молярной концентрации ионов водорода (в моль/л): pH = -log10(c).",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "1", "description": "Молярная концентрация ионов водорода, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "pH", "type": "scalar", "dimension": "1", "description": "Водородный показатель"}
+      ],
+      "expression": "pH = -log10(c)",
+      "preconditions": ["c > 0"],
+      "constraints": ["c > 0"],
+      "inverse_forms": ["c = 10 ^ (-pH)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.ph_from_concentration",
+      "explanation_data": {"formula": "pH = -log10(c)"},
+      "golden_examples": [
+        {"name": "c = 0,001 моль/л → pH = 3", "inputs": {"c": "0.001"}, "expected": {"pH": "3"}},
+        {"name": "c = 0,0001 моль/л → pH = 4", "inputs": {"c": "0.0001"}, "expected": {"pH": "4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5C",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

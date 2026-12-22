@@ -1,0 +1,260 @@
+{
+  "package_id": "physics.mechanics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "mechanics",
+  "source": "LUMEN physics wave 4A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.mechanics.speed",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость равномерного движения",
+      "description": "Скорость равна пути, делённому на время: v = s / t.",
+      "inputs": [
+        {"symbol": "s", "type": "scalar", "dimension": "length", "description": "Путь"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"}
+      ],
+      "expression": "v = s / t",
+      "preconditions": ["s > 0", "t > 0"],
+      "constraints": ["t != 0"],
+      "inverse_forms": ["s = v * t", "t = s / v"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.speed",
+      "explanation_data": {"formula": "v = s / t"},
+      "golden_examples": [
+        {"name": "Путь 100 м за 20 с", "inputs": {"s": 100, "t": 20}, "expected": {"v": 5}},
+        {"name": "Путь 540 м за 36 с", "inputs": {"s": 540, "t": 36}, "expected": {"v": 15}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.distance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Путь при равномерном движении",
+      "description": "Путь равен скорости, умноженной на время: s = v * t.",
+      "inputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "s", "type": "scalar", "dimension": "length", "description": "Путь"}
+      ],
+      "expression": "s = v * t",
+      "preconditions": ["v > 0", "t > 0"],
+      "constraints": ["t != 0", "v != 0"],
+      "inverse_forms": ["v = s / t", "t = s / v"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.distance",
+      "explanation_data": {"formula": "s = v * t"},
+      "golden_examples": [
+        {"name": "15 м/с за 12 с", "inputs": {"v": 15, "t": 12}, "expected": {"s": 180}},
+        {"name": "5 м/с за 40 с", "inputs": {"v": 5, "t": 40}, "expected": {"s": 200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.time_from_distance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Время движения по пути и скорости",
+      "description": "Время равно пути, делённому на скорость: t = s / v.",
+      "inputs": [
+        {"symbol": "s", "type": "scalar", "dimension": "length", "description": "Путь"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"}
+      ],
+      "outputs": [
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "expression": "t = s / v",
+      "preconditions": ["s > 0", "v > 0"],
+      "constraints": ["v != 0"],
+      "inverse_forms": ["s = v * t", "v = s / t"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.time_from_distance",
+      "explanation_data": {"formula": "t = s / v"},
+      "golden_examples": [
+        {"name": "540 м со скоростью 15 м/с", "inputs": {"s": 540, "v": 15}, "expected": {"t": 36}},
+        {"name": "100 м со скоростью 5 м/с", "inputs": {"s": 100, "v": 5}, "expected": {"t": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.gravity_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила тяжести",
+      "description": "Сила тяжести равна произведению массы на ускорение свободного падения: F = m * g.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила тяжести"}
+      ],
+      "expression": "F = m * g",
+      "preconditions": ["m > 0", "g > 0"],
+      "constraints": ["g != 0"],
+      "inverse_forms": ["m = F / g", "g = F / m"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.gravity_force",
+      "explanation_data": {"formula": "F = m * g"},
+      "golden_examples": [
+        {"name": "Масса 4 кг, g = 9,8 м/с²", "inputs": {"m": 4, "g": "9.8"}, "expected": {"F": "39.2"}},
+        {"name": "Масса 10 кг, g = 10 м/с²", "inputs": {"m": 10, "g": 10}, "expected": {"F": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.spring_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила упругости (закон Гука)",
+      "description": "Сила упругости пропорциональна удлинению: F = k * x.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass/time^2", "description": "Жёсткость пружины"},
+        {"symbol": "x", "type": "scalar", "dimension": "length", "description": "Удлинение пружины"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила упругости"}
+      ],
+      "expression": "F = k * x",
+      "preconditions": ["k > 0", "x > 0"],
+      "constraints": ["k != 0"],
+      "inverse_forms": ["k = F / x", "x = F / k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.spring_force",
+      "explanation_data": {"formula": "F = k * x"},
+      "golden_examples": [
+        {"name": "Жёсткость 250 Н/м, удлинение 0,04 м", "inputs": {"k": 250, "x": "0.04"}, "expected": {"F": 10}},
+        {"name": "Жёсткость 100 Н/м, удлинение 0,05 м", "inputs": {"k": 100, "x": "0.05"}, "expected": {"F": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.density",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Плотность вещества",
+      "description": "Плотность равна массе, делённой на объём: rho = m / V.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём"}
+      ],
+      "outputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность"}
+      ],
+      "expression": "rho = m / V",
+      "preconditions": ["m > 0", "V > 0"],
+      "constraints": ["V != 0"],
+      "inverse_forms": ["m = rho * V", "V = m / rho"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.density",
+      "explanation_data": {"formula": "rho = m / V"},
+      "golden_examples": [
+        {"name": "Масса 540 кг, объём 0,2 м³", "inputs": {"m": 540, "V": "0.2"}, "expected": {"rho": 2700}},
+        {"name": "Масса 800 кг, объём 1 м³", "inputs": {"m": 800, "V": 1}, "expected": {"rho": 800}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.mass_from_density",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса через плотность и объём",
+      "description": "Масса равна произведению плотности на объём: m = rho * V.",
+      "inputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём"}
+      ],
+      "outputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"}
+      ],
+      "expression": "m = rho * V",
+      "preconditions": ["rho > 0", "V > 0"],
+      "constraints": ["rho != 0"],
+      "inverse_forms": ["rho = m / V", "V = m / rho"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.mass_from_density",
+      "explanation_data": {"formula": "m = rho * V"},
+      "golden_examples": [
+        {"name": "Плотность 800 кг/м³, объём 0,0125 м³", "inputs": {"rho": 800, "V": "0.0125"}, "expected": {"m": 10}},
+        {"name": "Плотность 2700 кг/м³, объём 0,2 м³", "inputs": {"rho": 2700, "V": "0.2"}, "expected": {"m": 540}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.mechanics.volume_from_density",
+      "version": 1,
+      "domain": "physics",
+      "topic": "mechanics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объём через массу и плотность",
+      "description": "Объём равен массе, делённой на плотность: V = m / rho.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность"}
+      ],
+      "outputs": [
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём"}
+      ],
+      "expression": "V = m / rho",
+      "preconditions": ["m > 0", "rho > 0"],
+      "constraints": ["rho != 0"],
+      "inverse_forms": ["m = rho * V", "rho = m / V"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.mechanics.volume_from_density",
+      "explanation_data": {"formula": "V = m / rho"},
+      "golden_examples": [
+        {"name": "Масса 5,4 кг, плотность 2700 кг/м³", "inputs": {"m": "5.4", "rho": 2700}, "expected": {"V": "0.002"}},
+        {"name": "Масса 540 кг, плотность 2700 кг/м³", "inputs": {"m": 540, "rho": 2700}, "expected": {"V": "0.2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "package_id": "physics.fluids.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "fluids",
+  "source": "LUMEN physics problem corpus, wave 4A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.fluids.pressure.1",
+      "title": {"ru": "Давление на опору", "uk": "Тиск на опору", "en": "Pressure on a support"},
+      "statement": {
+        "ru": "Сила 600 Н действует на площадь 0,002 м². Найдите давление. Ответ дайте в паскалях.",
+        "uk": "Сила 600 Н діє на площу 0,002 м². Знайдіть тиск. Відповідь дайте в паскалях.",
+        "en": "A force of 600 N acts on an area of 0.002 m². Find the pressure in pascals."
+      },
+      "model": {"problem_id": "problem-phys-fluids-pressure-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 600, "unit": "N"}, {"symbol": "S", "value": "0.002", "unit": "m^2"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "S", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": "0.001", "max": "0.5", "step": "0.001"}
+      ],
+      "expected_answer": {"p": "300000"},
+      "difficulty": 1,
+      "tags": ["fluids", "pressure"]
+    },
+    {
+      "id": "problem.phys.fluids.pressure.2",
+      "title": {"ru": "Давление на опору", "uk": "Тиск на опору", "en": "Pressure on a support"},
+      "statement": {
+        "ru": "Сила 100 Н действует на площадь 0,5 м². Найдите давление. Ответ дайте в паскалях.",
+        "uk": "Сила 100 Н діє на площу 0,5 м². Знайдіть тиск. Відповідь дайте в паскалях.",
+        "en": "A force of 100 N acts on an area of 0.5 m². Find the pressure in pascals."
+      },
+      "model": {"problem_id": "problem-phys-fluids-pressure-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 100, "unit": "N"}, {"symbol": "S", "value": "0.5", "unit": "m^2"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "10", "max": "5000", "step": "10"},
+        {"symbol": "S", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": "0.001", "max": "0.5", "step": "0.001"}
+      ],
+      "expected_answer": {"p": "200"},
+      "difficulty": 1,
+      "tags": ["fluids", "pressure"]
+    },
+    {
+      "id": "problem.phys.fluids.force.1",
+      "title": {"ru": "Сила давления", "uk": "Сила тиску", "en": "Pressure force"},
+      "statement": {
+        "ru": "Давление на площадку равно 200 Па, площадь площадки 0,5 м². Найдите силу давления. Ответ дайте в ньютонах.",
+        "uk": "Тиск на площадку дорівнює 200 Па, площа площадки 0,5 м². Знайдіть силу тиску. Відповідь дайте в ньютонах.",
+        "en": "The pressure on a patch is 200 Pa and its area is 0.5 m². Find the pressure force in newtons."
+      },
+      "model": {"problem_id": "problem-phys-fluids-force-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "p", "value": 200, "unit": "Pa"}, {"symbol": "S", "value": "0.5", "unit": "m^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": "10", "max": "101325", "step": "10"},
+        {"symbol": "S", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "100"},
+      "difficulty": 1,
+      "tags": ["fluids", "pressure", "force"]
+    },
+    {
+      "id": "problem.phys.fluids.force.2",
+      "title": {"ru": "Сила давления", "uk": "Сила тиску", "en": "Pressure force"},
+      "statement": {
+        "ru": "Давление на площадку равно 1000 Па, площадь площадки 0,2 м². Найдите силу давления. Ответ дайте в ньютонах.",
+        "uk": "Тиск на площадку дорівнює 1000 Па, площа площадки 0,2 м². Знайдіть силу тиску. Відповідь дайте в ньютонах.",
+        "en": "The pressure on a patch is 1000 Pa and its area is 0.2 m². Find the pressure force in newtons."
+      },
+      "model": {"problem_id": "problem-phys-fluids-force-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "p", "value": 1000, "unit": "Pa"}, {"symbol": "S", "value": "0.2", "unit": "m^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": "10", "max": "101325", "step": "10"},
+        {"symbol": "S", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "200"},
+      "difficulty": 1,
+      "tags": ["fluids", "pressure", "force"]
+    },
+    {
+      "id": "problem.phys.fluids.hydrostatic.1",
+      "title": {"ru": "Давление столба воды", "uk": "Тиск стовпа води", "en": "Pressure of a water column"},
+      "statement": {
+        "ru": "На какой глубине столб воды (плотность 1000 кг/м³) создаёт давление 98 000 Па? Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в метрах.",
+        "uk": "На якій глибині стовп води (густина 1000 кг/м³) створює тиск 98 000 Па? Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в метрах.",
+        "en": "At what depth does a water column (density 1000 kg/m³) create a pressure of 98 000 Pa? Take g = 9.8 m/s². Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-fluids-hydro-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "p", "value": 98000, "unit": "Pa"}], "unknowns": [{"symbol": "h"}], "equations": [], "requested_outputs": ["h"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность жидкости, кг/м³", "uk": "Густина рідини, кг/м³", "en": "Liquid density, kg/m³"}, "min": "500", "max": "13600", "step": "100"},
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": "980", "max": "980000", "step": "980"}
+      ],
+      "expected_answer": {"h": "10"},
+      "difficulty": 2,
+      "tags": ["fluids", "hydrostatic_pressure"]
+    },
+    {
+      "id": "problem.phys.fluids.hydrostatic.2",
+      "title": {"ru": "Давление столба воды", "uk": "Тиск стовпа води", "en": "Pressure of a water column"},
+      "statement": {
+        "ru": "Найдите гидростатическое давление столба воды высотой 2 м (плотность 1000 кг/м³). Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в паскалях.",
+        "uk": "Знайдіть гідростатичний тиск стовпа води висотою 2 м (густина 1000 кг/м³). Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в паскалях.",
+        "en": "Find the hydrostatic pressure of a 2 m water column (density 1000 kg/m³). Take g = 9.8 m/s². Give the answer in pascals."
+      },
+      "model": {"problem_id": "problem-phys-fluids-hydro-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "h", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность жидкости, кг/м³", "uk": "Густина рідини, кг/м³", "en": "Liquid density, kg/m³"}, "min": "500", "max": "13600", "step": "100"},
+        {"symbol": "h", "label": {"ru": "Высота столба, м", "uk": "Висота стовпа, м", "en": "Column height, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"p": "19600"},
+      "difficulty": 1,
+      "tags": ["fluids", "hydrostatic_pressure"]
+    },
+    {
+      "id": "problem.phys.fluids.archimedes.1",
+      "title": {"ru": "Сила Архимеда", "uk": "Сила Архімеда", "en": "Archimedes force"},
+      "statement": {
+        "ru": "Тело объёмом 0,002 м³ полностью погружено в воду (плотность 1000 кг/м³). Найдите силу Архимеда. Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в ньютонах.",
+        "uk": "Тіло об'ємом 0,002 м³ повністю занурене у воду (густина 1000 кг/м³). Знайдіть силу Архімеда. Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в ньютонах.",
+        "en": "A body of volume 0.002 m³ is fully submerged in water (density 1000 kg/m³). Find the Archimedes force. Take g = 9.8 m/s². Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-fluids-archimedes-1", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "V", "value": "0.002", "unit": "m^3"}], "unknowns": [{"symbol": "F_A"}], "equations": [], "requested_outputs": ["F_A"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность жидкости, кг/м³", "uk": "Густина рідини, кг/м³", "en": "Liquid density, kg/m³"}, "min": "500", "max": "13600", "step": "100"},
+        {"symbol": "V", "label": {"ru": "Объём тела, м³", "uk": "Об'єм тіла, м³", "en": "Body volume, m³"}, "min": "0.0005", "max": "0.5", "step": "0.0005"}
+      ],
+      "expected_answer": {"F_A": "19.6"},
+      "difficulty": 1,
+      "tags": ["fluids", "archimedes", "buoyancy"]
+    },
+    {
+      "id": "problem.phys.fluids.archimedes.2",
+      "title": {"ru": "Сила Архимеда", "uk": "Сила Архімеда", "en": "Archimedes force"},
+      "statement": {
+        "ru": "Тело объёмом 0,5 м³ полностью погружено в воду (плотность 1000 кг/м³). Найдите силу Архимеда. Ускорение свободного падения примите равным 9,8 м/с². Ответ дайте в ньютонах.",
+        "uk": "Тіло об'ємом 0,5 м³ повністю занурене у воду (густина 1000 кг/м³). Знайдіть силу Архімеда. Прискорення вільного падіння візьміть 9,8 м/с². Відповідь дайте в ньютонах.",
+        "en": "A body of volume 0.5 m³ is fully submerged in water (density 1000 kg/m³). Find the Archimedes force. Take g = 9.8 m/s². Give the answer in newtons."
+      },
+      "model": {"problem_id": "problem-phys-fluids-archimedes-2", "domain": "physics", "topic": "fluids", "level": "school", "language": "ru", "knowns": [{"symbol": "rho", "value": 1000, "unit": "kg/m^3"}, {"symbol": "g", "value": "9.8", "unit": "m/s^2"}, {"symbol": "V", "value": "0.5", "unit": "m^3"}], "unknowns": [{"symbol": "F_A"}], "equations": [], "requested_outputs": ["F_A"]},
+      "parameters": [
+        {"symbol": "rho", "label": {"ru": "Плотность жидкости, кг/м³", "uk": "Густина рідини, кг/м³", "en": "Liquid density, kg/m³"}, "min": "500", "max": "13600", "step": "100"},
+        {"symbol": "V", "label": {"ru": "Объём тела, м³", "uk": "Об'єм тіла, м³", "en": "Body volume, m³"}, "min": "0.0005", "max": "0.5", "step": "0.0005"}
+      ],
+      "expected_answer": {"F_A": "4900"},
+      "difficulty": 1,
+      "tags": ["fluids", "archimedes", "buoyancy"]
+    }
+  ]
+}

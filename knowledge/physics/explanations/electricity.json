@@ -1,0 +1,274 @@
+{
+  "package_id": "physics.explanations.electricity",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electricity",
+  "source": "LUMEN physics explanations wave 4B",
+  "templates": [
+    {
+      "key": "physics.electricity.charge", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Ток {I} ампер — это {I} кулонов заряда за каждую секунду. За {t} секунд пройдёт заряд {I} · {t}.", "uk": "Струм {I} ампер — це {I} кулонів заряду за кожну секунду. За {t} секунд пройде заряд {I} · {t}.", "en": "A current of {I} amperes carries {I} coulombs of charge each second. In {t} seconds the charge is {I} · {t}." },
+        "why": { "ru": "Сила тока — это заряд, проходящий через сечение за одну секунду. Значит, за всё время через сечение пройдёт Q = I·t.", "uk": "Сила струму — це заряд, що проходить через переріз за одну секунду. Отже, за весь час через переріз пройде Q = I·t.", "en": "Current is the charge crossing the cross-section each second. So over the whole time Q = I·t passes through." }
+      },
+      "title": { "ru": "Заряд через ток и время", "uk": "Заряд через струм і час", "en": "Charge from current and time" },
+      "short": { "ru": "Умножаем ток на время: Q = I · t.", "uk": "Множимо струм на час: Q = I · t.", "en": "Multiply current by time: Q = I · t." },
+      "detailed": {
+        "what": { "ru": "Находим заряд: {result_symbol} = {I} · {t}.", "uk": "Знаходимо заряд: {result_symbol} = {I} · {t}.", "en": "Find the charge: {result_symbol} = {I} · {t}." },
+        "why": { "ru": "Заряд прямо пропорционален времени: вдвое дольше течёт ток — вдвое больше заряд проходит.", "uk": "Заряд прямо пропорційний часу: вдвічі довше тече струм — вдвічі більший заряд проходить.", "en": "Charge is proportional to time: twice the current time means twice the charge." },
+        "formula": "Q = I · t",
+        "substitution": "{I} · {t} = {result_value}",
+        "result": { "ru": "Заряд равен {result_value} (в единицах СИ — Кл).", "uk": "Заряд дорівнює {result_value} (в одиницях СІ — Кл).", "en": "The charge is {result_value} (SI units — C)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём определение силы тока и как из него получается заряд.", "uk": "Розберемо означення сили струму і як із нього виходить заряд.", "en": "Let us look at the definition of current and how charge follows from it." },
+        "micro_steps": [
+          { "ru": "1 ампер = 1 кулон в секунду — так определяется сила тока.", "uk": "1 ампер = 1 кулон за секунду — так означається сила струму.", "en": "1 ampere = 1 coulomb per second — that is the definition of current." },
+          { "ru": "За {t} секунд пройдёт {t} порций по {I} кулонов: Q = I·t.", "uk": "За {t} секунд пройде {t} порцій по {I} кулонів: Q = I·t.", "en": "In {t} seconds {t} portions of {I} coulombs pass: Q = I·t." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.current_from_charge", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Через сечение прошло {Q} кулонов за {t} секунд. Сколько кулонов в среднем за одну секунду — это и есть ток.", "uk": "Через переріз пройшло {Q} кулонів за {t} секунд. Скільки кулонів у середньому за одну секунду — це і є струм.", "en": "{Q} coulombs crossed the section in {t} seconds. How many coulombs per second on average — that is the current." },
+        "why": { "ru": "Сила тока определяется как заряд за единицу времени, поэтому I = Q/t. Единица: 1 А = 1 Кл/с.", "uk": "Сила струму означається як заряд за одиницю часу, тому I = Q/t. Одиниця: 1 А = 1 Кл/с.", "en": "Current is defined as charge per unit of time, so I = Q/t. The unit: 1 A = 1 C/s." }
+      },
+      "title": { "ru": "Сила тока через заряд", "uk": "Сила струму через заряд", "en": "Current from charge" },
+      "short": { "ru": "Делим заряд на время: I = Q / t.", "uk": "Ділимо заряд на час: I = Q / t.", "en": "Divide charge by time: I = Q / t." },
+      "detailed": {
+        "what": { "ru": "Находим силу тока: {result_symbol} = {Q} / {t}.", "uk": "Знаходимо силу струму: {result_symbol} = {Q} / {t}.", "en": "Find the current: {result_symbol} = {Q} / {t}." },
+        "why": { "ru": "Ток — это «скорость» протекания заряда. Делим весь заряд на время протекания.", "uk": "Струм — це «швидкість» протікання заряду. Ділимо весь заряд на час протікання.", "en": "Current is the 'speed' of charge flow. Divide the whole charge by the flow time." },
+        "formula": "I = Q / t",
+        "substitution": "{Q} / {t} = {result_value}",
+        "result": { "ru": "Сила тока равна {result_value} (в единицах СИ — А).", "uk": "Сила струму дорівнює {result_value} (в одиницях СІ — А).", "en": "The current is {result_value} (SI units — A)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему ток — это заряд, делённый на время.", "uk": "Розберемо, чому струм — це заряд, поділений на час.", "en": "Let us see why current is charge divided by time." },
+        "micro_steps": [
+          { "ru": "Заряд {Q} Кл прошёл за {t} с.", "uk": "Заряд {Q} Кл пройшов за {t} с.", "en": "Charge {Q} C passed in {t} s." },
+          { "ru": "На одну секунду приходится Q/t кулонов — по определению это амперы.", "uk": "На одну секунду припадає Q/t кулонів — за означенням це ампери.", "en": "One second carries Q/t coulombs — by definition those are amperes." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.voltage", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Напряжение показывает, какую работу совершает поле над каждым кулоном. Работа {A} Дж над зарядом {Q} Кл — делим.", "uk": "Напруга показує, яку роботу виконує поле над кожним кулоном. Робота {A} Дж над зарядом {Q} Кл — ділимо.", "en": "Voltage shows the work the field does on each coulomb. Work {A} J on charge {Q} C — divide." },
+        "why": { "ru": "1 вольт — это 1 джоуль работы над 1 кулоном заряда. Поэтому U = A/Q: напряжение — «цена» одного кулона в джоулях.", "uk": "1 вольт — це 1 джоуль роботи над 1 кулоном заряду. Тому U = A/Q: напруга — «ціна» одного кулона в джоулях.", "en": "1 volt is 1 joule of work on 1 coulomb. So U = A/Q: voltage is the 'price' of one coulomb in joules." }
+      },
+      "title": { "ru": "Напряжение через работу и заряд", "uk": "Напруга через роботу і заряд", "en": "Voltage from work and charge" },
+      "short": { "ru": "Делим работу поля на заряд: U = A / Q.", "uk": "Ділимо роботу поля на заряд: U = A / Q.", "en": "Divide the field's work by the charge: U = A / Q." },
+      "detailed": {
+        "what": { "ru": "Находим напряжение: {result_symbol} = {A} / {Q}.", "uk": "Знаходимо напругу: {result_symbol} = {A} / {Q}.", "en": "Find the voltage: {result_symbol} = {A} / {Q}." },
+        "why": { "ru": "Напряжение между точками — это работа электрического поля по переносу единичного заряда между ними.", "uk": "Напруга між точками — це робота електричного поля з перенесенням одиничного заряду між ними.", "en": "Voltage between points is the work the field does to move a unit charge between them." },
+        "formula": "U = A / Q",
+        "substitution": "{A} / {Q} = {result_value}",
+        "result": { "ru": "Напряжение равно {result_value} (в единицах СИ — В).", "uk": "Напруга дорівнює {result_value} (в одиницях СІ — В).", "en": "The voltage is {result_value} (SI units — V)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём смысл напряжения через работу поля.", "uk": "Розберемо сенс напруги через роботу поля.", "en": "Let us see voltage through the field's work." },
+        "micro_steps": [
+          { "ru": "Поле совершило работу {A} Дж, перенеся заряд {Q} Кл.", "uk": "Поле виконало роботу {A} Дж, перенісши заряд {Q} Кл.", "en": "The field did work {A} J moving charge {Q} C." },
+          { "ru": "На один кулон приходится A/Q джоулей — это вольты.", "uk": "На один кулон припадає A/Q джоулів — це вольти.", "en": "One coulomb accounts for A/Q joules — those are volts." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.ohm_current", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Сопротивление {R} Ом — это «узкое место» цепи: сколько вольт нужно на каждый ампер. Делим напряжение {U} на сопротивление.", "uk": "Опір {R} Ом — це «вузьке місце» кола: скільки вольт потрібно на кожен ампер. Ділимо напругу {U} на опір.", "en": "Resistance {R} ohms is the circuit's 'bottleneck': how many volts per ampere. Divide the voltage {U} by the resistance." },
+        "why": { "ru": "Закон Ома связывает три величины участка цепи: I = U/R. При одинаковом напряжении большее сопротивление означает меньший ток.", "uk": "Закон Ома пов'язує три величини ділянки кола: I = U/R. За однакової напруги більший опір означає менший струм.", "en": "Ohm's law links the three quantities of a circuit section: I = U/R. At the same voltage, more resistance means less current." }
+      },
+      "title": { "ru": "Сила тока (закон Ома)", "uk": "Сила струму (закон Ома)", "en": "Current (Ohm's law)" },
+      "short": { "ru": "Делим напряжение на сопротивление: I = U / R.", "uk": "Ділимо напругу на опір: I = U / R.", "en": "Divide voltage by resistance: I = U / R." },
+      "detailed": {
+        "what": { "ru": "Находим силу тока по закону Ома: {result_symbol} = {U} / {R}.", "uk": "Знаходимо силу струму за законом Ома: {result_symbol} = {U} / {R}.", "en": "Find the current by Ohm's law: {result_symbol} = {U} / {R}." },
+        "why": { "ru": "Напряжение «проталкивает» ток, сопротивление мешает. Их отношение и есть сила тока в амперах.", "uk": "Напруга «проштовхує» струм, опір заважає. Їх відношення і є сила струму в амперах.", "en": "Voltage 'pushes' the current, resistance resists. Their ratio is the current in amperes." },
+        "formula": "I = U / R",
+        "substitution": "{U} / {R} = {result_value}",
+        "result": { "ru": "Сила тока равна {result_value} (в единицах СИ — А).", "uk": "Сила струму дорівнює {result_value} (в одиницях СІ — А).", "en": "The current is {result_value} (SI units — A)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём закон Ома на смыслах величин.", "uk": "Розберемо закон Ома на сенсах величин.", "en": "Let us look at Ohm's law through the meaning of each quantity." },
+        "micro_steps": [
+          { "ru": "Сопротивление {R} Ом означает: нужен {R} вольт на каждый ампер.", "uk": "Опір {R} Ом означає: потрібен {R} вольт на кожен ампер.", "en": "Resistance {R} ohm means {R} volts are needed per ampere." },
+          { "ru": "Есть {U} вольт — значит, ток составит U/R ампер.", "uk": "Є {U} вольт — отже, струм становить U/R ампер.", "en": "We have {U} volts, so the current is U/R amperes." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.resistance_from_ohm", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Смотрим, сколько вольт приходится на каждый ампер: напряжение {U} при токе {I}. Это и есть сопротивление в омах.", "uk": "Дивимося, скільки вольт припадає на кожен ампер: напруга {U} при струмі {I}. Це і є опір в омах.", "en": "See how many volts fall on each ampere: voltage {U} at current {I}. That is the resistance in ohms." },
+        "why": { "ru": "Из закона Ома I = U/R выражаем сопротивление: R = U/I. Ом — это вольт на ампер.", "uk": "З закону Ома I = U/R виражаємо опір: R = U/I. Ом — це вольт на ампер.", "en": "From Ohm's law I = U/R solve for resistance: R = U/I. An ohm is a volt per ampere." }
+      },
+      "title": { "ru": "Сопротивление по закону Ома", "uk": "Опір за законом Ома", "en": "Resistance by Ohm's law" },
+      "short": { "ru": "Делим напряжение на ток: R = U / I.", "uk": "Ділимо напругу на струм: R = U / I.", "en": "Divide voltage by current: R = U / I." },
+      "detailed": {
+        "what": { "ru": "Находим сопротивление: {result_symbol} = {U} / {I}.", "uk": "Знаходимо опір: {result_symbol} = {U} / {I}.", "en": "Find the resistance: {result_symbol} = {U} / {I}." },
+        "why": { "ru": "Сопротивление показывает, сколько вольт нужно для одного ампера. Измеряем U, измеряем I, делим.", "uk": "Опір показує, скільки вольт потрібно для одного ампера. Вимірюємо U, вимірюємо I, ділимо.", "en": "Resistance shows how many volts one ampere needs. Measure U, measure I, divide." },
+        "formula": "R = U / I",
+        "substitution": "{U} / {I} = {result_value}",
+        "result": { "ru": "Сопротивление равно {result_value} (в единицах СИ — Ом).", "uk": "Опір дорівнює {result_value} (в одиницях СІ — Ом).", "en": "The resistance is {result_value} (SI units — ohm)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как измерить сопротивление вольтметром и амперметром.", "uk": "Розберемо, як виміряти опір вольтметром і амперметром.", "en": "Let us see how to measure resistance with a voltmeter and ammeter." },
+        "micro_steps": [
+          { "ru": "Из I = U/R умножаем обе части на R и делим на I: R = U/I.", "uk": "З I = U/R множимо обидві частини на R і ділимо на I: R = U/I.", "en": "From I = U/R multiply by R and divide by I: R = U/I." },
+          { "ru": "Проверяем смысл: вольты, делённые на амперы, дают омы.", "uk": "Перевіряємо сенс: вольти, поділені на ампери, дають оми.", "en": "Check the sense: volts over amperes give ohms." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.ohm_voltage", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Каждому амперу через сопротивление {R} нужен {R}-вольтовый «пуш». Ток {I} ампер — напряжение {I} · {R}.", "uk": "Кожному амперу через опір {R} потрібен {R}-вольтовий «пуш». Струм {I} ампер — напруга {I} · {R}.", "en": "Each ampere through resistance {R} needs a {R}-volt push. Current {I} amperes — voltage {I} · {R}." },
+        "why": { "ru": "Из закона Ома I = U/R выражаем напряжение: U = I·R. Напряжение равно «плате» за каждый ампер.", "uk": "З закону Ома I = U/R виражаємо напругу: U = I·R. Напруга дорівнює «платі» за кожен ампер.", "en": "From Ohm's law I = U/R solve for voltage: U = I·R. Voltage is the 'fee' for each ampere." }
+      },
+      "title": { "ru": "Напряжение по закону Ома", "uk": "Напруга за законом Ома", "en": "Voltage by Ohm's law" },
+      "short": { "ru": "Умножаем ток на сопротивление: U = I · R.", "uk": "Множимо струм на опір: U = I · R.", "en": "Multiply current by resistance: U = I · R." },
+      "detailed": {
+        "what": { "ru": "Находим напряжение по закону Ома: {result_symbol} = {I} · {R}.", "uk": "Знаходимо напругу за законом Ома: {result_symbol} = {I} · {R}.", "en": "Find the voltage by Ohm's law: {result_symbol} = {I} · {R}." },
+        "why": { "ru": "Чтобы поддерживать ток I через сопротивление R, источник должен давать U = I·R вольт.", "uk": "Щоб підтримувати струм I через опір R, джерело має давати U = I·R вольт.", "en": "To keep current I through resistance R, the source must provide U = I·R volts." },
+        "formula": "U = I · R",
+        "substitution": "{I} · {R} = {result_value}",
+        "result": { "ru": "Напряжение равно {result_value} (в единицах СИ — В).", "uk": "Напруга дорівнює {result_value} (в одиницях СІ — В).", "en": "The voltage is {result_value} (SI units — V)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, откуда U = I·R.", "uk": "Розберемо, звідки U = I·R.", "en": "Let us see where U = I·R comes from." },
+        "micro_steps": [
+          { "ru": "По закону Ома I = U/R; умножаем обе части на R — получаем U = I·R.", "uk": "За законом Ома I = U/R; множимо обидві частини на R — отримуємо U = I·R.", "en": "By Ohm's law I = U/R; multiply both sides by R to get U = I·R." },
+          { "ru": "Проверка единиц: амперы на омы дают вольты.", "uk": "Перевірка одиниць: ампери на оми дають вольти.", "en": "Unit check: amperes times ohms give volts." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.electric_power", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Каждый кулон получает {U} джоулей, и каждую секунду проходит {I} кулонов. Умножаем: джоулей в секунду — ватты.", "uk": "Кожен кулон отримує {U} джоулів, і щосекунди проходить {I} кулонів. Множимо: джоулів за секунду — вати.", "en": "Each coulomb gets {U} joules and {I} coulombs pass each second. Multiply: joules per second — watts." },
+        "why": { "ru": "Мощность — работа в секунду. Работа кулона U джоулей, кулонов в секунду I, поэтому P = U·I.", "uk": "Потужність — робота за секунду. Робота кулона U джоулів, кулонів за секунду I, тому P = U·I.", "en": "Power is work per second. A coulomb carries U joules and I coulombs pass per second, so P = U·I." }
+      },
+      "title": { "ru": "Мощность тока", "uk": "Потужність струму", "en": "Electric power" },
+      "short": { "ru": "Умножаем напряжение на ток: P = U · I.", "uk": "Множимо напругу на струм: P = U · I.", "en": "Multiply voltage by current: P = U · I." },
+      "detailed": {
+        "what": { "ru": "Находим мощность тока: {result_symbol} = {U} · {I}.", "uk": "Знаходимо потужність струму: {result_symbol} = {U} · {I}.", "en": "Find the electric power: {result_symbol} = {U} · {I}." },
+        "why": { "ru": "Напряжение — джоули на кулон, ток — кулоны на секунду. Их произведение — джоули на секунду, то есть ватты.", "uk": "Напруга — джоулі на кулон, струм — кулони за секунду. Їхній добуток — джоулі за секунду, тобто вати.", "en": "Voltage is joules per coulomb, current is coulombs per second. Their product is joules per second — watts." },
+        "formula": "P = U · I",
+        "substitution": "{U} · {I} = {result_value}",
+        "result": { "ru": "Мощность равна {result_value} (в единицах СИ — Вт).", "uk": "Потужність дорівнює {result_value} (в одиницях СІ — Вт).", "en": "The power is {result_value} (SI units — W)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём вывод P = U·I по цепочке единиц.", "uk": "Розберемо виведення P = U·I ланцюжком одиниць.", "en": "Let us derive P = U·I through the units." },
+        "micro_steps": [
+          { "ru": "Работа за секунду: каждый кулон отдаёт U джоулей, кулонов I.", "uk": "Робота за секунду: кожен кулон віддає U джоулів, кулонів I.", "en": "Work per second: each coulomb delivers U joules and there are I coulombs." },
+          { "ru": "Значит P = U·I — вольты, умноженные на амперы, дают ватты.", "uk": "Отже P = U·I — вольти, помножені на ампери, дають вати.", "en": "So P = U·I — volts times amperes give watts." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.electric_work", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Прибор мощностью {P} ватт каждую секунду совершает {P} джоулей работы. За {t} секунд набегает P·t.", "uk": "Прилад потужністю {P} ват щосекунди виконує {P} джоулів роботи. За {t} секунд набігає P·t.", "en": "A {P} watt device does {P} joules of work each second. Over {t} seconds it adds up to P·t." },
+        "why": { "ru": "Мощность — работа за одну секунду. Чтобы получить работу за всё время, умножаем мощность на время: A = P·t.", "uk": "Потужність — робота за одну секунду. Щоб отримати роботу за весь час, множимо потужність на час: A = P·t.", "en": "Power is work per one second. To get the work over the whole time, multiply power by time: A = P·t." }
+      },
+      "title": { "ru": "Работа тока через мощность", "uk": "Робота струму через потужність", "en": "Electric work from power" },
+      "short": { "ru": "Умножаем мощность на время: A = P · t.", "uk": "Множимо потужність на час: A = P · t.", "en": "Multiply power by time: A = P · t." },
+      "detailed": {
+        "what": { "ru": "Находим работу тока: {result_symbol} = {P} · {t}.", "uk": "Знаходимо роботу струму: {result_symbol} = {P} · {t}.", "en": "Find the electric work: {result_symbol} = {P} · {t}." },
+        "why": { "ru": "Мощность постоянна, поэтому работа растёт линейно со временем: A = P·t.", "uk": "Потужність стала, тому робота зростає лінійно з часом: A = P·t.", "en": "Power is constant, so work grows linearly with time: A = P·t." },
+        "formula": "A = P · t",
+        "substitution": "{P} · {t} = {result_value}",
+        "result": { "ru": "Работа тока равна {result_value} (в единицах СИ — Дж).", "uk": "Робота струму дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The electric work is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, как мощность и время дают работу.", "uk": "Покажемо, як потужність і час дають роботу.", "en": "Let us see how power and time give work." },
+        "micro_steps": [
+          { "ru": "Мощность P = A/t — работа одной секунды.", "uk": "Потужність P = A/t — робота однієї секунди.", "en": "Power P = A/t — the work of one second." },
+          { "ru": "Умножаем на {t} секунд: A = P·t.", "uk": "Множимо на {t} секунд: A = P·t.", "en": "Multiply by {t} seconds: A = P·t." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.joule_heat", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "Ток {I} ампер через сопротивление {R} греет проводник: I² · R джоулей каждую секунду. За {t} секунд — I²·R·t.", "uk": "Струм {I} ампер через опір {R} гріє провідник: I² · R джоулів щосекунди. За {t} секунд — I²·R·t.", "en": "A current of {I} amperes through resistance {R} heats the conductor: I² · R joules each second. Over {t} seconds — I²·R·t." },
+        "why": { "ru": "Закон Джоуля-Ленца: теплота равна работе тока. Через P = U·I и U = I·R получаем Q = I²·R·t — ток входит в квадрате.", "uk": "Закон Джоуля-Ленца: теплота дорівнює роботі струму. Через P = U·I та U = I·R отримуємо Q = I²·R·t — струм входить у квадраті.", "en": "Joule-Lenz law: heat equals the current's work. Via P = U·I and U = I·R we get Q = I²·R·t — current is squared." }
+      },
+      "title": { "ru": "Закон Джоуля-Ленца", "uk": "Закон Джоуля-Ленца", "en": "Joule-Lenz law" },
+      "short": { "ru": "Умножаем квадрат тока на сопротивление и время: Q = I² · R · t.", "uk": "Множимо квадрат струму на опір і час: Q = I² · R · t.", "en": "Multiply current squared by resistance and time: Q = I² · R · t." },
+      "detailed": {
+        "what": { "ru": "Находим теплоту по закону Джоуля-Ленца: {result_symbol} = {I}² · {R} · {t}.", "uk": "Знаходимо теплоту за законом Джоуля-Ленца: {result_symbol} = {I}² · {R} · {t}.", "en": "Find the heat by the Joule-Lenz law: {result_symbol} = {I}² · {R} · {t}." },
+        "why": { "ru": "Теплота в проводнике равна работе тока. Мощность P = I²·R (после подстановки закона Ома), значит Q = I²·R·t.", "uk": "Теплота у провіднику дорівнює роботі струму. Потужність P = I²·R (після підстановки закону Ома), отже Q = I²·R·t.", "en": "The heat in a conductor equals the current's work. Power P = I²·R (after substituting Ohm's law), so Q = I²·R·t." },
+        "formula": "Q = I² · R · t",
+        "substitution": "{I}² · {R} · {t} = {result_value}",
+        "result": { "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).", "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему ток в формуле теплоты в квадрате.", "uk": "Розберемо, чому струм у формулі теплоти в квадраті.", "en": "Let us see why current is squared in the heat formula." },
+        "micro_steps": [
+          { "ru": "Мощность нагрева P = U·I. Подставим закон Ома U = I·R.", "uk": "Потужність нагріву P = U·I. Підставимо закон Ома U = I·R.", "en": "Heating power P = U·I. Substitute Ohm's law U = I·R." },
+          { "ru": "Получаем P = I²·R — оба множителя содержат ток, поэтому он в квадрате.", "uk": "Отримуємо P = I²·R — обидва множники містять струм, тому він у квадраті.", "en": "We get P = I²·R — both factors contain current, so it is squared." },
+          { "ru": "Умножаем на время и подставляем: {substitution}.", "uk": "Множимо на час і підставляємо: {substitution}.", "en": "Multiply by time and substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.series_resistance", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "При последовательном соединении ток идёт через оба проводника по очереди — «узкие места» складываются: {R1} + {R2}.", "uk": "При послідовному з'єднанні струм іде через обидва провідники по черзі — «вузькі місця» додаються: {R1} + {R2}.", "en": "In a series connection the current passes through both conductors in turn — the 'bottlenecks' add up: {R1} + {R2}." },
+        "why": { "ru": "При последовательном соединении ток один и тот же, а напряжения складываются. Из U = I·R1 + I·R2 = I·(R1+R2) получаем R = R1 + R2.", "uk": "При послідовному з'єднанні струм однаковий, а напруги додаються. З U = I·R1 + I·R2 = I·(R1+R2) отримуємо R = R1 + R2.", "en": "In series the current is the same and voltages add. From U = I·R1 + I·R2 = I·(R1+R2) we get R = R1 + R2." }
+      },
+      "title": { "ru": "Последовательное соединение", "uk": "Послідовне з'єднання", "en": "Series connection" },
+      "short": { "ru": "Складываем сопротивления: R = R1 + R2.", "uk": "Додаємо опори: R = R1 + R2.", "en": "Add the resistances: R = R1 + R2." },
+      "detailed": {
+        "what": { "ru": "Находим общее сопротивление: {result_symbol} = {R1} + {R2}.", "uk": "Знаходимо загальний опір: {result_symbol} = {R1} + {R2}.", "en": "Find the total resistance: {result_symbol} = {R1} + {R2}." },
+        "why": { "ru": "Общее сопротивление последовательной цепи больше каждого из слагаемых: ток проходит оба препятствия по очереди.", "uk": "Загальний опір послідовного кола більший за кожний із доданків: струм проходить обидві перешкоди по черзі.", "en": "The total resistance of a series circuit exceeds each term: the current passes both obstacles in turn." },
+        "formula": "R = R1 + R2",
+        "substitution": "{R1} + {R2} = {result_value}",
+        "result": { "ru": "Общее сопротивление равно {result_value} (в единицах СИ — Ом).", "uk": "Загальний опір дорівнює {result_value} (в одиницях СІ — Ом).", "en": "The total resistance is {result_value} (SI units — ohm)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём вывод формулы последовательного соединения.", "uk": "Розберемо виведення формули послідовного з'єднання.", "en": "Let us derive the series connection formula." },
+        "micro_steps": [
+          { "ru": "Ток в обоих проводниках одинаков — I.", "uk": "Струм в обох провідниках однаковий — I.", "en": "The current in both conductors is the same — I." },
+          { "ru": "Общее напряжение складывается: U = I·R1 + I·R2 = I·(R1+R2), значит R = R1+R2.", "uk": "Загальна напруга складається: U = I·R1 + I·R2 = I·(R1+R2), отже R = R1+R2.", "en": "Total voltage adds: U = I·R1 + I·R2 = I·(R1+R2), so R = R1+R2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.electricity.parallel_resistance", "domain": "physics", "topic": "electricity",
+      "angles": {
+        "plain": { "ru": "При параллельном соединении току дают два пути сразу — общее «сечение» растёт, сопротивление становится меньше каждого из них.", "uk": "При паралельному з'єднанні струм має два шляхи одразу — загальний «переріз» зростає, опір стає меншим за кожен із них.", "en": "In a parallel connection the current gets two paths at once — the total 'cross-section' grows and the resistance drops below each one." },
+        "why": { "ru": "При параллельном соединении напряжение одинаково, а токи складываются. Отсюда 1/R = 1/R1 + 1/R2, то есть R_par = R1·R2/(R1+R2).", "uk": "При паралельному з'єднанні напруга однакова, а струми додаються. Звідси 1/R = 1/R1 + 1/R2, тобто R_par = R1·R2/(R1+R2).", "en": "In parallel the voltage is shared and currents add. Hence 1/R = 1/R1 + 1/R2, that is R_par = R1·R2/(R1+R2)." }
+      },
+      "title": { "ru": "Параллельное соединение", "uk": "Паралельне з'єднання", "en": "Parallel connection" },
+      "short": { "ru": "Произведение на сумму: R_par = R1 · R2 / (R1 + R2).", "uk": "Добуток на суму: R_par = R1 · R2 / (R1 + R2).", "en": "Product over sum: R_par = R1 · R2 / (R1 + R2)." },
+      "detailed": {
+        "what": { "ru": "Находим общее сопротивление: {result_symbol} = {R1} · {R2} / ({R1} + {R2}).", "uk": "Знаходимо загальний опір: {result_symbol} = {R1} · {R2} / ({R1} + {R2}).", "en": "Find the total resistance: {result_symbol} = {R1} · {R2} / ({R1} + {R2})." },
+        "why": { "ru": "Общее сопротивление параллельного участка меньше меньшего из сопротивлений: добавили ещё один путь для тока.", "uk": "Загальний опір паралельної ділянки менший за менший з опорів: додали ще один шлях для струму.", "en": "The total resistance of a parallel section is below the smaller one: we added another path for the current." },
+        "formula": "R_par = R1 · R2 / (R1 + R2)",
+        "substitution": "{R1} · {R2} / ({R1} + {R2}) = {result_value}",
+        "result": { "ru": "Общее сопротивление равно {result_value} (в единицах СИ — Ом).", "uk": "Загальний опір дорівнює {result_value} (в одиницях СІ — Ом).", "en": "The total resistance is {result_value} (SI units — ohm)." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём вывод формулы параллельного соединения через проводимости.", "uk": "Розберемо виведення формули паралельного з'єднання через провідності.", "en": "Let us derive the parallel formula through conductances." },
+        "micro_steps": [
+          { "ru": "Напряжение на обоих проводниках одинаково, токи складываются: I = U/R1 + U/R2.", "uk": "Напруга на обох провідниках однакова, струми додаються: I = U/R1 + U/R2.", "en": "The voltage is shared while currents add: I = U/R1 + U/R2." },
+          { "ru": "Делим на U: 1/R = 1/R1 + 1/R2; приводя к общему знаменателю, получаем R = R1·R2/(R1+R2).", "uk": "Ділимо на U: 1/R = 1/R1 + 1/R2; зводячи до спільного знаменника, отримуємо R = R1·R2/(R1+R2).", "en": "Divide by U: 1/R = 1/R1 + 1/R2; with a common denominator, R = R1·R2/(R1+R2)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

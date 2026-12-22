@@ -143,6 +143,78 @@
       "status": "verified",
       "source": "LUMEN mathematics wave 3",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.sequences.geometric_term_n",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "n-й член геометрической прогрессии",
+      "description": "Любой член геометрической прогрессии равен первому члену, умноженному на знаменатель в степени n − 1: b_n = b_1 · q^(n − 1).",
+      "inputs": [
+        {"symbol": "b_1", "type": "scalar", "description": "Первый член прогрессии"},
+        {"symbol": "q", "type": "scalar", "description": "Знаменатель прогрессии"},
+        {"symbol": "n", "type": "scalar", "description": "Номер члена прогрессии"}
+      ],
+      "outputs": [
+        {"symbol": "b_n", "type": "scalar", "description": "n-й член прогрессии"}
+      ],
+      "expression": "b_n = b_1 * q ^ (n - 1)",
+      "preconditions": ["b_1 > 0", "q > 0"],
+      "constraints": ["q != 1", "n != 1"],
+      "inverse_forms": [
+        "b_1 = b_n / q ^ (n - 1)",
+        "q = (b_n / b_1) ^ (1 / (n - 1))",
+        "n = log(b_n / b_1) / log(q) + 1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_term_n",
+      "explanation_data": {"rule": "b_n = b_1 * q ^ (n - 1)"},
+      "golden_examples": [
+        {"name": "b_1 = 2, q = 3, n = 4", "inputs": {"b_1": 2, "q": 3, "n": 4}, "expected": {"b_n": 54}},
+        {"name": "b_1 = 16, q = 1/2, n = 3", "inputs": {"b_1": 16, "q": "1/2", "n": 3}, "expected": {"b_n": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.sequences.geometric_sum_n",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "sequences",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сумма первых n членов геометрической прогрессии",
+      "description": "Сумма первых n членов геометрической прогрессии: S_n = (b_n · q − b_1) / (q − 1); через b_n = b_1 · q^(n − 1) это то же, что b_1 · (q^n − 1) / (q − 1).",
+      "inputs": [
+        {"symbol": "b_1", "type": "scalar", "description": "Первый член прогрессии"},
+        {"symbol": "b_n", "type": "scalar", "description": "Последний (n-й) член прогрессии"},
+        {"symbol": "q", "type": "scalar", "description": "Знаменатель прогрессии"}
+      ],
+      "outputs": [
+        {"symbol": "S_n", "type": "scalar", "description": "Сумма первых n членов"}
+      ],
+      "expression": "S_n = (b_n * q - b_1) / (q - 1)",
+      "preconditions": ["b_1 > 0", "b_n > 0", "q > 0"],
+      "constraints": ["q != 1", "q != 0", "S_n != b_n"],
+      "inverse_forms": [
+        "b_1 = b_n * q - S_n * (q - 1)",
+        "b_n = (S_n * (q - 1) + b_1) / q",
+        "q = (S_n - b_1) / (S_n - b_n)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.sequences.geometric_sum_n",
+      "explanation_data": {"rule": "S_n = (b_n * q - b_1) / (q - 1)"},
+      "golden_examples": [
+        {"name": "b_1 = 2, b_n = 16, q = 2", "inputs": {"b_1": 2, "b_n": 16, "q": 2}, "expected": {"S_n": 30}},
+        {"name": "b_1 = 1/2, b_n = 1/8, q = 1/2", "inputs": {"b_1": "1/2", "b_n": "1/8", "q": "1/2"}, "expected": {"S_n": "7/8"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 7",
+      "license": "CC-BY-4.0"
     }
   ]
 }

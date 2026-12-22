@@ -1,0 +1,46 @@
+{
+  "package_id": "chemistry.concepts.wave3",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "electrochemistry",
+  "source": "LUMEN chemistry concepts wave 5B",
+  "concepts": [
+    {
+      "id": "chemistry.electrochemistry.faraday_mass",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "title": {"ru": "Закон Фарадея: масса при электролизе", "uk": "Закон Фарадея: маса під час електролізу", "en": "Faraday's law: mass during electrolysis"},
+      "definition": {
+        "ru": "Масса вещества, выделившегося на электроде при электролизе, равна m = M·I·t/(z·F), где F — постоянная Фарадея.",
+        "uk": "Маса речовини, що виділилася на електроді під час електролізу, дорівнює m = M·I·t/(z·F), де F — стала Фарадея.",
+        "en": "The mass of substance deposited on an electrode during electrolysis is m = M·I·t/(z·F), where F is Faraday's constant."
+      },
+      "examples": [
+        {"ru": "M = 108 г/моль, I = 2 А, t = 9650 с, z = 1, F = 96500 Кл/моль → m = 21,6 г.", "uk": "M = 108 г/моль, I = 2 А, t = 9650 с, z = 1, F = 96500 Кл/моль → m = 21,6 г.", "en": "M = 108 g/mol, I = 2 A, t = 9650 s, z = 1, F = 96500 C/mol → m = 21.6 g."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.electrochemistry.faraday_amount"],
+      "rule_ids": ["chemistry.electrochemistry.faraday_mass"],
+      "source": "LUMEN chemistry concepts wave 5B"
+    },
+    {
+      "id": "chemistry.electrochemistry.faraday_amount",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "title": {"ru": "Закон Фарадея: количество вещества при электролизе", "uk": "Закон Фарадея: кількість речовини під час електролізу", "en": "Faraday's law: amount of substance during electrolysis"},
+      "definition": {
+        "ru": "Количество вещества, образовавшегося при электролизе, равно n = I·t/(z·F), где F — постоянная Фарадея, z — число электронов на ион.",
+        "uk": "Кількість речовини, що утворилася під час електролізу, дорівнює n = I·t/(z·F), де F — стала Фарадея, z — кількість електронів на йон.",
+        "en": "The amount of substance formed during electrolysis is n = I·t/(z·F), where F is Faraday's constant and z the number of electrons per ion."
+      },
+      "examples": [
+        {"ru": "I = 5 А, t = 9650 с, z = 1, F = 96500 Кл/моль → n = 0,5 моль.", "uk": "I = 5 А, t = 9650 с, z = 1, F = 96500 Кл/моль → n = 0,5 моль.", "en": "I = 5 A, t = 9650 s, z = 1, F = 96500 C/mol → n = 0.5 mol."}
+      ],
+      "prerequisites": ["chemistry.electrochemistry.faraday_mass"],
+      "related": ["chemistry.mole.amount"],
+      "rule_ids": ["chemistry.electrochemistry.faraday_amount"],
+      "source": "LUMEN chemistry concepts wave 5B"
+    }
+  ]
+}

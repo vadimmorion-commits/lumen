@@ -1,0 +1,329 @@
+{
+  "package_id": "mathematics.explanations.symbolic_operations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "symbolic_transformations",
+  "source": "LUMEN mathematics explanations wave 1",
+  "templates": [
+    {
+      "key": "math.symbolic.expand_and_collect_like_terms", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Раскрытие скобок и приведение подобных", "uk": "Розкриття дужок і зведення подібних", "en": "Expanding brackets and collecting like terms" },
+      "short": { "ru": "Раскрываем скобки и приводим подобные слагаемые.", "uk": "Розкриваємо дужки та зводимо подібні доданки.", "en": "Expand brackets and collect like terms." },
+      "detailed": {
+        "what": { "ru": "Раскрываем скобки и приводим подобные слагаемые в выражении {original}: получаем {expression}.", "uk": "Розкриваємо дужки та зводимо подібні доданки у виразі {original}: отримуємо {expression}.", "en": "Expand brackets and collect like terms in {original}: we get {expression}." },
+        "why": { "ru": "Сначала распределительный закон a(b + c) = ab + ac убирает скобки, затем слагаемые с одинаковой буквенной частью складываются по коэффициентам — значение выражения при этом не меняется.", "uk": "Спершу розподільний закон a(b + c) = ab + ac прибирає дужки, потім доданки з однаковою буквеною частиною додаються за коефіцієнтами — значення виразу при цьому не змінюється.", "en": "First the distributive law a(b + c) = ab + ac removes the brackets, then terms with the same letter part add by their coefficients — the value of the expression does not change." },
+        "formula": "a(b + c) = ab + ac; ax + bx = (a + b)x",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "После упрощения выражение равно {expression}.", "uk": "Після спрощення вираз дорівнює {expression}.", "en": "After simplification the expression equals {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему раскрытие скобок и приведение подобных не меняют значение выражения.", "uk": "Розберемо, чому розкриття дужок і зведення подібних не змінюють значення виразу.", "en": "Let us see why expanding brackets and collecting like terms keep the expression's value." },
+        "micro_steps": [
+          { "ru": "Распределительный закон: множитель перед скобкой умножается на каждое слагаемое внутри: a(b + c) = ab + ac.", "uk": "Розподільний закон: множник перед дужкою множиться на кожен доданок усередині: a(b + c) = ab + ac.", "en": "Distributive law: the factor before a bracket multiplies every term inside: a(b + c) = ab + ac." },
+          { "ru": "Подобные слагаемые — это слагаемые с одинаковой буквенной частью; их коэффициенты складываются: ax + bx = (a + b)x.", "uk": "Подібні доданки — це доданки з однаковою буквеною частиною; їхні коефіцієнти додаються: ax + bx = (a + b)x.", "en": "Like terms share the same letter part; their coefficients add: ax + bx = (a + b)x." },
+          { "ru": "Применяем к нашему выражению: {original} → {expression}.", "uk": "Застосовуємо до нашого виразу: {original} → {expression}.", "en": "Apply to our expression: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.simplify", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Упрощение выражения", "uk": "Спрощення виразу", "en": "Simplifying an expression" },
+      "short": { "ru": "Приводим выражение к более короткой равносильной записи.", "uk": "Зводимо вираз до коротшого рівносильного запису.", "en": "Rewrite the expression in a shorter equivalent form." },
+      "detailed": {
+        "what": { "ru": "Упрощаем выражение {original} и получаем {expression}.", "uk": "Спрощуємо вираз {original} і отримуємо {expression}.", "en": "Simplify {original} to get {expression}." },
+        "why": { "ru": "Используются только тождественные преобразования: раскрытие скобок, приведение подобных и свойства действий, поэтому значение выражения не меняется.", "uk": "Використовуються лише тотожні перетворення: розкриття дужок, зведення подібних і властивості дій, тому значення виразу не змінюється.", "en": "Only identity transformations are used: expanding brackets, collecting like terms and properties of operations, so the expression's value stays the same." },
+        "formula": "expression ≡ simplified expression",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Упрощённое выражение: {expression}.", "uk": "Спрощений вираз: {expression}.", "en": "Simplified expression: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, какие тождественные преобразования приводят к упрощённой форме.", "uk": "Покажемо, які тотожні перетворення приводять до спрощеної форми.", "en": "Let us show which identity transformations lead to the simplified form." },
+        "micro_steps": [
+          { "ru": "Раскрываем скобки по распределительному закону, если они есть.", "uk": "Розкриваємо дужки за розподільним законом, якщо вони є.", "en": "Expand brackets by the distributive law, if any." },
+          { "ru": "Приводим подобные слагаемые и сокращаем числовые коэффициенты.", "uk": "Зводимо подібні доданки та скорочуємо числові коефіцієнти.", "en": "Collect like terms and reduce numerical coefficients." },
+          { "ru": "Получаем равносильную запись: {original} → {expression}.", "uk": "Отримуємо рівносильний запис: {original} → {expression}.", "en": "We obtain an equivalent form: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.move_terms_to_one_side", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Перенос слагаемых в одну часть", "uk": "Перенесення доданків в одну частину", "en": "Moving terms to one side" },
+      "short": { "ru": "Переносим все слагаемые в одну часть уравнения со сменой знака.", "uk": "Переносимо всі доданки в одну частину рівняння зі зміною знака.", "en": "Move all terms to one side of the equation, changing their signs." },
+      "detailed": {
+        "what": { "ru": "Переносим слагаемые из правой части в левую, чтобы справа остался ноль: {original} → {expression}.", "uk": "Переносимо доданки з правої частини в ліву, щоб праворуч залишився нуль: {original} → {expression}.", "en": "Move terms from the right side to the left so that zero remains on the right: {original} → {expression}." },
+        "why": { "ru": "Прибавление одного и того же выражения к обеим частям уравнения сохраняет равносильность; перенос слагаемого через знак равенства — это прибавление противоположного ему выражения, поэтому знак меняется.", "uk": "Додавання одного й того самого виразу до обох частин рівняння зберігає рівносильність; перенесення доданка через знак рівності — це додавання протилежного йому виразу, тому знак змінюється.", "en": "Adding the same expression to both sides keeps the equation equivalent; moving a term across the equals sign adds its opposite, so its sign flips." },
+        "formula": "A(x) = B(x) ⇔ A(x) − B(x) = 0",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Получили уравнение {expression}.", "uk": "Отримали рівняння {expression}.", "en": "We obtained the equation {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Объясним, почему при переносе слагаемого знак меняется на противоположный.", "uk": "Пояснимо, чому під час перенесення доданка знак змінюється на протилежний.", "en": "Let us explain why moving a term flips its sign." },
+        "micro_steps": [
+          { "ru": "Если A = B, то A − B = 0: вычитание одного и того же выражения из обеих частей не меняет корней.", "uk": "Якщо A = B, то A − B = 0: віднімання одного й того самого виразу від обох частин не змінює коренів.", "en": "If A = B then A − B = 0: subtracting the same expression from both sides does not change the roots." },
+          { "ru": "Слагаемое справа вычитается, то есть переходит налево с противоположным знаком.", "uk": "Доданок праворуч віднімається, тобто переходить ліворуч із протилежним знаком.", "en": "A term on the right is subtracted, that is, it moves to the left with the opposite sign." },
+          { "ru": "Применяем: {original} → {expression}.", "uk": "Застосовуємо: {original} → {expression}.", "en": "Apply: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.clear_denominators", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Освобождение от знаменателей", "uk": "Позбавлення від знаменників", "en": "Clearing denominators" },
+      "short": { "ru": "Умножаем обе части уравнения на общий знаменатель.", "uk": "Множимо обидві частини рівняння на спільний знаменник.", "en": "Multiply both sides by the common denominator." },
+      "detailed": {
+        "what": { "ru": "Умножаем обе части уравнения на общий знаменатель дробей: {original} → {expression}.", "uk": "Множимо обидві частини рівняння на спільний знаменник дробів: {original} → {expression}.", "en": "Multiply both sides by the common denominator of the fractions: {original} → {expression}." },
+        "why": { "ru": "Умножение обеих частей на одно и то же ненулевое выражение не меняет корней; после умножения знаменатели сокращаются, и уравнение становится целым.", "uk": "Множення обох частин на один і той самий ненульовий вираз не змінює коренів; після множення знаменники скорочуються, і рівняння стає цілим.", "en": "Multiplying both sides by the same non-zero expression keeps the roots; the denominators cancel and the equation becomes a polynomial one." },
+        "formula": "A/D = B/E ⇔ A·E = B·D",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Уравнение без знаменателей: {expression}.", "uk": "Рівняння без знаменників: {expression}.", "en": "Equation without denominators: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему умножение на знаменатель убирает дроби и какие нужно помнить ограничения.", "uk": "Розберемо, чому множення на знаменник прибирає дроби та які обмеження треба пам'ятати.", "en": "Let us see why multiplying by the denominator removes fractions and which restrictions matter." },
+        "micro_steps": [
+          { "ru": "Находим общий знаменатель всех дробей уравнения.", "uk": "Знаходимо спільний знаменатель усіх дробів рівняння.", "en": "Find the common denominator of all fractions in the equation." },
+          { "ru": "Умножаем обе части на него: каждая дробь сокращается, а числитель умножается на недостающие множители.", "uk": "Множимо обидві частини на нього: кожен дріб скорочується, а чисельник множиться на відсутні множники.", "en": "Multiply both sides by it: every fraction cancels and each numerator is multiplied by the missing factors." },
+          { "ru": "Помним про ОДЗ: знаменатели не должны обращаться в ноль; проверяем: {original} → {expression}.", "uk": "Пам'ятаємо про ОДЗ: знаменники не повинні дорівнювати нулю; перевіряємо: {original} → {expression}.", "en": "Keep the domain in mind: denominators must not vanish; check: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.collect_like_terms", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Приведение подобных слагаемых", "uk": "Зведення подібних доданків", "en": "Collecting like terms" },
+      "short": { "ru": "Складываем коэффициенты слагаемых с одинаковой буквенной частью.", "uk": "Додаємо коефіцієнти доданків з однаковою буквеною частиною.", "en": "Add coefficients of terms with the same letter part." },
+      "detailed": {
+        "what": { "ru": "Приводим подобные слагаемые: {original} → {expression}.", "uk": "Зводимо подібні доданки: {original} → {expression}.", "en": "Collect like terms: {original} → {expression}." },
+        "why": { "ru": "По распределительному закону ax + bx = (a + b)x: слагаемые с одинаковой буквенной частью можно заменить одним слагаемым с суммой коэффициентов.", "uk": "За розподільним законом ax + bx = (a + b)x: доданки з однаковою буквеною частиною можна замінити одним доданком із сумою коефіцієнтів.", "en": "By the distributive law ax + bx = (a + b)x: terms with the same letter part are replaced by one term with the sum of their coefficients." },
+        "formula": "ax + bx = (a + b)x",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "После приведения подобных: {expression}.", "uk": "Після зведення подібних: {expression}.", "en": "After collecting like terms: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажемо, почему подобные слагаемые складываются именно по коэффициентам.", "uk": "Покажемо, чому подібні доданки додаються саме за коефіцієнтами.", "en": "Let us show why like terms add by their coefficients." },
+        "micro_steps": [
+          { "ru": "Подобные слагаемые отличаются только числовым коэффициентом: 3x и 5x, но не 3x и 5x².", "uk": "Подібні доданки відрізняються лише числовим коефіцієнтом: 3x і 5x, але не 3x і 5x².", "en": "Like terms differ only in their numerical coefficient: 3x and 5x, but not 3x and 5x²." },
+          { "ru": "Выносим общую буквенную часть за скобку: 3x + 5x = (3 + 5)x = 8x.", "uk": "Виносимо спільну буквену частину за дужку: 3x + 5x = (3 + 5)x = 8x.", "en": "Factor out the common letter part: 3x + 5x = (3 + 5)x = 8x." },
+          { "ru": "В нашем выражении: {original} → {expression}.", "uk": "У нашому виразі: {original} → {expression}.", "en": "In our expression: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_linear", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Решение линейного уравнения", "uk": "Розв'язання лінійного рівняння", "en": "Solving a linear equation" },
+      "short": { "ru": "Выражаем неизвестное из уравнения ax + b = 0.", "uk": "Виражаємо невідоме з рівняння ax + b = 0.", "en": "Isolate the unknown from ax + b = 0." },
+      "detailed": {
+        "what": { "ru": "Решаем линейное уравнение {original}: получаем {expression}.", "uk": "Розв'язуємо лінійне рівняння {original}: отримуємо {expression}.", "en": "Solve the linear equation {original}: we get {expression}." },
+        "why": { "ru": "Линейное уравнение ax + b = 0 сводится к x = −b/a делением обеих частей на коэффициент a при неизвестном; деление на a возможно только при a ≠ 0.", "uk": "Лінійне рівняння ax + b = 0 зводиться до x = −b/a діленням обох частин на коефіцієнт a при невідомому; ділення на a можливе лише за a ≠ 0.", "en": "A linear equation ax + b = 0 reduces to x = −b/a by dividing both sides by the coefficient a; this is allowed only when a ≠ 0." },
+        "formula": "ax + b = 0 ⇒ x = −b/a, a ≠ 0",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Корень уравнения: {expression}.", "uk": "Корінь рівняння: {expression}.", "en": "Root of the equation: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как из ax + b = 0 получается x = −b/a и когда решение есть.", "uk": "Розберемо, як з ax + b = 0 отримується x = −b/a і коли розв'язок існує.", "en": "Let us see how ax + b = 0 gives x = −b/a and when a solution exists." },
+        "micro_steps": [
+          { "ru": "Переносим свободный член вправо: ax = −b.", "uk": "Переносимо вільний член праворуч: ax = −b.", "en": "Move the constant term to the right: ax = −b." },
+          { "ru": "Если a ≠ 0, делим обе части на a и получаем единственный корень x = −b/a.", "uk": "Якщо a ≠ 0, ділимо обидві частини на a й отримуємо єдиний корінь x = −b/a.", "en": "If a ≠ 0, divide both sides by a to get the unique root x = −b/a." },
+          { "ru": "Если a = 0 и b = 0, корней бесконечно много; если a = 0 и b ≠ 0, корней нет. Наш случай: {original} → {expression}.", "uk": "Якщо a = 0 і b = 0, коренів нескінченно багато; якщо a = 0 і b ≠ 0, коренів немає. Наш випадок: {original} → {expression}.", "en": "If a = 0 and b = 0 there are infinitely many roots; if a = 0 and b ≠ 0 there are no roots. Our case: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_quadratic", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Решение квадратного уравнения", "uk": "Розв'язання квадратного рівняння", "en": "Solving a quadratic equation" },
+      "short": { "ru": "Считаем дискриминант и находим корни по формуле.", "uk": "Обчислюємо дискримінант і знаходимо корені за формулою.", "en": "Compute the discriminant and find the roots by the formula." },
+      "detailed": {
+        "what": { "ru": "Решаем квадратное уравнение {original}: получаем {expression}.", "uk": "Розв'язуємо квадратне рівняння {original}: отримуємо {expression}.", "en": "Solve the quadratic equation {original}: we get {expression}." },
+        "why": { "ru": "Формула корней квадратного уравнения ax² + bx + c = 0: x = (−b ± √D)/(2a), где D = b² − 4ac. Знак дискриминанта определяет число корней: D > 0 — два, D = 0 — один, D < 0 — нет действительных корней.", "uk": "Формула коренів квадратного рівняння ax² + bx + c = 0: x = (−b ± √D)/(2a), де D = b² − 4ac. Знак дискримінанта визначає кількість коренів: D > 0 — два, D = 0 — один, D < 0 — немає дійсних коренів.", "en": "The root formula for ax² + bx + c = 0: x = (−b ± √D)/(2a), where D = b² − 4ac. The sign of the discriminant gives the number of roots: D > 0 two, D = 0 one, D < 0 none real." },
+        "formula": "x = (−b ± √(b² − 4ac)) / (2a)",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Корни уравнения: {expression}.", "uk": "Корені рівняння: {expression}.", "en": "Roots of the equation: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Пошагово разберём метод дискриминанта и выделение полного квадрата, из которого он выводится.", "uk": "Покроково розберемо метод дискримінанта та виділення повного квадрата, з якого він виводиться.", "en": "Let us go through the discriminant method and the completing-the-square derivation behind it." },
+        "micro_steps": [
+          { "ru": "Приводим уравнение к виду ax² + bx + c = 0.", "uk": "Зводимо рівняння до вигляду ax² + bx + c = 0.", "en": "Bring the equation to ax² + bx + c = 0." },
+          { "ru": "Вычисляем дискриминант D = b² − 4ac.", "uk": "Обчислюємо дискримінант D = b² − 4ac.", "en": "Compute the discriminant D = b² − 4ac." },
+          { "ru": "Находим корни x = (−b ± √D)/(2a) и проверяем их подстановкой; в нашем случае {original} → {expression}.", "uk": "Знаходимо корені x = (−b ± √D)/(2a) й перевіряємо їх підстановкою; у нашому випадку {original} → {expression}.", "en": "Find the roots x = (−b ± √D)/(2a) and check by substitution; in our case {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.contradiction", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Обнаружено противоречие", "uk": "Виявлено суперечність", "en": "Contradiction detected" },
+      "short": { "ru": "Уравнение сводится к неверному равенству — решений нет.", "uk": "Рівняння зводиться до неправильної рівності — розв'язків немає.", "en": "The equation reduces to a false equality — no solutions." },
+      "detailed": {
+        "what": { "ru": "При решении {original} получено {expression} — равенство, не зависящее от неизвестного.", "uk": "Під час розв'язування {original} отримано {expression} — рівність, що не залежить від невідомого.", "en": "Solving {original} gave {expression} — an equality independent of the unknown." },
+        "why": { "ru": "После переноса и приведения подобных неизвестное сократилось, и осталось неверное числовое равенство. Равносильные преобразования не могут привести верное равенство к неверному, значит, исходное уравнение не имеет корней.", "uk": "Після перенесення й зведення подібних невідоме скоротилося, і залишилася неправильна числова рівність. Рівносильні перетворення не можуть привести правильну рівність до неправильної, отже, вихідне рівняння не має коренів.", "en": "After moving terms and collecting, the unknown cancelled and a false numeric equality remained. Equivalent transformations cannot turn a true equality into a false one, so the original equation has no roots." },
+        "formula": "0 · x = c, c ≠ 0 ⇒ корней нет",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Получено неверное равенство {expression}: корней нет.", "uk": "Отримано неправильну рівність {expression}: коренів немає.", "en": "We obtained the false equality {expression}: no roots." }
+      },
+      "deep": {
+        "intro": { "ru": "Объясним, почему неверное равенство в конце решения означает отсутствие корней.", "uk": "Пояснимо, чому неправильна рівність наприкінці розв'язання означає відсутність коренів.", "en": "Let us explain why a false equality at the end means there are no roots." },
+        "micro_steps": [
+          { "ru": "Если бы корень существовал, подстановка дала бы верное числовое равенство.", "uk": "Якби корінь існував, підстановка дала б правильну числову рівність.", "en": "If a root existed, substituting it would give a true numeric equality." },
+          { "ru": "Преобразования равносильны, значит, и исходное равенство при этом корне должно было бы стать верным.", "uk": "Перетворення рівносильні, отже, й вихідна рівність за цього кореня мала б стати правильною.", "en": "The transformations are equivalent, so the original equality would have become true at that root." },
+          { "ru": "Противоречие: {original} → {expression}. Корней нет.", "uk": "Суперечність: {original} → {expression}. Коренів немає.", "en": "Contradiction: {original} → {expression}. No roots." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_polynomial", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Решение полиномиального уравнения", "uk": "Розв'язання поліноміального рівняння", "en": "Solving a polynomial equation" },
+      "short": { "ru": "Раскладываем многочлен на множители и приравниваем каждый множитель к нулю.", "uk": "Розкладаємо многочлен на множники й прирівнюємо кожен множник до нуля.", "en": "Factor the polynomial and set each factor to zero." },
+      "detailed": {
+        "what": { "ru": "Решаем уравнение {original}: получаем {expression}.", "uk": "Розв'язуємо рівняння {original}: отримуємо {expression}.", "en": "Solve the equation {original}: we get {expression}." },
+        "why": { "ru": "Произведение равно нулю тогда и только тогда, когда хотя бы один из множителей равен нулю; поэтому после разложения на множители уравнение распадается на более простые.", "uk": "Добуток дорівнює нулю тоді й лише тоді, коли хоча б один із множників дорівнює нулю; тому після розкладання на множники рівняння розпадається на простіші.", "en": "A product is zero if and only if at least one factor is zero; after factoring, the equation splits into simpler ones." },
+        "formula": "P(x) = Q(x)·R(x) = 0 ⇔ Q(x) = 0 или R(x) = 0",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Корни уравнения: {expression}.", "uk": "Корені рівняння: {expression}.", "en": "Roots of the equation: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как разложение на множители сводит полиномиальное уравнение к простым.", "uk": "Розберемо, як розкладання на множники зводить поліноміальне рівняння до простих.", "en": "Let us see how factoring reduces a polynomial equation to simpler ones." },
+        "micro_steps": [
+          { "ru": "Переносим всё в одну часть и приводим подобные: P(x) = 0.", "uk": "Переносимо все в одну частину й зводимо подібні: P(x) = 0.", "en": "Move everything to one side and collect like terms: P(x) = 0." },
+          { "ru": "Раскладываем P(x) на множители: вынесение общего множителя, формулы сокращённого умножения, группировка.", "uk": "Розкладаємо P(x) на множники: винесення спільного множника, формули скороченого множення, групування.", "en": "Factor P(x): common factor, short multiplication formulas, grouping." },
+          { "ru": "Каждый множитель приравниваем к нулю и отбираем корни по ОДЗ: {original} → {expression}.", "uk": "Кожен множник прирівнюємо до нуля й відбираємо корені за ОДЗ: {original} → {expression}.", "en": "Set each factor to zero and filter roots by the domain: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.build_linear_system", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Составление системы линейных уравнений", "uk": "Складання системи лінійних рівнянь", "en": "Building a linear system" },
+      "short": { "ru": "Записываем условия задачи в виде системы линейных уравнений.", "uk": "Записуємо умови задачі у вигляді системи лінійних рівнянь.", "en": "Write the problem conditions as a system of linear equations." },
+      "detailed": {
+        "what": { "ru": "Составляем систему линейных уравнений: {expression}.", "uk": "Складаємо систему лінійних рівнянь: {expression}.", "en": "Build the system of linear equations: {expression}." },
+        "why": { "ru": "Каждое уравнение системы выражает одно из условий задачи через неизвестные; решение системы — набор значений, удовлетворяющий всем условиям одновременно.", "uk": "Кожне рівняння системи виражає одну з умов задачі через невідомі; розв'язок системи — набір значень, що задовольняє всі умови одночасно.", "en": "Each equation expresses one problem condition in terms of the unknowns; a solution is a set of values satisfying all conditions at once." },
+        "formula": "a₁x + b₁y = c₁; a₂x + b₂y = c₂",
+        "result": { "ru": "Полученная система: {expression}.", "uk": "Отримана система: {expression}.", "en": "Resulting system: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, как текстовая задача превращается в систему линейных уравнений.", "uk": "Покажемо, як текстова задача перетворюється на систему лінійних рівнянь.", "en": "Let us show how a word problem turns into a linear system." },
+        "micro_steps": [
+          { "ru": "Обозначаем неизвестные буквами x, y и выписываем, что известно о каждой величине.", "uk": "Позначаємо невідомі буквами x, y і виписуємо, що відомо про кожну величину.", "en": "Denote the unknowns by x, y and list what is known about each quantity." },
+          { "ru": "Каждое условие «сумма», «разность», «произведение» записываем отдельным уравнением.", "uk": "Кожну умову «сума», «різниця», «добуток» записуємо окремим рівнянням.", "en": "Write each condition — sum, difference, product — as a separate equation." },
+          { "ru": "Получаем систему: {expression}.", "uk": "Отримуємо систему: {expression}.", "en": "We obtain the system: {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.gaussian_elimination", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Метод Гаусса для системы уравнений", "uk": "Метод Гауса для системи рівнянь", "en": "Gaussian elimination for a system" },
+      "short": { "ru": "Исключаем неизвестные последовательно, сводя систему к треугольной форме.", "uk": "Виключаємо невідомі послідовно, зводячи систему до трикутної форми.", "en": "Eliminate unknowns one by one to reduce the system to triangular form." },
+      "detailed": {
+        "what": { "ru": "Решаем систему методом Гаусса: {expression}.", "uk": "Розв'язуємо систему методом Гауса: {expression}.", "en": "Solve the system by Gaussian elimination: {expression}." },
+        "why": { "ru": "Элементарные преобразования строк (прибавление к строке другой строки, умноженной на число) не меняют множество решений, поэтому можно получить треугольную систему и найти неизвестные обратной подстановкой.", "uk": "Елементарні перетворення рядків (додавання до рядка іншого рядка, помноженого на число) не змінюють множину розв'язків, тому можна отримати трикутну систему й знайти невідомі зворотною підстановкою.", "en": "Elementary row operations (adding a multiple of a row to another row) do not change the solution set, so we can obtain a triangular system and find the unknowns by back substitution." },
+        "formula": "расширенная матрица → ступенчатый вид → обратная подстановка",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Решение системы: {expression}.", "uk": "Розв'язок системи: {expression}.", "en": "Solution of the system: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Пошагово разберём прямой и обратный ход метода Гаусса.", "uk": "Покроково розберемо прямий і зворотний хід методу Гауса.", "en": "Let us go through forward elimination and back substitution." },
+        "micro_steps": [
+          { "ru": "Записываем расширенную матрицу системы.", "uk": "Записуємо розширену матрицю системи.", "en": "Write the augmented matrix of the system." },
+          { "ru": "Прямой ход: обнуляем элементы под главной диагональю, вычитая кратные строк.", "uk": "Прямий хід: обнулюємо елементи під головною діагоналлю, віднімаючи кратні рядки.", "en": "Forward elimination: zero out entries below the main diagonal by subtracting row multiples." },
+          { "ru": "Обратный ход: снизу вверх находим неизвестные; проверяем подстановкой: {original} → {expression}.", "uk": "Зворотний хід: знизу вгору знаходимо невідомі; перевіряємо підстановкою: {original} → {expression}.", "en": "Back substitution: find unknowns from bottom to top; check by substitution: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_constant_inequality", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Неравенство-константа", "uk": "Нерівність-константа", "en": "Constant inequality" },
+      "short": { "ru": "Неизвестное сократилось — проверяем, верно ли числовое неравенство.", "uk": "Невідоме скоротилося — перевіряємо, чи правильна числова нерівність.", "en": "The unknown cancelled — check whether the numeric inequality is true." },
+      "detailed": {
+        "what": { "ru": "После упрощения неравенства {original} получаем {expression}.", "uk": "Після спрощення нерівності {original} отримуємо {expression}.", "en": "After simplifying the inequality {original} we get {expression}." },
+        "why": { "ru": "Если неизвестное сократилось, истинность неравенства уже не зависит от него: верное числовое неравенство даёт любое значение переменной, неверное — ни одного.", "uk": "Якщо невідоме скоротилося, істинність нерівності вже не залежить від нього: правильна числова нерівність дає будь-яке значення змінної, неправильна — жодного.", "en": "If the unknown cancels, the truth no longer depends on it: a true numeric inequality allows every value, a false one allows none." },
+        "formula": "0 · x < c: верно при любом x или неверно при любом x",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Итоговое неравенство: {expression}.", "uk": "Підсумкова нерівність: {expression}.", "en": "Resulting inequality: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, что значит неравенство, в котором не осталось переменной.", "uk": "Розберемо, що означає нерівність, у якій не залишилося змінної.", "en": "Let us see what an inequality with no variable left means." },
+        "micro_steps": [
+          { "ru": "Равносильные преобразования сохраняют множество решений неравенства.", "uk": "Рівносильні перетворення зберігають множину розв'язків нерівності.", "en": "Equivalent transformations preserve the solution set of an inequality." },
+          { "ru": "Если получилось верное числовое неравенство, решением является любое число; если неверное — решений нет.", "uk": "Якщо вийшла правильна числова нерівність, розв'язком є будь-яке число; якщо неправильна — розв'язків немає.", "en": "A true numeric inequality means every number is a solution; a false one means no solutions." },
+          { "ru": "В нашем случае: {original} → {expression}.", "uk": "У нашому випадку: {original} → {expression}.", "en": "In our case: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.multiply_by_negative", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Умножение неравенства на отрицательное число", "uk": "Множення нерівності на від'ємне число", "en": "Multiplying an inequality by a negative number" },
+      "short": { "ru": "При умножении на отрицательное число знак неравенства меняется на противоположный.", "uk": "Під час множення на від'ємне число знак нерівності змінюється на протилежний.", "en": "Multiplying by a negative number flips the inequality sign." },
+      "detailed": {
+        "what": { "ru": "Умножаем обе части неравенства на отрицательное число и меняем знак: {original} → {expression}.", "uk": "Множимо обидві частини нерівності на від'ємне число й змінюємо знак: {original} → {expression}.", "en": "Multiply both sides of the inequality by a negative number and flip the sign: {original} → {expression}." },
+        "why": { "ru": "На числовой прямой умножение на −1 отражает точки относительно нуля, и порядок чисел меняется на обратный: если a < b, то −a > −b.", "uk": "На числовій прямій множення на −1 відображає точки відносно нуля, і порядок чисел змінюється на обернений: якщо a < b, то −a > −b.", "en": "On the number line multiplying by −1 reflects points about zero and reverses order: if a < b then −a > −b." },
+        "formula": "a < b ⇒ −a > −b",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Неравенство после умножения: {expression}.", "uk": "Нерівність після множення: {expression}.", "en": "Inequality after multiplying: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, почему знак неравенства переворачивается при умножении на отрицательное число.", "uk": "Покажемо, чому знак нерівності перевертається під час множення на від'ємне число.", "en": "Let us show why the inequality sign flips when multiplying by a negative number." },
+        "micro_steps": [
+          { "ru": "Возьмём пример: 2 < 5. Умножим на −1: −2 и −5, и −2 > −5.", "uk": "Візьмемо приклад: 2 < 5. Помножимо на −1: −2 і −5, і −2 > −5.", "en": "Take an example: 2 < 5. Multiply by −1: −2 and −5, and −2 > −5." },
+          { "ru": "Значит, при умножении или делении обеих частей на отрицательное число знак '<' заменяется на '>', а '≤' на '≥'.", "uk": "Отже, під час множення або ділення обох частин на від'ємне число знак '<' замінюється на '>', а '≤' на '≥'.", "en": "So multiplying or dividing both sides by a negative number turns '<' into '>' and '≤' into '≥'." },
+          { "ru": "Применяем: {original} → {expression}.", "uk": "Застосовуємо: {original} → {expression}.", "en": "Apply: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_linear_inequality", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Решение линейного неравенства", "uk": "Розв'язання лінійної нерівності", "en": "Solving a linear inequality" },
+      "short": { "ru": "Переносим слагаемые и делим на коэффициент, учитывая его знак.", "uk": "Переносимо доданки й ділимо на коефіцієнт, враховуючи його знак.", "en": "Move terms and divide by the coefficient, taking its sign into account." },
+      "detailed": {
+        "what": { "ru": "Решаем линейное неравенство {original}: получаем {expression}.", "uk": "Розв'язуємо лінійну нерівність {original}: отримуємо {expression}.", "en": "Solve the linear inequality {original}: we get {expression}." },
+        "why": { "ru": "Неравенство ax + b > 0 приводится к x > −b/a при a > 0 и к x < −b/a при a < 0; при делении на отрицательное число знак неравенства меняется.", "uk": "Нерівність ax + b > 0 зводиться до x > −b/a за a > 0 і до x < −b/a за a < 0; під час ділення на від'ємне число знак нерівності змінюється.", "en": "The inequality ax + b > 0 reduces to x > −b/a for a > 0 and x < −b/a for a < 0; dividing by a negative number flips the sign." },
+        "formula": "ax + b > 0 ⇒ x > −b/a (a > 0) или x < −b/a (a < 0)",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Решение неравенства: {expression}.", "uk": "Розв'язок нерівності: {expression}.", "en": "Solution of the inequality: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как решается линейное неравенство и почему важен знак коэффициента.", "uk": "Розберемо, як розв'язується лінійна нерівність і чому важливий знак коефіцієнта.", "en": "Let us see how a linear inequality is solved and why the coefficient's sign matters." },
+        "micro_steps": [
+          { "ru": "Переносим свободный член вправо, а неизвестные — влево.", "uk": "Переносимо вільний член праворуч, а невідомі — ліворуч.", "en": "Move the constant to the right and the unknowns to the left." },
+          { "ru": "Делим обе части на коэффициент при x; если он отрицательный, знак неравенства меняется.", "uk": "Ділимо обидві частини на коефіцієнт при x; якщо він від'ємний, знак нерівності змінюється.", "en": "Divide both sides by the coefficient of x; if it is negative, flip the sign." },
+          { "ru": "Записываем ответ в виде промежутка: {original} → {expression}.", "uk": "Записуємо відповідь у вигляді проміжку: {original} → {expression}.", "en": "Write the answer as an interval: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.solve_quadratic_inequality", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Решение квадратного неравенства", "uk": "Розв'язання квадратної нерівності", "en": "Solving a quadratic inequality" },
+      "short": { "ru": "Находим корни и определяем знак квадратного трёхчлена на промежутках.", "uk": "Знаходимо корені й визначаємо знак квадратного тричлена на проміжках.", "en": "Find the roots and determine the sign of the quadratic on each interval." },
+      "detailed": {
+        "what": { "ru": "Решаем квадратное неравенство {original}: получаем {expression}.", "uk": "Розв'язуємо квадратну нерівність {original}: отримуємо {expression}.", "en": "Solve the quadratic inequality {original}: we get {expression}." },
+        "why": { "ru": "Парабола y = ax² + bx + c при a > 0 направлена ветвями вверх: между корнями трёхчлен отрицателен, вне корней положителен; при a < 0 знаки меняются местами.", "uk": "Парабола y = ax² + bx + c при a > 0 спрямована гілками вгору: між коренями тричлен від'ємний, поза коренями додатний; при a < 0 знаки міняються місцями.", "en": "For a > 0 the parabola y = ax² + bx + c opens upward: the quadratic is negative between the roots and positive outside; for a < 0 the signs swap." },
+        "formula": "ax² + bx + c > 0: x ∈ (−∞; x₁) ∪ (x₂; +∞) при a > 0",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Решение неравенства: {expression}.", "uk": "Розв'язок нерівності: {expression}.", "en": "Solution of the inequality: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Пошагово разберём метод интервалов для квадратного неравенства.", "uk": "Покроково розберемо метод інтервалів для квадратної нерівності.", "en": "Let us go step by step through the interval method for a quadratic inequality." },
+        "micro_steps": [
+          { "ru": "Находим корни уравнения ax² + bx + c = 0 по дискриминанту.", "uk": "Знаходимо корені рівняння ax² + bx + c = 0 за дискримінантом.", "en": "Find the roots of ax² + bx + c = 0 via the discriminant." },
+          { "ru": "Отмечаем корни на числовой прямой и расставляем знаки трёхчлена на промежутках, начиная со знака старшего коэффициента справа.", "uk": "Позначаємо корені на числовій прямій і розставляємо знаки тричлена на проміжках, починаючи зі знака старшого коефіцієнта праворуч.", "en": "Mark the roots on the number line and place the signs of the quadratic on each interval, starting with the leading coefficient's sign on the right." },
+          { "ru": "Выбираем промежутки с нужным знаком и записываем ответ: {original} → {expression}.", "uk": "Вибираємо проміжки з потрібним знаком і записуємо відповідь: {original} → {expression}.", "en": "Select the intervals with the required sign and write the answer: {original} → {expression}." }
+        ]
+      }
+    },
+    {
+      "key": "math.symbolic.isolate_variable", "domain": "mathematics", "topic": "symbolic_transformations",
+      "title": { "ru": "Выражение переменной из формулы", "uk": "Вираження змінної з формули", "en": "Isolating a variable from a formula" },
+      "short": { "ru": "Последовательно переносим все величины, кроме нужной, в другую часть.", "uk": "Послідовно переносимо всі величини, крім потрібної, в іншу частину.", "en": "Move every quantity except the target one to the other side, step by step." },
+      "detailed": {
+        "what": { "ru": "Выражаем нужную переменную из равенства {original}: получаем {expression}.", "uk": "Виражаємо потрібну змінну з рівності {original}: отримуємо {expression}.", "en": "Isolate the target variable from the equality {original}: we get {expression}." },
+        "why": { "ru": "Обе части равенства можно умножать, делить, к обеим прибавлять и из обеих вычитать один и тот же ненулевой объект: равенство остаётся равносильным, пока переменная остаётся одна.", "uk": "Обидві частини рівності можна множити, ділити, до обох додавати й з обох віднімати один і той самий ненульовий об'єкт: рівність залишається рівносильною, доки змінна залишається одна.", "en": "We may multiply, divide, add to and subtract from both sides the same non-zero thing: the equality stays equivalent while the variable is isolated." },
+        "formula": "s = v·t ⇒ t = s/v, v = s/t",
+        "substitution": "{original} → {expression}",
+        "result": { "ru": "Полученная формула: {expression}.", "uk": "Отримана формула: {expression}.", "en": "Resulting formula: {expression}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, как выразить переменную из формулы, не меняя её смысла.", "uk": "Розберемо, як виразити змінну з формули, не змінюючи її сенсу.", "en": "Let us see how to isolate a variable from a formula without changing its meaning." },
+        "micro_steps": [
+          { "ru": "Находим величину, в которой стоит искомая переменная; если она в степени или под корнем — учитываем это.", "uk": "Знаходимо величину, у якій стоїть шукана змінна; якщо вона в степені або під коренем — враховуємо це.", "en": "Locate the term containing the target variable; if it is in a power or under a root, account for that." },
+          { "ru": "Обратными действиями освобождаем переменную: сначала слагаемые, потом множители, потом степень или корень.", "uk": "Оберненими діями звільняємо змінну: спершу доданки, потім множники, потім степінь або корінь.", "en": "Free the variable by inverse operations: terms first, then factors, then powers or roots." },
+          { "ru": "Проверяем подстановкой исходного выражения: {original} → {expression}.", "uk": "Перевіряємо підстановкою початкового виразу: {original} → {expression}.", "en": "Verify by substituting back into the original expression: {original} → {expression}." }
+        ]
+      }
+    }
+  ]
+}

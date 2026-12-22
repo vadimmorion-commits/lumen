@@ -1,0 +1,182 @@
+{
+  "cases": [
+    {
+      "id": "arith.fraction_of_whole",
+      "description": "Дробь от целого: 3/4 от 200",
+      "model": {
+        "problem_id": "golden-arith-fraction",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "whole", "value": 200 },
+          { "symbol": "fraction", "value": "0.75" }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "part": "150" }],
+      "required_rule_ids": ["mathematics.arithmetic.fraction_of_whole"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.percent_of_number",
+      "description": "Процент от числа: 20% от 150",
+      "model": {
+        "problem_id": "golden-arith-percent",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "percent", "value": 20 },
+          { "symbol": "base", "value": 150 }
+        ],
+        "unknowns": [{ "symbol": "part" }],
+        "equations": [],
+        "requested_outputs": ["part"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "part": "30" }],
+      "required_rule_ids": ["mathematics.arithmetic.percent_of_number"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.proportion",
+      "description": "Пропорция a/b = c/d: 2/3 = 4/d",
+      "model": {
+        "problem_id": "golden-arith-proportion",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 3 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "d": "6" }],
+      "required_rule_ids": ["mathematics.arithmetic.proportion"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.average_two",
+      "description": "Среднее арифметическое двух чисел",
+      "model": {
+        "problem_id": "golden-arith-average",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 10 }
+        ],
+        "unknowns": [{ "symbol": "mean" }],
+        "equations": [],
+        "requested_outputs": ["mean"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mean": "7" }],
+      "required_rule_ids": ["mathematics.arithmetic.average_two"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.square",
+      "description": "Квадрат числа",
+      "model": {
+        "problem_id": "golden-arith-square",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "value", "value": 7 }],
+        "unknowns": [{ "symbol": "square" }],
+        "equations": [],
+        "requested_outputs": ["square"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "square": "49" }],
+      "required_rule_ids": ["mathematics.arithmetic.square"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.square_root",
+      "description": "Квадратный корень из полного квадрата",
+      "model": {
+        "problem_id": "golden-arith-sqrt",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "radicand", "value": 81 }],
+        "unknowns": [{ "symbol": "root" }],
+        "equations": [],
+        "requested_outputs": ["root"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "root": "9" }],
+      "required_rule_ids": ["mathematics.arithmetic.square_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.cube_root",
+      "description": "Кубический корень из полного куба",
+      "model": {
+        "problem_id": "golden-arith-cbrt",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "cube", "value": 27 }],
+        "unknowns": [{ "symbol": "cube_root" }],
+        "equations": [],
+        "requested_outputs": ["cube_root"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "cube_root": "3" }],
+      "required_rule_ids": ["mathematics.arithmetic.cube_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "arith.unsolved_no_applicable_rule",
+      "description": "Неизвестное, которое нельзя вывести из известных величин",
+      "model": {
+        "problem_id": "golden-arith-unsolved",
+        "domain": "mathematics",
+        "topic": "arithmetic",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 2 }],
+        "unknowns": [{ "symbol": "z" }],
+        "equations": [],
+        "requested_outputs": ["z"]
+      },
+      "expected_status": "not_solved",
+      "expected_failure_reason": "no_applicable_rule",
+      "expected_min_steps": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "chem.thermo.reaction_heat.1",
+      "description": "Теплота реакции: Q_m = 285000 Дж/моль, n = 2 моль → Q = 570000 Дж",
+      "model": {"problem_id": "golden-chem-thermo-reaction-heat-1", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q_m", "value": 285000, "unit": "J/mol"}, {"symbol": "n", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "570000"}],
+      "required_rule_ids": ["chemistry.thermochemistry.reaction_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.thermo.reaction_heat.2",
+      "description": "Теплота реакции: Q_m = 890000 Дж/моль, n = 0,5 моль → Q = 445000 Дж",
+      "model": {"problem_id": "golden-chem-thermo-reaction-heat-2", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q_m", "value": 890000, "unit": "J/mol"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "445000"}],
+      "required_rule_ids": ["chemistry.thermochemistry.reaction_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.thermo.reaction_heat.3",
+      "description": "Обратная задача: Q = 570000 Дж, Q_m = 285000 Дж/моль → n = 2 моль",
+      "model": {"problem_id": "golden-chem-thermo-reaction-heat-3", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 570000, "unit": "J"}, {"symbol": "Q_m", "value": 285000, "unit": "J/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "2"}],
+      "required_rule_ids": ["chemistry.thermochemistry.reaction_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.thermo.reaction_heat.4",
+      "description": "Обратная задача: Q = 445000 Дж, n = 0,5 моль → Q_m = 890000 Дж/моль",
+      "model": {"problem_id": "golden-chem-thermo-reaction-heat-4", "domain": "chemistry", "topic": "thermochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 445000, "unit": "J"}, {"symbol": "n", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "Q_m"}], "equations": [], "requested_outputs": ["Q_m"]},
+      "expected_status": "verified", "expected_answers": [{"Q_m": "890000"}],
+      "required_rule_ids": ["chemistry.thermochemistry.reaction_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

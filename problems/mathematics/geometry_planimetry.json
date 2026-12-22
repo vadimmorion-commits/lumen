@@ -223,6 +223,172 @@
       "expected_answer": { "sin_a": "3/5" },
       "difficulty": 1,
       "tags": ["trigonometry", "right_triangle"]
+    },
+    {
+      "id": "problem.scene.rect_area.1",
+      "title": { "ru": "Площадь прямоугольника (сцена)", "uk": "Площа прямокутника (сцена)", "en": "Area of a rectangle (scene)" },
+      "statement": {
+        "ru": "Найдите площадь прямоугольника со сторонами 8 см и 5 см.",
+        "uk": "Знайдіть площу прямокутника зі сторонами 8 см і 5 см.",
+        "en": "Find the area of a rectangle with sides 8 cm and 5 cm."
+      },
+      "model": {
+        "problem_id": "problem-scene-rect-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 8 }, { "symbol": "b", "value": 5 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": ["S = a * b"],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "min": "1", "max": "40", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Сторона b", "uk": "Сторона b", "en": "Side b" }, "min": "1", "max": "40", "step": "1" }
+      ],
+      "expected_answer": { "S": "40" },
+      "difficulty": 1,
+      "template": "scene.rect_area",
+      "tags": ["scene", "rectangle", "area"]
+    },
+    {
+      "id": "problem.scene.right_triangle_pythagoras.1",
+      "title": { "ru": "Гипотенуза прямоугольного треугольника (сцена)", "uk": "Гіпотенуза прямокутного трикутника (сцена)", "en": "Hypotenuse of a right triangle (scene)" },
+      "statement": {
+        "ru": "Катеты прямоугольного треугольника равны 6 см и 8 см. Найдите гипотенузу.",
+        "uk": "Катети прямокутного трикутника дорівнюють 6 см і 8 см. Знайдіть гіпотенузу.",
+        "en": "The legs of a right triangle are 6 cm and 8 cm. Find the hypotenuse."
+      },
+      "model": {
+        "problem_id": "problem-scene-right-triangle-pythagoras-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 6 }, { "symbol": "b", "value": 8 }],
+        "unknowns": [{ "symbol": "c" }],
+        "equations": [],
+        "requested_outputs": ["c"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Катет a", "uk": "Катет a", "en": "Leg a" }, "min": "1", "max": "30", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Катет b", "uk": "Катет b", "en": "Leg b" }, "min": "1", "max": "30", "step": "1" }
+      ],
+      "expected_answer": { "c": "10" },
+      "difficulty": 2,
+      "template": "scene.right_triangle_pythagoras",
+      "tags": ["scene", "pythagoras", "triangle"]
+    },
+    {
+      "id": "problem.scene.circle_area.1",
+      "title": { "ru": "Площадь круга (сцена)", "uk": "Площа круга (сцена)", "en": "Area of a circle (scene)" },
+      "statement": {
+        "ru": "Найдите площадь круга радиуса 5 см. Ответ запишите через π.",
+        "uk": "Знайдіть площу круга радіуса 5 см. Відповідь запишіть через π.",
+        "en": "Find the area of a circle with radius 5 cm. Give the answer in terms of π."
+      },
+      "model": {
+        "problem_id": "problem-scene-circle-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 5 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": ["S = pi * r ^ 2"],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "r", "label": { "ru": "Радиус", "uk": "Радіус", "en": "Radius" }, "min": "1", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "S": "25*pi" },
+      "difficulty": 2,
+      "template": "scene.circle_area",
+      "tags": ["scene", "circle", "area", "pi"]
+    },
+    {
+      "id": "problem.scene.tangent_circle.1",
+      "title": { "ru": "Касательная к окружности (сцена)", "uk": "Дотична до кола (сцена)", "en": "Tangent to a circle (scene)" },
+      "statement": {
+        "ru": "Из точки P проведена касательная PT к окружности радиуса 6 см. Расстояние OP = 10 см. Найдите длину касательной PT.",
+        "uk": "З точки P проведено дотичну PT до кола радіуса 6 см. Відстань OP = 10 см. Знайдіть довжину дотичної PT.",
+        "en": "From point P a tangent PT is drawn to a circle of radius 6 cm. OP = 10 cm. Find the tangent length PT."
+      },
+      "model": {
+        "problem_id": "problem-scene-tangent-circle-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 6 }, { "symbol": "OP", "value": 10 }],
+        "unknowns": [{ "symbol": "PT" }],
+        "equations": [],
+        "requested_outputs": ["PT"]
+      },
+      "parameters": [
+        { "symbol": "r", "label": { "ru": "Радиус", "uk": "Радіус", "en": "Radius" }, "min": "1", "max": "8", "step": "1" },
+        { "symbol": "OP", "label": { "ru": "Расстояние от точки до центра", "uk": "Відстань від точки до центра", "en": "Distance from point to centre" }, "min": "9", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "PT": "8" },
+      "difficulty": 2,
+      "template": "scene.tangent_circle",
+      "tags": ["scene", "circle", "tangent"]
+    },
+    {
+      "id": "problem.scene.square_area.1",
+      "title": { "ru": "Площадь квадрата (сцена)", "uk": "Площа квадрата (сцена)", "en": "Area of a square (scene)" },
+      "statement": {
+        "ru": "Найдите площадь квадрата со стороной 7 см.",
+        "uk": "Знайдіть площу квадрата зі стороною 7 см.",
+        "en": "Find the area of a square with side 7 cm."
+      },
+      "model": {
+        "problem_id": "problem-scene-square-area-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 7 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": ["S = a ^ 2"],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Сторона", "uk": "Сторона", "en": "Side" }, "min": "1", "max": "20", "step": "1" }
+      ],
+      "expected_answer": { "S": "49" },
+      "difficulty": 1,
+      "template": "scene.square_area",
+      "tags": ["scene", "square", "area"]
+    },
+    {
+      "id": "problem.scene.rect_diagonal.1",
+      "title": { "ru": "Диагональ прямоугольника (сцена)", "uk": "Діагональ прямокутника (сцена)", "en": "Diagonal of a rectangle (scene)" },
+      "statement": {
+        "ru": "Стороны прямоугольника равны 6 см и 8 см. Найдите диагональ.",
+        "uk": "Сторони прямокутника дорівнюють 6 см і 8 см. Знайдіть діагональ.",
+        "en": "The sides of a rectangle are 6 cm and 8 cm. Find the diagonal."
+      },
+      "model": {
+        "problem_id": "problem-scene-rect-diagonal-1",
+        "domain": "mathematics",
+        "topic": "geometry_planimetry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 6 }, { "symbol": "b", "value": 8 }],
+        "unknowns": [{ "symbol": "d" }],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "parameters": [
+        { "symbol": "a", "label": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "min": "1", "max": "30", "step": "1" },
+        { "symbol": "b", "label": { "ru": "Сторона b", "uk": "Сторона b", "en": "Side b" }, "min": "1", "max": "30", "step": "1" }
+      ],
+      "expected_answer": { "d": "10" },
+      "difficulty": 2,
+      "template": "scene.rect_diagonal",
+      "tags": ["scene", "rectangle", "diagonal"]
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "package_id": "chemistry.concepts.wave5",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "organic",
+  "source": "LUMEN chemistry concepts wave 5C",
+  "concepts": [
+    {
+      "id": "chemistry.organic.combustion_oxygen",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Кислород на сгорание углеводорода", "uk": "Кисень на згоряння вуглеводню", "en": "Oxygen for hydrocarbon combustion"},
+      "definition": {
+        "ru": "Для полного сгорания углеводорода CxHy нужно n_O2 = n_fuel·(x + y/4) моль кислорода.",
+        "uk": "Для повного згоряння вуглеводню CxHy потрібно n_O2 = n_fuel·(x + y/4) моль кисню.",
+        "en": "Complete combustion of a hydrocarbon CxHy requires n_O2 = n_fuel·(x + y/4) mol of oxygen."
+      },
+      "examples": [
+        {"ru": "Метан CH4: 2 моль → 4 моль O2.", "uk": "Метан CH4: 2 моль → 4 моль O2.", "en": "Methane CH4: 2 mol → 4 mol O2."}
+      ],
+      "prerequisites": ["chemistry.mole.amount", "chemistry.stoichiometry.reaction"],
+      "related": ["chemistry.stoichiometry.reaction"],
+      "rule_ids": ["chemistry.organic.combustion_oxygen"],
+      "source": "LUMEN chemistry concepts wave 5C"
+    }
+  ]
+}

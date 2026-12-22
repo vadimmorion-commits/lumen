@@ -1,0 +1,387 @@
+{
+  "package_id": "physics.electricity.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electricity",
+  "source": "LUMEN physics problem corpus, wave 4B",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.elec.charge.1",
+      "title": {"ru": "Заряд через силу тока", "uk": "Заряд через силу струму", "en": "Charge from current"},
+      "statement": {
+        "ru": "Через проводник течёт ток силой 2 А. Какой заряд пройдёт через его сечение за 60 с? Ответ дайте в кулонах.",
+        "uk": "Через провідник тече струм силою 2 А. Який заряд пройде через його переріз за 60 с? Відповідь дайте в кулонах.",
+        "en": "A current of 2 A flows through a conductor. What charge passes its cross-section in 60 s? Give the answer in coulombs."
+      },
+      "model": {"problem_id": "problem-phys-elec-charge-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"Q": "120"},
+      "difficulty": 1,
+      "tags": ["electricity", "charge"]
+    },
+    {
+      "id": "problem.phys.elec.charge.2",
+      "title": {"ru": "Заряд через силу тока", "uk": "Заряд через силу струму", "en": "Charge from current"},
+      "statement": {
+        "ru": "Сила тока в цепи 0,5 А. Какой заряд пройдёт через сечение проводника за 2 минуты? Ответ дайте в кулонах.",
+        "uk": "Сила струму в колі 0,5 А. Який заряд пройде через переріз провідника за 2 хвилини? Відповідь дайте в кулонах.",
+        "en": "The current in a circuit is 0.5 A. What charge passes a cross-section in 2 minutes? Give the answer in coulombs."
+      },
+      "model": {"problem_id": "problem-phys-elec-charge-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": "0.5", "unit": "A"}, {"symbol": "t", "value": 120, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"Q": "60"},
+      "difficulty": 1,
+      "tags": ["electricity", "charge"]
+    },
+    {
+      "id": "problem.phys.elec.current.1",
+      "title": {"ru": "Сила тока через заряд", "uk": "Сила струму через заряд", "en": "Current from charge"},
+      "statement": {
+        "ru": "За 60 с через сечение проводника прошёл заряд 120 Кл. Найдите силу тока. Ответ дайте в амперах.",
+        "uk": "За 60 с через переріз провідника пройшов заряд 120 Кл. Знайдіть силу струму. Відповідь дайте в амперах.",
+        "en": "A charge of 120 C passed a cross-section in 60 s. Find the current in amperes."
+      },
+      "model": {"problem_id": "problem-phys-elec-current-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 120, "unit": "C"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Заряд, Кл", "uk": "Заряд, Кл", "en": "Charge, C"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "600", "step": "1"}
+      ],
+      "expected_answer": {"I": "2"},
+      "difficulty": 1,
+      "tags": ["electricity", "current"]
+    },
+    {
+      "id": "problem.phys.elec.current.2",
+      "title": {"ru": "Сила тока через заряд", "uk": "Сила струму через заряд", "en": "Current from charge"},
+      "statement": {
+        "ru": "За 2 минуты через сечение проводника прошёл заряд 60 Кл. Найдите силу тока. Ответ дайте в амперах.",
+        "uk": "За 2 хвилини через переріз провідника пройшов заряд 60 Кл. Знайдіть силу струму. Відповідь дайте в амперах.",
+        "en": "A charge of 60 C passed a cross-section in 2 minutes. Find the current in amperes."
+      },
+      "model": {"problem_id": "problem-phys-elec-current-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 60, "unit": "C"}, {"symbol": "t", "value": 120, "unit": "s"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Заряд, Кл", "uk": "Заряд, Кл", "en": "Charge, C"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "600", "step": "1"}
+      ],
+      "expected_answer": {"I": "0.5"},
+      "difficulty": 1,
+      "tags": ["electricity", "current"]
+    },
+    {
+      "id": "problem.phys.elec.voltage.1",
+      "title": {"ru": "Напряжение через работу тока", "uk": "Напруга через роботу струму", "en": "Voltage from electric work"},
+      "statement": {
+        "ru": "При переносе заряда 2 Кл электрическое поле совершило работу 12 Дж. Найдите напряжение. Ответ дайте в вольтах.",
+        "uk": "Під час перенесення заряду 2 Кл електричне поле виконало роботу 12 Дж. Знайдіть напругу. Відповідь дайте у вольтах.",
+        "en": "Moving a charge of 2 C, the electric field did 12 J of work. Find the voltage in volts."
+      },
+      "model": {"problem_id": "problem-phys-elec-voltage-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 12, "unit": "J"}, {"symbol": "Q", "value": 2, "unit": "C"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Работа поля, Дж", "uk": "Робота поля, Дж", "en": "Field work, J"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "Q", "label": {"ru": "Заряд, Кл", "uk": "Заряд, Кл", "en": "Charge, C"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"U": "6"},
+      "difficulty": 1,
+      "tags": ["electricity", "voltage"]
+    },
+    {
+      "id": "problem.phys.elec.voltage.2",
+      "title": {"ru": "Напряжение через работу тока", "uk": "Напруга через роботу струму", "en": "Voltage from electric work"},
+      "statement": {
+        "ru": "При переносе заряда 5 Кл электрическое поле совершило работу 60 Дж. Найдите напряжение. Ответ дайте в вольтах.",
+        "uk": "Під час перенесення заряду 5 Кл електричне поле виконало роботу 60 Дж. Знайдіть напругу. Відповідь дайте у вольтах.",
+        "en": "Moving a charge of 5 C, the electric field did 60 J of work. Find the voltage in volts."
+      },
+      "model": {"problem_id": "problem-phys-elec-voltage-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 60, "unit": "J"}, {"symbol": "Q", "value": 5, "unit": "C"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Работа поля, Дж", "uk": "Робота поля, Дж", "en": "Field work, J"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "Q", "label": {"ru": "Заряд, Кл", "uk": "Заряд, Кл", "en": "Charge, C"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"U": "12"},
+      "difficulty": 1,
+      "tags": ["electricity", "voltage"]
+    },
+    {
+      "id": "problem.phys.elec.ohm_current.1",
+      "title": {"ru": "Закон Ома: сила тока", "uk": "Закон Ома: сила струму", "en": "Ohm's law: current"},
+      "statement": {
+        "ru": "К резистору сопротивлением 3 Ом приложено напряжение 6 В. Найдите силу тока. Ответ дайте в амперах.",
+        "uk": "До резистора опором 3 Ом прикладено напругу 6 В. Знайдіть силу струму. Відповідь дайте в амперах.",
+        "en": "A voltage of 6 V is applied to a 3 ohm resistor. Find the current in amperes."
+      },
+      "model": {"problem_id": "problem-phys-elec-ohm-current-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 6, "unit": "V"}, {"symbol": "R", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "220", "step": "1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"I": "2"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.ohm_current.2",
+      "title": {"ru": "Закон Ома: сила тока", "uk": "Закон Ома: сила струму", "en": "Ohm's law: current"},
+      "statement": {
+        "ru": "К резистору сопротивлением 44 Ом приложено напряжение 220 В. Найдите силу тока. Ответ дайте в амперах.",
+        "uk": "До резистора опором 44 Ом прикладено напругу 220 В. Знайдіть силу струму. Відповідь дайте в амперах.",
+        "en": "A voltage of 220 V is applied to a 44 ohm resistor. Find the current in amperes."
+      },
+      "model": {"problem_id": "problem-phys-elec-ohm-current-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "R", "value": 44, "unit": "ohm"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "220", "step": "1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"I": "5"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.resistance.1",
+      "title": {"ru": "Закон Ома: сопротивление", "uk": "Закон Ома: опір", "en": "Ohm's law: resistance"},
+      "statement": {
+        "ru": "При напряжении 220 В сила тока в проводнике 5 А. Найдите сопротивление проводника. Ответ дайте в омах.",
+        "uk": "За напруги 220 В сила струму в провіднику 5 А. Знайдіть опір провідника. Відповідь дайте в омах.",
+        "en": "At a voltage of 220 V the current in a conductor is 5 A. Find its resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-resistance-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "I", "value": 5, "unit": "A"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "220", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"}
+      ],
+      "expected_answer": {"R": "44"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.resistance.2",
+      "title": {"ru": "Закон Ома: сопротивление", "uk": "Закон Ома: опір", "en": "Ohm's law: resistance"},
+      "statement": {
+        "ru": "При напряжении 12 В сила тока в проводнике 0,5 А. Найдите сопротивление проводника. Ответ дайте в омах.",
+        "uk": "За напруги 12 В сила струму в провіднику 0,5 А. Знайдіть опір провідника. Відповідь дайте в омах.",
+        "en": "At a voltage of 12 V the current in a conductor is 0.5 A. Find its resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-resistance-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 12, "unit": "V"}, {"symbol": "I", "value": "0.5", "unit": "A"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "220", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"}
+      ],
+      "expected_answer": {"R": "24"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.ohm_voltage.1",
+      "title": {"ru": "Закон Ома: напряжение", "uk": "Закон Ома: напруга", "en": "Ohm's law: voltage"},
+      "statement": {
+        "ru": "Через резистор сопротивлением 3 Ом течёт ток 2 А. Найдите напряжение на резисторе. Ответ дайте в вольтах.",
+        "uk": "Через резистор опором 3 Ом тече струм 2 А. Знайдіть напругу на резисторі. Відповідь дайте у вольтах.",
+        "en": "A current of 2 A flows through a 3 ohm resistor. Find the voltage across it in volts."
+      },
+      "model": {"problem_id": "problem-phys-elec-ohm-voltage-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "R", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"U": "6"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.ohm_voltage.2",
+      "title": {"ru": "Закон Ома: напряжение", "uk": "Закон Ома: напруга", "en": "Ohm's law: voltage"},
+      "statement": {
+        "ru": "Через резистор сопротивлением 44 Ом течёт ток 0,5 А. Найдите напряжение на резисторе. Ответ дайте в вольтах.",
+        "uk": "Через резистор опором 44 Ом тече струм 0,5 А. Знайдіть напругу на резисторі. Відповідь дайте у вольтах.",
+        "en": "A current of 0.5 A flows through a 44 ohm resistor. Find the voltage across it in volts."
+      },
+      "model": {"problem_id": "problem-phys-elec-ohm-voltage-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": "0.5", "unit": "A"}, {"symbol": "R", "value": 44, "unit": "ohm"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"U": "22"},
+      "difficulty": 1,
+      "tags": ["electricity", "ohm_law"]
+    },
+    {
+      "id": "problem.phys.elec.power.1",
+      "title": {"ru": "Мощность тока", "uk": "Потужність струму", "en": "Electric power"},
+      "statement": {
+        "ru": "Напряжение на участке цепи 220 В, сила тока 2 А. Найдите мощность тока. Ответ дайте в ваттах.",
+        "uk": "Напруга на ділянці кола 220 В, сила струму 2 А. Знайдіть потужність струму. Відповідь дайте у ватах.",
+        "en": "The voltage across a circuit section is 220 V and the current is 2 A. Find the electric power in watts."
+      },
+      "model": {"problem_id": "problem-phys-elec-power-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "I", "value": 2, "unit": "A"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "380", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"}
+      ],
+      "expected_answer": {"P": "440"},
+      "difficulty": 1,
+      "tags": ["electricity", "electric_power"]
+    },
+    {
+      "id": "problem.phys.elec.power.2",
+      "title": {"ru": "Мощность тока", "uk": "Потужність струму", "en": "Electric power"},
+      "statement": {
+        "ru": "Напряжение на участке цепи 12 В, сила тока 0,5 А. Найдите мощность тока. Ответ дайте в ваттах.",
+        "uk": "Напруга на ділянці кола 12 В, сила струму 0,5 А. Знайдіть потужність струму. Відповідь дайте у ватах.",
+        "en": "The voltage across a circuit section is 12 V and the current is 0.5 A. Find the electric power in watts."
+      },
+      "model": {"problem_id": "problem-phys-elec-power-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 12, "unit": "V"}, {"symbol": "I", "value": "0.5", "unit": "A"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "1", "max": "380", "step": "1"},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"}
+      ],
+      "expected_answer": {"P": "6"},
+      "difficulty": 1,
+      "tags": ["electricity", "electric_power"]
+    },
+    {
+      "id": "problem.phys.elec.work.1",
+      "title": {"ru": "Работа электрического тока", "uk": "Робота електричного струму", "en": "Electric work"},
+      "statement": {
+        "ru": "Прибор мощностью 60 Вт работает 10 с. Какую работу совершает ток? Ответ дайте в джоулях.",
+        "uk": "Прилад потужністю 60 Вт працює 10 с. Яку роботу виконує струм? Відповідь дайте в джоулях.",
+        "en": "A 60 W device runs for 10 s. How much work does the current do? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-elec-work-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 60, "unit": "W"}, {"symbol": "t", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Мощность, Вт", "uk": "Потужність, Вт", "en": "Power, W"}, "min": "1", "max": "5000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"A": "600"},
+      "difficulty": 1,
+      "tags": ["electricity", "electric_work"]
+    },
+    {
+      "id": "problem.phys.elec.work.2",
+      "title": {"ru": "Работа электрического тока", "uk": "Робота електричного струму", "en": "Electric work"},
+      "statement": {
+        "ru": "Электродвигатель мощностью 1500 Вт работает 2 минуты. Какую работу совершает ток? Ответ дайте в джоулях.",
+        "uk": "Електродвигун потужністю 1500 Вт працює 2 хвилини. Яку роботу виконує струм? Відповідь дайте в джоулях.",
+        "en": "A 1500 W electric motor runs for 2 minutes. How much work does the current do? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-elec-work-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 1500, "unit": "W"}, {"symbol": "t", "value": 120, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Мощность, Вт", "uk": "Потужність, Вт", "en": "Power, W"}, "min": "1", "max": "5000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"A": "180000"},
+      "difficulty": 1,
+      "tags": ["electricity", "electric_work"]
+    },
+    {
+      "id": "problem.phys.elec.joule.1",
+      "title": {"ru": "Закон Джоуля — Ленца", "uk": "Закон Джоуля — Ленца", "en": "Joule–Lenz law"},
+      "statement": {
+        "ru": "Через проводник сопротивлением 5 Ом течёт ток 2 А. Сколько теплоты выделится за 3 с? Ответ дайте в джоулях.",
+        "uk": "Через провідник опором 5 Ом тече струм 2 А. Скільки теплоти виділиться за 3 с? Відповідь дайте в джоулях.",
+        "en": "A current of 2 A flows through a 5 ohm conductor. How much heat is released in 3 s? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-elec-joule-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "R", "value": 5, "unit": "ohm"}, {"symbol": "t", "value": 3, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"Q": "60"},
+      "difficulty": 2,
+      "tags": ["electricity", "joule_heat"]
+    },
+    {
+      "id": "problem.phys.elec.joule.2",
+      "title": {"ru": "Закон Джоуля — Ленца", "uk": "Закон Джоуля — Ленца", "en": "Joule–Lenz law"},
+      "statement": {
+        "ru": "Через проводник сопротивлением 10 Ом течёт ток 0,5 А. Сколько теплоты выделится за 1 минуту? Ответ дайте в джоулях.",
+        "uk": "Через провідник опором 10 Ом тече струм 0,5 А. Скільки теплоти виділиться за 1 хвилину? Відповідь дайте в джоулях.",
+        "en": "A current of 0.5 A flows through a 10 ohm conductor. How much heat is released in 1 minute? Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-elec-joule-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": "0.5", "unit": "A"}, {"symbol": "R", "value": 10, "unit": "ohm"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.1", "max": "20", "step": "0.1"},
+        {"symbol": "R", "label": {"ru": "Сопротивление, Ом", "uk": "Опір, Ом", "en": "Resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "3600", "step": "1"}
+      ],
+      "expected_answer": {"Q": "150"},
+      "difficulty": 2,
+      "tags": ["electricity", "joule_heat"]
+    },
+    {
+      "id": "problem.phys.elec.series.1",
+      "title": {"ru": "Последовательное соединение", "uk": "Послідовне з'єднання", "en": "Series connection"},
+      "statement": {
+        "ru": "Два проводника сопротивлениями 2 Ом и 3 Ом соединены последовательно. Найдите общее сопротивление. Ответ дайте в омах.",
+        "uk": "Два провідники опорами 2 Ом і 3 Ом з'єднані послідовно. Знайдіть загальний опір. Відповідь дайте в омах.",
+        "en": "Two conductors of 2 ohms and 3 ohms are connected in series. Find the total resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-series-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 2, "unit": "ohm"}, {"symbol": "R2", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "parameters": [
+        {"symbol": "R1", "label": {"ru": "Сопротивление первого, Ом", "uk": "Опір першого, Ом", "en": "First resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "R2", "label": {"ru": "Сопротивление второго, Ом", "uk": "Опір другого, Ом", "en": "Second resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"R": "5"},
+      "difficulty": 1,
+      "tags": ["electricity", "series_resistance"]
+    },
+    {
+      "id": "problem.phys.elec.series.2",
+      "title": {"ru": "Последовательное соединение", "uk": "Послідовне з'єднання", "en": "Series connection"},
+      "statement": {
+        "ru": "Два проводника сопротивлениями 4 Ом и 6 Ом соединены последовательно. Найдите общее сопротивление. Ответ дайте в омах.",
+        "uk": "Два провідники опорами 4 Ом і 6 Ом з'єднані послідовно. Знайдіть загальний опір. Відповідь дайте в омах.",
+        "en": "Two conductors of 4 ohms and 6 ohms are connected in series. Find the total resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-series-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 4, "unit": "ohm"}, {"symbol": "R2", "value": 6, "unit": "ohm"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "parameters": [
+        {"symbol": "R1", "label": {"ru": "Сопротивление первого, Ом", "uk": "Опір першого, Ом", "en": "First resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "R2", "label": {"ru": "Сопротивление второго, Ом", "uk": "Опір другого, Ом", "en": "Second resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"R": "10"},
+      "difficulty": 1,
+      "tags": ["electricity", "series_resistance"]
+    },
+    {
+      "id": "problem.phys.elec.parallel.1",
+      "title": {"ru": "Параллельное соединение", "uk": "Паралельне з'єднання", "en": "Parallel connection"},
+      "statement": {
+        "ru": "Два проводника сопротивлениями 3 Ом и 6 Ом соединены параллельно. Найдите общее сопротивление. Ответ дайте в омах.",
+        "uk": "Два провідники опорами 3 Ом і 6 Ом з'єднані паралельно. Знайдіть загальний опір. Відповідь дайте в омах.",
+        "en": "Two conductors of 3 ohms and 6 ohms are connected in parallel. Find the total resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-parallel-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 3, "unit": "ohm"}, {"symbol": "R2", "value": 6, "unit": "ohm"}], "unknowns": [{"symbol": "R_par"}], "equations": [], "requested_outputs": ["R_par"]},
+      "parameters": [
+        {"symbol": "R1", "label": {"ru": "Сопротивление первого, Ом", "uk": "Опір першого, Ом", "en": "First resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "R2", "label": {"ru": "Сопротивление второго, Ом", "uk": "Опір другого, Ом", "en": "Second resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"R_par": "2"},
+      "difficulty": 2,
+      "tags": ["electricity", "parallel_resistance"]
+    },
+    {
+      "id": "problem.phys.elec.parallel.2",
+      "title": {"ru": "Параллельное соединение", "uk": "Паралельне з'єднання", "en": "Parallel connection"},
+      "statement": {
+        "ru": "Два проводника сопротивлениями 4 Ом и 12 Ом соединены параллельно. Найдите общее сопротивление. Ответ дайте в омах.",
+        "uk": "Два провідники опорами 4 Ом і 12 Ом з'єднані паралельно. Знайдіть загальний опір. Відповідь дайте в омах.",
+        "en": "Two conductors of 4 ohms and 12 ohms are connected in parallel. Find the total resistance in ohms."
+      },
+      "model": {"problem_id": "problem-phys-elec-parallel-2", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 4, "unit": "ohm"}, {"symbol": "R2", "value": 12, "unit": "ohm"}], "unknowns": [{"symbol": "R_par"}], "equations": [], "requested_outputs": ["R_par"]},
+      "parameters": [
+        {"symbol": "R1", "label": {"ru": "Сопротивление первого, Ом", "uk": "Опір першого, Ом", "en": "First resistance, ohm"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "R2", "label": {"ru": "Сопротивление второго, Ом", "uk": "Опір другого, Ом", "en": "Second resistance, ohm"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"R_par": "3"},
+      "difficulty": 2,
+      "tags": ["electricity", "parallel_resistance"]
+    }
+  ]
+}

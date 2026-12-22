@@ -1,0 +1,44 @@
+{
+  "package_id": "chemistry.organic",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "organic",
+  "source": "LUMEN chemistry wave 5C",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.organic.combustion_oxygen",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Кислород на сгорание углеводорода CxHy",
+      "description": "Количество кислорода для полного сгорания углеводорода CxHy равно n_O2 = n_fuel * (x + y / 4).",
+      "inputs": [
+        {"symbol": "n_fuel", "type": "scalar", "dimension": "amount", "description": "Количество вещества углеводорода"},
+        {"symbol": "x", "type": "scalar", "dimension": "1", "description": "Число атомов углерода в молекуле"},
+        {"symbol": "y", "type": "scalar", "dimension": "1", "description": "Число атомов водорода в молекуле"}
+      ],
+      "outputs": [
+        {"symbol": "n_O2", "type": "scalar", "dimension": "amount", "description": "Количество вещества кислорода"}
+      ],
+      "expression": "n_O2 = n_fuel * (x + y / 4)",
+      "preconditions": ["n_fuel > 0", "x > 0", "y > 0"],
+      "constraints": ["x + y / 4 != 0"],
+      "inverse_forms": ["n_fuel = n_O2 / (x + y / 4)", "x = n_O2 / n_fuel - y / 4", "y = 4 * (n_O2 / n_fuel - x)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.combustion_oxygen",
+      "explanation_data": {"formula": "n_O2 = n_fuel * (x + y / 4)"},
+      "golden_examples": [
+        {"name": "Метан CH4: n_fuel = 2 моль, x = 1, y = 4 → n_O2 = 4 моль", "inputs": {"n_fuel": 2, "x": 1, "y": 4}, "expected": {"n_O2": 4}},
+        {"name": "Этан C2H6: n_fuel = 1 моль, x = 2, y = 6 → n_O2 = 3.5 моль", "inputs": {"n_fuel": 1, "x": 2, "y": 6}, "expected": {"n_O2": 3.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5C",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

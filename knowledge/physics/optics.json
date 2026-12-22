@@ -1,0 +1,135 @@
+{
+  "package_id": "physics.optics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "optics",
+  "source": "LUMEN physics wave 4B",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.optics.wave_speed",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость волны",
+      "description": "Скорость волны равна произведению длины волны на частоту: v = lambda * nu.",
+      "inputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны"},
+        {"symbol": "nu", "type": "scalar", "dimension": "1/time", "description": "Частота"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость волны"}
+      ],
+      "expression": "v = lambda * nu",
+      "preconditions": ["lambda > 0", "nu > 0"],
+      "constraints": ["lambda != 0", "nu != 0"],
+      "inverse_forms": ["lambda = v / nu", "nu = v / lambda"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.wave_speed",
+      "explanation_data": {"formula": "v = lambda * nu"},
+      "golden_examples": [
+        {"name": "Длина волны 2 м, частота 5 Гц", "inputs": {"lambda": 2, "nu": 5}, "expected": {"v": 10}},
+        {"name": "Длина волны 0,5 м, частота 600 Гц", "inputs": {"lambda": "0.5", "nu": 600}, "expected": {"v": 300}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.lens_focus",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Фокусное расстояние тонкой линзы",
+      "description": "Фокусное расстояние линзы по расстояниям до предмета и изображения: F = d * f / (d + f).",
+      "inputs": [
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Расстояние от предмета до линзы"},
+        {"symbol": "f", "type": "scalar", "dimension": "length", "description": "Расстояние от линзы до изображения"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "length", "description": "Фокусное расстояние"}
+      ],
+      "expression": "F = d * f / (d + f)",
+      "preconditions": ["d > 0", "f > 0"],
+      "constraints": ["d + f != 0"],
+      "inverse_forms": ["d = F * f / (f - F)", "f = F * d / (d - F)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.lens_focus",
+      "explanation_data": {"formula": "F = d * f / (d + f)"},
+      "golden_examples": [
+        {"name": "Предмет 30 см, изображение 20 см", "inputs": {"d": "0.3", "f": "0.2"}, "expected": {"F": "0.12"}},
+        {"name": "Предмет 60 см, изображение 30 см", "inputs": {"d": "0.6", "f": "0.3"}, "expected": {"F": "0.2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.optical_power",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Оптическая сила линзы",
+      "description": "Оптическая сила — величина, обратная фокусному расстоянию: D = 1 / F.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "length", "description": "Фокусное расстояние"}
+      ],
+      "outputs": [
+        {"symbol": "D", "type": "scalar", "dimension": "1/length", "description": "Оптическая сила"}
+      ],
+      "expression": "D = 1 / F",
+      "preconditions": ["F > 0"],
+      "constraints": ["F != 0"],
+      "inverse_forms": ["F = 1 / D"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.optical_power",
+      "explanation_data": {"formula": "D = 1 / F"},
+      "golden_examples": [
+        {"name": "Фокус 0,5 м", "inputs": {"F": "0.5"}, "expected": {"D": 2}},
+        {"name": "Фокус 0,25 м", "inputs": {"F": "0.25"}, "expected": {"D": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.magnification",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Линейное увеличение линзы",
+      "description": "Увеличение равно отношению расстояния до изображения к расстоянию до предмета: k = f / d.",
+      "inputs": [
+        {"symbol": "f", "type": "scalar", "dimension": "length", "description": "Расстояние от линзы до изображения"},
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Расстояние от предмета до линзы"}
+      ],
+      "outputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1", "description": "Линейное увеличение"}
+      ],
+      "expression": "k = f / d",
+      "preconditions": ["f > 0", "d > 0"],
+      "constraints": ["d != 0"],
+      "inverse_forms": ["f = k * d", "d = f / k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.magnification",
+      "explanation_data": {"formula": "k = f / d"},
+      "golden_examples": [
+        {"name": "Изображение 60 см, предмет 30 см", "inputs": {"f": "0.6", "d": "0.3"}, "expected": {"k": 2}},
+        {"name": "Изображение 15 см, предмет 30 см", "inputs": {"f": "0.15", "d": "0.3"}, "expected": {"k": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 4B",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "package_id": "chemistry.thermochemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "thermochemistry",
+  "source": "LUMEN chemistry wave 5B",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.thermochemistry.reaction_heat",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "thermochemistry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Теплота реакции через молярную теплоту",
+      "description": "Теплота реакции равна молярной теплоте реакции, умноженной на количество вещества: Q = Q_m * n.",
+      "inputs": [
+        {"symbol": "Q_m", "type": "scalar", "dimension": "energy/amount", "description": "Молярная теплота реакции (тепловой эффект на 1 моль)"},
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "energy", "description": "Теплота реакции"}
+      ],
+      "expression": "Q = Q_m * n",
+      "preconditions": ["Q_m > 0", "n > 0"],
+      "constraints": ["Q_m != 0", "n != 0"],
+      "inverse_forms": ["Q_m = Q / n", "n = Q / Q_m"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.thermochemistry.reaction_heat",
+      "explanation_data": {"formula": "Q = Q_m * n"},
+      "golden_examples": [
+        {"name": "Q_m = 285000 Дж/моль, n = 2 моль → Q = 570000 Дж", "inputs": {"Q_m": 285000, "n": 2}, "expected": {"Q": 570000}},
+        {"name": "Q_m = 890000 Дж/моль, n = 0.5 моль → Q = 445000 Дж", "inputs": {"Q_m": 890000, "n": 0.5}, "expected": {"Q": 445000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5B",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

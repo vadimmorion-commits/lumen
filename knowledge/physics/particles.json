@@ -1,0 +1,173 @@
+{
+  "package_id": "physics.particles",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "particles",
+  "source": "LUMEN physics wave 9",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.particles.mass_defect_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "particles",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Энергия ядерной реакции по дефекту массы",
+      "description": "Энергия, выделяющаяся при ядерной реакции, равна дефекту массы, умноженному на квадрат скорости света: E = dm * c^2.",
+      "inputs": [
+        {"symbol": "dm", "type": "scalar", "dimension": "mass", "description": "Дефект массы"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия реакции"}
+      ],
+      "expression": "E = dm * c ^ 2",
+      "preconditions": ["dm > 0", "c > 0"],
+      "constraints": ["dm != 0", "c != 0", "E > 0"],
+      "inverse_forms": ["dm = E / c ^ 2", "c = sqrt(E / dm)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.particles.mass_defect_energy",
+      "explanation_data": {"formula": "E = dm * c^2"},
+      "golden_examples": [
+        {"name": "dm = 1, c = 3", "inputs": {"dm": 1, "c": 3}, "expected": {"E": 9}},
+        {"name": "dm = 2, c = 2", "inputs": {"dm": 2, "c": 2}, "expected": {"E": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.particles.nucleon_number",
+      "version": 1,
+      "domain": "physics",
+      "topic": "particles",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Массовое число ядра",
+      "description": "Массовое число равно сумме чисел протонов и нейтронов: A = Z + N.",
+      "inputs": [
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Число протонов (зарядовое число)"},
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число нейтронов"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "1", "description": "Массовое число (число нуклонов)"}
+      ],
+      "expression": "A = Z + N",
+      "preconditions": ["Z > 0", "N > 0"],
+      "constraints": ["A > 0", "Z > 0", "N > 0"],
+      "inverse_forms": ["Z = A - N", "N = A - Z"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.particles.nucleon_number",
+      "explanation_data": {"formula": "A = Z + N"},
+      "golden_examples": [
+        {"name": "Z = 6, N = 6", "inputs": {"Z": 6, "N": 6}, "expected": {"A": 12}},
+        {"name": "Z = 8, N = 8", "inputs": {"Z": 8, "N": 8}, "expected": {"A": 16}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.particles.charge_from_protons",
+      "version": 1,
+      "domain": "physics",
+      "topic": "particles",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Заряд ядра",
+      "description": "Заряд ядра равен числу протонов, умноженному на элементарный заряд: q = Z * q_e.",
+      "inputs": [
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Число протонов в ядре"},
+        {"symbol": "q_e", "type": "scalar", "dimension": "current*time", "description": "Элементарный заряд"}
+      ],
+      "outputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд ядра"}
+      ],
+      "expression": "q = Z * q_e",
+      "preconditions": ["Z > 0", "q_e > 0"],
+      "constraints": ["Z != 0", "q_e != 0", "q != 0"],
+      "inverse_forms": ["Z = q / q_e", "q_e = q / Z"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.particles.charge_from_protons",
+      "explanation_data": {"formula": "q = Z * q_e"},
+      "golden_examples": [
+        {"name": "Z = 2, q_e = 1", "inputs": {"Z": 2, "q_e": 1}, "expected": {"q": 2}},
+        {"name": "Z = 3, q_e = 1,6", "inputs": {"Z": 3, "q_e": "1.6"}, "expected": {"q": "4.8"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.particles.quark_charge",
+      "version": 1,
+      "domain": "physics",
+      "topic": "particles",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Заряд адрона из кварков",
+      "description": "Заряд адрона из u- и d-кварков: Q = (2 * u - d) * q_e / 3.",
+      "inputs": [
+        {"symbol": "u", "type": "scalar", "dimension": "1", "description": "Число u-кварков"},
+        {"symbol": "d", "type": "scalar", "dimension": "1", "description": "Число d-кварков"},
+        {"symbol": "q_e", "type": "scalar", "dimension": "current*time", "description": "Элементарный заряд"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "current*time", "description": "Заряд адрона"}
+      ],
+      "expression": "Q = (2 * u - d) * q_e / 3",
+      "preconditions": ["u > 0", "d > 0", "q_e > 0", "2 * u > d"],
+      "constraints": ["q_e != 0", "2 * u - d != 0"],
+      "inverse_forms": ["u = (3 * Q / q_e + d) / 2", "d = 2 * u - 3 * Q / q_e", "q_e = 3 * Q / (2 * u - d)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.particles.quark_charge",
+      "explanation_data": {"formula": "Q = (2 * u - d) * q_e / 3"},
+      "golden_examples": [
+        {"name": "протон: u = 2, d = 1, q_e = 1", "inputs": {"u": 2, "d": 1, "q_e": 1}, "expected": {"Q": 1}},
+        {"name": "u = 4, d = 2, q_e = 1", "inputs": {"u": 4, "d": 2, "q_e": 1}, "expected": {"Q": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.particles.radioactive_decay",
+      "version": 1,
+      "domain": "physics",
+      "topic": "particles",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон радиоактивного распада",
+      "description": "Число нераспавшихся ядер убывает вдвое за каждый период полураспада: N = N0 * (1/2)^(t/T).",
+      "inputs": [
+        {"symbol": "N0", "type": "scalar", "dimension": "1", "description": "Начальное число ядер"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время наблюдения"},
+        {"symbol": "T_half", "type": "scalar", "dimension": "time", "description": "Период полураспада"}
+      ],
+      "outputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число нераспавшихся ядер"}
+      ],
+      "expression": "N = N0 * (1 / 2) ^ (t / T_half)",
+      "preconditions": ["N0 > 0", "t > 0", "T_half > 0"],
+      "constraints": ["T_half != 0", "N0 != 0", "N > 0"],
+      "inverse_forms": [
+        "N0 = N * 2 ^ (t / T_half)",
+        "t = T_half * log(N0 / N) / log(2)",
+        "T_half = t * log(2) / log(N0 / N)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.particles.radioactive_decay",
+      "explanation_data": {"formula": "N = N0 * (1/2)^(t/T)"},
+      "golden_examples": [
+        {"name": "N0 = 100, t = 10, T = 5", "inputs": {"N0": 100, "t": 10, "T_half": 5}, "expected": {"N": 25}},
+        {"name": "N0 = 64, t = 3, T = 1", "inputs": {"N0": 64, "t": 3, "T_half": 1}, "expected": {"N": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 9",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

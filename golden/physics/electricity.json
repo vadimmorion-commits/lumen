@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "id": "phys.elec.charge.1",
+      "description": "Заряд: 2 А за 60 с",
+      "model": {"problem_id": "golden-phys-elec-charge-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "120"}],
+      "required_rule_ids": ["physics.electricity.charge"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.current.1",
+      "description": "Ток: 120 Кл за 60 с",
+      "model": {"problem_id": "golden-phys-elec-current-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 120, "unit": "C"}, {"symbol": "t", "value": 60, "unit": "s"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "2"}],
+      "required_rule_ids": ["physics.electricity.current_from_charge"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.voltage.1",
+      "description": "Напряжение: 12 Дж на 2 Кл",
+      "model": {"problem_id": "golden-phys-elec-voltage-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 12, "unit": "J"}, {"symbol": "Q", "value": 2, "unit": "C"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "expected_status": "verified", "expected_answers": [{"U": "6"}],
+      "required_rule_ids": ["physics.electricity.voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.ohm_current.1",
+      "description": "Закон Ома: 6 В на 3 Ом",
+      "model": {"problem_id": "golden-phys-elec-ohm-current-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 6, "unit": "V"}, {"symbol": "R", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "2"}],
+      "required_rule_ids": ["physics.electricity.ohm_current"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.resistance.1",
+      "description": "Сопротивление: 220 В при 5 А",
+      "model": {"problem_id": "golden-phys-elec-resistance-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "I", "value": 5, "unit": "A"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "expected_status": "verified", "expected_answers": [{"R": "44"}],
+      "required_rule_ids": ["physics.electricity.resistance_from_ohm"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.ohm_voltage.1",
+      "description": "Напряжение: 2 А через 3 Ом",
+      "model": {"problem_id": "golden-phys-elec-ohm-voltage-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "R", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "expected_status": "verified", "expected_answers": [{"U": "6"}],
+      "required_rule_ids": ["physics.electricity.ohm_voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.power.1",
+      "description": "Мощность тока: 220 В и 2 А",
+      "model": {"problem_id": "golden-phys-elec-power-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "I", "value": 2, "unit": "A"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified", "expected_answers": [{"P": "440"}],
+      "required_rule_ids": ["physics.electricity.electric_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.work.1",
+      "description": "Работа тока: 60 Вт за 10 с",
+      "model": {"problem_id": "golden-phys-elec-work-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 60, "unit": "W"}, {"symbol": "t", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "600"}],
+      "required_rule_ids": ["physics.electricity.electric_work"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.joule.1",
+      "description": "Джоуль-Ленц: 2 А, 5 Ом, 3 с",
+      "model": {"problem_id": "golden-phys-elec-joule-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "R", "value": 5, "unit": "ohm"}, {"symbol": "t", "value": 3, "unit": "s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "60"}],
+      "required_rule_ids": ["physics.electricity.joule_heat"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.series.1",
+      "description": "Последовательно: 2 Ом и 3 Ом",
+      "model": {"problem_id": "golden-phys-elec-series-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 2, "unit": "ohm"}, {"symbol": "R2", "value": 3, "unit": "ohm"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "expected_status": "verified", "expected_answers": [{"R": "5"}],
+      "required_rule_ids": ["physics.electricity.series_resistance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elec.parallel.1",
+      "description": "Параллельно: 3 Ом и 6 Ом",
+      "model": {"problem_id": "golden-phys-elec-parallel-1", "domain": "physics", "topic": "electricity", "level": "school", "language": "ru", "knowns": [{"symbol": "R1", "value": 3, "unit": "ohm"}, {"symbol": "R2", "value": 6, "unit": "ohm"}], "unknowns": [{"symbol": "R_par"}], "equations": [], "requested_outputs": ["R_par"]},
+      "expected_status": "verified", "expected_answers": [{"R_par": "2"}],
+      "required_rule_ids": ["physics.electricity.parallel_resistance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

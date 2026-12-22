@@ -1,0 +1,142 @@
+{
+  "cases": [
+    {
+      "id": "ster.cube_volume",
+      "description": "Объём куба V = a^3",
+      "model": {
+        "problem_id": "golden-ster-cube-volume",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 3 }],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "V": "27" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cube_volume"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.cube_surface_area",
+      "description": "Площадь поверхности куба S = 6*a^2",
+      "model": {
+        "problem_id": "golden-ster-cube-surface",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "a", "value": 3 }],
+        "unknowns": [{ "symbol": "S" }],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "S": "54" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cube_surface_area"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.parallelepiped_volume",
+      "description": "Объём прямоугольного параллелепипеда V = a*b*c",
+      "model": {
+        "problem_id": "golden-ster-parallelepiped-volume",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 3 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "V": "24" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.parallelepiped_volume"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.cylinder_volume",
+      "description": "Объём цилиндра V = pi*r^2*h (подтема cylinder отсекает правило конуса)",
+      "model": {
+        "problem_id": "golden-ster-cylinder-volume",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry.cylinder",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "r", "value": 2 },
+          { "symbol": "h", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "V": "20*pi" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cylinder_volume"],
+      "forbidden_rule_ids": ["mathematics.geometry.stereometry.cone_volume"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.cone_volume",
+      "description": "Объём конуса V = pi*r^2*h/3",
+      "model": {
+        "problem_id": "golden-ster-cone-volume",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry.cone",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "r", "value": 3 },
+          { "symbol": "h", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "V": "12*pi" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.cone_volume"],
+      "forbidden_rule_ids": ["mathematics.geometry.stereometry.cylinder_volume"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ster.sphere_volume",
+      "description": "Объём шара V = 4*pi*r^3/3",
+      "model": {
+        "problem_id": "golden-ster-sphere-volume",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "V": "36*pi" }],
+      "required_rule_ids": ["mathematics.geometry.stereometry.sphere_volume"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

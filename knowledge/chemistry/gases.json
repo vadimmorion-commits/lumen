@@ -1,0 +1,108 @@
+{
+  "package_id": "chemistry.gases",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "gases",
+  "source": "LUMEN chemistry wave 5A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.gases.isothermal",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Бойля — Мариотта",
+      "description": "При постоянной температуре произведение давления на объём неизменно: P1 * V1 = P2 * V2, откуда V2 = V1 * P1 / P2.",
+      "inputs": [
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Начальный объём газа"},
+        {"symbol": "P1", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Начальное давление"},
+        {"symbol": "P2", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Конечное давление"}
+      ],
+      "outputs": [
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Конечный объём газа"}
+      ],
+      "expression": "V2 = V1 * P1 / P2",
+      "preconditions": ["V1 > 0", "P1 > 0", "P2 > 0"],
+      "constraints": ["P2 != 0", "P1 != 0", "V1 != 0"],
+      "inverse_forms": ["V1 = V2 * P2 / P1", "P1 = V2 * P2 / V1", "P2 = V1 * P1 / V2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.isothermal",
+      "explanation_data": {"formula": "V2 = V1 * P1 / P2"},
+      "golden_examples": [
+        {"name": "2 л при 100 кПа → ? при 200 кПа", "inputs": {"V1": 2, "P1": 100000, "P2": 200000}, "expected": {"V2": 1}},
+        {"name": "5 л при 200 кПа → ? при 100 кПа", "inputs": {"V1": 5, "P1": 200000, "P2": 100000}, "expected": {"V2": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.isobaric",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Гей-Люссака (изобарный процесс)",
+      "description": "При постоянном давлении объём пропорционален абсолютной температуре: V1 / T1 = V2 / T2, откуда V2 = V1 * T2 / T1.",
+      "inputs": [
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Начальный объём газа"},
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Начальная абсолютная температура"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Конечная абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Конечный объём газа"}
+      ],
+      "expression": "V2 = V1 * T2 / T1",
+      "preconditions": ["V1 > 0", "T1 > 0", "T2 > 0"],
+      "constraints": ["T1 != 0", "V1 != 0"],
+      "inverse_forms": ["V1 = V2 * T1 / T2", "T1 = V1 * T2 / V2", "T2 = V2 * T1 / V1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.isobaric",
+      "explanation_data": {"formula": "V2 = V1 * T2 / T1"},
+      "golden_examples": [
+        {"name": "2 л при 300 К → ? при 600 К", "inputs": {"V1": 2, "T1": 300, "T2": 600}, "expected": {"V2": 4}},
+        {"name": "3 л при 300 К → ? при 200 К", "inputs": {"V1": 3, "T1": 300, "T2": 200}, "expected": {"V2": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.isochoric",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Шарля (изохорный процесс)",
+      "description": "При постоянном объёме давление пропорционально абсолютной температуре: P1 / T1 = P2 / T2, откуда P2 = P1 * T2 / T1.",
+      "inputs": [
+        {"symbol": "P1", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Начальное давление"},
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Начальная абсолютная температура"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Конечная абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "P2", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Конечное давление"}
+      ],
+      "expression": "P2 = P1 * T2 / T1",
+      "preconditions": ["P1 > 0", "T1 > 0", "T2 > 0"],
+      "constraints": ["T1 != 0", "P1 != 0"],
+      "inverse_forms": ["P1 = P2 * T1 / T2", "T1 = P1 * T2 / P2", "T2 = P2 * T1 / P1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.isochoric",
+      "explanation_data": {"formula": "P2 = P1 * T2 / T1"},
+      "golden_examples": [
+        {"name": "100 кПа при 300 К → ? при 600 К", "inputs": {"P1": 100000, "T1": 300, "T2": 600}, "expected": {"P2": 200000}},
+        {"name": "200 кПа при 300 К → ? при 150 К", "inputs": {"P1": 200000, "T1": 300, "T2": 150}, "expected": {"P2": 100000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

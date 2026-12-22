@@ -1,0 +1,108 @@
+{
+  "package_id": "physics.concepts.wave1",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "mechanics",
+  "source": "LUMEN physics concepts wave 4A",
+  "concepts": [
+    {
+      "id": "physics.mechanics.uniform_motion",
+      "domain": "physics",
+      "topic": "mechanics",
+      "title": { "ru": "Равномерное движение", "uk": "Рівномірний рух", "en": "Uniform motion" },
+      "definition": { "ru": "Движение, при котором тело за любые равные промежутки времени проходит одинаковый путь. Его описывают три величины: путь s, время t и скорость v, связанные формулой v = s / t. В СИ путь измеряют в метрах, время — в секундах, скорость — в метрах в секунду.", "uk": "Рух, при якому тіло за будь-які рівні проміжки часу проходить однаковий шлях. Його описують три величини: шлях s, час t і швидкість v, пов'язані формулою v = s / t. У СІ шлях вимірюють у метрах, час — у секундах, швидкість — у метрах за секунду.", "en": "Motion in which a body covers equal distances in any equal time intervals. It is described by three quantities: path s, time t and speed v, linked by v = s / t. In SI, path is in metres, time in seconds and speed in metres per second." },
+      "examples": [
+        { "ru": "Автомобиль прошёл 100 м за 20 с — его скорость 5 м/с.", "uk": "Автомобіль пройшов 100 м за 20 с — його швидкість 5 м/с.", "en": "A car covered 100 m in 20 s — its speed is 5 m/s." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.mechanics.gravity"],
+      "rule_ids": ["physics.mechanics.speed", "physics.mechanics.distance", "physics.mechanics.time_from_distance"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.mechanics.density",
+      "domain": "physics",
+      "topic": "mechanics",
+      "title": { "ru": "Плотность вещества", "uk": "Густина речовини", "en": "Density of a substance" },
+      "definition": { "ru": "Масса единицы объёма вещества: rho = m / V. Показывает, сколько килограммов занимает один кубический метр. Для одной и той же жидкости или вещества плотность постоянна при неизменных условиях.", "uk": "Маса одиниці об'єму речовини: rho = m / V. Показує, скільки кілограмів займає один кубічний метр. Для тієї самої рідини чи речовини густина стала за незмінних умов.", "en": "The mass of a unit volume of a substance: rho = m / V. It shows how many kilograms fill one cubic metre. For a given liquid or substance density is constant at fixed conditions." },
+      "examples": [
+        { "ru": "Вода: 1000 кг/м³, алюминий: 2700 кг/м³, лёд: 900 кг/м³.", "uk": "Вода: 1000 кг/м³, алюміній: 2700 кг/м³, лід: 900 кг/м³.", "en": "Water: 1000 kg/m³, aluminium: 2700 kg/m³, ice: 900 kg/m³." }
+      ],
+      "prerequisites": [],
+      "related": ["physics.fluids.archimedes", "physics.fluids.hydrostatic_pressure"],
+      "rule_ids": ["physics.mechanics.density", "physics.mechanics.mass_from_density", "physics.mechanics.volume_from_density"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.mechanics.gravity",
+      "domain": "physics",
+      "topic": "mechanics",
+      "title": { "ru": "Сила тяжести", "uk": "Сила тяжіння", "en": "Force of gravity" },
+      "definition": { "ru": "Сила, с которой планета притягивает тело к себе. У поверхности Земли равна F = m · g, где g ≈ 9,8 м/с² — ускорение свободного падения. Направлена к центру планеты.", "uk": "Сила, з якою планета притягує тіло до себе. Біля поверхні Землі дорівнює F = m · g, де g ≈ 9,8 м/с² — прискорення вільного падіння. Напрямлена до центра планети.", "en": "The force with which a planet pulls a body toward itself. Near Earth's surface F = m · g, where g ≈ 9.8 m/s² is the free-fall acceleration. It points to the planet's centre." },
+      "examples": [
+        { "ru": "Тело массой 4 кг притягивается Землёй с силой 4 · 9,8 = 39,2 Н.", "uk": "Тіло масою 4 кг притягується Землею із силою 4 · 9,8 = 39,2 Н.", "en": "A 4 kg body is pulled by Earth with a force of 4 · 9.8 = 39.2 N." }
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.mechanics.hooke_law"],
+      "rule_ids": ["physics.mechanics.gravity_force"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.mechanics.hooke_law",
+      "domain": "physics",
+      "topic": "mechanics",
+      "title": { "ru": "Закон Гука", "uk": "Закон Гука", "en": "Hooke's law" },
+      "definition": { "ru": "В пределах упругости сила упругости пружины прямо пропорциональна её удлинению: F = k · x. Жёсткость k измеряется в ньютонах на метр и показывает, какая сила нужна, чтобы растянуть пружину на 1 м.", "uk": "У межах пружності сила пружності пружини прямо пропорційна її видовженню: F = k · x. Жорсткість k вимірюється в ньютонах на метр і показує, яка сила потрібна, щоб розтягнути пружину на 1 м.", "en": "Within the elastic limit a spring's force is directly proportional to its extension: F = k · x. Stiffness k is measured in newtons per metre and shows the force needed to stretch the spring by 1 m." },
+      "examples": [
+        { "ru": "Пружина жёсткостью 250 Н/м растянута на 0,04 м — сила упругости 10 Н.", "uk": "Пружина жорсткістю 250 Н/м розтягнута на 0,04 м — сила пружності 10 Н.", "en": "A spring of stiffness 250 N/m stretched by 0.04 m has an elastic force of 10 N." }
+      ],
+      "prerequisites": ["physics.mechanics.gravity"],
+      "related": [],
+      "rule_ids": ["physics.mechanics.spring_force"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.fluids.pressure",
+      "domain": "physics",
+      "topic": "fluids",
+      "title": { "ru": "Давление", "uk": "Тиск", "en": "Pressure" },
+      "definition": { "ru": "Физическая величина, равная силе, действующей перпендикулярно поверхности, делённой на площадь этой поверхности: p = F / S. В СИ измеряется в паскалях: 1 Па = 1 Н/м².", "uk": "Фізична величина, що дорівнює силі, яка діє перпендикулярно до поверхні, поділеній на площу цієї поверхні: p = F / S. У СІ вимірюється в паскалях: 1 Па = 1 Н/м².", "en": "A quantity equal to the force acting perpendicular to a surface divided by the area of that surface: p = F / S. In SI it is measured in pascals: 1 Pa = 1 N/m²." },
+      "examples": [
+        { "ru": "Сила 600 Н на площадь 0,002 м² даёт давление 300 000 Па.", "uk": "Сила 600 Н на площу 0,002 м² дає тиск 300 000 Па.", "en": "A force of 600 N on an area of 0.002 m² gives a pressure of 300 000 Pa." }
+      ],
+      "prerequisites": ["physics.mechanics.gravity"],
+      "related": ["physics.fluids.hydrostatic_pressure"],
+      "rule_ids": ["physics.fluids.pressure", "physics.fluids.force_from_pressure"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.fluids.hydrostatic_pressure",
+      "domain": "physics",
+      "topic": "fluids",
+      "title": { "ru": "Гидростатическое давление", "uk": "Гідростатичний тиск", "en": "Hydrostatic pressure" },
+      "definition": { "ru": "Давление столба жидкости на глубине h: p = rho · g · h. Зависит только от плотности жидкости, g и глубины, но не от формы сосуда.", "uk": "Тиск стовпа рідини на глибині h: p = rho · g · h. Залежить лише від густини рідини, g і глибини, але не від форми посудини.", "en": "The pressure of a liquid column at depth h: p = rho · g · h. It depends only on the liquid's density, g and depth, not on the vessel's shape." },
+      "examples": [
+        { "ru": "На глубине 10 м вода давит с давлением 1000 · 9,8 · 10 = 98 000 Па.", "uk": "На глибині 10 м вода тисне з тиском 1000 · 9,8 · 10 = 98 000 Па.", "en": "At a depth of 10 m water presses with 1000 · 9.8 · 10 = 98 000 Pa." }
+      ],
+      "prerequisites": ["physics.fluids.pressure", "physics.mechanics.density"],
+      "related": ["physics.fluids.archimedes"],
+      "rule_ids": ["physics.fluids.hydrostatic_pressure"],
+      "source": "LUMEN physics wave 4A"
+    },
+    {
+      "id": "physics.fluids.archimedes",
+      "domain": "physics",
+      "topic": "fluids",
+      "title": { "ru": "Сила Архимеда", "uk": "Сила Архімеда", "en": "Archimedes force" },
+      "definition": { "ru": "Выталкивающая сила, действующая на тело, погружённое в жидкость или газ: F_A = rho · g · V, где V — объём вытесненной жидкости (погружённой части тела). Равна весу вытесненной жидкости.", "uk": "Виштовхувальна сила, що діє на тіло, занурене в рідину або газ: F_A = rho · g · V, де V — об'єм витісненої рідини (зануреної частини тіла). Дорівнює вазі витісненої рідини.", "en": "The buoyant force acting on a body submerged in a liquid or gas: F_A = rho · g · V, where V is the displaced liquid volume (the submerged part). It equals the weight of the displaced liquid." },
+      "examples": [
+        { "ru": "Тело объёмом 0,002 м³ в воде выталкивается с силой 1000 · 9,8 · 0,002 = 19,6 Н.", "uk": "Тіло об'ємом 0,002 м³ у воді виштовхується із силою 1000 · 9,8 · 0,002 = 19,6 Н.", "en": "A body of volume 0.002 m³ in water is pushed with a force of 1000 · 9.8 · 0.002 = 19.6 N." }
+      ],
+      "prerequisites": ["physics.fluids.hydrostatic_pressure", "physics.mechanics.density"],
+      "related": [],
+      "rule_ids": ["physics.fluids.archimedes_force"],
+      "source": "LUMEN physics wave 4A"
+    }
+  ]
+}

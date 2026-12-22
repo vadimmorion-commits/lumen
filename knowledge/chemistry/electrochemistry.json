@@ -1,0 +1,79 @@
+{
+  "package_id": "chemistry.electrochemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "electrochemistry",
+  "source": "LUMEN chemistry wave 5B",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.electrochemistry.faraday_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Фарадея: масса вещества при электролизе",
+      "description": "Масса вещества, выделившегося на электроде при электролизе, равна m = M * I * t / (z * F).",
+      "inputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время электролиза"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число электронов в электрохимической реакции (заряд иона)"},
+        {"symbol": "F", "type": "scalar", "dimension": "current*time/amount", "description": "Постоянная Фарадея"}
+      ],
+      "outputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса вещества, выделившегося на электроде"}
+      ],
+      "expression": "m = M * I * t / (z * F)",
+      "preconditions": ["M > 0", "I > 0", "t > 0", "z > 0", "F > 0"],
+      "constraints": ["z != 0", "F != 0"],
+      "inverse_forms": ["M = m * z * F / (I * t)", "I = m * z * F / (M * t)", "t = m * z * F / (M * I)", "z = M * I * t / (m * F)", "F = M * I * t / (m * z)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.electrochemistry.faraday_mass",
+      "explanation_data": {"formula": "m = M * I * t / (z * F)"},
+      "golden_examples": [
+        {"name": "M = 0.108 кг/моль, I = 2 А, t = 9650 с, z = 1, F = 96500 Кл/моль → m = 0.0216 кг", "inputs": {"M": 0.108, "I": 2, "t": 9650, "z": 1, "F": 96500}, "expected": {"m": 0.0216}},
+        {"name": "M = 0.04 кг/моль, I = 2 А, t = 48250 с, z = 2, F = 96500 Кл/моль → m = 0.02 кг", "inputs": {"M": 0.04, "I": 2, "t": 48250, "z": 2, "F": 96500}, "expected": {"m": 0.02}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5B",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.electrochemistry.faraday_amount",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Фарадея: количество вещества при электролизе",
+      "description": "Количество вещества, образовавшегося при электролизе, равно n = I * t / (z * F).",
+      "inputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время электролиза"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число электронов в электрохимической реакции (заряд иона)"},
+        {"symbol": "F", "type": "scalar", "dimension": "current*time/amount", "description": "Постоянная Фарадея"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"}
+      ],
+      "expression": "n = I * t / (z * F)",
+      "preconditions": ["I > 0", "t > 0", "z > 0", "F > 0"],
+      "constraints": ["z != 0", "F != 0"],
+      "inverse_forms": ["I = n * z * F / t", "t = n * z * F / I", "z = I * t / (n * F)", "F = I * t / (n * z)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.electrochemistry.faraday_amount",
+      "explanation_data": {"formula": "n = I * t / (z * F)"},
+      "golden_examples": [
+        {"name": "I = 5 А, t = 9650 с, z = 1, F = 96500 Кл/моль → n = 0.5 моль", "inputs": {"I": 5, "t": 9650, "z": 1, "F": 96500}, "expected": {"n": 0.5}},
+        {"name": "I = 2 А, t = 96500 с, z = 2, F = 96500 Кл/моль → n = 1 моль", "inputs": {"I": 2, "t": 96500, "z": 2, "F": 96500}, "expected": {"n": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 5B",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

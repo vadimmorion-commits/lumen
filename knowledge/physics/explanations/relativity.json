@@ -1,0 +1,154 @@
+{
+  "package_id": "physics.explanations.relativity",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "relativity",
+  "source": "LUMEN physics explanations wave 8",
+  "templates": [
+    {
+      "key": "physics.relativity.time_dilation", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "В движущемся корабле время идёт медленнее. Если на корабле прошло {Delta_t0} с, а скорость равна {v}, то на Земле пройдёт Delta_t = Delta_t0 / √(1 − (v/c)²).", "uk": "У рухомому кораблі час іде повільніше. Якщо на кораблі минуло {Delta_t0} с, а швидкість дорівнює {v}, то на Землі мине Delta_t = Delta_t0 / √(1 − (v/c)²).", "en": "Time runs slower on a moving ship. If {Delta_t0} s passed on board and the speed is {v}, then on Earth Delta_t = Delta_t0 / √(1 − (v/c)²) passes." },
+        "why": { "ru": "Скорость света одинакова во всех системах отсчёта. Чтобы это выполнялось, время в движущейся системе замедляется: множитель 1/√(1 − (v/c)²) больше единицы и растёт с ростом v.", "uk": "Швидкість світла однакова в усіх системах відліку. Щоб це виконувалося, час у рухомій системі уповільнюється: множник 1/√(1 − (v/c)²) більший за одиницю і зростає зі зростанням v.", "en": "The speed of light is the same in every frame. For this to hold, time slows down in the moving frame: the factor 1/√(1 − (v/c)²) is greater than one and grows with v." }
+      },
+      "title": { "ru": "Замедление времени", "uk": "Уповільнення часу", "en": "Time dilation" },
+      "short": { "ru": "Замедление времени: Delta_t = Delta_t0 / √(1 − (v/c)²).", "uk": "Уповільнення часу: Delta_t = Delta_t0 / √(1 − (v/c)²).", "en": "Time dilation: Delta_t = Delta_t0 / √(1 − (v/c)²)." },
+      "detailed": {
+        "what": { "ru": "Находим время в неподвижной системе отсчёта: {result_symbol} = Delta_t0 / √(1 − (v/c)²).", "uk": "Знаходимо час у нерухомій системі відліку: {result_symbol} = Delta_t0 / √(1 − (v/c)²).", "en": "Find the time in the stationary frame: {result_symbol} = Delta_t0 / √(1 − (v/c)²)." },
+        "why": { "ru": "Это эффект замедления времени в специальной теории относительности: собственное время движущегося объекта меньше времени неподвижного наблюдателя в 1/√(1 − (v/c)²) раз.", "uk": "Це ефект уповільнення часу в спеціальній теорії відносності: власний час рухомого об'єкта менший за час нерухомого спостерігача в 1/√(1 − (v/c)²) разів.", "en": "This is time dilation in special relativity: the proper time of a moving object is smaller than the stationary observer's time by a factor 1/√(1 − (v/c)²)." },
+        "formula": "Delta_t = Delta_t0 / √(1 − (v/c)²)",
+        "substitution": "{Delta_t0} / √(1 − ({v} / c)²) = {result_value}",
+        "result": { "ru": "Время в неподвижной системе равно {result_value} (в единицах СИ — с).", "uk": "Час у нерухомій системі дорівнює {result_value} (в одиницях СІ — с).", "en": "The time in the stationary frame is {result_value} (SI units — s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему время замедляется.", "uk": "Чому час уповільнюється.", "en": "Why time slows down." },
+        "micro_steps": [
+          { "ru": "Множитель Лоренца: γ = 1 / √(1 − (v/c)²).", "uk": "Множник Лоренца: γ = 1 / √(1 − (v/c)²).", "en": "Lorentz factor: γ = 1 / √(1 − (v/c)²)." },
+          { "ru": "Собственное время связано с временем наблюдателя: Delta_t = γ · Delta_t0.", "uk": "Власний час пов'язаний із часом спостерігача: Delta_t = γ · Delta_t0.", "en": "Proper time relates to the observer's time: Delta_t = γ · Delta_t0." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.relativity.length_contraction", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "Движущееся тело вдоль направления движения кажется короче: l = l0 · √(1 − (v/c)²). При {v} тело с собственной длиной {l0} сжимается.", "uk": "Рухоме тіло вздовж напряму руху здається коротшим: l = l0 · √(1 − (v/c)²). За {v} тіло з власною довжиною {l0} стискається.", "en": "A body moving along its length looks shorter: l = l0 · √(1 − (v/c)²). At {v} a body with proper length {l0} contracts." },
+        "why": { "ru": "Сокращение длины — следствие замедления времени и постоянства скорости света: поперечные размеры не меняются, а продольные сжимаются в γ раз.", "uk": "Скорочення довжини — наслідок уповільнення часу й сталості швидкості світла: поперечні розміри не змінюються, а поздовжні стискаються в γ разів.", "en": "Length contraction follows from time dilation and the constancy of light speed: transverse sizes stay the same, longitudinal ones shrink by γ." }
+      },
+      "title": { "ru": "Сокращение длины", "uk": "Скорочення довжини", "en": "Length contraction" },
+      "short": { "ru": "Сокращение длины: l = l0 · √(1 − (v/c)²).", "uk": "Скорочення довжини: l = l0 · √(1 − (v/c)²).", "en": "Length contraction: l = l0 · √(1 − (v/c)²)." },
+      "detailed": {
+        "what": { "ru": "Находим длину в неподвижной системе отсчёта: {result_symbol} = l0 · √(1 − (v/c)²).", "uk": "Знаходимо довжину в нерухомій системі відліку: {result_symbol} = l0 · √(1 − (v/c)²).", "en": "Find the length in the stationary frame: {result_symbol} = l0 · √(1 − (v/c)²)." },
+        "why": { "ru": "Собственная длина l0 измеряется в системе, где тело покоится. В системе, относительно которой тело движется со скоростью v, его длина меньше: l = l0/γ = l0·√(1 − (v/c)²).", "uk": "Власна довжина l0 вимірюється в системі, де тіло спочиває. У системі, відносно якої тіло рухається зі швидкістю v, його довжина менша: l = l0/γ = l0·√(1 − (v/c)²).", "en": "Proper length l0 is measured in the frame where the body is at rest. In the frame where it moves at speed v its length is smaller: l = l0/γ = l0·√(1 − (v/c)²)." },
+        "formula": "l = l0 · √(1 − (v/c)²)",
+        "substitution": "{l0} · √(1 − ({v} / c)²) = {result_value}",
+        "result": { "ru": "Длина в неподвижной системе равна {result_value} (в единицах СИ — м).", "uk": "Довжина в нерухомій системі дорівнює {result_value} (в одиницях СІ — м).", "en": "The length in the stationary frame is {result_value} (SI units — m)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся сжатие длины.", "uk": "Звідки береться стискання довжини.", "en": "Where length contraction comes from." },
+        "micro_steps": [
+          { "ru": "Собственная длина l0 — в системе тела; l — в системе наблюдателя.", "uk": "Власна довжина l0 — у системі тіла; l — у системі спостерігача.", "en": "Proper length l0 is in the body's frame; l is in the observer's frame." },
+          { "ru": "Связь: l = l0 / γ, где γ = 1/√(1 − (v/c)²).", "uk": "Зв'язок: l = l0 / γ, де γ = 1/√(1 − (v/c)²).", "en": "Relation: l = l0 / γ, where γ = 1/√(1 − (v/c)²)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.relativity.mass_energy", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "Масса — это огромный запас энергии: E = m·c². Даже {m} кг покоя соответствуют энергии порядка 10¹⁷ Дж.", "uk": "Маса — це величезний запас енергії: E = m·c². Навіть {m} кг спокою відповідають енергії порядку 10¹⁷ Дж.", "en": "Mass is an enormous store of energy: E = m·c². Even {m} kg at rest correspond to energy of order 10¹⁷ J." },
+        "why": { "ru": "Согласно СТО, масса и энергия — разные формы одного и того же. Квадрат скорости света c² — коэффициент перевода, поэтому даже малая масса несёт огромную энергию.", "uk": "Згідно з СТО, маса й енергія — різні форми одного й того самого. Квадрат швидкості світла c² — коефіцієнт переведення, тому навіть мала маса несе величезну енергію.", "en": "In special relativity mass and energy are two forms of the same thing. The squared speed of light c² is the conversion factor, so even a small mass holds enormous energy." }
+      },
+      "title": { "ru": "Эквивалентность массы и энергии", "uk": "Еквівалентність маси та енергії", "en": "Mass–energy equivalence" },
+      "short": { "ru": "Энергия покоя: E = m·c².", "uk": "Енергія спокою: E = m·c².", "en": "Rest energy: E = m·c²." },
+      "detailed": {
+        "what": { "ru": "Находим энергию покоя тела: {result_symbol} = m·c².", "uk": "Знаходимо енергію спокою тіла: {result_symbol} = m·c².", "en": "Find the rest energy of the body: {result_symbol} = m·c²." },
+        "why": { "ru": "Энергия покоя тела пропорциональна его массе с коэффициентом c²: E = m·c². Это самый известный результат специальной теории относительности.", "uk": "Енергія спокою тіла пропорційна його масі з коефіцієнтом c²: E = m·c². Це найвідоміший результат спеціальної теорії відносності.", "en": "The rest energy of a body is proportional to its mass with the factor c²: E = m·c². This is the most famous result of special relativity." },
+        "formula": "E = m · c²",
+        "substitution": "{m} · c² = {result_value}",
+        "result": { "ru": "Энергия покоя равна {result_value} (в единицах СИ — Дж).", "uk": "Енергія спокою дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The rest energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему E = mc².", "uk": "Чому E = mc².", "en": "Why E = mc²." },
+        "micro_steps": [
+          { "ru": "Полная энергия покоящегося тела равна E = m·c².", "uk": "Повна енергія тіла в спокої дорівнює E = m·c².", "en": "The total energy of a body at rest is E = m·c²." },
+          { "ru": "При изменении массы на Δm изменяется и энергия: ΔE = Δm·c² — так работает ядерная энергетика.", "uk": "При зміні маси на Δm змінюється й енергія: ΔE = Δm·c² — так працює ядерна енергетика.", "en": "A mass change Δm changes the energy too: ΔE = Δm·c² — that is how nuclear power works." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.relativity.relativistic_momentum", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "На скорости, близкой к скорости света, импульс растёт быстрее, чем m·v: p = m·v / √(1 − (v/c)²). При {v} и массе {m} он заметно больше классического.", "uk": "На швидкості, близькій до швидкості світла, імпульс зростає швидше, ніж m·v: p = m·v / √(1 − (v/c)²). За {v} і маси {m} він помітно більший за класичний.", "en": "Near the speed of light, momentum grows faster than m·v: p = m·v / √(1 − (v/c)²). At {v} and mass {m} it is noticeably larger than the classical value." },
+        "why": { "ru": "Классический импульс p = m·v не может расти без предела, а в СТО скорость не превышает c. Поэтому в формулу входит множитель 1/√(1 − (v/c)²), который уходит в бесконечность при v → c.", "uk": "Класичний імпульс p = m·v не може зростати без межі, а в СТО швидкість не перевищує c. Тому у формулу входить множник 1/√(1 − (v/c)²), який прямує до нескінченності при v → c.", "en": "Classical momentum p = m·v cannot grow without bound, while in relativity speed cannot exceed c. Hence the factor 1/√(1 − (v/c)²), which goes to infinity as v → c." }
+      },
+      "title": { "ru": "Релятивистский импульс", "uk": "Релятивістський імпульс", "en": "Relativistic momentum" },
+      "short": { "ru": "Релятивистский импульс: p = m·v / √(1 − (v/c)²).", "uk": "Релятивістський імпульс: p = m·v / √(1 − (v/c)²).", "en": "Relativistic momentum: p = m·v / √(1 − (v/c)²)." },
+      "detailed": {
+        "what": { "ru": "Находим релятивистский импульс тела: {result_symbol} = m·v / √(1 − (v/c)²).", "uk": "Знаходимо релятивістський імпульс тіла: {result_symbol} = m·v / √(1 − (v/c)²).", "en": "Find the relativistic momentum of the body: {result_symbol} = m·v / √(1 − (v/c)²)." },
+        "why": { "ru": "При малых скоростях множитель 1/√(1 − (v/c)²) ≈ 1 и формула переходит в p = m·v. При v, близких к c, импульс неограниченно растёт.", "uk": "За малих швидкостей множник 1/√(1 − (v/c)²) ≈ 1 і формула переходить у p = m·v. При v, близьких до c, імпульс необмежено зростає.", "en": "At low speeds 1/√(1 − (v/c)²) ≈ 1 and the formula reduces to p = m·v. For v close to c the momentum grows without bound." },
+        "formula": "p = m·v / √(1 − (v/c)²)",
+        "substitution": "{m} · {v} / √(1 − ({v} / c)²) = {result_value}",
+        "result": { "ru": "Импульс равен {result_value} (в единицах СИ — кг·м/с).", "uk": "Імпульс дорівнює {result_value} (в одиницях СІ — кг·м/с).", "en": "The momentum is {result_value} (SI units — kg·m/s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Чем отличается от p = mv.", "uk": "Чим відрізняється від p = mv.", "en": "How it differs from p = mv." },
+        "micro_steps": [
+          { "ru": "Классический импульс: p = m·v.", "uk": "Класичний імпульс: p = m·v.", "en": "Classical momentum: p = m·v." },
+          { "ru": "В СТО добавляется лоренцев множитель γ = 1/√(1 − (v/c)²): p = γ·m·v.", "uk": "У СТО додається лоренців множник γ = 1/√(1 − (v/c)²): p = γ·m·v.", "en": "In relativity the Lorentz factor γ = 1/√(1 − (v/c)²) is added: p = γ·m·v." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.relativity.velocity_addition", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "Скорости в СТО складываются не просто: u = (u1 + v)/(1 + u1·v/c²). При {u1} и {v} результат ненамного меньше, чем при обычном сложении, и никогда не превышает c.", "uk": "Швидкості в СТО додаються не просто: u = (u1 + v)/(1 + u1·v/c²). За {u1} і {v} результат трохи менший, ніж при звичайному додаванні, і ніколи не перевищує c.", "en": "Velocities add differently in relativity: u = (u1 + v)/(1 + u1·v/c²). At {u1} and {v} the result is slightly less than ordinary addition and never exceeds c." },
+        "why": { "ru": "Если просто сложить 1,5·10⁸ + 1,5·10⁸ м/с, получится скорость света, а два по 2·10⁸ дали бы больше света. Формула с знаменателем 1 + u1·v/c² гарантирует, что результат всегда меньше c.", "uk": "Якщо просто додати 1,5·10⁸ + 1,5·10⁸ м/с, вийде швидкість світла, а два по 2·10⁸ дали б більше за світло. Формула зі знаменником 1 + u1·v/c² гарантує, що результат завжди менший за c.", "en": "Simply adding 1.5·10⁸ + 1.5·10⁸ m/s would give the speed of light, and two lots of 2·10⁸ would exceed it. The formula with the denominator 1 + u1·v/c² guarantees the result stays below c." }
+      },
+      "title": { "ru": "Релятивистское сложение скоростей", "uk": "Релятивістське додавання швидкостей", "en": "Relativistic velocity addition" },
+      "short": { "ru": "Сложение скоростей: u = (u1 + v)/(1 + u1·v/c²).", "uk": "Додавання швидкостей: u = (u1 + v)/(1 + u1·v/c²).", "en": "Velocity addition: u = (u1 + v)/(1 + u1·v/c²)." },
+      "detailed": {
+        "what": { "ru": "Находим скорость тела в неподвижной системе: {result_symbol} = (u1 + v)/(1 + u1·v/c²).", "uk": "Знаходимо швидкість тіла в нерухомій системі: {result_symbol} = (u1 + v)/(1 + u1·v/c²).", "en": "Find the body's speed in the stationary frame: {result_symbol} = (u1 + v)/(1 + u1·v/c²)." },
+        "why": { "ru": "В СТО скорости не складываются арифметически: знаменатель 1 + u1·v/c² учитывает, что скорость света — предел для любого наблюдателя.", "uk": "У СТО швидкості не додаються арифметично: знаменник 1 + u1·v/c² враховує, що швидкість світла — межа для будь-якого спостерігача.", "en": "In relativity speeds do not add arithmetically: the denominator 1 + u1·v/c² accounts for the speed of light being the limit for every observer." },
+        "formula": "u = (u1 + v)/(1 + u1·v/c²)",
+        "substitution": "({u1} + {v}) / (1 + {u1}·{v}/c²) = {result_value}",
+        "result": { "ru": "Скорость в неподвижной системе равна {result_value} (в единицах СИ — м/с).", "uk": "Швидкість у нерухомій системі дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The speed in the stationary frame is {result_value} (SI units — m/s)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему нельзя просто сложить скорости.", "uk": "Чому не можна просто додати швидкості.", "en": "Why speeds cannot simply be added." },
+        "micro_steps": [
+          { "ru": "Классическое сложение: u = u1 + v — верно только при малых скоростях.", "uk": "Класичне додавання: u = u1 + v — правильне лише за малих швидкостей.", "en": "Classical addition u = u1 + v is valid only at low speeds." },
+          { "ru": "В СТО: u = (u1 + v)/(1 + u1·v/c²).", "uk": "У СТО: u = (u1 + v)/(1 + u1·v/c²).", "en": "In relativity: u = (u1 + v)/(1 + u1·v/c²)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.relativity.total_energy", "domain": "physics", "topic": "relativity",
+      "angles": {
+        "plain": { "ru": "Полная энергия тела складывается из энергии покоя и кинетической: E = √((m·c²)² + (p·c)²). Зная массу {m} и импульс {p}, находим энергию.", "uk": "Повна енергія тіла складається з енергії спокою й кінетичної: E = √((m·c²)² + (p·c)²). Знаючи масу {m} й імпульс {p}, знаходимо енергію.", "en": "The total energy of a body combines rest and kinetic energy: E = √((m·c²)² + (p·c)²). Given mass {m} and momentum {p}, we find the energy." },
+        "why": { "ru": "В СТО энергия, импульс и масса связаны соотношением E² = (m·c²)² + (p·c)². Если импульс мал, E ≈ m·c²; если велик — E ≈ p·c.", "uk": "У СТО енергія, імпульс і маса пов'язані співвідношенням E² = (m·c²)² + (p·c)². Якщо імпульс малий, E ≈ m·c²; якщо великий — E ≈ p·c.", "en": "In relativity energy, momentum and mass are linked by E² = (m·c²)² + (p·c)². For small momentum E ≈ m·c²; for large momentum E ≈ p·c." }
+      },
+      "title": { "ru": "Полная релятивистская энергия", "uk": "Повна релятивістська енергія", "en": "Total relativistic energy" },
+      "short": { "ru": "Полная энергия: E = √((m·c²)² + (p·c)²).", "uk": "Повна енергія: E = √((m·c²)² + (p·c)²).", "en": "Total energy: E = √((m·c²)² + (p·c)²)." },
+      "detailed": {
+        "what": { "ru": "Находим полную энергию тела: {result_symbol} = √((m·c²)² + (p·c)²).", "uk": "Знаходимо повну енергію тіла: {result_symbol} = √((m·c²)² + (p·c)²).", "en": "Find the total energy of the body: {result_symbol} = √((m·c²)² + (p·c)²)." },
+        "why": { "ru": "Релятивистский инвариант E² − (p·c)² = (m·c²)² связывает полную энергию с импульсом и массой покоя. Из него выражают E = √((m·c²)² + (p·c)²).", "uk": "Релятивістський інваріант E² − (p·c)² = (m·c²)² пов'язує повну енергію з імпульсом і масою спокою. З нього виражають E = √((m·c²)² + (p·c)²).", "en": "The relativistic invariant E² − (p·c)² = (m·c²)² links total energy to momentum and rest mass. From it E = √((m·c²)² + (p·c)²)." },
+        "formula": "E = √((m·c²)² + (p·c)²)",
+        "substitution": "√(({m}·c²)² + ({p}·c)²) = {result_value}",
+        "result": { "ru": "Полная энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Повна енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The total energy is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся формула полной энергии.", "uk": "Звідки береться формула повної енергії.", "en": "Where the total energy formula comes from." },
+        "micro_steps": [
+          { "ru": "Энергия покоя: E0 = m·c².", "uk": "Енергія спокою: E0 = m·c².", "en": "Rest energy: E0 = m·c²." },
+          { "ru": "Импульсная часть: p·c. Вместе: E² = E0² + (p·c)².", "uk": "Імпульсна частина: p·c. Разом: E² = E0² + (p·c)².", "en": "Momentum part: p·c. Together: E² = E0² + (p·c)²." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "id": "chem.stoich.amount.1",
+      "description": "Стехиометрия по коэффициентам: 2 моль вещества №1 (k1 = 2) → вещества №2 (k2 = 1) 1 моль",
+      "model": {"problem_id": "golden-chem-stoich-amount-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 2, "unit": "mol"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "expected_status": "verified", "expected_answers": [{"n2": "1"}],
+      "required_rule_ids": ["chemistry.stoichiometry.amount_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.amount.2",
+      "description": "Стехиометрия по коэффициентам: 4 моль вещества №1 (k1 = 1) → вещества №2 (k2 = 2) 8 моль",
+      "model": {"problem_id": "golden-chem-stoich-amount-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 4, "unit": "mol"}, {"symbol": "k1", "value": 1}, {"symbol": "k2", "value": 2}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "expected_status": "verified", "expected_answers": [{"n2": "8"}],
+      "required_rule_ids": ["chemistry.stoichiometry.amount_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.mass.1",
+      "description": "Стехиометрия по массам: 36 г вещества №1 (M1 = 18 г/моль, k1 = 2) → вещества №2 (M2 = 32 г/моль, k2 = 1) 32 г",
+      "model": {"problem_id": "golden-chem-stoich-mass-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 36, "unit": "g"}, {"symbol": "M1", "value": 18, "unit": "g/mol"}, {"symbol": "k1", "value": 2}, {"symbol": "M2", "value": 32, "unit": "g/mol"}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "m2"}], "equations": [], "requested_outputs": ["m2"]},
+      "expected_status": "verified", "expected_answers": [{"m2": "0.032"}],
+      "required_rule_ids": ["chemistry.stoichiometry.mass_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.mass.2",
+      "description": "Стехиометрия по массам: 4 г вещества №1 (M1 = 2 г/моль, k1 = 2) → вещества №2 (M2 = 18 г/моль, k2 = 2) 36 г",
+      "model": {"problem_id": "golden-chem-stoich-mass-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 4, "unit": "g"}, {"symbol": "M1", "value": 2, "unit": "g/mol"}, {"symbol": "k1", "value": 2}, {"symbol": "M2", "value": 18, "unit": "g/mol"}, {"symbol": "k2", "value": 2}], "unknowns": [{"symbol": "m2"}], "equations": [], "requested_outputs": ["m2"]},
+      "expected_status": "verified", "expected_answers": [{"m2": "0.036"}],
+      "required_rule_ids": ["chemistry.stoichiometry.mass_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.unsolved.1",
+      "description": "Неизвестная величина, которую не выводит ни одно правило темы",
+      "model": {"problem_id": "golden-chem-stoich-unsolved-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "z"}], "equations": [], "requested_outputs": ["z"]},
+      "expected_status": "not_solved", "expected_failure_reason": "no_applicable_rule"
+    },
+    {
+      "id": "chem.stoich.vol.1",
+      "description": "Объёмы газов по уравнению: 4 л вещества №1 (k1 = 2) → вещества №2 (k2 = 1) 2 л = 0,002 м³",
+      "model": {"problem_id": "golden-chem-stoich-vol-1", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 4, "unit": "L"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 1}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.002"}],
+      "required_rule_ids": ["chemistry.stoichiometry.volume_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.vol.2",
+      "description": "Объёмы газов по уравнению: 2 л вещества №1 (k1 = 1) → вещества №2 (k2 = 3) 6 л = 0,006 м³",
+      "model": {"problem_id": "golden-chem-stoich-vol-2", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "k1", "value": 1}, {"symbol": "k2", "value": 3}], "unknowns": [{"symbol": "V2"}], "equations": [], "requested_outputs": ["V2"]},
+      "expected_status": "verified", "expected_answers": [{"V2": "0.006"}],
+      "required_rule_ids": ["chemistry.stoichiometry.volume_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.stoich.amount.inverse",
+      "description": "Количество вещества №1 по количеству вещества №2 (обратная задача): 8 моль (k2 = 4), k1 = 2 → 4 моль",
+      "model": {"problem_id": "golden-chem-stoich-amount-inverse", "domain": "chemistry", "topic": "stoichiometry", "level": "school", "language": "ru", "knowns": [{"symbol": "n2", "value": 8, "unit": "mol"}, {"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 4}], "unknowns": [{"symbol": "n1"}], "equations": [], "requested_outputs": ["n1"]},
+      "expected_status": "verified", "expected_answers": [{"n1": "4"}],
+      "required_rule_ids": ["chemistry.stoichiometry.amount_ratio"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

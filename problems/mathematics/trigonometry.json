@@ -192,6 +192,86 @@
       "expected_answer": { "opposite": "6" },
       "difficulty": 1,
       "tags": ["trigonometry", "tangent"]
+    },
+    {
+      "id": "problem.trig.angle_values.1",
+      "title": { "ru": "Синус, косинус и тангенс угла 30°", "uk": "Синус, косинус і тангенс кута 30°", "en": "Sine, cosine and tangent of 30°" },
+      "statement": {
+        "ru": "Найдите синус, косинус и тангенс угла 30°.",
+        "uk": "Знайдіть синус, косинус і тангенс кута 30°.",
+        "en": "Find the sine, cosine and tangent of the angle 30°."
+      },
+      "model": {
+        "problem_id": "problem-trig-angle-values-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "alpha", "value": 30 }],
+        "unknowns": [{ "symbol": "sin_a" }, { "symbol": "cos_a" }, { "symbol": "tan_a" }],
+        "equations": [],
+        "requested_outputs": ["sin_a", "cos_a", "tan_a"]
+      },
+      "parameters": [
+        { "symbol": "alpha", "label": { "ru": "Угол, °", "uk": "Кут, °", "en": "Angle, °" }, "min": "30", "max": "60", "step": "30" }
+      ],
+      "expected_answer": { "sin_a": "1/2", "cos_a": "sqrt(3)/2", "tan_a": "sqrt(3)/3" },
+      "difficulty": 1,
+      "tags": ["trigonometry", "angle_values"]
+    },
+    {
+      "id": "problem.trig.angle_from_sides.1",
+      "title": { "ru": "Угол по катету и гипотенузе", "uk": "Кут за катетом і гіпотенузою", "en": "Angle from a leg and the hypotenuse" },
+      "statement": {
+        "ru": "В прямоугольном треугольнике противолежащий катету углу катет равен 6 см, а гипотенуза равна 12 см. Найдите острый угол, противолежащий этому катету.",
+        "uk": "У прямокутному трикутнику катет, протилежний куту, дорівнює 6 см, а гіпотенуза — 12 см. Знайдіть гострий кут, протилежний цьому катету.",
+        "en": "In a right triangle a leg is 6 cm and the hypotenuse is 12 cm. Find the acute angle opposite that leg."
+      },
+      "model": {
+        "problem_id": "problem-trig-angle-from-sides-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "opposite", "value": 6 }, { "symbol": "hypotenuse", "value": 12 }],
+        "unknowns": [{ "symbol": "alpha" }],
+        "equations": [],
+        "requested_outputs": ["alpha"]
+      },
+      "parameters": [
+        { "symbol": "opposite", "label": { "ru": "Катет", "uk": "Катет", "en": "Leg" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "hypotenuse", "label": { "ru": "Гипотенуза", "uk": "Гіпотенуза", "en": "Hypotenuse" }, "min": "12", "max": "24", "step": "2" }
+      ],
+      "expected_answer": { "alpha": "30" },
+      "difficulty": 2,
+      "tags": ["trigonometry", "angle_from_sides"]
+    },
+    {
+      "id": "problem.trig.hypotenuse_from_angle.1",
+      "title": { "ru": "Гипотенуза через угол и катет", "uk": "Гіпотенуза через кут і катет", "en": "Hypotenuse from an angle and a leg" },
+      "statement": {
+        "ru": "В прямоугольном треугольнике катет, прилежащий к углу A, равен 6 см, угол A равен 60°. Найдите гипотенузу.",
+        "uk": "У прямокутному трикутнику катет, прилеглий до кута A, дорівнює 6 см, кут A дорівнює 60°. Знайдіть гіпотенузу.",
+        "en": "In a right triangle the leg adjacent to angle A is 6 cm and angle A is 60°. Find the hypotenuse."
+      },
+      "model": {
+        "problem_id": "problem-trig-hypotenuse-from-angle-1",
+        "domain": "mathematics",
+        "topic": "trigonometry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "adjacent", "value": 6 }, { "symbol": "alpha", "value": 60 }],
+        "unknowns": [{ "symbol": "hypotenuse" }],
+        "equations": [],
+        "requested_outputs": ["hypotenuse"]
+      },
+      "parameters": [
+        { "symbol": "adjacent", "label": { "ru": "Прилежащий катет", "uk": "Прилеглий катет", "en": "Adjacent leg" }, "min": "2", "max": "12", "step": "2" },
+        { "symbol": "alpha", "label": { "ru": "Угол A, °", "uk": "Кут A, °", "en": "Angle A, °" }, "min": "30", "max": "60", "step": "30" }
+      ],
+      "expected_answer": { "hypotenuse": "12" },
+      "difficulty": 2,
+      "tags": ["trigonometry", "hypotenuse"]
     }
   ]
 }

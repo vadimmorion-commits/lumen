@@ -1,0 +1,34 @@
+{
+  "package_id": "chemistry.explanations.thermochemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "thermochemistry",
+  "source": "LUMEN chemistry explanations wave 5B",
+  "templates": [
+    {
+      "key": "chemistry.thermochemistry.reaction_heat", "domain": "chemistry", "topic": "thermochemistry",
+      "angles": {
+        "plain": { "ru": "Молярная теплота Q_m — это сколько тепла даёт 1 моль вещества. Если вещества n моль, тепла будет в n раз больше: Q = Q_m·n. Для {Q_m} Дж/моль и {n} моль это Q_m·n.", "uk": "Молярна теплота Q_m — це скільки тепла дає 1 моль речовини. Якщо речовини n моль, тепла буде в n разів більше: Q = Q_m·n. Для {Q_m} Дж/моль і {n} моль це Q_m·n.", "en": "The molar heat Q_m is how much heat one mole gives. For n moles the heat is n times larger: Q = Q_m·n. For {Q_m} J/mol and {n} mol it is Q_m·n." },
+        "why": { "ru": "Тепловой эффект реакции прямо пропорционален количеству вещества: если сгорание 1 моль даёт Q_m тепла, то n моль дадут Q_m·n.", "uk": "Тепловий ефект реакції прямо пропорційний кількості речовини: якщо згоряння 1 моль дає Q_m тепла, то n моль дадуть Q_m·n.", "en": "The heat of a reaction is directly proportional to the amount of substance: if burning 1 mole gives Q_m of heat, n moles give Q_m·n." }
+      },
+      "title": { "ru": "Теплота реакции", "uk": "Теплота реакції", "en": "Heat of reaction" },
+      "short": { "ru": "Теплота реакции: Q = Q_m·n.", "uk": "Теплота реакції: Q = Q_m·n.", "en": "Heat of reaction: Q = Q_m·n." },
+      "detailed": {
+        "what": { "ru": "Находим теплоту реакции: {result_symbol} = Q_m·n.", "uk": "Знаходимо теплоту реакції: {result_symbol} = Q_m·n.", "en": "Find the heat of reaction: {result_symbol} = Q_m·n." },
+        "why": { "ru": "Молярная теплота Q_m — тепловой эффект на 1 моль вещества; чтобы получить теплоту для n моль, умножаем её на количество вещества.", "uk": "Молярна теплота Q_m — тепловий ефект на 1 моль речовини; щоб отримати теплоту для n моль, множимо її на кількість речовини.", "en": "The molar heat Q_m is the thermal effect per 1 mole; to get the heat for n moles, multiply by the amount of substance." },
+        "formula": "Q = Q_m * n",
+        "substitution": "{Q_m} · {n} = {result_value}",
+        "result": { "ru": "Теплота реакции равна {result_value} (в единицах СИ — Дж).", "uk": "Теплота реакції дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat of reaction is {result_value} (SI units — J)." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему теплоту считают через молярную.", "uk": "Чому теплоту рахують через молярну.", "en": "Why heat is computed via molar heat." },
+        "micro_steps": [
+          { "ru": "Тепловой эффект относят к 1 моль: это Q_m.", "uk": "Тепловий ефект відносять до 1 моль: це Q_m.", "en": "The thermal effect is referred to 1 mole: this is Q_m." },
+          { "ru": "Для n моль теплоты в n раз больше: Q = Q_m·n.", "uk": "Для n моль теплоти в n разів більше: Q = Q_m·n.", "en": "For n moles there is n times more heat: Q = Q_m·n." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

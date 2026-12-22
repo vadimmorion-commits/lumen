@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "id": "chem.classes.mass_fraction.1",
+      "description": "Массовая доля элемента: A_r = 32 г/моль, M = 64 г/моль → w = 50 %",
+      "model": {"problem_id": "golden-chem-classes-mass-fraction-1", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 32, "unit": "g/mol"}, {"symbol": "M", "value": 64, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "50"}],
+      "required_rule_ids": ["chemistry.classes.element_mass_fraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.classes.mass_fraction.2",
+      "description": "Массовая доля элемента: A_r = 40 г/моль, M = 100 г/моль → w = 40 %",
+      "model": {"problem_id": "golden-chem-classes-mass-fraction-2", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 40, "unit": "g/mol"}, {"symbol": "M", "value": 100, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "40"}],
+      "required_rule_ids": ["chemistry.classes.element_mass_fraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.classes.mass_fraction.3",
+      "description": "Молярная масса по массовой доле (обратная задача): A_r = 16 г/моль, w = 40 % → M = 40 г/моль = 0,04 кг/моль",
+      "model": {"problem_id": "golden-chem-classes-mass-fraction-3", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "A_r", "value": 16, "unit": "g/mol"}, {"symbol": "w", "value": 40}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "expected_status": "verified", "expected_answers": [{"M": "0.04"}],
+      "required_rule_ids": ["chemistry.classes.element_mass_fraction"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.classes.element_mass.1",
+      "description": "Масса кислорода в 200 г вещества: w = 40 % → 80 г = 0,08 кг",
+      "model": {"problem_id": "golden-chem-classes-element-mass-1", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "w", "value": 40}, {"symbol": "m_substance", "value": 200, "unit": "g"}], "unknowns": [{"symbol": "m_elem"}], "equations": [], "requested_outputs": ["m_elem"]},
+      "expected_status": "verified", "expected_answers": [{"m_elem": "0.08"}],
+      "required_rule_ids": ["chemistry.classes.element_mass_in_portion"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.classes.element_mass.2",
+      "description": "Масса вещества по массе кислорода (обратная задача): 80 г кислорода, w = 40 % → 200 г = 0,2 кг",
+      "model": {"problem_id": "golden-chem-classes-element-mass-2", "domain": "chemistry", "topic": "classes", "level": "school", "language": "ru", "knowns": [{"symbol": "m_elem", "value": 80, "unit": "g"}, {"symbol": "w", "value": 40}], "unknowns": [{"symbol": "m_substance"}], "equations": [], "requested_outputs": ["m_substance"]},
+      "expected_status": "verified", "expected_answers": [{"m_substance": "0.2"}],
+      "required_rule_ids": ["chemistry.classes.element_mass_in_portion"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

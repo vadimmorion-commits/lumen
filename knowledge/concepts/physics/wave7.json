@@ -1,0 +1,100 @@
+{
+  "package_id": "physics.concepts.wave7",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "particles",
+  "source": "LUMEN physics concepts wave 9",
+  "concepts": [
+    {
+      "id": "physics.particles.mass_defect_energy",
+      "domain": "physics",
+      "topic": "particles",
+      "title": {"ru": "Энергия ядерной реакции по дефекту массы", "uk": "Енергія ядерної реакції за дефектом маси", "en": "Nuclear reaction energy from mass defect"},
+      "definition": {
+        "ru": "Энергия, выделяющаяся при ядерной реакции, равна дефекту массы, умноженному на квадрат скорости света: E = dm·c².",
+        "uk": "Енергія, що виділяється під час ядерної реакції, дорівнює дефекту маси, помноженому на квадрат швидкості світла: E = dm·c².",
+        "en": "The energy released in a nuclear reaction equals the mass defect times the speed of light squared: E = dm·c²."
+      },
+      "examples": [
+        {"ru": "dm = 3·10⁻³⁰ кг, c = 3·10⁸ м/с → E = 2,7·10⁻¹³ Дж.", "uk": "dm = 3·10⁻³⁰ кг, c = 3·10⁸ м/с → E = 2,7·10⁻¹³ Дж.", "en": "dm = 3·10⁻³⁰ kg, c = 3·10⁸ m/s → E = 2.7·10⁻¹³ J."}
+      ],
+      "prerequisites": ["physics.relativity.mass_energy"],
+      "related": ["physics.particles.nucleon_number", "physics.particles.radioactive_decay"],
+      "rule_ids": ["physics.particles.mass_defect_energy"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.particles.nucleon_number",
+      "domain": "physics",
+      "topic": "particles",
+      "title": {"ru": "Массовое число ядра", "uk": "Масове число ядра", "en": "Mass number of a nucleus"},
+      "definition": {
+        "ru": "Массовое число A равно общему числу нуклонов в ядре: A = Z + N, где Z — число протонов, N — число нейтронов.",
+        "uk": "Масове число A дорівнює загальній кількості нуклонів у ядрі: A = Z + N, де Z — кількість протонів, N — кількість нейтронів.",
+        "en": "The mass number A is the total number of nucleons in a nucleus: A = Z + N, where Z is the proton count and N the neutron count."
+      },
+      "examples": [
+        {"ru": "Углерод-12: Z = 6, N = 6 → A = 12.", "uk": "Вуглець-12: Z = 6, N = 6 → A = 12.", "en": "Carbon-12: Z = 6, N = 6 → A = 12."}
+      ],
+      "prerequisites": ["physics.quantum.photon_energy"],
+      "related": ["physics.particles.charge_from_protons", "physics.particles.mass_defect_energy"],
+      "rule_ids": ["physics.particles.nucleon_number"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.particles.charge_from_protons",
+      "domain": "physics",
+      "topic": "particles",
+      "title": {"ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge"},
+      "definition": {
+        "ru": "Заряд ядра равен числу протонов, умноженному на элементарный заряд: q = Z·q_e.",
+        "uk": "Заряд ядра дорівнює кількості протонів, помноженій на елементарний заряд: q = Z·q_e.",
+        "en": "The nuclear charge equals the proton count times the elementary charge: q = Z·q_e."
+      },
+      "examples": [
+        {"ru": "Гелий: Z = 2, q_e = 1,6·10⁻¹⁹ Кл → q = 3,2·10⁻¹⁹ Кл.", "uk": "Гелій: Z = 2, q_e = 1,6·10⁻¹⁹ Кл → q = 3,2·10⁻¹⁹ Кл.", "en": "Helium: Z = 2, q_e = 1.6·10⁻¹⁹ C → q = 3.2·10⁻¹⁹ C."}
+      ],
+      "prerequisites": ["physics.particles.nucleon_number"],
+      "related": ["physics.particles.quark_charge"],
+      "rule_ids": ["physics.particles.charge_from_protons"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.particles.quark_charge",
+      "domain": "physics",
+      "topic": "particles",
+      "title": {"ru": "Заряд адрона из кварков", "uk": "Заряд адрона з кварків", "en": "Hadron charge from quarks"},
+      "definition": {
+        "ru": "Протоны и нейтроны состоят из u- и d-кварков с зарядами +2q_e/3 и −q_e/3; заряд адрона Q = (2u − d)·q_e/3.",
+        "uk": "Протони й нейтрони складаються з u- та d-кварків із зарядами +2q_e/3 і −q_e/3; заряд адрона Q = (2u − d)·q_e/3.",
+        "en": "Protons and neutrons are made of u and d quarks with charges +2q_e/3 and −q_e/3; the hadron charge is Q = (2u − d)·q_e/3."
+      },
+      "examples": [
+        {"ru": "Протон (uud): u = 2, d = 1 → Q = q_e.", "uk": "Протон (uud): u = 2, d = 1 → Q = q_e.", "en": "Proton (uud): u = 2, d = 1 → Q = q_e."}
+      ],
+      "prerequisites": ["physics.particles.charge_from_protons"],
+      "related": ["physics.particles.nucleon_number"],
+      "rule_ids": ["physics.particles.quark_charge"],
+      "source": "LUMEN physics concepts wave 9"
+    },
+    {
+      "id": "physics.particles.radioactive_decay",
+      "domain": "physics",
+      "topic": "particles",
+      "title": {"ru": "Закон радиоактивного распада", "uk": "Закон радіоактивного розпаду", "en": "Law of radioactive decay"},
+      "definition": {
+        "ru": "Число нераспавшихся ядер убывает вдвое за каждый период полураспада: N = N0·(1/2)^(t/T).",
+        "uk": "Кількість ядер, що не розпалися, зменшується вдвічі за кожен період напіврозпаду: N = N0·(1/2)^(t/T).",
+        "en": "The number of undecayed nuclei halves every half-life: N = N0·(1/2)^(t/T)."
+      },
+      "examples": [
+        {"ru": "N0 = 1000, T = 10 сут, t = 30 сут → N = 125.", "uk": "N0 = 1000, T = 10 діб, t = 30 діб → N = 125.", "en": "N0 = 1000, T = 10 days, t = 30 days → N = 125."}
+      ],
+      "prerequisites": ["physics.particles.nucleon_number"],
+      "related": ["physics.particles.mass_defect_energy"],
+      "rule_ids": ["physics.particles.radioactive_decay"],
+      "source": "LUMEN physics concepts wave 9"
+    }
+  ]
+}

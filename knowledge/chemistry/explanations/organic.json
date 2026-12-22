@@ -1,0 +1,34 @@
+{
+  "package_id": "chemistry.explanations.organic",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "organic",
+  "source": "LUMEN chemistry explanations wave 5C",
+  "templates": [
+    {
+      "key": "chemistry.organic.combustion_oxygen", "domain": "chemistry", "topic": "organic",
+      "angles": {
+        "plain": { "ru": "Углеводород CxHy горит в кислороде: каждый атом углерода забирает 1 молекулу O2 (даёт CO2), а каждые 4 атома водорода — ещё 1 молекулу O2 (дают 2H2O). На одну молекулу нужно x + y/4 молекул кислорода, значит n_O2 = n_fuel·(x + y/4).", "uk": "Вуглеводень CxHy горить у кисні: кожен атом вуглецю забирає 1 молекулу O2 (дає CO2), а кожні 4 атоми водню — ще 1 молекулу O2 (дають 2H2O). На одну молекулу потрібно x + y/4 молекул кисню, отже n_O2 = n_fuel·(x + y/4).", "en": "A hydrocarbon CxHy burns in oxygen: each carbon atom takes 1 O2 molecule (giving CO2), and every 4 hydrogen atoms take 1 more O2 molecule (giving 2H2O). One molecule needs x + y/4 oxygen molecules, so n_O2 = n_fuel·(x + y/4)." },
+        "why": { "ru": "Уравнение горения: CxHy + (x + y/4)O2 → xCO2 + (y/2)H2O. Коэффициент перед O2 равен x + y/4, поэтому количество кислорода пропорционально количеству углеводорода.", "uk": "Рівняння горіння: CxHy + (x + y/4)O2 → xCO2 + (y/2)H2O. Коефіцієнт перед O2 дорівнює x + y/4, тому кількість кисню пропорційна кількості вуглеводню.", "en": "Combustion equation: CxHy + (x + y/4)O2 → xCO2 + (y/2)H2O. The O2 coefficient is x + y/4, so the oxygen amount is proportional to the hydrocarbon amount." }
+      },
+      "title": { "ru": "Кислород на сгорание углеводорода", "uk": "Кисень на згоряння вуглеводню", "en": "Oxygen for hydrocarbon combustion" },
+      "short": { "ru": "Кислород на сгорание: n_O2 = n_fuel·(x + y/4).", "uk": "Кисень на згоряння: n_O2 = n_fuel·(x + y/4).", "en": "Oxygen for combustion: n_O2 = n_fuel·(x + y/4)." },
+      "detailed": {
+        "what": { "ru": "Находим количество кислорода на сгорание: {result_symbol} = n_fuel·(x + y/4).", "uk": "Знаходимо кількість кисню на згоряння: {result_symbol} = n_fuel·(x + y/4).", "en": "Find the amount of oxygen for combustion: {result_symbol} = n_fuel·(x + y/4)." },
+        "why": { "ru": "На 1 моль CxHy требуется (x + y/4) моль O2; умножая на количество вещества углеводорода, получаем нужное количество кислорода.", "uk": "На 1 моль CxHy потрібно (x + y/4) моль O2; множачи на кількість речовини вуглеводню, отримуємо потрібну кількість кисню.", "en": "One mole of CxHy requires (x + y/4) mol of O2; multiplying by the amount of hydrocarbon gives the required oxygen amount." },
+        "formula": "n_O2 = n_fuel * (x + y / 4)",
+        "substitution": "{n_fuel} · ({x} + {y}/4) = {result_value}",
+        "result": { "ru": "Количество кислорода равно {result_value} (в единицах СИ — моль).", "uk": "Кількість кисню дорівнює {result_value} (в одиницях СІ — моль).", "en": "The amount of oxygen is {result_value} (SI units — mol)." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда коэффициент x + y/4 перед кислородом.", "uk": "Звідки коефіцієнт x + y/4 перед киснем.", "en": "Where the coefficient x + y/4 in front of oxygen comes from." },
+        "micro_steps": [
+          { "ru": "Весь углерод уходит в CO2: на x атомов C нужно x молекул O2.", "uk": "Увесь вуглець іде в CO2: на x атомів C потрібно x молекул O2.", "en": "All carbon goes to CO2: x carbon atoms need x O2 molecules." },
+          { "ru": "Весь водород уходит в H2O: на y атомов H нужно y/4 молекул O2.", "uk": "Увесь водень іде в H2O: на y атомів H потрібно y/4 молекул O2.", "en": "All hydrogen goes to H2O: y hydrogen atoms need y/4 O2 molecules." },
+          { "ru": "Итого на 1 моль углеводорода: x + y/4 моль O2. Подставляем: {substitution}.", "uk": "Разом на 1 моль вуглеводню: x + y/4 моль O2. Підставляємо: {substitution}.", "en": "Total per 1 mole of hydrocarbon: x + y/4 mol O2. Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

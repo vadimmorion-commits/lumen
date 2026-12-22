@@ -141,6 +141,90 @@
       "expected_answer": { "next_term": "24" },
       "difficulty": 1,
       "tags": ["geometric_progression", "word_problem"]
+    },
+    {
+      "id": "problem.seq.geometric_term_n.1",
+      "title": { "ru": "n-й член геометрической прогрессии", "uk": "n-й член геометричної прогресії", "en": "n-th term of a geometric progression" },
+      "statement": {
+        "ru": "Первый член геометрической прогрессии равен 2, знаменатель равен 3. Найдите её четвёртый член.",
+        "uk": "Перший член геометричної прогресії дорівнює 2, знаменник дорівнює 3. Знайдіть її четвертий член.",
+        "en": "The first term of a geometric progression is 2 and the common ratio is 3. Find its fourth term."
+      },
+      "model": {
+        "problem_id": "problem-seq-term-n-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "b_1", "value": 2 }, { "symbol": "q", "value": 3 }, { "symbol": "n", "value": 4 }],
+        "unknowns": [{ "symbol": "b_n" }],
+        "equations": [],
+        "requested_outputs": ["b_n"]
+      },
+      "parameters": [
+        { "symbol": "b_1", "label": { "ru": "Первый член", "uk": "Перший член", "en": "First term" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "q", "label": { "ru": "Знаменатель", "uk": "Знаменник", "en": "Common ratio" }, "min": "2", "max": "5", "step": "1" },
+        { "symbol": "n", "label": { "ru": "Номер члена", "uk": "Номер члена", "en": "Term index" }, "min": "3", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "b_n": "54" },
+      "difficulty": 1,
+      "tags": ["geometric_progression", "term"]
+    },
+    {
+      "id": "problem.seq.geometric_sum_n.1",
+      "title": { "ru": "Сумма первых членов геометрической прогрессии", "uk": "Сума перших членів геометричної прогресії", "en": "Sum of the first terms of a geometric progression" },
+      "statement": {
+        "ru": "Первый член геометрической прогрессии равен 2, знаменатель равен 3. Найдите сумму первых четырёх членов.",
+        "uk": "Перший член геометричної прогресії дорівнює 2, знаменник дорівнює 3. Знайдіть суму перших чотирьох членів.",
+        "en": "The first term of a geometric progression is 2 and the common ratio is 3. Find the sum of the first four terms."
+      },
+      "model": {
+        "problem_id": "problem-seq-sum-n-1",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "b_1", "value": 2 }, { "symbol": "q", "value": 3 }, { "symbol": "n", "value": 4 }],
+        "unknowns": [{ "symbol": "S_n" }],
+        "equations": [],
+        "requested_outputs": ["S_n"]
+      },
+      "parameters": [
+        { "symbol": "b_1", "label": { "ru": "Первый член", "uk": "Перший член", "en": "First term" }, "min": "1", "max": "10", "step": "1" },
+        { "symbol": "q", "label": { "ru": "Знаменатель", "uk": "Знаменник", "en": "Common ratio" }, "min": "2", "max": "5", "step": "1" },
+        { "symbol": "n", "label": { "ru": "Число членов", "uk": "Кількість членів", "en": "Number of terms" }, "min": "3", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "S_n": "80" },
+      "difficulty": 2,
+      "tags": ["geometric_progression", "sum"]
+    },
+    {
+      "id": "problem.seq.geometric_sum_n.2",
+      "title": { "ru": "Места в зрительном зале", "uk": "Місця в глядацькій залі", "en": "Seats in an auditorium" },
+      "statement": {
+        "ru": "В первом ряду зрительного зала 3 места, а в каждом следующем ряду в 2 раза больше мест, чем в предыдущем. Сколько мест в первых четырёх рядах?",
+        "uk": "У першому ряду глядацької зали 3 місця, а в кожному наступному ряду вдвічі більше місць, ніж у попередньому. Скільки місць у перших чотирьох рядах?",
+        "en": "The first row of an auditorium has 3 seats, and each next row has twice as many seats as the previous one. How many seats are there in the first four rows?"
+      },
+      "model": {
+        "problem_id": "problem-seq-sum-n-2",
+        "domain": "mathematics",
+        "topic": "sequences",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "b_1", "value": 3 }, { "symbol": "q", "value": 2 }, { "symbol": "n", "value": 4 }],
+        "unknowns": [{ "symbol": "S_n" }],
+        "equations": [],
+        "requested_outputs": ["S_n"]
+      },
+      "parameters": [
+        { "symbol": "b_1", "label": { "ru": "Мест в первом ряду", "uk": "Місць у першому ряду", "en": "Seats in the first row" }, "min": "2", "max": "6", "step": "1" },
+        { "symbol": "q", "label": { "ru": "Во сколько раз больше", "uk": "У скільки разів більше", "en": "Growth factor" }, "min": "2", "max": "3", "step": "1" },
+        { "symbol": "n", "label": { "ru": "Число рядов", "uk": "Кількість рядів", "en": "Number of rows" }, "min": "3", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "S_n": "45" },
+      "difficulty": 2,
+      "tags": ["geometric_progression", "sum", "word_problem"]
     }
   ]
 }

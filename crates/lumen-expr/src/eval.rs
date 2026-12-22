@@ -1064,6 +1064,67 @@ fn eval_function(
                 unit: Some(radian_unit()),
             })
         }
+        "sind" | "cosd" | "tand" => {
+            require_arg_count(name, args, 1, 1)?;
+            let value = eval_node(&args[0], env, limits, exact)?;
+            if exact {
+                let rational = require_rational(&value.value, exact)?;
+                if let Some(angle) = integer_degree(&rational) {
+                    if let Some(result) = exact_degree_trig(name, angle) {
+                        return Ok(EvalValue::scalar(result));
+                    }
+                    if name == "tand" && (angle == 90 || angle == 270) {
+                        return Err(ExprError::Domain(format!("{name}({angle}) is undefined")));
+                    }
+                }
+                return Err(ExprError::NonExact(format!(
+                    "{name}({rational}) has no rational value"
+                )));
+            }
+            let degrees = dimensionless_to_f64(&value, limits)?;
+            let radians = degrees.to_radians();
+            let result = match name {
+                "sind" => radians.sin(),
+                "cosd" => radians.cos(),
+                _ => radians.tan(),
+            };
+            Ok(EvalValue::scalar(make_float(
+                result,
+                &value.value,
+                &value.value,
+                limits,
+            )?))
+        }
+        "asind" | "acosd" | "atand" => {
+            require_arg_count(name, args, 1, 1)?;
+            let value = eval_node(&args[0], env, limits, exact)?;
+            if exact {
+                let rational = require_rational(&value.value, exact)?;
+                if let Some(result) = exact_degree_inverse(name, &rational) {
+                    return Ok(EvalValue::scalar(result));
+                }
+                return Err(ExprError::NonExact(format!(
+                    "{name}({rational}) has no rational degree value"
+                )));
+            }
+            let number = dimensionless_to_f64(&value, limits)?;
+            if (name == "asind" || name == "acosd") && !(-1.0..=1.0).contains(&number) {
+                return Err(ExprError::Domain(format!(
+                    "{name} argument {number} is outside [-1, 1]"
+                )));
+            }
+            let result = match name {
+                "asind" => number.asin().to_degrees(),
+                "acosd" => number.acos().to_degrees(),
+                _ => number.atan().to_degrees(),
+            };
+            Ok(EvalValue::scalar(make_float(
+                result,
+                &value.value,
+                &value.value,
+                limits,
+            )?))
+        }
         "ln" | "log10" | "log" | "exp" => {
             if name == "log" {
                 require_arg_count(name, args, 1, 2)?;
@@ -1229,4 +1290,62 @@ fn ceil_rational(value: &BigRational) -> BigRational {
     } else {
         BigRational::from_integer(quotient)
     }
+}
+
+fn integer_degree(value: &BigRational) -> Option<i64> {
+    if !value.is_integer() {
+        return None;
+    }
+    let whole = value.to_integer();
+    let reduced = whole % BigInt::from(360);
+    let normalized = if reduced.is_negative() {
+        reduced + BigInt::from(360)
+    } else {
+        reduced
+    };
+    normalized.to_i64()
+}
+
+fn exact_degree_trig(name: &str, angle: i64) -> Option<Value> {
+    match (name, angle) {
+        ("sind", 0) | ("sind", 180) => Some(Value::zero()),
+        ("sind", 30) | ("sind", 150) => Some(Value::rational(1, 2)),
+        ("sind", 90) => Some(Value::one()),
+        ("sind", 210) | ("sind", 330) => Some(Value::rational(-1, 2)),
+        ("sind", 270) => Some(Value::integer(-1)),
+        ("cosd", 0) => Some(Value::one()),
+        ("cosd", 60) | ("cosd", 300) => Some(Value::rational(1, 2)),
+        ("cosd", 90) | ("cosd", 270) => Some(Value::zero()),
+        ("cosd", 120) | ("cosd", 240) => Some(Value::rational(-1, 2)),
+        ("cosd", 180) => Some(Value::integer(-1)),
+        ("tand", 0) | ("tand", 180) => Some(Value::zero()),
+        ("tand", 45) | ("tand", 225) => Some(Value::one()),
+        ("tand", 135) | ("tand", 315) => Some(Value::integer(-1)),
+        _ => None,
+    }
+}
+
+fn exact_degree_inverse(name: &str, x: &BigRational) -> Option<Value> {
+    let half = BigRational::new(1.into(), 2.into());
+    let minus_half = -half.clone();
+    let zero = BigRational::zero();
+    let one = BigRational::one();
+    let minus_one = -one.clone();
+    let value = match name {
+        "asind" if *x == zero => Value::zero(),
+        "asind" if *x == half => Value::integer(30),
+        "asind" if *x == minus_half => Value::integer(-30),
+        "asind" if *x == one => Value::integer(90),
+        "asind" if *x == minus_one => Value::integer(-90),
+        "acosd" if *x == one => Value::zero(),
+        "acosd" if *x == half => Value::integer(60),
+        "acosd" if *x == zero => Value::integer(90),
+        "acosd" if *x == minus_half => Value::integer(120),
+        "acosd" if *x == minus_one => Value::integer(180),
+        "atand" if *x == zero => Value::zero(),
+        "atand" if *x == one => Value::integer(45),
+        "atand" if *x == minus_one => Value::integer(-45),
+        _ => return None,
+    };
+    Some(value)
 }

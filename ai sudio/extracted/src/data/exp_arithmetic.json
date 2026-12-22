@@ -1,0 +1,150 @@
+{
+  "package_id": "mathematics.explanations.arithmetic",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "arithmetic",
+  "source": "LUMEN mathematics explanations wave 1",
+  "templates": [
+    {
+      "key": "math.arithmetic.fraction_of_whole", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Часть от целого", "uk": "Частина від цілого", "en": "Fraction of a whole" },
+      "short": { "ru": "Умножаем целое на дробь, чтобы найти часть.", "uk": "Множимо ціле на дріб, щоб знайти частину.", "en": "Multiply the whole by the fraction to find the part." },
+      "detailed": {
+        "what": { "ru": "Находим часть от целого: {result_symbol} = {whole} · {fraction}.", "uk": "Знаходимо частину від цілого: {result_symbol} = {whole} · {fraction}.", "en": "Find a fraction of a whole: {result_symbol} = {whole} · {fraction}." },
+        "why": { "ru": "Дробь {fraction} означает, что целое разделили на знаменатель равных частей и взяли числитель таких частей, поэтому целое умножают на дробь.", "uk": "Дріб {fraction} означає, що ціле поділили на знаменник рівних частин і взяли чисельник таких частин, тому ціле множать на дріб.", "en": "The fraction {fraction} means the whole is split into the denominator's number of equal parts and the numerator's count is taken, so the whole is multiplied by the fraction." },
+        "formula": "part = whole · fraction",
+        "substitution": "{whole} · {fraction} = {result_value}",
+        "result": { "ru": "Часть равна {result_value}, то есть {result_symbol} = {result_value}.", "uk": "Частина дорівнює {result_value}, тобто {result_symbol} = {result_value}.", "en": "The part is {result_value}, that is {result_symbol} = {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём, почему часть от целого — это произведение целого и дроби.", "uk": "Розберемо, чому частина від цілого — це добуток цілого та дробу.", "en": "Let us see why a fraction of a whole is the whole times the fraction." },
+        "micro_steps": [
+          { "ru": "Дробь {fraction} = a/b читается так: целое делят на b равных частей и берут a таких частей.", "uk": "Дріб {fraction} = a/b читається так: ціле ділять на b рівних частин і беруть a таких частин.", "en": "The fraction {fraction} = a/b means: split the whole into b equal parts and take a of them." },
+          { "ru": "Сначала целое {whole} делим на знаменатель, а затем умножаем на числитель — это то же самое, что умножить {whole} на дробь.", "uk": "Спершу ціле {whole} ділимо на знаменник, а потім множимо на чисельник — це те саме, що помножити {whole} на дріб.", "en": "First divide the whole {whole} by the denominator, then multiply by the numerator — the same as multiplying {whole} by the fraction." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.percent_of_number", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Проценты от числа", "uk": "Відсотки від числа", "en": "Percent of a number" },
+      "short": { "ru": "Делим число на 100 и умножаем на количество процентов.", "uk": "Ділимо число на 100 і множимо на кількість відсотків.", "en": "Divide the number by 100 and multiply by the percent." },
+      "detailed": {
+        "what": { "ru": "Находим {percent}% от числа {base}: {result_symbol} = {base} · {percent} / 100.", "uk": "Знаходимо {percent}% від числа {base}: {result_symbol} = {base} · {percent} / 100.", "en": "Find {percent}% of {base}: {result_symbol} = {base} · {percent} / 100." },
+        "why": { "ru": "Один процент — это одна сотая числа, поэтому p процентов — это p сотых, то есть число умножают на p и делят на 100.", "uk": "Один відсоток — це одна сота числа, тому p відсотків — це p сотих, тобто число множать на p і ділять на 100.", "en": "One percent is one hundredth of the number, so p percent is p hundredths: multiply the number by p and divide by 100." },
+        "formula": "part = base · percent / 100",
+        "substitution": "{base} · {percent} / 100 = {result_value}",
+        "result": { "ru": "{percent}% от {base} равны {result_value}.", "uk": "{percent}% від {base} дорівнюють {result_value}.", "en": "{percent}% of {base} is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Объясним, откуда берётся деление на 100.", "uk": "Пояснимо, звідки береться ділення на 100.", "en": "Let us explain where dividing by 100 comes from." },
+        "micro_steps": [
+          { "ru": "1% от {base} — это {base} : 100, одна сотая часть числа.", "uk": "1% від {base} — це {base} : 100, одна сота частина числа.", "en": "1% of {base} is {base} : 100, one hundredth of the number." },
+          { "ru": "Чтобы найти {percent}%, берём одну сотую {percent} раз: {base} · {percent} / 100.", "uk": "Щоб знайти {percent}%, беремо одну соту {percent} разів: {base} · {percent} / 100.", "en": "To find {percent}%, take one hundredth {percent} times: {base} · {percent} / 100." },
+          { "ru": "Вычисляем: {substitution}.", "uk": "Обчислюємо: {substitution}.", "en": "Compute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.proportion", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Неизвестный член пропорции", "uk": "Невідомий член пропорції", "en": "Unknown term of a proportion" },
+      "short": { "ru": "Перекрёстно умножаем и делим на известный множитель.", "uk": "Перехресно множимо і ділимо на відомий множник.", "en": "Cross-multiply and divide by the known factor." },
+      "detailed": {
+        "what": { "ru": "Из пропорции a/b = c/d находим d: {result_symbol} = {b} · {c} / {a}.", "uk": "З пропорції a/b = c/d знаходимо d: {result_symbol} = {b} · {c} / {a}.", "en": "From the proportion a/b = c/d find d: {result_symbol} = {b} · {c} / {a}." },
+        "why": { "ru": "В верной пропорции произведение крайних членов равно произведению средних: a · d = b · c. Отсюда d равно b · c, делённому на a.", "uk": "У правильній пропорції добуток крайніх членів дорівнює добутку середніх: a · d = b · c. Звідси d дорівнює b · c, поділеному на a.", "en": "In a true proportion the product of the extremes equals the product of the means: a · d = b · c. Hence d is b · c divided by a." },
+        "formula": "d = b · c / a",
+        "substitution": "{b} · {c} / {a} = {result_value}",
+        "result": { "ru": "Неизвестный член пропорции равен {result_value}.", "uk": "Невідомий член пропорції дорівнює {result_value}.", "en": "The unknown term of the proportion is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Покажем, почему работает правило креста.", "uk": "Покажемо, чому працює правило хреста.", "en": "Let us show why the cross rule works." },
+        "micro_steps": [
+          { "ru": "Пропорция a/b = c/d означает равенство двух отношений.", "uk": "Пропорція a/b = c/d означає рівність двох відношень.", "en": "A proportion a/b = c/d is an equality of two ratios." },
+          { "ru": "Умножаем обе части на b · d и получаем a · d = b · c — равенство произведений.", "uk": "Множимо обидві частини на b · d і отримуємо a · d = b · c — рівність добутків.", "en": "Multiply both sides by b · d to get a · d = b · c — equality of products." },
+          { "ru": "Выражаем d: делим обе части на a: d = b · c / a. Подстановка: {substitution}.", "uk": "Виражаємо d: ділимо обидві частини на a: d = b · c / a. Підстановка: {substitution}.", "en": "Solve for d by dividing both sides by a: d = b · c / a. Substitution: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.average_two", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Среднее арифметическое", "uk": "Середнє арифметичне", "en": "Arithmetic mean" },
+      "short": { "ru": "Складываем числа и делим сумму на их количество.", "uk": "Додаємо числа і ділимо суму на їх кількість.", "en": "Add the numbers and divide the sum by their count." },
+      "detailed": {
+        "what": { "ru": "Находим среднее чисел {a} и {b}: {result_symbol} = ({a} + {b}) / 2.", "uk": "Знаходимо середнє чисел {a} і {b}: {result_symbol} = ({a} + {b}) / 2.", "en": "Find the mean of {a} and {b}: {result_symbol} = ({a} + {b}) / 2." },
+        "why": { "ru": "Среднее двух чисел — это значение, которое было бы у каждого, если бы их сумма делилась поровну на два числа.", "uk": "Середнє двох чисел — це значення, яке було б у кожного, якби їх сума ділилася порівну на два числа.", "en": "The mean of two numbers is the value each would have if their sum were shared equally between two numbers." },
+        "formula": "mean = (a + b) / 2",
+        "substitution": "({a} + {b}) / 2 = {result_value}",
+        "result": { "ru": "Среднее равно {result_value}.", "uk": "Середнє дорівнює {result_value}.", "en": "The mean is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Разберём смысл среднего арифметического.", "uk": "Розберемо сенс середнього арифметичного.", "en": "Let us look at what the arithmetic mean means." },
+        "micro_steps": [
+          { "ru": "Сначала находим сумму: {a} + {b}.", "uk": "Спершу знаходимо суму: {a} + {b}.", "en": "First find the sum: {a} + {b}." },
+          { "ru": "Затем делим сумму на количество чисел, здесь их два: сумма / 2.", "uk": "Потім ділимо суму на кількість чисел, тут їх два: сума / 2.", "en": "Then divide the sum by the count of numbers, here two: sum / 2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.square", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Квадрат числа", "uk": "Квадрат числа", "en": "Square of a number" },
+      "short": { "ru": "Умножаем число само на себя.", "uk": "Множимо число саме на себе.", "en": "Multiply the number by itself." },
+      "detailed": {
+        "what": { "ru": "Возводим {value} в квадрат: {result_symbol} = {value}².", "uk": "Підносимо {value} до квадрата: {result_symbol} = {value}².", "en": "Square {value}: {result_symbol} = {value}²." },
+        "why": { "ru": "Вторая степень числа — это произведение двух одинаковых множителей, каждый из которых равен основанию.", "uk": "Другий степінь числа — це добуток двох однакових множників, кожен з яких дорівнює основі.", "en": "The second power of a number is the product of two equal factors, each equal to the base." },
+        "formula": "square = value²",
+        "substitution": "{value} · {value} = {result_value}",
+        "result": { "ru": "{value}² = {result_value}.", "uk": "{value}² = {result_value}.", "en": "{value}² = {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Квадрат — частный случай степени с показателем 2.", "uk": "Квадрат — окремий випадок степеня з показником 2.", "en": "A square is a special case of a power with exponent 2." },
+        "micro_steps": [
+          { "ru": "Показатель 2 говорит, что основание {value} берётся множителем два раза.", "uk": "Показник 2 каже, що основа {value} береться множником два рази.", "en": "The exponent 2 means the base {value} appears as a factor twice." },
+          { "ru": "Умножаем: {value} · {value} = {result_value}.", "uk": "Множимо: {value} · {value} = {result_value}.", "en": "Multiply: {value} · {value} = {result_value}." },
+          { "ru": "Подставляем в формулу: {substitution}.", "uk": "Підставляємо у формулу: {substitution}.", "en": "Substitute into the formula: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.square_root", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Квадратный корень", "uk": "Квадратний корінь", "en": "Square root" },
+      "short": { "ru": "Ищем число, квадрат которого равен подкоренному выражению.", "uk": "Шукаємо число, квадрат якого дорівнює підкореневому виразу.", "en": "Find the number whose square equals the radicand." },
+      "detailed": {
+        "what": { "ru": "Извлекаем квадратный корень из {radicand}: {result_symbol} = √{radicand}.", "uk": "Добуваємо квадратний корінь з {radicand}: {result_symbol} = √{radicand}.", "en": "Take the square root of {radicand}: {result_symbol} = √{radicand}." },
+        "why": { "ru": "Квадратный корень — действие, обратное возведению в квадрат: если {result_value}² = {radicand}, то √{radicand} = {result_value}.", "uk": "Квадратний корінь — дія, обернена до піднесення до квадрата: якщо {result_value}² = {radicand}, то √{radicand} = {result_value}.", "en": "The square root is the inverse of squaring: if {result_value}² = {radicand}, then √{radicand} = {result_value}." },
+        "formula": "root = √radicand",
+        "substitution": "√{radicand} = {result_value}",
+        "result": { "ru": "Корень равен {result_value}, так как {result_value}² = {radicand}.", "uk": "Корінь дорівнює {result_value}, оскільки {result_value}² = {radicand}.", "en": "The root is {result_value}, because {result_value}² = {radicand}." }
+      },
+      "deep": {
+        "intro": { "ru": "Проверим корень обратным действием.", "uk": "Перевіримо корінь оберненою дією.", "en": "Check the root by the inverse operation." },
+        "micro_steps": [
+          { "ru": "Корень — это положительное число, квадрат которого даёт {radicand}.", "uk": "Корінь — це додатне число, квадрат якого дає {radicand}.", "en": "The root is the positive number whose square gives {radicand}." },
+          { "ru": "Подбираем число: {result_value} · {result_value} = {radicand}.", "uk": "Підбираємо число: {result_value} · {result_value} = {radicand}.", "en": "Find the number: {result_value} · {result_value} = {radicand}." },
+          { "ru": "Обратная проверка выполнена, значит {substitution}.", "uk": "Обернена перевірка виконана, отже {substitution}.", "en": "The inverse check holds, so {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.arithmetic.cube_root", "domain": "mathematics", "topic": "arithmetic",
+      "title": { "ru": "Кубический корень", "uk": "Кубічний корінь", "en": "Cube root" },
+      "short": { "ru": "Ищем число, куб которого равен подкоренному выражению.", "uk": "Шукаємо число, куб якого дорівнює підкореневому виразу.", "en": "Find the number whose cube equals the radicand." },
+      "detailed": {
+        "what": { "ru": "Извлекаем кубический корень из {cube}: {result_symbol} = ∛{cube}.", "uk": "Добуваємо кубічний корінь з {cube}: {result_symbol} = ∛{cube}.", "en": "Take the cube root of {cube}: {result_symbol} = ∛{cube}." },
+        "why": { "ru": "Кубический корень — действие, обратное возведению в куб: если {result_value}³ = {cube}, то ∛{cube} = {result_value}.", "uk": "Кубічний корінь — дія, обернена до піднесення до куба: якщо {result_value}³ = {cube}, то ∛{cube} = {result_value}.", "en": "The cube root is the inverse of cubing: if {result_value}³ = {cube}, then ∛{cube} = {result_value}." },
+        "formula": "cube_root = ∛cube",
+        "substitution": "∛{cube} = {result_value}",
+        "result": { "ru": "Кубический корень равен {result_value}, так как {result_value}³ = {cube}.", "uk": "Кубічний корінь дорівнює {result_value}, оскільки {result_value}³ = {cube}.", "en": "The cube root is {result_value}, because {result_value}³ = {cube}." }
+      },
+      "deep": {
+        "intro": { "ru": "Проверим кубический корень обратным действием.", "uk": "Перевіримо кубічний корінь оберненою дією.", "en": "Check the cube root by the inverse operation." },
+        "micro_steps": [
+          { "ru": "Кубический корень — число, которое при умножении само на себя три раза даёт {cube}.", "uk": "Кубічний корінь — число, яке при множенні саме на себе три рази дає {cube}.", "en": "The cube root is the number that gives {cube} when multiplied by itself three times." },
+          { "ru": "Проверяем: {result_value} · {result_value} · {result_value} = {cube}.", "uk": "Перевіряємо: {result_value} · {result_value} · {result_value} = {cube}.", "en": "Check: {result_value} · {result_value} · {result_value} = {cube}." },
+          { "ru": "Значит {substitution}.", "uk": "Отже {substitution}.", "en": "So {substitution}." }
+        ]
+      }
+    }
+  ]
+}

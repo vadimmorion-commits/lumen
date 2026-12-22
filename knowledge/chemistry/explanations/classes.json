@@ -1,0 +1,64 @@
+{
+  "package_id": "chemistry.explanations.classes",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "classes",
+  "source": "LUMEN chemistry explanations wave 5A",
+  "templates": [
+    {
+      "key": "chemistry.classes.element_mass_fraction",
+      "domain": "chemistry",
+      "topic": "classes",
+      "angles": {
+        "plain": {"ru": "Массовая доля элемента в веществе показывает, сколько процентов массы вещества приходится на этот элемент. Делим массу атомов элемента в молекуле на массу всей молекулы.", "uk": "Масова частка елемента в речовині показує, скільки відсотків маси речовини припадає на цей елемент. Ділимо масу атомів елемента в молекулі на масу всієї молекули.", "en": "The mass fraction of an element shows what percent of the substance's mass comes from that element. Divide the mass of the element's atoms in the molecule by the mass of the whole molecule."},
+        "why": {"ru": "Молярные массы пропорциональны массам, поэтому считаем в граммах на моль: A_r — вклад элемента, M — масса всей «молекулы-порции».", "uk": "Молярні маси пропорційні масам, тому рахуємо в грамах на моль: A_r — внесок елемента, M — маса всієї «молекули-порції».", "en": "Molar masses are proportional to masses, so we count in grams per mole: A_r is the element's contribution, M is the mass of the whole 'molecular portion'."},
+        "dimension": {"ru": "Размерности: [г/моль] · 100 / [г/моль] = [1], то есть проценты.", "uk": "Розмірності: [г/моль] · 100 / [г/моль] = [1], тобто відсотки.", "en": "Dimensions: [g/mol] · 100 / [g/mol] = [1], i.e. percent."}
+      },
+      "title": {"ru": "Массовая доля элемента в веществе", "uk": "Масова частка елемента в речовині", "en": "Mass fraction of an element"},
+      "short": {"ru": "Массовая доля элемента: w = A_r * 100 / M.", "uk": "Масова частка елемента: w = A_r * 100 / M.", "en": "Mass fraction of an element: w = A_r * 100 / M."},
+      "detailed": {
+        "what": {"ru": "Находим массовую долю элемента w по молярной массе его атомов A_r и молярной массе вещества M.", "uk": "Знаходимо масову частку елемента w за молярною масою його атомів A_r і молярною масою речовини M.", "en": "We find the element's mass fraction w from the molar mass of its atoms A_r and the molar mass of the substance M."},
+        "why": {"ru": "Доля считается по массе, поэтому молярная масса атомов делится на молярную массу всего вещества.", "uk": "Частка рахується за масою, тому молярна маса атомів ділиться на молярну масу всієї речовини.", "en": "The share is by mass, so the molar mass of the atoms is divided by the molar mass of the whole substance."},
+        "formula": "w = A_r * 100 / M",
+        "substitution": "w = {A_r} * 100 / {M}",
+        "result": {"ru": "Получаем w = {result_value} %.", "uk": "Отримуємо w = {result_value} %.", "en": "We get w = {result_value} %."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Запишем формулу: w = A_r * 100 / M.", "uk": "Запишемо формулу: w = A_r * 100 / M.", "en": "Write the formula: w = A_r * 100 / M."},
+          {"ru": "Подставим значения: w = {A_r} * 100 / {M}.", "uk": "Підставимо значення: w = {A_r} * 100 / {M}.", "en": "Substitute the values: w = {A_r} * 100 / {M}."},
+          {"ru": "Вычислим и получим w = {result_value} %.", "uk": "Обчислимо й отримаємо w = {result_value} %.", "en": "Compute and get w = {result_value} %."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.classes.element_mass_in_portion",
+      "domain": "chemistry",
+      "topic": "classes",
+      "angles": {
+        "plain": {"ru": "Массовая доля w % означает, что в каждых 100 г вещества содержится w граммов элемента. Значит, в порции массой m нужно взять w сотых от её массы.", "uk": "Масова частка w % означає, що в кожних 100 г речовини міститься w грамів елемента. Отже, в порції масою m треба взяти w сотих від її маси.", "en": "A mass fraction of w % means every 100 g of the substance contain w grams of the element. So in a portion of mass m we take w hundredths of its mass."},
+        "why": {"ru": "Процент — это сотая доля. Поэтому массовую долю в процентах делим на 100 и умножаем на массу вещества: m_elem = w * m_substance / 100.", "uk": "Відсоток — це сота частка. Тому масову частку у відсотках ділимо на 100 і множимо на масу речовини: m_elem = w * m_substance / 100.", "en": "Percent is a hundredth part. So the percent mass fraction is divided by 100 and multiplied by the substance mass: m_elem = w * m_substance / 100."},
+        "dimension": {"ru": "Размерности: [1] · [кг] / 100 = [кг] — получается масса.", "uk": "Розмірності: [1] · [кг] / 100 = [кг] — виходить маса.", "en": "Dimensions: [1] · [kg] / 100 = [kg] — a mass."}
+      },
+      "title": {"ru": "Масса элемента в порции вещества", "uk": "Маса елемента в порції речовини", "en": "Mass of an element in a portion of a substance"},
+      "short": {"ru": "Масса элемента: m_elem = w * m_substance / 100.", "uk": "Маса елемента: m_elem = w * m_substance / 100.", "en": "Mass of the element: m_elem = w * m_substance / 100."},
+      "detailed": {
+        "what": {"ru": "Находим массу элемента m_elem в порции вещества массой m_substance при массовой доле w.", "uk": "Знаходимо масу елемента m_elem у порції речовини масою m_substance за масової частки w.", "en": "We find the mass of the element m_elem in a portion of substance of mass m_substance at mass fraction w."},
+        "why": {"ru": "Массовая доля — это доля массы элемента в общей массе вещества, выраженная в процентах.", "uk": "Масова частка — це частка маси елемента в загальній масі речовини, виражена у відсотках.", "en": "The mass fraction is the share of the element's mass in the total mass of the substance, expressed in percent."},
+        "formula": "m_elem = w * m_substance / 100",
+        "substitution": "m_elem = {w} * {m_substance} / 100",
+        "result": {"ru": "Получаем m_elem = {result_value}.", "uk": "Отримуємо m_elem = {result_value}.", "en": "We get m_elem = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём вычисление по шагам.", "uk": "Розберемо обчислення крок за кроком.", "en": "Let us go through the calculation step by step."},
+        "micro_steps": [
+          {"ru": "Переведём массовую долю из процентов в долю единицы: w / 100.", "uk": "Переведемо масову частку з відсотків у частку одиниці: w / 100.", "en": "Convert the mass fraction from percent to a unit fraction: w / 100."},
+          {"ru": "Умножим на массу вещества: m_elem = w * m_substance / 100.", "uk": "Помножимо на масу речовини: m_elem = w * m_substance / 100.", "en": "Multiply by the mass of the substance: m_elem = w * m_substance / 100."},
+          {"ru": "Подставим значения и получим m_elem = {result_value}.", "uk": "Підставимо значення й отримаємо m_elem = {result_value}.", "en": "Substitute the values and get m_elem = {result_value}."}
+        ]
+      }
+    }
+  ]
+}

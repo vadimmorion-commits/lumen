@@ -125,6 +125,152 @@
           { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "math.geometry.cylinder_lateral_area",
+      "domain": "mathematics",
+      "topic": "geometry_stereometry.cylinder",
+      "title": {
+        "ru": "Боковая поверхность цилиндра",
+        "uk": "Бічна поверхня циліндра",
+        "en": "Lateral surface of a cylinder"
+      },
+      "short": {
+        "ru": "Боковая поверхность — это длина окружности основания, умноженная на высоту.",
+        "uk": "Бічна поверхня — це довжина кола основи, помножена на висоту.",
+        "en": "The lateral surface is the base circumference times the height."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим боковую поверхность цилиндра с радиусом {r} и высотой {h}: {result_symbol} = 2 · π · r · h.",
+          "uk": "Знаходимо бічну поверхню циліндра з радіусом {r} і висотою {h}: {result_symbol} = 2 · π · r · h.",
+          "en": "Find the lateral surface of a cylinder with radius {r} and height {h}: {result_symbol} = 2 · π · r · h."
+        },
+        "why": {
+          "ru": "Если разрезать боковую поверхность вдоль образующей и развернуть, получится прямоугольник: его ширина — длина окружности 2πr, а высота — h.",
+          "uk": "Якщо розрізати бічну поверхню вздовж твірної та розгорнути, вийде прямокутник: його ширина — довжина кола 2πr, а висота — h.",
+          "en": "Cut the lateral surface along a generatrix and unfold it: you get a rectangle of width 2πr (base circumference) and height h."
+        },
+        "formula": "S_side = 2 · π · r · h",
+        "substitution": "2 · π · {r} · {h} = {result_value}",
+        "result": {
+          "ru": "Боковая поверхность цилиндра равна {result_value}.",
+          "uk": "Бічна поверхня циліндра дорівнює {result_value}.",
+          "en": "The lateral surface of the cylinder is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему боковая поверхность цилиндра — это 2πr·h.",
+          "uk": "Чому бічна поверхня циліндра — це 2πr·h.",
+          "en": "Why the cylinder lateral surface is 2πr·h."
+        },
+        "micro_steps": [
+          { "ru": "Длина окружности основания: 2 · π · {r}.", "uk": "Довжина кола основи: 2 · π · {r}.", "en": "Base circumference: 2 · π · {r}." },
+          { "ru": "Умножаем на высоту {h}.", "uk": "Множимо на висоту {h}.", "en": "Multiply by height {h}." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.sphere_surface_area",
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "title": {
+        "ru": "Площадь поверхности сферы",
+        "uk": "Площа поверхні сфери",
+        "en": "Surface area of a sphere"
+      },
+      "short": {
+        "ru": "Площадь сферы — это четыре площади её большого круга.",
+        "uk": "Площа сфери — це чотири площі її великого круга.",
+        "en": "The sphere surface is four times the area of its great circle."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим площадь поверхности сферы радиуса {r}: {result_symbol} = 4 · π · r².",
+          "uk": "Знаходимо площу поверхні сфери радіуса {r}: {result_symbol} = 4 · π · r².",
+          "en": "Find the surface area of a sphere of radius {r}: {result_symbol} = 4 · π · r²."
+        },
+        "why": {
+          "ru": "Площадь большого круга равна πr², а вся поверхность сферы равна площади четырёх таких кругов.",
+          "uk": "Площа великого круга дорівнює πr², а вся поверхня сфери дорівнює площі чотирьох таких кругів.",
+          "en": "A great circle has area πr², and the whole sphere surface equals four such circles."
+        },
+        "formula": "S = 4 · π · r²",
+        "substitution": "4 · π · {r}² = {result_value}",
+        "result": {
+          "ru": "Площадь поверхности сферы равна {result_value}.",
+          "uk": "Площа поверхні сфери дорівнює {result_value}.",
+          "en": "The surface area of the sphere is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему площадь сферы — это 4πr².",
+          "uk": "Чому площа сфери — це 4πr².",
+          "en": "Why the sphere surface is 4πr²."
+        },
+        "micro_steps": [
+          { "ru": "Площадь большого круга: π · {r}².", "uk": "Площа великого круга: π · {r}².", "en": "Great circle area: π · {r}²." },
+          { "ru": "Умножаем на 4.", "uk": "Множимо на 4.", "en": "Multiply by 4." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "math.geometry.cone_slant_height",
+      "domain": "mathematics",
+      "topic": "geometry_stereometry",
+      "title": { "ru": "Образующая конуса", "uk": "Твірна конуса", "en": "Slant height of a cone" },
+      "short": {
+        "ru": "Образующая конуса находится по теореме Пифагора: l = √(r² + h²).",
+        "uk": "Твірна конуса знаходиться за теоремою Піфагора: l = √(r² + h²).",
+        "en": "The slant height of a cone follows from the Pythagorean theorem: l = √(r² + h²)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим образующую конуса при радиусе {r} и высоте {h}: {result_symbol} = √(r² + h²).",
+          "uk": "Знаходимо твірну конуса при радіусі {r} і висоті {h}: {result_symbol} = √(r² + h²).",
+          "en": "Find the cone slant height for radius {r} and height {h}: {result_symbol} = √(r² + h²)."
+        },
+        "why": {
+          "ru": "Высота, радиус основания и образующая образуют прямоугольный треугольник, поэтому l² = r² + h².",
+          "uk": "Висота, радіус основи і твірна утворюють прямокутний трикутник, тому l² = r² + h².",
+          "en": "The height, base radius and slant height form a right triangle, so l² = r² + h²."
+        },
+        "formula": "l = √(r² + h²)",
+        "substitution": "√({r}² + {h}²) = {result_value}",
+        "result": {
+          "ru": "Образующая конуса равна {result_value}.",
+          "uk": "Твірна конуса дорівнює {result_value}.",
+          "en": "The cone slant height is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему образующая — гипотенуза прямоугольного треугольника.",
+          "uk": "Чому твірна — гіпотенуза прямокутного трикутника.",
+          "en": "Why the slant height is the hypotenuse of a right triangle."
+        },
+        "micro_steps": [
+          {
+            "ru": "Опустим высоту из вершины конуса в центр основания.",
+            "uk": "Опустимо висоту з вершини конуса в центр основи.",
+            "en": "Drop the height from the cone apex to the centre of the base."
+          },
+          {
+            "ru": "Радиус, высота и образующая образуют прямоугольный треугольник.",
+            "uk": "Радіус, висота і твірна утворюють прямокутний трикутник.",
+            "en": "The radius, height and slant height form a right triangle."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
     }
   ]
 }

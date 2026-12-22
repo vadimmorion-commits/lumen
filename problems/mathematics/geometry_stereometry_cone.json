@@ -60,6 +60,34 @@
       "expected_answer": { "V": "60*pi" },
       "difficulty": 1,
       "tags": ["cone", "volume", "pi"]
+    },
+    {
+      "id": "problem.scene.cone_volume.1",
+      "title": { "ru": "Объём конуса (сцена)", "uk": "Об'єм конуса (сцена)", "en": "Volume of a cone (scene)" },
+      "statement": {
+        "ru": "Найдите объём конуса с радиусом основания 3 см и высотой 4 см. Ответ запишите через π.",
+        "uk": "Знайдіть об'єм конуса з радіусом основи 3 см і висотою 4 см. Відповідь запишіть через π.",
+        "en": "Find the volume of a cone with base radius 3 cm and height 4 cm. Give the answer in terms of π."
+      },
+      "model": {
+        "problem_id": "problem-scene-cone-volume-1",
+        "domain": "mathematics",
+        "topic": "geometry_stereometry.cone",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "r", "value": 3 }, { "symbol": "h", "value": 4 }],
+        "unknowns": [{ "symbol": "V" }],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "parameters": [
+        { "symbol": "r", "label": { "ru": "Радиус основания", "uk": "Радіус основи", "en": "Base radius" }, "min": "1", "max": "8", "step": "1" },
+        { "symbol": "h", "label": { "ru": "Высота", "uk": "Висота", "en": "Height" }, "min": "1", "max": "12", "step": "1" }
+      ],
+      "expected_answer": { "V": "12*pi" },
+      "difficulty": 2,
+      "template": "scene.cone_volume",
+      "tags": ["scene", "cone", "volume", "pi"]
     }
   ]
 }
