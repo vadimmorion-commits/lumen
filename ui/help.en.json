@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "sections": {
+    "basics": {
+      "title": "Getting started",
+      "summary": "What LUMEN can do, how the sections are organised, where to switch language and appearance, and how to close the app properly.",
+      "lead": "LUMEN is a local app for working through mathematics, physics and chemistry problems. It runs on your computer, opens in the browser and needs no internet.",
+      "blocks": [
+        {
+          "heading": "App sections",
+          "bullets": [
+            "Home — pick a subject, start your own problem quickly and set up the desk appearance.",
+            "Problems — a library of worked problems with search and topic filters. The My problem screen also opens from here.",
+            "Practice — solve a problem step by step: you propose a step, LUMEN checks it and gives hints.",
+            "Reference — definitions and explanations of concepts by topic.",
+            "My problem — enter your own condition: with formulas, on a drawing, or from a similar problem."
+          ]
+        },
+        {
+          "heading": "Navigation and help",
+          "paragraphs": [
+            "Sections switch from the menu on the left; on a narrow screen the menu becomes a bottom bar.",
+            "On the right of the header are the language picker, the “?” button, the theme switch and the exit button.",
+            "The “?” button opens help for the section you are in right now. From any help section you can return to the overall contents."
+          ]
+        },
+        {
+          "heading": "Appearance and language",
+          "paragraphs": [
+            "On Home, in the “Desk appearance” block, you pick one of three layout styles (Notebook, Drafting, Atlas) and one of six color themes. The interface language (Russian, Ukrainian or English) switches in the header or in the menu.",
+            "Your choice is saved on this device and applied the next time you open the app."
+          ]
+        },
+        {
+          "heading": "How to close LUMEN",
+          "steps": [
+            "Press the power button on the right of the header (or at the bottom of the side menu).",
+            "In the “Close LUMEN?” dialog confirm — the app stops its local server.",
+            "Wait for the “Server stopped” message and close the browser tab."
+          ],
+          "note": "The power button closes not just the interface but also the local server: after confirmation LUMEN does not keep running in the background."
+        }
+      ],
+      "see": [
+        {"label": "Problems and step-by-step solutions"},
+        {"label": "My problem"}
+      ],
+      "open": {"label": "Open Home"}
+    },
+    "tasks": {
+      "title": "Problems and step-by-step solutions",
+      "summary": "How to find the problem you need, read the step-by-step solution, check the answer and open another angle on a step.",
+      "lead": "The Problems section is a library of worked problems: LUMEN does not just give the answer — it shows every step and verifies it independently.",
+      "blocks": [
+        {
+          "heading": "Finding a problem",
+          "steps": [
+            "Open the Problems section in the menu.",
+            "Type a query into the search field — for example, “area of a circle” or “percent”.",
+            "If needed, pick a topic in the filter row; the All button clears the filter.",
+            "Click a problem card to open its statement and solution."
+          ]
+        },
+        {
+          "heading": "Reading the solution",
+          "bullets": [
+            "Given, Find and Equations — the condition as the solver understood it.",
+            "Step-by-step solution — the chain of steps; each step names its rule and formula.",
+            "Answer and checks — the result and the outcome of independent checks, for example substituting the answer back into the condition.",
+            "Problem status: “Independently verified”, “Partially verified”, “Verification incomplete” or “Verification failed”."
+          ]
+        },
+        {
+          "heading": "When a step is unclear",
+          "paragraphs": [
+            "Under a step there is a “Don’t get this step — break it down” button: it opens a detailed explanation of the step.",
+            "Above the explanation you choose its depth: Short, Detailed or In depth.",
+            "The “Another angle” switch shows the same step differently: In plain words, Why it works, Visually, By units, Check backwards. If a step has no other angle yet, the standard explanation stays."
+          ]
+        },
+        {
+          "heading": "Elsewhere on a problem page",
+          "bullets": [
+            "Review first and Related topics — concepts worth recalling and neighbouring topics.",
+            "Practise this problem — go to step-by-step practice on the same problem.",
+            "Similar problems — a library of parameterised problems: change the numbers and the statement, answer and steps are recalculated.",
+            "Enter my own problem (in the Problems section) — open the form for your own problem."
+          ],
+          "note": "If a problem cannot be solved, LUMEN honestly shows “No solution found” and the reason it stopped, instead of forcing an answer."
+        }
+      ],
+      "see": [
+        {"label": "Step-by-step practice"},
+        {"label": "My problem"}
+      ],
+      "open": {"label": "Open Problems"}
+    },
+    "train": {
+      "title": "Practice",
+      "summary": "Solve a problem step by step yourself: LUMEN checks your answer, opens a hint and explains what did not match.",
+      "lead": "Practice helps you work through a problem on your own, step by step, without the ready solution in front of you.",
+      "blocks": [
+        {
+          "heading": "Getting started",
+          "steps": [
+            "Open Practice in the menu or press “Practise this problem” on a problem page.",
+            "Pick a problem from the list.",
+            "At each step enter the answer or expression and press Check."
+          ]
+        },
+        {
+          "heading": "What to enter at a step",
+          "bullets": [
+            "Your answer — the result of the step, for example x = 2.",
+            "Expression (optional) — the formula of the step, for example c^2 = a^2 + b^2.",
+            "Rule (optional) — the rule you applied, if you want it checked too.",
+            "Filling in at least one of the fields is enough."
+          ]
+        },
+        {
+          "heading": "Hints and explanations",
+          "bullets": [
+            "The Hint button opens hints one at a time; the number of hint levels differs per problem.",
+            "If the answer does not match, “Not quite yet” and a “What did not match” list appear — LUMEN explains the difference.",
+            "“Show the full solution” opens the complete worked solution if you are stuck.",
+            "After a correct step press Next step; at the end press Done — go to the problem."
+          ],
+          "note": "A problem that the engine cannot solve yet cannot be practised — LUMEN will say so plainly."
+        }
+      ],
+      "see": [
+        {"label": "Problems and step-by-step solutions"}
+      ],
+      "open": {"label": "Open Practice"}
+    },
+    "concepts": {
+      "title": "Reference",
+      "summary": "Concepts by topic: definition, examples, what to review first and which rules use the concept.",
+      "lead": "Reference is a dictionary of the concepts that solution steps rely on.",
+      "blocks": [
+        {
+          "heading": "Finding a concept",
+          "bullets": [
+            "Open Reference in the menu.",
+            "Filter concepts by topic with the buttons above the list; All shows everything at once.",
+            "Click a concept to open its card."
+          ]
+        },
+        {
+          "heading": "What a concept card contains",
+          "bullets": [
+            "Definition and notes.",
+            "Examples — how the concept looks in problems.",
+            "Review first — concepts you need before this one.",
+            "Related topics — connected concepts and topics.",
+            "Rules that use the concept — formulas and rules from the knowledge base."
+          ]
+        }
+      ],
+      "see": [
+        {"label": "Problems and step-by-step solutions"}
+      ],
+      "open": {"label": "Open Reference"}
+    },
+    "scenes": {
+      "title": "Template scenes",
+      "summary": "Geometry on a drawing: you mark what is given and what to find — LUMEN labels the figure and solves the problem.",
+      "lead": "Template scenes are ready drawings for plane and solid geometry. They are one of the three tabs of My problem.",
+      "blocks": [
+        {
+          "heading": "Working with a scene",
+          "steps": [
+            "Open the Template scenes tab in My problem.",
+            "Pick a drawing and a “What to find” scenario.",
+            "Set the values in Given — the drawing and the solution update at once.",
+            "Press Solve to get the answer and a verified step-by-step solution."
+          ]
+        },
+        {
+          "heading": "What the drawing shows",
+          "bullets": [
+            "Labels of the given quantities; the required quantity is marked with a question mark.",
+            "Scene rules — which rules apply to the chosen scenario."
+          ],
+          "note": "Values must be positive numbers — otherwise the scene tells you which field to fix."
+        }
+      ],
+      "see": [
+        {"label": "My problem: ways to enter a condition"},
+        {"label": "My problem: mathematics"}
+      ],
+      "open": {"label": "Open Template scenes"}
+    },
+    "custom": {
+      "title": "My problem",
+      "summary": "Three ways to enter your own condition: with formulas, on a template drawing, or from a similar problem; check the condition, solve it and keep it in My problems.",
+      "lead": "My problem is the place for your own conditions. One form opens in three tabs: Formulas, Template scenes and Similar problems — choose whichever way suits your task.",
+      "blocks": [
+        {
+          "heading": "Three ways to enter a condition",
+          "bullets": [
+            "Formulas — write down what is given and what to find, plus equations if needed. Works for any topic in mathematics, physics and chemistry.",
+            "Template scenes — pick a ready drawing for plane or solid geometry and mark what is given and what to find on it.",
+            "Similar problems — take a ready problem with parameters, change the numbers and solve it or open it as your own."
+          ]
+        },
+        {
+          "heading": "Working in the Formulas tab",
+          "steps": [
+            "Open My problem — from Home, from Problems, or from the link in the side menu.",
+            "Choose a Topic. The topic decides which quantities, rules and units are available.",
+            "Fill in Given: each row has a symbol, a value and, if the topic needs it, a unit. Rows are added with the Add a quantity button.",
+            "Fill in Find — symbols of the required quantities separated by commas or spaces.",
+            "If the topic supports equations, type them into Equations — one per line. The Algebra topic also has an Inequalities field.",
+            "Press Check the condition: LUMEN parses the notation and shows what the solver understood.",
+            "Press Solve. The problem is saved to My problems and its verified step-by-step solution opens."
+          ]
+        },
+        {
+          "heading": "Form helpers",
+          "bullets": [
+            "What the solver understood — a live breakdown of the quantities, equations and inequalities recognised.",
+            "What this topic can do and Topic quantities — the symbols and formulas of the chosen topic that the solver matches against.",
+            "Use a prepared example — fills the form with an example for the chosen topic, ready to edit.",
+            "Keypad — a math keypad that inserts symbols, fractions, powers and roots into the active field.",
+            "The form draft is kept: if you go to another section and come back, what you typed is still there."
+          ]
+        },
+        {
+          "heading": "Writing expressions",
+          "bullets": [
+            "Available: + − * / ^, brackets, sqrt(...), abs(...); the decimal separator is a dot, for example 0.75.",
+            "Multiplication uses an asterisk: 2*x, not 2x.",
+            "In Given and Find use symbols only — Latin letters as in the Topic quantities suggestions, without powers or subscripts.",
+            "One line, one equation, for example x^2 - 5*x + 6 = 0."
+          ],
+          "note": "If Check the condition finds mistakes, Solve will not run: fix the fields listed."
+        },
+        {
+          "heading": "My problems",
+          "bullets": [
+            "Solved custom problems are stored on this device, in the browser, and listed in the right-hand column of My problem.",
+            "Open returns to the saved solution; Delete removes the problem from the list after confirmation.",
+            "Export saves the list to a JSON file and Import loads it back, so you can move problems to another computer."
+          ]
+        },
+        {
+          "heading": "The Similar problems tab",
+          "bullets": [
+            "Search and the Topic filter find a ready parameterised problem; Solve builds the solution from the current numbers.",
+            "Problem parameters can be decreased and increased — the statement, answer and steps recalculate. The card shows the number of variants and the difficulty.",
+            "Open as my own problem copies the statement and parameters into the Formulas form — change anything and solve again.",
+            "To My problems saves the current variant into your problem list."
+          ]
+        }
+      ],
+      "see": [
+        {"label": "My problem: mathematics"},
+        {"label": "My problem: physics"},
+        {"label": "My problem: chemistry"},
+        {"label": "Template scenes"}
+      ],
+      "open": {"label": "Open My problem"}
+    },
+    "custom-math": {
+      "title": "My problem: mathematics",
+      "summary": "Mathematics needs no units: Given, Find and, if needed, equations or inequalities.",
+      "lead": "Mathematics topics need no units — the Unit column is hidden. Equations and inequalities are available.",
+      "blocks": [
+        {
+          "heading": "What to enter",
+          "bullets": [
+            "Given — values of the known quantities, for example a = 3, b = 4. Take symbols from Topic quantities.",
+            "Find — the symbol of the required quantity: x, sum, product, c, area and so on, as listed in Topic quantities.",
+            "Equations — one per line; the single unknown in an equation must match the symbol in Find."
+          ]
+        },
+        {
+          "heading": "Equations and inequalities",
+          "bullets": [
+            "Linear equation: 3*x - 7 = 2*x + 5, find x.",
+            "Quadratic equation: x^2 - 5*x + 6 = 0, find x.",
+            "Fractional equation: (x + 1)/(x - 2) = 3, find x.",
+            "System of two equations: 2*x + y = 10 and x - y = 2, one per line, find x, y.",
+            "Inequalities: 2*x - 4 > 0 or x^2 - 5*x + 6 > 0, find x. The signs <, <=, >, >= are available."
+          ],
+          "note": "An equation is solved for one unknown: if Find lists x1, x2 with a single equation, the solver will not take it. Write x."
+        },
+        {
+          "heading": "Examples without equations",
+          "bullets": [
+            "Root of a linear equation (Algebra topic): given a = 2, b = -8, find x → 4.",
+            "Sum of the roots of a quadratic equation (Algebra): given a = 1, b = -5, find sum → 5.",
+            "Product of the roots (Algebra): given a = 1, c = 6, find product → 6.",
+            "Use a prepared example → Pythagoras (Plane geometry topic): given c = 5, a = 3, find b → 4."
+          ]
+        },
+        {
+          "heading": "Mathematics topics",
+          "bullets": [
+            "Arithmetic, Algebra, Plane geometry, Solid geometry, Fractions, Percent, Powers and roots, Progressions, Trigonometry, Word problems.",
+            "For geometry problems the Template scenes tab is handier: you mark the condition right on the drawing."
+          ]
+        }
+      ],
+      "see": [
+        {"label": "My problem: three ways to enter a condition"},
+        {"label": "Template scenes"},
+        {"label": "Problems and step-by-step solutions"}
+      ],
+      "open": {"label": "Open My problem"}
+    },
+    "custom-physics": {
+      "title": "My problem: physics",
+      "summary": "Physics: quantities carry units; the solver matches a topic rule against the known quantities and the one to find.",
+      "lead": "Physics quantities have units, so a Unit column appears in Given. The solver works through the formulas of the topic.",
+      "blocks": [
+        {
+          "heading": "What to enter",
+          "bullets": [
+            "Symbol — Latin letters, as in Topic quantities: I, U, R, t, s, v, m, F.",
+            "Value — a number with a dot: 2, 9.8, 220.",
+            "Unit — Latin letters, as in the quantity list: A, V, ohm, s, m, kg, m/s, m/s^2, N, J.",
+            "Find — the symbol of the required quantity from Topic quantities, for example Q or v."
+          ]
+        },
+        {
+          "heading": "Examples",
+          "bullets": [
+            "Electricity: given I = 2 A, t = 60 s, find Q → 120 C.",
+            "Electricity: given U = 6 V, R = 3 ohm, find I → 2 A.",
+            "Mechanics: given s = 100 m, t = 20 s, find v → 5 m/s.",
+            "Mechanics: given m = 4 kg, g = 9.8 m/s^2, find F → 39.2 N."
+          ]
+        },
+        {
+          "heading": "Equations",
+          "bullets": [
+            "If the formula you need is not among the ready rules, type your own equation into Equations — one per line; known quantities are substituted automatically.",
+            "The unknown in the equation must match the symbol in Find."
+          ]
+        },
+        {
+          "heading": "Physics topics",
+          "bullets": [
+            "Mechanics, Fluids, Work and energy, Thermal phenomena, Electricity, Optics, Magnetism, Waves, Quantum physics, Particle physics, Relativity.",
+            "Each topic’s quantities are shown in the What this topic can do card and in the Symbol suggestions."
+          ],
+          "note": "If no rule matches the topic and the data, LUMEN honestly shows “No solution found” — check the symbols, units and whether anything is missing."
+        }
+      ],
+      "see": [
+        {"label": "My problem: three ways to enter a condition"},
+        {"label": "My problem: mathematics"},
+        {"label": "My problem: chemistry"}
+      ],
+      "open": {"label": "Open My problem"}
+    },
+    "custom-chemistry": {
+      "title": "My problem: chemistry",
+      "summary": "Chemistry: masses, volumes, amounts of substance and molar quantities with units; the solver works through the formulas of the topic.",
+      "lead": "As in physics, chemistry quantities are entered with units. The solver matches a formula rule of the topic against the known quantities.",
+      "blocks": [
+        {
+          "heading": "What to enter",
+          "bullets": [
+            "Symbol — Latin letters, as in Topic quantities: m, M, n, N, N_A, V, V_m.",
+            "Unit — Latin letters, as in the quantity list: g, mol, g/mol, L/mol, mol/l.",
+            "Find — the required quantity, for example n."
+          ]
+        },
+        {
+          "heading": "Examples",
+          "bullets": [
+            "Amount of substance: given m = 36 g, M = 18 g/mol, find n → 2 mol.",
+            "Number of particles: given N = 1.204e24, N_A = 6.02e23, find n → 2 mol.",
+            "Concentration: given n = 2 mol, V = 2 L, find c — the answer is in SI base units (mol/m³)."
+          ]
+        },
+        {
+          "heading": "Equations",
+          "bullets": [
+            "You can type your own formula into Equations — one per line; known quantities are substituted automatically.",
+            "You do not need to write a reaction equation as text: the topic works with formula rules from Topic quantities."
+          ]
+        },
+        {
+          "heading": "Chemistry topics",
+          "bullets": [
+            "Amount of substance, Solutions, Stoichiometry, Gas laws, Classes of substances, Acids and bases, Organic chemistry, Electrochemistry, Thermochemistry, Atomic structure.",
+            "Each topic’s quantities are shown in the What this topic can do card and in the Symbol suggestions."
+          ],
+          "note": "If no rule matches, LUMEN shows “No solution found” — check the symbols, units and whether anything is missing."
+        }
+      ],
+      "see": [
+        {"label": "My problem: three ways to enter a condition"},
+        {"label": "My problem: mathematics"},
+        {"label": "My problem: physics"}
+      ],
+      "open": {"label": "Open My problem"}
+    }
+  }
+}

@@ -10,6 +10,18 @@
       nav_tasks: 'Задачи',
       nav_train: 'Тренировка',
       nav_concepts: 'Справочник',
+      nav_help: 'Справка',
+      help_button: 'Справка по этому разделу',
+      help_title: 'Справка',
+      help_lead: 'Короткие инструкции к каждому разделу LUMEN: как разобрать задачу, потренироваться, ввести свою задачу и работать с чертежами.',
+      help_toc_label: 'Разделы справки',
+      help_crumb: 'Справка',
+      help_prev: 'Предыдущий раздел',
+      help_next: 'Следующий раздел',
+      help_see_title: 'См. также',
+      help_open_block: 'Открыть блок',
+      help_how: 'Как это работает?',
+      help_not_found: 'Такого раздела справки нет — открыта общая справка.',
       lang_label: 'Язык',
       theme_to_dark: 'Включить тёмную тему',
       theme_to_light: 'Включить светлую тему',
@@ -189,6 +201,18 @@
       nav_tasks: 'Задачі',
       nav_train: 'Тренування',
       nav_concepts: 'Довідник',
+      nav_help: 'Довідка',
+      help_button: 'Довідка про цей розділ',
+      help_title: 'Довідка',
+      help_lead: 'Короткі інструкції до кожного розділу LUMEN: як розібрати задачу, потренуватися, ввести власну задачу та працювати з кресленнями.',
+      help_toc_label: 'Розділи довідки',
+      help_crumb: 'Довідка',
+      help_prev: 'Попередній розділ',
+      help_next: 'Наступний розділ',
+      help_see_title: 'Див. також',
+      help_open_block: 'Відкрити блок',
+      help_how: 'Як це працює?',
+      help_not_found: 'Такого розділу довідки немає — відкрито загальну довідку.',
       lang_label: 'Мова',
       theme_to_dark: 'Увімкнути темну тему',
       theme_to_light: 'Увімкнути світлу тему',
@@ -368,6 +392,18 @@
       nav_tasks: 'Problems',
       nav_train: 'Practice',
       nav_concepts: 'Reference',
+      nav_help: 'Help',
+      help_button: 'Help for this section',
+      help_title: 'Help',
+      help_lead: 'Short guides for every LUMEN section: how to read a solution, practise, enter your own problem and work with drawings.',
+      help_toc_label: 'Help sections',
+      help_crumb: 'Help',
+      help_prev: 'Previous section',
+      help_next: 'Next section',
+      help_see_title: 'See also',
+      help_open_block: 'Open section',
+      help_how: 'How does this work?',
+      help_not_found: 'There is no such help section — the general help is opened instead.',
       lang_label: 'Language',
       theme_to_dark: 'Switch to dark theme',
       theme_to_light: 'Switch to light theme',
@@ -971,6 +1007,7 @@
   Object.assign(TEXT.en, SCENE_TEXT.en);
 
   const ICONS = {
+    help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.7 2.7 0 0 1 5.2.9c0 1.8-2.5 2.1-2.5 3.9"/><circle cx="12" cy="17.1" r="1.05" fill="currentColor" stroke="none"/></svg>',
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.5V19h11v-8.5"/><path d="M10 19v-4.5h4V19"/></svg>',
     tasks: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6h11M8.5 12h11M8.5 18h11"/><circle cx="4.2" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>',
     train: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1 9.8-9.8a2.1 2.1 0 0 0-3-3L5.5 16 4 20z"/><path d="M13.5 7.5l3 3"/></svg>',
@@ -1049,7 +1086,7 @@
     <text x="100" y="252" class="lamp-result">x = 2, x = 3</text>
     <line x1="98" y1="258" x2="210" y2="258" class="lamp-underline" stroke-width="2.2" stroke-linecap="round"/>
   </g>
-  <polygon data-l="beam" pointer-events="none"/>
+  <polygon data-l="beam" fill="url(#lumen-swing-cone)" pointer-events="none"/>
   <g data-l="motes" clip-path="url(#lumen-beam-clip)" pointer-events="none">
     ${LAMP_MOTES.map((m) => `<circle cx="${m.x}" cy="${m.y}" r="${m.r}" class="lamp-mote" style="animation-delay:${m.delay};animation-duration:${m.dur}"/>`).join('')}
   </g>
@@ -1279,6 +1316,9 @@
     problemLibraryPromise: null,
     problemFilter: { topic: 'all', query: '' },
     customDraft: null,
+    customFormDraft: null,
+    helpData: null,
+    helpPromise: null,
   };
 
   let renderToken = 0;
@@ -2415,6 +2455,7 @@
     if (parts[0] === 'problems') return parts[1] ? { name: 'problem', id: parts[1] } : { name: 'problems' };
     if (parts[0] === 'scenes') return parts[1] ? { name: 'scene', id: parts[1] } : { name: 'scenes' };
     if (parts[0] === 'scene' && parts[1]) return { name: 'scene', id: parts[1] };
+    if (parts[0] === 'help') return parts[1] ? { name: 'helpSection', id: parts[1] } : { name: 'help' };
     return { name: 'notfound' };
   }
 
@@ -2424,8 +2465,39 @@
     if (route.name === 'custom' || route.name === 'customProblem') return 'tasks';
     if (route.name === 'problems' || route.name === 'problem') return 'tasks';
     if (route.name === 'scenes' || route.name === 'scene') return 'tasks';
+    if (route.name === 'help' || route.name === 'helpSection') return 'help';
     if (route.name === 'home' || route.name === 'tasks' || route.name === 'train' || route.name === 'concepts') return route.name;
     return '';
+  }
+
+  const HELP_SUBJECT_SECTIONS = { mathematics: 'custom-math', physics: 'custom-physics', chemistry: 'custom-chemistry' };
+
+  function customSubject() {
+    const topicId = state.custom && state.custom.topic ? state.custom.topic : '';
+    const topics = state.boot && state.boot.topics ? state.boot.topics : [];
+    const topic = topics.find((item) => item.id === topicId);
+    return topic && topic.domain ? topic.domain : '';
+  }
+
+  function customHelpSection() {
+    return HELP_SUBJECT_SECTIONS[customSubject()] || 'custom';
+  }
+
+  function helpSectionForRoute(route) {
+    const name = route && route.name;
+    if (name === 'home') return 'basics';
+    if (name === 'tasks' || name === 'task') return 'tasks';
+    if (name === 'train') return 'train';
+    if (name === 'concepts' || name === 'concept') return 'concepts';
+    if (name === 'scenes' || name === 'scene') return 'scenes';
+    if (name === 'custom') return customHelpSection();
+    if (name === 'problems' || name === 'problem' || name === 'customProblem') return 'custom';
+    return '';
+  }
+
+  function helpHrefForRoute(route) {
+    const section = helpSectionForRoute(route);
+    return section ? '#/help/' + encodeURIComponent(section) : '#/help';
   }
 
   function setupShell() {
@@ -2441,8 +2513,12 @@
     document.querySelectorAll('.js-exit').forEach((button) => button.addEventListener('click', openExitDialog));
 
     const sideNav = document.getElementById('side-nav');
-    sideNav.replaceChildren(...NAV_ITEMS.map((item) => h('a', { class: 'side-nav__item', href: item.hash, 'data-nav': item.key },
-      icon(item.icon), h('span', { 'data-nav-label': item.label }))));
+    sideNav.replaceChildren(
+      ...NAV_ITEMS.map((item) => h('a', { class: 'side-nav__item', href: item.hash, 'data-nav': item.key },
+        icon(item.icon), h('span', { 'data-nav-label': item.label }))),
+      h('a', { class: 'side-nav__item', href: '#/help', 'data-nav': 'help' },
+        icon('help'), h('span', { 'data-nav-label': 'nav_help' })),
+    );
 
     const tabbar = document.getElementById('tabbar');
     tabbar.replaceChildren(...NAV_ITEMS.map((item) => h('a', { class: 'tabbar__item', href: item.hash, 'data-nav': item.key },
@@ -2475,6 +2551,13 @@
       const label = t('exit_button');
       button.setAttribute('aria-label', label);
       button.title = label;
+    });
+    document.querySelectorAll('.js-help').forEach((link) => {
+      link.replaceChildren(icon('help'));
+      const label = t('help_button');
+      link.setAttribute('aria-label', label);
+      link.title = label;
+      link.setAttribute('href', helpHrefForRoute(state.route));
     });
     updateThemeStudio();
     const skip = document.getElementById('skip-link');
@@ -3012,6 +3095,7 @@
         h('p', { class: 'page-lead' }, tf('tasks_lead', { count: boot.examples.length })),
         h('div', { class: 'page-head__actions' },
           h('a', { class: 'button button--primary', href: '#/custom' }, icon('plus'), t('tasks_custom_cta')),
+          helpHowLink('tasks'),
         ),
       ),
       h('div', { class: 'toolbar' }, h('div', { class: 'search' }, icon('search'), searchInput)),
@@ -3138,6 +3222,7 @@
           topicChip(source.topic),
           h('h2', { class: 'page-title' }, mathText(source.title)),
         ),
+        helpHowLink('tasks'),
       ),
       statementNode,
       source.middleNode || null,
@@ -3417,10 +3502,13 @@
 
   function buildCustomModel(form, title, topicId, problemId) {
     const parsed = validateCustomForm(form);
+    const topicInfo = state.boot && state.boot.topics
+      ? state.boot.topics.find((item) => item.id === topicId)
+      : null;
     return {
       schema_version: '1',
       problem_id: problemId || newCustomProblemId(),
-      domain: 'mathematics',
+      domain: (topicInfo && topicInfo.domain) || 'mathematics',
       topic: topicId,
       level: 'school',
       language: state.lang,
@@ -3891,6 +3979,7 @@
         h('p', { class: 'eyebrow' }, t('similar_eyebrow')),
         h('h2', { class: 'page-title' }, t('similar_title')),
         h('p', { class: 'page-lead' }, t('similar_lead')),
+        helpHowLink('custom'),
       ),
       modeTabs('similar'),
       h('div', { class: 'card problem-toolbar' },
@@ -4406,6 +4495,7 @@
         h('p', { class: 'eyebrow' }, t('scenes_eyebrow')),
         h('h2', { class: 'page-title' }, t('scenes_title')),
         h('p', { class: 'page-lead' }, t('scenes_lead')),
+        helpHowLink('scenes'),
       ),
       modeTabs('scenes'),
       cards.length
@@ -4557,8 +4647,8 @@
     document.title = 'LUMEN — ' + t('custom_title');
     const mathTopics = boot.topics.filter((topic) => topic.input_schema);
 
-    const draft = state.customDraft;
-    if (draft) state.customDraft = null;
+    const draft = state.customDraft || state.customFormDraft;
+    if (state.customDraft) state.customDraft = null;
     const draftTopic = draft && mathTopics.some((topic) => topic.id === draft.topic) ? draft.topic : null;
     const form = {
       title: draft ? (draft.title || '') : '',
@@ -4594,6 +4684,8 @@
       class: 'lang-select',
       onChange: (event) => {
         form.topic = event.target.value;
+        state.custom = Object.assign({}, state.custom || { model: null, title: '' }, { topic: form.topic });
+        helpLink.setAttribute('href', '#/help/' + encodeURIComponent(customHelpSection()));
         drawTopicInfo();
         refreshDatalist();
         drawKnowns();
@@ -4797,6 +4889,14 @@
     function onChange() {
       notice = null;
       showAllErrors = false;
+      state.customFormDraft = {
+        title: form.title,
+        topic: form.topic,
+        knowns: form.knowns.map((known) => ({ symbol: known.symbol, value: known.value, unit: known.unit || '' })),
+        find: form.find,
+        equations: form.equations,
+        inequalities: form.inequalities,
+      };
       drawPreview();
       drawFieldErrors();
       drawStatus();
@@ -5047,6 +5147,7 @@
         const entry = { title: state.custom.title, topic: form.topic, model, savedAt: Date.now() };
         if (existingIndex >= 0) items[existingIndex] = entry; else items.push(entry);
         saveCustomProblems(items);
+        state.customFormDraft = null;
         window.location.hash = '#/custom/' + encodeURIComponent(model.problem_id);
       } catch (error) {
         notice = { kind: 'error', text: (error && error.message) || t('error_network') };
@@ -5066,11 +5167,13 @@
       window.location.hash = '#/custom/' + encodeURIComponent(item.model.problem_id);
     });
 
+    const helpLink = helpHowLink(customHelpSection());
     view.replaceChildren(h('div', { class: 'screen custom-screen' },
       h('header', { class: 'page-head' },
         h('p', { class: 'eyebrow' }, t('custom_eyebrow')),
         h('h2', { class: 'page-title' }, t('custom_title')),
         h('p', { class: 'page-lead' }, t('custom_lead')),
+        helpLink,
       ),
       modeTabs('formulas'),
       h('div', { class: 'custom-layout' },
@@ -5177,6 +5280,7 @@
       h('header', { class: 'page-head' },
         h('h2', { class: 'page-title' }, t('train_title')),
         h('p', { class: 'page-lead' }, t('train_lead')),
+        helpHowLink('train'),
       ),
       h('h3', { class: 'section-title-sm' }, t('train_pick_title')),
       h('p', { class: 'page-lead train-pick-lead' }, t('train_pick_lead')),
@@ -5525,6 +5629,7 @@
       h('header', { class: 'page-head' },
         h('h2', { class: 'page-title' }, t('concepts_title')),
         h('p', { class: 'page-lead' }, t('concepts_lead')),
+        helpHowLink('concepts'),
       ),
       chips,
       gridSlot,
@@ -5606,6 +5711,173 @@
     view.replaceChildren(content);
   }
 
+  /* Help / user guide */
+
+  function fetchHelpJson(url) {
+    return fetch(url).then((response) => {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    });
+  }
+
+  function mergeHelpValue(base, extra, lang) {
+    if (typeof extra === 'string') {
+      return base && typeof base === 'object' && !Array.isArray(base)
+        ? Object.assign({}, base, { [lang]: extra })
+        : base;
+    }
+    if (Array.isArray(extra)) {
+      if (!Array.isArray(base)) return base;
+      return base.map((item, index) => (index < extra.length ? mergeHelpValue(item, extra[index], lang) : item));
+    }
+    if (extra && typeof extra === 'object') {
+      if (!base || typeof base !== 'object' || Array.isArray(base)) return base;
+      const merged = Object.assign({}, base);
+      Object.keys(extra).forEach((key) => {
+        if (Object.prototype.hasOwnProperty.call(merged, key)) {
+          merged[key] = mergeHelpValue(merged[key], extra[key], lang);
+        }
+      });
+      return merged;
+    }
+    return base;
+  }
+
+  function applyHelpTranslations(data, lang, translations) {
+    if (!translations || !translations.sections) return data;
+    const sections = helpSections(data);
+    sections.forEach((section, index) => {
+      const extra = translations.sections[section.id];
+      if (extra) sections[index] = mergeHelpValue(section, extra, lang);
+    });
+    return data;
+  }
+
+  function loadHelp() {
+    if (state.helpData) return Promise.resolve(state.helpData);
+    if (!state.helpPromise) {
+      state.helpPromise = Promise.all([
+        fetchHelpJson('/help.json'),
+        fetchHelpJson('/help.uk.json').catch(() => null),
+        fetchHelpJson('/help.en.json').catch(() => null),
+      ])
+        .then(([data, uk, en]) => {
+          applyHelpTranslations(data, 'uk', uk);
+          applyHelpTranslations(data, 'en', en);
+          state.helpData = data;
+          return data;
+        })
+        .catch((error) => {
+          state.helpPromise = null;
+          throw error;
+        });
+    }
+    return state.helpPromise;
+  }
+
+  function helpSections(data) {
+    return data && Array.isArray(data.sections) ? data.sections : [];
+  }
+
+  function helpHowLink(sectionId, label) {
+    return h('a', { class: 'help-how', href: '#/help/' + encodeURIComponent(sectionId) },
+      icon('help'), h('span', null, label || t('help_how')));
+  }
+
+  function helpBlockNode(block) {
+    const parts = [];
+    if (block.heading) parts.push(h('h3', { class: 'help-block__heading' }, localized(block.heading)));
+    (block.paragraphs || []).forEach((text) => parts.push(h('p', { class: 'help-text' }, localized(text))));
+    if (block.steps && block.steps.length) {
+      parts.push(h('ol', { class: 'help-steps' }, block.steps.map((step) => h('li', null, localized(step)))));
+    }
+    if (block.bullets && block.bullets.length) {
+      parts.push(h('ul', { class: 'help-list' }, block.bullets.map((item) => h('li', null, localized(item)))));
+    }
+    if (block.note) parts.push(h('aside', { class: 'help-note' }, localized(block.note)));
+    return h('section', { class: 'help-block' }, ...parts);
+  }
+
+  function helpTocNode(sections, activeId) {
+    return h('nav', { class: 'help-toc', 'aria-label': t('help_toc_label') },
+      h('p', { class: 'help-toc__title' }, t('help_toc_label')),
+      h('ul', { class: 'help-toc__list' }, sections.map((section) => h('li', null,
+        h('a', {
+          class: 'help-toc__link' + (section.parent ? ' help-toc__link--sub' : ''),
+          href: '#/help/' + encodeURIComponent(section.id),
+          'aria-current': section.id === activeId ? 'page' : null,
+        }, localized(section.title))))));
+  }
+
+  function helpHubNode(sections) {
+    return h('div', { class: 'screen' },
+      h('header', { class: 'page-head' },
+        h('h2', { class: 'page-title' }, t('help_title')),
+        h('p', { class: 'page-lead' }, t('help_lead'))),
+      h('div', { class: 'help-grid' }, sections.map((section) =>
+        h('a', { class: 'card help-card', href: '#/help/' + encodeURIComponent(section.id) },
+          h('h3', { class: 'help-card__title' }, localized(section.title)),
+          h('p', { class: 'help-card__summary' }, localized(section.summary))))));
+  }
+
+  function helpSectionNode(sections, section) {
+    const index = sections.indexOf(section);
+    const prev = index > 0 ? sections[index - 1] : null;
+    const next = index >= 0 && index < sections.length - 1 ? sections[index + 1] : null;
+    const parent = section.parent ? sections.find((item) => item.id === section.parent) : null;
+    const see = (section.see || []).map((item) => {
+      const target = sections.find((candidate) => candidate.id === item.section);
+      if (!target) return null;
+      return h('li', null, h('a', { class: 'help-see__link', href: '#/help/' + encodeURIComponent(target.id) },
+        localized(item.label) || localized(target.title)));
+    }).filter(Boolean);
+    const actions = section.open && section.open.href
+      ? h('div', { class: 'help-actions' }, h('a', { class: 'button button--ghost', href: section.open.href },
+        localized(section.open.label) || t('help_open_block')))
+      : null;
+    const pager = (prev || next)
+      ? h('nav', { class: 'help-pager', 'aria-label': t('help_toc_label') },
+          prev ? h('a', { class: 'help-pager__link', href: '#/help/' + encodeURIComponent(prev.id), rel: 'prev', title: t('help_prev') },
+            icon('arrowLeft'), h('span', null, localized(prev.title))) : null,
+          next ? h('a', { class: 'help-pager__link help-pager__link--next', href: '#/help/' + encodeURIComponent(next.id), rel: 'next', title: t('help_next') },
+            h('span', null, localized(next.title)), icon('arrowRight')) : null)
+      : null;
+
+    return h('div', { class: 'screen' },
+      h('div', { class: 'help-layout' },
+        helpTocNode(sections, section.id),
+        h('article', { class: 'card help-body' },
+          h('ol', { class: 'help-crumbs' },
+            h('li', null, h('a', { href: '#/help' }, t('help_crumb'))),
+            parent ? h('li', null, h('a', { href: '#/help/' + encodeURIComponent(parent.id) }, localized(parent.title))) : null,
+            h('li', { 'aria-current': 'page' }, localized(section.title))),
+          h('h2', { class: 'page-title' }, localized(section.title)),
+          localized(section.lead) ? h('p', { class: 'page-lead' }, localized(section.lead)) : null,
+          (section.blocks || []).map(helpBlockNode),
+          see.length ? h('section', { class: 'help-see' },
+            h('p', { class: 'help-see__title' }, t('help_see_title')),
+            h('ul', { class: 'help-see__list' }, see)) : null,
+          actions,
+          pager)));
+  }
+
+  function renderHelp({ view, alive }, sectionId) {
+    document.title = 'LUMEN — ' + t('help_title');
+    view.replaceChildren(h('div', { class: 'screen' }, skeletonCard(4)));
+    loadHelp()
+      .then((data) => {
+        if (!alive()) return;
+        const sections = helpSections(data);
+        const section = sectionId ? sections.find((item) => item.id === sectionId) : null;
+        view.replaceChildren(section ? helpSectionNode(sections, section) : helpHubNode(sections));
+        window.scrollTo(0, 0);
+      })
+      .catch((error) => {
+        if (!alive()) return;
+        view.replaceChildren(errorCard(error, () => renderRoute()));
+      });
+  }
+
   function renderNotFound({ view }, message) {
     document.title = 'LUMEN — ' + t('not_found_title');
     view.replaceChildren(h('div', { class: 'screen' },
@@ -5672,6 +5944,12 @@
         break;
       case 'concept':
         renderConceptScreen(ctx, route.id);
+        break;
+      case 'help':
+        renderHelp(ctx, '');
+        break;
+      case 'helpSection':
+        renderHelp(ctx, route.id);
         break;
       default:
         renderNotFound(ctx);

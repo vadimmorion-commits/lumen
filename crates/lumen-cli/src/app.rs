@@ -34,6 +34,9 @@ const MAX_BODY_BYTES: usize = 256 * 1024;
 const INDEX_HTML: &str = include_str!("../../../ui/index.html");
 const STYLES_CSS: &str = include_str!("../../../ui/styles.css");
 const APP_JS: &str = include_str!("../../../ui/app.js");
+const HELP_JSON: &str = include_str!("../../../ui/help.json");
+const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
+const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
 const TOPIC_ORDER: [&str; 21] = [
@@ -182,6 +185,19 @@ fn topic_label(topic: &str) -> JsonValue {
         }
         "electricity" => json!({"ru": "Электричество", "uk": "Електрика", "en": "Electricity"}),
         "optics" => json!({"ru": "Оптика", "uk": "Оптика", "en": "Optics"}),
+        "magnetism" => json!({"ru": "Магнетизм", "uk": "Магнетизм", "en": "Magnetism"}),
+        "waves" => json!({"ru": "Волны", "uk": "Хвилі", "en": "Waves"}),
+        "quantum" => {
+            json!({"ru": "Квантовая физика", "uk": "Квантова фізика", "en": "Quantum physics"})
+        }
+        "particles" => {
+            json!({"ru": "Физика частиц", "uk": "Фізика частинок", "en": "Particle physics"})
+        }
+        "relativity" => json!({
+            "ru": "Теория относительности",
+            "uk": "Теорія відносності",
+            "en": "Relativity"
+        }),
         "mole" => json!({"ru": "Количество вещества", "uk": "Кількість речовини", "en": "Amount of substance"}),
         "solutions" => json!({"ru": "Растворы", "uk": "Розчини", "en": "Solutions"}),
         "stoichiometry" => {
@@ -191,6 +207,31 @@ fn topic_label(topic: &str) -> JsonValue {
         "classes" => {
             json!({"ru": "Классы веществ", "uk": "Класи речовин", "en": "Classes of substances"})
         }
+        "acids_bases" => json!({
+            "ru": "Кислоты и основания",
+            "uk": "Кислоти й основи",
+            "en": "Acids and bases"
+        }),
+        "atomic_structure" => json!({
+            "ru": "Строение атома",
+            "uk": "Будова атома",
+            "en": "Atomic structure"
+        }),
+        "electrochemistry" => json!({
+            "ru": "Электрохимия",
+            "uk": "Електрохімія",
+            "en": "Electrochemistry"
+        }),
+        "organic" => json!({
+            "ru": "Органическая химия",
+            "uk": "Органічна хімія",
+            "en": "Organic chemistry"
+        }),
+        "thermochemistry" => json!({
+            "ru": "Термохимия",
+            "uk": "Термохімія",
+            "en": "Thermochemistry"
+        }),
         other => json!({"ru": other, "uk": other, "en": other}),
     }
 }
@@ -981,6 +1022,18 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
         ("GET", "/app.js") => ApiResponse::ok(
             "text/javascript; charset=utf-8",
             APP_JS.as_bytes().to_vec(),
+        ),
+        ("GET", "/help.json") => ApiResponse::ok(
+            "application/json; charset=utf-8",
+            HELP_JSON.as_bytes().to_vec(),
+        ),
+        ("GET", "/help.uk.json") => ApiResponse::ok(
+            "application/json; charset=utf-8",
+            HELP_UK_JSON.as_bytes().to_vec(),
+        ),
+        ("GET", "/help.en.json") => ApiResponse::ok(
+            "application/json; charset=utf-8",
+            HELP_EN_JSON.as_bytes().to_vec(),
         ),
         ("GET", "/favicon.svg") => ApiResponse::ok(
             "image/svg+xml; charset=utf-8",
