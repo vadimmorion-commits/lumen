@@ -9,6 +9,8 @@ use lumen_knowledge::{
 };
 use serde::{Deserialize, Serialize};
 
+pub mod symbols;
+
 pub const DEPTHS: [&str; 3] = ["short", "detailed", "deep"];
 pub const ANGLES: [&str; 6] = ["standard", "plain", "why", "visual", "dimension", "reverse"];
 
@@ -867,7 +869,7 @@ fn build_step_explanation(
     }
     dedup(&mut missing);
 
-    StepExplanation {
+    let mut explanation = StepExplanation {
         step_id: step.step_id,
         rule_id: step.rule_id.clone(),
         operation: step.operation.clone(),
@@ -882,6 +884,90 @@ fn build_step_explanation(
         angle_text,
         angle_fallback,
         angles_available,
+    };
+    let display_symbols = display_symbols_for_step(problem, step, rule);
+    prettify_explanation(&mut explanation, &display_symbols, language);
+    explanation
+}
+
+fn display_symbols_for_step(
+    problem: Option<&ProblemModel>,
+    step: &Step,
+    rule: Option<&Rule>,
+) -> BTreeSet<String> {
+    let mut symbols: BTreeSet<String> = BTreeSet::new();
+    if let Some(rule) = rule {
+        for item in rule.inputs.iter().chain(rule.outputs.iter()) {
+            if !item.symbol.trim().is_empty() {
+                symbols.insert(item.symbol.clone());
+            }
+        }
+    }
+    for symbol in &step.inputs {
+        let symbol = symbol.trim();
+        if !symbol.is_empty() && !symbol.contains(char::is_whitespace) {
+            symbols.insert(symbol.to_string());
+        }
+    }
+    if let Some(result) = &step.result {
+        if !result.symbol.trim().is_empty() {
+            symbols.insert(result.symbol.trim().to_string());
+        }
+    }
+    if let Some(problem) = problem {
+        for item in &problem.knowns {
+            symbols.insert(item.symbol.trim().to_string());
+        }
+        for item in &problem.unknowns {
+            symbols.insert(item.symbol.trim().to_string());
+        }
+        for symbol in &problem.requested_outputs {
+            symbols.insert(symbol.trim().to_string());
+        }
+    }
+    symbols.retain(|symbol| !symbol.is_empty());
+    symbols
+}
+
+fn prettify_explanation(
+    explanation: &mut StepExplanation,
+    display: &BTreeSet<String>,
+    language: &str,
+) {
+    explanation.title = symbols::prettify_prose(&explanation.title, language, display);
+    explanation.short = symbols::prettify_prose(&explanation.short, language, display);
+    explanation.detailed.what =
+        symbols::prettify_prose(&explanation.detailed.what, language, display);
+    explanation.detailed.why =
+        symbols::prettify_prose(&explanation.detailed.why, language, display);
+    explanation.detailed.formula = symbols::prettify_formula(&explanation.detailed.formula, display);
+    explanation.detailed.substitution =
+        symbols::prettify_prose(&explanation.detailed.substitution, language, display);
+    explanation.detailed.result =
+        symbols::prettify_prose(&explanation.detailed.result, language, display);
+    explanation.detailed.warnings =
+        symbols::prettify_prose(&explanation.detailed.warnings, language, display);
+    explanation.deep.intro =
+        symbols::prettify_prose(&explanation.deep.intro, language, display);
+    for micro_step in &mut explanation.deep.micro_steps {
+        *micro_step = symbols::prettify_prose(micro_step, language, display);
+    }
+    if let Some(text) = &mut explanation.angle_text {
+        *text = symbols::prettify_prose(text, language, display);
+    }
+    for notice in &mut explanation.missing {
+        *notice = symbols::prettify_prose(notice, language, display);
+    }
+}
+
+fn prettify_concept_ref(item: &mut ConceptRef) {
+    item.title = symbols::prettify_concept(&item.title);
+    item.definition = symbols::prettify_concept(&item.definition);
+    for example in &mut item.examples {
+        *example = symbols::prettify_concept(example);
+    }
+    for prerequisite in &mut item.prerequisites {
+        *prerequisite = symbols::prettify_concept(prerequisite);
     }
 }
 
@@ -1018,13 +1104,15 @@ fn concept_ref(concept: &Concept, loc: &mut Localizer, with_examples: bool) -> C
     } else {
         Vec::new()
     };
-    ConceptRef {
+    let mut item = ConceptRef {
         id: concept.id.clone(),
         title,
         definition,
         examples,
         prerequisites: concept.prerequisites.clone(),
-    }
+    };
+    prettify_concept_ref(&mut item);
+    item
 }
 
 fn collect_prerequisites(
@@ -1195,21 +1283,35 @@ pub fn explain_concept(
     }
     let mut missing = loc.missing.clone();
     dedup(&mut missing);
-    Some(ConceptExplanation {
+    let mut explanation = ConceptExplanation {
         concept_id: concept.id.clone(),
         topic: concept.topic.clone(),
-        title,
-        definition,
-        examples,
+        title: symbols::prettify_concept(&title),
+        definition: symbols::prettify_concept(&definition),
+        examples: examples
+            .iter()
+            .map(|example| symbols::prettify_concept(example))
+            .collect(),
         prerequisites,
         related,
         used_by_rules: concept.rule_ids.clone(),
-        missing,
+        missing: missing
+            .iter()
+            .map(|notice| symbols::prettify_concept(notice))
+            .collect(),
         angle: angle_name,
-        angle_text,
+        angle_text: angle_text.as_deref().map(symbols::prettify_concept),
         angle_fallback,
         angles_available,
-    })
+    };
+    prettify_concept_refs(&mut explanation.related);
+    Some(explanation)
+}
+
+fn prettify_concept_refs(items: &mut [ConceptRef]) {
+    for item in items {
+        prettify_concept_ref(item);
+    }
 }
 
 fn normalize_answer_text(text: &str) -> String {

@@ -111,9 +111,9 @@
       "topic": "trigonometry",
       "title": {"ru": "Соотношения в прямоугольном треугольнике", "uk": "Співвідношення в прямокутному трикутнику", "en": "Right triangle relations"},
       "definition": {
-        "ru": "В прямоугольном треугольнике синус, косинус и тангенс острого угла — это отношения сторон; острые углы дополняют друг друга до 90°, а основное тождество sin²a + cos²a = 1 связывает синус и косинус одного угла.",
-        "uk": "У прямокутному трикутнику синус, косинус і тангенс гострого кута — це відношення сторін; гострі кути доповнюють один одного до 90°, а основна тотожність sin²a + cos²a = 1 пов'язує синус і косинус одного кута.",
-        "en": "In a right triangle sine, cosine and tangent of an acute angle are side ratios; the acute angles add up to 90°, and the identity sin²a + cos²a = 1 links sine and cosine of one angle."
+        "ru": "В прямоугольном треугольнике синус, косинус и тангенс острого угла — это отношения сторон; острые углы дополняют друг друга до 90°, а основное тождество sin²α + cos²α = 1 связывает синус и косинус одного угла.",
+        "uk": "У прямокутному трикутнику синус, косинус і тангенс гострого кута — це відношення сторін; гострі кути доповнюють один одного до 90°, а основна тотожність sin²α + cos²α = 1 пов'язує синус і косинус одного кута.",
+        "en": "In a right triangle sine, cosine and tangent of an acute angle are side ratios; the acute angles add up to 90°, and the identity sin²α + cos²α = 1 links sine and cosine of one angle."
       },
       "examples": [
         {"ru": "sin_a = 3/5 → cos_a = 4/5; гипотенуза 10 и sin_a = 1/2 → катет 5", "uk": "sin_a = 3/5 → cos_a = 4/5; гіпотенуза 10 і sin_a = 1/2 → катет 5", "en": "sin_a = 3/5 → cos_a = 4/5; hypotenuse 10 and sin_a = 1/2 → leg 5"}
@@ -187,9 +187,9 @@
       "topic": "word_problems",
       "title": {"ru": "Задачи на смеси и растворы", "uk": "Задачі на суміші та розчини", "en": "Mixture and solution problems"},
       "definition": {
-        "ru": "Концентрация — это процентное содержание вещества в растворе: c = m_вещества · 100 / m_раствора. При разбавлении количество вещества сохраняется, поэтому c2 = c1 · m1 / m2.",
-        "uk": "Концентрація — це відсотковий вміст речовини в розчині: c = m_речовини · 100 / m_розчину. При розбавленні кількість речовини зберігається, тому c2 = c1 · m1 / m2.",
-        "en": "Concentration is the percentage of solute in a solution: c = solute · 100 / solution. On dilution the amount of solute is conserved, so c2 = c1 · m1 / m2."
+        "ru": "Концентрация — это процентное содержание вещества в растворе: c = m₁ · 100 / m₂. При разбавлении количество вещества сохраняется, поэтому c₂ = c₁ · m₁ / m₂.",
+        "uk": "Концентрація — це відсотковий вміст речовини в розчині: c = m₁ · 100 / m₂. При розбавленні кількість речовини зберігається, тому c₂ = c₁ · m₁ / m₂.",
+        "en": "Concentration is the percentage of solute in a solution: c = m₁ · 100 / m₂. On dilution the amount of solute is conserved, so c₂ = c₁ · m₁ / m₂."
       },
       "examples": [
         {"ru": "30 г соли в 200 г раствора → 15%; 20% · 300 г разбавили до 600 г → 10%", "uk": "30 г солі в 200 г розчину → 15%; 20% · 300 г розбавили до 600 г → 10%", "en": "30 g salt in 200 g solution → 15%; 20% · 300 g diluted to 600 g → 10%"}

@@ -12,32 +12,35 @@
       "topic": "sequences",
       "title": {"ru": "Знаменатель геометрической прогрессии", "uk": "Знаменник геометричної прогресії", "en": "Ratio of a geometric progression"},
       "short": {
-        "ru": "Знаменатель равен отношению следующего члена к предыдущему: q = b_next / b_current.",
-        "uk": "Знаменник дорівнює відношенню наступного члена до попереднього: q = b_next / b_current.",
-        "en": "The ratio equals the next term divided by the previous one: q = b_next / b_current."
+        "ru": "Знаменатель прогрессии — это следующее число, делённое на предыдущее: {b_next} / {b_current}.",
+        "uk": "Знаменник прогресії — це наступне число, поділене на попереднє: {b_next} / {b_current}.",
+        "en": "The ratio of a progression is the next term divided by the previous one: {b_next} / {b_current}."
       },
       "detailed": {
         "what": {
-          "ru": "Находим знаменатель q по двум соседним членам прогрессии b_next и b_current.",
-          "uk": "Знаходимо знаменник q за двома сусідніми членами прогресії b_next і b_current.",
-          "en": "We find the ratio q from two consecutive terms b_next and b_current."
+          "ru": "Находим знаменатель q: делим следующий член {b_next} на предыдущий {b_current} и получаем {result_value}.",
+          "uk": "Знаходимо знаменник q: ділимо наступний член {b_next} на попередній {b_current} й отримуємо {result_value}.",
+          "en": "We find the ratio q: divide the next term {b_next} by the previous term {b_current} and get {result_value}."
         },
         "why": {
           "ru": "В геометрической прогрессии каждый следующий член получается из предыдущего умножением на одно и то же число q, поэтому q — это частное b_next / b_current.",
           "uk": "У геометричній прогресії кожен наступний член отримують із попереднього множенням на одне й те саме число q, тому q — це частка b_next / b_current.",
           "en": "In a geometric progression each term is the previous one multiplied by the same number q, so q is the quotient b_next / b_current."
         },
-        "formula": "q = b_next / b_current"
+        "formula": "q = b_next / b_current",
+        "substitution": "q = {b_next} / {b_current} = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Знаменатель прогрессии считается по формуле q = b_next / b_current.",
-          "uk": "Знаменник прогресії обчислюється за формулою q = b_next / b_current.",
-          "en": "The ratio of a progression follows q = b_next / b_current."
+          "ru": "В геометрической прогрессии каждый следующий член больше или меньше предыдущего в одно и то же число раз. Это число q и есть знаменатель: делим следующий член на предыдущий.",
+          "uk": "У геометричній прогресії кожен наступний член більший або менший за попередній в одну й ту саму кількість разів. Це число q і є знаменником: ділимо наступний член на попередній.",
+          "en": "In a geometric progression each term is the previous one multiplied by the same number. That number q is the ratio: divide the next term by the previous one."
         },
         "micro_steps": [
-          {"ru": "Делим следующий член на предыдущий: b_next / b_current.", "uk": "Ділимо наступний член на попередній: b_next / b_current.", "en": "Divide the next term by the previous one: b_next / b_current."},
-          {"ru": "Предыдущий член не может быть нулём.", "uk": "Попередній член не може бути нулем.", "en": "The previous term cannot be zero."}
+          {"ru": "Берём два соседних члена: {b_current} и {b_next}.", "uk": "Беремо два сусідні члени: {b_current} і {b_next}.", "en": "Take two consecutive terms: {b_current} and {b_next}."},
+          {"ru": "Делим следующий на предыдущий: {b_next} / {b_current} = {result_value}.", "uk": "Ділимо наступний на попередній: {b_next} / {b_current} = {result_value}.", "en": "Divide the next term by the previous one: {b_next} / {b_current} = {result_value}."},
+          {"ru": "Проверка: {b_current} · {result_value} снова даёт {b_next}.", "uk": "Перевірка: {b_current} · {result_value} знову дає {b_next}.", "en": "Check: {b_current} · {result_value} gives {b_next} again."}
         ]
       },
       "angles": {
@@ -54,32 +57,35 @@
       "topic": "sequences",
       "title": {"ru": "Следующий член геометрической прогрессии", "uk": "Наступний член геометричної прогресії", "en": "Next term of a geometric progression"},
       "short": {
-        "ru": "Следующий член равен предыдущему, умноженному на знаменатель: next_term = term * ratio.",
-        "uk": "Наступний член дорівнює попередньому, помноженому на знаменник: next_term = term * ratio.",
-        "en": "The next term is the previous term multiplied by the ratio: next_term = term * ratio."
+        "ru": "Следующий член получаем умножением текущего {term} на знаменатель {ratio}.",
+        "uk": "Наступний член отримуємо множенням поточного {term} на знаменник {ratio}.",
+        "en": "Get the next term by multiplying the current term {term} by the ratio {ratio}."
       },
       "detailed": {
         "what": {
-          "ru": "Находим следующий член прогрессии next_term по текущему term и знаменателю ratio.",
-          "uk": "Знаходимо наступний член прогресії next_term за поточним term і знаменником ratio.",
-          "en": "We find the next term next_term from the current term term and the ratio ratio."
+          "ru": "Находим следующий член прогрессии: умножаем {term} на знаменатель {ratio} и получаем {result_value}.",
+          "uk": "Знаходимо наступний член прогресії: множимо {term} на знаменник {ratio} й отримуємо {result_value}.",
+          "en": "We find the next term of the progression: multiply {term} by the ratio {ratio} and get {result_value}."
         },
         "why": {
           "ru": "Это определяющее свойство геометрической прогрессии: b_(n+1) = b_n · q.",
           "uk": "Це визначальна властивість геометричної прогресії: b_(n+1) = b_n · q.",
           "en": "This is the defining property of a geometric progression: b_(n+1) = b_n · q."
         },
-        "formula": "next_term = term * ratio"
+        "formula": "next_term = term * ratio",
+        "substitution": "next_term = {term} · {ratio} = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Следующий член считается по формуле next_term = term * ratio.",
-          "uk": "Наступний член обчислюється за формулою next_term = term * ratio.",
-          "en": "The next term follows next_term = term * ratio."
+          "ru": "Каждый следующий член геометрической прогрессии получается из предыдущего умножением на знаменатель q: bₙ₊₁ = bₙ · q.",
+          "uk": "Кожен наступний член геометричної прогресії отримуємо з попереднього множенням на знаменник q: bₙ₊₁ = bₙ · q.",
+          "en": "Each next term of a geometric progression is the previous one multiplied by the ratio q: bₙ₊₁ = bₙ · q."
         },
         "micro_steps": [
-          {"ru": "Умножаем текущий член на знаменатель.", "uk": "Множимо поточний член на знаменник.", "en": "Multiply the current term by the ratio."},
-          {"ru": "Если ratio > 1, прогрессия растёт; если 0 < ratio < 1 — убывает.", "uk": "Якщо ratio > 1, прогресія зростає; якщо 0 < ratio < 1 — спадає.", "en": "If ratio > 1 the progression grows; if 0 < ratio < 1 it decreases."}
+          {"ru": "Текущий член: {term}, знаменатель: {ratio}.", "uk": "Поточний член: {term}, знаменник: {ratio}.", "en": "Current term: {term}, ratio: {ratio}."},
+          {"ru": "Умножаем: {term} · {ratio} = {result_value}.", "uk": "Множимо: {term} · {ratio} = {result_value}.", "en": "Multiply: {term} · {ratio} = {result_value}."},
+          {"ru": "Если знаменатель больше 1, прогрессия растёт; если между 0 и 1 — убывает.", "uk": "Якщо знаменник більший за 1, прогресія зростає; якщо між 0 і 1 — спадає.", "en": "If the ratio is greater than 1 the progression grows; if it is between 0 and 1 it decreases."}
         ]
       },
       "angles": {
@@ -96,32 +102,35 @@
       "topic": "sequences",
       "title": {"ru": "Сумма бесконечно убывающей геометрической прогрессии", "uk": "Сума нескінченно спадної геометричної прогресії", "en": "Sum of an infinite geometric series"},
       "short": {
-        "ru": "При |q| < 1 сумма прогрессии S = b_1 / (1 - q).",
-        "uk": "При |q| < 1 сума прогресії S = b_1 / (1 - q).",
-        "en": "For |q| < 1 the sum is S = b_1 / (1 - q)."
+        "ru": "При |q| < 1 сумма бесконечной прогрессии: первый член {b_1} делим на (1 − {q}).",
+        "uk": "При |q| < 1 сума нескінченної прогресії: перший член {b_1} ділимо на (1 − {q}).",
+        "en": "For |q| < 1 the infinite sum: divide the first term {b_1} by (1 − {q})."
       },
       "detailed": {
         "what": {
-          "ru": "Находим сумму бесконечной геометрической прогрессии с первым членом b_1 и знаменателем q.",
-          "uk": "Знаходимо суму нескінченної геометричної прогресії з першим членом b_1 і знаменником q.",
-          "en": "We find the sum of an infinite geometric progression with first term b_1 and ratio q."
+          "ru": "Находим сумму бесконечной геометрической прогрессии с первым членом {b_1} и знаменателем {q}: делим {b_1} на (1 − {q}) и получаем {result_value}.",
+          "uk": "Знаходимо суму нескінченної геометричної прогресії з першим членом {b_1} і знаменником {q}: ділимо {b_1} на (1 − {q}) й отримуємо {result_value}.",
+          "en": "We find the sum of an infinite geometric progression with first term {b_1} and ratio {q}: divide {b_1} by (1 − {q}) and get {result_value}."
         },
         "why": {
           "ru": "При |q| < 1 члены становятся всё меньше и их сумма перестаёт расти; предельная формула S = b_1 / (1 - q).",
           "uk": "При |q| < 1 члени стають усе меншими й їхня сума перестає зростати; гранична формула S = b_1 / (1 - q).",
           "en": "For |q| < 1 the terms shrink and the running sum stops growing; the limiting formula is S = b_1 / (1 - q)."
         },
-        "formula": "S = b_1 / (1 - q)"
+        "formula": "S = b_1 / (1 - q)",
+        "substitution": "S = {b_1} / (1 − {q}) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Сумма бесконечной прогрессии считается по формуле S = b_1 / (1 - q).",
-          "uk": "Сума нескінченної прогресії обчислюється за формулою S = b_1 / (1 - q).",
-          "en": "The infinite sum follows S = b_1 / (1 - q)."
+          "ru": "Бесконечная убывающая геометрическая прогрессия сходится при |q| < 1. Её сумма равна первому члену, делённому на (1 − q).",
+          "uk": "Нескінченна спадна геометрична прогресія збігається при |q| < 1. Її сума дорівнює першому члену, поділеному на (1 − q).",
+          "en": "An infinite decreasing geometric progression converges for |q| < 1. Its sum is the first term divided by (1 − q)."
         },
         "micro_steps": [
-          {"ru": "Проверяем условие сходимости: |q| < 1, то есть -1 < q < 1.", "uk": "Перевіряємо умову збіжності: |q| < 1, тобто -1 < q < 1.", "en": "Check convergence: |q| < 1, that is -1 < q < 1."},
-          {"ru": "Делим первый член на (1 - q).", "uk": "Ділимо перший член на (1 - q).", "en": "Divide the first term by (1 - q)."}
+          {"ru": "Проверяем условие сходимости: |q| < 1, здесь q = {q}.", "uk": "Перевіряємо умову збіжності: |q| < 1, тут q = {q}.", "en": "Check convergence: |q| < 1, here q = {q}."},
+          {"ru": "Считаем знаменатель: 1 − {q}.", "uk": "Обчислюємо знаменник: 1 − {q}.", "en": "Compute the denominator: 1 − {q}."},
+          {"ru": "Делим первый член на этот знаменатель: {b_1} / (1 − {q}) = {result_value}.", "uk": "Ділимо перший член на цей знаменник: {b_1} / (1 − {q}) = {result_value}.", "en": "Divide the first term by this denominator: {b_1} / (1 − {q}) = {result_value}."}
         ]
       },
       "angles": {
@@ -143,32 +152,35 @@
       "topic": "sequences",
       "title": {"ru": "Среднее геометрическое", "uk": "Середнє геометричне", "en": "Geometric mean"},
       "short": {
-        "ru": "Средний член прогрессии по двум соседним: mid = sqrt(first * third).",
-        "uk": "Середній член прогресії за двома сусідніми: mid = sqrt(first * third).",
-        "en": "The middle term from two neighbours: mid = sqrt(first * third)."
+        "ru": "Средний член прогрессии — корень из произведения соседних: √({first} · {third}).",
+        "uk": "Середній член прогресії — корінь із добутку сусідніх: √({first} · {third}).",
+        "en": "The middle term of a progression is the root of the neighbours' product: √({first} · {third})."
       },
       "detailed": {
         "what": {
-          "ru": "Находим средний член геометрической прогрессии mid по первому first и третьему third членам.",
-          "uk": "Знаходимо середній член геометричної прогресії mid за першим first і третім third членами.",
-          "en": "We find the middle term mid of a geometric progression from the first term first and the third term third."
+          "ru": "Находим средний член геометрической прогрессии по первому члену {first} и третьему {third}: перемножаем их и извлекаем корень — получаем {result_value}.",
+          "uk": "Знаходимо середній член геометричної прогресії за першим членом {first} і третім {third}: перемножуємо їх і добуваємо корінь — отримуємо {result_value}.",
+          "en": "We find the middle term of a geometric progression from the first term {first} and the third term {third}: multiply them and take the root — we get {result_value}."
         },
         "why": {
           "ru": "Квадрат среднего члена равен произведению соседних: mid ^ 2 = first · third, поэтому mid — корень из произведения.",
           "uk": "Квадрат середнього члена дорівнює добутку сусідніх: mid ^ 2 = first · third, тому mid — корінь із добутку.",
-          "en": "The square of the middle term equals the product of its neighbours: mid ^ 2 = first · third, so mid is the square root of the product."
+          "en": "The square of the middle term equals the product of its neighbours: b₂ ^ 2 = b₁ · b₃, so b₂ is the square root of the product."
         },
-        "formula": "mid = sqrt(first * third)"
+        "formula": "mid = sqrt(first * third)",
+        "substitution": "mid = √({first} · {third}) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Среднее геометрическое считается по формуле mid = sqrt(first * third).",
-          "uk": "Середнє геометричне обчислюється за формулою mid = sqrt(first * third).",
-          "en": "The geometric mean follows mid = sqrt(first * third)."
+          "ru": "Средний член геометрической прогрессии — среднее геометрическое соседних: его квадрат равен произведению соседних членов.",
+          "uk": "Середній член геометричної прогресії — середнє геометричне сусідніх: його квадрат дорівнює добутку сусідніх членів.",
+          "en": "The middle term of a geometric progression is the geometric mean of its neighbours: its square equals the product of the neighbouring terms."
         },
         "micro_steps": [
-          {"ru": "Перемножаем соседние члены: first · third.", "uk": "Перемножуємо сусідні члени: first · third.", "en": "Multiply the neighbouring terms: first · third."},
-          {"ru": "Извлекаем квадратный корень — получаем mid.", "uk": "Добуваємо квадратний корінь — отримуємо mid.", "en": "Take the square root to get mid."}
+          {"ru": "Перемножаем соседние члены: {first} · {third}.", "uk": "Перемножуємо сусідні члени: {first} · {third}.", "en": "Multiply the neighbouring terms: {first} · {third}."},
+          {"ru": "Извлекаем квадратный корень: √({first} · {third}) = {result_value}.", "uk": "Добуваємо квадратний корінь: √({first} · {third}) = {result_value}.", "en": "Take the square root: √({first} · {third}) = {result_value}."},
+          {"ru": "Проверка: {result_value} · {result_value} снова даёт {first} · {third}.", "uk": "Перевірка: {result_value} · {result_value} знову дає {first} · {third}.", "en": "Check: {result_value} · {result_value} gives {first} · {third} again."}
         ]
       },
       "angles": {
@@ -185,33 +197,35 @@
       "topic": "sequences",
       "title": {"ru": "n-й член геометрической прогрессии", "uk": "n-й член геометричної прогресії", "en": "n-th term of a geometric progression"},
       "short": {
-        "ru": "Любой член геометрической прогрессии: b_n = b_1 · q^(n − 1).",
-        "uk": "Будь-який член геометричної прогресії: b_n = b_1 · q^(n − 1).",
-        "en": "Any term of a geometric progression: b_n = b_1 · q^(n − 1)."
+        "ru": "n-й член геометрической прогрессии: первый член {b_1} умножаем на знаменатель {q} в степени n − 1.",
+        "uk": "n-й член геометричної прогресії: перший член {b_1} множимо на знаменник {q} у степені n − 1.",
+        "en": "The n-th term of a geometric progression: multiply the first term {b_1} by the ratio {q} raised to n − 1."
       },
       "detailed": {
         "what": {
-          "ru": "Находим член b_n по первому члену b_1, знаменателю q и номеру n.",
-          "uk": "Знаходимо член b_n за першим членом b_1, знаменником q і номером n.",
-          "en": "We find the term b_n from the first term b_1, the ratio q and the index n."
+          "ru": "Находим член b_n по первому члену {b_1}, знаменателю {q} и номеру {n}: возводим {q} в степень {n} − 1 и умножаем на {b_1} — получаем {result_value}.",
+          "uk": "Знаходимо член b_n за першим членом {b_1}, знаменником {q} і номером {n}: підносимо {q} до степеня {n} − 1 і множимо на {b_1} — отримуємо {result_value}.",
+          "en": "We find the term b_n from the first term {b_1}, the ratio {q} and the index {n}: raise {q} to the power {n} − 1 and multiply by {b_1} — we get {result_value}."
         },
         "why": {
           "ru": "Каждый следующий член получается умножением предыдущего на q, поэтому до n-го члена нужно сделать n − 1 умножений: b_n = b_1 · q^(n − 1).",
           "uk": "Кожен наступний член отримують множенням попереднього на q, тому до n-го члена потрібно зробити n − 1 множень: b_n = b_1 · q^(n − 1).",
           "en": "Each term is the previous one multiplied by q, so reaching the n-th term takes n − 1 multiplications: b_n = b_1 · q^(n − 1)."
         },
-        "formula": "b_n = b_1 * q ^ (n - 1)"
+        "formula": "b_n = b_1 * q ^ (n - 1)",
+        "substitution": "b_n = {b_1} · {q} ^ ({n} − 1) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "n-й член геометрической прогрессии считается по формуле b_n = b_1 * q ^ (n - 1).",
-          "uk": "n-й член геометричної прогресії обчислюється за формулою b_n = b_1 * q ^ (n - 1).",
-          "en": "The n-th term of a geometric progression follows b_n = b_1 * q ^ (n - 1)."
+          "ru": "Чтобы получить n-й член, первый член умножают на знаменатель n − 1 раз: bₙ = b₁ · q^(n − 1).",
+          "uk": "Щоб отримати n-й член, перший член множать на знаменник n − 1 разів: bₙ = b₁ · q^(n − 1).",
+          "en": "To get the n-th term, multiply the first term by the ratio n − 1 times: bₙ = b₁ · q^(n − 1)."
         },
         "micro_steps": [
-          {"ru": "Берём первый член b_1.", "uk": "Беремо перший член b_1.", "en": "Take the first term b_1."},
-          {"ru": "Возводим знаменатель в степень n − 1.", "uk": "Підносимо знаменник до степеня n − 1.", "en": "Raise the ratio to the power n − 1."},
-          {"ru": "Перемножаем — получаем b_n. Обратно: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1.", "uk": "Перемножуємо — отримуємо b_n. Назад: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1.", "en": "Multiply to get b_n. Inversely: q = (b_n / b_1)^(1/(n − 1)), n = log(b_n / b_1) / log q + 1."}
+          {"ru": "Первый член: {b_1}, знаменатель: {q}, номер: {n}.", "uk": "Перший член: {b_1}, знаменник: {q}, номер: {n}.", "en": "First term: {b_1}, ratio: {q}, index: {n}."},
+          {"ru": "Показатель степени: {n} − 1.", "uk": "Показник степеня: {n} − 1.", "en": "Exponent: {n} − 1."},
+          {"ru": "Умножаем: {b_1} · {q} ^ ({n} − 1) = {result_value}.", "uk": "Множимо: {b_1} · {q} ^ ({n} − 1) = {result_value}.", "en": "Multiply: {b_1} · {q} ^ ({n} − 1) = {result_value}."}
         ]
       },
       "angles": {
@@ -228,33 +242,35 @@
       "topic": "sequences",
       "title": {"ru": "Сумма первых n членов геометрической прогрессии", "uk": "Сума перших n членів геометричної прогресії", "en": "Sum of the first n terms of a geometric progression"},
       "short": {
-        "ru": "Сумма первых n членов: S_n = (b_n · q − b_1) / (q − 1).",
-        "uk": "Сума перших n членів: S_n = (b_n · q − b_1) / (q − 1).",
-        "en": "The sum of the first n terms: S_n = (b_n · q − b_1) / (q − 1)."
+        "ru": "Сумма первых n членов: (b_n · q − b_1) / (q − 1) — подставляем {b_1}, {b_n} и {q}.",
+        "uk": "Сума перших n членів: (b_n · q − b_1) / (q − 1) — підставляємо {b_1}, {b_n} і {q}.",
+        "en": "Sum of the first n terms: (b_n · q − b_1) / (q − 1) — substitute {b_1}, {b_n} and {q}."
       },
       "detailed": {
         "what": {
-          "ru": "Находим сумму S_n по первому члену b_1, последнему члену b_n и знаменателю q.",
-          "uk": "Знаходимо суму S_n за першим членом b_1, останнім членом b_n і знаменником q.",
-          "en": "We find the sum S_n from the first term b_1, the last term b_n and the ratio q."
+          "ru": "Находим сумму первых n членов по первому члену {b_1}, последнему члену {b_n} и знаменателю {q}: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}.",
+          "uk": "Знаходимо суму перших n членів за першим членом {b_1}, останнім членом {b_n} і знаменником {q}: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}.",
+          "en": "We find the sum of the first n terms from the first term {b_1}, the last term {b_n} and the ratio {q}: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}."
         },
         "why": {
-          "ru": "Если умножить сумму S = b_1 + b_2 + … + b_n на q и вычесть S, все средние члены сократятся и останется b_n · q − b_1; отсюда S_n = (b_n · q − b_1) / (q − 1). Это равно b_1 · (q^n − 1) / (q − 1).",
-          "uk": "Якщо помножити суму S = b_1 + b_2 + … + b_n на q і відняти S, усі середні члени скорочуються і залишається b_n · q − b_1; звідси S_n = (b_n · q − b_1) / (q − 1). Це дорівнює b_1 · (q^n − 1) / (q − 1).",
+          "ru": "Если умножить сумму S = b_1 + b₂ + … + b_n на q и вычесть S, все средние члены сократятся и останется b_n · q − b_1; отсюда S_n = (b_n · q − b_1) / (q − 1). Это равно b_1 · (q^n − 1) / (q − 1).",
+          "uk": "Якщо помножити суму S = b_1 + b₂ + … + b_n на q і відняти S, усі середні члени скорочуються і залишається b_n · q − b_1; звідси S_n = (b_n · q − b_1) / (q − 1). Це дорівнює b_1 · (q^n − 1) / (q − 1).",
           "en": "Multiplying the sum S by q and subtracting S cancels all middle terms, leaving b_n · q − b_1; hence S_n = (b_n · q − b_1) / (q − 1), which equals b_1 · (q^n − 1) / (q − 1)."
         },
-        "formula": "S_n = (b_n * q - b_1) / (q - 1)"
+        "formula": "S_n = (b_n * q - b_1) / (q - 1)",
+        "substitution": "S_n = ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Сумма первых n членов считается по формуле S_n = (b_n * q - b_1) / (q - 1).",
-          "uk": "Сума перших n членів обчислюється за формулою S_n = (b_n * q - b_1) / (q - 1).",
-          "en": "The sum of the first n terms follows S_n = (b_n * q - b_1) / (q - 1)."
+          "ru": "Сумма первых n членов геометрической прогрессии: последний член умножаем на знаменатель, вычитаем первый и делим на q − 1. Если известен только первый член, последний предварительно находят по формуле n-го члена.",
+          "uk": "Сума перших n членів геометричної прогресії: останній член множимо на знаменник, віднімаємо перший і ділимо на q − 1. Якщо відомий лише перший член, останній спершу знаходять за формулою n-го члена.",
+          "en": "The sum of the first n terms of a geometric progression: multiply the last term by the ratio, subtract the first and divide by q − 1. If only the first term is known, find the last one with the n-th term formula first."
         },
         "micro_steps": [
-          {"ru": "Если неизвестен b_n, сначала находим его по формуле n-го члена b_n = b_1 · q^(n − 1).", "uk": "Якщо невідомий b_n, спочатку знаходимо його за формулою n-го члена b_n = b_1 · q^(n − 1).", "en": "If b_n is unknown, first find it with b_n = b_1 · q^(n − 1)."},
-          {"ru": "Умножаем b_n на q и вычитаем b_1.", "uk": "Множимо b_n на q і віднімаємо b_1.", "en": "Multiply b_n by q and subtract b_1."},
-          {"ru": "Делим на q − 1 (при q ≠ 1) — получаем S_n.", "uk": "Ділимо на q − 1 (при q ≠ 1) — отримуємо S_n.", "en": "Divide by q − 1 (for q ≠ 1) to get S_n."}
+          {"ru": "Подставляем известные: b_n = {b_n}, q = {q}, b_1 = {b_1}.", "uk": "Підставляємо відомі: b_n = {b_n}, q = {q}, b_1 = {b_1}.", "en": "Substitute the knowns: b_n = {b_n}, q = {q}, b_1 = {b_1}."},
+          {"ru": "Числитель: {b_n} · {q} − {b_1}.", "uk": "Чисельник: {b_n} · {q} − {b_1}.", "en": "Numerator: {b_n} · {q} − {b_1}."},
+          {"ru": "Делим на q − 1: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}.", "uk": "Ділимо на q − 1: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}.", "en": "Divide by q − 1: ({b_n} · {q} − {b_1}) / ({q} − 1) = {result_value}."}
         ]
       },
       "angles": {

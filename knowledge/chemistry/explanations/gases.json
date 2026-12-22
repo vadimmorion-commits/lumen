@@ -21,7 +21,7 @@
         "what": {"ru": "Находим объём V2 после изменения давления при постоянной температуре.", "uk": "Знаходимо об'єм V2 після зміни тиску за сталої температури.", "en": "We find the volume V2 after a pressure change at constant temperature."},
         "why": {"ru": "Из P1 * V1 = P2 * V2 выражаем V2 = V1 * P1 / P2.", "uk": "З P1 * V1 = P2 * V2 виражаємо V2 = V1 * P1 / P2.", "en": "From P1 * V1 = P2 * V2 we get V2 = V1 * P1 / P2."},
         "formula": "V2 = V1 * P1 / P2",
-        "substitution": "V2 = {V1} * {P1} / {P2}",
+        "substitution": "V2 = {V1} * {P1} / {P2} = {result_value}",
         "result": {"ru": "Получаем V2 = {result_value} м³.", "uk": "Отримуємо V2 = {result_value} м³.", "en": "We get V2 = {result_value} m³."}
       },
       "deep": {
@@ -48,7 +48,7 @@
         "what": {"ru": "Находим объём V2 после нагревания или охлаждения газа при постоянном давлении.", "uk": "Знаходимо об'єм V2 після нагрівання або охолодження газу за сталого тиску.", "en": "We find the volume V2 after heating or cooling the gas at constant pressure."},
         "why": {"ru": "Из пропорции V1 / T1 = V2 / T2 выражаем V2 = V1 * T2 / T1.", "uk": "З пропорції V1 / T1 = V2 / T2 виражаємо V2 = V1 * T2 / T1.", "en": "From the proportion V1 / T1 = V2 / T2 we get V2 = V1 * T2 / T1."},
         "formula": "V2 = V1 * T2 / T1",
-        "substitution": "V2 = {V1} * {T2} / {T1}",
+        "substitution": "V2 = {V1} * {T2} / {T1} = {result_value}",
         "result": {"ru": "Получаем V2 = {result_value} м³.", "uk": "Отримуємо V2 = {result_value} м³.", "en": "We get V2 = {result_value} m³."}
       },
       "deep": {
@@ -75,7 +75,7 @@
         "what": {"ru": "Находим давление P2 после изменения температуры при постоянном объёме.", "uk": "Знаходимо тиск P2 після зміни температури за сталого об'єму.", "en": "We find the pressure P2 after a temperature change at constant volume."},
         "why": {"ru": "Из пропорции P1 / T1 = P2 / T2 выражаем P2 = P1 * T2 / T1.", "uk": "З пропорції P1 / T1 = P2 / T2 виражаємо P2 = P1 * T2 / T1.", "en": "From the proportion P1 / T1 = P2 / T2 we get P2 = P1 * T2 / T1."},
         "formula": "P2 = P1 * T2 / T1",
-        "substitution": "P2 = {P1} * {T2} / {T1}",
+        "substitution": "P2 = {P1} * {T2} / {T1} = {result_value}",
         "result": {"ru": "Получаем P2 = {result_value} Па.", "uk": "Отримуємо P2 = {result_value} Па.", "en": "We get P2 = {result_value} Pa."}
       },
       "deep": {

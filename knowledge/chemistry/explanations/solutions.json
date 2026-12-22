@@ -21,7 +21,7 @@
         "what": {"ru": "Находим массовую долю w по массе растворённого вещества m_solute и массе раствора m_solution.", "uk": "Знаходимо масову частку w за масою розчиненої речовини m_solute і масою розчину m_solution.", "en": "We find the mass fraction w from the solute mass m_solute and the solution mass m_solution."},
         "why": {"ru": "Доля показывает, какая часть массы раствора приходится на вещество; проценты получаются умножением доли на 100.", "uk": "Частка показує, яка частина маси розчину припадає на речовину; відсотки отримують множенням частки на 100.", "en": "The share shows what part of the solution mass is the solute; percent comes from multiplying the share by 100."},
         "formula": "w = m_solute * 100 / m_solution",
-        "substitution": "w = {m_solute} * 100 / {m_solution}",
+        "substitution": "w = {m_solute} * 100 / {m_solution} = {result_value} %",
         "result": {"ru": "Получаем w = {result_value} %.", "uk": "Отримуємо w = {result_value} %.", "en": "We get w = {result_value} %."}
       },
       "deep": {
@@ -48,7 +48,7 @@
         "what": {"ru": "Находим молярную концентрацию c по массе вещества m, его молярной массе M и объёму раствора V.", "uk": "Знаходимо молярну концентрацію c за масою речовини m, її молярною масою M і об'ємом розчину V.", "en": "We find the molar concentration c from the solute mass m, its molar mass M and the solution volume V."},
         "why": {"ru": "Сначала масса превращается в количество вещества, а затем количество делится на объём.", "uk": "Спочатку маса перетворюється на кількість речовини, а потім кількість ділиться на об'єм.", "en": "First the mass becomes an amount of substance, then the amount is divided by the volume."},
         "formula": "c = m / (M * V)",
-        "substitution": "c = {m} / ({M} * {V})",
+        "substitution": "c = {m} / ({M} * {V}) = {result_value}",
         "result": {"ru": "Получаем c = {result_value} моль/м³.", "uk": "Отримуємо c = {result_value} моль/м³.", "en": "We get c = {result_value} mol/m³."}
       },
       "deep": {
@@ -75,7 +75,7 @@
         "what": {"ru": "Находим концентрацию c2 после разбавления по начальной концентрации c1 и объёмам V1 и V2.", "uk": "Знаходимо концентрацію c2 після розбавлення за початковою концентрацією c1 і об'ємами V1 і V2.", "en": "We find the concentration c2 after dilution from the initial concentration c1 and the volumes V1 and V2."},
         "why": {"ru": "Количество вещества до и после разбавления одинаково: c1 * V1 = c2 * V2, откуда и следует формула.", "uk": "Кількість речовини до і після розбавлення однакова: c1 * V1 = c2 * V2, звідки й випливає формула.", "en": "The amount of solute before and after dilution is the same: c1 * V1 = c2 * V2, which gives the formula."},
         "formula": "c2 = c1 * V1 / V2",
-        "substitution": "c2 = {c1} * {V1} / {V2}",
+        "substitution": "c2 = {c1} * {V1} / {V2} = {result_value}",
         "result": {"ru": "Получаем c2 = {result_value} моль/м³.", "uk": "Отримуємо c2 = {result_value} моль/м³.", "en": "We get c2 = {result_value} mol/m³."}
       },
       "deep": {

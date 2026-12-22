@@ -21,7 +21,7 @@
         "what": {"ru": "Находим массовую долю элемента w по молярной массе его атомов A_r и молярной массе вещества M.", "uk": "Знаходимо масову частку елемента w за молярною масою його атомів A_r і молярною масою речовини M.", "en": "We find the element's mass fraction w from the molar mass of its atoms A_r and the molar mass of the substance M."},
         "why": {"ru": "Доля считается по массе, поэтому молярная масса атомов делится на молярную массу всего вещества.", "uk": "Частка рахується за масою, тому молярна маса атомів ділиться на молярну масу всієї речовини.", "en": "The share is by mass, so the molar mass of the atoms is divided by the molar mass of the whole substance."},
         "formula": "w = A_r * 100 / M",
-        "substitution": "w = {A_r} * 100 / {M}",
+        "substitution": "w = {A_r} * 100 / {M} = {result_value} %",
         "result": {"ru": "Получаем w = {result_value} %.", "uk": "Отримуємо w = {result_value} %.", "en": "We get w = {result_value} %."}
       },
       "deep": {
@@ -48,7 +48,7 @@
         "what": {"ru": "Находим массу элемента m_elem в порции вещества массой m_substance при массовой доле w.", "uk": "Знаходимо масу елемента m_elem у порції речовини масою m_substance за масової частки w.", "en": "We find the mass of the element m_elem in a portion of substance of mass m_substance at mass fraction w."},
         "why": {"ru": "Массовая доля — это доля массы элемента в общей массе вещества, выраженная в процентах.", "uk": "Масова частка — це частка маси елемента в загальній масі речовини, виражена у відсотках.", "en": "The mass fraction is the share of the element's mass in the total mass of the substance, expressed in percent."},
         "formula": "m_elem = w * m_substance / 100",
-        "substitution": "m_elem = {w} * {m_substance} / 100",
+        "substitution": "m_elem = {w} * {m_substance} / 100 = {result_value}",
         "result": {"ru": "Получаем m_elem = {result_value}.", "uk": "Отримуємо m_elem = {result_value}.", "en": "We get m_elem = {result_value}."}
       },
       "deep": {

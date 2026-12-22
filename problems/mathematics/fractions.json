@@ -27,10 +27,10 @@
         "requested_outputs": ["sum"]
       },
       "parameters": [
-        { "symbol": "a_num", "label": { "ru": "Числитель a", "uk": "Чисельник a", "en": "Numerator a" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "a_den", "label": { "ru": "Знаменатель a", "uk": "Знаменник a", "en": "Denominator a" }, "min": "2", "max": "6", "step": "1" },
-        { "symbol": "b_num", "label": { "ru": "Числитель b", "uk": "Чисельник b", "en": "Numerator b" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "b_den", "label": { "ru": "Знаменатель b", "uk": "Знаменник b", "en": "Denominator b" }, "min": "3", "max": "8", "step": "1" }
+        { "symbol": "a_num", "label": { "ru": "Числитель первой дроби", "uk": "Чисельник першого дробу", "en": "Numerator of the first fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "a_den", "label": { "ru": "Знаменатель первой дроби", "uk": "Знаменник першого дробу", "en": "Denominator of the first fraction" }, "min": "2", "max": "6", "step": "1" },
+        { "symbol": "b_num", "label": { "ru": "Числитель второй дроби", "uk": "Чисельник другого дробу", "en": "Numerator of the second fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "b_den", "label": { "ru": "Знаменатель второй дроби", "uk": "Знаменник другого дробу", "en": "Denominator of the second fraction" }, "min": "3", "max": "8", "step": "1" }
       ],
       "expected_answer": { "sum": "5/6" },
       "difficulty": 1,
@@ -56,10 +56,10 @@
         "requested_outputs": ["diff"]
       },
       "parameters": [
-        { "symbol": "a_num", "label": { "ru": "Числитель a", "uk": "Чисельник a", "en": "Numerator a" }, "min": "2", "max": "9", "step": "1" },
-        { "symbol": "a_den", "label": { "ru": "Знаменатель a", "uk": "Знаменник a", "en": "Denominator a" }, "min": "2", "max": "8", "step": "1" },
-        { "symbol": "b_num", "label": { "ru": "Числитель b", "uk": "Чисельник b", "en": "Numerator b" }, "min": "1", "max": "2", "step": "1" },
-        { "symbol": "b_den", "label": { "ru": "Знаменатель b", "uk": "Знаменник b", "en": "Denominator b" }, "min": "2", "max": "8", "step": "1" }
+        { "symbol": "a_num", "label": { "ru": "Числитель первой дроби", "uk": "Чисельник першого дробу", "en": "Numerator of the first fraction" }, "min": "2", "max": "9", "step": "1" },
+        { "symbol": "a_den", "label": { "ru": "Знаменатель первой дроби", "uk": "Знаменник першого дробу", "en": "Denominator of the first fraction" }, "min": "2", "max": "8", "step": "1" },
+        { "symbol": "b_num", "label": { "ru": "Числитель второй дроби", "uk": "Чисельник другого дробу", "en": "Numerator of the second fraction" }, "min": "1", "max": "2", "step": "1" },
+        { "symbol": "b_den", "label": { "ru": "Знаменатель второй дроби", "uk": "Знаменник другого дробу", "en": "Denominator of the second fraction" }, "min": "2", "max": "8", "step": "1" }
       ],
       "expected_answer": { "diff": "1/2" },
       "difficulty": 1,
@@ -85,10 +85,10 @@
         "requested_outputs": ["product"]
       },
       "parameters": [
-        { "symbol": "a_num", "label": { "ru": "Числитель a", "uk": "Чисельник a", "en": "Numerator a" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "a_den", "label": { "ru": "Знаменатель a", "uk": "Знаменник a", "en": "Denominator a" }, "min": "2", "max": "6", "step": "1" },
-        { "symbol": "b_num", "label": { "ru": "Числитель b", "uk": "Чисельник b", "en": "Numerator b" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "b_den", "label": { "ru": "Знаменатель b", "uk": "Знаменник b", "en": "Denominator b" }, "min": "2", "max": "6", "step": "1" }
+        { "symbol": "a_num", "label": { "ru": "Числитель первой дроби", "uk": "Чисельник першого дробу", "en": "Numerator of the first fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "a_den", "label": { "ru": "Знаменатель первой дроби", "uk": "Знаменник першого дробу", "en": "Denominator of the first fraction" }, "min": "2", "max": "6", "step": "1" },
+        { "symbol": "b_num", "label": { "ru": "Числитель второй дроби", "uk": "Чисельник другого дробу", "en": "Numerator of the second fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "b_den", "label": { "ru": "Знаменатель второй дроби", "uk": "Знаменник другого дробу", "en": "Denominator of the second fraction" }, "min": "2", "max": "6", "step": "1" }
       ],
       "expected_answer": { "product": "1/2" },
       "difficulty": 1,
@@ -114,10 +114,10 @@
         "requested_outputs": ["quotient"]
       },
       "parameters": [
-        { "symbol": "a_num", "label": { "ru": "Числитель a", "uk": "Чисельник a", "en": "Numerator a" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "a_den", "label": { "ru": "Знаменатель a", "uk": "Знаменник a", "en": "Denominator a" }, "min": "2", "max": "6", "step": "1" },
-        { "symbol": "b_num", "label": { "ru": "Числитель b", "uk": "Чисельник b", "en": "Numerator b" }, "min": "1", "max": "5", "step": "1" },
-        { "symbol": "b_den", "label": { "ru": "Знаменатель b", "uk": "Знаменник b", "en": "Denominator b" }, "min": "2", "max": "6", "step": "1" }
+        { "symbol": "a_num", "label": { "ru": "Числитель первой дроби", "uk": "Чисельник першого дробу", "en": "Numerator of the first fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "a_den", "label": { "ru": "Знаменатель первой дроби", "uk": "Знаменник першого дробу", "en": "Denominator of the first fraction" }, "min": "2", "max": "6", "step": "1" },
+        { "symbol": "b_num", "label": { "ru": "Числитель второй дроби", "uk": "Чисельник другого дробу", "en": "Numerator of the second fraction" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "b_den", "label": { "ru": "Знаменатель второй дроби", "uk": "Знаменник другого дробу", "en": "Denominator of the second fraction" }, "min": "2", "max": "6", "step": "1" }
       ],
       "expected_answer": { "quotient": "2/3" },
       "difficulty": 1,

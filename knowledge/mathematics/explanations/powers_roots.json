@@ -12,33 +12,35 @@
       "topic": "powers_roots",
       "title": {"ru": "Куб числа", "uk": "Куб числа", "en": "Cube of a number"},
       "short": {
-        "ru": "Куб числа — это число, умноженное на себя три раза: cube = a ^ 3.",
-        "uk": "Куб числа — це число, помножене на себе тричі: cube = a ^ 3.",
-        "en": "The cube of a number is the number multiplied by itself three times: cube = a ^ 3."
+        "ru": "Возводим число {a} в куб: умножаем его само на себя три раза.",
+        "uk": "Підносимо число {a} до куба: множимо його саме на себе тричі.",
+        "en": "Cube the number {a}: multiply it by itself three times."
       },
       "detailed": {
         "what": {
-          "ru": "Возводим число a в третью степень и получаем cube.",
-          "uk": "Підносимо число a до третього степеня й отримуємо cube.",
-          "en": "We raise the number a to the third power and get cube."
+          "ru": "Возводим число {a} в третью степень: {a} · {a} · {a} = {result_value}.",
+          "uk": "Підносимо число {a} до третього степеня: {a} · {a} · {a} = {result_value}.",
+          "en": "We raise the number {a} to the third power: {a} · {a} · {a} = {result_value}."
         },
         "why": {
           "ru": "Куб — объём куба с ребром a, поэтому это произведение трёх одинаковых множителей a · a · a.",
           "uk": "Куб — об'єм куба з ребром a, тому це добуток трьох однакових множників a · a · a.",
           "en": "The cube is the volume of a cube with edge a, so it is the product of three equal factors a · a · a."
         },
-        "formula": "cube = a ^ 3"
+        "formula": "cube = a ^ 3",
+        "substitution": "cube = {a} ^ 3 = {a} · {a} · {a} = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Куб числа вычисляется по формуле cube = a ^ 3.",
-          "uk": "Куб числа обчислюється за формулою cube = a ^ 3.",
-          "en": "The cube of a number follows cube = a ^ 3."
+          "ru": "Куб числа — это три одинаковых множителя. Сначала умножаем число само на себя, получаем квадрат, затем ещё раз умножаем на то же число.",
+          "uk": "Куб числа — це три однакові множники. Спершу множимо число саме на себе, отримуємо квадрат, потім ще раз множимо на те саме число.",
+          "en": "The cube of a number is three equal factors. First multiply the number by itself to get the square, then multiply by the number once more."
         },
         "micro_steps": [
-          {"ru": "Умножаем a на a: получаем квадрат a ^ 2.", "uk": "Множимо a на a: отримуємо квадрат a ^ 2.", "en": "Multiply a by a to get the square a ^ 2."},
-          {"ru": "Умножаем квадрат ещё раз на a: a ^ 2 · a.", "uk": "Множимо квадрат ще раз на a: a ^ 2 · a.", "en": "Multiply the square by a once more: a ^ 2 · a."},
-          {"ru": "Обратная операция — кубический корень: a = cbrt(cube).", "uk": "Обернена операція — кубічний корінь: a = cbrt(cube).", "en": "The inverse operation is the cube root: a = cbrt(cube)."}
+          {"ru": "Умножаем {a} на {a}: получаем квадрат {a} · {a}.", "uk": "Множимо {a} на {a}: отримуємо квадрат {a} · {a}.", "en": "Multiply {a} by {a} to get the square {a} · {a}."},
+          {"ru": "Умножаем квадрат ещё раз на {a}: {a} · {a} · {a} = {result_value}.", "uk": "Множимо квадрат ще раз на {a}: {a} · {a} · {a} = {result_value}.", "en": "Multiply the square by {a} once more: {a} · {a} · {a} = {result_value}."},
+          {"ru": "Обратная операция — кубический корень: из {result_value} снова получаем {a}.", "uk": "Обернена операція — кубічний корінь: з {result_value} знову отримуємо {a}.", "en": "The inverse operation is the cube root: the cube root of {result_value} gives {a} again."}
         ]
       },
       "angles": {
@@ -60,33 +62,35 @@
       "topic": "powers_roots",
       "title": {"ru": "Сумма квадратов", "uk": "Сума квадратів", "en": "Sum of squares"},
       "short": {
-        "ru": "Сумма квадратов двух чисел: sum_sq = a ^ 2 + b ^ 2.",
-        "uk": "Сума квадратів двох чисел: sum_sq = a ^ 2 + b ^ 2.",
-        "en": "The sum of squares of two numbers: sum_sq = a ^ 2 + b ^ 2."
+        "ru": "Складываем квадраты чисел {a} и {b}: {a} ^ 2 + {b} ^ 2.",
+        "uk": "Додаємо квадрати чисел {a} і {b}: {a} ^ 2 + {b} ^ 2.",
+        "en": "Add the squares of {a} and {b}: {a} ^ 2 + {b} ^ 2."
       },
       "detailed": {
         "what": {
-          "ru": "Возводим a и b в квадрат по отдельности и складываем результаты.",
-          "uk": "Підносимо a і b до квадрата окремо й додаємо результати.",
-          "en": "We square a and b separately and add the results."
+          "ru": "Возводим {a} и {b} в квадрат по отдельности и складываем: {a} · {a} + {b} · {b} = {result_value}.",
+          "uk": "Підносимо {a} і {b} до квадрата окремо й додаємо: {a} · {a} + {b} · {b} = {result_value}.",
+          "en": "We square {a} and {b} separately and add: {a} · {a} + {b} · {b} = {result_value}."
         },
         "why": {
           "ru": "Квадрат суммы (a + b) ^ 2 отличается от суммы квадратов на 2ab — складывать квадраты «по частям» корректно именно так.",
           "uk": "Квадрат суми (a + b) ^ 2 відрізняється від суми квадратів на 2ab — додавати квадрати «по частинах» коректно саме так.",
           "en": "The square of the sum (a + b) ^ 2 differs from the sum of squares by 2ab — adding the squares separately is correct only this way."
         },
-        "formula": "sum_sq = a ^ 2 + b ^ 2"
+        "formula": "sum_sq = a ^ 2 + b ^ 2",
+        "substitution": "sum_sq = {a} ^ 2 + {b} ^ 2 = {a} · {a} + {b} · {b} = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Сумма квадратов вычисляется по формуле sum_sq = a ^ 2 + b ^ 2.",
-          "uk": "Сума квадратів обчислюється за формулою sum_sq = a ^ 2 + b ^ 2.",
-          "en": "The sum of squares follows sum_sq = a ^ 2 + b ^ 2."
+          "ru": "Сначала каждое число возводим в квадрат, затем результаты складываем. Сумма квадратов — не то же самое, что квадрат суммы.",
+          "uk": "Спершу кожне число підносимо до квадрата, потім результати додаємо. Сума квадратів — не те саме, що квадрат суми.",
+          "en": "First square each number, then add the results. The sum of squares is not the same as the square of the sum."
         },
         "micro_steps": [
-          {"ru": "Считаем a ^ 2 и b ^ 2 по отдельности.", "uk": "Обчислюємо a ^ 2 і b ^ 2 окремо.", "en": "Compute a ^ 2 and b ^ 2 separately."},
-          {"ru": "Складываем два квадрата.", "uk": "Додаємо два квадрати.", "en": "Add the two squares."},
-          {"ru": "Из результата можно вернуть a или b: a = sqrt(sum_sq - b ^ 2).", "uk": "З результату можна повернути a або b: a = sqrt(sum_sq - b ^ 2).", "en": "From the result one can recover a or b: a = sqrt(sum_sq - b ^ 2)."}
+          {"ru": "Квадрат первого числа: {a} · {a}.", "uk": "Квадрат першого числа: {a} · {a}.", "en": "Square of the first number: {a} · {a}."},
+          {"ru": "Квадрат второго числа: {b} · {b}.", "uk": "Квадрат другого числа: {b} · {b}.", "en": "Square of the second number: {b} · {b}."},
+          {"ru": "Складываем квадраты: {a} · {a} + {b} · {b} = {result_value}.", "uk": "Додаємо квадрати: {a} · {a} + {b} · {b} = {result_value}.", "en": "Add the squares: {a} · {a} + {b} · {b} = {result_value}."}
         ]
       },
       "angles": {
@@ -108,33 +112,35 @@
       "topic": "powers_roots",
       "title": {"ru": "Разность квадратов", "uk": "Різниця квадратів", "en": "Difference of squares"},
       "short": {
-        "ru": "Разность квадратов двух чисел: diff_sq = a ^ 2 - b ^ 2.",
-        "uk": "Різниця квадратів двох чисел: diff_sq = a ^ 2 - b ^ 2.",
-        "en": "The difference of squares of two numbers: diff_sq = a ^ 2 - b ^ 2."
+        "ru": "Вычитаем квадрат числа {b} из квадрата числа {a}: {a} ^ 2 − {b} ^ 2.",
+        "uk": "Віднімаємо квадрат числа {b} від квадрата числа {a}: {a} ^ 2 − {b} ^ 2.",
+        "en": "Subtract the square of {b} from the square of {a}: {a} ^ 2 − {b} ^ 2."
       },
       "detailed": {
         "what": {
-          "ru": "Возводим a и b в квадрат и вычитаем из большего квадрата меньший.",
-          "uk": "Підносимо a і b до квадрата й віднімаємо від більшого квадрата менший.",
-          "en": "We square a and b and subtract the smaller square from the larger one."
+          "ru": "Возводим {a} и {b} в квадрат и вычитаем: {a} · {a} − {b} · {b} = {result_value}.",
+          "uk": "Підносимо {a} і {b} до квадрата й віднімаємо: {a} · {a} − {b} · {b} = {result_value}.",
+          "en": "We square {a} and {b} and subtract: {a} · {a} − {b} · {b} = {result_value}."
         },
         "why": {
           "ru": "Разность квадратов раскладывается на множители: a ^ 2 - b ^ 2 = (a - b)(a + b), поэтому она всегда положительна при a > b > 0.",
           "uk": "Різниця квадратів розкладається на множники: a ^ 2 - b ^ 2 = (a - b)(a + b), тому вона завжди додатна при a > b > 0.",
           "en": "The difference of squares factors as a ^ 2 - b ^ 2 = (a - b)(a + b), so it is always positive for a > b > 0."
         },
-        "formula": "diff_sq = a ^ 2 - b ^ 2"
+        "formula": "diff_sq = a ^ 2 - b ^ 2",
+        "substitution": "diff_sq = {a} ^ 2 − {b} ^ 2 = {a} · {a} − {b} · {b} = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Разность квадратов вычисляется по формуле diff_sq = a ^ 2 - b ^ 2.",
-          "uk": "Різниця квадратів обчислюється за формулою diff_sq = a ^ 2 - b ^ 2.",
-          "en": "The difference of squares follows diff_sq = a ^ 2 - b ^ 2."
+          "ru": "Разность квадратов равна произведению разности на сумму: a² − b² = (a − b)(a + b). Сначала возводим числа в квадрат, затем вычитаем.",
+          "uk": "Різниця квадратів дорівнює добутку різниці на суму: a² − b² = (a − b)(a + b). Спершу підносимо числа до квадрата, потім віднімаємо.",
+          "en": "The difference of squares equals the product of the difference and the sum: a² − b² = (a − b)(a + b). Square each number first, then subtract."
         },
         "micro_steps": [
-          {"ru": "Считаем оба квадрата: a ^ 2 и b ^ 2.", "uk": "Обчислюємо обидва квадрати: a ^ 2 і b ^ 2.", "en": "Compute both squares: a ^ 2 and b ^ 2."},
-          {"ru": "Вычитаем: a ^ 2 - b ^ 2.", "uk": "Віднімаємо: a ^ 2 - b ^ 2.", "en": "Subtract: a ^ 2 - b ^ 2."},
-          {"ru": "Проверка через множители: (a - b) · (a + b) даёт то же число.", "uk": "Перевірка через множники: (a - b) · (a + b) дає те саме число.", "en": "Check by factors: (a - b) · (a + b) gives the same number."}
+          {"ru": "Квадрат первого числа: {a} · {a}.", "uk": "Квадрат першого числа: {a} · {a}.", "en": "Square of the first number: {a} · {a}."},
+          {"ru": "Квадрат второго числа: {b} · {b}.", "uk": "Квадрат другого числа: {b} · {b}.", "en": "Square of the second number: {b} · {b}."},
+          {"ru": "Вычитаем: {a} · {a} − {b} · {b} = {result_value}. Проверка: ({a} − {b}) · ({a} + {b}) даёт то же число.", "uk": "Віднімаємо: {a} · {a} − {b} · {b} = {result_value}. Перевірка: ({a} − {b}) · ({a} + {b}) дає те саме число.", "en": "Subtract: {a} · {a} − {b} · {b} = {result_value}. Check: ({a} − {b}) · ({a} + {b}) gives the same number."}
         ]
       },
       "angles": {
@@ -151,33 +157,35 @@
       "topic": "powers_roots",
       "title": {"ru": "Корень из произведения", "uk": "Корінь із добутку", "en": "Root of a product"},
       "short": {
-        "ru": "Корень из произведения равен произведению корней: root_prod = sqrt(a * b).",
-        "uk": "Корінь із добутку дорівнює добутку коренів: root_prod = sqrt(a * b).",
-        "en": "The root of a product equals the product of the roots: root_prod = sqrt(a * b)."
+        "ru": "Находим корень из произведения чисел {a} и {b}: сначала перемножаем, потом извлекаем корень.",
+        "uk": "Знаходимо корінь із добутку чисел {a} і {b}: спочатку перемножуємо, потім добуваємо корінь.",
+        "en": "Find the root of the product of {a} and {b}: multiply first, then take the root."
       },
       "detailed": {
         "what": {
-          "ru": "Находим квадратный корень из произведения a · b.",
-          "uk": "Знаходимо квадратний корінь із добутку a · b.",
-          "en": "We find the square root of the product a · b."
+          "ru": "Находим квадратный корень из произведения {a} · {b}: перемножаем числа под корнем и извлекаем корень — получаем {result_value}.",
+          "uk": "Знаходимо квадратний корінь із добутку {a} · {b}: перемножуємо числа під коренем і добуваємо корінь — отримуємо {result_value}.",
+          "en": "We find the square root of the product {a} · {b}: multiply the numbers under the root and take the root — we get {result_value}."
         },
         "why": {
           "ru": "Корни можно перемножать под одним знаком: sqrt(a) · sqrt(b) = sqrt(a · b) для положительных a и b. Это позволяет выносить удобные множители.",
           "uk": "Корені можна перемножувати під одним знаком: sqrt(a) · sqrt(b) = sqrt(a · b) для додатних a і b. Це дозволяє виносити зручні множники.",
           "en": "Roots can be multiplied under one sign: sqrt(a) · sqrt(b) = sqrt(a · b) for positive a and b, which lets you simplify expressions."
         },
-        "formula": "root_prod = sqrt(a * b)"
+        "formula": "root_prod = sqrt(a * b)",
+        "substitution": "root_prod = √({a} · {b}) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Корень из произведения считается по формуле root_prod = sqrt(a * b).",
-          "uk": "Корінь із добутку обчислюється за формулою root_prod = sqrt(a * b).",
-          "en": "The root of a product follows root_prod = sqrt(a * b)."
+          "ru": "Корень из произведения равен произведению корней: √(a · b) = √a · √b. На практике чаще перемножают числа под корнем и извлекают корень из результата.",
+          "uk": "Корінь із добутку дорівнює добутку коренів: √(a · b) = √a · √b. На практиці частіше перемножують числа під коренем і добувають корінь із результату.",
+          "en": "The root of a product equals the product of the roots: √(a · b) = √a · √b. In practice you multiply the numbers under the root and take the root of the result."
         },
         "micro_steps": [
-          {"ru": "Перемножаем числа под корнем: a · b.", "uk": "Перемножуємо числа під коренем: a · b.", "en": "Multiply the numbers under the root: a · b."},
-          {"ru": "Извлекаем квадратный корень из произведения.", "uk": "Добуваємо квадратний корінь із добутку.", "en": "Take the square root of the product."},
-          {"ru": "Например, √(50 · 2) = √100 = 10.", "uk": "Наприклад, √(50 · 2) = √100 = 10.", "en": "For example, √(50 · 2) = √100 = 10."}
+          {"ru": "Перемножаем числа под корнем: {a} · {b}.", "uk": "Перемножуємо числа під коренем: {a} · {b}.", "en": "Multiply the numbers under the root: {a} · {b}."},
+          {"ru": "Извлекаем квадратный корень из произведения: √({a} · {b}) = {result_value}.", "uk": "Добуваємо квадратний корінь із добутку: √({a} · {b}) = {result_value}.", "en": "Take the square root of the product: √({a} · {b}) = {result_value}."},
+          {"ru": "Проверка: {result_value} · {result_value} снова даёт {a} · {b}.", "uk": "Перевірка: {result_value} · {result_value} знову дає {a} · {b}.", "en": "Check: {result_value} · {result_value} gives {a} · {b} again."}
         ]
       },
       "angles": {
@@ -194,33 +202,35 @@
       "topic": "powers_roots",
       "title": {"ru": "Корень из частного", "uk": "Корінь із частки", "en": "Root of a quotient"},
       "short": {
-        "ru": "Корень из частного равен частному корней: root_quot = sqrt(a / b).",
-        "uk": "Корінь із частки дорівнює частці коренів: root_quot = sqrt(a / b).",
-        "en": "The root of a quotient equals the quotient of the roots: root_quot = sqrt(a / b)."
+        "ru": "Находим корень из частного чисел {a} и {b}: делим одно на другое и извлекаем корень.",
+        "uk": "Знаходимо корінь із частки чисел {a} і {b}: ділимо одне на одне й добуваємо корінь.",
+        "en": "Find the root of the quotient of {a} and {b}: divide, then take the root."
       },
       "detailed": {
         "what": {
-          "ru": "Находим квадратный корень из частного a / b.",
-          "uk": "Знаходимо квадратний корінь із частки a / b.",
-          "en": "We find the square root of the quotient a / b."
+          "ru": "Находим квадратный корень из частного {a} / {b}: делим {a} на {b} и извлекаем корень — получаем {result_value}.",
+          "uk": "Знаходимо квадратний корінь із частки {a} / {b}: ділимо {a} на {b} і добуваємо корінь — отримуємо {result_value}.",
+          "en": "We find the square root of the quotient {a} / {b}: divide {a} by {b} and take the root — we get {result_value}."
         },
         "why": {
           "ru": "sqrt(a / b) = sqrt(a) / sqrt(b) при a > 0 и b > 0: деление корней равносильно корню из частного.",
           "uk": "sqrt(a / b) = sqrt(a) / sqrt(b) при a > 0 і b > 0: ділення коренів рівносильне кореню з частки.",
           "en": "sqrt(a / b) = sqrt(a) / sqrt(b) for a > 0 and b > 0: dividing roots is the same as the root of a quotient."
         },
-        "formula": "root_quot = sqrt(a / b)"
+        "formula": "root_quot = sqrt(a / b)",
+        "substitution": "root_quot = √({a} / {b}) = {result_value}",
+        "result": {"ru": "Ответ: {result_value}.", "uk": "Відповідь: {result_value}.", "en": "Answer: {result_value}."}
       },
       "deep": {
         "intro": {
-          "ru": "Корень из частного считается по формуле root_quot = sqrt(a / b).",
-          "uk": "Корінь із частки обчислюється за формулою root_quot = sqrt(a / b).",
-          "en": "The root of a quotient follows root_quot = sqrt(a / b)."
+          "ru": "Корень из частного равен частному корней: √(a / b) = √a / √b. Чаще сначала делят числа под корнем, потом извлекают корень.",
+          "uk": "Корінь із частки дорівнює частці коренів: √(a / b) = √a / √b. Частіше спершу ділять числа під коренем, потім добувають корінь.",
+          "en": "The root of a quotient equals the quotient of the roots: √(a / b) = √a / √b. Usually you divide the numbers under the root first, then take the root."
         },
         "micro_steps": [
-          {"ru": "Делим a на b под знаком корня.", "uk": "Ділимо a на b під знаком кореня.", "en": "Divide a by b under the root sign."},
-          {"ru": "Извлекаем корень: например, √(50 / 2) = √25 = 5.", "uk": "Добуваємо корінь: наприклад, √(50 / 2) = √25 = 5.", "en": "Take the root: for example, √(50 / 2) = √25 = 5."},
-          {"ru": "Делитель b не должен быть нулём.", "uk": "Дільник b не повинен бути нулем.", "en": "The divisor b must not be zero."}
+          {"ru": "Делим числа под корнем: {a} / {b}.", "uk": "Ділимо числа під коренем: {a} / {b}.", "en": "Divide the numbers under the root: {a} / {b}."},
+          {"ru": "Извлекаем корень из частного: √({a} / {b}) = {result_value}.", "uk": "Добуваємо корінь із частки: √({a} / {b}) = {result_value}.", "en": "Take the root of the quotient: √({a} / {b}) = {result_value}."},
+          {"ru": "Делитель {b} не должен быть нулём.", "uk": "Дільник {b} не повинен бути нулем.", "en": "The divisor {b} must not be zero."}
         ]
       },
       "angles": {

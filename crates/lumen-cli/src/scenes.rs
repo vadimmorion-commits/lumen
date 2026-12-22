@@ -35,6 +35,20 @@ pub struct SceneShape {
     #[serde(default)]
     pub r: Option<f64>,
     #[serde(default)]
+    pub rx: Option<f64>,
+    #[serde(default)]
+    pub ry: Option<f64>,
+    #[serde(default)]
+    pub start: Option<f64>,
+    #[serde(default)]
+    pub end: Option<f64>,
+    #[serde(default)]
+    pub size: Option<f64>,
+    #[serde(default)]
+    pub thin: Option<bool>,
+    #[serde(default)]
+    pub fill: Option<String>,
+    #[serde(default)]
     pub dashed: Option<bool>,
 }
 
@@ -297,23 +311,70 @@ pub fn validate_scene_package(
             if !shape_ids.insert(shape.id.as_str()) {
                 return Err(format!("scene '{id}': duplicate shape id '{}'", shape.id));
             }
-            if !matches!(shape.kind.as_str(), "polygon" | "circle" | "segment") {
-                return Err(format!(
-                    "scene '{id}': shape '{}' has unknown kind '{}'",
-                    shape.id, shape.kind
-                ));
-            }
-            if shape.kind == "circle" && (shape.cx.is_none() || shape.cy.is_none() || shape.r.is_none()) {
-                return Err(format!(
-                    "scene '{id}': circle '{}' needs cx, cy and r",
-                    shape.id
-                ));
-            }
-            if shape.kind != "circle" && shape.points.len() < 2 {
-                return Err(format!(
-                    "scene '{id}': shape '{}' needs at least two points",
-                    shape.id
-                ));
+            match shape.kind.as_str() {
+                "polygon" => {
+                    if shape.points.len() < 3 {
+                        return Err(format!(
+                            "scene '{id}': polygon '{}' needs at least three points",
+                            shape.id
+                        ));
+                    }
+                }
+                "circle" => {
+                    if shape.cx.is_none() || shape.cy.is_none() || shape.r.is_none() {
+                        return Err(format!(
+                            "scene '{id}': circle '{}' needs cx, cy and r",
+                            shape.id
+                        ));
+                    }
+                }
+                "ellipse" => {
+                    if shape.cx.is_none() || shape.cy.is_none() || shape.rx.is_none() || shape.ry.is_none() {
+                        return Err(format!(
+                            "scene '{id}': ellipse '{}' needs cx, cy, rx and ry",
+                            shape.id
+                        ));
+                    }
+                }
+                "arc" => {
+                    let radii = shape.r.is_some() || (shape.rx.is_some() && shape.ry.is_some());
+                    if shape.cx.is_none() || shape.cy.is_none() || shape.start.is_none() || shape.end.is_none() || !radii {
+                        return Err(format!(
+                            "scene '{id}': arc '{}' needs cx, cy, start, end and r or rx/ry",
+                            shape.id
+                        ));
+                    }
+                }
+                "segment" | "arrow" => {
+                    if shape.points.len() != 2 {
+                        return Err(format!(
+                            "scene '{id}': shape '{}' needs exactly two points",
+                            shape.id
+                        ));
+                    }
+                }
+                "rightAngle" => {
+                    if shape.points.len() != 3 {
+                        return Err(format!(
+                            "scene '{id}': rightAngle '{}' needs exactly three points",
+                            shape.id
+                        ));
+                    }
+                }
+                "dot" => {
+                    if shape.points.is_empty() {
+                        return Err(format!(
+                            "scene '{id}': dot '{}' needs at least one point",
+                            shape.id
+                        ));
+                    }
+                }
+                _ => {
+                    return Err(format!(
+                        "scene '{id}': shape '{}' has unknown kind '{}'",
+                        shape.id, shape.kind
+                    ));
+                }
             }
         }
         let mut label_ids: HashSet<&str> = HashSet::new();

@@ -2012,12 +2012,21 @@ select:focus-visible {
 .math-frac__num { width: 100%; padding: 0 4px 2px; border-bottom: 1.4px solid currentColor; text-align: center; }
 .math-frac__den { padding: 2px 4px 0; text-align: center; }
 .math-sup { font-size: 0.68em; line-height: 1; margin-left: 0.5px; position: relative; top: -0.42em; font-weight: 500; }
-.math-mul-gap { margin: 0 0.5px; }
+.math-mul-gap { margin: 0 0.14em; }
 .math-op { margin: 0 4px; }
 .math-op--mul { margin: 0 3px; opacity: 0.8; }
 .math-compare { display: inline-flex; align-items: center; flex-wrap: wrap; row-gap: 4px; }
 .math-compare__side { display: inline-flex; align-items: center; }
 .math-cmp { margin: 0 6px; font-weight: 600; color: var(--accent); }
+.math-unit { font-style: normal; font-weight: 500; letter-spacing: 0.01em; }
+.math-pct { display: inline-flex; align-items: baseline; }
+.math-pct__sign { margin-left: 1px; }
+.math-func--bare .math-func__name { margin-right: 0.16em; }
+.math-chain { display: inline-flex; align-items: center; flex-wrap: wrap; row-gap: 6px; }
+.math-chain__part { display: inline-flex; align-items: center; flex-wrap: wrap; }
+.math-chain__arrow { margin: 0 7px; color: var(--accent); font-weight: 600; }
+.math-formula.math-inline { vertical-align: middle; }
+.math-formula.math-inline > .math-chain { row-gap: 4px; }
 
 .deep-box {
   display: grid;
@@ -3412,15 +3421,50 @@ select:focus-visible {
 }
 
 .scene-shape {
-  fill: rgba(127, 127, 127, 0.06);
+  fill: none;
   stroke: var(--ink-line);
-  stroke-width: 2.4;
+  stroke-width: 2.5;
   stroke-linejoin: round;
   stroke-linecap: round;
 }
 
-line.scene-shape,
-polyline.scene-shape {
+.scene-shape--polygon,
+.scene-shape--circle,
+.scene-shape--ellipse {
+  fill: rgba(150, 71, 10, 0.06);
+}
+
+.scene-shape--soft {
+  fill: rgba(150, 71, 10, 0.14);
+}
+
+.scene-shape--open {
+  fill: none;
+}
+
+.scene-shape--arc,
+.scene-shape--rightangle {
+  stroke-width: 2;
+}
+
+.scene-shape--arrow {
+  stroke: var(--accent);
+  stroke-width: 1.8;
+}
+
+.scene-arrow-head {
+  fill: var(--accent);
+  stroke: none;
+}
+
+.scene-dot {
+  fill: var(--ink-line);
+  stroke: none;
+}
+
+.scene-shape--thin {
+  stroke: var(--ink-line-soft);
+  stroke-width: 1.4;
   fill: none;
 }
 
@@ -3432,18 +3476,19 @@ polyline.scene-shape {
 }
 
 .scene-label {
-  fill: var(--text);
+  fill: var(--ink-line);
   font-family: var(--font-display);
+  font-style: italic;
   font-weight: 600;
 }
 
 .scene-value {
   font-family: var(--font-mono);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 15px;
   paint-order: stroke;
   stroke: var(--fig-bg);
-  stroke-width: 4px;
+  stroke-width: 5px;
   stroke-linejoin: round;
 }
 
@@ -3525,4 +3570,143 @@ polyline.scene-shape {
   .skeleton::after {
     display: none;
   }
+}
+
+/* Themed exit dialog (native-looking window in the active theme colors) */
+
+body.is-dialog-open {
+  overflow: hidden;
+}
+
+.app-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-4);
+  background: rgba(10, 8, 5, 0.55);
+  background: color-mix(in srgb, var(--bg) 30%, #050403 70%);
+  backdrop-filter: blur(4px);
+  animation: app-dialog-fade 0.16s ease-out both;
+}
+
+.app-dialog__panel {
+  width: min(430px, 100%);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-2);
+  overflow: hidden;
+  animation: app-dialog-rise 0.18s ease-out both;
+}
+
+.app-dialog__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+  background: var(--bg-accent);
+  border-bottom: 1px solid var(--border);
+}
+
+.app-dialog__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+
+.app-dialog__glyph {
+  width: 32px;
+  height: 32px;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  border-radius: var(--r-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.app-dialog__glyph .icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.app-dialog__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.app-dialog__close {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.app-dialog__close .icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.app-dialog__close:hover {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.app-dialog__body {
+  padding: var(--sp-5) var(--sp-5) var(--sp-2);
+}
+
+.app-dialog__message {
+  margin: 0;
+  font-size: var(--fs-base);
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.app-dialog__panel--busy .app-dialog__message,
+.app-dialog__panel--stopped .app-dialog__message {
+  color: var(--muted);
+}
+
+.app-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-5) var(--sp-5);
+}
+
+.app-dialog__actions .button--danger {
+  color: var(--surface);
+}
+
+.app-dialog__actions[hidden],
+.app-dialog__close[hidden] {
+  display: none;
+}
+
+@keyframes app-dialog-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes app-dialog-rise {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: none; }
 }

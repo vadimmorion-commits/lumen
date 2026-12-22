@@ -19,22 +19,33 @@
       "view": { "width": 440, "height": 340 },
       "shapes": [
         { "id": "front", "kind": "polygon", "points": [{ "x": 110, "y": 130 }, { "x": 250, "y": 130 }, { "x": 250, "y": 270 }, { "x": 110, "y": 270 }] },
-        { "id": "back", "kind": "polygon", "points": [{ "x": 170, "y": 80 }, { "x": 310, "y": 80 }, { "x": 310, "y": 220 }, { "x": 170, "y": 220 }], "dashed": true },
-        { "id": "edge-bl", "kind": "segment", "points": [{ "x": 110, "y": 270 }, { "x": 170, "y": 220 }] },
+        { "id": "back-top", "kind": "segment", "points": [{ "x": 170, "y": 80 }, { "x": 310, "y": 80 }] },
+        { "id": "back-right", "kind": "segment", "points": [{ "x": 310, "y": 80 }, { "x": 310, "y": 220 }] },
+        { "id": "edge-tl", "kind": "segment", "points": [{ "x": 110, "y": 130 }, { "x": 170, "y": 80 }] },
         { "id": "edge-tr", "kind": "segment", "points": [{ "x": 250, "y": 130 }, { "x": 310, "y": 80 }] },
         { "id": "edge-br", "kind": "segment", "points": [{ "x": 250, "y": 270 }, { "x": 310, "y": 220 }] },
-        { "id": "edge-tl", "kind": "segment", "points": [{ "x": 110, "y": 130 }, { "x": 170, "y": 80 }] }
+        { "id": "space-diagonal", "kind": "segment", "points": [{ "x": 110, "y": 130 }, { "x": 310, "y": 220 }] },
+        { "id": "back-left", "kind": "segment", "points": [{ "x": 170, "y": 220 }, { "x": 170, "y": 80 }], "dashed": true },
+        { "id": "back-bottom", "kind": "segment", "points": [{ "x": 170, "y": 220 }, { "x": 310, "y": 220 }], "dashed": true },
+        { "id": "edge-bl", "kind": "segment", "points": [{ "x": 110, "y": 270 }, { "x": 170, "y": 220 }], "dashed": true },
+        { "id": "dim-a", "kind": "arrow", "points": [{ "x": 110, "y": 296 }, { "x": 250, "y": 296 }] },
+        { "id": "ext-a1", "kind": "segment", "thin": true, "points": [{ "x": 110, "y": 276 }, { "x": 110, "y": 302 }] },
+        { "id": "ext-a2", "kind": "segment", "thin": true, "points": [{ "x": 250, "y": 276 }, { "x": 250, "y": 302 }] }
       ],
       "labels": [
         { "id": "A", "text": "A", "at": { "x": 104, "y": 124 }, "anchor": "end" },
         { "id": "B", "text": "B", "at": { "x": 256, "y": 124 }, "anchor": "start" },
-        { "id": "C", "text": "C", "at": { "x": 256, "y": 284 }, "anchor": "start" },
-        { "id": "D", "text": "D", "at": { "x": 104, "y": 284 }, "anchor": "end" }
+        { "id": "C", "text": "C", "at": { "x": 256, "y": 280 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 104, "y": 280 }, "anchor": "end" },
+        { "id": "A1", "text": "A₁", "at": { "x": 161, "y": 73 }, "anchor": "end" },
+        { "id": "B1", "text": "B₁", "at": { "x": 318, "y": 73 }, "anchor": "start" },
+        { "id": "C1", "text": "C₁", "at": { "x": 318, "y": 225 }, "anchor": "start" },
+        { "id": "D1", "text": "D₁", "at": { "x": 163, "y": 232 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-a", "symbol": "a", "caption": { "ru": "Ребро a", "uk": "Ребро a", "en": "Edge a" }, "at": { "x": 180, "y": 300 } },
-        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 180, "y": 200 } },
-        { "id": "m-S", "symbol": "S", "caption": { "ru": "Поверхность S", "uk": "Поверхня S", "en": "Surface S" }, "at": { "x": 385, "y": 120 } }
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Ребро a", "uk": "Ребро a", "en": "Edge a" }, "at": { "x": 180, "y": 322 } },
+        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 166, "y": 200 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Поверхность S", "uk": "Поверхня S", "en": "Surface S" }, "at": { "x": 382, "y": 120 } }
       ],
       "findable": [
         { "id": "f-V", "symbol": "V", "label": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "given": { "a": 4 }, "equations": ["V = a ^ 3"] },
@@ -55,24 +66,30 @@
         "en": "A cylinder with base radius r and height h. Given r and h, find the volume V = pi*r^2*h."
       },
       "subject": "stereometry",
-      "view": { "width": 420, "height": 480 },
+      "view": { "width": 420, "height": 360 },
       "shapes": [
-        { "id": "top", "kind": "circle", "points": [{ "x": 210, "y": 110 }], "cx": 210, "cy": 110, "r": 90 },
-        { "id": "bottom", "kind": "circle", "points": [{ "x": 210, "y": 260 }], "cx": 210, "cy": 260, "r": 90, "dashed": true },
-        { "id": "side-left", "kind": "segment", "points": [{ "x": 120, "y": 110 }, { "x": 120, "y": 260 }] },
-        { "id": "side-right", "kind": "segment", "points": [{ "x": 300, "y": 110 }, { "x": 300, "y": 260 }] },
-        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 260 }, { "x": 300, "y": 260 }], "dashed": true },
-        { "id": "height", "kind": "segment", "points": [{ "x": 210, "y": 110 }, { "x": 210, "y": 260 }], "dashed": true }
+        { "id": "top", "kind": "ellipse", "cx": 210, "cy": 95, "rx": 100, "ry": 30 },
+        { "id": "bottom-back", "kind": "arc", "cx": 210, "cy": 235, "rx": 100, "ry": 30, "start": 180, "end": 360, "dashed": true },
+        { "id": "bottom-front", "kind": "arc", "cx": 210, "cy": 235, "rx": 100, "ry": 30, "start": 0, "end": 180 },
+        { "id": "side-left", "kind": "segment", "points": [{ "x": 110, "y": 95 }, { "x": 110, "y": 235 }] },
+        { "id": "side-right", "kind": "segment", "points": [{ "x": 310, "y": 95 }, { "x": 310, "y": 235 }] },
+        { "id": "axis", "kind": "segment", "points": [{ "x": 210, "y": 95 }, { "x": 210, "y": 235 }], "dashed": true },
+        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 235 }, { "x": 310, "y": 235 }] },
+        { "id": "dim-h", "kind": "arrow", "points": [{ "x": 348, "y": 95 }, { "x": 348, "y": 235 }] },
+        { "id": "ext-h1", "kind": "segment", "thin": true, "points": [{ "x": 318, "y": 95 }, { "x": 356, "y": 95 }] },
+        { "id": "ext-h2", "kind": "segment", "thin": true, "points": [{ "x": 318, "y": 235 }, { "x": 356, "y": 235 }] },
+        { "id": "dot-O1", "kind": "dot", "points": [{ "x": 210, "y": 95 }] },
+        { "id": "dot-O2", "kind": "dot", "points": [{ "x": 210, "y": 235 }] }
       ],
       "labels": [
-        { "id": "O1", "text": "O1", "at": { "x": 218, "y": 104 }, "anchor": "start" },
-        { "id": "O2", "text": "O2", "at": { "x": 196, "y": 278 }, "anchor": "end" }
+        { "id": "O1", "text": "O₁", "at": { "x": 202, "y": 91 }, "anchor": "end" },
+        { "id": "O2", "text": "O₂", "at": { "x": 200, "y": 252 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 255, "y": 247 } },
-        { "id": "m-h", "symbol": "h", "caption": { "ru": "Высота h", "uk": "Висота h", "en": "Height h" }, "at": { "x": 180, "y": 190 } },
-        { "id": "m-Sside", "symbol": "S_side", "caption": { "ru": "Боковая поверхность S_side", "uk": "Бічна поверхня S_side", "en": "Lateral surface S_side" }, "at": { "x": 345, "y": 330 } },
-        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 210, "y": 395 } }
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 264, "y": 222 } },
+        { "id": "m-h", "symbol": "h", "caption": { "ru": "Высота h", "uk": "Висота h", "en": "Height h" }, "at": { "x": 382, "y": 172 } },
+        { "id": "m-Sside", "symbol": "S_side", "caption": { "ru": "Боковая поверхность S_side", "uk": "Бічна поверхня S_side", "en": "Lateral surface S_side" }, "at": { "x": 210, "y": 318 } },
+        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 210, "y": 318 } }
       ],
       "findable": [
         { "id": "f-V", "symbol": "V", "label": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "topic": "geometry_stereometry.cylinder", "given": { "r": 3, "h": 5 }, "equations": [] },
@@ -95,20 +112,24 @@
       "subject": "stereometry",
       "view": { "width": 420, "height": 380 },
       "shapes": [
-        { "id": "base", "kind": "circle", "points": [{ "x": 210, "y": 270 }], "cx": 210, "cy": 270, "r": 100, "dashed": true },
-        { "id": "side-left", "kind": "segment", "points": [{ "x": 210, "y": 80 }, { "x": 110, "y": 270 }] },
-        { "id": "side-right", "kind": "segment", "points": [{ "x": 210, "y": 80 }, { "x": 310, "y": 270 }] },
+        { "id": "base-back", "kind": "arc", "cx": 210, "cy": 270, "rx": 110, "ry": 32, "start": 180, "end": 360, "dashed": true },
+        { "id": "base-front", "kind": "arc", "cx": 210, "cy": 270, "rx": 110, "ry": 32, "start": 0, "end": 180 },
+        { "id": "side-left", "kind": "segment", "points": [{ "x": 210, "y": 80 }, { "x": 100, "y": 270 }] },
+        { "id": "side-right", "kind": "segment", "points": [{ "x": 210, "y": 80 }, { "x": 320, "y": 270 }] },
         { "id": "height", "kind": "segment", "points": [{ "x": 210, "y": 80 }, { "x": 210, "y": 270 }], "dashed": true },
-        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 270 }, { "x": 310, "y": 270 }], "dashed": true }
+        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 270 }, { "x": 320, "y": 270 }] },
+        { "id": "right-angle", "kind": "rightAngle", "points": [{ "x": 210, "y": 270 }, { "x": 210, "y": 80 }, { "x": 320, "y": 270 }], "size": 14 },
+        { "id": "dot-S", "kind": "dot", "points": [{ "x": 210, "y": 80 }] },
+        { "id": "dot-O", "kind": "dot", "points": [{ "x": 210, "y": 270 }] }
       ],
       "labels": [
         { "id": "S", "text": "S", "at": { "x": 210, "y": 68 }, "anchor": "middle" },
-        { "id": "O", "text": "O", "at": { "x": 196, "y": 288 }, "anchor": "end" }
+        { "id": "O", "text": "O", "at": { "x": 200, "y": 288 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 260, "y": 258 } },
-        { "id": "m-h", "symbol": "h", "caption": { "ru": "Высота h", "uk": "Висота h", "en": "Height h" }, "at": { "x": 185, "y": 175 } },
-        { "id": "m-l", "symbol": "l", "caption": { "ru": "Образующая l", "uk": "Твірна l", "en": "Slant l" }, "at": { "x": 288, "y": 170 } },
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 265, "y": 258 } },
+        { "id": "m-h", "symbol": "h", "caption": { "ru": "Высота h", "uk": "Висота h", "en": "Height h" }, "at": { "x": 118, "y": 172 } },
+        { "id": "m-l", "symbol": "l", "caption": { "ru": "Образующая l", "uk": "Твірна l", "en": "Slant l" }, "at": { "x": 292, "y": 166 } },
         { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 210, "y": 345 } }
       ],
       "findable": [
@@ -130,19 +151,22 @@
         "en": "A sphere of radius r. Given the radius, find the surface S = 4*pi*r^2 or the volume V = (4/3)*pi*r^3."
       },
       "subject": "stereometry",
-      "view": { "width": 420, "height": 360 },
+      "view": { "width": 420, "height": 340 },
       "shapes": [
-        { "id": "sphere", "kind": "circle", "points": [{ "x": 210, "y": 175 }], "cx": 210, "cy": 175, "r": 120 },
-        { "id": "equator", "kind": "segment", "points": [{ "x": 90, "y": 210 }, { "x": 330, "y": 210 }], "dashed": true },
-        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 175 }, { "x": 330, "y": 175 }], "dashed": true }
+        { "id": "sphere", "kind": "circle", "points": [{ "x": 210, "y": 165 }], "cx": 210, "cy": 165, "r": 110 },
+        { "id": "equator-back", "kind": "arc", "cx": 210, "cy": 165, "rx": 110, "ry": 30, "start": 180, "end": 360, "dashed": true },
+        { "id": "equator-front", "kind": "arc", "cx": 210, "cy": 165, "rx": 110, "ry": 30, "start": 0, "end": 180 },
+        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 165 }, { "x": 307.1, "y": 179.1 }] },
+        { "id": "dot-O", "kind": "dot", "points": [{ "x": 210, "y": 165 }] },
+        { "id": "dot-R", "kind": "dot", "points": [{ "x": 307.1, "y": 179.1 }] }
       ],
       "labels": [
-        { "id": "O", "text": "O", "at": { "x": 204, "y": 193 }, "anchor": "middle" }
+        { "id": "O", "text": "O", "at": { "x": 200, "y": 181 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 270, "y": 196 } },
-        { "id": "m-S", "symbol": "S", "caption": { "ru": "Поверхня S", "uk": "Поверхня S", "en": "Surface S" }, "at": { "x": 210, "y": 140 } },
-        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 210, "y": 260 } }
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 258, "y": 148 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь поверхности S", "uk": "Площа поверхні S", "en": "Surface area S" }, "at": { "x": 210, "y": 116 } },
+        { "id": "m-V", "symbol": "V", "caption": { "ru": "Объём V", "uk": "Об'єм V", "en": "Volume V" }, "at": { "x": 210, "y": 250 } }
       ],
       "findable": [
         { "id": "f-S", "symbol": "S", "label": { "ru": "Поверхность S", "uk": "Поверхня S", "en": "Surface S" }, "given": { "r": 2 }, "equations": [] },

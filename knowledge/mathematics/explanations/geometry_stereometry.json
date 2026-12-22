@@ -92,7 +92,7 @@
       "short": { "ru": "Треть объёма цилиндра с тем же основанием и высотой.", "uk": "Третина об'єму циліндра з тією ж основою і висотою.", "en": "One third of the cylinder volume with the same base and height." },
       "detailed": {
         "what": { "ru": "Находим объём конуса с радиусом {r} и высотой {h}: {result_symbol} = π · r² · h / 3.", "uk": "Знаходимо об'єм конуса з радіусом {r} і висотою {h}: {result_symbol} = π · r² · h / 3.", "en": "Find the volume of a cone with radius {r} and height {h}: {result_symbol} = π · r² · h / 3." },
-        "why": { "ru": "Объём конуса равен трети произведения площади основания на высоту: V = (1/3)·S_осн·h.", "uk": "Об'єм конуса дорівнює третині добутку площі основи на висоту: V = (1/3)·S_осн·h.", "en": "The volume of a cone is one third of the base area times the height: V = (1/3)·S_base·h." },
+        "why": { "ru": "Объём конуса равен трети произведения площади основания S на высоту: V = (1/3)·S·h.", "uk": "Об'єм конуса дорівнює третині добутку площі основи S на висоту: V = (1/3)·S·h.", "en": "The volume of a cone is one third of the base area S times the height: V = (1/3)·S·h." },
         "formula": "V = π · r² · h / 3",
         "substitution": "π · {r}² · {h} / 3 = {result_value}",
         "result": { "ru": "Объём конуса равен {result_value}.", "uk": "Об'єм конуса дорівнює {result_value}.", "en": "The cone volume is {result_value}." }

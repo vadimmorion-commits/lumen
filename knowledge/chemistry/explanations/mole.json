@@ -21,7 +21,7 @@
         "what": {"ru": "Находим количество вещества n по массе m и молярной массе M.", "uk": "Знаходимо кількість речовини n за масою m і молярною масою M.", "en": "We find the amount of substance n from the mass m and the molar mass M."},
         "why": {"ru": "Моль — это мера количества частиц. Масса одной порции — молярная масса, поэтому деление массы на неё даёт число порций.", "uk": "Моль — це міра кількості частинок. Маса однієї порції — молярна маса, тому ділення маси на неї дає число порцій.", "en": "A mole measures the number of particles. The mass of one portion is the molar mass, so dividing the mass by it gives the number of portions."},
         "formula": "n = m / M",
-        "substitution": "n = {m} / {M}",
+        "substitution": "n = {m} / {M} = {result_value}",
         "result": {"ru": "Получаем n = {result_value} моль.", "uk": "Отримуємо n = {result_value} моль.", "en": "We get n = {result_value} mol."}
       },
       "deep": {
@@ -48,7 +48,7 @@
         "what": {"ru": "Находим количество вещества n по числу частиц N.", "uk": "Знаходимо кількість речовини n за числом частинок N.", "en": "We find the amount of substance n from the particle count N."},
         "why": {"ru": "В одном моле 6,02·10²³ частиц, поэтому число частиц делится на это число без остатка в смысле пропорции.", "uk": "В одному молі 6,02·10²³ частинок, тому число частинок ділиться на це число за пропорцією.", "en": "One mole holds 6.02·10²³ particles, so the particle count is divided by this number proportionally."},
         "formula": "n = N / N_A",
-        "substitution": "n = {N} / {N_A}",
+        "substitution": "n = {N} / {N_A} = {result_value}",
         "result": {"ru": "Получаем n = {result_value} моль.", "uk": "Отримуємо n = {result_value} моль.", "en": "We get n = {result_value} mol."}
       },
       "deep": {
@@ -75,7 +75,7 @@
         "what": {"ru": "Находим объём газа V по количеству вещества n и молярному объёму V_m.", "uk": "Знаходимо об'єм газу V за кількістю речовини n і молярним об'ємом V_m.", "en": "We find the gas volume V from the amount of substance n and the molar volume V_m."},
         "why": {"ru": "Каждый моль газа при нормальных условиях занимает 22,4 л, поэтому объём равен числу молей, умноженному на 22,4 л.", "uk": "Кожен моль газу за нормальних умов займає 22,4 л, тому об'єм дорівнює числу молів, помноженому на 22,4 л.", "en": "Each mole of gas at standard conditions occupies 22.4 L, so the volume is the number of moles times 22.4 L."},
         "formula": "V = V_m * n",
-        "substitution": "V = {V_m} * {n}",
+        "substitution": "V = {V_m} * {n} = {result_value}",
         "result": {"ru": "Получаем V = {result_value} м³.", "uk": "Отримуємо V = {result_value} м³.", "en": "We get V = {result_value} m³."}
       },
       "deep": {
@@ -102,7 +102,7 @@
         "what": {"ru": "Находим молярную концентрацию c по количеству вещества n и объёму раствора V.", "uk": "Знаходимо молярну концентрацію c за кількістю речовини n і об'ємом розчину V.", "en": "We find the molar concentration c from the amount of substance n and the solution volume V."},
         "why": {"ru": "Концентрация нормирует количество вещества на объём, поэтому растворы можно сравнивать между собой.", "uk": "Концентрація нормує кількість речовини на об'єм, тому розчини можна порівнювати між собою.", "en": "Concentration normalises the amount of substance by volume, so solutions can be compared."},
         "formula": "c = n / V",
-        "substitution": "c = {n} / {V}",
+        "substitution": "c = {n} / {V} = {result_value}",
         "result": {"ru": "Получаем c = {result_value} моль/м³.", "uk": "Отримуємо c = {result_value} моль/м³.", "en": "We get c = {result_value} mol/m³."}
       },
       "deep": {

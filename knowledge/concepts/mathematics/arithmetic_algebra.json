@@ -132,7 +132,7 @@
       "id": "mathematics.concept.arithmetic_progression", "domain": "mathematics", "topic": "algebra",
       "title": { "ru": "Арифметическая прогрессия", "uk": "Арифметична прогресія", "en": "Arithmetic progression" },
       "definition": { "ru": "Последовательность, в которой каждый следующий член получается прибавлением одной и той же разности d: a_n = a_1 + (n − 1)·d, а сумма первых n членов равна S_n = n·(a_1 + a_n)/2.", "uk": "Послідовність, у якій кожен наступний член утворюється додаванням однієї й тієї самої різниці d: a_n = a_1 + (n − 1)·d, а сума перших n членів дорівнює S_n = n·(a_1 + a_n)/2.", "en": "A sequence where each next term adds the same difference d: a_n = a_1 + (n − 1)·d, and the sum of the first n terms is S_n = n·(a_1 + a_n)/2." },
-      "examples": [{ "ru": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40", "uk": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40", "en": "a_1 = 2, d = 3, n = 5: a_5 = 2 + 4·3 = 14, S_5 = 5·(2 + 14)/2 = 40" }],
+      "examples": [{ "ru": "a₁ = 2, d = 3, n = 5: a₅ = 2 + 4·3 = 14, S₅ = 5·(2 + 14)/2 = 40", "uk": "a₁ = 2, d = 3, n = 5: a₅ = 2 + 4·3 = 14, S₅ = 5·(2 + 14)/2 = 40", "en": "a₁ = 2, d = 3, n = 5: a₅ = 2 + 4·3 = 14, S₅ = 5·(2 + 14)/2 = 40" }],
       "prerequisites": ["mathematics.concept.addition", "mathematics.concept.multiplication"],
       "related": ["mathematics.concept.linear_equation"],
       "rule_ids": ["mathematics.algebra.arithmetic_progression_term", "mathematics.algebra.arithmetic_progression_sum"]

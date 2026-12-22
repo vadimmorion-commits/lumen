@@ -96,8 +96,8 @@
       "title": { "ru": "Стоимость покупки", "uk": "Вартість покупки", "en": "Total cost" },
       "short": { "ru": "Умножаем цену на количество.", "uk": "Множимо ціну на кількість.", "en": "Multiply the price by the quantity." },
       "detailed": {
-        "what": { "ru": "Находим стоимость при цене {price} и количестве {count}: {result_symbol} = price · count.", "uk": "Знаходимо вартість при ціні {price} і кількості {count}: {result_symbol} = price · count.", "en": "Find the total cost for price {price} and quantity {count}: {result_symbol} = price · count." },
-        "why": { "ru": "Если каждый из count предметов стоит price, то общая стоимость — это price, сложенное count раз, то есть произведение price · count.", "uk": "Якщо кожен із count предметів коштує price, то загальна вартість — це price, додане count разів, тобто добуток price · count.", "en": "If each of count items costs price, the total is price added count times, that is the product price · count." },
+        "what": { "ru": "Находим стоимость при цене {price} и количестве {count}: {result_symbol} = price · count.", "uk": "Знаходимо вартість при ціні {price} і кількості {count}: {result_symbol} = price · count.", "en": "Find the total cost for a unit price of {price} and a quantity of {count}: {result_symbol} = price · count." },
+        "why": { "ru": "Если каждый из count предметов стоит price, то общая стоимость — это price, сложенное count раз, то есть произведение price · count.", "uk": "Якщо кожен із count предметів коштує price, то загальна вартість — це price, додане count разів, тобто добуток price · count.", "en": "If each item costs p and there are n items, the total is p added n times, that is the product p · n." },
         "formula": "total = price · count",
         "substitution": "{price} · {count} = {result_value}",
         "result": { "ru": "Общая стоимость равна {result_value}.", "uk": "Загальна вартість дорівнює {result_value}.", "en": "The total cost is {result_value}." }

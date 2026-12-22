@@ -131,7 +131,10 @@
       "required": ["id", "kind"],
       "properties": {
         "id": { "type": "string" },
-        "kind": { "type": "string", "enum": ["polygon", "circle", "segment"] },
+        "kind": {
+          "type": "string",
+          "enum": ["polygon", "circle", "segment", "ellipse", "arc", "arrow", "rightAngle", "dot"]
+        },
         "points": {
           "type": "array",
           "items": { "$ref": "#/definitions/point" },
@@ -140,6 +143,13 @@
         "cx": { "type": "number" },
         "cy": { "type": "number" },
         "r": { "type": "number" },
+        "rx": { "type": "number" },
+        "ry": { "type": "number" },
+        "start": { "type": "number", "description": "Начальный угол дуги в градусах (0 — вправо, 90 — вниз)." },
+        "end": { "type": "number", "description": "Конечный угол дуги в градусах; дуга идёт по часовой стрелке от start к end." },
+        "size": { "type": "number", "description": "Размер знака прямого угла в пикселях." },
+        "thin": { "type": "boolean", "description": "Тонкая линия: выносные линии размеров, вспомогательные штрихи." },
+        "fill": { "type": "string", "enum": ["body", "soft", "none"] },
         "dashed": { "type": "boolean" }
       },
       "additionalProperties": false

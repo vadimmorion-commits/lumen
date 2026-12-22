@@ -1,4 +1,4 @@
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::io::{Read, Write};
 use std::net::{SocketAddr, TcpListener, TcpStream};
 use std::path::Path;
@@ -236,10 +236,17 @@ fn topic_input_schema(knowledge: &KnowledgeSnapshot, topic: &str) -> JsonValue {
             }
         }
         if !rule.expression.trim().is_empty() {
+            let rule_symbols: BTreeSet<String> = rule
+                .inputs
+                .iter()
+                .chain(rule.outputs.iter())
+                .map(|item| item.symbol.trim().to_string())
+                .filter(|symbol| !symbol.is_empty())
+                .collect();
             rules.push(json!({
                 "id": rule.id,
-                "name": rule.name,
-                "expression": rule.expression,
+                "name": lumen_explain::symbols::prettify_prose(&rule.name, "ru", &rule_symbols),
+                "expression": lumen_explain::symbols::prettify_formula(&rule.expression, &rule_symbols),
             }));
         }
     }
@@ -459,7 +466,16 @@ fn build_bootstrap(
         "examples": examples_json,
         "concepts": concepts_json,
         "scenes": scenes_payload(scenes),
+        "symbol_display": symbol_display_json(),
     })
+}
+
+fn symbol_display_json() -> JsonValue {
+    let mut map = serde_json::Map::new();
+    for (symbol, shown) in lumen_explain::symbols::symbol_display_pairs() {
+        map.insert(symbol, JsonValue::String(shown));
+    }
+    JsonValue::Object(map)
 }
 
 struct ApiError {

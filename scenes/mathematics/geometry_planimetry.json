@@ -18,21 +18,25 @@
       "subject": "planimetry",
       "view": { "width": 420, "height": 300 },
       "shapes": [
-        { "id": "rect", "kind": "polygon", "points": [{ "x": 90, "y": 80 }, { "x": 330, "y": 80 }, { "x": 330, "y": 220 }, { "x": 90, "y": 220 }] },
-        { "id": "side-a", "kind": "segment", "points": [{ "x": 90, "y": 240 }, { "x": 330, "y": 240 }], "dashed": true },
-        { "id": "side-b", "kind": "segment", "points": [{ "x": 60, "y": 80 }, { "x": 60, "y": 220 }], "dashed": true }
+        { "id": "rect", "kind": "polygon", "points": [{ "x": 95, "y": 70 }, { "x": 315, "y": 70 }, { "x": 315, "y": 200 }, { "x": 95, "y": 200 }] },
+        { "id": "dim-a", "kind": "arrow", "points": [{ "x": 95, "y": 232 }, { "x": 315, "y": 232 }] },
+        { "id": "ext-a1", "kind": "segment", "thin": true, "points": [{ "x": 95, "y": 205 }, { "x": 95, "y": 240 }] },
+        { "id": "ext-a2", "kind": "segment", "thin": true, "points": [{ "x": 315, "y": 205 }, { "x": 315, "y": 240 }] },
+        { "id": "dim-b", "kind": "arrow", "points": [{ "x": 64, "y": 70 }, { "x": 64, "y": 200 }] },
+        { "id": "ext-b1", "kind": "segment", "thin": true, "points": [{ "x": 93, "y": 70 }, { "x": 56, "y": 70 }] },
+        { "id": "ext-b2", "kind": "segment", "thin": true, "points": [{ "x": 93, "y": 200 }, { "x": 56, "y": 200 }] }
       ],
       "labels": [
-        { "id": "A", "text": "A", "at": { "x": 84, "y": 74 }, "anchor": "end" },
-        { "id": "B", "text": "B", "at": { "x": 336, "y": 74 }, "anchor": "start" },
-        { "id": "C", "text": "C", "at": { "x": 336, "y": 232 }, "anchor": "start" },
-        { "id": "D", "text": "D", "at": { "x": 84, "y": 232 }, "anchor": "end" }
+        { "id": "A", "text": "A", "at": { "x": 89, "y": 62 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 321, "y": 62 }, "anchor": "start" },
+        { "id": "C", "text": "C", "at": { "x": 321, "y": 214 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 89, "y": 214 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 210, "y": 262 } },
-        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 42, "y": 155 } },
-        { "id": "m-P", "symbol": "P", "caption": { "ru": "Периметр P", "uk": "Периметр P", "en": "Perimeter P" }, "at": { "x": 350, "y": 278 } },
-        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 210, "y": 155 } }
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 205, "y": 266 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 32, "y": 135 } },
+        { "id": "m-P", "symbol": "P", "caption": { "ru": "Периметр P", "uk": "Периметр P", "en": "Perimeter P" }, "at": { "x": 362, "y": 276 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 205, "y": 140 } }
       ],
       "findable": [
         { "id": "f-S", "symbol": "S", "label": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "given": { "a": 8, "b": 5 }, "equations": ["S = a * b"] },
@@ -58,18 +62,24 @@
       "subject": "planimetry",
       "view": { "width": 420, "height": 320 },
       "shapes": [
-        { "id": "tri", "kind": "polygon", "points": [{ "x": 100, "y": 250 }, { "x": 100, "y": 90 }, { "x": 320, "y": 250 }] },
-        { "id": "right-angle", "kind": "polygon", "points": [{ "x": 100, "y": 230 }, { "x": 120, "y": 230 }, { "x": 120, "y": 250 }] }
+        { "id": "tri", "kind": "polygon", "points": [{ "x": 110, "y": 250 }, { "x": 110, "y": 100 }, { "x": 310, "y": 250 }] },
+        { "id": "right-angle", "kind": "rightAngle", "points": [{ "x": 110, "y": 250 }, { "x": 110, "y": 100 }, { "x": 310, "y": 250 }], "size": 15 },
+        { "id": "dim-a", "kind": "arrow", "points": [{ "x": 78, "y": 100 }, { "x": 78, "y": 250 }] },
+        { "id": "ext-a1", "kind": "segment", "thin": true, "points": [{ "x": 104, "y": 100 }, { "x": 70, "y": 100 }] },
+        { "id": "ext-a2", "kind": "segment", "thin": true, "points": [{ "x": 104, "y": 250 }, { "x": 70, "y": 250 }] },
+        { "id": "dim-b", "kind": "arrow", "points": [{ "x": 110, "y": 286 }, { "x": 310, "y": 286 }] },
+        { "id": "ext-b1", "kind": "segment", "thin": true, "points": [{ "x": 110, "y": 256 }, { "x": 110, "y": 292 }] },
+        { "id": "ext-b2", "kind": "segment", "thin": true, "points": [{ "x": 310, "y": 256 }, { "x": 310, "y": 292 }] }
       ],
       "labels": [
-        { "id": "B", "text": "B", "at": { "x": 94, "y": 80 }, "anchor": "end" },
-        { "id": "A", "text": "A", "at": { "x": 94, "y": 258 }, "anchor": "end" },
-        { "id": "C", "text": "C", "at": { "x": 326, "y": 258 }, "anchor": "start" }
+        { "id": "A", "text": "A", "at": { "x": 102, "y": 270 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 102, "y": 92 }, "anchor": "end" },
+        { "id": "C", "text": "C", "at": { "x": 316, "y": 268 }, "anchor": "start" }
       ],
       "measures": [
-        { "id": "m-a", "symbol": "a", "caption": { "ru": "Катет a (AB)", "uk": "Катет a (AB)", "en": "Leg a (AB)" }, "at": { "x": 60, "y": 175 } },
-        { "id": "m-b", "symbol": "b", "caption": { "ru": "Катет b (AC)", "uk": "Катет b (AC)", "en": "Leg b (AC)" }, "at": { "x": 210, "y": 280 } },
-        { "id": "m-c", "symbol": "c", "caption": { "ru": "Гипотенуза c (BC)", "uk": "Гіпотенуза c (BC)", "en": "Hypotenuse c (BC)" }, "at": { "x": 240, "y": 150 } }
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Катет a (AB)", "uk": "Катет a (AB)", "en": "Leg a (AB)" }, "at": { "x": 48, "y": 182 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Катет b (AC)", "uk": "Катет b (AC)", "en": "Leg b (AC)" }, "at": { "x": 210, "y": 312 } },
+        { "id": "m-c", "symbol": "c", "caption": { "ru": "Гипотенуза c (BC)", "uk": "Гіпотенуза c (BC)", "en": "Hypotenuse c (BC)" }, "at": { "x": 230, "y": 150 } }
       ],
       "findable": [
         { "id": "f-c", "symbol": "c", "label": { "ru": "Гипотенуза c", "uk": "Гіпотенуза c", "en": "Hypotenuse c" }, "given": { "a": 6, "b": 8 }, "equations": [] },
@@ -91,18 +101,19 @@
         "en": "A circle with center O and radius r. Given the radius or diameter, find the area."
       },
       "subject": "planimetry",
-      "view": { "width": 420, "height": 340 },
+      "view": { "width": 420, "height": 300 },
       "shapes": [
-        { "id": "circle", "kind": "circle", "points": [{ "x": 210, "y": 170 }], "cx": 210, "cy": 170, "r": 120 },
-        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 170 }, { "x": 330, "y": 170 }], "dashed": true }
+        { "id": "circle", "kind": "circle", "points": [{ "x": 210, "y": 155 }], "cx": 210, "cy": 155, "r": 100 },
+        { "id": "radius", "kind": "segment", "points": [{ "x": 210, "y": 155 }, { "x": 310, "y": 155 }] },
+        { "id": "dot-center", "kind": "dot", "points": [{ "x": 210, "y": 155 }] }
       ],
       "labels": [
-        { "id": "O", "text": "O", "at": { "x": 204, "y": 188 }, "anchor": "middle" }
+        { "id": "O", "text": "O", "at": { "x": 200, "y": 171 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 270, "y": 192 } },
-        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диаметр d", "uk": "Діаметр d", "en": "Diameter d" }, "at": { "x": 210, "y": 38 } },
-        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 210, "y": 140 } }
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r", "uk": "Радіус r", "en": "Radius r" }, "at": { "x": 260, "y": 143 } },
+        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диаметр d", "uk": "Діаметр d", "en": "Diameter d" }, "at": { "x": 210, "y": 42 } },
+        { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 210, "y": 188 } }
       ],
       "findable": [
         { "id": "f-S", "symbol": "S", "label": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "given": { "r": 5 }, "equations": ["S = pi * r ^ 2"] },
@@ -127,20 +138,23 @@
       "view": { "width": 460, "height": 340 },
       "shapes": [
         { "id": "circle", "kind": "circle", "points": [{ "x": 170, "y": 170 }], "cx": 170, "cy": 170, "r": 100 },
-        { "id": "radius-OT", "kind": "segment", "points": [{ "x": 170, "y": 170 }, { "x": 263, "y": 99 }] },
-        { "id": "tangent-PT", "kind": "segment", "points": [{ "x": 263, "y": 99 }, { "x": 400, "y": 260 }] },
+        { "id": "radius-OT", "kind": "segment", "points": [{ "x": 170, "y": 170 }, { "x": 241, "y": 99.6 }] },
+        { "id": "tangent-PT", "kind": "segment", "points": [{ "x": 241, "y": 99.6 }, { "x": 400, "y": 260 }] },
         { "id": "hyp-OP", "kind": "segment", "points": [{ "x": 170, "y": 170 }, { "x": 400, "y": 260 }], "dashed": true },
-        { "id": "right-angle", "kind": "polygon", "points": [{ "x": 245, "y": 113 }, { "x": 259, "y": 99 }, { "x": 273, "y": 113 }] }
+        { "id": "right-angle", "kind": "rightAngle", "points": [{ "x": 241, "y": 99.6 }, { "x": 170, "y": 170 }, { "x": 400, "y": 260 }], "size": 14 },
+        { "id": "dot-O", "kind": "dot", "points": [{ "x": 170, "y": 170 }] },
+        { "id": "dot-T", "kind": "dot", "points": [{ "x": 241, "y": 99.6 }] },
+        { "id": "dot-P", "kind": "dot", "points": [{ "x": 400, "y": 260 }] }
       ],
       "labels": [
-        { "id": "O", "text": "O", "at": { "x": 152, "y": 176 }, "anchor": "end" },
-        { "id": "T", "text": "T", "at": { "x": 268, "y": 88 }, "anchor": "start" },
+        { "id": "O", "text": "O", "at": { "x": 158, "y": 175 }, "anchor": "end" },
+        { "id": "T", "text": "T", "at": { "x": 249, "y": 90 }, "anchor": "start" },
         { "id": "P", "text": "P", "at": { "x": 408, "y": 272 }, "anchor": "start" }
       ],
       "measures": [
-        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r (OT)", "uk": "Радіус r (OT)", "en": "Radius r (OT)" }, "at": { "x": 185, "y": 115 } },
-        { "id": "m-PT", "symbol": "PT", "caption": { "ru": "Касательная PT", "uk": "Дотична PT", "en": "Tangent PT" }, "at": { "x": 372, "y": 170 } },
-        { "id": "m-OP", "symbol": "OP", "caption": { "ru": "Расстояние OP", "uk": "Відстань OP", "en": "Distance OP" }, "at": { "x": 300, "y": 248 } }
+        { "id": "m-r", "symbol": "r", "caption": { "ru": "Радиус r (OT)", "uk": "Радіус r (OT)", "en": "Radius r (OT)" }, "at": { "x": 186, "y": 114 } },
+        { "id": "m-PT", "symbol": "PT", "caption": { "ru": "Касательная PT", "uk": "Дотична PT", "en": "Tangent PT" }, "at": { "x": 342, "y": 160 } },
+        { "id": "m-OP", "symbol": "OP", "caption": { "ru": "Расстояние OP", "uk": "Відстань OP", "en": "Distance OP" }, "at": { "x": 300, "y": 250 } }
       ],
       "findable": [
         { "id": "f-PT", "symbol": "PT", "label": { "ru": "Касательная PT", "uk": "Дотична PT", "en": "Tangent PT" }, "given": { "r": 6, "OP": 10 }, "equations": [] },
@@ -161,9 +175,12 @@
         "en": "A square with side a. Given the side or the area, find the other quantity."
       },
       "subject": "planimetry",
-      "view": { "width": 380, "height": 300 },
+      "view": { "width": 380, "height": 320 },
       "shapes": [
-        { "id": "square", "kind": "polygon", "points": [{ "x": 110, "y": 70 }, { "x": 290, "y": 70 }, { "x": 290, "y": 250 }, { "x": 110, "y": 250 }] }
+        { "id": "square", "kind": "polygon", "points": [{ "x": 110, "y": 70 }, { "x": 290, "y": 70 }, { "x": 290, "y": 250 }, { "x": 110, "y": 250 }] },
+        { "id": "dim-a", "kind": "arrow", "points": [{ "x": 110, "y": 276 }, { "x": 290, "y": 276 }] },
+        { "id": "ext-a1", "kind": "segment", "thin": true, "points": [{ "x": 110, "y": 256 }, { "x": 110, "y": 282 }] },
+        { "id": "ext-a2", "kind": "segment", "thin": true, "points": [{ "x": 290, "y": 256 }, { "x": 290, "y": 282 }] }
       ],
       "labels": [
         { "id": "A", "text": "A", "at": { "x": 104, "y": 64 }, "anchor": "end" },
@@ -172,7 +189,7 @@
         { "id": "D", "text": "D", "at": { "x": 104, "y": 264 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "at": { "x": 200, "y": 285 } },
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a", "uk": "Сторона a", "en": "Side a" }, "at": { "x": 200, "y": 306 } },
         { "id": "m-S", "symbol": "S", "caption": { "ru": "Площадь S", "uk": "Площа S", "en": "Area S" }, "at": { "x": 200, "y": 160 } }
       ],
       "findable": [
@@ -196,19 +213,26 @@
       "subject": "planimetry",
       "view": { "width": 440, "height": 300 },
       "shapes": [
-        { "id": "rect", "kind": "polygon", "points": [{ "x": 80, "y": 70 }, { "x": 360, "y": 70 }, { "x": 360, "y": 230 }, { "x": 80, "y": 230 }] },
-        { "id": "diagonal", "kind": "segment", "points": [{ "x": 80, "y": 230 }, { "x": 360, "y": 70 }] }
+        { "id": "rect", "kind": "polygon", "points": [{ "x": 100, "y": 70 }, { "x": 360, "y": 70 }, { "x": 360, "y": 230 }, { "x": 100, "y": 230 }] },
+        { "id": "diagonal", "kind": "segment", "points": [{ "x": 100, "y": 230 }, { "x": 360, "y": 70 }] },
+        { "id": "right-angle", "kind": "rightAngle", "points": [{ "x": 100, "y": 70 }, { "x": 360, "y": 70 }, { "x": 100, "y": 230 }], "size": 16 },
+        { "id": "dim-a", "kind": "arrow", "points": [{ "x": 100, "y": 258 }, { "x": 360, "y": 258 }] },
+        { "id": "ext-a1", "kind": "segment", "thin": true, "points": [{ "x": 100, "y": 236 }, { "x": 100, "y": 264 }] },
+        { "id": "ext-a2", "kind": "segment", "thin": true, "points": [{ "x": 360, "y": 236 }, { "x": 360, "y": 264 }] },
+        { "id": "dim-b", "kind": "arrow", "points": [{ "x": 72, "y": 70 }, { "x": 72, "y": 230 }] },
+        { "id": "ext-b1", "kind": "segment", "thin": true, "points": [{ "x": 96, "y": 70 }, { "x": 64, "y": 70 }] },
+        { "id": "ext-b2", "kind": "segment", "thin": true, "points": [{ "x": 96, "y": 230 }, { "x": 64, "y": 230 }] }
       ],
       "labels": [
-        { "id": "A", "text": "A", "at": { "x": 74, "y": 64 }, "anchor": "end" },
-        { "id": "B", "text": "B", "at": { "x": 366, "y": 64 }, "anchor": "start" },
-        { "id": "C", "text": "C", "at": { "x": 366, "y": 244 }, "anchor": "start" },
-        { "id": "D", "text": "D", "at": { "x": 74, "y": 244 }, "anchor": "end" }
+        { "id": "A", "text": "A", "at": { "x": 94, "y": 62 }, "anchor": "end" },
+        { "id": "B", "text": "B", "at": { "x": 368, "y": 62 }, "anchor": "start" },
+        { "id": "C", "text": "C", "at": { "x": 368, "y": 244 }, "anchor": "start" },
+        { "id": "D", "text": "D", "at": { "x": 94, "y": 244 }, "anchor": "end" }
       ],
       "measures": [
-        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 220, "y": 255 } },
-        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 38, "y": 150 } },
-        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диагональ d (BD)", "uk": "Діагональ d (BD)", "en": "Diagonal d (BD)" }, "at": { "x": 270, "y": 95 } }
+        { "id": "m-a", "symbol": "a", "caption": { "ru": "Сторона a (AB)", "uk": "Сторона a (AB)", "en": "Side a (AB)" }, "at": { "x": 230, "y": 286 } },
+        { "id": "m-b", "symbol": "b", "caption": { "ru": "Сторона b (AD)", "uk": "Сторона b (AD)", "en": "Side b (AD)" }, "at": { "x": 40, "y": 150 } },
+        { "id": "m-d", "symbol": "d", "caption": { "ru": "Диагональ d (BD)", "uk": "Діагональ d (BD)", "en": "Diagonal d (BD)" }, "at": { "x": 272, "y": 96 } }
       ],
       "findable": [
         { "id": "f-d", "symbol": "d", "label": { "ru": "Диагональ d", "uk": "Діагональ d", "en": "Diagonal d" }, "given": { "a": 6, "b": 8 }, "equations": [] },

@@ -70,6 +70,12 @@
       lamp_dim: 'Приглушить свет',
       lamp_bright: 'Полный свет',
       close_confirm: 'Закрыть LUMEN и остановить локальный сервер?',
+      exit_button: 'Закрыть LUMEN',
+      exit_dialog_title: 'Закрыть LUMEN?',
+      exit_cancel: 'Отмена',
+      exit_confirm: 'Закрыть',
+      exit_stopping: 'Останавливаем локальный сервер…',
+      exit_stopped: 'Сервер остановлен. Эту вкладку можно закрыть.',
       home_subjects_title: 'Предметы',
       subject_math_title: 'Математика',
       subject_math_desc: '{rules} правил · {tasks} разобранных задач · 4 темы',
@@ -243,6 +249,12 @@
       lamp_dim: 'Приглушити світло',
       lamp_bright: 'Повне світло',
       close_confirm: 'Закрити LUMEN і зупинити локальний сервер?',
+      exit_button: 'Закрити LUMEN',
+      exit_dialog_title: 'Закрити LUMEN?',
+      exit_cancel: 'Скасувати',
+      exit_confirm: 'Закрити',
+      exit_stopping: 'Зупиняємо локальний сервер…',
+      exit_stopped: 'Сервер зупинено. Цю вкладку можна закрити.',
       home_subjects_title: 'Предмети',
       subject_math_title: 'Математика',
       subject_math_desc: '{rules} правил · {tasks} розібраних задач · 4 теми',
@@ -416,6 +428,12 @@
       lamp_dim: 'Dim light',
       lamp_bright: 'Full light',
       close_confirm: 'Close LUMEN and stop the local server?',
+      exit_button: 'Close LUMEN',
+      exit_dialog_title: 'Close LUMEN?',
+      exit_cancel: 'Cancel',
+      exit_confirm: 'Close',
+      exit_stopping: 'Stopping the local server…',
+      exit_stopped: 'Server stopped. You can close this tab.',
       home_subjects_title: 'Subjects',
       subject_math_title: 'Mathematics',
       subject_math_desc: '{rules} rules · {tasks} worked problems · 4 topics',
@@ -541,6 +559,7 @@
       custom_symbol: 'Символ',
       custom_value: 'Значение',
       custom_unit: 'Единица',
+      custom_unit_placeholder: 'м',
       custom_add_known: 'Добавить величину',
       custom_remove: 'Удалить',
       custom_find: 'Найти',
@@ -657,6 +676,7 @@
       custom_symbol: 'Символ',
       custom_value: 'Значення',
       custom_unit: 'Одиниця',
+      custom_unit_placeholder: 'м',
       custom_add_known: 'Додати величину',
       custom_remove: 'Видалити',
       custom_find: 'Знайти',
@@ -773,6 +793,7 @@
       custom_symbol: 'Symbol',
       custom_value: 'Value',
       custom_unit: 'Unit',
+      custom_unit_placeholder: 'm',
       custom_add_known: 'Add a quantity',
       custom_remove: 'Remove',
       custom_find: 'Find',
@@ -966,6 +987,7 @@
     alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><circle cx="12" cy="17.2" r="0.9" fill="currentColor" stroke="none"/></svg>',
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    power: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8"/><path d="M6.8 6.6a7.5 7.5 0 1 0 10.4 0"/></svg>',
   };
 
   let activeLamp = null;
@@ -1292,6 +1314,115 @@
     return text;
   }
 
+  const SUBSCRIPT_DIGITS = '₀₁₂₃₄₅₆₇₈₉';
+  const TECHNICAL_SYMBOL = /_|[0-9]|^[A-Z]|^(alpha|beta|gamma|eta|lambda|mu|nu|pi|rho|Phi|dm)$/;
+
+  function symbolDisplayMap() {
+    return (state.boot && state.boot.symbol_display) || {};
+  }
+
+  function isTechnicalSymbol(symbol) {
+    return TECHNICAL_SYMBOL.test(symbol);
+  }
+
+  function subscriptDigits(digits) {
+    return String(digits)
+      .split('')
+      .map((digit) => SUBSCRIPT_DIGITS[Number(digit)] || digit)
+      .join('');
+  }
+
+  function prettySymbol(symbol) {
+    const raw = String(symbol == null ? '' : symbol).trim();
+    if (!raw) return '';
+    const map = symbolDisplayMap();
+    if (Object.prototype.hasOwnProperty.call(map, raw)) return map[raw];
+    const indexed = raw.match(/^([A-Za-z]+)([0-9]+)$/);
+    if (indexed) return indexed[1] + subscriptDigits(indexed[2]);
+    return raw;
+  }
+
+  function prettySymbols(text) {
+    let out = String(text == null ? '' : text);
+    if (!out) return '';
+    const map = symbolDisplayMap();
+    const keys = Object.keys(map)
+      .filter(isTechnicalSymbol)
+      .sort((a, b) => b.length - a.length);
+    for (const key of keys) {
+      const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp('(^|[^A-Za-z0-9_])' + escaped + '(?![A-Za-z0-9_])', 'g');
+      out = out.replace(re, (whole, before) => before + map[key]);
+    }
+    return out;
+  }
+
+  const FORMULA_TEXT = {
+    ru: {
+      formula_decimal_extra: 'Лишняя десятичная точка, символ {pos}',
+      formula_decimal_digit: 'Ожидалась цифра рядом с точкой, символ {pos}',
+      formula_bad_char: 'Недопустимый символ «{ch}», символ {pos}',
+      formula_after_func: 'После «{token}» ожидается «(», символ {pos}',
+      formula_unclosed_func: 'Пропущена закрывающая скобка «)» для {token}(...), символ {pos}',
+      formula_empty_parens: 'Пустые скобки «()», символ {pos}',
+      formula_missing_close: 'Не закрыта скобка «(», ожидалась «)», символ {pos}',
+      formula_extra_close: 'Лишняя скобка «)», символ {pos}',
+      formula_unfinished: 'Незавершённое выражение, символ {pos}',
+      formula_unexpected: 'Неожиданный элемент, символ {pos}',
+      formula_double_cmp: 'Двойной знак сравнения «{token}», символ {pos}',
+      formula_trailing: 'Лишний фрагмент в формуле, символ {pos}',
+      formula_eq_expected: 'В поле «Уравнения» ожидается знак «=», символ {pos}',
+      formula_ineq_expected: 'В поле «Неравенства» ожидается <, >, ≤ или ≥, символ {pos}',
+      formula_eq_missing: 'В уравнении не хватает знака «=», символ {pos}',
+      formula_ineq_missing: 'В неравенстве не хватает знака <, >, ≤ или ≥, символ {pos}',
+    },
+    uk: {
+      formula_decimal_extra: 'Зайва десяткова точка, символ {pos}',
+      formula_decimal_digit: 'Очікувалася цифра поруч із точкою, символ {pos}',
+      formula_bad_char: 'Недопустимий символ «{ch}», символ {pos}',
+      formula_after_func: 'Після «{token}» очікується «(», символ {pos}',
+      formula_unclosed_func: 'Пропущена закривна дужка «)» для {token}(...), символ {pos}',
+      formula_empty_parens: 'Порожні дужки «()», символ {pos}',
+      formula_missing_close: 'Не закрита дужка «(», очікувалася «)», символ {pos}',
+      formula_extra_close: 'Зайва дужка «)», символ {pos}',
+      formula_unfinished: 'Незавершений вираз, символ {pos}',
+      formula_unexpected: 'Неочікуваний елемент, символ {pos}',
+      formula_double_cmp: 'Подвійний знак порівняння «{token}», символ {pos}',
+      formula_trailing: 'Зайвий фрагмент у формулі, символ {pos}',
+      formula_eq_expected: 'У полі «Рівняння» очікується знак «=», символ {pos}',
+      formula_ineq_expected: 'У полі «Нерівності» очікується <, >, ≤ або ≥, символ {pos}',
+      formula_eq_missing: 'У рівнянні бракує знака «=», символ {pos}',
+      formula_ineq_missing: 'У нерівності бракує знака <, >, ≤ або ≥, символ {pos}',
+    },
+    en: {
+      formula_decimal_extra: 'Extra decimal point, symbol {pos}',
+      formula_decimal_digit: 'Expected a digit next to the point, symbol {pos}',
+      formula_bad_char: 'Invalid character “{ch}”, symbol {pos}',
+      formula_after_func: 'Expected “(” after “{token}”, symbol {pos}',
+      formula_unclosed_func: 'Missing closing bracket “)” for {token}(...), symbol {pos}',
+      formula_empty_parens: 'Empty brackets “()”, symbol {pos}',
+      formula_missing_close: 'Unclosed bracket “(”, expected “)”, symbol {pos}',
+      formula_extra_close: 'Extra closing bracket “)”, symbol {pos}',
+      formula_unfinished: 'Incomplete expression, symbol {pos}',
+      formula_unexpected: 'Unexpected element, symbol {pos}',
+      formula_double_cmp: 'Double comparison sign “{token}”, symbol {pos}',
+      formula_trailing: 'Extra fragment in the formula, symbol {pos}',
+      formula_eq_expected: 'An “=” sign is expected in the Equations field, symbol {pos}',
+      formula_ineq_expected: '<, >, ≤ or ≥ is expected in the Inequalities field, symbol {pos}',
+      formula_eq_missing: 'The equation is missing an “=” sign, symbol {pos}',
+      formula_ineq_missing: 'The inequality is missing <, >, ≤ or ≥, symbol {pos}',
+    },
+  };
+
+  function formulaMessage(key, vars) {
+    const table = FORMULA_TEXT[state.lang] || FORMULA_TEXT.ru;
+    let text = table[key] || FORMULA_TEXT.ru[key] || key;
+    for (const [name, value] of Object.entries(vars || {})) {
+      text = text.split('{' + name + '}').join(String(value));
+    }
+    return text;
+  }
+
   function icon(name) {
     const span = document.createElement('span');
     span.className = 'icon';
@@ -1391,24 +1522,92 @@
 
   /* Math formula rendering (ported from AI Studio mathFormula.ts and MathFormula.tsx) */
 
-  const MATH_FUNCTIONS = new Set(['sqrt', 'abs', 'sin', 'cos', 'tan']);
+  const MATH_FUNCTIONS = new Set(['sqrt', 'abs', 'sin', 'cos', 'tan', 'ln', 'lg', 'log', 'exp']);
   const MATH_CMP = { '=': '=', '<': '<', '>': '>', '<=': '≤', '>=': '≥', '!=': '≠' };
+  const MATH_SUP_DIGITS = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9' };
+  const MATH_SUP_DIGITS_REV = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', '-': '⁻' };
+  const MATH_SUB_MAP = {
+    '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+    '₊': '+', '₋': '-', '₌': '=', '₍': '(', '₎': ')',
+    'ₐ': 'a', 'ₑ': 'e', 'ₒ': 'o', 'ₓ': 'x', 'ₔ': 'e', 'ₕ': 'h', 'ₖ': 'k', 'ₗ': 'l', 'ₘ': 'm', 'ₙ': 'n', 'ₚ': 'p', 'ₛ': 's', 'ₜ': 't',
+    'ᵢ': 'i', 'ᵣ': 'r', 'ᵤ': 'u', 'ᵥ': 'v', 'ⱼ': 'j',
+  };
+  const MATH_SUB_CLASS = '₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₔₕₖₗₘₙₚₛₜᵢᵣᵤᵥⱼ';
+  const MATH_GREEK = '\\u0391-\\u03C9';
+  const MATH_IDENT_RE = new RegExp('[a-zA-Zа-яА-ЯёЁіїєІЇЄ' + MATH_GREEK + ']');
+  const MATH_IDENT_RUN = new RegExp('[a-zA-Zа-яА-ЯёЁіїєІЇЄ' + MATH_GREEK + '0-9_' + MATH_SUB_CLASS + '′\']');
+  const MATH_FRACTION_GLYPHS = {
+    '½': [1, 2], '⅓': [1, 3], '⅔': [2, 3], '¼': [1, 4], '¾': [3, 4],
+    '⅕': [1, 5], '⅖': [2, 5], '⅗': [3, 5], '⅘': [4, 5], '⅙': [1, 6], '⅚': [5, 6],
+    '⅐': [1, 7], '⅛': [1, 8], '⅜': [3, 8], '⅝': [5, 8], '⅞': [7, 8], '⅑': [1, 9], '⅒': [1, 10],
+  };
+  const MATH_UNITS_RAW = [
+    'kg*m/s^2', 'kg*m/s', 'kg*m^2/s^2', 'kg*m^2/s^3', 'J/(kg*K)', 'J/(mol*K)', 'W/(m*K)',
+    'kg/m^3', 'kg/m^2', 'g/cm^3', 'g/mol', 'kg/mol', 'g/L', 'kg/L', 'mg/mL', 'mg/L',
+    'm/s^2', 'm/s^3', 'm/s', 'km/h', 'km/s', 'cm/s', 'mm/s', 'm^2', 'm^3', 'cm^2', 'cm^3', 'mm^2', 'mm^3', 'dm^3',
+    'kJ/kg', 'kJ/mol', 'J/mol', 'J/kg', 'C/mol', 'C/kg', 'N/m', 'N*m', 'N*s', 'N/C', 'V/m', 'V*s', 'W/m^2',
+    'mol/L', 'mol/m^3', 'mol/kg', 'L/mol', 'Pa*s', 'A*h',
+    'kPa', 'MPa', 'GPa', 'kJ', 'kW', 'kWh', 'kHz', 'MHz', 'mL', 'mmol', 'kg', 'mol', 'Pa', 'Hz', 'Wb', 'eV', 'keV', 'MeV', 'GeV',
+    'rad', 'min', 'km', 'cm', 'mm', 'dm', 'mg', 'ms', 'ns',
+    'кг*м/с^2', 'кг*м/с', 'Дж/(кг*К)', 'Дж/(моль*К)', 'Вт/(м*К)', 'кг/м^3', 'кг/м^2', 'г/см^3', 'г/моль', 'кг/моль', 'мг/л', 'мг/мл',
+    'м/с^2', 'м/с^3', 'м/с', 'км/ч', 'км/с', 'см/с', 'м^2', 'м^3', 'см^2', 'см^3', 'дм^3',
+    'кДж/кг', 'кДж/моль', 'Дж/моль', 'Дж/кг', 'Кл/моль', 'Кл/кг', 'Н/м', 'Н*м', 'Н*с', 'Н/Кл', 'В/м', 'В*с', 'Вт/м^2',
+    'моль/л', 'моль/м^3', 'моль/кг', 'л/моль', 'Па*с', 'А*ч',
+    'кПа', 'МПа', 'ГПа', 'кДж', 'кВт', 'кВт*ч', 'кГц', 'МГц', 'мл', 'ммоль', 'кг', 'моль', 'Па', 'Гц', 'Вб', 'эВ', 'кэВ', 'МэВ', 'ГэВ',
+    'км', 'см', 'мм', 'дм', 'мг', 'мин', 'Ом',
+  ];
+  const MATH_UNITS = Array.from(new Set(MATH_UNITS_RAW)).sort((a, b) => b.length - a.length);
+  const MATH_UNIT_SET = new Set(MATH_UNITS);
+  const MATH_UNIT_LEFT_BLOCK = new RegExp('[A-Za-z0-9_' + MATH_GREEK + 'а-яА-ЯёЁіїєІЇЄ^/]');
+  const MATH_UNIT_RIGHT_BLOCK = new RegExp('[A-Za-z0-9_' + MATH_GREEK + 'а-яА-ЯёЁіїєІЇЄ^]');
 
   function normalizeFormulaInput(raw) {
-    return String(raw)
+    let out = String(raw)
       .replace(/−/g, '-')
       .replace(/×/g, '*')
       .replace(/·/g, '*')
       .replace(/÷/g, '/')
       .replace(/π/g, 'pi')
       .replace(/√\(/g, 'sqrt(')
-      .replace(/√([a-zA-Z0-9_]+)/g, 'sqrt($1)')
+      .replace(new RegExp('√([a-zA-Z0-9_' + MATH_GREEK + ']+)', 'g'), 'sqrt($1)')
       .replace(/≤/g, '<=')
       .replace(/≥/g, '>=')
-      .replace(/≠/g, '!=')
-      .replace(/²/g, '^2')
-      .replace(/³/g, '^3')
-      .replace(/,/g, '.');
+      .replace(/≠/g, '!=');
+    out = out.replace(/[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (run) => {
+      let neg = false;
+      let digits = '';
+      for (const ch of run) {
+        if (ch === '⁻') neg = true;
+        else if (ch === '⁺') continue;
+        else digits += MATH_SUP_DIGITS[ch];
+      }
+      const text = (neg ? '-' : '') + digits;
+      return text.length === 1 ? '^' + text : '^(' + text + ')';
+    });
+    out = out.replace(new RegExp('([A-Za-z' + MATH_GREEK + '])½', 'g'), '$1_(1/2)');
+    out = out.replace(/[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅐⅛⅜⅝⅞⅑⅒]/g, (ch) => {
+      const pair = MATH_FRACTION_GLYPHS[ch];
+      return '(' + pair[0] + '/' + pair[1] + ')';
+    });
+    return out.replace(/,/g, '.');
+  }
+
+  function unitDisplay(value) {
+    return value
+      .replace(/\^([0-9-]+)/g, (all, digits) => digits.split('').map((ch) => MATH_SUP_DIGITS_REV[ch] || ch).join(''))
+      .replace(/\*/g, '·');
+  }
+
+  function matchMathUnit(src, i) {
+    for (const unit of MATH_UNITS) {
+      if (!src.startsWith(unit, i)) continue;
+      const prev = i > 0 ? src[i - 1] : '';
+      const next = src[i + unit.length] || '';
+      if (prev && MATH_UNIT_LEFT_BLOCK.test(prev)) continue;
+      if (next && MATH_UNIT_RIGHT_BLOCK.test(next)) continue;
+      return unit;
+    }
+    return null;
   }
 
   function tokenizeFormula(src) {
@@ -1442,10 +1641,18 @@
         i++;
         continue;
       }
-      if ('+-*/^'.includes(ch)) {
+      if ('+-*/^%±°:'.includes(ch)) {
         tokens.push({ type: 'op', value: ch, pos });
         i++;
         continue;
+      }
+      if (MATH_IDENT_RE.test(ch)) {
+        const unit = matchMathUnit(src, i);
+        if (unit) {
+          tokens.push({ type: 'unit', value: unit, pos });
+          i += unit.length;
+          continue;
+        }
       }
       if (/[0-9.]/.test(ch)) {
         let j = i;
@@ -1455,33 +1662,66 @@
           j++;
         }
         if (dots > 1) {
-          return { tokens: [], error: { message: 'Лишняя десятичная точка, символ ' + pos, position: pos, token: src.slice(i, j) } };
+          return { tokens: [], error: { message: formulaMessage('formula_decimal_extra', { pos }), position: pos, token: src.slice(i, j) } };
         }
         const numVal = src.slice(i, j);
         if (numVal === '.') {
-          return { tokens: [], error: { message: 'Ожидалась цифра рядом с точкой, символ ' + pos, position: pos, token: '.' } };
+          return { tokens: [], error: { message: formulaMessage('formula_decimal_digit', { pos }), position: pos, token: '.' } };
         }
         tokens.push({ type: 'num', value: numVal, pos });
         i = j;
         continue;
       }
-      if (/[a-zA-Zа-яА-ЯёЁіїєІЇЄ]/.test(ch)) {
+      if (MATH_IDENT_RE.test(ch)) {
         let j = i;
-        while (j < src.length && /[a-zA-Zа-яА-ЯёЁіїєІЇЄ0-9_]/.test(src[j])) j++;
-        tokens.push({ type: 'ident', value: src.slice(i, j), pos });
+        while (j < src.length && MATH_IDENT_RUN.test(src[j])) j++;
+        const value = src.slice(i, j);
+        if (value.endsWith('_') && src[j] === '(') {
+          let depth = 0;
+          let k = j;
+          for (; k < src.length; k++) {
+            if (src[k] === '(') depth++;
+            else if (src[k] === ')') {
+              depth--;
+              if (depth === 0) break;
+            }
+          }
+          if (depth === 0 && k < src.length) {
+            tokens.push({ type: 'ident', value: value.slice(0, -1), subRaw: src.slice(j + 1, k), pos });
+            i = k + 1;
+            continue;
+          }
+        }
+        tokens.push({ type: 'ident', value, pos });
         i = j;
         continue;
       }
-      return { tokens: [], error: { message: 'Недопустимый символ «' + ch + '», символ ' + pos, position: pos, token: ch } };
+      return { tokens: [], error: { message: formulaMessage('formula_bad_char', { ch, pos }), position: pos, token: ch } };
     }
     tokens.push({ type: 'eof', pos: src.length + 1 });
     return { tokens, error: null };
   }
 
-  function splitSubscript(raw) {
-    const mUnderscore = raw.match(/^([a-zA-Zа-яА-ЯёЁіїєІЇЄ]+)_([a-zA-Z0-9]+)$/);
+  function splitSubscript(raw, subRaw) {
+    if (subRaw !== undefined && subRaw !== null && subRaw !== '') return { name: raw, sub: subRaw };
+    const subIdx = raw.search(new RegExp('[' + MATH_SUB_CLASS + ']'));
+    if (subIdx > 0) {
+      let mapped = '';
+      let ok = true;
+      for (const ch of raw.slice(subIdx)) {
+        if (MATH_SUB_MAP[ch] === undefined) {
+          ok = false;
+          break;
+        }
+        mapped += MATH_SUB_MAP[ch];
+      }
+      if (ok) return { name: raw.slice(0, subIdx), sub: mapped };
+    }
+    const mUnderscore = raw.match(new RegExp('^([a-zA-Zа-яА-ЯёЁіїєІЇЄ' + MATH_GREEK + ']+)_([a-zA-Z0-9' + MATH_GREEK + ']+)$'));
     if (mUnderscore) return { name: mUnderscore[1], sub: mUnderscore[2] };
-    const mTrailingNum = raw.match(/^([a-zA-Z])([0-9]+)$/);
+    const mPrime = raw.match(new RegExp('^([a-zA-Z' + MATH_GREEK + ']+)(′+|\'+)$'));
+    if (mPrime) return { name: mPrime[1], sub: '′' };
+    const mTrailingNum = raw.match(new RegExp('^([a-zA-Z' + MATH_GREEK + '])([0-9]+)$'));
     if (mTrailingNum) return { name: mTrailingNum[1], sub: mTrailingNum[2] };
     return { name: raw };
   }
@@ -1493,12 +1733,13 @@
       out.push(cur);
       const next = tokens[i + 1];
       if (!next || next.type === 'eof') continue;
-      const curCanEnd = cur.type === 'num' || cur.type === 'rparen' ||
-        (cur.type === 'ident' && !MATH_FUNCTIONS.has(cur.value.toLowerCase()));
-      const nextCanStart = next.type === 'ident' || next.type === 'lparen' || next.type === 'num';
-      if (cur.type === 'ident' && MATH_FUNCTIONS.has(cur.value.toLowerCase()) && next.type === 'lparen') continue;
+      const curIsFunc = cur.type === 'ident' && MATH_FUNCTIONS.has(cur.value.toLowerCase());
+      const curCanEnd = cur.type === 'num' || cur.type === 'rparen' || cur.type === 'unit' || (cur.type === 'ident' && !curIsFunc);
+      const nextCanStart = next.type === 'ident' || next.type === 'lparen' || next.type === 'num' || next.type === 'unit';
+      if (curIsFunc && (next.type === 'lparen' || next.type === 'ident' || next.type === 'num')) continue;
+      if (cur.type === 'num' && tokens[i - 1] && tokens[i - 1].type === 'op' && tokens[i - 1].value === '^' && tokens[i - 2] && tokens[i - 2].type === 'ident' && MATH_FUNCTIONS.has(tokens[i - 2].value.toLowerCase())) continue;
       if (curCanEnd && nextCanStart && !(cur.type === 'num' && next.type === 'num')) {
-        out.push({ type: 'op', value: '*', pos: next.pos });
+        out.push({ type: 'op', value: '*', implicit: true, pos: next.pos });
       }
     }
     return out;
@@ -1527,45 +1768,66 @@
         consume();
         return { kind: 'num', value: tok.value };
       }
+      if (tok.type === 'unit') {
+        consume();
+        return { kind: 'unit', value: tok.value };
+      }
       if (tok.type === 'ident') {
         consume();
         const lower = tok.value.toLowerCase();
         if (lower === 'pi') return { kind: 'const', name: 'pi' };
         if (MATH_FUNCTIONS.has(lower)) {
           const next = peek();
-          if (next.type !== 'lparen') {
-            return { message: 'После «' + tok.value + '» ожидается «(», символ ' + next.pos, position: next.pos, token: tok.value };
+          if (next.type === 'lparen') {
+            consume();
+            const inner = parseAdd();
+            if (isMathError(inner)) return inner;
+            const close = peek();
+            if (close.type !== 'rparen') {
+              return { message: formulaMessage('formula_unclosed_func', { token: tok.value, pos: close.pos }), position: close.pos };
+            }
+            consume();
+            return { kind: 'func', name: lower, arg: inner };
           }
-          consume();
-          const inner = parseAdd();
-          if (isMathError(inner)) return inner;
-          const close = peek();
-          if (close.type !== 'rparen') {
-            return { message: 'Пропущена закрывающая скобка «)» для ' + tok.value + '(...), символ ' + close.pos, position: close.pos };
+          if (next.type === 'op' && next.value === '^') {
+            consume();
+            const exp = parsePower();
+            if (isMathError(exp)) return exp;
+            const argTok = peek();
+            if (argTok.type !== 'ident' && argTok.type !== 'num' && argTok.type !== 'lparen') {
+              return { message: formulaMessage('formula_after_func', { token: tok.value, pos: argTok.pos }), position: argTok.pos, token: tok.value };
+            }
+            const arg = parseUnary();
+            if (isMathError(arg)) return arg;
+            return { kind: 'func', name: lower, arg, pow: exp };
           }
-          consume();
-          return { kind: 'func', name: lower, arg: inner };
+          if (next.type === 'ident' || next.type === 'num') {
+            const arg = parseUnary();
+            if (isMathError(arg)) return arg;
+            return { kind: 'func', name: lower, arg, bare: true };
+          }
+          return { message: formulaMessage('formula_after_func', { token: tok.value, pos: next.pos }), position: next.pos, token: tok.value };
         }
-        const subParts = splitSubscript(tok.value);
+        const subParts = splitSubscript(tok.value, tok.subRaw);
         symSet.add(subParts.sub ? subParts.name + '_' + subParts.sub : subParts.name);
         return { kind: 'sym', name: subParts.name, sub: subParts.sub };
       }
       if (tok.type === 'lparen') {
         const openPos = tok.pos;
         consume();
-        if (peek().type === 'rparen') return { message: 'Пустые скобки «()», символ ' + openPos, position: openPos };
+        if (peek().type === 'rparen') return { message: formulaMessage('formula_empty_parens', { pos: openPos }), position: openPos };
         const inner = parseAdd();
         if (isMathError(inner)) return inner;
         const close = peek();
         if (close.type !== 'rparen') {
-          return { message: 'Не закрыта скобка «(», ожидалась «)», символ ' + close.pos, position: close.pos };
+          return { message: formulaMessage('formula_missing_close', { pos: close.pos }), position: close.pos };
         }
         consume();
         return inner;
       }
-      if (tok.type === 'rparen') return { message: 'Лишняя скобка «)», символ ' + tok.pos, position: tok.pos };
-      if (tok.type === 'eof') return { message: 'Незавершённое выражение, символ ' + tok.pos, position: tok.pos };
-      return { message: 'Неожиданный элемент, символ ' + tok.pos, position: tok.pos };
+      if (tok.type === 'rparen') return { message: formulaMessage('formula_extra_close', { pos: tok.pos }), position: tok.pos };
+      if (tok.type === 'eof') return { message: formulaMessage('formula_unfinished', { pos: tok.pos }), position: tok.pos };
+      return { message: formulaMessage('formula_unexpected', { pos: tok.pos }), position: tok.pos };
     };
 
     const parseUnary = () => {
@@ -1592,24 +1854,47 @@
       return base;
     };
 
-    const parseMul = () => {
+    const parseImplicit = () => {
       let left = parsePower();
       if (isMathError(left)) return left;
-      while (peek().type === 'op' && /^[*/]$/.test(peek().value)) {
-        const opTok = consume();
+      while (peek().type === 'op' && peek().value === '*' && peek().implicit) {
+        consume();
         const right = parsePower();
+        if (isMathError(right)) return right;
+        left = { kind: 'binary', op: '*', left, right };
+      }
+      return left;
+    };
+
+    const parseMul = () => {
+      let left = parseImplicit();
+      if (isMathError(left)) return left;
+      while (peek().type === 'op' && /^[*/]$/.test(peek().value) && !peek.implicit) {
+        const opTok = consume();
+        const fractionProduct = opTok.value === '*' && left.kind === 'binary' && left.op === '/';
+        const right = fractionProduct ? parseMul() : parseImplicit();
         if (isMathError(right)) return right;
         left = { kind: 'binary', op: opTok.value, left, right };
       }
       return left;
     };
 
-    const parseAdd = () => {
-      let left = parseMul();
-      if (isMathError(left)) return left;
-      while (peek().type === 'op' && /^[+-]$/.test(peek().value)) {
+    const parsePercent = () => {
+      let node = parseMul();
+      if (isMathError(node)) return node;
+      while (peek().type === 'op' && (peek().value === '%' || peek().value === '°')) {
         const opTok = consume();
-        const right = parseMul();
+        node = { kind: opTok.value === '%' ? 'pct' : 'deg', arg: node };
+      }
+      return node;
+    };
+
+    const parseAdd = () => {
+      let left = parsePercent();
+      if (isMathError(left)) return left;
+      while (peek().type === 'op' && /^[+\-±:]$/.test(peek().value)) {
+        const opTok = consume();
+        const right = parsePercent();
         if (isMathError(right)) return right;
         left = { kind: 'binary', op: opTok.value, left, right };
       }
@@ -1631,25 +1916,25 @@
     const endTok = peek();
     if (endTok.type !== 'eof') {
       if (endTok.type === 'rparen') {
-        return { ast: null, error: { message: 'Лишняя скобка «)», символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+        return { ast: null, error: { message: formulaMessage('formula_extra_close', { pos: endTok.pos }), position: endTok.pos }, symbols: Array.from(symSet) };
       }
       if (endTok.type === 'cmp') {
-        return { ast: null, error: { message: 'Двойной знак сравнения «' + endTok.value + '», символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+        return { ast: null, error: { message: formulaMessage('formula_double_cmp', { token: endTok.value, pos: endTok.pos }), position: endTok.pos }, symbols: Array.from(symSet) };
       }
-      return { ast: null, error: { message: 'Лишний фрагмент в формуле, символ ' + endTok.pos, position: endTok.pos }, symbols: Array.from(symSet) };
+      return { ast: null, error: { message: formulaMessage('formula_trailing', { pos: endTok.pos }), position: endTok.pos }, symbols: Array.from(symSet) };
     }
 
     if (expectCompare === 'eq' && root.kind === 'compare' && root.op !== '=') {
-      return { ast: root, error: { message: 'В поле «Уравнения» ожидается знак «=», символ ' + cmpTok.pos, position: cmpTok.pos }, symbols: Array.from(symSet) };
+      return { ast: root, error: { message: formulaMessage('formula_eq_expected', { pos: cmpTok.pos }), position: cmpTok.pos }, symbols: Array.from(symSet) };
     }
     if (expectCompare === 'ineq' && root.kind === 'compare' && root.op === '=') {
-      return { ast: root, error: { message: 'В поле «Неравенства» ожидается <, >, ≤ или ≥, символ ' + cmpTok.pos, position: cmpTok.pos }, symbols: Array.from(symSet) };
+      return { ast: root, error: { message: formulaMessage('formula_ineq_expected', { pos: cmpTok.pos }), position: cmpTok.pos }, symbols: Array.from(symSet) };
     }
     if (expectCompare === 'eq' && root.kind !== 'compare') {
-      return { ast: root, error: { message: 'В уравнении не хватает знака «=», символ ' + endTok.pos, position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
+      return { ast: root, error: { message: formulaMessage('formula_eq_missing', { pos: endTok.pos }), position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
     }
     if (expectCompare === 'ineq' && root.kind !== 'compare') {
-      return { ast: root, error: { message: 'В неравенстве не хватает знака <, >, ≤ или ≥, символ ' + endTok.pos, position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
+      return { ast: root, error: { message: formulaMessage('formula_ineq_missing', { pos: endTok.pos }), position: Math.max(1, src.length) }, symbols: Array.from(symSet) };
     }
     return { ast: root, error: null, symbols: Array.from(symSet) };
   }
@@ -1660,13 +1945,16 @@
       return false;
     }
     if (parent.kind === 'binary' && parent.op === '*') {
-      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-' || child.op === '±');
     }
-    if (parent.kind === 'binary' && parent.op === '-' && side === 'right') {
-      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+    if (parent.kind === 'binary' && parent.op === ':') {
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-' || child.op === '±');
+    }
+    if (parent.kind === 'binary' && (parent.op === '-' || parent.op === '±') && side === 'right') {
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-' || child.op === '±');
     }
     if (parent.kind === 'unary') {
-      return child.kind === 'binary' && (child.op === '+' || child.op === '-');
+      return child.kind === 'binary' && (child.op === '+' || child.op === '-' || child.op === '±');
     }
     return false;
   }
@@ -1693,6 +1981,13 @@
   function renderMathNode(node) {
     if (node.kind === 'num') return h('span', { class: 'math-num' }, node.value);
     if (node.kind === 'const') return h('span', { class: 'math-const' }, 'π');
+    if (node.kind === 'unit') return h('span', { class: 'math-unit' }, unitDisplay(node.value));
+    if (node.kind === 'pct') {
+      return h('span', { class: 'math-pct' }, renderMathNode(node.arg), h('span', { class: 'math-pct__sign' }, '%'));
+    }
+    if (node.kind === 'deg') {
+      return h('span', { class: 'math-pct' }, renderMathNode(node.arg), h('span', { class: 'math-pct__sign' }, '°'));
+    }
     if (node.kind === 'sym') {
       return h('span', { class: 'math-sym' }, node.name,
         node.sub ? h('sub', { class: 'math-sub' }, node.sub) : null);
@@ -1712,7 +2007,14 @@
       if (node.name === 'abs') {
         return h('span', { class: 'math-abs' }, h('span', { class: 'math-bar' }, '|'), inner, h('span', { class: 'math-bar' }, '|'));
       }
-      return h('span', { class: 'math-func' }, h('span', { class: 'math-func__name' }, node.name), '(', inner, ')');
+      const nameNode = node.pow
+        ? h('span', { class: 'math-func__name' }, node.name, h('sup', { class: 'math-sup' }, renderMathNode(node.pow)))
+        : h('span', { class: 'math-func__name' }, node.name);
+      if (node.bare || node.pow) {
+        const wrap = node.arg.kind === 'binary' || node.arg.kind === 'unary' || node.arg.kind === 'pct' || node.arg.kind === 'deg';
+        return h('span', { class: 'math-func' + (wrap ? '' : ' math-func--bare') }, nameNode, wrap ? '(' : null, inner, wrap ? ')' : null);
+      }
+      return h('span', { class: 'math-func' }, nameNode, '(', inner, ')');
     }
     if (node.kind === 'compare') {
       return h('span', { class: 'math-compare' },
@@ -1734,13 +2036,67 @@
         return h('span', { class: 'math-pow' }, leftPart, h('sup', { class: 'math-sup' }, renderMathNode(node.right)));
       }
       if (node.op === '*') {
-        const hideDot = node.left.kind === 'num' &&
-          (node.right.kind === 'sym' || node.right.kind === 'const' || node.right.kind === 'func');
+        const hideDot = node.right.kind === 'unit' ||
+          (node.left.kind === 'num' && (node.right.kind === 'sym' || node.right.kind === 'const' || node.right.kind === 'func'));
         return [leftPart, hideDot ? h('span', { class: 'math-mul-gap' }) : h('span', { class: 'math-op math-op--mul' }, '·'), rightPart];
       }
-      return [leftPart, h('span', { class: 'math-op' }, node.op === '-' ? '−' : '+'), rightPart];
+      return [leftPart, h('span', { class: 'math-op' }, node.op === '-' ? '−' : (node.op === '+' ? '+' : node.op)), rightPart];
     }
     return null;
+  }
+
+  function splitMathChain(text) {
+    const parts = [];
+    let depth = 0;
+    let start = 0;
+    let i = 0;
+    while (i < text.length) {
+      const ch = text[i];
+      if (ch === '(') depth++;
+      else if (ch === ')') depth = Math.max(0, depth - 1);
+      if (depth === 0) {
+        let sep = null;
+        const two = text.slice(i, i + 2);
+        if (two === '<=' || two === '>=' || two === '!=') sep = two;
+        else if (ch === '→' || ch === '⇒' || ch === '⇔') sep = ch;
+        else if ((ch === ',' || ch === ';') && /\s/.test(text[i + 1] || '')) sep = ch;
+        else if (ch === '=' || ch === '<' || ch === '>' || ch === '≤' || ch === '≥' || ch === '≠') sep = ch;
+        if (sep) {
+          if (i > start) parts.push({ type: 'text', text: text.slice(start, i) });
+          parts.push({ type: 'sep', text: sep });
+          i += sep.length;
+          start = i;
+          continue;
+        }
+      }
+      i++;
+    }
+    if (start < text.length) parts.push({ type: 'text', text: text.slice(start) });
+    return parts;
+  }
+
+  function renderFormulaChain(trimmed) {
+    const parts = splitMathChain(trimmed);
+    if (!parts.length || parts[0].type === 'sep' || parts[parts.length - 1].type === 'sep') return null;
+    const seps = parts.filter((part) => part.type === 'sep');
+    if (!seps.length) return null;
+    const hasChainMark = seps.some((part) => part.text !== '=');
+    if (!hasChainMark && seps.length < 2) return null;
+    const nodes = [];
+    for (const part of parts) {
+      if (part.type === 'sep') {
+        nodes.push(part.text === '→' || part.text === '⇒' || part.text === '⇔'
+          ? h('span', { class: 'math-chain__arrow' }, part.text)
+          : h('span', { class: 'math-cmp' }, MATH_CMP[part.text] || part.text));
+        continue;
+      }
+      const text = part.text.trim();
+      if (!text) return null;
+      const parsed = parseMathFormula(text, false);
+      if (!parsed.ast) return null;
+      nodes.push(h('span', { class: 'math-chain__part' }, renderMathNode(parsed.ast)));
+    }
+    return h('span', { class: 'math-chain' }, nodes);
   }
 
   function mathFormula(source, size, className) {
@@ -1751,6 +2107,8 @@
     const classes = 'math-formula ' + sizeClass + (className ? ' ' + className : '');
     const parsed = parseMathFormula(trimmed);
     if (!parsed.ast) {
+      const chain = renderFormulaChain(trimmed);
+      if (chain) return h('span', { class: classes }, chain);
       const fallback = trimmed
         .replace(/\*/g, ' · ')
         .replace(/-/g, '−')
@@ -1760,6 +2118,120 @@
       return h('span', { class: classes + ' math-formula--fallback' }, fallback);
     }
     return h('span', { class: classes }, renderMathNode(parsed.ast));
+  }
+
+  const MATH_PROSE_CHUNK = new RegExp('^[0-9A-Za-z' + MATH_GREEK + '\\u00B2\\u00B3\\u00B9\\u2070-\\u209F_.,+\\-−*·×÷/^=<>≤≥:→√∛%°()\\[\\]|′\'±½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅐⅛⅜⅝⅞⅑⅒]+$');
+  const MATH_PROSE_STRONG = /[=→≤≥≠]|<=|>=|!=|[<>]/;
+  const MATH_PROSE_SIGNAL = /[=+\-−*·×÷\/^<>≤≥:→√∛%±_]|[\u00B2\u00B3\u00B9\u2070-\u209F]|[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅐⅛⅜⅝⅞⅑⅒]/;
+
+  function classifyMathProseChunk(core) {
+    if (!core) return null;
+    if (MATH_UNIT_SET.has(normalizeFormulaInput(core).trim())) return { kind: 'unit', core, hasWordLike: false };
+    if (!MATH_PROSE_CHUNK.test(core)) return null;
+    if (/^[+\-−*·×÷=<>≤≥:→\/^%±°]+$/.test(core)) return { kind: 'op', core, hasWordLike: false };
+    if (/^[0-9]+([.,][0-9]+)?$/.test(core)) return { kind: 'num', core, hasWordLike: false };
+    const idents = core.match(new RegExp('[A-Za-z' + MATH_GREEK + '][A-Za-z0-9_' + MATH_GREEK + ']*', 'g')) || [];
+    let hasWordLike = false;
+    for (const id of idents) {
+      if (id.length < 2 || id.includes('_') || id.includes('′') || MATH_FUNCTIONS.has(id.toLowerCase())) continue;
+      if (new RegExp('[' + MATH_GREEK + ']').test(id)) continue;
+      hasWordLike = true;
+      break;
+    }
+    return { kind: 'math', core, hasWordLike };
+  }
+
+  function buildMathProseNode(source) {
+    const node = mathFormula(source, undefined, 'math-inline');
+    if (!node) return null;
+    if (/\bmath-formula--fallback\b/.test(node.className || '')) return null;
+    if (state.lang !== 'en' && /\d,\d/.test(source) && typeof node.querySelectorAll === 'function') {
+      node.querySelectorAll('.math-num').forEach((numNode) => {
+        if (numNode.textContent && numNode.textContent.includes('.')) {
+          numNode.textContent = numNode.textContent.replace(/(\d)\.(\d)/g, '$1,$2');
+        }
+      });
+    }
+    return node;
+  }
+
+  function mathText(text) {
+    if (text === null || text === undefined) return '';
+    const str = String(text);
+    if (!str) return '';
+    const descriptors = [];
+    const chunkRe = /\S+/g;
+    let match;
+    while ((match = chunkRe.exec(str))) {
+      const raw = match[0];
+      let lead = 0;
+      let trail = 0;
+      while (lead < raw.length && /[«»"„“”]/.test(raw[lead])) lead++;
+      while (trail < raw.length - lead && /[.,;:!?…»"”]/.test(raw[raw.length - 1 - trail])) trail++;
+      const core = raw.slice(lead, raw.length - trail);
+      descriptors.push({
+        lead,
+        trail,
+        coreStart: match.index + lead,
+        coreEnd: match.index + raw.length - trail,
+        info: classifyMathProseChunk(core),
+      });
+    }
+    const out = [];
+    let cursor = 0;
+    let pending = [];
+    let prevHadTrail = false;
+    const flushPending = () => {
+      if (!pending.length) return;
+      const first = pending[0];
+      const last = pending[pending.length - 1];
+      const source = str.slice(first.coreStart, last.coreEnd);
+      let hasOpChunk = false;
+      let hasMathChunk = false;
+      let hasWordLike = false;
+      for (const chunk of pending) {
+        if (chunk.kind === 'op') hasOpChunk = true;
+        if (chunk.kind === 'math' || chunk.kind === 'unit') hasMathChunk = true;
+        if (chunk.hasWordLike) hasWordLike = true;
+      }
+      const signal = hasOpChunk || MATH_PROSE_SIGNAL.test(source) || new RegExp('[' + MATH_GREEK + ']').test(source);
+      const strong = MATH_PROSE_STRONG.test(source);
+      const eligible = signal && (hasMathChunk || hasOpChunk) && (!hasWordLike || strong);
+      if (eligible) {
+        const node = buildMathProseNode(source);
+        if (node) {
+          if (first.coreStart > cursor) out.push(str.slice(cursor, first.coreStart));
+          out.push(node);
+          cursor = last.coreEnd;
+        }
+      }
+      pending = [];
+    };
+    for (let k = 0; k < descriptors.length; k++) {
+      const d = descriptors[k];
+      if (!d.info) {
+        flushPending();
+        prevHadTrail = false;
+        continue;
+      }
+      if (d.info.hasWordLike) {
+        const prevPushed = pending.length ? pending[pending.length - 1] : null;
+        const nextD = descriptors[k + 1] || null;
+        const nextIsOp = !!(nextD && nextD.lead === 0 && nextD.trail === 0 && nextD.info && nextD.info.kind === 'op');
+        const allowed = !!((prevPushed && prevPushed.kind === 'op') || nextIsOp);
+        if (!allowed) {
+          flushPending();
+          prevHadTrail = d.trail > 0;
+          continue;
+        }
+      }
+      if (d.lead > 0 || prevHadTrail) flushPending();
+      pending.push({ kind: d.info.kind, hasWordLike: d.info.hasWordLike, coreStart: d.coreStart, coreEnd: d.coreEnd });
+      prevHadTrail = d.trail > 0;
+    }
+    flushPending();
+    if (cursor < str.length) out.push(str.slice(cursor));
+    return out;
   }
 
   const KEYPAD_VAR_ROW = [
@@ -1942,6 +2414,7 @@
     if (parts[0] === 'custom') return parts[1] ? { name: 'customProblem', id: parts[1] } : { name: 'custom' };
     if (parts[0] === 'problems') return parts[1] ? { name: 'problem', id: parts[1] } : { name: 'problems' };
     if (parts[0] === 'scenes') return parts[1] ? { name: 'scene', id: parts[1] } : { name: 'scenes' };
+    if (parts[0] === 'scene' && parts[1]) return { name: 'scene', id: parts[1] };
     return { name: 'notfound' };
   }
 
@@ -1965,6 +2438,7 @@
       });
     });
     document.querySelectorAll('.js-theme').forEach((button) => button.addEventListener('click', toggleTheme));
+    document.querySelectorAll('.js-exit').forEach((button) => button.addEventListener('click', openExitDialog));
 
     const sideNav = document.getElementById('side-nav');
     sideNav.replaceChildren(...NAV_ITEMS.map((item) => h('a', { class: 'side-nav__item', href: item.hash, 'data-nav': item.key },
@@ -1993,6 +2467,12 @@
       const dark = isDarkTheme(state.theme);
       button.replaceChildren(icon(dark ? 'sun' : 'moon'));
       const label = t(dark ? 'theme_to_light' : 'theme_to_dark');
+      button.setAttribute('aria-label', label);
+      button.title = label;
+    });
+    document.querySelectorAll('.js-exit').forEach((button) => {
+      button.replaceChildren(icon('power'));
+      const label = t('exit_button');
       button.setAttribute('aria-label', label);
       button.title = label;
     });
@@ -2106,7 +2586,7 @@
     const definition = typeof item === 'string' ? localized(known.definition) : (item.definition || '');
     return h('a', { class: 'ref-card', href: '#/concept/' + encodeURIComponent(id) },
       h('span', { class: 'ref-card__title' }, title),
-      definition ? h('span', { class: 'ref-card__def' }, definition) : null,
+      definition ? h('span', { class: 'ref-card__def' }, mathText(definition)) : null,
     );
   }
 
@@ -2120,7 +2600,7 @@
   function fieldBlock(labelKey, text, mono) {
     return h('div', { class: 'field' },
       h('span', { class: 'field__label' }, t(labelKey)),
-      mono ? h('pre', { class: 'formula formula--math' }, mathFormula(text) || text) : h('p', { class: 'field__text' }, text),
+      mono ? h('pre', { class: 'formula formula--math' }, mathFormula(text) || text) : h('p', { class: 'field__text' }, mathText(text)),
     );
   }
 
@@ -2138,14 +2618,14 @@
     const deep = step.deep || {};
     if (depth === 'deep' && (deep.intro || (deep.micro_steps || []).length)) {
       container.append(h('div', { class: 'deep-box' },
-        deep.intro ? h('p', null, deep.intro) : null,
-        (deep.micro_steps || []).length ? h('ol', { class: 'micro-steps' }, deep.micro_steps.map((text) => h('li', null, text))) : null,
+        deep.intro ? h('p', null, mathText(deep.intro)) : null,
+        (deep.micro_steps || []).length ? h('ol', { class: 'micro-steps' }, deep.micro_steps.map((text) => h('li', null, mathText(text)))) : null,
       ));
     }
     if (detailed.warnings) {
       container.append(h('details', { class: 'step__notes' },
         h('summary', null, t('field_conditions')),
-        h('p', null, detailed.warnings),
+        h('p', null, mathText(detailed.warnings)),
       ));
     }
   }
@@ -2168,7 +2648,7 @@
         try {
           const text = await onPick(angle);
           if (text === null || text === undefined) return;
-          textSlot.replaceChildren(text ? h('p', { class: 'field__text' }, text) : h('p', { class: 'muted' }, t('angle_fallback')));
+          textSlot.replaceChildren(text ? h('p', { class: 'field__text' }, mathText(text)) : h('p', { class: 'muted' }, t('angle_fallback')));
         } catch (error) {
           textSlot.replaceChildren(h('p', { class: 'form-error' }, (error && error.message) || t('solution_step_error')));
         }
@@ -2211,7 +2691,7 @@
         h('span', { class: 'step__num', 'aria-hidden': 'true' }, String(num)),
         h('div', null,
           h('h4', { class: 'step__title' }, step.title || tf('solution_step_n', { n: num })),
-          step.short ? h('p', { class: 'step__short' }, step.short) : null,
+          step.short ? h('p', { class: 'step__short' }, mathText(step.short)) : null,
         ),
       ),
       body,
@@ -2269,7 +2749,7 @@
       h('a', { class: 'task-row', href: prefix + encodeURIComponent(example.id) },
         h('span', { class: 'task-row__index', 'aria-hidden': 'true' }, String(index + 1).padStart(2, '0')),
         h('span', null,
-          h('span', { class: 'task-row__title' }, example.description),
+          h('span', { class: 'task-row__title' }, mathText(example.description)),
           h('span', { class: 'task-row__meta' }, topicLabel(example.topic)),
         ),
         h('span', { class: 'task-row__arrow' }, icon('arrowRight')),
@@ -2550,7 +3030,7 @@
       blocks.push(h('div', { class: 'statement__block' },
         h('h3', null, t('solution_given')),
         h('ul', { class: 'known-list' }, statement.knowns.map((known) => {
-          const text = known.symbol + ' = ' + formatValue(known.value);
+          const text = prettySymbol(known.symbol) + ' = ' + formatValue(known.value);
           return h('li', { class: 'known-chip' }, mathFormula(text) || text, known.unit ? ' ' + known.unit : null);
         })),
       ));
@@ -2574,7 +3054,7 @@
       blocks.push(h('div', { class: 'statement__block' },
         h('h3', null, t('solution_find')),
         h('ul', { class: 'known-list' }, wanted.map((item) => {
-          const text = typeof item === 'string' ? item : (item.symbol || formatValue(item));
+          const text = typeof item === 'string' ? prettySymbol(item) : (item.symbol ? prettySymbol(item.symbol) : formatValue(item));
           return h('li', { class: 'known-chip known-chip--find' }, mathFormula(text) || text);
         })),
       ));
@@ -2591,11 +3071,11 @@
     const answerParts = [];
     if (status !== 'not_solved') {
       const unknown = ((example.statement && example.statement.unknowns) || [])[0];
-      const unknownSymbol = (unknown && unknown.symbol) || 'x';
+      const unknownSymbol = prettySymbol((unknown && unknown.symbol) || 'x');
       for (const solution of candidate.solutions || []) {
         if (!solution || !solution.values) continue;
         for (const [name, value] of Object.entries(solution.values)) {
-          const text = name + ' = ' + formatValue(value);
+          const text = prettySymbol(name) + ' = ' + formatValue(value);
           answerParts.push(mathFormula(text) || text);
         }
       }
@@ -2633,7 +3113,7 @@
     if (status === 'not_solved') {
       const reason = solve.solver_error || candidate.failure_reason;
       if (reason) {
-        card.append(h('p', { class: 'answer__meta' }, tf('solution_failure_reason', { reason: typeof reason === 'string' ? reason : formatValue(reason) })));
+        card.append(h('p', { class: 'answer__meta' }, mathText(tf('solution_failure_reason', { reason: typeof reason === 'string' ? reason : formatValue(reason) }))));
       }
     } else {
       card.append(h('div', { class: 'answer__meta' },
@@ -2649,95 +3129,132 @@
 
     const answerSlot = h('div', { class: 'answer-slot', 'aria-live': 'polite' }, answerSkeleton());
     const stepsSlot = h('div', { class: 'steps-slot' });
+    let statementNode = renderStatement(source);
     const root = h('div', { class: 'screen' },
       source.topNode || null,
       h('header', { class: 'page-head' },
         h('a', { class: 'back-link', href: source.backHref || '#/tasks' }, icon('arrowLeft'), source.backLabel || t('solution_back')),
         h('div', { class: 'task-heading' },
           topicChip(source.topic),
-          h('h2', { class: 'page-title' }, source.title),
+          h('h2', { class: 'page-title' }, mathText(source.title)),
         ),
       ),
-      renderStatement(source),
+      statementNode,
       source.middleNode || null,
       answerSlot,
       stepsSlot,
     );
     view.replaceChildren(root);
 
-    let solve;
-    try {
-      solve = await api('/api/solve', targetPayload(source));
-    } catch (error) {
-      if (!alive()) return;
-      answerSlot.replaceChildren(errorCard(error, () => renderRoute()));
-      return;
-    }
-    if (!alive()) return;
-    drawAnswer(answerSlot, solve, source);
-    if (typeof source.onSolved === 'function') source.onSolved(solve);
-
-    const solved = solve.verification_status !== 'not_solved';
-    const trainCta = source.exampleId
-      ? h('a', { class: 'button button--primary', href: '#/train/' + encodeURIComponent(source.exampleId) }, icon('train'), t('solution_train_cta'))
-      : null;
+    let solveSeq = 0;
     let explainSeq = 0;
-    const ctx = {
-      exampleId: source.exampleId || null,
-      model: source.model || null,
-      problemId: source.problemId || null,
-      params: source.params || null,
-      scene: source.scene || null,
-      alive,
-    };
 
-    function drawExplanation(response) {
-      const payload = response.payload || {};
-      const steps = payload.steps || [];
-      const area = h('div', { class: 'steps-area' });
-
-      if (solved) {
-        area.append(h('div', { class: 'steps-head' },
-          h('h3', { class: 'section-title-sm' }, t('solution_steps_title')),
-          depthControl(state.solutionDepth, (depth) => {
-            if (state.solutionDepth === depth) return;
-            state.solutionDepth = depth;
-            loadExplanation(true);
-          }),
-        ));
-      }
-
-      if (steps.length) {
-        area.append(h('ol', { class: 'steps' },
-          steps.map((step, index) => renderStepCard(step, index, solved ? state.solutionDepth : 'detailed', ctx))));
-      }
-      if (!solved) {
-        if (source.model) area.append(h('p', { class: 'feedback feedback--warn' }, t('custom_not_solved_note')));
-        if (payload.summary) area.append(h('p', { class: 'page-lead' }, payload.summary));
-        if (!steps.length) area.append(h('p', { class: 'muted' }, t('solution_not_solved_text')));
-      }
-      if ((payload.missing || []).length) area.append(missingBlock(payload.missing));
-      if (solved && trainCta) area.append(h('div', { class: 'screen-actions' }, trainCta));
-      stepsSlot.replaceChildren(area);
+    function setBusy(busy) {
+      [answerSlot, stepsSlot].forEach((slot) => {
+        if (busy) slot.setAttribute('aria-busy', 'true');
+        else slot.removeAttribute('aria-busy');
+      });
     }
 
-    async function loadExplanation(withSkeleton) {
-      const seq = ++explainSeq;
-      if (withSkeleton) stepsSlot.replaceChildren(skeletonCard(4));
+    async function loadSource(nextSource, options) {
+      const seq = ++solveSeq;
+      const current = () => alive() && seq === solveSeq;
+      if (options && options.keepContent) {
+        setBusy(true);
+      } else {
+        answerSlot.replaceChildren(answerSkeleton());
+        stepsSlot.replaceChildren();
+      }
+      let solve;
       try {
-        const response = await api('/api/explain', targetPayload(source, { language: state.lang, depth: solved ? state.solutionDepth : 'detailed' }));
-        if (!alive() || seq !== explainSeq) return;
-        drawExplanation(response);
+        solve = await api('/api/solve', targetPayload(nextSource));
       } catch (error) {
-        if (!alive() || seq !== explainSeq) return;
-        stepsSlot.replaceChildren(errorCard(error, () => loadExplanation(true)));
+        if (!current()) return;
+        setBusy(false);
+        answerSlot.replaceChildren(errorCard(error, () => renderRoute()));
+        return;
       }
+      if (!current()) return;
+      drawAnswer(answerSlot, solve, nextSource);
+      if (typeof nextSource.onSolved === 'function') nextSource.onSolved(solve);
+
+      const solved = solve.verification_status !== 'not_solved';
+      const trainCta = nextSource.exampleId
+        ? h('a', { class: 'button button--primary', href: '#/train/' + encodeURIComponent(nextSource.exampleId) }, icon('train'), t('solution_train_cta'))
+        : null;
+      const ctx = {
+        exampleId: nextSource.exampleId || null,
+        model: nextSource.model || null,
+        problemId: nextSource.problemId || null,
+        params: nextSource.params || null,
+        scene: nextSource.scene || null,
+        alive,
+      };
+
+      function drawExplanation(response) {
+        const payload = response.payload || {};
+        const steps = payload.steps || [];
+        const area = h('div', { class: 'steps-area' });
+
+        if (solved) {
+          area.append(h('div', { class: 'steps-head' },
+            h('h3', { class: 'section-title-sm' }, t('solution_steps_title')),
+            depthControl(state.solutionDepth, (depth) => {
+              if (state.solutionDepth === depth) return;
+              state.solutionDepth = depth;
+              loadExplanation(true);
+            }),
+          ));
+        }
+
+        if (steps.length) {
+          area.append(h('ol', { class: 'steps' },
+            steps.map((step, index) => renderStepCard(step, index, solved ? state.solutionDepth : 'detailed', ctx))));
+        }
+        if (!solved) {
+          if (nextSource.model) area.append(h('p', { class: 'feedback feedback--warn' }, t('custom_not_solved_note')));
+          if (payload.summary) area.append(h('p', { class: 'page-lead' }, payload.summary));
+          if (!steps.length) area.append(h('p', { class: 'muted' }, t('solution_not_solved_text')));
+        }
+        if ((payload.missing || []).length) area.append(missingBlock(payload.missing));
+        if (solved && trainCta) area.append(h('div', { class: 'screen-actions' }, trainCta));
+        stepsSlot.replaceChildren(area);
+      }
+
+      async function loadExplanation(withSkeleton) {
+        const localSeq = ++explainSeq;
+        if (withSkeleton) stepsSlot.replaceChildren(skeletonCard(4));
+        try {
+          const response = await api('/api/explain', targetPayload(nextSource, { language: state.lang, depth: solved ? state.solutionDepth : 'detailed' }));
+          if (!current() || localSeq !== explainSeq) return;
+          drawExplanation(response);
+          setBusy(false);
+        } catch (error) {
+          if (!current() || localSeq !== explainSeq) return;
+          setBusy(false);
+          stepsSlot.replaceChildren(errorCard(error, () => loadExplanation(true)));
+        }
+      }
+
+      if (!solved) {
+        stepsSlot.replaceChildren(skeletonCard(2));
+      }
+      await loadExplanation(false);
     }
 
-    if (!solved) {
-      stepsSlot.replaceChildren(skeletonCard(2));
+    if (typeof source.onController === 'function') {
+      source.onController({
+        refresh(nextSource) {
+          document.title = 'LUMEN — ' + nextSource.title;
+          const nextStatement = renderStatement(nextSource);
+          statementNode.replaceWith(nextStatement);
+          statementNode = nextStatement;
+          return loadSource(nextSource, { keepContent: true });
+        },
+      });
     }
-    await loadExplanation(false);
+
+    await loadSource(source, { keepContent: false });
   }
 
   async function renderTaskScreen(env, id) {
@@ -2934,7 +3451,7 @@
       }))
       .filter((known) => known.symbol || known.value);
     const knowns = rawKnowns.map((known) => {
-      const text = known.symbol + ' = ' + (known.value || '—');
+      const text = prettySymbol(known.symbol) + ' = ' + (known.value || '—');
       return [mathFormula(text) || text, known.unit ? ' ' + known.unit : null];
     });
     const asMath = (item) => mathFormula(item, 'lg') || item;
@@ -3509,11 +4026,23 @@
 
     let params = initialParams(problem);
     let noticeSlot = null;
+    let paramRows = [];
+    let controller = null;
 
     function setNotice(kind, text) {
       if (!noticeSlot) return;
       noticeSlot.className = 'problem-notice' + (kind ? ' problem-notice--' + kind : '');
       noticeSlot.textContent = text || '';
+    }
+
+    function syncProblemPanel() {
+      paramRows.forEach((row) => {
+        let index = row.values.indexOf(params[row.parameter.symbol]);
+        if (index < 0) index = 0;
+        row.valueNode.textContent = prettySymbol(row.parameter.symbol) + ' = ' + params[row.parameter.symbol];
+        row.minus.disabled = index <= 0;
+        row.plus.disabled = index >= row.values.length - 1;
+      });
     }
 
     function stepParam(symbol, delta) {
@@ -3525,7 +4054,9 @@
       const next = Math.max(0, Math.min(values.length - 1, index + delta));
       if (next === index) return;
       params = Object.assign({}, params, { [symbol]: values[next] });
-      openSolution();
+      syncProblemPanel();
+      if (controller) controller.refresh(solutionSource(false));
+      else openSolution();
     }
 
     function openAsCustom() {
@@ -3560,12 +4091,14 @@
     function buildProblemPanel() {
       const parameters = problem.parameters || [];
       const chunks = [];
+      paramRows = [];
       if (parameters.length) {
         const rows = parameters.map((parameter) => {
           const values = paramValues(parameter);
           let index = values.indexOf(params[parameter.symbol]);
           if (index < 0) index = 0;
-          const label = localized(parameter.label) || parameter.symbol;
+          const label = prettySymbols(localized(parameter.label) || '') || prettySymbol(parameter.symbol);
+          const valueNode = h('span', { class: 'param-value' }, prettySymbol(parameter.symbol) + ' = ' + params[parameter.symbol]);
           const minus = h('button', {
             class: 'param-btn',
             type: 'button',
@@ -3580,11 +4113,12 @@
             disabled: index >= values.length - 1,
             onClick: () => stepParam(parameter.symbol, 1),
           }, '+');
+          paramRows.push({ parameter, values, valueNode, minus, plus });
           return h('div', { class: 'param-row' },
             h('span', { class: 'param-label' }, label),
             h('div', { class: 'param-control' },
               minus,
-              h('span', { class: 'param-value' }, parameter.symbol + ' = ' + params[parameter.symbol]),
+              valueNode,
               plus,
             ),
           );
@@ -3604,7 +4138,7 @@
       return h('div', { class: 'problem-controls' }, chunks);
     }
 
-    function openSolution() {
+    function solutionSource(withChrome) {
       const model = modelWithParams(problem, params);
       const source = {
         problemId: problem.id,
@@ -3614,9 +4148,18 @@
         statement: statementFromModel(model),
         backHref: '#/problems',
         backLabel: t('similar_back'),
-        topNode: modeTabs('similar'),
-        middleNode: buildProblemPanel(),
       };
+      if (withChrome) {
+        source.topNode = modeTabs('similar');
+        source.middleNode = buildProblemPanel();
+      }
+      return source;
+    }
+
+    function openSolution() {
+      controller = null;
+      const source = solutionSource(true);
+      source.onController = (instance) => { controller = instance; };
       renderSolutionView({ view: env.view, alive: env.alive }, source);
     }
 
@@ -3696,6 +4239,78 @@
     });
   }
 
+  function sceneArcPath(shape) {
+    const cx = Number(shape.cx) || 0;
+    const cy = Number(shape.cy) || 0;
+    const rx = shape.rx !== undefined && shape.rx !== null ? Number(shape.rx) : Number(shape.r) || 0;
+    const ry = shape.ry !== undefined && shape.ry !== null ? Number(shape.ry) : Number(shape.r) || 0;
+    const start = Number(shape.start) || 0;
+    let end = Number(shape.end);
+    if (!Number.isFinite(end)) end = start + 360;
+    while (end <= start) end += 360;
+    const span = Math.min(end - start, 360);
+    const rad = Math.PI / 180;
+    if (span >= 359.999) {
+      const left = cx - rx;
+      const right = cx + rx;
+      return 'M ' + right + ' ' + cy
+        + ' A ' + rx + ' ' + ry + ' 0 1 1 ' + left + ' ' + cy
+        + ' A ' + rx + ' ' + ry + ' 0 1 1 ' + right + ' ' + cy;
+    }
+    const sx = cx + rx * Math.cos(start * rad);
+    const sy = cy + ry * Math.sin(start * rad);
+    const ex = cx + rx * Math.cos((start + span) * rad);
+    const ey = cy + ry * Math.sin((start + span) * rad);
+    const large = span > 180 ? 1 : 0;
+    return 'M ' + sx + ' ' + sy + ' A ' + rx + ' ' + ry + ' 0 ' + large + ' 1 ' + ex + ' ' + ey;
+  }
+
+  function sceneArrow(svg, cls, a, b) {
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const len = Math.hypot(dx, dy);
+    if (!len) return;
+    const ux = dx / len;
+    const uy = dy / len;
+    const head = Math.min(10, len / 2);
+    const half = head * 0.4;
+    svg.append(svgNode('line', {
+      class: cls,
+      x1: a.x + ux * (head - 1),
+      y1: a.y + uy * (head - 1),
+      x2: b.x - ux * (head - 1),
+      y2: b.y - uy * (head - 1),
+    }));
+    const tri = (px, py, dir) => {
+      const bx = px + dir * ux * head;
+      const by = py + dir * uy * head;
+      const nx = -uy * half;
+      const ny = ux * half;
+      return 'M ' + px + ' ' + py + ' L ' + (bx + nx) + ' ' + (by + ny) + ' L ' + (bx - nx) + ' ' + (by - ny) + ' Z';
+    };
+    svg.append(svgNode('path', { class: cls + ' scene-arrow-head', d: tri(a.x, a.y, 1) }));
+    svg.append(svgNode('path', { class: cls + ' scene-arrow-head', d: tri(b.x, b.y, -1) }));
+  }
+
+  function sceneRightAnglePath(shape) {
+    const [vertex, sideA, sideB] = shape.points || [];
+    if (!vertex || !sideA || !sideB) return '';
+    const ax = sideA.x - vertex.x;
+    const ay = sideA.y - vertex.y;
+    const bx = sideB.x - vertex.x;
+    const by = sideB.y - vertex.y;
+    const al = Math.hypot(ax, ay) || 1;
+    const bl = Math.hypot(bx, by) || 1;
+    const s = Number(shape.size) || 14;
+    const ux = (ax / al) * s;
+    const uy = (ay / al) * s;
+    const wx = (bx / bl) * s;
+    const wy = (by / bl) * s;
+    return 'M ' + (vertex.x + ux) + ' ' + (vertex.y + uy)
+      + ' L ' + (vertex.x + ux + wx) + ' ' + (vertex.y + uy + wy)
+      + ' L ' + (vertex.x + wx) + ' ' + (vertex.y + wy);
+  }
+
   function renderSceneSvg(scene, findable, givenValues, solvedValues) {
     const view = scene.view || { width: 420, height: 300 };
     const svg = svgNode('svg', {
@@ -3705,17 +4320,43 @@
       'aria-label': tf('scenes_aria', { title: localized(scene.title) }),
     });
     (scene.shapes || []).forEach((shape) => {
-      const cls = 'scene-shape' + (shape.dashed ? ' scene-shape--aux' : '');
+      const kind = String(shape.kind || '').toLowerCase();
+      let cls = 'scene-shape scene-shape--' + kind + (shape.dashed ? ' scene-shape--aux' : '');
+      if (shape.fill === 'none') cls += ' scene-shape--open';
+      else if (shape.fill === 'soft') cls += ' scene-shape--soft';
+      if (shape.thin) cls += ' scene-shape--thin';
+      const points = shape.points || [];
       if (shape.kind === 'circle') {
         svg.append(svgNode('circle', { class: cls, cx: shape.cx, cy: shape.cy, r: shape.r }));
-      } else if (shape.kind === 'segment' && (shape.points || []).length >= 2) {
-        const a = shape.points[0];
-        const b = shape.points[1];
-        svg.append(svgNode('line', { class: cls, x1: a.x, y1: a.y, x2: b.x, y2: b.y }));
-      } else if (shape.kind === 'polygon' && (shape.points || []).length >= 2) {
+      } else if (shape.kind === 'ellipse') {
+        svg.append(svgNode('ellipse', {
+          class: cls,
+          cx: shape.cx,
+          cy: shape.cy,
+          rx: shape.rx !== undefined && shape.rx !== null ? shape.rx : shape.r,
+          ry: shape.ry !== undefined && shape.ry !== null ? shape.ry : shape.r,
+        }));
+      } else if (shape.kind === 'arc') {
+        svg.append(svgNode('path', { class: cls, d: sceneArcPath(shape) }));
+      } else if (shape.kind === 'segment' && points.length >= 2) {
+        svg.append(svgNode('line', { class: cls, x1: points[0].x, y1: points[0].y, x2: points[1].x, y2: points[1].y }));
+      } else if (shape.kind === 'arrow' && points.length >= 2) {
+        sceneArrow(svg, cls, points[0], points[1]);
+      } else if (shape.kind === 'rightAngle' && points.length >= 3) {
+        svg.append(svgNode('path', { class: cls, d: sceneRightAnglePath(shape) }));
+      } else if (shape.kind === 'dot' && points.length) {
+        points.forEach((point) => {
+          svg.append(svgNode('circle', {
+            class: 'scene-dot' + (shape.dashed ? ' scene-shape--aux' : ''),
+            cx: point.x,
+            cy: point.y,
+            r: Number(shape.size) || 3.2,
+          }));
+        });
+      } else if (shape.kind === 'polygon' && points.length >= 2) {
         svg.append(svgNode('polygon', {
           class: cls,
-          points: shape.points.map((point) => point.x + ',' + point.y).join(' '),
+          points: points.map((point) => point.x + ',' + point.y).join(' '),
         }));
       }
     });
@@ -3725,7 +4366,7 @@
         x: label.at ? label.at.x : 0,
         y: label.at ? label.at.y : 0,
         'text-anchor': label.anchor || 'middle',
-        'font-size': label.size || 15,
+        'font-size': label.size || 16,
       }, label.text));
     });
     sceneMeasureState(scene, findable, givenValues, solvedValues).forEach((entry) => {
@@ -3736,7 +4377,7 @@
         x: at.x,
         y: at.y,
         'text-anchor': 'middle',
-      }, entry.symbol + ' = ' + entry.value));
+      }, prettySymbol(entry.symbol) + ' = ' + entry.value));
     });
     return svg;
   }
@@ -3754,7 +4395,7 @@
           h('div', { class: 'scene-card__body' },
             h('span', { class: 'scene-badge' }, sceneSubjectLabel(scene.subject)),
             h('h3', { class: 'scene-card__title' }, localized(scene.title)),
-            h('p', { class: 'scene-card__desc' }, localized(scene.description)),
+            h('p', { class: 'scene-card__desc' }, mathText(localized(scene.description))),
             h('span', { class: 'muted scene-card__count' }, tf('scenes_count', { count: findables.length })),
           ),
         ));
@@ -4093,7 +4734,7 @@
       const quantities = topic && topic.input_schema.quantities ? topic.input_schema.quantities : [];
       const selected = new Set(splitSymbolList(form.find));
       findChipsSlot.replaceChildren(...quantities.map((quantity) => {
-        const button = chipButton(quantity.symbol, selected.has(quantity.symbol), () => {
+        const button = chipButton(prettySymbol(quantity.symbol), selected.has(quantity.symbol), () => {
           const list = splitSymbolList(form.find);
           const at = list.indexOf(quantity.symbol);
           if (at >= 0) list.splice(at, 1); else list.push(quantity.symbol);
@@ -4101,7 +4742,7 @@
           findInput.value = form.find;
           onChange();
         });
-        if (quantity.description) button.title = quantity.description;
+        if (quantity.description) button.title = prettySymbols(quantity.description);
         return button;
       }));
     }
@@ -4197,7 +4838,7 @@
       const unitInput = h('input', {
         type: 'text',
         autocomplete: 'off',
-        placeholder: 'м',
+        placeholder: t('custom_unit_placeholder'),
         value: known.unit,
         onInput: (event) => {
           known.unit = event.target.value;
@@ -4249,8 +4890,8 @@
       }
       const schema = topic.input_schema;
       const quantities = schema.quantities.map((quantity) =>
-        h('li', { class: 'known-chip', title: quantity.description || '' },
-          quantity.symbol + (quantity.description ? ' — ' + quantity.description : '')));
+        h('li', { class: 'known-chip', title: quantity.description ? prettySymbols(quantity.description) : '' },
+          prettySymbol(quantity.symbol) + (quantity.description ? ' — ' + prettySymbols(quantity.description) : '')));
       const rules = schema.rules.map((rule) => {
         const text = rule.expression || rule.id;
         return h('li', { class: 'rule-chip custom-rule' },
@@ -4310,7 +4951,7 @@
     const refreshDatalist = () => {
       const topic = currentTopic();
       symbolDatalist.replaceChildren((topic ? topic.input_schema.quantities : []).map((quantity) =>
-        h('option', { value: quantity.symbol }, quantity.description || '')));
+        h('option', { value: quantity.symbol }, quantity.description ? prettySymbols(quantity.description) : '')));
       drawPresets();
     };
 
@@ -4588,8 +5229,8 @@
     for (const hint of train.hints) {
       card.append(h('div', { class: 'hint' },
         h('span', { class: 'hint__label' }, tf('train_hint_label', { level: hint.level })),
-        hint.title ? h('strong', null, hint.title) : null,
-        h('p', { class: 'hint__text' }, hint.text || ''),
+        hint.title ? h('strong', null, mathText(hint.title)) : null,
+        h('p', { class: 'hint__text' }, mathText(hint.text || '')),
         hint.formula ? h('pre', { class: 'formula formula--math' }, mathFormula(hint.formula) || hint.formula) : null,
       ));
     }
@@ -4706,9 +5347,9 @@
       const box = h('div', { class: 'feedback ' + (accepted ? 'feedback--ok' : 'feedback--no'), role: 'status' },
         h('h4', { class: 'feedback__title' }, icon(accepted ? 'check' : 'alert'), accepted ? t('train_accepted_title') : t('train_rejected_title')),
       );
-      if (feedback.message) box.append(h('p', { class: 'feedback__message' }, feedback.message));
+      if (feedback.message) box.append(h('p', { class: 'feedback__message' }, mathText(feedback.message)));
       if (!accepted && feedback.mistake) {
-        box.append(h('p', { class: 'feedback__mistake' }, h('strong', null, t('train_mistake') + ': '), feedback.mistake));
+        box.append(h('p', { class: 'feedback__mistake' }, h('strong', null, t('train_mistake') + ': '), mathText(feedback.mistake)));
       }
       if (feedback.explanation) {
         const body = h('div', { class: 'step__body' });
@@ -4786,7 +5427,7 @@
         h('a', { class: 'back-link', href: '#/task/' + encodeURIComponent(id) }, icon('arrowLeft'), t('train_back_to_task')),
         h('div', { class: 'task-heading' },
           topicChip(example.topic),
-          h('h2', { class: 'page-title' }, example.description),
+          h('h2', { class: 'page-title' }, mathText(example.description)),
         ),
       ),
       slot,
@@ -4854,7 +5495,7 @@
         h('a', { class: 'concept-card card', href: '#/concept/' + encodeURIComponent(concept.id) },
           h('span', { class: 'concept-card__topic' }, topicLabel(concept.topic)),
           h('h3', { class: 'concept-card__title' }, localized(concept.title)),
-          h('p', { class: 'concept-card__def' }, localized(concept.definition)),
+          h('p', { class: 'concept-card__def' }, mathText(localized(concept.definition))),
         ))));
     }
 
@@ -4919,7 +5560,7 @@
       h('header', { class: 'concept-hero' },
         concept.topic ? topicChip(concept.topic) : null,
         h('h2', { class: 'page-title' }, concept.title || id),
-        h('p', { class: 'concept-hero__definition' }, concept.definition || ''),
+        h('p', { class: 'concept-hero__definition' }, mathText(concept.definition || '')),
       ),
     );
 
@@ -4934,7 +5575,7 @@
     if ((concept.examples || []).length) {
       content.append(h('section', { class: 'concept-section' },
         h('h3', null, t('concept_examples_title')),
-        h('ul', { class: 'example-list' }, concept.examples.map((example) => h('li', { class: 'formula' }, localized(example)))),
+        h('ul', { class: 'example-list' }, concept.examples.map((example) => h('li', { class: 'formula formula--math' }, mathFormula(localized(example)) || localized(example)))),
       ));
     }
     if ((concept.prerequisites || []).length) {
@@ -5046,8 +5687,12 @@
   }
 
   const SERVER_PING_MS = 1000;
+  let serverPingTimer = null;
+  let exitingApp = false;
+  let exitDialog = null;
 
   function pingServer() {
+    if (exitingApp) return;
     fetch('/api/ping', { cache: 'no-store' }).catch(() => {});
   }
 
@@ -5066,15 +5711,115 @@
     }
   }
 
+  function closeExitDialog() {
+    if (!exitDialog || exitDialog.busy) return;
+    const { backdrop, onKey, opener } = exitDialog;
+    document.removeEventListener('keydown', onKey, true);
+    backdrop.remove();
+    document.body.classList.remove('is-dialog-open');
+    exitDialog = null;
+    if (opener && typeof opener.focus === 'function') opener.focus();
+  }
+
+  async function confirmExit() {
+    if (!exitDialog || exitDialog.busy) return;
+    const dialog = exitDialog;
+    dialog.busy = true;
+    exitingApp = true;
+    if (serverPingTimer) {
+      clearInterval(serverPingTimer);
+      serverPingTimer = null;
+    }
+    dialog.closeBtn.hidden = true;
+    dialog.actions.hidden = true;
+    dialog.message.textContent = t('exit_stopping');
+    dialog.panel.classList.add('app-dialog__panel--busy');
+    let grace = 2500;
+    try {
+      const response = await fetch('/api/shutdown', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ source: 'ui' }),
+      });
+      const data = await response.json().catch(() => null);
+      if (data && typeof data.grace_ms === 'number' && data.grace_ms >= 0) grace = data.grace_ms;
+    } catch (error) {
+      grace = 400;
+    }
+    window.setTimeout(() => {
+      if (!exitDialog) return;
+      exitDialog.message.textContent = t('exit_stopped');
+      exitDialog.panel.classList.remove('app-dialog__panel--busy');
+      exitDialog.panel.classList.add('app-dialog__panel--stopped');
+      try {
+        window.close();
+      } catch (error) {}
+    }, grace + 350);
+  }
+
+  function openExitDialog() {
+    if (exitDialog || exitingApp) return;
+    const opener = document.activeElement;
+    const titleId = 'exit-dialog-title';
+    const messageId = 'exit-dialog-message';
+    const closeBtn = h('button', {
+      class: 'app-dialog__close',
+      type: 'button',
+      'aria-label': t('exit_cancel'),
+      onClick: closeExitDialog,
+    }, icon('close'));
+    const cancelBtn = h('button', { class: 'button button--ghost', type: 'button', onClick: closeExitDialog }, t('exit_cancel'));
+    const confirmBtn = h('button', { class: 'button button--danger', type: 'button', onClick: confirmExit }, t('exit_confirm'));
+    const message = h('p', { class: 'app-dialog__message', id: messageId }, t('close_confirm'));
+    const actions = h('div', { class: 'app-dialog__actions' }, cancelBtn, confirmBtn);
+    const panel = h('div', {
+      class: 'app-dialog__panel',
+      role: 'dialog',
+      'aria-modal': 'true',
+      'aria-labelledby': titleId,
+      'aria-describedby': messageId,
+    },
+      h('div', { class: 'app-dialog__bar' },
+        h('span', { class: 'app-dialog__brand' },
+          h('span', { class: 'app-dialog__glyph' }, icon('power')),
+          h('span', { class: 'app-dialog__title', id: titleId }, t('exit_dialog_title')),
+        ),
+        closeBtn,
+      ),
+      h('div', { class: 'app-dialog__body' }, message),
+      actions,
+    );
+    const backdrop = h('div', { class: 'app-dialog' }, panel);
+    backdrop.addEventListener('mousedown', (event) => {
+      if (event.target === backdrop) closeExitDialog();
+    });
+    const onKey = (event) => {
+      if (!exitDialog) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeExitDialog();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const order = [exitDialog.closeBtn, exitDialog.cancelBtn, exitDialog.confirmBtn].filter((node) => node && !node.hidden);
+      if (!order.length) return;
+      const current = order.indexOf(document.activeElement);
+      const next = event.shiftKey
+        ? (current <= 0 ? order.length - 1 : current - 1)
+        : (current < 0 || current === order.length - 1 ? 0 : current + 1);
+      event.preventDefault();
+      order[next].focus();
+    };
+    exitDialog = { backdrop, panel, message, actions, closeBtn, cancelBtn, confirmBtn, onKey, opener, busy: false };
+    document.body.append(backdrop);
+    document.body.classList.add('is-dialog-open');
+    document.addEventListener('keydown', onKey, true);
+    cancelBtn.focus();
+  }
+
   function setupServerLifecycle() {
     pingServer();
-    setInterval(pingServer, SERVER_PING_MS);
-    window.addEventListener('beforeunload', (event) => {
-      const message = t('close_confirm');
-      event.preventDefault();
-      event.returnValue = message;
-      return message;
-    });
+    serverPingTimer = setInterval(pingServer, SERVER_PING_MS);
     window.addEventListener('pagehide', () => {
       notifyServerClosing();
     });
