@@ -65,6 +65,10 @@
       home_lead: 'LUMEN решает школьные задачи по математике, объясняет каждое действие и независимо проверяет ответ. Без интернета и без подсказок из сети.',
       home_cta_tasks: 'Выбрать задачу',
       home_cta_train: 'Тренироваться',
+      lamp_aria: 'Качающаяся лампа LUMEN над листом с уравнением',
+      lamp_nudge: 'Качнуть лампу',
+      lamp_dim: 'Приглушить свет',
+      lamp_bright: 'Полный свет',
       close_confirm: 'Закрыть LUMEN и остановить локальный сервер?',
       home_subjects_title: 'Предметы',
       subject_math_title: 'Математика',
@@ -234,6 +238,10 @@
       home_lead: 'LUMEN розв’язує шкільні задачі з математики, пояснює кожну дію й незалежно перевіряє відповідь. Без інтернету та підказок із мережі.',
       home_cta_tasks: 'Вибрати задачу',
       home_cta_train: 'Тренуватися',
+      lamp_aria: 'Лампа LUMEN, що гойдається над аркушем із рівнянням',
+      lamp_nudge: 'Гойднути лампу',
+      lamp_dim: 'Приглушити світло',
+      lamp_bright: 'Повне світло',
       close_confirm: 'Закрити LUMEN і зупинити локальний сервер?',
       home_subjects_title: 'Предмети',
       subject_math_title: 'Математика',
@@ -403,6 +411,10 @@
       home_lead: 'LUMEN solves school maths problems, explains every move and independently verifies the answer. No internet and no hints from the web.',
       home_cta_tasks: 'Pick a problem',
       home_cta_train: 'Practice a step',
+      lamp_aria: 'Swinging LUMEN desk lamp over an equation sheet',
+      lamp_nudge: 'Swing lamp',
+      lamp_dim: 'Dim light',
+      lamp_bright: 'Full light',
       close_confirm: 'Close LUMEN and stop the local server?',
       home_subjects_title: 'Subjects',
       subject_math_title: 'Mathematics',
@@ -956,47 +968,225 @@
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   };
 
-  const HERO_ART = `
-<svg viewBox="0 0 460 400" role="presentation" focusable="false" aria-hidden="true">
+  let activeLamp = null;
+
+  const LAMP_MOTES = [
+    { x: 132, y: 120, r: 1.6, delay: '0s', dur: '5.2s' },
+    { x: 196, y: 102, r: 1.2, delay: '1.1s', dur: '6.1s' },
+    { x: 162, y: 158, r: 1.4, delay: '2.4s', dur: '4.8s' },
+    { x: 214, y: 146, r: 1.1, delay: '0.6s', dur: '5.8s' },
+    { x: 118, y: 178, r: 1.3, delay: '3.2s', dur: '6.4s' },
+    { x: 178, y: 92, r: 1.0, delay: '1.8s', dur: '5.0s' },
+  ];
+
+  const HERO_LAMP_SVG = `
+<svg viewBox="0 0 340 318" role="img" focusable="false" data-l="svg">
   <defs>
-    <radialGradient id="lumen-glow" cx="50%" cy="34%" r="62%">
-      <stop offset="0%" class="art-stop-strong"/>
-      <stop offset="55%" class="art-stop-soft"/>
-      <stop offset="100%" class="art-stop-clear"/>
+    <radialGradient id="lumen-swing-glow" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" data-l="glow0" class="lamp-stop-strong"/>
+      <stop offset="50%" data-l="glow1" class="lamp-stop-soft"/>
+      <stop offset="100%" class="lamp-stop-clear"/>
     </radialGradient>
+    <linearGradient id="lumen-swing-cone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" data-l="cone0" class="lamp-stop-strong"/>
+      <stop offset="58%" data-l="cone1" class="lamp-stop-soft"/>
+      <stop offset="100%" class="lamp-stop-clear"/>
+    </linearGradient>
+    <radialGradient id="lumen-bulb-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" data-l="halo0" class="lamp-stop-accent"/>
+      <stop offset="45%" data-l="halo1" class="lamp-stop-strong"/>
+      <stop offset="100%" class="lamp-stop-clear"/>
+    </radialGradient>
+    <clipPath id="lumen-beam-clip"><polygon data-l="clip" points=""/></clipPath>
   </defs>
-  <g class="hero-glow">
-    <circle cx="230" cy="140" r="215" fill="url(#lumen-glow)"/>
+  <ellipse data-l="pool" cy="168" rx="148" ry="128" fill="url(#lumen-swing-glow)"/>
+  <ellipse data-l="sweep" cy="264" ry="22" class="lamp-sweep"/>
+  <g data-l="shadow">
+    <rect data-l="shadowRect" x="76" y="84" width="188" height="194" class="lamp-shadow"/>
   </g>
-  <polygon class="art-beam" points="206,80 254,80 352,390 108,390"/>
-  <path class="art-cord" d="M230 6V52" stroke-width="2" stroke-linecap="round"/>
-  <path class="art-accent" d="M196 80L266 80L247 52H213Z"/>
-  <circle class="art-accent" cx="230" cy="84" r="7"/>
-  <path class="art-accent-stroke" d="M330 112h18M339 103v18" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
-  <path class="art-accent-stroke" d="M112 102h12M118 96v12" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
-  <g transform="rotate(-3 230 250)">
-    <rect class="art-page-back" x="132" y="136" width="212" height="252" rx="6"/>
-    <rect class="art-page" x="124" y="128" width="212" height="252" rx="6" stroke-width="1.5"/>
-    <line class="art-rule-line" x1="154" y1="128" x2="154" y2="380" stroke-width="1"/>
-    <text class="art-formula" x="168" y="172">x² − 5x + 6 = 0</text>
-    <circle class="art-step-ring" cx="170" cy="214" r="10" stroke-width="1.5"/>
-    <text class="art-step-num" x="170" y="217.5" text-anchor="middle">1</text>
-    <rect class="art-rule" x="190" y="209" width="118" height="8" rx="4"/>
-    <circle class="art-step-ring" cx="170" cy="254" r="10" stroke-width="1.5"/>
-    <text class="art-step-num" x="170" y="257.5" text-anchor="middle">2</text>
-    <rect class="art-rule" x="190" y="249" width="96" height="8" rx="4"/>
-    <circle class="art-step-ring" cx="170" cy="294" r="10" stroke-width="1.5"/>
-    <text class="art-step-num" x="170" y="297.5" text-anchor="middle">3</text>
-    <rect class="art-rule" x="190" y="289" width="106" height="8" rx="4"/>
-    <text class="art-result" x="168" y="352">x = 2, x = 3</text>
-    <rect class="art-accent" x="168" y="362" width="128" height="4" rx="2"/>
+  <g data-l="sheet">
+    <rect data-l="sheetRect" x="76" y="82" width="188" height="196" class="lamp-sheet"/>
+    <g class="lamp-drafting">
+      <line x1="76" y1="98" x2="264" y2="98" class="lamp-grid-major" stroke-width="0.7"/>
+      <line x1="76" y1="146" x2="264" y2="146" class="lamp-grid" stroke-width="0.6"/>
+      <line x1="76" y1="194" x2="264" y2="194" class="lamp-grid" stroke-width="0.6"/>
+      <path d="M72 88v-10h10M258 78h10v10M72 272v10h10M258 282h10v-10" fill="none" class="lamp-bracket" stroke-width="1.2" opacity="0.7"/>
+    </g>
+    <line x1="94" y1="130" x2="246" y2="130" class="lamp-rule" stroke-width="0.9"/>
+    <text x="170" y="116" text-anchor="middle" class="lamp-formula">x² − 5x + 6 = 0</text>
+    <circle cx="106" cy="156" r="9" class="lamp-step-ring"/>
+    <text x="106" y="159.5" text-anchor="middle" class="lamp-step-num">1</text>
+    <rect data-l="step1" x="124" y="151" width="108" height="9" class="lamp-step-line"/>
+    <circle cx="106" cy="186" r="9" class="lamp-step-ring"/>
+    <text x="106" y="189.5" text-anchor="middle" class="lamp-step-num">2</text>
+    <rect data-l="step2" x="124" y="181" width="84" height="9" class="lamp-step-line"/>
+    <path d="M124 222 Q170 198 216 222" fill="none" class="lamp-parabola" stroke-width="1.7" stroke-dasharray="3 2" opacity="0.85"/>
+    <circle cx="146" cy="212" r="2.7" class="lamp-point"/>
+    <circle cx="194" cy="212" r="2.7" class="lamp-point"/>
+    <rect data-l="sweep2" x="76" y="82" width="188" height="196" fill="url(#lumen-swing-glow)" pointer-events="none"/>
+    <text x="100" y="252" class="lamp-result">x = 2, x = 3</text>
+    <line x1="98" y1="258" x2="210" y2="258" class="lamp-underline" stroke-width="2.2" stroke-linecap="round"/>
   </g>
-  <g transform="rotate(7 348 342)">
-    <circle class="art-seal-bg" cx="348" cy="342" r="34" stroke-width="2"/>
-    <circle class="art-seal-ring" cx="348" cy="342" r="26" stroke-width="1" stroke-dasharray="3 4"/>
-    <path class="art-accent-stroke" d="M335 342l9 9 18-20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon data-l="beam" pointer-events="none"/>
+  <g data-l="motes" clip-path="url(#lumen-beam-clip)" pointer-events="none">
+    ${LAMP_MOTES.map((m) => `<circle cx="${m.x}" cy="${m.y}" r="${m.r}" class="lamp-mote" style="animation-delay:${m.delay};animation-duration:${m.dur}"/>`).join('')}
+  </g>
+  <g data-l="lamp">
+    <rect x="161" y="0" width="18" height="4" rx="2" class="lamp-brass"/>
+    <line x1="170" y1="4" x2="170" y2="22" class="lamp-cord" stroke-width="2.4"/>
+    <rect x="163" y="20" width="14" height="5" rx="2" class="lamp-brass"/>
+    <path d="M138 44h64l-12-20h-40z" class="lamp-shade"/>
+    <line x1="141" y1="42" x2="199" y2="42" class="lamp-shade-rim" stroke-width="1.2" opacity="0.6"/>
+    <circle data-l="bulbHalo" cx="170" cy="47" r="22" fill="url(#lumen-bulb-halo)"/>
+    <circle data-l="bulb" cx="170" cy="46" r="6.5" class="lamp-bulb" stroke-width="1"/>
+  </g>
+  <g transform="translate(262, 236)">
+    <circle r="26" class="lamp-seal-bg" stroke-width="1.5"/>
+    <circle r="21" class="lamp-seal-ring" stroke-width="1" stroke-dasharray="3 2"/>
+    <path d="M-8 1l5.5 5.5L9 -6" fill="none" class="lamp-seal-check" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>`;
+
+  function mountHeroLamp() {
+    const stage = h('div', { class: 'lamp__stage' });
+    stage.innerHTML = HERO_LAMP_SVG;
+    const svg = stage.firstElementChild;
+    const part = (name) => svg.querySelector('[data-l="' + name + '"]');
+    const refs = {
+      glow: svg.querySelector('#lumen-swing-glow'),
+      glow0: part('glow0'),
+      glow1: part('glow1'),
+      cone0: part('cone0'),
+      cone1: part('cone1'),
+      halo0: part('halo0'),
+      halo1: part('halo1'),
+      clip: part('clip'),
+      pool: part('pool'),
+      sweep: part('sweep'),
+      shadow: part('shadow'),
+      shadowRect: part('shadowRect'),
+      sheet: part('sheet'),
+      sheetRect: part('sheetRect'),
+      sweep2: part('sweep2'),
+      step1: part('step1'),
+      step2: part('step2'),
+      beam: part('beam'),
+      motes: part('motes'),
+      lamp: part('lamp'),
+      bulbHalo: part('bulbHalo'),
+      bulb: part('bulb'),
+    };
+    const moteNodes = Array.from(svg.querySelectorAll('.lamp-mote'));
+    const physics = { extraAngle: 0, extraVel: 0, t: 0 };
+    const reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    let angle = 0;
+    let dimmed = false;
+    let designStyle = state.style;
+    let last = 0;
+
+    function render(angleDeg) {
+      angle = angleDeg;
+      const rad = (angleDeg * Math.PI) / 180;
+      const bulbX = 170 - Math.sin(rad) * 46;
+      const bulbY = Math.cos(rad) * 46;
+      const beamShiftX = -Math.sin(rad) * 195 + (designStyle === 'drafting' ? 8 : designStyle === 'editorial' ? 2 : 0);
+      const poolCx = 170 + beamShiftX * 0.68;
+      const shadowShiftX = -beamShiftX * 0.08;
+      const intensityBase = dimmed ? 0.36 : 1;
+      const angleFactor = 1 - Math.abs(angleDeg) / 60;
+      const beamOpacity = (0.48 + 0.14 * Math.sin(rad * 3)) * intensityBase * angleFactor;
+      const rotation = designStyle === 'drafting' ? -1.5 : designStyle === 'editorial' ? 0 : -3.5;
+      const points = (bulbX - 24) + ',' + bulbY + ' ' + (bulbX + 24) + ',' + bulbY + ' ' + (170 + beamShiftX + 135) + ',276 ' + (170 + beamShiftX - 135) + ',276';
+
+      refs.glow.setAttribute('cx', Math.max(12, Math.min(88, (poolCx / 340) * 100)) + '%');
+      refs.glow0.setAttribute('stop-opacity', intensityBase);
+      refs.glow1.setAttribute('stop-opacity', intensityBase * 0.85);
+      refs.cone0.setAttribute('stop-opacity', beamOpacity);
+      refs.cone1.setAttribute('stop-opacity', beamOpacity * 0.5);
+      refs.halo0.setAttribute('stop-opacity', intensityBase);
+      refs.halo1.setAttribute('stop-opacity', 0.75 * intensityBase);
+      refs.clip.setAttribute('points', points);
+      refs.beam.setAttribute('points', points);
+      refs.pool.setAttribute('cx', poolCx);
+      refs.sweep.setAttribute('cx', poolCx);
+      refs.sweep.setAttribute('rx', 116 + Math.abs(angleDeg) * 1.4);
+      refs.sweep.setAttribute('opacity', 0.75 * intensityBase);
+      refs.shadow.setAttribute('transform', 'translate(' + shadowShiftX + ', 8) rotate(' + rotation + ' 170 178)');
+      refs.sheet.setAttribute('transform', 'rotate(' + rotation + ' 170 178)');
+      refs.sweep2.setAttribute('opacity', dimmed ? 0.14 : 0.32);
+      refs.motes.setAttribute('display', dimmed ? 'none' : 'inline');
+      moteNodes.forEach((node, index) => node.setAttribute('cx', LAMP_MOTES[index].x + beamShiftX * 0.25));
+      refs.lamp.setAttribute('transform', 'rotate(' + angleDeg + ' 170 0)');
+      refs.bulbHalo.classList.toggle('lamp-filament-breathe', !dimmed);
+      refs.bulb.classList.toggle('is-dim', dimmed);
+      dimLabel.textContent = dimmed ? t('lamp_bright') : t('lamp_dim');
+    }
+
+    function applyStyle(style) {
+      designStyle = style;
+      const rx = style === 'drafting' ? 2 : style === 'editorial' ? 0 : 14;
+      const stepRx = style === 'drafting' ? 1 : 4.5;
+      [refs.shadowRect, refs.sheetRect, refs.sweep2].forEach((node) => node.setAttribute('rx', rx));
+      [refs.step1, refs.step2].forEach((node) => node.setAttribute('rx', stepRx));
+      svg.setAttribute('data-mode', style);
+      render(angle);
+    }
+
+    const nudgeBtn = h('button', { class: 'button button--ghost button--sm', type: 'button', onClick: () => {
+      if (!reducedMotion) physics.extraVel += (angle >= 0 ? -1.2 : 1.2) * 24;
+    } }, t('lamp_nudge'));
+
+    const dimLabel = h('span', null, t('lamp_dim'));
+    const dimBtn = h('button', { class: 'button button--ghost button--sm', type: 'button', 'aria-pressed': 'false', onClick: () => {
+      dimmed = !dimmed;
+      dimBtn.setAttribute('aria-pressed', String(dimmed));
+      render(angle);
+    } }, icon('spark'), dimLabel);
+
+    svg.setAttribute('aria-label', t('lamp_aria'));
+    svg.addEventListener('click', () => {
+      if (!reducedMotion) physics.extraVel += (angle >= 0 ? -1 : 1) * 24;
+      location.hash = '#/task/alg.quadratic_equation';
+    });
+    stage.addEventListener('pointerenter', () => {
+      if (!reducedMotion && Math.abs(physics.extraVel) < 4) {
+        physics.extraVel += (angle >= 0 ? -1 : 1) * 14;
+      }
+    });
+
+    function tick(now) {
+      if (!svg.isConnected) {
+        if (activeLamp === api) activeLamp = null;
+        return;
+      }
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      physics.t += dt;
+      const acc = -8.5 * physics.extraAngle - 1.6 * physics.extraVel;
+      physics.extraVel += acc * dt;
+      physics.extraAngle += physics.extraVel * dt;
+      const baseSway = Math.sin(physics.t * 1.42) * 4.8 + Math.sin(physics.t * 0.61) * 0.9;
+      render(Math.max(-22, Math.min(22, baseSway + physics.extraAngle)));
+      requestAnimationFrame(tick);
+    }
+
+    const api = { applyStyle: applyStyle };
+    activeLamp = api;
+    applyStyle(state.style);
+    if (reducedMotion) {
+      render(0);
+    } else {
+      last = performance.now();
+      requestAnimationFrame(tick);
+    }
+
+    return h('div', { class: 'hero__art' },
+      h('div', { class: 'lamp' },
+        stage,
+        h('div', { class: 'lamp__controls' }, nudgeBtn, dimBtn),
+      ),
+    );
+  }
 
   const NAV_ITEMS = [
     { key: 'home', hash: '#/', icon: 'home', label: 'nav_home' },
@@ -1863,6 +2053,7 @@
     storageSet('lumen.style', id);
     applyAppearance();
     updateShell();
+    if (activeLamp) activeLamp.applyStyle(state.style);
   }
 
   function toggleTheme() {
@@ -2174,8 +2365,7 @@
     const examples = boot.examples.length;
     document.title = 'LUMEN — ' + t('tagline');
 
-    const art = h('div', { class: 'hero__art', 'aria-hidden': 'true' });
-    art.innerHTML = HERO_ART;
+    const art = mountHeroLamp();
 
     const hero = h('section', { class: 'hero' },
       h('div', { class: 'hero__copy' },

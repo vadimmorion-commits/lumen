@@ -1179,41 +1179,109 @@ select:focus-visible {
 
 .hero__art svg {
   width: 100%;
-  max-width: 460px;
+  max-width: 350px;
   height: auto;
   display: block;
 }
 
-.hero-glow {
-  animation: glow 7s ease-in-out infinite;
+.lamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  max-width: 350px;
 }
 
-@keyframes glow {
+.lamp__stage {
+  width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.lamp__stage svg {
+  cursor: pointer;
+}
+
+.lamp__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-2);
+}
+
+.button--sm {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: var(--fs-xs);
+}
+
+@keyframes lampBreathe {
   0%, 100% {
-    opacity: 0.82;
+    opacity: 0.88;
   }
   50% {
     opacity: 1;
   }
 }
 
-.art-stop-strong { stop-color: var(--glow-strong); }
-.art-stop-soft { stop-color: var(--glow-soft); }
-.art-stop-clear { stop-color: var(--glow-soft); stop-opacity: 0; }
-.art-beam { fill: var(--beam); }
-.art-cord { stroke: var(--border-strong); fill: none; }
-.art-accent { fill: var(--accent); }
-.art-accent-stroke { stroke: var(--accent); fill: none; }
-.art-page { fill: var(--surface); stroke: var(--border-strong); }
-.art-page-back { fill: var(--surface-2); stroke: var(--border); }
-.art-rule { fill: var(--border); }
-.art-rule-line { stroke: var(--border); }
-.art-step-ring { stroke: var(--accent); fill: none; opacity: 0.55; }
-.art-step-num { font-family: var(--font-text); font-size: 10px; font-weight: 700; fill: var(--accent); }
-.art-formula { font-family: var(--font-mono); font-size: 15px; fill: var(--text); }
-.art-result { font-family: var(--font-display); font-size: 21px; font-weight: 700; fill: var(--accent); }
-.art-seal-bg { fill: var(--surface); stroke: var(--accent); }
-.art-seal-ring { fill: none; stroke: var(--border-strong); }
+@keyframes moteFloat {
+  0% {
+    transform: translate(0px, 0px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.72;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate(8px, -28px);
+    opacity: 0;
+  }
+}
+
+.lamp-filament-breathe {
+  animation: lampBreathe 3.2s ease-in-out infinite;
+}
+
+.lamp-mote {
+  fill: var(--accent);
+  animation: moteFloat 5.5s ease-in-out infinite;
+}
+
+.lamp-stop-strong { stop-color: var(--glow-strong); }
+.lamp-stop-soft { stop-color: var(--glow-soft); }
+.lamp-stop-accent { stop-color: var(--accent-soft); }
+.lamp-stop-clear { stop-color: var(--glow-soft); stop-opacity: 0; }
+.lamp-sweep { fill: var(--glow-soft); }
+.lamp-shadow { fill: var(--ink-line); opacity: 0.09; }
+.lamp-sheet { fill: var(--surface); stroke: var(--border-strong); stroke-width: 1.2; }
+[data-mode="editorial"] .lamp-sheet { stroke: var(--ink-line); stroke-width: 1.8; }
+.lamp-drafting { display: none; }
+[data-mode="drafting"] .lamp-drafting { display: inline; }
+.lamp-grid { stroke: var(--fig-grid); }
+.lamp-grid-major { stroke: var(--fig-grid-major); }
+.lamp-bracket { stroke: var(--accent); }
+.lamp-rule { stroke: var(--border); }
+.lamp-formula { font-family: var(--font-mono); font-size: 14.5px; font-weight: 700; fill: var(--text); }
+.lamp-step-ring { fill: var(--accent-soft); stroke: var(--border); }
+.lamp-step-num { font-family: var(--font-text); font-size: 9.5px; font-weight: 700; fill: var(--accent); }
+.lamp-step-line { fill: var(--surface-2); }
+.lamp-parabola { stroke: var(--highlight); }
+.lamp-point { fill: var(--highlight); }
+.lamp-result { font-family: var(--font-mono); font-size: 14px; font-weight: 700; fill: var(--accent); }
+.lamp-underline { stroke: var(--accent); }
+.lamp-brass { fill: var(--border-strong); }
+.lamp-cord { stroke: var(--accent); }
+.lamp-shade { fill: var(--accent); }
+.lamp-shade-rim { stroke: var(--accent-soft); }
+.lamp-bulb { fill: var(--accent-soft); stroke: var(--accent); }
+.lamp-bulb.is-dim { fill: var(--surface-2); }
+.lamp-seal-bg { fill: var(--surface); stroke: var(--ok); }
+.lamp-seal-ring { fill: none; stroke: var(--ok); }
+.lamp-seal-check { stroke: var(--ok); }
 
 @media (min-width: 760px) {
   .hero {
