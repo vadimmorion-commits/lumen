@@ -1,0 +1,529 @@
+{
+  "package_id": "mathematics.derivatives",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "derivatives",
+  "source": "LUMEN mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.derivatives.linear_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная линейной функции",
+      "description": "Производная функции a·x в любой точке равна коэффициенту a.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент при x" }
+      ],
+      "outputs": [
+        { "symbol": "df_lin", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_lin = coef_a",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["coef_a = df_lin"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.linear_value",
+      "explanation_data": { "rule": "df_lin = coef_a" },
+      "golden_examples": [
+        { "name": "y = 5x", "inputs": { "coef_a": 5 }, "expected": { "df_lin": 5 } },
+        { "name": "y = −2x", "inputs": { "coef_a": -2 }, "expected": { "df_lin": -2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.square_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная a·x²",
+      "description": "(a·x²)′ = 2·a·x — производная квадратичной функции в точке x.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_sq", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_sq = 2 * coef_a * point_x",
+      "preconditions": ["coef_a > 0", "point_x > 0"],
+      "constraints": ["coef_a != 0", "point_x != 0"],
+      "inverse_forms": ["coef_a = df_sq / (2 * point_x)", "point_x = df_sq / (2 * coef_a)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.square_value",
+      "explanation_data": { "rule": "df_sq = 2 * coef_a * point_x" },
+      "golden_examples": [
+        { "name": "y = 3x² в точке 4", "inputs": { "coef_a": 3, "point_x": 4 }, "expected": { "df_sq": 24 } },
+        { "name": "y = 2x² в точке 3", "inputs": { "coef_a": 2, "point_x": 3 }, "expected": { "df_sq": 12 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.cube_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная a·x³",
+      "description": "(a·x³)′ = 3·a·x² — производная кубической функции в точке x.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_cube", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_cube = 3 * coef_a * point_x ^ 2",
+      "preconditions": ["coef_a > 0", "point_x > 0"],
+      "constraints": ["coef_a != 0", "point_x != 0"],
+      "inverse_forms": ["coef_a = df_cube / (3 * point_x ^ 2)", "point_x = sqrt(df_cube / (3 * coef_a))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.cube_value",
+      "explanation_data": { "rule": "df_cube = 3 * coef_a * point_x ^ 2" },
+      "golden_examples": [
+        { "name": "y = x³ в точке 2", "inputs": { "coef_a": 1, "point_x": 2 }, "expected": { "df_cube": 12 } },
+        { "name": "y = 2x³ в точке 3", "inputs": { "coef_a": 2, "point_x": 3 }, "expected": { "df_cube": 54 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.inverse_power_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная a/x",
+      "description": "(a/x)′ = −a/x² — производная обратной пропорциональности в точке x.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_inv", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_inv = 0 - coef_a / point_x ^ 2",
+      "preconditions": ["coef_a > 0", "point_x > 0"],
+      "constraints": ["point_x != 0", "df_inv != 0"],
+      "inverse_forms": ["coef_a = 0 - df_inv * point_x ^ 2", "point_x = sqrt((0 - coef_a) / df_inv)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.inverse_power_value",
+      "explanation_data": { "rule": "df_inv = 0 - coef_a / point_x ^ 2" },
+      "golden_examples": [
+        { "name": "y = 3/x в точке 2", "inputs": { "coef_a": 3, "point_x": 2 }, "expected": { "df_inv": -0.75 } },
+        { "name": "y = 2/x в точке 1", "inputs": { "coef_a": 2, "point_x": 1 }, "expected": { "df_inv": -2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.sqrt_power_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная a·√x",
+      "description": "(a·√x)′ = a/(2·√x) — производная корня с коэффициентом в точке x.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_sqrt", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_sqrt = coef_a / (2 * sqrt(point_x))",
+      "preconditions": ["coef_a > 0", "point_x > 0"],
+      "constraints": ["point_x != 0", "df_sqrt != 0"],
+      "inverse_forms": ["coef_a = df_sqrt * 2 * sqrt(point_x)", "point_x = (coef_a / (2 * df_sqrt)) ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.sqrt_power_value",
+      "explanation_data": { "rule": "df_sqrt = coef_a / (2 * sqrt(point_x))" },
+      "golden_examples": [
+        { "name": "y = 4√x в точке 4", "inputs": { "coef_a": 4, "point_x": 4 }, "expected": { "df_sqrt": 1 } },
+        { "name": "y = 4√x в точке 1", "inputs": { "coef_a": 4, "point_x": 1 }, "expected": { "df_sqrt": 2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.sin_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная sin x",
+      "description": "(sin x)′ = cos x; угол задаётся в радианах.",
+      "inputs": [
+        { "symbol": "angle_x", "type": "scalar", "description": "Угол x в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "df_sin", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_sin = cos(angle_x)",
+      "preconditions": ["angle_x >= 0"],
+      "constraints": [],
+      "inverse_forms": ["angle_x = acosd(df_sin) * 0.017453292519943295"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.sin_value",
+      "explanation_data": { "rule": "df_sin = cos(angle_x)" },
+      "golden_examples": [
+        { "name": "sin x в точке 0", "inputs": { "angle_x": 0 }, "expected": { "df_sin": 1 } },
+        { "name": "sin x в точке 1 рад", "inputs": { "angle_x": 1 }, "expected": { "df_sin": 0.5403023058681398 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.cos_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная cos x",
+      "description": "(cos x)′ = −sin x; угол задаётся в радианах.",
+      "inputs": [
+        { "symbol": "angle_x", "type": "scalar", "description": "Угол x в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "df_cos", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_cos = 0 - sin(angle_x)",
+      "preconditions": ["angle_x >= 0"],
+      "constraints": [],
+      "inverse_forms": ["angle_x = asind(0 - df_cos) * 0.017453292519943295"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.cos_value",
+      "explanation_data": { "rule": "df_cos = 0 - sin(angle_x)" },
+      "golden_examples": [
+        { "name": "cos x в точке 0", "inputs": { "angle_x": 0 }, "expected": { "df_cos": 0 } },
+        { "name": "cos x в точке 1 рад", "inputs": { "angle_x": 1 }, "expected": { "df_cos": -0.8414709848078965 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.exp_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная eˣ",
+      "description": "(eˣ)′ = eˣ — производная показательной функции с основанием e совпадает с самой функцией.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_exp", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_exp = exp(point_x)",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["point_x = ln(df_exp)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.exp_value",
+      "explanation_data": { "rule": "df_exp = exp(point_x)" },
+      "golden_examples": [
+        { "name": "eˣ в точке 0", "inputs": { "point_x": 0 }, "expected": { "df_exp": 1 } },
+        { "name": "eˣ в точке 1", "inputs": { "point_x": 1 }, "expected": { "df_exp": 2.718281828459045 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.ln_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная ln x",
+      "description": "(ln x)′ = 1/x — производная натурального логарифма в точке x.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "df_ln", "type": "scalar", "description": "Значение производной" }
+      ],
+      "expression": "df_ln = 1 / point_x",
+      "preconditions": ["point_x > 0"],
+      "constraints": ["point_x != 0", "df_ln != 0"],
+      "inverse_forms": ["point_x = 1 / df_ln"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.ln_value",
+      "explanation_data": { "rule": "df_ln = 1 / point_x" },
+      "golden_examples": [
+        { "name": "ln x в точке 1", "inputs": { "point_x": 1 }, "expected": { "df_ln": 1 } },
+        { "name": "ln x в точке 2", "inputs": { "point_x": 2 }, "expected": { "df_ln": 0.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.sum_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная суммы",
+      "description": "(f + g)′ = f′ + g′ — производная суммы равна сумме производных.",
+      "inputs": [
+        { "symbol": "d_f", "type": "scalar", "description": "Производная f′" },
+        { "symbol": "d_g", "type": "scalar", "description": "Производная g′" }
+      ],
+      "outputs": [
+        { "symbol": "df_sum", "type": "scalar", "description": "Производная суммы" }
+      ],
+      "expression": "df_sum = d_f + d_g",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["d_f = df_sum - d_g", "d_g = df_sum - d_f"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.sum_rule",
+      "explanation_data": { "rule": "df_sum = d_f + d_g" },
+      "golden_examples": [
+        { "name": "f′ = 3, g′ = 4", "inputs": { "d_f": 3, "d_g": 4 }, "expected": { "df_sum": 7 } },
+        { "name": "f′ = −1, g′ = 2", "inputs": { "d_f": -1, "d_g": 2 }, "expected": { "df_sum": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.product_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная произведения",
+      "description": "(f·g)′ = f′·g + f·g′ — производная произведения двух функций в точке.",
+      "inputs": [
+        { "symbol": "f_val", "type": "scalar", "description": "Значение f" },
+        { "symbol": "g_val", "type": "scalar", "description": "Значение g" },
+        { "symbol": "f_deriv", "type": "scalar", "description": "Производная f′" },
+        { "symbol": "g_deriv", "type": "scalar", "description": "Производная g′" }
+      ],
+      "outputs": [
+        { "symbol": "df_prod", "type": "scalar", "description": "Производная произведения" }
+      ],
+      "expression": "df_prod = f_deriv * g_val + f_val * g_deriv",
+      "preconditions": ["f_val > 0", "g_val > 0", "f_deriv > 0", "g_deriv > 0"],
+      "constraints": ["f_val != 0", "g_val != 0", "f_deriv != 0", "g_deriv != 0"],
+      "inverse_forms": [
+        "f_deriv = (df_prod - f_val * g_deriv) / g_val",
+        "g_val = (df_prod - f_val * g_deriv) / f_deriv",
+        "f_val = (df_prod - f_deriv * g_val) / g_deriv",
+        "g_deriv = (df_prod - f_deriv * g_val) / f_val"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.product_rule",
+      "explanation_data": { "rule": "df_prod = f_deriv * g_val + f_val * g_deriv" },
+      "golden_examples": [
+        { "name": "f = 2, g = 3, f′ = 5, g′ = 7", "inputs": { "f_val": 2, "g_val": 3, "f_deriv": 5, "g_deriv": 7 }, "expected": { "df_prod": 29 } },
+        { "name": "f = 1, g = 4, f′ = 2, g′ = 3", "inputs": { "f_val": 1, "g_val": 4, "f_deriv": 2, "g_deriv": 3 }, "expected": { "df_prod": 11 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.quotient_numerator",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Числитель производной частного",
+      "description": "Для (f/g)′ числитель равен f′·g − f·g′.",
+      "inputs": [
+        { "symbol": "f_val", "type": "scalar", "description": "Значение f" },
+        { "symbol": "g_val", "type": "scalar", "description": "Значение g" },
+        { "symbol": "f_deriv", "type": "scalar", "description": "Производная f′" },
+        { "symbol": "g_deriv", "type": "scalar", "description": "Производная g′" }
+      ],
+      "outputs": [
+        { "symbol": "num_diff", "type": "scalar", "description": "Числитель f′·g − f·g′" }
+      ],
+      "expression": "num_diff = f_deriv * g_val - f_val * g_deriv",
+      "preconditions": ["f_val > 0", "g_val > 0", "f_deriv > 0", "g_deriv > 0"],
+      "constraints": ["f_val != 0", "g_val != 0", "f_deriv != 0", "g_deriv != 0"],
+      "inverse_forms": [
+        "f_deriv = (num_diff + f_val * g_deriv) / g_val",
+        "g_val = (num_diff + f_val * g_deriv) / f_deriv",
+        "f_val = (f_deriv * g_val - num_diff) / g_deriv",
+        "g_deriv = (f_deriv * g_val - num_diff) / f_val"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.quotient_numerator",
+      "explanation_data": { "rule": "num_diff = f_deriv * g_val - f_val * g_deriv" },
+      "golden_examples": [
+        { "name": "f = 2, g = 4, f′ = 6, g′ = 1", "inputs": { "f_val": 2, "g_val": 4, "f_deriv": 6, "g_deriv": 1 }, "expected": { "num_diff": 22 } },
+        { "name": "f = 3, g = 2, f′ = 1, g′ = 5", "inputs": { "f_val": 3, "g_val": 2, "f_deriv": 1, "g_deriv": 5 }, "expected": { "num_diff": -13 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.quotient_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная частного",
+      "description": "(f/g)′ = (f′·g − f·g′)/g² — делим числитель на квадрат знаменателя.",
+      "inputs": [
+        { "symbol": "num_diff", "type": "scalar", "description": "Числитель f′·g − f·g′" },
+        { "symbol": "g_val", "type": "scalar", "description": "Знаменатель g" }
+      ],
+      "outputs": [
+        { "symbol": "df_quot", "type": "scalar", "description": "Производная частного" }
+      ],
+      "expression": "df_quot = num_diff / g_val ^ 2",
+      "preconditions": ["num_diff > 0", "g_val > 0"],
+      "constraints": ["g_val != 0", "df_quot != 0"],
+      "inverse_forms": ["num_diff = df_quot * g_val ^ 2", "g_val = sqrt(num_diff / df_quot)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.quotient_value",
+      "explanation_data": { "rule": "df_quot = num_diff / g_val ^ 2" },
+      "golden_examples": [
+        { "name": "числитель 22, g = 4", "inputs": { "num_diff": 22, "g_val": 4 }, "expected": { "df_quot": 1.375 } },
+        { "name": "числитель 8, g = 2", "inputs": { "num_diff": 8, "g_val": 2 }, "expected": { "df_quot": 2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.chain_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Производная сложной функции",
+      "description": "(f(g(x)))′ = f′(g)·g′ — производная внешней, умноженная на производную внутренней.",
+      "inputs": [
+        { "symbol": "outer_deriv", "type": "scalar", "description": "Производная внешней функции f′(g)" },
+        { "symbol": "inner_deriv", "type": "scalar", "description": "Производная внутренней функции g′" }
+      ],
+      "outputs": [
+        { "symbol": "df_chain", "type": "scalar", "description": "Производная сложной функции" }
+      ],
+      "expression": "df_chain = outer_deriv * inner_deriv",
+      "preconditions": [],
+      "constraints": ["outer_deriv != 0", "inner_deriv != 0"],
+      "inverse_forms": ["outer_deriv = df_chain / inner_deriv", "inner_deriv = df_chain / outer_deriv"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.chain_rule",
+      "explanation_data": { "rule": "df_chain = outer_deriv * inner_deriv" },
+      "golden_examples": [
+        { "name": "внешняя 3, внутренняя 4", "inputs": { "outer_deriv": 3, "inner_deriv": 4 }, "expected": { "df_chain": 12 } },
+        { "name": "внешняя 2, внутренняя 5", "inputs": { "outer_deriv": 2, "inner_deriv": 5 }, "expected": { "df_chain": 10 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.tangent_line",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Уравнение касательной",
+      "description": "y = f′(x₀)·(x − x₀) + f(x₀) — значение касательной в точке x.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x, где ищем y касательной" },
+        { "symbol": "base_x0", "type": "scalar", "description": "Точка касания x₀" },
+        { "symbol": "f_x0", "type": "scalar", "description": "Значение функции f(x₀)" },
+        { "symbol": "f_deriv_x0", "type": "scalar", "description": "Производная f′(x₀)" }
+      ],
+      "outputs": [
+        { "symbol": "tangent_y", "type": "scalar", "description": "Значение касательной y" }
+      ],
+      "expression": "tangent_y = f_deriv_x0 * (point_x - base_x0) + f_x0",
+      "preconditions": ["point_x > base_x0", "f_deriv_x0 > 0"],
+      "constraints": ["f_deriv_x0 != 0", "point_x - base_x0 != 0"],
+      "inverse_forms": [
+        "point_x = (tangent_y - f_x0) / f_deriv_x0 + base_x0",
+        "base_x0 = point_x - (tangent_y - f_x0) / f_deriv_x0",
+        "f_x0 = tangent_y - f_deriv_x0 * (point_x - base_x0)",
+        "f_deriv_x0 = (tangent_y - f_x0) / (point_x - base_x0)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.tangent_line",
+      "explanation_data": { "rule": "tangent_y = f_deriv_x0 * (point_x - base_x0) + f_x0" },
+      "golden_examples": [
+        { "name": "x = 3, x₀ = 1, f = 2, f′ = 4", "inputs": { "point_x": 3, "base_x0": 1, "f_x0": 2, "f_deriv_x0": 4 }, "expected": { "tangent_y": 10 } },
+        { "name": "x = 2, x₀ = 0, f = 5, f′ = 3", "inputs": { "point_x": 2, "base_x0": 0, "f_x0": 5, "f_deriv_x0": 3 }, "expected": { "tangent_y": 11 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.derivatives.velocity_meaning",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Физический смысл производной — скорость",
+      "description": "Если x(t) = x₀ + v₀·t + a·t²/2, то скорость v(t) = x′(t) = v₀ + a·t.",
+      "inputs": [
+        { "symbol": "v0", "type": "scalar", "description": "Начальная скорость v₀" },
+        { "symbol": "accel_a", "type": "scalar", "description": "Ускорение a" },
+        { "symbol": "point_t", "type": "scalar", "description": "Момент времени t" }
+      ],
+      "outputs": [
+        { "symbol": "vel_v", "type": "scalar", "description": "Скорость v(t)" }
+      ],
+      "expression": "vel_v = v0 + accel_a * point_t",
+      "preconditions": ["accel_a > 0", "point_t > 0"],
+      "constraints": ["point_t != 0", "accel_a != 0"],
+      "inverse_forms": [
+        "v0 = vel_v - accel_a * point_t",
+        "accel_a = (vel_v - v0) / point_t",
+        "point_t = (vel_v - v0) / accel_a"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.derivatives.velocity_meaning",
+      "explanation_data": { "rule": "vel_v = v0 + accel_a * point_t" },
+      "golden_examples": [
+        { "name": "v₀ = 2, a = 3, t = 4", "inputs": { "v0": 2, "accel_a": 3, "point_t": 4 }, "expected": { "vel_v": 14 } },
+        { "name": "v₀ = 0, a = 5, t = 2", "inputs": { "v0": 0, "accel_a": 5, "point_t": 2 }, "expected": { "vel_v": 10 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "package_id": "mathematics.integrals.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "integrals",
+  "source": "LUMEN problem corpus, mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.int.linear_0_b.1",
+      "title": { "ru": "Интеграл линейной функции от 0 до b", "uk": "Інтеграл лінійної функції від 0 до b", "en": "Integral of a linear function from 0 to b" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫₀⁴ 3·x dx.",
+        "uk": "Обчисліть визначений інтеграл ∫₀⁴ 3·x dx.",
+        "en": "Evaluate the definite integral ∫₀⁴ 3·x dx."
+      },
+      "model": {
+        "problem_id": "problem-int-linear-0-b-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 3 },
+          { "symbol": "upper_b", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "integral_line" }],
+        "equations": [],
+        "requested_outputs": ["integral_line"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "upper_b", "label": { "ru": "Верхняя граница b", "uk": "Верхня межа b", "en": "Upper limit b" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "integral_line": "24" },
+      "difficulty": 1,
+      "tags": ["integral", "definite_integral", "newton_leibniz"]
+    },
+    {
+      "id": "problem.int.square_0_b.1",
+      "title": { "ru": "Интеграл квадратичной функции от 0 до b", "uk": "Інтеграл квадратичної функції від 0 до b", "en": "Integral of a quadratic function from 0 to b" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫₀³ 2·x² dx.",
+        "uk": "Обчисліть визначений інтеграл ∫₀³ 2·x² dx.",
+        "en": "Evaluate the definite integral ∫₀³ 2·x² dx."
+      },
+      "model": {
+        "problem_id": "problem-int-square-0-b-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 2 },
+          { "symbol": "upper_b", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "integral_sq" }],
+        "equations": [],
+        "requested_outputs": ["integral_sq"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "upper_b", "label": { "ru": "Верхняя граница b", "uk": "Верхня межа b", "en": "Upper limit b" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "integral_sq": "18" },
+      "difficulty": 1,
+      "tags": ["integral", "definite_integral", "power_rule"]
+    },
+    {
+      "id": "problem.int.sin_definite.1",
+      "title": { "ru": "Интеграл синуса на отрезке", "uk": "Інтеграл синуса на відрізку", "en": "Integral of sine on an interval" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫ от 0 до 1 sin x dx.",
+        "uk": "Обчисліть визначений інтеграл ∫ від 0 до 1 sin x dx.",
+        "en": "Evaluate the definite integral of sin x from 0 to 1."
+      },
+      "model": {
+        "problem_id": "problem-int-sin-definite-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "lo_val", "value": 0 },
+          { "symbol": "hi_val", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "integral_sin" }],
+        "equations": [],
+        "requested_outputs": ["integral_sin"]
+      },
+      "parameters": [
+        { "symbol": "lo_val", "label": { "ru": "Нижний предел", "uk": "Нижня межа", "en": "Lower limit" }, "min": "0", "max": "1", "step": "1" },
+        { "symbol": "hi_val", "label": { "ru": "Верхний предел", "uk": "Верхня межа", "en": "Upper limit" }, "min": "0", "max": "1", "step": "1" }
+      ],
+      "expected_answer": { "integral_sin": "0.45969769413186023" },
+      "difficulty": 2,
+      "tags": ["integral", "definite_integral", "trigonometry"]
+    },
+    {
+      "id": "problem.int.cos_definite.1",
+      "title": { "ru": "Интеграл косинуса на отрезке", "uk": "Інтеграл косинуса на відрізку", "en": "Integral of cosine on an interval" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫ от 0 до 1 cos x dx.",
+        "uk": "Обчисліть визначений інтеграл ∫ від 0 до 1 cos x dx.",
+        "en": "Evaluate the definite integral of cos x from 0 to 1."
+      },
+      "model": {
+        "problem_id": "problem-int-cos-definite-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "lo_val", "value": 0 },
+          { "symbol": "hi_val", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "integral_cos" }],
+        "equations": [],
+        "requested_outputs": ["integral_cos"]
+      },
+      "parameters": [
+        { "symbol": "lo_val", "label": { "ru": "Нижний предел", "uk": "Нижня межа", "en": "Lower limit" }, "min": "0", "max": "1", "step": "1" },
+        { "symbol": "hi_val", "label": { "ru": "Верхний предел", "uk": "Верхня межа", "en": "Upper limit" }, "min": "0", "max": "1", "step": "1" }
+      ],
+      "expected_answer": { "integral_cos": "0.8414709848078965" },
+      "difficulty": 2,
+      "tags": ["integral", "definite_integral", "trigonometry"]
+    },
+    {
+      "id": "problem.int.exp_definite.1",
+      "title": { "ru": "Интеграл экспоненты на отрезке", "uk": "Інтеграл експоненти на відрізку", "en": "Integral of the exponential on an interval" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫ от 0 до 1 eˣ dx.",
+        "uk": "Обчисліть визначений інтеграл ∫ від 0 до 1 eˣ dx.",
+        "en": "Evaluate the definite integral of eˣ from 0 to 1."
+      },
+      "model": {
+        "problem_id": "problem-int-exp-definite-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "lo_val", "value": 0 },
+          { "symbol": "hi_val", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "integral_exp" }],
+        "equations": [],
+        "requested_outputs": ["integral_exp"]
+      },
+      "parameters": [
+        { "symbol": "lo_val", "label": { "ru": "Нижний предел", "uk": "Нижня межа", "en": "Lower limit" }, "min": "0", "max": "1", "step": "1" },
+        { "symbol": "hi_val", "label": { "ru": "Верхний предел", "uk": "Верхня межа", "en": "Upper limit" }, "min": "0", "max": "1", "step": "1" }
+      ],
+      "expected_answer": { "integral_exp": "1.718281828459045" },
+      "difficulty": 2,
+      "tags": ["integral", "definite_integral", "exponential"]
+    },
+    {
+      "id": "problem.int.inverse_definite.1",
+      "title": { "ru": "Интеграл 1/x на отрезке", "uk": "Інтеграл 1/x на відрізку", "en": "Integral of 1/x on an interval" },
+      "statement": {
+        "ru": "Вычислите определённый интеграл ∫ от 1 до 4 dx/x.",
+        "uk": "Обчисліть визначений інтеграл ∫ від 1 до 4 dx/x.",
+        "en": "Evaluate the definite integral of 1/x from 1 to 4."
+      },
+      "model": {
+        "problem_id": "problem-int-inverse-definite-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "lo_val", "value": 1 },
+          { "symbol": "hi_val", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "integral_ln" }],
+        "equations": [],
+        "requested_outputs": ["integral_ln"]
+      },
+      "parameters": [
+        { "symbol": "lo_val", "label": { "ru": "Нижний предел", "uk": "Нижня межа", "en": "Lower limit" }, "min": "1", "max": "2", "step": "1" },
+        { "symbol": "hi_val", "label": { "ru": "Верхний предел", "uk": "Верхня межа", "en": "Upper limit" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "integral_ln": "1.3862943611198906" },
+      "difficulty": 2,
+      "tags": ["integral", "definite_integral", "logarithm"]
+    },
+    {
+      "id": "problem.int.area_between_curves.1",
+      "title": { "ru": "Площадь между двумя прямыми", "uk": "Площа між двома прямими", "en": "Area between two lines" },
+      "statement": {
+        "ru": "Найдите площадь фигуры между прямыми y = 4x и y = x на отрезке 0 ≤ x ≤ 2.",
+        "uk": "Знайдіть площу фігури між прямими y = 4x та y = x на відрізку 0 ≤ x ≤ 2.",
+        "en": "Find the area between the lines y = 4x and y = x on the interval 0 ≤ x ≤ 2."
+      },
+      "model": {
+        "problem_id": "problem-int-area-between-curves-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_top", "value": 4 },
+          { "symbol": "coef_bottom", "value": 1 },
+          { "symbol": "lo_val", "value": 0 },
+          { "symbol": "hi_val", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "area_between" }],
+        "equations": [],
+        "requested_outputs": ["area_between"]
+      },
+      "parameters": [
+        { "symbol": "coef_top", "label": { "ru": "Коэффициент верхней прямой", "uk": "Коефіцієнт верхньої прямої", "en": "Upper line slope" }, "min": "3", "max": "6", "step": "1" },
+        { "symbol": "coef_bottom", "label": { "ru": "Коэффициент нижней прямой", "uk": "Коефіцієнт нижньої прямої", "en": "Lower line slope" }, "min": "1", "max": "2", "step": "1" },
+        { "symbol": "lo_val", "label": { "ru": "Нижний предел", "uk": "Нижня межа", "en": "Lower limit" }, "min": "0", "max": "1", "step": "1" },
+        { "symbol": "hi_val", "label": { "ru": "Верхний предел", "uk": "Верхня межа", "en": "Upper limit" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "area_between": "6" },
+      "difficulty": 2,
+      "tags": ["integral", "area", "application"]
+    },
+    {
+      "id": "problem.int.path_from_velocity.1",
+      "title": { "ru": "Путь как интеграл скорости", "uk": "Шлях як інтеграл швидкості", "en": "Distance as the integral of velocity" },
+      "statement": {
+        "ru": "Скорость тела меняется по закону v(t) = v₀ + a·t, где v₀ = 3 м/с, a = 2 м/с². Какой путь тело пройдёт за t = 4 с от начала движения?",
+        "uk": "Швидкість тіла змінюється за законом v(t) = v₀ + a·t, де v₀ = 3 м/с, a = 2 м/с². Який шлях тіло пройде за t = 4 с від початку руху?",
+        "en": "A body's velocity is v(t) = v₀ + a·t, with v₀ = 3 m/s and a = 2 m/s². What distance does it cover in t = 4 s from the start?"
+      },
+      "model": {
+        "problem_id": "problem-int-path-from-velocity-1",
+        "domain": "mathematics",
+        "topic": "integrals",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "v0", "value": 3 },
+          { "symbol": "accel_a", "value": 2 },
+          { "symbol": "point_t", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "path_s" }],
+        "equations": [],
+        "requested_outputs": ["path_s"]
+      },
+      "parameters": [
+        { "symbol": "v0", "label": { "ru": "Начальная скорость v₀", "uk": "Початкова швидкість v₀", "en": "Initial velocity v₀" }, "min": "0", "max": "5", "step": "1" },
+        { "symbol": "accel_a", "label": { "ru": "Ускорение a", "uk": "Прискорення a", "en": "Acceleration a" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "point_t", "label": { "ru": "Время t", "uk": "Час t", "en": "Time t" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "path_s": "28" },
+      "difficulty": 2,
+      "tags": ["integral", "physics_meaning", "kinematics"]
+    }
+  ]
+}

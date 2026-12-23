@@ -39,7 +39,7 @@ const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 31] = [
+const TOPIC_ORDER: [&str; 34] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
@@ -50,6 +50,9 @@ const TOPIC_ORDER: [&str; 31] = [
     "sequences",
     "trigonometry",
     "word_problems",
+    "derivatives",
+    "integrals",
+    "math_analysis",
     "kinematics",
     "dynamics",
     "conservation_laws",
@@ -298,6 +301,17 @@ fn topic_label(topic: &str) -> JsonValue {
             "ru": "Аналитическая геометрия",
             "uk": "Аналітична геометрія",
             "en": "Analytic geometry"
+        }),
+        "derivatives" => json!({
+            "ru": "Производные",
+            "uk": "Похідні",
+            "en": "Derivatives"
+        }),
+        "integrals" => json!({"ru": "Интегралы", "uk": "Інтеграли", "en": "Integrals"}),
+        "math_analysis" => json!({
+            "ru": "Начала анализа",
+            "uk": "Початки аналізу",
+            "en": "Introduction to analysis"
         }),
         other => json!({"ru": other, "uk": other, "en": other}),
     }
@@ -1518,14 +1532,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 50);
+        assert_eq!(packages.len(), 53);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 409);
+        assert_eq!(total, 433);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

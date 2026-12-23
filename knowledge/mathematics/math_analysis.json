@@ -1,0 +1,316 @@
+{
+  "package_id": "mathematics.math_analysis",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "math_analysis",
+  "source": "LUMEN mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.math_analysis.limit_ratio_infinity",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Предел отношения многочленов на бесконечности",
+      "description": "Если степени числителя и знаменателя равны, lim x→∞ (a·xⁿ)/(b·xⁿ) = a/b.",
+      "inputs": [
+        { "symbol": "lead_num", "type": "scalar", "description": "Старший коэффициент числителя" },
+        { "symbol": "lead_den", "type": "scalar", "description": "Старший коэффициент знаменателя" }
+      ],
+      "outputs": [
+        { "symbol": "lim_inf", "type": "scalar", "description": "Предел на бесконечности" }
+      ],
+      "expression": "lim_inf = lead_num / lead_den",
+      "preconditions": ["lead_num > 0", "lead_den > 0"],
+      "constraints": ["lim_inf != 0"],
+      "inverse_forms": ["lead_num = lim_inf * lead_den", "lead_den = lead_num / lim_inf"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.limit_ratio_infinity",
+      "explanation_data": { "rule": "lim_inf = lead_num / lead_den" },
+      "golden_examples": [
+        { "name": "6/2", "inputs": { "lead_num": 6, "lead_den": 2 }, "expected": { "lim_inf": 3 } },
+        { "name": "5/4", "inputs": { "lead_num": 5, "lead_den": 4 }, "expected": { "lim_inf": 1.25 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.limit_difference_squares",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Предел отношения разности квадратов",
+      "description": "lim x→a (x² − a²)/(x − a) = 2a — раскрытие неопределённости 0/0 сокращением.",
+      "inputs": [
+        { "symbol": "limit_a", "type": "scalar", "description": "Точка предела a" }
+      ],
+      "outputs": [
+        { "symbol": "lim_sq", "type": "scalar", "description": "Значение предела" }
+      ],
+      "expression": "lim_sq = 2 * limit_a",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["limit_a = lim_sq * 0.5"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.limit_difference_squares",
+      "explanation_data": { "rule": "lim_sq = 2 * limit_a" },
+      "golden_examples": [
+        { "name": "a = 3", "inputs": { "limit_a": 3 }, "expected": { "lim_sq": 6 } },
+        { "name": "a = 0.5", "inputs": { "limit_a": 0.5 }, "expected": { "lim_sq": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.limit_first_remarkable",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Первый замечательный предел",
+      "description": "lim x→0 sin(k·x)/sin(m·x) = k/m — следствие первого замечательного предела.",
+      "inputs": [
+        { "symbol": "wave_k", "type": "scalar", "description": "Коэффициент k в числителе" },
+        { "symbol": "wave_m", "type": "scalar", "description": "Коэффициент m в знаменателе" }
+      ],
+      "outputs": [
+        { "symbol": "lim_sinc", "type": "scalar", "description": "Значение предела" }
+      ],
+      "expression": "lim_sinc = wave_k / wave_m",
+      "preconditions": ["wave_k > 0", "wave_m > 0"],
+      "constraints": ["lim_sinc != 0"],
+      "inverse_forms": ["wave_k = lim_sinc * wave_m", "wave_m = wave_k / lim_sinc"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.limit_first_remarkable",
+      "explanation_data": { "rule": "lim_sinc = wave_k / wave_m" },
+      "golden_examples": [
+        { "name": "k = 3, m = 2", "inputs": { "wave_k": 3, "wave_m": 2 }, "expected": { "lim_sinc": 1.5 } },
+        { "name": "k = 5, m = 1", "inputs": { "wave_k": 5, "wave_m": 1 }, "expected": { "lim_sinc": 5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.limit_second_remarkable",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Второй замечательный предел",
+      "description": "lim n→∞ (1 + k/n)^n = e^k — следствие второго замечательного предела.",
+      "inputs": [
+        { "symbol": "coef_k", "type": "scalar", "description": "Коэффициент k" }
+      ],
+      "outputs": [
+        { "symbol": "lim_exp", "type": "scalar", "description": "Значение предела" }
+      ],
+      "expression": "lim_exp = exp(coef_k)",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["coef_k = ln(lim_exp)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.limit_second_remarkable",
+      "explanation_data": { "rule": "lim_exp = exp(coef_k)" },
+      "golden_examples": [
+        { "name": "k = 1", "inputs": { "coef_k": 1 }, "expected": { "lim_exp": 2.718281828459045 } },
+        { "name": "k = 2", "inputs": { "coef_k": 2 }, "expected": { "lim_exp": 7.38905609893065 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.horizontal_asymptote",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Горизонтальная асимптота",
+      "description": "Для y = (a·x + b)/(c·x + d) горизонтальная асимптота y = a/c.",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a при x в числителе" },
+        { "symbol": "coef_c", "type": "scalar", "description": "Коэффициент c при x в знаменателе" }
+      ],
+      "outputs": [
+        { "symbol": "asymptote_y", "type": "scalar", "description": "Уровень горизонтальной асимптоты" }
+      ],
+      "expression": "asymptote_y = coef_a / coef_c",
+      "preconditions": ["coef_a > 0", "coef_c > 0"],
+      "constraints": ["asymptote_y != 0"],
+      "inverse_forms": ["coef_a = asymptote_y * coef_c", "coef_c = coef_a / asymptote_y"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.horizontal_asymptote",
+      "explanation_data": { "rule": "asymptote_y = coef_a / coef_c" },
+      "golden_examples": [
+        { "name": "a = 6, c = 2", "inputs": { "coef_a": 6, "coef_c": 2 }, "expected": { "asymptote_y": 3 } },
+        { "name": "a = 3, c = 4", "inputs": { "coef_a": 3, "coef_c": 4 }, "expected": { "asymptote_y": 0.75 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.d_alembert_ratio",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Предел отношения соседних членов ряда (признак Даламбера)",
+      "description": "q = lim aₙ₊₁/aₙ; ряд сходится при q < 1 и расходится при q > 1.",
+      "inputs": [
+        { "symbol": "term_next", "type": "scalar", "description": "Следующий член aₙ₊₁" },
+        { "symbol": "term_current", "type": "scalar", "description": "Текущий член aₙ" }
+      ],
+      "outputs": [
+        { "symbol": "ratio_limit", "type": "scalar", "description": "Предел отношения q" }
+      ],
+      "expression": "ratio_limit = term_next / term_current",
+      "preconditions": ["term_next > 0", "term_current > 0"],
+      "constraints": ["term_current != 0", "ratio_limit != 0"],
+      "inverse_forms": ["term_next = ratio_limit * term_current", "term_current = term_next / ratio_limit"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.d_alembert_ratio",
+      "explanation_data": { "rule": "ratio_limit = term_next / term_current" },
+      "golden_examples": [
+        { "name": "aₙ₊₁ = 12, aₙ = 4", "inputs": { "term_next": 12, "term_current": 4 }, "expected": { "ratio_limit": 3 } },
+        { "name": "aₙ₊₁ = 3, aₙ = 6", "inputs": { "term_next": 3, "term_current": 6 }, "expected": { "ratio_limit": 0.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.convergence_radius",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Радиус сходимости степенного ряда",
+      "description": "R = 1/q, где q = lim |aₙ₊₁/aₙ| — радиус сходимости степенного ряда.",
+      "inputs": [
+        { "symbol": "ratio_limit", "type": "scalar", "description": "Предел отношения q" }
+      ],
+      "outputs": [
+        { "symbol": "radius_r", "type": "scalar", "description": "Радиус сходимости R" }
+      ],
+      "expression": "radius_r = 1 / ratio_limit",
+      "preconditions": ["ratio_limit > 0"],
+      "constraints": ["ratio_limit != 0", "radius_r != 0"],
+      "inverse_forms": ["ratio_limit = 1 / radius_r"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.convergence_radius",
+      "explanation_data": { "rule": "radius_r = 1 / ratio_limit" },
+      "golden_examples": [
+        { "name": "q = 0.5", "inputs": { "ratio_limit": 0.5 }, "expected": { "radius_r": 2 } },
+        { "name": "q = 0.25", "inputs": { "ratio_limit": 0.25 }, "expected": { "radius_r": 4 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.taylor_exp2",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Формула Тейлора для eˣ (до x²)",
+      "description": "eˣ ≈ 1 + x + x²/2 — приближение многочленом Тейлора степени 2.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x" }
+      ],
+      "outputs": [
+        { "symbol": "taylor_exp", "type": "scalar", "description": "Приближение eˣ" }
+      ],
+      "expression": "taylor_exp = 1 + point_x + point_x ^ 2 / 2",
+      "preconditions": ["point_x >= 0"],
+      "constraints": [],
+      "inverse_forms": ["point_x = 0 - 1 + sqrt(2 * taylor_exp - 1)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.taylor_exp2",
+      "explanation_data": { "rule": "taylor_exp = 1 + point_x + point_x ^ 2 / 2" },
+      "golden_examples": [
+        { "name": "x = 1", "inputs": { "point_x": 1 }, "expected": { "taylor_exp": 2.5 } },
+        { "name": "x = 0.5", "inputs": { "point_x": 0.5 }, "expected": { "taylor_exp": 1.625 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.taylor_sin_correction",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Поправка Тейлора для sin x",
+      "description": "sin x ≈ x − x³/6, то есть поправка к x равна x³/6.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x (радианы)" }
+      ],
+      "outputs": [
+        { "symbol": "taylor_corr", "type": "scalar", "description": "Поправка x³/6" }
+      ],
+      "expression": "taylor_corr = point_x ^ 3 / 6",
+      "preconditions": ["point_x >= 0"],
+      "constraints": [],
+      "inverse_forms": ["point_x = cbrt(6 * taylor_corr)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.taylor_sin_correction",
+      "explanation_data": { "rule": "taylor_corr = point_x ^ 3 / 6" },
+      "golden_examples": [
+        { "name": "x = 3", "inputs": { "point_x": 3 }, "expected": { "taylor_corr": 4.5 } },
+        { "name": "x = 6", "inputs": { "point_x": 6 }, "expected": { "taylor_corr": 36 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.math_analysis.taylor_cos2",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Формула Тейлора для cos x (до x²)",
+      "description": "cos x ≈ 1 − x²/2 — приближение многочленом Тейлора степени 2.",
+      "inputs": [
+        { "symbol": "point_x", "type": "scalar", "description": "Точка x (радианы)" }
+      ],
+      "outputs": [
+        { "symbol": "taylor_cos", "type": "scalar", "description": "Приближение cos x" }
+      ],
+      "expression": "taylor_cos = 1 - point_x ^ 2 / 2",
+      "preconditions": ["point_x >= 0"],
+      "constraints": [],
+      "inverse_forms": ["point_x = sqrt(2 * (1 - taylor_cos))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.math_analysis.taylor_cos2",
+      "explanation_data": { "rule": "taylor_cos = 1 - point_x ^ 2 / 2" },
+      "golden_examples": [
+        { "name": "x = 0", "inputs": { "point_x": 0 }, "expected": { "taylor_cos": 1 } },
+        { "name": "x = 1", "inputs": { "point_x": 1 }, "expected": { "taylor_cos": 0.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

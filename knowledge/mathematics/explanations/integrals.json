@@ -1,0 +1,670 @@
+{
+  "package_id": "mathematics.explanations.integrals",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "integrals",
+  "source": "LUMEN mathematics wave 6",
+  "templates": [
+    {
+      "key": "math.integrals.linear_0_b",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл a·x от 0 до b", "uk": "Інтеграл a·x від 0 до b", "en": "Integral of a·x from 0 to b" },
+      "short": {
+        "ru": "Первообразная a·x — это a·x²/2, поэтому ∫₀ᵇ a·x dx = a·b²/2.",
+        "uk": "Первісна a·x — це a·x²/2, тому ∫₀ᵇ a·x dx = a·b²/2.",
+        "en": "An antiderivative of a·x is a·x²/2, so ∫₀ᵇ a·x dx = a·b²/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл ∫₀ᵇ a·x dx: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл ∫₀ᵇ a·x dx: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral ∫₀ᵇ a·x dx: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "По формуле Ньютона—Лейбница ∫₀ᵇ a·x dx = F(b) − F(0), где F(x) = a·x²/2 — первообразная. При x = 0 она равна нулю, остаётся a·b²/2.",
+          "uk": "За формулою Ньютона—Лейбніца ∫₀ᵇ a·x dx = F(b) − F(0), де F(x) = a·x²/2 — первісна. При x = 0 вона дорівнює нулю, залишається a·b²/2.",
+          "en": "By the Newton—Leibniz formula ∫₀ᵇ a·x dx = F(b) − F(0), where F(x) = a·x²/2 is an antiderivative. At x = 0 it is zero, so a·b²/2 remains."
+        },
+        "formula": "integral_line = coef_a * upper_b ^ 2 / 2",
+        "substitution": "{coef_a} · {upper_b}² / 2 = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему площадь под прямой y = a·x равна a·b²/2.",
+          "uk": "Чому площа під прямою y = a·x дорівнює a·b²/2.",
+          "en": "Why the area under the line y = a·x is a·b²/2."
+        },
+        "micro_steps": [
+          { "ru": "График y = a·x от 0 до b — прямоугольный треугольник с катетами b и a·b.", "uk": "Графік y = a·x від 0 до b — прямокутний трикутник із катетами b та a·b.", "en": "The graph of y = a·x from 0 to b is a right triangle with legs b and a·b." },
+          { "ru": "Площадь треугольника: (1/2) · основание · высота = (1/2) · b · a·b = a·b²/2.", "uk": "Площа трикутника: (1/2) · основа · висота = (1/2) · b · a·b = a·b²/2.", "en": "The triangle area is (1/2) · base · height = (1/2) · b · a·b = a·b²/2." },
+          { "ru": "Подставляем числа: {coef_a} · {upper_b}² / 2 = {result_value}.", "uk": "Підставляємо числа: {coef_a} · {upper_b}² / 2 = {result_value}.", "en": "Plug in the numbers: {coef_a} · {upper_b}² / 2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл a·x от 0 до b — площадь треугольника под прямой: половина произведения основания b на высоту a·b.",
+          "uk": "Інтеграл a·x від 0 до b — площа трикутника під прямою: половина добутку основи b на висоту a·b.",
+          "en": "The integral of a·x from 0 to b is the area of the triangle under the line: half the product of base b and height a·b."
+        },
+        "why": {
+          "ru": "Степень x повышается на 1 и делится на новый показатель: ∫x dx = x²/2. Нижняя граница 0 даёт ноль, поэтому остаётся только значение в верхней границе.",
+          "uk": "Степінь x підвищується на 1 і ділиться на новий показник: ∫x dx = x²/2. Нижня межа 0 дає нуль, тому залишається лише значення у верхній межі.",
+          "en": "The power of x increases by one and is divided by the new exponent: ∫x dx = x²/2. The lower limit 0 contributes nothing, so only the upper-limit value remains."
+        },
+        "visual": {
+          "ru": "Под графиком прямой от 0 до b закрашен треугольник; его площадь и есть значение интеграла.",
+          "uk": "Під графіком прямої від 0 до b зафарбовано трикутник; його площа і є значення інтеграла.",
+          "en": "The region under the line from 0 to b is a shaded triangle; its area is the integral."
+        },
+        "dimension": {
+          "ru": "Если a — скорость, а x — время, то a·x — путь, а a·b²/2 — тоже путь: размерность сохраняется.",
+          "uk": "Якщо a — швидкість, а x — час, то a·x — шлях, а a·b²/2 — теж шлях: розмірність зберігається.",
+          "en": "If a is a speed and x is time, then a·x is a distance and a·b²/2 is also a distance: the dimension is consistent."
+        },
+        "reverse": {
+          "ru": "Обратно: если известен интеграл I, то коэффициент a = 2·I / b², а верхняя граница b = √(2·I / a).",
+          "uk": "Обернено: якщо відомий інтеграл I, то коефіцієнт a = 2·I / b², а верхня межа b = √(2·I / a).",
+          "en": "Reverse: given the integral I, the coefficient is a = 2·I / b² and the upper limit is b = √(2·I / a)."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.square_0_b",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл a·x² от 0 до b", "uk": "Інтеграл a·x² від 0 до b", "en": "Integral of a·x² from 0 to b" },
+      "short": {
+        "ru": "Первообразная a·x² — это a·x³/3, значит ∫₀ᵇ a·x² dx = a·b³/3.",
+        "uk": "Первісна a·x² — це a·x³/3, отже ∫₀ᵇ a·x² dx = a·b³/3.",
+        "en": "An antiderivative of a·x² is a·x³/3, so ∫₀ᵇ a·x² dx = a·b³/3."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл ∫₀ᵇ a·x² dx: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл ∫₀ᵇ a·x² dx: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral ∫₀ᵇ a·x² dx: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Повышаем степень на единицу: x² → x³/3. По Ньютону—Лейбницу подставляем b и 0: F(b) − F(0) = a·b³/3.",
+          "uk": "Підвищуємо степінь на одиницю: x² → x³/3. За Ньютоном—Лейбніцем підставляємо b і 0: F(b) − F(0) = a·b³/3.",
+          "en": "Raise the power by one: x² → x³/3. Newton—Leibniz gives F(b) − F(0) = a·b³/3."
+        },
+        "formula": "integral_sq = coef_a * upper_b ^ 3 / 3",
+        "substitution": "{coef_a} · {upper_b}³ / 3 = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда в интеграле квадрата берётся куб и деление на 3.",
+          "uk": "Звідки в інтегралі квадрата береться куб і ділення на 3.",
+          "en": "Where the cube and the division by 3 come from in the integral of a square."
+        },
+        "micro_steps": [
+          { "ru": "Ищем функцию, производная которой равна x². Это x³/3, потому что (x³/3)′ = x².", "uk": "Шукаємо функцію, похідна якої дорівнює x². Це x³/3, бо (x³/3)′ = x².", "en": "Look for a function whose derivative is x². That is x³/3, since (x³/3)′ = x²." },
+          { "ru": "Умножаем на коэффициент a: F(x) = a·x³/3.", "uk": "Множимо на коефіцієнт a: F(x) = a·x³/3.", "en": "Multiply by the coefficient a: F(x) = a·x³/3." },
+          { "ru": "Подставляем границы: F(b) − F(0) = {coef_a}·{upper_b}³/3 − 0 = {result_value}.", "uk": "Підставляємо межі: F(b) − F(0) = {coef_a}·{upper_b}³/3 − 0 = {result_value}.", "en": "Substitute the limits: F(b) − F(0) = {coef_a}·{upper_b}³/3 − 0 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл — площадь под параболой; для x² она растёт как куб границы и делится на 3.",
+          "uk": "Інтеграл — площа під параболою; для x² вона зростає як куб межі й ділиться на 3.",
+          "en": "The integral is the area under the parabola; for x² it grows like the cube of the limit and is divided by 3."
+        },
+        "why": {
+          "ru": "Интегрирование — обратная к дифференцированию операция: ищем функцию, у которой производная a·x². Это a·x³/3.",
+          "uk": "Інтегрування — операція, обернена до диференціювання: шукаємо функцію, похідна якої a·x². Це a·x³/3.",
+          "en": "Integration undoes differentiation: we need a function whose derivative is a·x², and that is a·x³/3."
+        },
+        "visual": {
+          "ru": "Криволинейная трапеция под y = a·x² шириной b: чем шире b, тем выше «стенка» кривой, поэтому площадь ∝ b³.",
+          "uk": "Криволінійна трапеція під y = a·x² завширшки b: чим ширше b, тим вищою стає крива, тому площа ∝ b³.",
+          "en": "The curved trapezoid under y = a·x² of width b: the wider b, the taller the curve gets, so the area scales as b³."
+        },
+        "dimension": {
+          "ru": "Если x — длина, а a — безразмерный, то интеграл a·x² dx имеет размерность длины в кубе: a·b³/3 — то же самое.",
+          "uk": "Якщо x — довжина, а a — безрозмірний, то інтеграл a·x² dx має розмірність довжини в кубі: a·b³/3 — те саме.",
+          "en": "If x is a length and a is dimensionless, then a·x² dx has dimension length cubed, and so does a·b³/3."
+        },
+        "reverse": {
+          "ru": "Обратно: по интегралу I находим a = 3·I / b³ или b = ∛(3·I / a).",
+          "uk": "Обернено: за інтегралом I знаходимо a = 3·I / b³ або b = ∛(3·I / a).",
+          "en": "Reverse: from the integral I we find a = 3·I / b³ or b = ∛(3·I / a)."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.sin_definite",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл синуса на отрезке", "uk": "Інтеграл синуса на відрізку", "en": "Integral of sine on an interval" },
+      "short": {
+        "ru": "Первообразная sin x — это −cos x, поэтому ∫ sin x dx = cos(lo) − cos(hi).",
+        "uk": "Первісна sin x — це −cos x, тому ∫ sin x dx = cos(lo) − cos(hi).",
+        "en": "An antiderivative of sin x is −cos x, so ∫ sin x dx = cos(lo) − cos(hi)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл синуса: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл синуса: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral of sine: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная cos x равна −sin x, значит первообразная sin x — это −cos x. По Ньютону—Лейбницу: (−cos hi) − (−cos lo) = cos lo − cos hi.",
+          "uk": "Похідна cos x дорівнює −sin x, отже первісна sin x — це −cos x. За Ньютоном—Лейбніцем: (−cos hi) − (−cos lo) = cos lo − cos hi.",
+          "en": "The derivative of cos x is −sin x, so an antiderivative of sin x is −cos x. Newton—Leibniz gives (−cos hi) − (−cos lo) = cos lo − cos hi."
+        },
+        "formula": "integral_sin = cos(lo_val) - cos(hi_val)",
+        "substitution": "cos({lo_val}) − cos({hi_val}) = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему перед косинусом появляется минус.",
+          "uk": "Чому перед косинусом з'являється мінус.",
+          "en": "Why a minus appears in front of the cosine."
+        },
+        "micro_steps": [
+          { "ru": "Проверяем производную: (−cos x)′ = −(−sin x) = sin x.", "uk": "Перевіряємо похідну: (−cos x)′ = −(−sin x) = sin x.", "en": "Check the derivative: (−cos x)′ = −(−sin x) = sin x." },
+          { "ru": "Подставляем верхнюю границу: −cos(hi), нижнюю: −cos(lo).", "uk": "Підставляємо верхню межу: −cos(hi), нижню: −cos(lo).", "en": "Plug in the upper limit: −cos(hi), and the lower one: −cos(lo)." },
+          { "ru": "Вычитаем: −cos(hi) − (−cos(lo)) = cos(lo) − cos(hi) = {result_value}.", "uk": "Віднімаємо: −cos(hi) − (−cos(lo)) = cos(lo) − cos(hi) = {result_value}.", "en": "Subtract: −cos(hi) − (−cos(lo)) = cos(lo) − cos(hi) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл синуса равен разности косинусов: косинус нижнего предела минус косинус верхнего.",
+          "uk": "Інтеграл синуса дорівнює різниці косинусів: косинус нижньої межі мінус косинус верхньої.",
+          "en": "The integral of sine is the difference of cosines: cosine of the lower limit minus cosine of the upper limit."
+        },
+        "why": {
+          "ru": "sin и cos связаны: производная косинуса — минус синус, поэтому при интегрировании синуса получается минус косинус.",
+          "uk": "sin і cos пов'язані: похідна косинуса — мінус синус, тому при інтегруванні синуса виходить мінус косинус.",
+          "en": "sin and cos are linked: the derivative of cosine is minus sine, so integrating sine yields minus cosine."
+        },
+        "visual": {
+          "ru": "На графике sin x площади выше оси положительны, ниже оси отрицательны; интеграл — их алгебраическая сумма.",
+          "uk": "На графіку sin x площі над віссю додатні, під віссю від'ємні; інтеграл — їх алгебраїчна сума.",
+          "en": "On the graph of sin x areas above the axis count positive and below the axis negative; the integral is their algebraic sum."
+        },
+        "reverse": {
+          "ru": "Обратно: зная интеграл I и нижний предел, верхний находим как hi = arccos(cos(lo) − I).",
+          "uk": "Обернено: знаючи інтеграл I і нижню межу, верхню знаходимо як hi = arccos(cos(lo) − I).",
+          "en": "Reverse: given the integral I and the lower limit, the upper limit is hi = arccos(cos(lo) − I)."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.cos_definite",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл косинуса на отрезке", "uk": "Інтеграл косинуса на відрізку", "en": "Integral of cosine on an interval" },
+      "short": {
+        "ru": "Первообразная cos x — это sin x, поэтому ∫ cos x dx = sin(hi) − sin(lo).",
+        "uk": "Первісна cos x — це sin x, тому ∫ cos x dx = sin(hi) − sin(lo).",
+        "en": "An antiderivative of cos x is sin x, so ∫ cos x dx = sin(hi) − sin(lo)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл косинуса: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл косинуса: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral of cosine: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная sin x равна cos x, значит первообразная cos x — это sin x. По Ньютону—Лейбницу: sin(hi) − sin(lo).",
+          "uk": "Похідна sin x дорівнює cos x, отже первісна cos x — це sin x. За Ньютоном—Лейбніцем: sin(hi) − sin(lo).",
+          "en": "The derivative of sin x is cos x, so an antiderivative of cos x is sin x. Newton—Leibniz gives sin(hi) − sin(lo)."
+        },
+        "formula": "integral_cos = sin(hi_val) - sin(lo_val)",
+        "substitution": "sin({hi_val}) − sin({lo_val}) = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему интеграл косинуса — это разность синусов без минуса.",
+          "uk": "Чому інтеграл косинуса — це різниця синусів без мінуса.",
+          "en": "Why the integral of cosine is a difference of sines with no minus sign."
+        },
+        "micro_steps": [
+          { "ru": "Проверяем: (sin x)′ = cos x — значит sin x подходит как первообразная.", "uk": "Перевіряємо: (sin x)′ = cos x — отже sin x підходить як первісна.", "en": "Check: (sin x)′ = cos x, so sin x is an antiderivative." },
+          { "ru": "Подставляем границы: F(hi) = sin(hi), F(lo) = sin(lo).", "uk": "Підставляємо межі: F(hi) = sin(hi), F(lo) = sin(lo).", "en": "Substitute the limits: F(hi) = sin(hi), F(lo) = sin(lo)." },
+          { "ru": "Вычитаем: sin(hi) − sin(lo) = {result_value}.", "uk": "Віднімаємо: sin(hi) − sin(lo) = {result_value}.", "en": "Subtract: sin(hi) − sin(lo) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл косинуса — это синус верхнего предела минус синус нижнего.",
+          "uk": "Інтеграл косинуса — це синус верхньої межі мінус синус нижньої.",
+          "en": "The integral of cosine is the sine of the upper limit minus the sine of the lower limit."
+        },
+        "why": {
+          "ru": "Косинус — производная синуса, поэтому при обратном действии (интегрировании) косинус даёт синус.",
+          "uk": "Косинус — похідна синуса, тому за оберненої дії (інтегрування) косинус дає синус.",
+          "en": "Cosine is the derivative of sine, so under the reverse operation (integration) cosine yields sine."
+        },
+        "visual": {
+          "ru": "Площадь под графиком cos x от lo до hi — это приращение синуса на этом отрезке.",
+          "uk": "Площа під графіком cos x від lo до hi — це приріст синуса на цьому відрізку.",
+          "en": "The area under cos x from lo to hi is the increment of sine over that interval."
+        },
+        "reverse": {
+          "ru": "Обратно: зная интеграл I, hi = arcsin(sin(lo) + I), а lo = arcsin(sin(hi) − I).",
+          "uk": "Обернено: знаючи інтеграл I, hi = arcsin(sin(lo) + I), а lo = arcsin(sin(hi) − I).",
+          "en": "Reverse: given the integral I, hi = arcsin(sin(lo) + I) and lo = arcsin(sin(hi) − I)."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.exp_definite",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл экспоненты на отрезке", "uk": "Інтеграл експоненти на відрізку", "en": "Integral of the exponential on an interval" },
+      "short": {
+        "ru": "Экспонента — первообразная самой себя, поэтому ∫ eˣ dx = e^hi − e^lo.",
+        "uk": "Експонента — первісна самої себе, тому ∫ eˣ dx = e^hi − e^lo.",
+        "en": "The exponential is its own antiderivative, so ∫ eˣ dx = e^hi − e^lo."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл экспоненты: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл експоненти: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral of the exponential: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная eˣ равна eˣ, значит первообразная тоже eˣ. По Ньютону—Лейбницу интеграл равен e^hi − e^lo.",
+          "uk": "Похідна eˣ дорівнює eˣ, отже первісна теж eˣ. За Ньютоном—Лейбніцем інтеграл дорівнює e^hi − e^lo.",
+          "en": "The derivative of eˣ is eˣ, so the antiderivative is eˣ as well. Newton—Leibniz gives e^hi − e^lo."
+        },
+        "formula": "integral_exp = exp(hi_val) - exp(lo_val)",
+        "substitution": "e^{hi_val} − e^{lo_val} = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему экспонента не меняется при интегрировании.",
+          "uk": "Чому експонента не змінюється при інтегруванні.",
+          "en": "Why the exponential stays the same under integration."
+        },
+        "micro_steps": [
+          { "ru": "Скорость роста eˣ в каждой точке равна самому значению eˣ — это её определение.", "uk": "Швидкість зростання eˣ у кожній точці дорівнює самому значенню eˣ — це її означення.", "en": "The growth rate of eˣ at every point equals eˣ itself — that is its definition." },
+          { "ru": "Значит, первообразная eˣ — тоже eˣ.", "uk": "Отже, первісна eˣ — теж eˣ.", "en": "Hence the antiderivative of eˣ is also eˣ." },
+          { "ru": "Подставляем границы: e^{hi} − e^{lo} = {result_value}.", "uk": "Підставляємо межі: e^{hi} − e^{lo} = {result_value}.", "en": "Substitute the limits: e^{hi} − e^{lo} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл экспоненты равен её приращению на отрезке: e в степени верхнего предела минус e в степени нижнего.",
+          "uk": "Інтеграл експоненти дорівнює її приросту на відрізку: e у степені верхньої межі мінус e у степені нижньої.",
+          "en": "The integral of the exponential is its increment over the interval: e to the upper limit minus e to the lower limit."
+        },
+        "why": {
+          "ru": "Интегрирование — поиск функции, производная которой равна eˣ. Подходит сама eˣ.",
+          "uk": "Інтегрування — пошук функції, похідна якої дорівнює eˣ. Підходить сама eˣ.",
+          "en": "Integration looks for a function whose derivative is eˣ. eˣ itself fits."
+        },
+        "visual": {
+          "ru": "Площадь под графиком eˣ от lo до hi: кривая стремительно растёт, поэтому верхняя граница вносит основной вклад.",
+          "uk": "Площа під графіком eˣ від lo до hi: крива стрімко зростає, тому верхня межа дає основний внесок.",
+          "en": "The area under eˣ from lo to hi: the curve grows fast, so the upper limit dominates."
+        },
+        "reverse": {
+          "ru": "Обратно: hi = ln(e^lo + I), lo = ln(e^hi − I), где I — известный интеграл.",
+          "uk": "Обернено: hi = ln(e^lo + I), lo = ln(e^hi − I), де I — відомий інтеграл.",
+          "en": "Reverse: hi = ln(e^lo + I) and lo = ln(e^hi − I), where I is the known integral."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.inverse_definite",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Интеграл 1/x на отрезке", "uk": "Інтеграл 1/x на відрізку", "en": "Integral of 1/x on an interval" },
+      "short": {
+        "ru": "Первообразная 1/x — это ln x, поэтому ∫ dx/x = ln(hi) − ln(lo).",
+        "uk": "Первісна 1/x — це ln x, тому ∫ dx/x = ln(hi) − ln(lo).",
+        "en": "An antiderivative of 1/x is ln x, so ∫ dx/x = ln(hi) − ln(lo)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл обратной пропорциональности: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл оберненої пропорційності: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral of 1/x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная ln x равна 1/x, значит первообразная 1/x — логарифм. Интеграл равен ln(hi) − ln(lo) = ln(hi/lo).",
+          "uk": "Похідна ln x дорівнює 1/x, отже первісна 1/x — логарифм. Інтеграл дорівнює ln(hi) − ln(lo) = ln(hi/lo).",
+          "en": "The derivative of ln x is 1/x, so the antiderivative of 1/x is the logarithm. The integral equals ln(hi) − ln(lo) = ln(hi/lo)."
+        },
+        "formula": "integral_ln = ln(hi_val) - ln(lo_val)",
+        "substitution": "ln({hi_val}) − ln({lo_val}) = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему интеграл 1/x — это логарифм, а не степенная функция.",
+          "uk": "Чому інтеграл 1/x — це логарифм, а не степенева функція.",
+          "en": "Why the integral of 1/x is a logarithm and not a power function."
+        },
+        "micro_steps": [
+          { "ru": "Для степеней ∫xⁿ dx = xⁿ⁺¹/(n+1), но при n = −1 деление на ноль невозможно.", "uk": "Для степенів ∫xⁿ dx = xⁿ⁺¹/(n+1), але при n = −1 ділення на нуль неможливе.", "en": "For powers ∫xⁿ dx = xⁿ⁺¹/(n+1), but at n = −1 we would divide by zero." },
+          { "ru": "Эту роль берёт логарифм: (ln x)′ = 1/x.", "uk": "Цю роль бере логарифм: (ln x)′ = 1/x.", "en": "The logarithm fills that role: (ln x)′ = 1/x." },
+          { "ru": "Поэтому интеграл равен ln(hi) − ln(lo) = {result_value}.", "uk": "Тому інтеграл дорівнює ln(hi) − ln(lo) = {result_value}.", "en": "So the integral is ln(hi) − ln(lo) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Интеграл от деления на x — это разность натуральных логарифмов на концах отрезка.",
+          "uk": "Інтеграл від ділення на x — це різниця натуральних логарифмів на кінцях відрізка.",
+          "en": "The integral of 1/x is the difference of natural logarithms at the interval ends."
+        },
+        "why": {
+          "ru": "1/x — производная логарифма, значит логарифм — первообразная 1/x.",
+          "uk": "1/x — похідна логарифма, отже логарифм — первісна 1/x.",
+          "en": "1/x is the derivative of the logarithm, so the logarithm is the antiderivative of 1/x."
+        },
+        "visual": {
+          "ru": "Площадь под гиперболой y = 1/x от lo до hi равна ln(hi/lo) — она зависит только от отношения границ.",
+          "uk": "Площа під гіперболою y = 1/x від lo до hi дорівнює ln(hi/lo) — вона залежить лише від відношення меж.",
+          "en": "The area under the hyperbola y = 1/x from lo to hi equals ln(hi/lo) — it depends only on the ratio of the limits."
+        },
+        "reverse": {
+          "ru": "Обратно: hi = lo·eᴵ, lo = hi·e⁻ᴵ для известного интеграла I.",
+          "uk": "Обернено: hi = lo·eᴵ, lo = hi·e⁻ᴵ для відомого інтеграла I.",
+          "en": "Reverse: hi = lo·eᴵ and lo = hi·e⁻ᴵ for a known integral I."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.newton_leibniz",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Формула Ньютона—Лейбница", "uk": "Формула Ньютона—Лейбніца", "en": "Newton—Leibniz formula" },
+      "short": {
+        "ru": "Определённый интеграл равен приращению первообразной: F(hi) − F(lo).",
+        "uk": "Визначений інтеграл дорівнює приросту первісної: F(hi) − F(lo).",
+        "en": "A definite integral is the increment of the antiderivative: F(hi) − F(lo)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определённый интеграл по первообразной: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначений інтеграл за первісною: {result_symbol} = {result_value}.",
+          "en": "Evaluate the definite integral via its antiderivative: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Если F — первообразная f, то площадь под графиком f от lo до hi равна разности значений F на концах: F(hi) − F(lo).",
+          "uk": "Якщо F — первісна f, то площа під графіком f від lo до hi дорівнює різниці значень F на кінцях: F(hi) − F(lo).",
+          "en": "If F is an antiderivative of f, the area under f from lo to hi equals the difference of F at the ends: F(hi) − F(lo)."
+        },
+        "formula": "integral_nl = antideriv_hi - antideriv_lo",
+        "substitution": "{antideriv_hi} − {antideriv_lo} = {result_value}",
+        "result": {
+          "ru": "Интеграл равен {result_value}.",
+          "uk": "Інтеграл дорівнює {result_value}.",
+          "en": "The integral equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему площадь под кривой — это просто разность двух значений.",
+          "uk": "Чому площа під кривою — це просто різниця двох значень.",
+          "en": "Why the area under a curve is just a difference of two values."
+        },
+        "micro_steps": [
+          { "ru": "Первообразная F(x) — это накопленная площадь от начала до x.", "uk": "Первісна F(x) — це накопичена площа від початку до x.", "en": "The antiderivative F(x) is the accumulated area from the start to x." },
+          { "ru": "Площадь от lo до hi — это прирост накопленной площади: F(hi) − F(lo).", "uk": "Площа від lo до hi — це приріст накопиченої площі: F(hi) − F(lo).", "en": "The area from lo to hi is the increment of the accumulated area: F(hi) − F(lo)." },
+          { "ru": "Подставляем значения: {antideriv_hi} − {antideriv_lo} = {result_value}.", "uk": "Підставляємо значення: {antideriv_hi} − {antideriv_lo} = {result_value}.", "en": "Substitute the values: {antideriv_hi} − {antideriv_lo} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Чтобы найти интеграл, берут первообразную и вычитают её значение в нижнем пределе из значения в верхнем.",
+          "uk": "Щоб знайти інтеграл, беруть первісну й віднімають її значення в нижній межі від значення у верхній.",
+          "en": "To find an integral, take the antiderivative and subtract its lower-limit value from its upper-limit value."
+        },
+        "why": {
+          "ru": "Это связь двух главных понятий анализа: дифференцирование (наклон) и интегрирование (площадь) — взаимно обратные операции.",
+          "uk": "Це зв'язок двох головних понять аналізу: диференціювання (нахил) та інтегрування (площа) — взаємно обернені операції.",
+          "en": "This links the two main ideas of calculus: differentiation (slope) and integration (area) are inverse operations."
+        },
+        "visual": {
+          "ru": "Приращение «высоты» графика первообразной на отрезке равно площади под графиком производной.",
+          "uk": "Приріст «висоти» графіка первісної на відрізку дорівнює площі під графіком похідної.",
+          "en": "The change in the height of the antiderivative graph over an interval equals the area under the derivative graph."
+        },
+        "reverse": {
+          "ru": "Обратно: зная интеграл I, можно найти F(hi) = I + F(lo) или F(lo) = F(hi) − I.",
+          "uk": "Обернено: знаючи інтеграл I, можна знайти F(hi) = I + F(lo) або F(lo) = F(hi) − I.",
+          "en": "Reverse: given the integral I, F(hi) = I + F(lo) or F(lo) = F(hi) − I."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.area_between_curves",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Площадь между двумя прямыми", "uk": "Площа між двома прямими", "en": "Area between two lines" },
+      "short": {
+        "ru": "Площадь между прямыми y = a·x и y = b·x на отрезке [lo, hi] равна (a − b)·(hi² − lo²)/2.",
+        "uk": "Площа між прямими y = a·x та y = b·x на відрізку [lo, hi] дорівнює (a − b)·(hi² − lo²)/2.",
+        "en": "The area between y = a·x and y = b·x on [lo, hi] is (a − b)·(hi² − lo²)/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим площадь между верхней и нижней прямыми: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо площу між верхньою та нижньою прямими: {result_symbol} = {result_value}.",
+          "en": "Find the area between the upper and lower lines: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Площадь между графиками — интеграл разности функций: ∫(top − bottom) dx. Разность прямых равна (top − bottom)·x, её первообразная — (top − bottom)·x²/2.",
+          "uk": "Площа між графіками — інтеграл різниці функцій: ∫(top − bottom) dx. Різниця прямих дорівнює (top − bottom)·x, її первісна — (top − bottom)·x²/2.",
+          "en": "The area between graphs is the integral of the difference: ∫(top − bottom) dx. The difference of the lines is (top − bottom)·x, whose antiderivative is (top − bottom)·x²/2."
+        },
+        "formula": "area_between = (coef_top - coef_bottom) * (hi_val ^ 2 - lo_val ^ 2) / 2",
+        "substitution": "({coef_top} − {coef_bottom}) · ({hi_val}² − {lo_val}²) / 2 = {result_value}",
+        "result": {
+          "ru": "Площадь равна {result_value}.",
+          "uk": "Площа дорівнює {result_value}.",
+          "en": "The area equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему площадь между прямыми — разность двух треугольных площадей.",
+          "uk": "Чому площа між прямими — різниця двох трикутних площ.",
+          "en": "Why the area between lines is the difference of two triangular areas."
+        },
+        "micro_steps": [
+          { "ru": "Вычитаем нижнюю функцию из верхней: y = (top − bottom)·x — снова прямая.", "uk": "Віднімаємо нижню функцію від верхньої: y = (top − bottom)·x — знову пряма.", "en": "Subtract the lower function from the upper: y = (top − bottom)·x — again a line." },
+          { "ru": "Площадь под ней на [lo, hi] равна интегралу (top − bottom)·x dx.", "uk": "Площа під нею на [lo, hi] дорівнює інтегралу (top − bottom)·x dx.", "en": "Its area on [lo, hi] is the integral of (top − bottom)·x dx." },
+          { "ru": "Первообразная — (top − bottom)·x²/2; подставляем границы и получаем {result_value}.", "uk": "Первісна — (top − bottom)·x²/2; підставляємо межі й отримуємо {result_value}.", "en": "The antiderivative is (top − bottom)·x²/2; plugging the limits gives {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Площадь между двумя прямыми — это площадь под графиком их разности, то есть снова площадь треугольника.",
+          "uk": "Площа між двома прямими — це площа під графіком їх різниці, тобто знову площа трикутника.",
+          "en": "The area between two lines is the area under their difference, which is again a triangle."
+        },
+        "why": {
+          "ru": "Верхняя функция больше нижней на всём отрезке, поэтому площадь — интеграл разности, а не сумма.",
+          "uk": "Верхня функція більша за нижню на всьому відрізку, тому площа — інтеграл різниці, а не сума.",
+          "en": "The upper function exceeds the lower one on the whole interval, so the area is the integral of the difference."
+        },
+        "visual": {
+          "ru": "Между двумя наклонными прямыми получается фигура с прямыми сторонами — трапеция; её и считаем.",
+          "uk": "Між двома похилими прямими утворюється фігура з прямими сторонами — трапеція; її й рахуємо.",
+          "en": "Between two slanted lines the region has straight sides — a trapezoid, which is what we compute."
+        },
+        "reverse": {
+          "ru": "Обратно: зная площадь S, разность коэффициентов top − bottom = 2S / (hi² − lo²).",
+          "uk": "Обернено: знаючи площу S, різниця коефіцієнтів top − bottom = 2S / (hi² − lo²).",
+          "en": "Reverse: given the area S, the difference of slopes is top − bottom = 2S / (hi² − lo²)."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.revolution_volume",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Объём тела вращения", "uk": "Об'єм тіла обертання", "en": "Volume of a solid of revolution" },
+      "short": {
+        "ru": "При вращении прямой y = k·x вокруг оси x получается конус: V = π·k²·b³/3.",
+        "uk": "При обертанні прямої y = k·x навколо осі x утворюється конус: V = π·k²·b³/3.",
+        "en": "Rotating the line y = k·x about the x-axis gives a cone: V = π·k²·b³/3."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим объём тела вращения: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо об'єм тіла обертання: {result_symbol} = {result_value}.",
+          "en": "Find the volume of the solid of revolution: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Объём вращения: V = π∫₀ᵇ (k·x)² dx = π·k²·x³/3 от 0 до b = π·k²·b³/3. Это совпадает с формулой объёма конуса: (1/3)·π·R²·H, где R = k·b, H = b.",
+          "uk": "Об'єм обертання: V = π∫₀ᵇ (k·x)² dx = π·k²·x³/3 від 0 до b = π·k²·b³/3. Це збігається з формулою об'єму конуса: (1/3)·π·R²·H, де R = k·b, H = b.",
+          "en": "Volume of revolution: V = π∫₀ᵇ (k·x)² dx = π·k²·x³/3 from 0 to b = π·k²·b³/3. This matches the cone formula: (1/3)·π·R²·H with R = k·b, H = b."
+        },
+        "formula": "volume_rev = pi * slope_k ^ 2 * upper_b ^ 3 / 3",
+        "substitution": "π · {slope_k}² · {upper_b}³ / 3 = {result_value}",
+        "result": {
+          "ru": "Объём равен {result_value}.",
+          "uk": "Об'єм дорівнює {result_value}.",
+          "en": "The volume equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему объём вращения считают через π∫y² dx.",
+          "uk": "Чому об'єм обертання рахують через π∫y² dx.",
+          "en": "Why the volume of revolution is π∫y² dx."
+        },
+        "micro_steps": [
+          { "ru": "Тонкий слой толщиной dx на высоте x — диск радиуса y = k·x.", "uk": "Тонкий шар товщиною dx на висоті x — диск радіуса y = k·x.", "en": "A thin slice of thickness dx at position x is a disk of radius y = k·x." },
+          { "ru": "Площа диска π·y² = π·k²·x², объём слоя π·k²·x² dx.", "uk": "Площа диска π·y² = π·k²·x², об'єм шару π·k²·x² dx.", "en": "The disk area is π·y² = π·k²·x², so the slice volume is π·k²·x² dx." },
+          { "ru": "Суммируем слои интегралом: π·k²·b³/3 = {result_value}.", "uk": "Підсумовуємо шари інтегралом: π·k²·b³/3 = {result_value}.", "en": "Sum the slices with an integral: π·k²·b³/3 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Вращение прямой вокруг оси даёт конус, а его объём — площадь основания на высоту, делённая на три.",
+          "uk": "Обертання прямої навколо осі дає конус, а його об'єм — площа основи на висоту, поділена на три.",
+          "en": "Rotating a line about an axis makes a cone, and its volume is base area times height divided by three."
+        },
+        "why": {
+          "ru": "Интегрирование складывает объёмы тонких дисков; формула π∫y² dx — именно это суммирование.",
+          "uk": "Інтегрування додає об'єми тонких дисків; формула π∫y² dx — саме це підсумовування.",
+          "en": "Integration adds up the volumes of thin disks; the formula π∫y² dx is exactly that sum."
+        },
+        "visual": {
+          "ru": "Конус с радиусом основания k·b и высотой b; при удвоении высоты объём растёт в 8 раз (куб).",
+          "uk": "Конус із радіусом основи k·b та висотою b; при подвоєнні висоти об'єм зростає у 8 разів (куб).",
+          "en": "A cone with base radius k·b and height b; doubling the height multiplies the volume by 8."
+        },
+        "dimension": {
+          "ru": "k безразмерен, b — длина, значит k²·b³ имеет размерность объёма (длина³) — формула корректна.",
+          "uk": "k безрозмірний, b — довжина, отже k²·b³ має розмірність об'єму (довжина³) — формула коректна.",
+          "en": "k is dimensionless and b is a length, so k²·b³ has the dimension of volume (length³) — the formula is consistent."
+        },
+        "reverse": {
+          "ru": "Обратно: k = √(3V/(π·b³)), b = ∛(3V/(π·k²)).",
+          "uk": "Обернено: k = √(3V/(π·b³)), b = ∛(3V/(π·k²)).",
+          "en": "Reverse: k = √(3V/(π·b³)) and b = ∛(3V/(π·k²))."
+        }
+      }
+    },
+    {
+      "key": "math.integrals.path_from_velocity",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Путь как интеграл скорости", "uk": "Шлях як інтеграл швидкості", "en": "Distance as the integral of velocity" },
+      "short": {
+        "ru": "При скорости v(t) = v₀ + a·t путь за время t равен v₀·t + a·t²/2.",
+        "uk": "За швидкості v(t) = v₀ + a·t шлях за час t дорівнює v₀·t + a·t²/2.",
+        "en": "With velocity v(t) = v₀ + a·t, the distance in time t is v₀·t + a·t²/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим путь по скорости и ускорению: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо шлях за швидкістю та прискоренням: {result_symbol} = {result_value}.",
+          "en": "Find the distance from velocity and acceleration: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Путь — интеграл скорости по времени: s = ∫₀ᵗ (v₀ + a·τ) dτ = v₀·t + a·t²/2. Каждое слагаемое получается интегрированием своей части скорости.",
+          "uk": "Шлях — інтеграл швидкості за часом: s = ∫₀ᵗ (v₀ + a·τ) dτ = v₀·t + a·t²/2. Кожен доданок отримується інтегруванням своєї частини швидкості.",
+          "en": "Distance is the integral of velocity over time: s = ∫₀ᵗ (v₀ + a·τ) dτ = v₀·t + a·t²/2."
+        },
+        "formula": "path_s = v0 * point_t + accel_a * point_t ^ 2 / 2",
+        "substitution": "{v0} · {point_t} + {accel_a} · {point_t}² / 2 = {result_value}",
+        "result": {
+          "ru": "Путь равен {result_value}.",
+          "uk": "Шлях дорівнює {result_value}.",
+          "en": "The distance equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда в формуле пути слагаемое a·t²/2.",
+          "uk": "Звідки у формулі шляху доданок a·t²/2.",
+          "en": "Where the a·t²/2 term in the distance formula comes from."
+        },
+        "micro_steps": [
+          { "ru": "При постоянной скорости v₀ путь равен v₀·t — площадь прямоугольника под графиком v(t).", "uk": "За сталої швидкості v₀ шлях дорівнює v₀·t — площа прямокутника під графіком v(t).", "en": "At constant speed v₀ the distance is v₀·t — the rectangle area under v(t)." },
+          { "ru": "Ускорение добавляет к скорости a·t: это треугольник площадью (1/2)·t·(a·t) = a·t²/2.", "uk": "Прискорення додає до швидкості a·t: це трикутник площею (1/2)·t·(a·t) = a·t²/2.", "en": "Acceleration adds a·t to the speed: a triangle of area (1/2)·t·(a·t) = a·t²/2." },
+          { "ru": "Складываем: v₀·t + a·t²/2 = {result_value}.", "uk": "Додаємо: v₀·t + a·t²/2 = {result_value}.", "en": "Add them: v₀·t + a·t²/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Путь — это площадь под графиком скорости: прямоугольник от начальной скорости плюс треугольник от ускорения.",
+          "uk": "Шлях — це площа під графіком швидкості: прямокутник від початкової швидкості плюс трикутник від прискорення.",
+          "en": "Distance is the area under the velocity graph: a rectangle from the initial speed plus a triangle from acceleration."
+        },
+        "why": {
+          "ru": "Скорость — производная пути, поэтому путь — первообразная скорости: обратная операция возвращает к s(t).",
+          "uk": "Швидкість — похідна шляху, тому шлях — первісна швидкості: обернена операція повертає до s(t).",
+          "en": "Velocity is the derivative of distance, so distance is the antiderivative of velocity."
+        },
+        "visual": {
+          "ru": "График v(t) — наклонная прямая от v₀; площадь под ней — трапеция, раскладывается на прямоугольник и треугольник.",
+          "uk": "Графік v(t) — похила пряма від v₀; площа під нею — трапеція, що розкладається на прямокутник і трикутник.",
+          "en": "The graph v(t) is a slanted line starting at v₀; the area under it is a trapezoid split into a rectangle and a triangle."
+        },
+        "dimension": {
+          "ru": "v₀·t — длина (скорость × время), a·t²/2 — тоже длина; размерности совпадают.",
+          "uk": "v₀·t — довжина (швидкість × час), a·t²/2 — теж довжина; розмірності збігаються.",
+          "en": "v₀·t is a length (speed × time) and a·t²/2 is also a length; the dimensions match."
+        },
+        "reverse": {
+          "ru": "Обратно: v₀ = (s − a·t²/2)/t, a = 2(s − v₀·t)/t².",
+          "uk": "Обернено: v₀ = (s − a·t²/2)/t, a = 2(s − v₀·t)/t².",
+          "en": "Reverse: v₀ = (s − a·t²/2)/t and a = 2(s − v₀·t)/t²."
+        }
+      }
+    }
+  ]
+}

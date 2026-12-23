@@ -1,0 +1,358 @@
+{
+  "package_id": "mathematics.integrals",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "integrals",
+  "source": "LUMEN mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.integrals.linear_0_b",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл a·x от 0 до b",
+      "description": "∫₀ᵇ a·x dx = a·b²/2 — площадь под прямой y = a·x на отрезке [0; b].",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "upper_b", "type": "scalar", "description": "Верхний предел b" }
+      ],
+      "outputs": [
+        { "symbol": "integral_line", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_line = coef_a * upper_b ^ 2 / 2",
+      "preconditions": ["coef_a > 0", "upper_b > 0"],
+      "constraints": ["upper_b != 0", "coef_a != 0"],
+      "inverse_forms": [
+        "coef_a = 2 * integral_line / upper_b ^ 2",
+        "upper_b = sqrt(2 * integral_line / coef_a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.linear_0_b",
+      "explanation_data": { "rule": "integral_line = coef_a * upper_b ^ 2 / 2" },
+      "golden_examples": [
+        { "name": "a = 3, b = 4", "inputs": { "coef_a": 3, "upper_b": 4 }, "expected": { "integral_line": 24 } },
+        { "name": "a = 2, b = 3", "inputs": { "coef_a": 2, "upper_b": 3 }, "expected": { "integral_line": 9 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.square_0_b",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл a·x² от 0 до b",
+      "description": "∫₀ᵇ a·x² dx = a·b³/3 — площадь под параболой y = a·x² на отрезке [0; b].",
+      "inputs": [
+        { "symbol": "coef_a", "type": "scalar", "description": "Коэффициент a" },
+        { "symbol": "upper_b", "type": "scalar", "description": "Верхний предел b" }
+      ],
+      "outputs": [
+        { "symbol": "integral_sq", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_sq = coef_a * upper_b ^ 3 / 3",
+      "preconditions": ["coef_a > 0", "upper_b > 0"],
+      "constraints": ["upper_b != 0", "coef_a != 0"],
+      "inverse_forms": [
+        "coef_a = 3 * integral_sq / upper_b ^ 3",
+        "upper_b = cbrt(3 * integral_sq / coef_a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.square_0_b",
+      "explanation_data": { "rule": "integral_sq = coef_a * upper_b ^ 3 / 3" },
+      "golden_examples": [
+        { "name": "a = 1, b = 3", "inputs": { "coef_a": 1, "upper_b": 3 }, "expected": { "integral_sq": 9 } },
+        { "name": "a = 2, b = 3", "inputs": { "coef_a": 2, "upper_b": 3 }, "expected": { "integral_sq": 18 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.sin_definite",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл sin x",
+      "description": "∫ sin x dx от lo до hi = cos(lo) − cos(hi).",
+      "inputs": [
+        { "symbol": "lo_val", "type": "scalar", "description": "Нижний предел" },
+        { "symbol": "hi_val", "type": "scalar", "description": "Верхний предел" }
+      ],
+      "outputs": [
+        { "symbol": "integral_sin", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_sin = cos(lo_val) - cos(hi_val)",
+      "preconditions": ["lo_val >= 0", "hi_val >= lo_val"],
+      "constraints": [],
+      "inverse_forms": [
+        "hi_val = acosd(cos(lo_val) - integral_sin) * 0.017453292519943295",
+        "lo_val = acosd(cos(hi_val) + integral_sin) * 0.017453292519943295"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.sin_definite",
+      "explanation_data": { "rule": "integral_sin = cos(lo_val) - cos(hi_val)" },
+      "golden_examples": [
+        { "name": "от 0 до 0", "inputs": { "lo_val": 0, "hi_val": 0 }, "expected": { "integral_sin": 0 } },
+        { "name": "от 0 до 1", "inputs": { "lo_val": 0, "hi_val": 1 }, "expected": { "integral_sin": 0.45969769413186023 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.cos_definite",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл cos x",
+      "description": "∫ cos x dx от lo до hi = sin(hi) − sin(lo).",
+      "inputs": [
+        { "symbol": "lo_val", "type": "scalar", "description": "Нижний предел" },
+        { "symbol": "hi_val", "type": "scalar", "description": "Верхний предел" }
+      ],
+      "outputs": [
+        { "symbol": "integral_cos", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_cos = sin(hi_val) - sin(lo_val)",
+      "preconditions": ["lo_val >= 0", "hi_val >= lo_val"],
+      "constraints": [],
+      "inverse_forms": [
+        "hi_val = asind(sin(lo_val) + integral_cos) * 0.017453292519943295",
+        "lo_val = asind(sin(hi_val) - integral_cos) * 0.017453292519943295"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.cos_definite",
+      "explanation_data": { "rule": "integral_cos = sin(hi_val) - sin(lo_val)" },
+      "golden_examples": [
+        { "name": "от 0 до 0", "inputs": { "lo_val": 0, "hi_val": 0 }, "expected": { "integral_cos": 0 } },
+        { "name": "от 0 до 1", "inputs": { "lo_val": 0, "hi_val": 1 }, "expected": { "integral_cos": 0.8414709848078965 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.exp_definite",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл eˣ",
+      "description": "∫ eˣ dx от lo до hi = e^hi − e^lo.",
+      "inputs": [
+        { "symbol": "lo_val", "type": "scalar", "description": "Нижний предел" },
+        { "symbol": "hi_val", "type": "scalar", "description": "Верхний предел" }
+      ],
+      "outputs": [
+        { "symbol": "integral_exp", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_exp = exp(hi_val) - exp(lo_val)",
+      "preconditions": ["lo_val >= 0", "hi_val >= lo_val"],
+      "constraints": [],
+      "inverse_forms": [
+        "hi_val = ln(exp(lo_val) + integral_exp)",
+        "lo_val = ln(exp(hi_val) - integral_exp)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.exp_definite",
+      "explanation_data": { "rule": "integral_exp = exp(hi_val) - exp(lo_val)" },
+      "golden_examples": [
+        { "name": "от 0 до 0", "inputs": { "lo_val": 0, "hi_val": 0 }, "expected": { "integral_exp": 0 } },
+        { "name": "от 0 до 1", "inputs": { "lo_val": 0, "hi_val": 1 }, "expected": { "integral_exp": 1.718281828459045 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.inverse_definite",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определённый интеграл 1/x",
+      "description": "∫ dx/x от lo до hi = ln(hi) − ln(lo).",
+      "inputs": [
+        { "symbol": "lo_val", "type": "scalar", "description": "Нижний предел" },
+        { "symbol": "hi_val", "type": "scalar", "description": "Верхний предел" }
+      ],
+      "outputs": [
+        { "symbol": "integral_ln", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_ln = ln(hi_val) - ln(lo_val)",
+      "preconditions": ["lo_val > 0", "hi_val > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "hi_val = exp(ln(lo_val) + integral_ln)",
+        "lo_val = exp(ln(hi_val) - integral_ln)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.inverse_definite",
+      "explanation_data": { "rule": "integral_ln = ln(hi_val) - ln(lo_val)" },
+      "golden_examples": [
+        { "name": "от 1 до 1", "inputs": { "lo_val": 1, "hi_val": 1 }, "expected": { "integral_ln": 0 } },
+        { "name": "от 1 до 4", "inputs": { "lo_val": 1, "hi_val": 4 }, "expected": { "integral_ln": 1.3862943611198906 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.newton_leibniz",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Формула Ньютона–Лейбница",
+      "description": "∫ f dx от a до b = F(b) − F(a), где F — первообразная.",
+      "inputs": [
+        { "symbol": "antideriv_hi", "type": "scalar", "description": "Первообразная в верхнем пределе F(b)" },
+        { "symbol": "antideriv_lo", "type": "scalar", "description": "Первообразная в нижнем пределе F(a)" }
+      ],
+      "outputs": [
+        { "symbol": "integral_nl", "type": "scalar", "description": "Значение интеграла" }
+      ],
+      "expression": "integral_nl = antideriv_hi - antideriv_lo",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "antideriv_hi = integral_nl + antideriv_lo",
+        "antideriv_lo = antideriv_hi - integral_nl"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.newton_leibniz",
+      "explanation_data": { "rule": "integral_nl = antideriv_hi - antideriv_lo" },
+      "golden_examples": [
+        { "name": "F(b) = 5, F(a) = 2", "inputs": { "antideriv_hi": 5, "antideriv_lo": 2 }, "expected": { "integral_nl": 3 } },
+        { "name": "F(b) = 10, F(a) = 3", "inputs": { "antideriv_hi": 10, "antideriv_lo": 3 }, "expected": { "integral_nl": 7 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.area_between_curves",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Площадь между кривыми",
+      "description": "Площадь между y = top·x и y = bottom·x на [lo; hi]: S = (top − bottom)·(hi² − lo²)/2.",
+      "inputs": [
+        { "symbol": "coef_top", "type": "scalar", "description": "Коэффициент верхней прямой" },
+        { "symbol": "coef_bottom", "type": "scalar", "description": "Коэффициент нижней прямой" },
+        { "symbol": "lo_val", "type": "scalar", "description": "Нижняя граница" },
+        { "symbol": "hi_val", "type": "scalar", "description": "Верхняя граница" }
+      ],
+      "outputs": [
+        { "symbol": "area_between", "type": "scalar", "description": "Площадь между кривыми" }
+      ],
+      "expression": "area_between = (coef_top - coef_bottom) * (hi_val ^ 2 - lo_val ^ 2) / 2",
+      "preconditions": ["coef_top > coef_bottom", "lo_val >= 0", "hi_val > lo_val"],
+      "constraints": ["hi_val ^ 2 - lo_val ^ 2 != 0", "coef_top - coef_bottom != 0", "hi_val != lo_val"],
+      "inverse_forms": [
+        "coef_top = 2 * area_between / (hi_val ^ 2 - lo_val ^ 2) + coef_bottom",
+        "coef_bottom = coef_top - 2 * area_between / (hi_val ^ 2 - lo_val ^ 2)",
+        "hi_val = sqrt(lo_val ^ 2 + 2 * area_between / (coef_top - coef_bottom))",
+        "lo_val = sqrt(hi_val ^ 2 - 2 * area_between / (coef_top - coef_bottom))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.area_between_curves",
+      "explanation_data": { "rule": "area_between = (coef_top - coef_bottom) * (hi_val ^ 2 - lo_val ^ 2) / 2" },
+      "golden_examples": [
+        { "name": "top = 4, bottom = 1, от 0 до 2", "inputs": { "coef_top": 4, "coef_bottom": 1, "lo_val": 0, "hi_val": 2 }, "expected": { "area_between": 6 } },
+        { "name": "top = 3, bottom = 1, от 1 до 2", "inputs": { "coef_top": 3, "coef_bottom": 1, "lo_val": 1, "hi_val": 2 }, "expected": { "area_between": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.revolution_volume",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объём тела вращения",
+      "description": "Вращение y = k·x вокруг оси Ox на [0; b]: V = π·k²·b³/3.",
+      "inputs": [
+        { "symbol": "slope_k", "type": "scalar", "description": "Коэффициент k" },
+        { "symbol": "upper_b", "type": "scalar", "description": "Верхний предел b" }
+      ],
+      "outputs": [
+        { "symbol": "volume_rev", "type": "scalar", "description": "Объём тела вращения" }
+      ],
+      "expression": "volume_rev = pi * slope_k ^ 2 * upper_b ^ 3 / 3",
+      "preconditions": ["slope_k > 0", "upper_b > 0"],
+      "constraints": ["upper_b != 0", "slope_k != 0"],
+      "inverse_forms": [
+        "slope_k = sqrt(3 * volume_rev / (pi * upper_b ^ 3))",
+        "upper_b = cbrt(3 * volume_rev / (pi * slope_k ^ 2))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.revolution_volume",
+      "explanation_data": { "rule": "volume_rev = pi * slope_k ^ 2 * upper_b ^ 3 / 3" },
+      "golden_examples": [
+        { "name": "k = 1, b = 3", "inputs": { "slope_k": 1, "upper_b": 3 }, "expected": { "volume_rev": 28.274333882308138 } },
+        { "name": "k = 2, b = 3", "inputs": { "slope_k": 2, "upper_b": 3 }, "expected": { "volume_rev": 113.09733552923255 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.integrals.path_from_velocity",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "integrals",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Путь как интеграл от скорости",
+      "description": "При v(t) = v₀ + a·t путь за время t равен s = v₀·t + a·t²/2.",
+      "inputs": [
+        { "symbol": "v0", "type": "scalar", "description": "Начальная скорость v₀" },
+        { "symbol": "accel_a", "type": "scalar", "description": "Ускорение a" },
+        { "symbol": "point_t", "type": "scalar", "description": "Время t" }
+      ],
+      "outputs": [
+        { "symbol": "path_s", "type": "scalar", "description": "Пройденный путь s" }
+      ],
+      "expression": "path_s = v0 * point_t + accel_a * point_t ^ 2 / 2",
+      "preconditions": ["accel_a > 0", "point_t > 0"],
+      "constraints": ["point_t != 0", "accel_a != 0"],
+      "inverse_forms": [
+        "v0 = (path_s - accel_a * point_t ^ 2 / 2) / point_t",
+        "accel_a = 2 * (path_s - v0 * point_t) / point_t ^ 2",
+        "point_t = (0 - v0 + sqrt(v0 ^ 2 + 2 * accel_a * path_s)) / accel_a"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.integrals.path_from_velocity",
+      "explanation_data": { "rule": "path_s = v0 * point_t + accel_a * point_t ^ 2 / 2" },
+      "golden_examples": [
+        { "name": "v₀ = 3, a = 2, t = 4", "inputs": { "v0": 3, "accel_a": 2, "point_t": 4 }, "expected": { "path_s": 28 } },
+        { "name": "v₀ = 0, a = 4, t = 5", "inputs": { "v0": 0, "accel_a": 4, "point_t": 5 }, "expected": { "path_s": 50 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 6",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

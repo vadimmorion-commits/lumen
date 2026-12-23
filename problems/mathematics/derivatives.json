@@ -1,0 +1,257 @@
+{
+  "package_id": "mathematics.derivatives.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "derivatives",
+  "source": "LUMEN problem corpus, mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.deriv.square_value.1",
+      "title": { "ru": "Производная квадратичной функции в точке", "uk": "Похідна квадратичної функції у точці", "en": "Derivative of a quadratic function at a point" },
+      "statement": {
+        "ru": "Найдите значение производной функции y = 3·x² в точке x = 4.",
+        "uk": "Знайдіть значення похідної функції y = 3·x² у точці x = 4.",
+        "en": "Find the value of the derivative of y = 3·x² at x = 4."
+      },
+      "model": {
+        "problem_id": "problem-deriv-square-value-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 3 },
+          { "symbol": "point_x", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "df_sq" }],
+        "equations": [],
+        "requested_outputs": ["df_sq"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "1", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "df_sq": "24" },
+      "difficulty": 1,
+      "tags": ["derivative", "power_rule", "polynomial"]
+    },
+    {
+      "id": "problem.deriv.cube_value.1",
+      "title": { "ru": "Производная кубической функции в точке", "uk": "Похідна кубічної функції у точці", "en": "Derivative of a cubic function at a point" },
+      "statement": {
+        "ru": "Найдите значение производной функции y = 2·x³ в точке x = 3.",
+        "uk": "Знайдіть значення похідної функції y = 2·x³ у точці x = 3.",
+        "en": "Find the value of the derivative of y = 2·x³ at x = 3."
+      },
+      "model": {
+        "problem_id": "problem-deriv-cube-value-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 2 },
+          { "symbol": "point_x", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "df_cube" }],
+        "equations": [],
+        "requested_outputs": ["df_cube"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "df_cube": "54" },
+      "difficulty": 1,
+      "tags": ["derivative", "power_rule", "polynomial"]
+    },
+    {
+      "id": "problem.deriv.sqrt_power_value.1",
+      "title": { "ru": "Производная корня", "uk": "Похідна кореня", "en": "Derivative of a square root" },
+      "statement": {
+        "ru": "Найдите значение производной функции y = 4·√x в точке x = 4.",
+        "uk": "Знайдіть значення похідної функції y = 4·√x у точці x = 4.",
+        "en": "Find the value of the derivative of y = 4·√x at x = 4."
+      },
+      "model": {
+        "problem_id": "problem-deriv-sqrt-power-value-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 4 },
+          { "symbol": "point_x", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "df_sqrt" }],
+        "equations": [],
+        "requested_outputs": ["df_sqrt"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Coefficient a" }, "min": "1", "max": "8", "step": "1" },
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "1", "max": "9", "step": "1" }
+      ],
+      "expected_answer": { "df_sqrt": "1" },
+      "difficulty": 2,
+      "tags": ["derivative", "power_rule", "radical"]
+    },
+    {
+      "id": "problem.deriv.sin_value.1",
+      "title": { "ru": "Производная синуса в точке", "uk": "Похідна синуса у точці", "en": "Derivative of sine at a point" },
+      "statement": {
+        "ru": "Найдите значение производной функции y = sin x в точке x = 0,5 (в радианах).",
+        "uk": "Знайдіть значення похідної функції y = sin x у точці x = 0,5 (у радіанах).",
+        "en": "Find the value of the derivative of y = sin x at x = 0.5 (radians)."
+      },
+      "model": {
+        "problem_id": "problem-deriv-sin-value-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "angle_x", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "df_sin" }],
+        "equations": [],
+        "requested_outputs": ["df_sin"]
+      },
+      "parameters": [
+        { "symbol": "angle_x", "label": { "ru": "Угол x, рад", "uk": "Кут x, рад", "en": "Angle x, rad" }, "min": "0", "max": "1", "step": "0.1" }
+      ],
+      "expected_answer": { "df_sin": "0.8775825618903728" },
+      "difficulty": 2,
+      "tags": ["derivative", "trigonometry"]
+    },
+    {
+      "id": "problem.deriv.ln_value.1",
+      "title": { "ru": "Производная натурального логарифма", "uk": "Похідна натурального логарифма", "en": "Derivative of the natural logarithm" },
+      "statement": {
+        "ru": "Найдите значение производной функции y = ln x в точке x = 2.",
+        "uk": "Знайдіть значення похідної функції y = ln x у точці x = 2.",
+        "en": "Find the value of the derivative of y = ln x at x = 2."
+      },
+      "model": {
+        "problem_id": "problem-deriv-ln-value-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "point_x", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "df_ln" }],
+        "equations": [],
+        "requested_outputs": ["df_ln"]
+      },
+      "parameters": [
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "1", "max": "8", "step": "1" }
+      ],
+      "expected_answer": { "df_ln": "0.5" },
+      "difficulty": 2,
+      "tags": ["derivative", "logarithm"]
+    },
+    {
+      "id": "problem.deriv.product_rule.1",
+      "title": { "ru": "Производная произведения", "uk": "Похідна добутку", "en": "Derivative of a product" },
+      "statement": {
+        "ru": "В точке x₀ значения функций равны f = 2, g = 3, а их производные f′ = 5, g′ = 4. Найдите производную произведения f·g в этой точке.",
+        "uk": "У точці x₀ значення функцій дорівнюють f = 2, g = 3, а їхні похідні f′ = 5, g′ = 4. Знайдіть похідну добутку f·g у цій точці.",
+        "en": "At x₀ the functions have values f = 2, g = 3 and derivatives f′ = 5, g′ = 4. Find the derivative of the product f·g at that point."
+      },
+      "model": {
+        "problem_id": "problem-deriv-product-rule-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "f_val", "value": 2 },
+          { "symbol": "g_val", "value": 3 },
+          { "symbol": "f_deriv", "value": 5 },
+          { "symbol": "g_deriv", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "df_prod" }],
+        "equations": [],
+        "requested_outputs": ["df_prod"]
+      },
+      "parameters": [
+        { "symbol": "f_val", "label": { "ru": "Значение f", "uk": "Значення f", "en": "Value f" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "g_val", "label": { "ru": "Значение g", "uk": "Значення g", "en": "Value g" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "f_deriv", "label": { "ru": "Производная f′", "uk": "Похідна f′", "en": "Derivative f′" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "g_deriv", "label": { "ru": "Производная g′", "uk": "Похідна g′", "en": "Derivative g′" }, "min": "1", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "df_prod": "23" },
+      "difficulty": 2,
+      "tags": ["derivative", "product_rule"]
+    },
+    {
+      "id": "problem.deriv.tangent_line.1",
+      "title": { "ru": "Уравнение касательной: значение в точке", "uk": "Рівняння дотичної: значення у точці", "en": "Tangent line: value at a point" },
+      "statement": {
+        "ru": "К графику функции y = f(x) в точке x₀ = 1 проведена касательная. Известно, что f(1) = 2 и f′(1) = 4. Найдите ординату точки касательной с абсциссой x = 3.",
+        "uk": "До графіка функції y = f(x) у точці x₀ = 1 проведено дотичну. Відомо, що f(1) = 2 і f′(1) = 4. Знайдіть ординату точки дотичної з абсцисою x = 3.",
+        "en": "A tangent line touches y = f(x) at x₀ = 1, where f(1) = 2 and f′(1) = 4. Find the y-coordinate of the tangent line at x = 3."
+      },
+      "model": {
+        "problem_id": "problem-deriv-tangent-line-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "point_x", "value": 3 },
+          { "symbol": "base_x0", "value": 1 },
+          { "symbol": "f_x0", "value": 2 },
+          { "symbol": "f_deriv_x0", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "tangent_y" }],
+        "equations": [],
+        "requested_outputs": ["tangent_y"]
+      },
+      "parameters": [
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "2", "max": "5", "step": "1" },
+        { "symbol": "base_x0", "label": { "ru": "Точка касания x₀", "uk": "Точка дотику x₀", "en": "Tangency point x₀" }, "min": "0", "max": "1", "step": "1" },
+        { "symbol": "f_x0", "label": { "ru": "Значение f(x₀)", "uk": "Значення f(x₀)", "en": "Value f(x₀)" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "f_deriv_x0", "label": { "ru": "Наклон f′(x₀)", "uk": "Нахил f′(x₀)", "en": "Slope f′(x₀)" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "tangent_y": "10" },
+      "difficulty": 2,
+      "tags": ["derivative", "tangent_line", "geometry_of_derivative"]
+    },
+    {
+      "id": "problem.deriv.velocity_meaning.1",
+      "title": { "ru": "Физический смысл производной: скорость", "uk": "Фізичний зміст похідної: швидкість", "en": "Physical meaning of the derivative: velocity" },
+      "statement": {
+        "ru": "Тело движется прямолинейно со скоростью v(t) = v₀ + a·t, где v₀ = 2 м/с, a = 3 м/с². Найдите скорость тела в момент t = 4 с.",
+        "uk": "Тіло рухається прямолінійно зі швидкістю v(t) = v₀ + a·t, де v₀ = 2 м/с, a = 3 м/с². Знайдіть швидкість тіла в момент t = 4 с.",
+        "en": "A body moves along a straight line with velocity v(t) = v₀ + a·t, where v₀ = 2 m/s and a = 3 m/s². Find the velocity at t = 4 s."
+      },
+      "model": {
+        "problem_id": "problem-deriv-velocity-meaning-1",
+        "domain": "mathematics",
+        "topic": "derivatives",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "v0", "value": 2 },
+          { "symbol": "accel_a", "value": 3 },
+          { "symbol": "point_t", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "vel_v" }],
+        "equations": [],
+        "requested_outputs": ["vel_v"]
+      },
+      "parameters": [
+        { "symbol": "v0", "label": { "ru": "Начальная скорость v₀", "uk": "Початкова швидкість v₀", "en": "Initial velocity v₀" }, "min": "0", "max": "5", "step": "1" },
+        { "symbol": "accel_a", "label": { "ru": "Ускорение a", "uk": "Прискорення a", "en": "Acceleration a" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "point_t", "label": { "ru": "Время t", "uk": "Час t", "en": "Time t" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "vel_v": "14" },
+      "difficulty": 2,
+      "tags": ["derivative", "physics_meaning", "kinematics"]
+    }
+  ]
+}

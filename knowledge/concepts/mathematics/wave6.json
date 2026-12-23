@@ -1,0 +1,374 @@
+{
+  "package_id": "mathematics.concepts.wave6",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 6",
+  "concepts": [
+    {
+      "id": "mathematics.concept.derivative_definition",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная функции", "uk": "Похідна функції", "en": "Derivative of a function" },
+      "definition": {
+        "ru": "Производная f′(x) — скорость изменения функции в точке: предел отношения приращения функции к приращению аргумента. Геометрически это угловой коэффициент касательной к графику в этой точке.",
+        "uk": "Похідна f′(x) — швидкість зміни функції у точці: границя відношення приросту функції до приросту аргументу. Геометрично це кутовий коефіцієнт дотичної до графіка у цій точці.",
+        "en": "The derivative f′(x) is the rate of change of a function at a point: the limit of the increment ratio. Geometrically it is the slope of the tangent line at that point."
+      },
+      "examples": [
+        {
+          "ru": "Для y = 3x² производная равна 6x; в точке x = 4: f′(4) = 24.",
+          "uk": "Для y = 3x² похідна дорівнює 6x; у точці x = 4: f′(4) = 24.",
+          "en": "For y = 3x² the derivative is 6x; at x = 4: f′(4) = 24."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.quadratic_function_value"],
+      "related": ["mathematics.concept.derivative_power_rule", "mathematics.concept.line_slope"],
+      "rule_ids": ["mathematics.derivatives.linear_value"],
+      "angles": {
+        "plain": {
+          "ru": "Производная показывает, насколько быстро меняется функция в данный момент.",
+          "uk": "Похідна показує, наскільки швидко змінюється функція в цей момент.",
+          "en": "The derivative tells how fast a function changes at a given moment."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.derivative_power_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная степенной функции", "uk": "Похідна степеневої функції", "en": "Derivative of a power function" },
+      "definition": {
+        "ru": "Для y = a·xⁿ производная равна a·n·xⁿ⁻¹. В частности, (x)′ = 1, (x²)′ = 2x, (x³)′ = 3x², (√x)′ = 1/(2√x), (1/x)′ = −1/x².",
+        "uk": "Для y = a·xⁿ похідна дорівнює a·n·xⁿ⁻¹. Зокрема, (x)′ = 1, (x²)′ = 2x, (x³)′ = 3x², (√x)′ = 1/(2√x), (1/x)′ = −1/x².",
+        "en": "For y = a·xⁿ the derivative is a·n·xⁿ⁻¹. In particular, (x)′ = 1, (x²)′ = 2x, (x³)′ = 3x², (√x)′ = 1/(2√x), (1/x)′ = −1/x²."
+      },
+      "examples": [
+        {
+          "ru": "(2x³)′ = 6x²; при x = 3: 6·9 = 54.",
+          "uk": "(2x³)′ = 6x²; при x = 3: 6·9 = 54.",
+          "en": "(2x³)′ = 6x²; at x = 3: 6·9 = 54."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.derivative_exp_log_rule"],
+      "rule_ids": ["mathematics.derivatives.square_value", "mathematics.derivatives.cube_value", "mathematics.derivatives.inverse_power_value", "mathematics.derivatives.sqrt_power_value"],
+      "angles": {
+        "plain": {
+          "ru": "Степень уходит вперёд коэффициентом, а сама степень уменьшается на единицу.",
+          "uk": "Степінь виходить уперед коефіцієнтом, а сам степінь зменшується на одиницю.",
+          "en": "Bring the power down as a factor and decrease the power by one."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.derivative_trig_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производные синуса и косинуса", "uk": "Похідні синуса і косинуса", "en": "Derivatives of sine and cosine" },
+      "definition": {
+        "ru": "(sin x)′ = cos x, (cos x)′ = −sin x. Аргумент при дифференцировании берётся в радианах.",
+        "uk": "(sin x)′ = cos x, (cos x)′ = −sin x. Аргумент при диференціюванні береться в радіанах.",
+        "en": "(sin x)′ = cos x and (cos x)′ = −sin x. The argument is in radians."
+      },
+      "examples": [
+        {
+          "ru": "(sin x)′ при x = 0 равно cos 0 = 1; (cos x)′ при x = 0 равно −sin 0 = 0.",
+          "uk": "(sin x)′ при x = 0 дорівнює cos 0 = 1; (cos x)′ при x = 0 дорівнює −sin 0 = 0.",
+          "en": "(sin x)′ at x = 0 is cos 0 = 1; (cos x)′ at x = 0 is −sin 0 = 0."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition", "mathematics.concept.trigonometric_ratios"],
+      "related": ["mathematics.concept.derivative_power_rule"],
+      "rule_ids": ["mathematics.derivatives.sin_value", "mathematics.derivatives.cos_value"],
+      "angles": {
+        "plain": {
+          "ru": "Синус переходит в косинус, а косинус — в минус синус.",
+          "uk": "Синус переходить у косинус, а косинус — у мінус синус.",
+          "en": "Sine turns into cosine, and cosine turns into minus sine."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.derivative_exp_log_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производные экспоненты и логарифма", "uk": "Похідні експоненти і логарифма", "en": "Derivatives of the exponential and logarithm" },
+      "definition": {
+        "ru": "(eˣ)′ = eˣ; (ln x)′ = 1/x при x > 0. Экспонента — единственная функция, равная своей производной.",
+        "uk": "(eˣ)′ = eˣ; (ln x)′ = 1/x при x > 0. Експонента — єдина функція, що дорівнює своїй похідній.",
+        "en": "(eˣ)′ = eˣ; (ln x)′ = 1/x for x > 0. The exponential is the only function equal to its own derivative."
+      },
+      "examples": [
+        {
+          "ru": "(eˣ)′ при x = 1 равно e ≈ 2.718; (ln x)′ при x = 2 равно 1/2 = 0.5.",
+          "uk": "(eˣ)′ при x = 1 дорівнює e ≈ 2.718; (ln x)′ при x = 2 дорівнює 1/2 = 0.5.",
+          "en": "(eˣ)′ at x = 1 is e ≈ 2.718; (ln x)′ at x = 2 is 1/2 = 0.5."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition", "mathematics.concept.logarithm_definition", "mathematics.concept.exponential_equation_solution"],
+      "related": ["mathematics.concept.derivative_power_rule"],
+      "rule_ids": ["mathematics.derivatives.exp_value", "mathematics.derivatives.ln_value"],
+      "angles": {
+        "plain": {
+          "ru": "Экспонента не меняется при дифференцировании, а логарифм даёт обратную величину 1/x.",
+          "uk": "Експонента не змінюється при диференціюванні, а логарифм дає обернену величину 1/x.",
+          "en": "The exponential stays the same under differentiation, while the logarithm gives the reciprocal 1/x."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.derivative_product_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Правила суммы, произведения и частного", "uk": "Правила суми, добутку і частки", "en": "Sum, product and quotient rules" },
+      "definition": {
+        "ru": "(f + g)′ = f′ + g′; (f·g)′ = f′·g + f·g′; (f/g)′ = (f′·g − f·g′)/g² при g ≠ 0.",
+        "uk": "(f + g)′ = f′ + g′; (f·g)′ = f′·g + f·g′; (f/g)′ = (f′·g − f·g′)/g² при g ≠ 0.",
+        "en": "(f + g)′ = f′ + g′; (f·g)′ = f′·g + f·g′; (f/g)′ = (f′·g − f·g′)/g² for g ≠ 0."
+      },
+      "examples": [
+        {
+          "ru": "f = 2, g = 3, f′ = 5, g′ = 4: (f·g)′ = 5·3 + 2·4 = 23.",
+          "uk": "f = 2, g = 3, f′ = 5, g′ = 4: (f·g)′ = 5·3 + 2·4 = 23.",
+          "en": "f = 2, g = 3, f′ = 5, g′ = 4: (f·g)′ = 5·3 + 2·4 = 23."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition"],
+      "related": ["mathematics.concept.derivative_power_rule", "mathematics.concept.chain_rule_concept"],
+      "rule_ids": ["mathematics.derivatives.sum_rule", "mathematics.derivatives.product_rule", "mathematics.derivatives.quotient_numerator", "mathematics.derivatives.quotient_value"],
+      "angles": {
+        "plain": {
+          "ru": "Произведение дифференцируют по очереди: производная первого на второй плюс первый на производную второго.",
+          "uk": "Добуток диференціюють по черзі: похідна першого на другий плюс перший на похідну другого.",
+          "en": "Differentiate a product in turn: derivative of the first times the second plus the first times the derivative of the second."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.chain_rule_concept",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная сложной функции и касательная", "uk": "Похідна складної функції та дотична", "en": "Chain rule and tangent line" },
+      "definition": {
+        "ru": "Производная сложной функции: (f(g(x)))′ = f′(g(x))·g′(x). Уравнение касательной в точке x₀: y = f(x₀) + f′(x₀)·(x − x₀).",
+        "uk": "Похідна складної функції: (f(g(x)))′ = f′(g(x))·g′(x). Рівняння дотичної у точці x₀: y = f(x₀) + f′(x₀)·(x − x₀).",
+        "en": "Chain rule: (f(g(x)))′ = f′(g(x))·g′(x). Tangent line at x₀: y = f(x₀) + f′(x₀)·(x − x₀)."
+      },
+      "examples": [
+        {
+          "ru": "f(1) = 2, f′(1) = 4: касательная y = 2 + 4(x − 1); при x = 3: y = 10.",
+          "uk": "f(1) = 2, f′(1) = 4: дотична y = 2 + 4(x − 1); при x = 3: y = 10.",
+          "en": "f(1) = 2, f′(1) = 4: tangent y = 2 + 4(x − 1); at x = 3: y = 10."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition", "mathematics.concept.function_composition"],
+      "related": ["mathematics.concept.derivative_product_rule"],
+      "rule_ids": ["mathematics.derivatives.chain_rule", "mathematics.derivatives.tangent_line"],
+      "angles": {
+        "plain": {
+          "ru": "Производная сложной функции — произведение производной внешней на производную внутренней.",
+          "uk": "Похідна складної функції — добуток похідної зовнішньої на похідну внутрішньої.",
+          "en": "The derivative of a composition is the outer derivative times the inner derivative."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.definite_integral",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Определённый интеграл и формула Ньютона—Лейбница", "uk": "Визначений інтеграл і формула Ньютона—Лейбніца", "en": "Definite integral and the Newton—Leibniz formula" },
+      "definition": {
+        "ru": "Определённый интеграл — предел суммы площадей тонких полосок под графиком. По формуле Ньютона—Лейбница ∫ₐᵇ f(x) dx = F(b) − F(a), где F — первообразная f.",
+        "uk": "Визначений інтеграл — границя суми площ тонких смужок під графіком. За формулою Ньютона—Лейбніца ∫ₐᵇ f(x) dx = F(b) − F(a), де F — первісна f.",
+        "en": "A definite integral is the limit of the sum of thin strip areas under a graph. By the Newton—Leibniz formula ∫ₐᵇ f(x) dx = F(b) − F(a), where F is an antiderivative of f."
+      },
+      "examples": [
+        {
+          "ru": "F(hi) = 5, F(lo) = 2: интеграл равен 5 − 2 = 3.",
+          "uk": "F(hi) = 5, F(lo) = 2: інтеграл дорівнює 5 − 2 = 3.",
+          "en": "F(hi) = 5, F(lo) = 2: the integral equals 5 − 2 = 3."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition"],
+      "related": ["mathematics.concept.antiderivative_rules", "mathematics.concept.area_volume_integral"],
+      "rule_ids": ["mathematics.integrals.newton_leibniz"],
+      "angles": {
+        "plain": {
+          "ru": "Интеграл — площадь под графиком; её находят как разность первообразной на концах отрезка.",
+          "uk": "Інтеграл — площа під графіком; її знаходять як різницю первісної на кінцях відрізка.",
+          "en": "An integral is the area under a graph, found as the difference of the antiderivative at the interval ends."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.antiderivative_rules",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Таблица первообразных", "uk": "Таблиця первісних", "en": "Table of antiderivatives" },
+      "definition": {
+        "ru": "∫xⁿ dx = xⁿ⁺¹/(n+1) при n ≠ −1; ∫sin x dx = −cos x; ∫cos x dx = sin x; ∫eˣ dx = eˣ; ∫dx/x = ln|x|.",
+        "uk": "∫xⁿ dx = xⁿ⁺¹/(n+1) при n ≠ −1; ∫sin x dx = −cos x; ∫cos x dx = sin x; ∫eˣ dx = eˣ; ∫dx/x = ln|x|.",
+        "en": "∫xⁿ dx = xⁿ⁺¹/(n+1) for n ≠ −1; ∫sin x dx = −cos x; ∫cos x dx = sin x; ∫eˣ dx = eˣ; ∫dx/x = ln|x|."
+      },
+      "examples": [
+        {
+          "ru": "∫₀³ x² dx = 3³/3 − 0 = 9; ∫₀¹ eˣ dx = e − 1 ≈ 1.718.",
+          "uk": "∫₀³ x² dx = 3³/3 − 0 = 9; ∫₀¹ eˣ dx = e − 1 ≈ 1.718.",
+          "en": "∫₀³ x² dx = 3³/3 − 0 = 9; ∫₀¹ eˣ dx = e − 1 ≈ 1.718."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.definite_integral", "mathematics.concept.powers"],
+      "related": ["mathematics.concept.derivative_power_rule", "mathematics.concept.derivative_trig_rule"],
+      "rule_ids": ["mathematics.integrals.linear_0_b", "mathematics.integrals.square_0_b", "mathematics.integrals.sin_definite", "mathematics.integrals.cos_definite", "mathematics.integrals.exp_definite", "mathematics.integrals.inverse_definite"],
+      "angles": {
+        "plain": {
+          "ru": "Каждая строка таблицы интегралов — обратное действие к правилу дифференцирования.",
+          "uk": "Кожен рядок таблиці інтегралів — обернена дія до правила диференціювання.",
+          "en": "Each row of the integral table is the reverse of a differentiation rule."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.area_volume_integral",
+      "domain": "mathematics",
+      "topic": "integrals",
+      "title": { "ru": "Площадь, объём вращения и путь", "uk": "Площа, об'єм обертання та шлях", "en": "Area, volume of revolution and distance" },
+      "definition": {
+        "ru": "Площадь между кривыми — интеграл разности функций; объём тела вращения — π∫y² dx; путь — интеграл скорости по времени.",
+        "uk": "Площа між кривими — інтеграл різниці функцій; об'єм тіла обертання — π∫y² dx; шлях — інтеграл швидкості за часом.",
+        "en": "Area between curves is the integral of the difference; volume of revolution is π∫y² dx; distance is the integral of velocity over time."
+      },
+      "examples": [
+        {
+          "ru": "Площадь между y = 4x и y = x на [0, 2] равна 6; путь при v₀ = 3, a = 2, t = 4 равен 28.",
+          "uk": "Площа між y = 4x та y = x на [0, 2] дорівнює 6; шлях при v₀ = 3, a = 2, t = 4 дорівнює 28.",
+          "en": "The area between y = 4x and y = x on [0, 2] is 6; the distance with v₀ = 3, a = 2, t = 4 is 28."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.definite_integral"],
+      "related": ["mathematics.concept.antiderivative_rules", "mathematics.concept.trapezoid"],
+      "rule_ids": ["mathematics.integrals.area_between_curves", "mathematics.integrals.revolution_volume", "mathematics.integrals.path_from_velocity"],
+      "angles": {
+        "plain": {
+          "ru": "Интеграл складывает бесконечно тонкие полоски: площади, диски объёма или кусочки пути.",
+          "uk": "Інтеграл додає нескінченно тонкі смужки: площі, диски об'єму або шматочки шляху.",
+          "en": "Integration sums infinitely thin strips: areas, volume disks or distance pieces."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.function_limit",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Предел функции и асимптота", "uk": "Границя функції та асимптота", "en": "Limit of a function and asymptote" },
+      "definition": {
+        "ru": "Предел функции при x → ∞ показывает, к какому числу приближается y. Для отношения многочленов одинаковой степени это отношение старших коэффициентов — горизонтальная асимптота.",
+        "uk": "Границя функції при x → ∞ показує, до якого числа наближається y. Для відношення многочленів однакового степеня це відношення старших коефіцієнтів — горизонтальна асимптота.",
+        "en": "The limit as x → ∞ shows which value y approaches. For a ratio of equal-degree polynomials it is the ratio of leading coefficients — the horizontal asymptote."
+      },
+      "examples": [
+        {
+          "ru": "y = (6x + 1)/(2x − 3): при x → ∞ y → 6/2 = 3, асимптота y = 3.",
+          "uk": "y = (6x + 1)/(2x − 3): при x → ∞ y → 6/2 = 3, асимптота y = 3.",
+          "en": "y = (6x + 1)/(2x − 3): as x → ∞, y → 6/2 = 3, asymptote y = 3."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.linear_function_value"],
+      "related": ["mathematics.concept.remarkable_limits"],
+      "rule_ids": ["mathematics.math_analysis.limit_ratio_infinity", "mathematics.math_analysis.horizontal_asymptote", "mathematics.math_analysis.limit_difference_squares"],
+      "angles": {
+        "plain": {
+          "ru": "Предел — это значение, к которому функция подходит всё ближе, но не обязательно достигает.",
+          "uk": "Границя — це значення, до якого функція підходить усе ближче, але не обов'язково досягає.",
+          "en": "A limit is the value a function gets ever closer to without necessarily reaching."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.remarkable_limits",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Замечательные пределы", "uk": "Чудові границі", "en": "Remarkable limits" },
+      "definition": {
+        "ru": "Первый замечательный предел: sin t/t → 1 при t → 0. Второй: (1 + k/x)^x → e^k при x → ∞.",
+        "uk": "Перша чудова границя: sin t/t → 1 при t → 0. Друга: (1 + k/x)^x → e^k при x → ∞.",
+        "en": "First remarkable limit: sin t/t → 1 as t → 0. Second: (1 + k/x)^x → e^k as x → ∞."
+      },
+      "examples": [
+        {
+          "ru": "lim sin(3x)/(2x) = 3/2 = 1.5; lim (1 + 2/x)^x = e² ≈ 7.389.",
+          "uk": "lim sin(3x)/(2x) = 3/2 = 1.5; lim (1 + 2/x)^x = e² ≈ 7.389.",
+          "en": "lim sin(3x)/(2x) = 3/2 = 1.5; lim (1 + 2/x)^x = e² ≈ 7.389."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.function_limit", "mathematics.concept.right_triangle_trigonometry"],
+      "related": ["mathematics.concept.taylor_polynomial"],
+      "rule_ids": ["mathematics.math_analysis.limit_first_remarkable", "mathematics.math_analysis.limit_second_remarkable"],
+      "angles": {
+        "plain": {
+          "ru": "Два базовых предела, из которых вырастают тригонометрические производные и экспонента.",
+          "uk": "Дві базові границі, з яких виростають тригонометричні похідні та експонента.",
+          "en": "Two basic limits from which trigonometric derivatives and the exponential grow."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.power_series",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Числовые ряды и радиус сходимости", "uk": "Числові ряди та радіус збіжності", "en": "Series and radius of convergence" },
+      "definition": {
+        "ru": "Признак Д’Аламбера: ряд сходится, если предел отношения соседних членов L < 1. Радиус сходимости степенного ряда R = 1/L.",
+        "uk": "Ознака Д’Аламбера: ряд збігається, якщо границя відношення сусідніх членів L < 1. Радіус збіжності степеневого ряду R = 1/L.",
+        "en": "D’Alembert’s test: a series converges if the ratio limit L < 1. The radius of convergence of a power series is R = 1/L."
+      },
+      "examples": [
+        {
+          "ru": "L = 0.5: ряд сходится, а для степенного ряда радиус сходимости R = 1/0.5 = 2.",
+          "uk": "L = 0.5: ряд збігається, а для степеневого ряду радіус збіжності R = 1/0.5 = 2.",
+          "en": "L = 0.5: the series converges, and the radius of convergence of the power series is R = 1/0.5 = 2."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.function_limit", "mathematics.concept.geometric_progression"],
+      "related": ["mathematics.concept.taylor_polynomial"],
+      "rule_ids": ["mathematics.math_analysis.d_alembert_ratio", "mathematics.math_analysis.convergence_radius"],
+      "angles": {
+        "plain": {
+          "ru": "Если каждый следующий член ряда достаточно быстро уменьшается, бесконечная сумма сходится.",
+          "uk": "Якщо кожен наступний член ряду достатньо швидко зменшується, нескінченна сума збігається.",
+          "en": "If each next term of a series shrinks fast enough, the infinite sum converges."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.taylor_polynomial",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Многочлен Тейлора", "uk": "Многочлен Тейлора", "en": "Taylor polynomial" },
+      "definition": {
+        "ru": "Функцию можно приблизить многочленом Тейлора: f(x) ≈ f(0) + f′(0)·x + f″(0)·x²/2! + … Для eˣ: 1 + x + x²/2 + …; для sin x: x − x³/6 + …; для cos x: 1 − x²/2 + ….",
+        "uk": "Функцію можна наблизити многочленом Тейлора: f(x) ≈ f(0) + f′(0)·x + f″(0)·x²/2! + … Для eˣ: 1 + x + x²/2 + …; для sin x: x − x³/6 + …; для cos x: 1 − x²/2 + ….",
+        "en": "A function can be approximated by a Taylor polynomial: f(x) ≈ f(0) + f′(0)·x + f″(0)·x²/2! + … For eˣ: 1 + x + x²/2 + …; for sin x: x − x³/6 + …; for cos x: 1 − x²/2 + …."
+      },
+      "examples": [
+        {
+          "ru": "При x = 1: e ≈ 1 + 1 + 0.5 = 2.5; при x = 0.5: cos x ≈ 1 − 0.125 = 0.875.",
+          "uk": "При x = 1: e ≈ 1 + 1 + 0.5 = 2.5; при x = 0.5: cos x ≈ 1 − 0.125 = 0.875.",
+          "en": "At x = 1: e ≈ 1 + 1 + 0.5 = 2.5; at x = 0.5: cos x ≈ 1 − 0.125 = 0.875."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition", "mathematics.concept.derivative_exp_log_rule", "mathematics.concept.derivative_trig_rule"],
+      "related": ["mathematics.concept.power_series", "mathematics.concept.remarkable_limits"],
+      "rule_ids": ["mathematics.math_analysis.taylor_exp2", "mathematics.math_analysis.taylor_sin_correction", "mathematics.math_analysis.taylor_cos2"],
+      "angles": {
+        "plain": {
+          "ru": "Гладкую функцию рядом с точкой можно заменить многочленом, подобранным по её производным.",
+          "uk": "Гладку функцію поруч із точкою можна замінити многочленом, підібраним за її похідними.",
+          "en": "Near a point a smooth function can be replaced by a polynomial matched to its derivatives."
+        }
+      }
+    }
+  ]
+}

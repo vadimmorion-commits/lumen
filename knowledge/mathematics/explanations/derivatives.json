@@ -1,0 +1,954 @@
+{
+  "package_id": "mathematics.explanations.derivatives",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "derivatives",
+  "source": "LUMEN mathematics wave 6",
+  "templates": [
+    {
+      "key": "math.derivatives.linear_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная линейной функции", "uk": "Похідна лінійної функції", "en": "Derivative of a linear function" },
+      "short": {
+        "ru": "У прямой y = a·x наклон везде одинаков и равен a, поэтому производная равна a.",
+        "uk": "У прямої y = a·x нахил усюди однаковий і дорівнює a, тому похідна дорівнює a.",
+        "en": "A line y = a·x has the same slope a everywhere, so its derivative is a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную линейной функции y = a·x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну лінійної функції y = a·x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of the linear function y = a·x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная — это скорость изменения функции, то есть наклон графика. У прямой наклон постоянный и равен коэффициенту a при x.",
+          "uk": "Похідна — це швидкість зміни функції, тобто нахил графіка. У прямої нахил сталий і дорівнює коефіцієнту a при x.",
+          "en": "The derivative is the rate of change of a function, i.e. the slope of its graph. A line has a constant slope equal to the coefficient a of x."
+        },
+        "formula": "df_lin = coef_a",
+        "substitution": "df_lin = {coef_a} = {result_value}",
+        "result": {
+          "ru": "Производная равна {result_value}.",
+          "uk": "Похідна дорівнює {result_value}.",
+          "en": "The derivative equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему производная прямой — это просто коэффициент a.",
+          "uk": "Чому похідна прямої — це просто коефіцієнт a.",
+          "en": "Why the derivative of a line is simply the coefficient a."
+        },
+        "micro_steps": [
+          { "ru": "Берём приращение аргумента Δx: f(x + Δx) − f(x) = a·(x + Δx) − a·x = a·Δx.", "uk": "Беремо приріст аргументу Δx: f(x + Δx) − f(x) = a·(x + Δx) − a·x = a·Δx.", "en": "Take an increment Δx: f(x + Δx) − f(x) = a·(x + Δx) − a·x = a·Δx." },
+          { "ru": "Делим на Δx: отношение приращений равно a при любом Δx.", "uk": "Ділимо на Δx: відношення приростів дорівнює a за будь-якого Δx.", "en": "Divide by Δx: the ratio of increments is a for every Δx." },
+          { "ru": "При Δx → 0 предел остаётся a. Значит, f′(x) = a при любом x.", "uk": "При Δx → 0 границя залишається a. Отже, f′(x) = a за будь-якого x.", "en": "As Δx → 0 the limit stays a. Hence f′(x) = a for every x." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Наклон прямой y = a·x равен a в каждой точке — значит, производная равна a.",
+          "uk": "Нахил прямої y = a·x дорівнює a у кожній точці — отже, похідна дорівнює a.",
+          "en": "The slope of y = a·x is a at every point, so the derivative is a."
+        },
+        "why": {
+          "ru": "Производная измеряет, на сколько изменится y при изменении x на единицу. У функции a·x единичный шаг по x меняет y ровно на a.",
+          "uk": "Похідна вимірює, на скільки зміниться y при зміні x на одиницю. У функції a·x одиничний крок по x змінює y рівно на a.",
+          "en": "The derivative measures how much y changes per unit step in x. For a·x one unit step in x changes y by exactly a."
+        },
+        "visual": {
+          "ru": "График y = a·x — прямая. Касательная к прямой совпадает с ней самой, её наклон — a.",
+          "uk": "Графік y = a·x — пряма. Дотична до прямої збігається з нею самою, її нахил — a.",
+          "en": "The graph of y = a·x is a straight line. The tangent coincides with the line itself, and its slope is a."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.square_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная a·x²", "uk": "Похідна a·x²", "en": "Derivative of a·x²" },
+      "short": {
+        "ru": "Сносим степень 2 множителем и уменьшаем её на единицу: (a·x²)′ = 2·a·x.",
+        "uk": "Зносимо степінь 2 множником і зменшуємо її на одиницю: (a·x²)′ = 2·a·x.",
+        "en": "Bring the power 2 down as a factor and decrease it by one: (a·x²)′ = 2·a·x."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции y = a·x² в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції y = a·x² у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of y = a·x² at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Работает правило производной степени: (xⁿ)′ = n·xⁿ⁻¹. Для n = 2 получаем 2x, и коэффициент a выносится множителем.",
+          "uk": "Працює правило похідної степеня: (xⁿ)′ = n·xⁿ⁻¹. Для n = 2 отримуємо 2x, а коефіцієнт a виноситься множником.",
+          "en": "Use the power rule (xⁿ)′ = n·xⁿ⁻¹. For n = 2 this gives 2x, and the coefficient a is carried along as a factor."
+        },
+        "formula": "df_sq = 2 * coef_a * point_x",
+        "substitution": "2 · {coef_a} · {point_x} = {result_value}",
+        "result": {
+          "ru": "Производная в точке x равна {result_value}.",
+          "uk": "Похідна у точці x дорівнює {result_value}.",
+          "en": "The derivative at x equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда двойка и множитель x в производной квадрата.",
+          "uk": "Звідки двійка та множник x у похідній квадрата.",
+          "en": "Where the factor 2 and the factor x in the derivative of a square come from."
+        },
+        "micro_steps": [
+          { "ru": "Разность квадратов: a·(x + Δx)² − a·x² = a·(2x·Δx + Δx²).", "uk": "Різниця квадратів: a·(x + Δx)² − a·x² = a·(2x·Δx + Δx²).", "en": "Difference of squares: a·(x + Δx)² − a·x² = a·(2x·Δx + Δx²)." },
+          { "ru": "Делим на Δx: получаем a·(2x + Δx).", "uk": "Ділимо на Δx: отримуємо a·(2x + Δx).", "en": "Divide by Δx: we get a·(2x + Δx)." },
+          { "ru": "При Δx → 0 слагаемое Δx исчезает, остаётся 2·a·x.", "uk": "При Δx → 0 доданок Δx зникає, залишається 2·a·x.", "en": "As Δx → 0 the term Δx vanishes and 2·a·x remains." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Степень 2 становится множителем 2 перед x, а сама степень уменьшается до 1.",
+          "uk": "Степінь 2 стає множником 2 перед x, а сам степінь зменшується до 1.",
+          "en": "The power 2 becomes a factor 2 in front of x and the power itself drops to 1."
+        },
+        "why": {
+          "ru": "Правило степени работает для любой натуральной степени: n·xⁿ⁻¹. Квадрат — случай n = 2.",
+          "uk": "Правило степеня працює для будь-якого натурального степеня: n·xⁿ⁻¹. Квадрат — випадок n = 2.",
+          "en": "The power rule holds for every natural exponent: n·xⁿ⁻¹. The square is the case n = 2."
+        },
+        "visual": {
+          "ru": "График a·x² — парабола. Производная 2·a·x — наклон касательной: при x = 0 он равен нулю (вершина), дальше растёт линейно.",
+          "uk": "Графік a·x² — парабола. Похідна 2·a·x — нахил дотичної: при x = 0 він дорівнює нулю (вершина), далі зростає лінійно.",
+          "en": "The graph of a·x² is a parabola. The derivative 2·a·x is the slope of the tangent: it is zero at the vertex x = 0 and grows linearly."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.cube_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная a·x³", "uk": "Похідна a·x³", "en": "Derivative of a·x³" },
+      "short": {
+        "ru": "Степень 3 выносится множителем, остаётся x²: (a·x³)′ = 3·a·x².",
+        "uk": "Степінь 3 виноситься множником, залишається x²: (a·x³)′ = 3·a·x².",
+        "en": "The power 3 comes down as a factor and x² remains: (a·x³)′ = 3·a·x²."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции y = a·x³ в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції y = a·x³ у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of y = a·x³ at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Правило степени: (xⁿ)′ = n·xⁿ⁻¹. При n = 3 получаем 3·x², коэффициент a остаётся множителем.",
+          "uk": "Правило степеня: (xⁿ)′ = n·xⁿ⁻¹. При n = 3 отримуємо 3·x², коефіцієнт a залишається множником.",
+          "en": "Power rule: (xⁿ)′ = n·xⁿ⁻¹. With n = 3 this is 3·x², and the coefficient a stays as a factor."
+        },
+        "formula": "df_cube = 3 * coef_a * point_x ^ 2",
+        "substitution": "3 · {coef_a} · {point_x}² = {result_value}",
+        "result": {
+          "ru": "Производная в точке x равна {result_value}.",
+          "uk": "Похідна у точці x дорівнює {result_value}.",
+          "en": "The derivative at x equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему у производной куба появляется квадрат.",
+          "uk": "Чому в похідній куба з'являється квадрат.",
+          "en": "Why the derivative of a cube has a square in it."
+        },
+        "micro_steps": [
+          { "ru": "Раскрываем куб суммы: (x + Δx)³ = x³ + 3x²Δx + 3xΔx² + Δx³.", "uk": "Розкриваємо куб суми: (x + Δx)³ = x³ + 3x²Δx + 3xΔx² + Δx³.", "en": "Expand the cube: (x + Δx)³ = x³ + 3x²Δx + 3xΔx² + Δx³." },
+          { "ru": "Вычитаем x³ и делим на Δx: остаётся 3x² + 3xΔx + Δx².", "uk": "Віднімаємо x³ і ділимо на Δx: залишається 3x² + 3xΔx + Δx².", "en": "Subtract x³ and divide by Δx: 3x² + 3xΔx + Δx² remains." },
+          { "ru": "При Δx → 0 все слагаемые с Δx пропадают, остаётся 3x².", "uk": "При Δx → 0 усі доданки з Δx зникають, залишається 3x².", "en": "As Δx → 0 all terms containing Δx vanish, leaving 3x²." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Из x³ производная — 3x²: показатель 3 идёт вперёд, показатель уменьшается на 1.",
+          "uk": "З x³ похідна — 3x²: показник 3 іде вперед, показник зменшується на 1.",
+          "en": "The derivative of x³ is 3x²: the exponent 3 moves to the front and drops by one."
+        },
+        "why": {
+          "ru": "Прирост куба растёт как квадрат: небольшая добавка к x даёт добавку к объёму, пропорциональную площади грани x².",
+          "uk": "Приріст куба зростає як квадрат: невелика добавка до x дає добавку до об'єму, пропорційну площі грані x².",
+          "en": "The growth of a cube scales like a square: a small increase in x adds volume proportional to the face area x²."
+        },
+        "visual": {
+          "ru": "Наклон касательной к графику a·x³ задаёт парабола 3·a·x²: в нуле наклон 0, затем быстро растёт.",
+          "uk": "Нахил дотичної до графіка a·x³ задає парабола 3·a·x²: у нулі нахил 0, далі швидко зростає.",
+          "en": "The tangent slope of a·x³ is given by the parabola 3·a·x²: zero at the origin, then growing quickly."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.inverse_power_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная a/x", "uk": "Похідна a/x", "en": "Derivative of a/x" },
+      "short": {
+        "ru": "Функция a/x = a·x⁻¹, её производная −a/x².",
+        "uk": "Функція a/x = a·x⁻¹, її похідна −a/x².",
+        "en": "a/x = a·x⁻¹, and its derivative is −a/x²."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции y = a/x в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції y = a/x у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of y = a/x at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Записываем a/x как a·x⁻¹ и применяем правило степени с n = −1: (x⁻¹)′ = −x⁻².",
+          "uk": "Записуємо a/x як a·x⁻¹ і застосовуємо правило степеня з n = −1: (x⁻¹)′ = −x⁻².",
+          "en": "Write a/x as a·x⁻¹ and apply the power rule with n = −1: (x⁻¹)′ = −x⁻²."
+        },
+        "formula": "df_inv = 0 - coef_a / point_x ^ 2",
+        "substitution": "−{coef_a} / {point_x}² = {result_value}",
+        "result": {
+          "ru": "Производная в точке x равна {result_value}.",
+          "uk": "Похідна у точці x дорівнює {result_value}.",
+          "en": "The derivative at x equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему производная обратной пропорциональности отрицательна.",
+          "uk": "Чому похідна оберненої пропорційності від'ємна.",
+          "en": "Why the derivative of inverse proportionality is negative."
+        },
+        "micro_steps": [
+          { "ru": "Разность: a/(x + Δx) − a/x = −a·Δx / (x·(x + Δx)).", "uk": "Різниця: a/(x + Δx) − a/x = −a·Δx / (x·(x + Δx)).", "en": "Difference: a/(x + Δx) − a/x = −a·Δx / (x·(x + Δx))." },
+          { "ru": "Делим на Δx: остаётся −a / (x·(x + Δx)).", "uk": "Ділимо на Δx: залишається −a / (x·(x + Δx)).", "en": "Divide by Δx: −a / (x·(x + Δx)) remains." },
+          { "ru": "При Δx → 0 знаменатель стремится к x², получаем −a/x².", "uk": "При Δx → 0 знаменник прямує до x², отримуємо −a/x².", "en": "As Δx → 0 the denominator tends to x², giving −a/x²." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "a/x убывает при x > 0, поэтому производная отрицательная.",
+          "uk": "a/x спадає при x > 0, тому похідна від'ємна.",
+          "en": "a/x decreases for x > 0, so its derivative is negative."
+        },
+        "why": {
+          "ru": "Это правило степени для отрицательного показателя: x⁻¹ → −1·x⁻².",
+          "uk": "Це правило степеня для від'ємного показника: x⁻¹ → −1·x⁻².",
+          "en": "It is the power rule for a negative exponent: x⁻¹ → −1·x⁻²."
+        },
+        "visual": {
+          "ru": "Гипербола y = a/x: касательная наклонена вниз, и тем круче, чем ближе к оси y.",
+          "uk": "Гіпербола y = a/x: дотична нахилена вниз, і тим крутіше, чим ближче до осі y.",
+          "en": "The hyperbola y = a/x: its tangent tilts downward, more steeply near the y-axis."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.sqrt_power_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная a·√x", "uk": "Похідна a·√x", "en": "Derivative of a·√x" },
+      "short": {
+        "ru": "√x = x^(1/2), поэтому (a·√x)′ = a/(2·√x).",
+        "uk": "√x = x^(1/2), тому (a·√x)′ = a/(2·√x).",
+        "en": "√x = x^(1/2), so (a·√x)′ = a/(2·√x)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции y = a·√x в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції y = a·√x у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of y = a·√x at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Пишем √x = x^(1/2) и применяем правило степени: (1/2)·x^(−1/2) = 1/(2√x).",
+          "uk": "Пишемо √x = x^(1/2) і застосовуємо правило степеня: (1/2)·x^(−1/2) = 1/(2√x).",
+          "en": "Write √x = x^(1/2) and apply the power rule: (1/2)·x^(−1/2) = 1/(2√x)."
+        },
+        "formula": "df_sqrt = coef_a / (2 * sqrt(point_x))",
+        "substitution": "{coef_a} / (2 · √{point_x}) = {result_value}",
+        "result": {
+          "ru": "Производная в точке x равна {result_value}.",
+          "uk": "Похідна у точці x дорівнює {result_value}.",
+          "en": "The derivative at x equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Как из корня получается дробь 1/(2√x).",
+          "uk": "Як із кореня виходить дріб 1/(2√x).",
+          "en": "How the root turns into the fraction 1/(2√x)."
+        },
+        "micro_steps": [
+          { "ru": "√x — это степень x^(1/2).", "uk": "√x — це степінь x^(1/2).", "en": "√x is the power x^(1/2)." },
+          { "ru": "По правилу степени: (1/2)·x^(1/2 − 1) = (1/2)·x^(−1/2).", "uk": "За правилом степеня: (1/2)·x^(1/2 − 1) = (1/2)·x^(−1/2).", "en": "By the power rule: (1/2)·x^(1/2 − 1) = (1/2)·x^(−1/2)." },
+          { "ru": "Отрицательная степень — это обратная величина: x^(−1/2) = 1/√x, итого 1/(2√x).", "uk": "Від'ємний степінь — це обернена величина: x^(−1/2) = 1/√x, разом 1/(2√x).", "en": "A negative exponent is a reciprocal: x^(−1/2) = 1/√x, giving 1/(2√x)." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Корень растёт всё медленнее: чем больше x, тем меньше производная.",
+          "uk": "Корінь зростає все повільніше: чим більше x, тим менша похідна.",
+          "en": "A square root grows ever more slowly: the larger x, the smaller the derivative."
+        },
+        "why": {
+          "ru": "Это правило степени с показателем 1/2: n·xⁿ⁻¹ при n = 1/2 даёт 1/(2√x).",
+          "uk": "Це правило степеня з показником 1/2: n·xⁿ⁻¹ при n = 1/2 дає 1/(2√x).",
+          "en": "This is the power rule with exponent 1/2: n·xⁿ⁻¹ at n = 1/2 gives 1/(2√x)."
+        },
+        "visual": {
+          "ru": "Ветвь параболы y = √x: касательная крутая у нуля и всё более пологая справа.",
+          "uk": "Вітка параболи y = √x: дотична крута біля нуля і все більш полога праворуч.",
+          "en": "The branch y = √x: the tangent is steep near zero and flattens to the right."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.sin_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная sin x", "uk": "Похідна sin x", "en": "Derivative of sin x" },
+      "short": {
+        "ru": "(sin x)′ = cos x, угол x — в радианах.",
+        "uk": "(sin x)′ = cos x, кут x — у радіанах.",
+        "en": "(sin x)′ = cos x, with x in radians."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции sin x в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції sin x у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of sin x at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Это табличная производная: скорость изменения синуса равна косинусу того же угла (в радианах).",
+          "uk": "Це таблична похідна: швидкість зміни синуса дорівнює косинусу того самого кута (у радіанах).",
+          "en": "This is a standard derivative: the rate of change of sine equals the cosine of the same angle (in radians)."
+        },
+        "formula": "df_sin = cos(angle_x)",
+        "substitution": "cos({angle_x}) = {result_value}",
+        "result": {
+          "ru": "Производная равна {result_value}.",
+          "uk": "Похідна дорівнює {result_value}.",
+          "en": "The derivative equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему производная синуса — косинус.",
+          "uk": "Чому похідна синуса — косинус.",
+          "en": "Why the derivative of sine is cosine."
+        },
+        "micro_steps": [
+          { "ru": "На единичной окружности синус — это вертикальная координата, а косинус — горизонтальная.", "uk": "На одиничному колі синус — це вертикальна координата, а косинус — горизонтальна.", "en": "On the unit circle sine is the vertical coordinate and cosine is the horizontal one." },
+          { "ru": "При движении по окружности точка смещается в направлении касательной, и скорость синуса равна косинусу.", "uk": "При русі по колу точка зміщується в напрямку дотичної, і швидкість синуса дорівнює косинусу.", "en": "As the point moves round the circle its velocity points along the tangent, so the rate of change of sine is cosine." },
+          { "ru": "Проверка: в точке 0 синус растёт быстрее всего — cos 0 = 1; в точке π/2 он на пике — cos(π/2) = 0.", "uk": "Перевірка: у точці 0 синус зростає найшвидше — cos 0 = 1; у точці π/2 він на піку — cos(π/2) = 0.", "en": "Check: at 0 sine grows fastest — cos 0 = 1; at π/2 it is at its peak — cos(π/2) = 0." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Синус меняется со скоростью косинуса: там, где косинус большой, синус растёт быстро.",
+          "uk": "Синус змінюється зі швидкістю косинуса: там, де косинус великий, синус зростає швидко.",
+          "en": "Sine changes at the rate given by cosine: where cosine is large, sine rises quickly."
+        },
+        "why": {
+          "ru": "Формула работает только в радианах: в градусах появился бы лишний множитель π/180.",
+          "uk": "Формула працює лише в радіанах: у градусах з'явився б зайвий множник π/180.",
+          "en": "The formula holds only in radians: in degrees an extra factor π/180 would appear."
+        },
+        "visual": {
+          "ru": "График sin x: наклон касательной в каждой точке равен высоте графика cos x.",
+          "uk": "Графік sin x: нахил дотичної в кожній точці дорівнює висоті графіка cos x.",
+          "en": "The graph of sin x: the tangent slope at each point equals the height of the cos x graph."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.cos_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная cos x", "uk": "Похідна cos x", "en": "Derivative of cos x" },
+      "short": {
+        "ru": "(cos x)′ = −sin x, угол x — в радианах.",
+        "uk": "(cos x)′ = −sin x, кут x — у радіанах.",
+        "en": "(cos x)′ = −sin x, with x in radians."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции cos x в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції cos x у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of cos x at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Табличная производная: косинус убывает там, где синус положителен, поэтому знак минус: (cos x)′ = −sin x.",
+          "uk": "Таблична похідна: косинус спадає там, де синус додатний, тому знак мінус: (cos x)′ = −sin x.",
+          "en": "Standard derivative: cosine decreases where sine is positive, hence the minus sign: (cos x)′ = −sin x."
+        },
+        "formula": "df_cos = 0 - sin(angle_x)",
+        "substitution": "−sin({angle_x}) = {result_value}",
+        "result": {
+          "ru": "Производная равна {result_value}.",
+          "uk": "Похідна дорівнює {result_value}.",
+          "en": "The derivative equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему у производной косинуса появляется минус.",
+          "uk": "Чому в похідній косинуса з'являється мінус.",
+          "en": "Why the derivative of cosine picks up a minus sign."
+        },
+        "micro_steps": [
+          { "ru": "Косинус — горизонтальная координата точки на единичной окружности.", "uk": "Косинус — горизонтальна координата точки на одиничному колі.", "en": "Cosine is the horizontal coordinate of a point on the unit circle." },
+          { "ru": "При движении против часовой стрелки горизонтальная координата сначала уменьшается, и скорость её изменения — минус синус.", "uk": "При русі проти годинникової стрілки горизонтальна координата спочатку зменшується, і швидкість її зміни — мінус синус.", "en": "Moving counter-clockwise the horizontal coordinate first decreases, and its rate of change is minus sine." },
+          { "ru": "Проверка: в точке 0 косинус на максимуме — производная 0; в точке π/2 он падает быстрее всего — производная −1.", "uk": "Перевірка: у точці 0 косинус на максимумі — похідна 0; у точці π/2 він падає найшвидше — похідна −1.", "en": "Check: at 0 cosine is at its maximum — derivative 0; at π/2 it falls fastest — derivative −1." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Косинус меняется со скоростью «минус синус»: где синус положителен, косинус убывает.",
+          "uk": "Косинус змінюється зі швидкістю «мінус синус»: де синус додатний, косинус спадає.",
+          "en": "Cosine changes at the rate 'minus sine': where sine is positive, cosine decreases."
+        },
+        "why": {
+          "ru": "Знак минус отражает то, что косинус — убывающая функция на (0; π).",
+          "uk": "Знак мінус відображає те, що косинус — спадна функція на (0; π).",
+          "en": "The minus sign reflects that cosine is decreasing on (0; π)."
+        },
+        "visual": {
+          "ru": "График cos x: наклон касательной в каждой точке равен минус высоте графика sin x.",
+          "uk": "Графік cos x: нахил дотичної в кожній точці дорівнює мінус висоті графіка sin x.",
+          "en": "The graph of cos x: the tangent slope at each point equals minus the height of the sin x graph."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.exp_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная eˣ", "uk": "Похідна eˣ", "en": "Derivative of eˣ" },
+      "short": {
+        "ru": "(eˣ)′ = eˣ — показательная функция с основанием e совпадает со своей производной.",
+        "uk": "(eˣ)′ = eˣ — показникова функція з основою e збігається зі своєю похідною.",
+        "en": "(eˣ)′ = eˣ — the exponential with base e equals its own derivative."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции eˣ в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції eˣ у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of eˣ at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Число e подобрано именно так, чтобы скорость роста eˣ в каждой точке равнялась самому значению функции.",
+          "uk": "Число e підібране саме так, щоб швидкість зростання eˣ у кожній точці дорівнювала самому значенню функції.",
+          "en": "The number e is chosen precisely so that the growth rate of eˣ at every point equals the value of the function itself."
+        },
+        "formula": "df_exp = exp(point_x)",
+        "substitution": "e^({point_x}) = {result_value}",
+        "result": {
+          "ru": "Производная равна {result_value}.",
+          "uk": "Похідна дорівнює {result_value}.",
+          "en": "The derivative equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему eˣ не меняется при дифференцировании.",
+          "uk": "Чому eˣ не змінюється при диференціюванні.",
+          "en": "Why eˣ is unchanged by differentiation."
+        },
+        "micro_steps": [
+          { "ru": "Для показательной функции aˣ производная пропорциональна самой функции: (aˣ)′ = k·aˣ.", "uk": "Для показникової функції aˣ похідна пропорційна самій функції: (aˣ)′ = k·aˣ.", "en": "For an exponential aˣ the derivative is proportional to the function itself: (aˣ)′ = k·aˣ." },
+          { "ru": "Коэффициент пропорциональности k зависит от основания a и равен ln a.", "uk": "Коефіцієнт пропорційності k залежить від основи a і дорівнює ln a.", "en": "The proportionality factor k depends on the base a and equals ln a." },
+          { "ru": "При a = e получаем ln e = 1, поэтому k = 1 и (eˣ)′ = eˣ.", "uk": "При a = e отримуємо ln e = 1, тому k = 1 і (eˣ)′ = eˣ.", "en": "For a = e we have ln e = 1, so k = 1 and (eˣ)′ = eˣ." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "eˣ — единственная функция, которая растёт со скоростью, равной собственному значению.",
+          "uk": "eˣ — єдина функція, яка зростає зі швидкістю, що дорівнює власному значенню.",
+          "en": "eˣ is the only function that grows at a rate equal to its own value."
+        },
+        "why": {
+          "ru": "Именно поэтому e — «естественное» основание для описания роста и распада.",
+          "uk": "Саме тому e — «природна» основа для опису росту й розпаду.",
+          "en": "That is why e is the natural base for describing growth and decay."
+        },
+        "visual": {
+          "ru": "График eˣ: наклон касательной в каждой точке равен высоте самой кривой.",
+          "uk": "Графік eˣ: нахил дотичної в кожній точці дорівнює висоті самої кривої.",
+          "en": "The graph of eˣ: the tangent slope at each point equals the height of the curve itself."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.ln_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная ln x", "uk": "Похідна ln x", "en": "Derivative of ln x" },
+      "short": {
+        "ru": "(ln x)′ = 1/x при x > 0.",
+        "uk": "(ln x)′ = 1/x при x > 0.",
+        "en": "(ln x)′ = 1/x for x > 0."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим производную функции ln x в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо похідну функції ln x у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the derivative of ln x at the point x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Натуральный логарифм обратен eˣ: там, где eˣ растёт со скоростью eˣ, логарифм растёт со скоростью 1/x.",
+          "uk": "Натуральний логарифм обернений до eˣ: там, де eˣ зростає зі швидкістю eˣ, логарифм зростає зі швидкістю 1/x.",
+          "en": "The natural log is the inverse of eˣ: where eˣ grows at rate eˣ, the logarithm grows at rate 1/x."
+        },
+        "formula": "df_ln = 1 / point_x",
+        "substitution": "1 / {point_x} = {result_value}",
+        "result": {
+          "ru": "Производная равна {result_value}.",
+          "uk": "Похідна дорівнює {result_value}.",
+          "en": "The derivative equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему производная логарифма — это 1/x.",
+          "uk": "Чому похідна логарифма — це 1/x.",
+          "en": "Why the derivative of the logarithm is 1/x."
+        },
+        "micro_steps": [
+          { "ru": "Пусть y = ln x, тогда x = eʸ.", "uk": "Нехай y = ln x, тоді x = eʸ.", "en": "Let y = ln x, then x = eʸ." },
+          { "ru": "Производная обратной функции: dx/dy = eʸ, значит dy/dx = 1/eʸ.", "uk": "Похідна оберненої функції: dx/dy = eʸ, отже dy/dx = 1/eʸ.", "en": "Derivative of an inverse function: dx/dy = eʸ, so dy/dx = 1/eʸ." },
+          { "ru": "Но eʸ = x, поэтому dy/dx = 1/x.", "uk": "Але eʸ = x, тому dy/dx = 1/x.", "en": "But eʸ = x, hence dy/dx = 1/x." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Чем больше x, тем медленнее растёт логарифм: производная 1/x уменьшается.",
+          "uk": "Чим більше x, тим повільніше зростає логарифм: похідна 1/x зменшується.",
+          "en": "The larger x, the slower the logarithm grows: the derivative 1/x decreases."
+        },
+        "why": {
+          "ru": "Проверка при x = 1: ln x пересекает ноль с наклоном 1.",
+          "uk": "Перевірка при x = 1: ln x перетинає нуль із нахилом 1.",
+          "en": "Check at x = 1: ln x crosses zero with slope 1."
+        },
+        "visual": {
+          "ru": "Кривая ln x: касательная в точке x = 1 имеет наклон 1, дальше наклон убывает как 1/x.",
+          "uk": "Крива ln x: дотична в точці x = 1 має нахил 1, далі нахил спадає як 1/x.",
+          "en": "The curve ln x: at x = 1 the tangent has slope 1, then the slope decays like 1/x."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.sum_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная суммы", "uk": "Похідна суми", "en": "Derivative of a sum" },
+      "short": {
+        "ru": "(f + g)′ = f′ + g′ — производная суммы равна сумме производных.",
+        "uk": "(f + g)′ = f′ + g′ — похідна суми дорівнює сумі похідних.",
+        "en": "(f + g)′ = f′ + g′ — the derivative of a sum is the sum of the derivatives."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Складываем производные слагаемых: {result_symbol} = {result_value}.",
+          "uk": "Додаємо похідні доданків: {result_symbol} = {result_value}.",
+          "en": "Add the derivatives of the terms: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Приращение суммы равно сумме приращений, и предел суммы равен сумме пределов.",
+          "uk": "Приріст суми дорівнює сумі приростів, і границя суми дорівнює сумі границь.",
+          "en": "The increment of a sum is the sum of increments, and the limit of a sum is the sum of limits."
+        },
+        "formula": "df_sum = d_f + d_g",
+        "substitution": "{d_f} + {d_g} = {result_value}",
+        "result": {
+          "ru": "Производная суммы равна {result_value}.",
+          "uk": "Похідна суми дорівнює {result_value}.",
+          "en": "The derivative of the sum equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Дифференцирование линейно: сумма и разность переносятся по отдельности.",
+          "uk": "Диференціювання лінійне: сума й різниця переносяться окремо.",
+          "en": "Differentiation is linear: sums and differences are differentiated term by term."
+        },
+        "micro_steps": [
+          { "ru": "Приращение суммы: (f + g)(x + Δx) − (f + g)(x) = (f(x + Δx) − f(x)) + (g(x + Δx) − g(x)).", "uk": "Приріст суми: (f + g)(x + Δx) − (f + g)(x) = (f(x + Δx) − f(x)) + (g(x + Δx) − g(x)).", "en": "Increment of a sum: (f + g)(x + Δx) − (f + g)(x) = (f(x + Δx) − f(x)) + (g(x + Δx) − g(x))." },
+          { "ru": "Делим на Δx и переходим к пределу: lim суммы равен сумме lim.", "uk": "Ділимо на Δx і переходимо до границі: lim суми дорівнює сумі lim.", "en": "Divide by Δx and take the limit: the limit of the sum is the sum of the limits." },
+          { "ru": "Значит, (f + g)′ = f′ + g′ — выносим общий множитель и знак после дифференцирования.", "uk": "Отже, (f + g)′ = f′ + g′ — виносимо спільний множник і знак після диференціювання.", "en": "Hence (f + g)′ = f′ + g′: common factors and signs can be pulled out." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Складываем производные: f′ + g′.",
+          "uk": "Додаємо похідні: f′ + g′.",
+          "en": "Add the derivatives: f′ + g′."
+        },
+        "why": {
+          "ru": "Постоянный множитель и знак «минус» тоже можно выносить: (c·f)′ = c·f′.",
+          "uk": "Сталий множник і знак «мінус» теж можна виносити: (c·f)′ = c·f′.",
+          "en": "A constant factor and a minus sign can also be pulled out: (c·f)′ = c·f′."
+        },
+        "visual": {
+          "ru": "Наклон касательной к сумме графиков — это сумма наклонов каждого графика в той же точке.",
+          "uk": "Нахил дотичної до суми графіків — це сума нахилів кожного графіка в тій самій точці.",
+          "en": "The tangent slope of a sum of graphs is the sum of the individual slopes at the same point."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.product_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная произведения", "uk": "Похідна добутку", "en": "Derivative of a product" },
+      "short": {
+        "ru": "(f·g)′ = f′·g + f·g′ — производная первого на второе плюс первое на производную второго.",
+        "uk": "(f·g)′ = f′·g + f·g′ — похідна першого на друге плюс перше на похідну другого.",
+        "en": "(f·g)′ = f′·g + f·g′ — derivative of the first times the second plus the first times the derivative of the second."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Применяем правило произведения в точке: {result_symbol} = {result_value}.",
+          "uk": "Застосовуємо правило добутку в точці: {result_symbol} = {result_value}.",
+          "en": "Apply the product rule at the point: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "При изменении x меняются оба множителя, и прирост произведения складывается из двух вкладов: f′·g и f·g′.",
+          "uk": "При зміні x змінюються обидва множники, і приріст добутку складається з двох внесків: f′·g і f·g′.",
+          "en": "Both factors change with x, and the increment of the product has two contributions: f′·g and f·g′."
+        },
+        "formula": "df_prod = f_deriv * g_val + f_val * g_deriv",
+        "substitution": "{f_deriv} · {g_val} + {f_val} · {g_deriv} = {result_value}",
+        "result": {
+          "ru": "Производная произведения равна {result_value}.",
+          "uk": "Похідна добутку дорівнює {result_value}.",
+          "en": "The derivative of the product equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда две суммы в правиле произведения.",
+          "uk": "Звідки дві суми в правилі добутку.",
+          "en": "Where the two terms in the product rule come from."
+        },
+        "micro_steps": [
+          { "ru": "f(x + Δx)·g(x + Δx) − f(x)·g(x) = (f(x + Δx) − f(x))·g(x + Δx) + f(x)·(g(x + Δx) − g(x)).", "uk": "f(x + Δx)·g(x + Δx) − f(x)·g(x) = (f(x + Δx) − f(x))·g(x + Δx) + f(x)·(g(x + Δx) − g(x)).", "en": "f(x + Δx)·g(x + Δx) − f(x)·g(x) = (f(x + Δx) − f(x))·g(x + Δx) + f(x)·(g(x + Δx) − g(x))." },
+          { "ru": "Делим на Δx: первое слагаемое даёт f′·g, второе — f·g′.", "uk": "Ділимо на Δx: перший доданок дає f′·g, другий — f·g′.", "en": "Divide by Δx: the first term gives f′·g, the second gives f·g′." },
+          { "ru": "В пределе Δx → 0 получаем (f·g)′ = f′·g + f·g′.", "uk": "У границі Δx → 0 отримуємо (f·g)′ = f′·g + f·g′.", "en": "In the limit Δx → 0 we get (f·g)′ = f′·g + f·g′." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Производная первого на второе плюс первое на производную второго.",
+          "uk": "Похідна першого на друге плюс перше на похідну другого.",
+          "en": "Derivative of the first times the second plus the first times the derivative of the second."
+        },
+        "why": {
+          "ru": "Оба множителя «виноваты» в изменении произведения — поэтому два слагаемых.",
+          "uk": "Обидва множники «винні» у зміні добутку — тому два доданки.",
+          "en": "Both factors contribute to the change of the product — hence two terms."
+        },
+        "visual": {
+          "ru": "Если f и g — стороны прямоугольника, то прирост площади идёт полосками вдоль каждой стороны.",
+          "uk": "Якщо f і g — сторони прямокутника, то приріст площі йде смужками вздовж кожної сторони.",
+          "en": "If f and g are the sides of a rectangle, the area grows in two strips, one along each side."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.quotient_numerator",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Числитель производной частного", "uk": "Чисельник похідної частки", "en": "Numerator of the quotient derivative" },
+      "short": {
+        "ru": "Для (f/g)′ числитель равен f′·g − f·g′.",
+        "uk": "Для (f/g)′ чисельник дорівнює f′·g − f·g′.",
+        "en": "For (f/g)′ the numerator is f′·g − f·g′."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Считаем числитель правила частного: {result_symbol} = {result_value}.",
+          "uk": "Рахуємо чисельник правила частки: {result_symbol} = {result_value}.",
+          "en": "Compute the numerator of the quotient rule: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "В правиле частного сверху стоит разность «производная первого на второе минус первое на производную второго».",
+          "uk": "У правилі частки зверху стоїть різниця «похідна першого на друге мінус перше на похідну другого».",
+          "en": "In the quotient rule the top is the difference 'derivative of the first times the second minus the first times the derivative of the second'."
+        },
+        "formula": "num_diff = f_deriv * g_val - f_val * g_deriv",
+        "substitution": "{f_deriv} · {g_val} − {f_val} · {g_deriv} = {result_value}",
+        "result": {
+          "ru": "Числитель равен {result_value}.",
+          "uk": "Чисельник дорівнює {result_value}.",
+          "en": "The numerator equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Как получается числитель f′g − fg′ и почему важен порядок.",
+          "uk": "Як утворюється чисельник f′g − fg′ і чому важливий порядок.",
+          "en": "How f′g − fg′ arises and why the order matters."
+        },
+        "micro_steps": [
+          { "ru": "Разность произведений: (f·g)(x) сравниваем с f(x)g(x) — после приведения к общему знаменателю остаётся f′g − fg′.", "uk": "Різниця добутків: (f·g)(x) порівнюємо з f(x)g(x) — після зведення до спільного знаменника залишається f′g − fg′.", "en": "Comparing the products after bringing to a common denominator leaves f′g − fg′." },
+          { "ru": "Порядок важен: f′·g − f·g′, а не наоборот.", "uk": "Порядок важливий: f′·g − f·g′, а не навпаки.", "en": "Order matters: f′·g − f·g′, not the other way round." },
+          { "ru": "Числитель может быть отрицательным — это нормально, знак даст итоговая дробь.", "uk": "Чисельник може бути від'ємним — це нормально, знак дасть підсумковий дріб.", "en": "The numerator may be negative — the final fraction carries the sign." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Верхняя часть правила частного: f′g − fg′.",
+          "uk": "Верхня частина правила частки: f′g − fg′.",
+          "en": "The top part of the quotient rule: f′g − fg′."
+        },
+        "why": {
+          "ru": "Это «правило произведения наоборот»: вклады двух изменений вычитаются, потому что знаменатель растёт одинаково для обоих.",
+          "uk": "Це «правило добутку навпаки»: внески двох змін віднімаються, бо знаменник зростає однаково для обох.",
+          "en": "It is the product rule reversed: the two contributions are subtracted because the denominator grows the same way for both."
+        },
+        "visual": {
+          "ru": "Если f — числитель, а g — знаменатель, то f′g — как растёт верх, а fg′ — как растёт низ.",
+          "uk": "Якщо f — чисельник, а g — знаменник, то f′g — як зростає верх, а fg′ — як зростає низ.",
+          "en": "If f is the numerator and g the denominator, f′g is how the top grows and fg′ how the bottom grows."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.quotient_value",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная частного", "uk": "Похідна частки", "en": "Derivative of a quotient" },
+      "short": {
+        "ru": "(f/g)′ = (f′·g − f·g′)/g² — делим числитель на квадрат знаменателя.",
+        "uk": "(f/g)′ = (f′·g − f·g′)/g² — ділимо чисельник на квадрат знаменника.",
+        "en": "(f/g)′ = (f′·g − f·g′)/g² — divide the numerator by the square of the denominator."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Делим числитель правила частного на g²: {result_symbol} = {result_value}.",
+          "uk": "Ділимо чисельник правила частки на g²: {result_symbol} = {result_value}.",
+          "en": "Divide the quotient-rule numerator by g²: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "В правиле частного знаменатель возводится в квадрат: (f/g)′ = (f′g − fg′)/g².",
+          "uk": "У правилі частки знаменник підноситься до квадрата: (f/g)′ = (f′g − fg′)/g².",
+          "en": "In the quotient rule the denominator is squared: (f/g)′ = (f′g − fg′)/g²."
+        },
+        "formula": "df_quot = num_diff / g_val ^ 2",
+        "substitution": "{num_diff} / {g_val}² = {result_value}",
+        "result": {
+          "ru": "Производная частного равна {result_value}.",
+          "uk": "Похідна частки дорівнює {result_value}.",
+          "en": "The derivative of the quotient equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему знаменатель именно в квадрате.",
+          "uk": "Чому знаменник саме у квадраті.",
+          "en": "Why the denominator is squared."
+        },
+        "micro_steps": [
+          { "ru": "f/g — это произведение f·g⁻¹.", "uk": "f/g — це добуток f·g⁻¹.", "en": "f/g is the product f·g⁻¹." },
+          { "ru": "По правилу произведения и степени: (f·g⁻¹)′ = f′·g⁻¹ + f·(−g⁻²)·g′.", "uk": "За правилом добутку й степеня: (f·g⁻¹)′ = f′·g⁻¹ + f·(−g⁻²)·g′.", "en": "By the product and power rules: (f·g⁻¹)′ = f′·g⁻¹ + f·(−g⁻²)·g′." },
+          { "ru": "Приводим к общему знаменателю g²: получаем (f′g − fg′)/g².", "uk": "Зводимо до спільного знаменника g²: отримуємо (f′g − fg′)/g².", "en": "Bring to the common denominator g²: this gives (f′g − fg′)/g²." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Числитель делится на квадрат знаменателя.",
+          "uk": "Чисельник ділиться на квадрат знаменника.",
+          "en": "The numerator is divided by the square of the denominator."
+        },
+        "why": {
+          "ru": "Квадрат знаменателя — следствие того, что g⁻¹ дифференцируется в −g⁻²·g′.",
+          "uk": "Квадрат знаменника — наслідок того, що g⁻¹ диференціюється в −g⁻²·g′.",
+          "en": "The squared denominator follows because g⁻¹ differentiates to −g⁻²·g′."
+        },
+        "visual": {
+          "ru": "Если g — ширина, то производная частного тем больше, чем сильнее меняется знаменатель.",
+          "uk": "Якщо g — ширина, то похідна частки тим більша, чим сильніше змінюється знаменник.",
+          "en": "If g is a width, the quotient's derivative is larger the faster the denominator changes."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.chain_rule",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Производная сложной функции", "uk": "Похідна складної функції", "en": "Derivative of a composite function" },
+      "short": {
+        "ru": "(f(g(x)))′ = f′(g)·g′ — производная внешней, умноженная на производную внутренней.",
+        "uk": "(f(g(x)))′ = f′(g)·g′ — похідна зовнішньої, помножена на похідну внутрішньої.",
+        "en": "(f(g(x)))′ = f′(g)·g′ — the outer derivative times the inner derivative."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Перемножаем производные внешней и внутренней функций: {result_symbol} = {result_value}.",
+          "uk": "Перемножуємо похідні зовнішньої і внутрішньої функцій: {result_symbol} = {result_value}.",
+          "en": "Multiply the derivatives of the outer and inner functions: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Скорость изменения композиции равна произведению скоростей: внутренняя функция меняется со своей скоростью, а внешняя — со своей.",
+          "uk": "Швидкість зміни композиції дорівнює добутку швидкостей: внутрішня функція змінюється зі своєю швидкістю, а зовнішня — зі своєю.",
+          "en": "The rate of change of a composition is the product of rates: the inner function changes at one rate, the outer at another."
+        },
+        "formula": "df_chain = outer_deriv * inner_deriv",
+        "substitution": "{outer_deriv} · {inner_deriv} = {result_value}",
+        "result": {
+          "ru": "Производная сложной функции равна {result_value}.",
+          "uk": "Похідна складної функції дорівнює {result_value}.",
+          "en": "The derivative of the composite function equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Цепное правило: «производная внешней на производную внутренней».",
+          "uk": "Ланцюгове правило: «похідна зовнішньої на похідну внутрішньої».",
+          "en": "The chain rule: outer derivative times inner derivative."
+        },
+        "micro_steps": [
+          { "ru": "Пусть y = f(u), а u = g(x); тогда y = f(g(x)).", "uk": "Нехай y = f(u), а u = g(x); тоді y = f(g(x)).", "en": "Let y = f(u) and u = g(x); then y = f(g(x))." },
+          { "ru": "Приращение y через приращение u: Δy ≈ f′(u)·Δu.", "uk": "Приріст y через приріст u: Δy ≈ f′(u)·Δu.", "en": "Increment of y through the increment of u: Δy ≈ f′(u)·Δu." },
+          { "ru": "А Δu ≈ g′(x)·Δx, поэтому Δy/Δx → f′(u)·g′(x).", "uk": "А Δu ≈ g′(x)·Δx, тому Δy/Δx → f′(u)·g′(x).", "en": "And Δu ≈ g′(x)·Δx, so Δy/Δx → f′(u)·g′(x)." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Производная внешней, умноженная на производную внутренней.",
+          "uk": "Похідна зовнішньої, помножена на похідну внутрішньої.",
+          "en": "Outer derivative multiplied by inner derivative."
+        },
+        "why": {
+          "ru": "Это та же логика, что в цепочке передач: скорость на выходе равна произведению передаточных отношений.",
+          "uk": "Це та сама логіка, що в ланцюгу передач: швидкість на виході дорівнює добутку передатних відношень.",
+          "en": "It mirrors a gear train: the output rate is the product of the gear ratios."
+        },
+        "visual": {
+          "ru": "Сначала внутренняя функция сжимает или растягивает аргумент, затем внешняя — результат; наклоны перемножаются.",
+          "uk": "Спочатку внутрішня функція стискає або розтягує аргумент, потім зовнішня — результат; нахили перемножуються.",
+          "en": "First the inner function stretches the argument, then the outer maps the result; the slopes multiply."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.tangent_line",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Уравнение касательной", "uk": "Рівняння дотичної", "en": "Tangent line equation" },
+      "short": {
+        "ru": "y = f′(x₀)·(x − x₀) + f(x₀) — прямая через точку касания с наклоном f′(x₀).",
+        "uk": "y = f′(x₀)·(x − x₀) + f(x₀) — пряма через точку дотику з нахилом f′(x₀).",
+        "en": "y = f′(x₀)·(x − x₀) + f(x₀) — the line through the tangency point with slope f′(x₀)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим значение касательной в точке x: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо значення дотичної у точці x: {result_symbol} = {result_value}.",
+          "en": "Find the value of the tangent line at x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Касательная проходит через (x₀; f(x₀)) и имеет наклон f′(x₀) — отсюда уравнение прямой по точке и угловому коэффициенту.",
+          "uk": "Дотична проходить через (x₀; f(x₀)) і має нахил f′(x₀) — звідси рівняння прямої за точкою та кутовим коефіцієнтом.",
+          "en": "The tangent passes through (x₀, f(x₀)) with slope f′(x₀) — hence the point-slope form of the line."
+        },
+        "formula": "tangent_y = f_deriv_x0 * (point_x - base_x0) + f_x0",
+        "substitution": "{f_deriv_x0} · ({point_x} − {base_x0}) + {f_x0} = {result_value}",
+        "result": {
+          "ru": "Касательная в точке x принимает значение {result_value}.",
+          "uk": "Дотична у точці x набуває значення {result_value}.",
+          "en": "The tangent line at x takes the value {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Три кусочка формулы: наклон, сдвиг от x₀ и значение f(x₀).",
+          "uk": "Три шматочки формули: нахил, зсув від x₀ і значення f(x₀).",
+          "en": "Three pieces of the formula: the slope, the shift from x₀ and the value f(x₀)."
+        },
+        "micro_steps": [
+          { "ru": "При x = x₀ слагаемое f′(x₀)·(x − x₀) обращается в ноль, и y = f(x₀) — совпадает с точкой касания.", "uk": "При x = x₀ доданок f′(x₀)·(x − x₀) перетворюється на нуль, і y = f(x₀) — збігається з точкою дотику.", "en": "At x = x₀ the term f′(x₀)·(x − x₀) vanishes and y = f(x₀), matching the tangency point." },
+          { "ru": "При x на 1 правее x₀ значение вырастет на f′(x₀) — это и есть наклон.", "uk": "При x на 1 правіше x₀ значення зросте на f′(x₀) — це і є нахил.", "en": "Moving x one to the right of x₀ raises y by f′(x₀) — that is the slope." },
+          { "ru": "Для приближения f(x) ≈ f(x₀) + f′(x₀)(x − x₀) — касательная даёт линейное приближение функции рядом с x₀.", "uk": "Для наближення f(x) ≈ f(x₀) + f′(x₀)(x − x₀) — дотична дає лінійне наближення функції поруч з x₀.", "en": "For approximation f(x) ≈ f(x₀) + f′(x₀)(x − x₀): the tangent gives the linear approximation near x₀." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Берём наклон f′(x₀) в точке касания и откладываем его от этой точки.",
+          "uk": "Беремо нахил f′(x₀) у точці дотику і відкладаємо його від цієї точки.",
+          "en": "Take the slope f′(x₀) at the tangency point and measure it from that point."
+        },
+        "why": {
+          "ru": "Геометрический смысл производной: f′(x₀) — угол наклона касательной к графику в точке x₀.",
+          "uk": "Геометричний зміст похідної: f′(x₀) — кут нахилу дотичної до графіка в точці x₀.",
+          "en": "Geometric meaning of the derivative: f′(x₀) is the slope of the tangent to the graph at x₀."
+        },
+        "visual": {
+          "ru": "Прямая касается графика в точке (x₀; f(x₀)) и рядом с ней почти сливается с графиком.",
+          "uk": "Пряма торкається графіка в точці (x₀; f(x₀)) і поруч із нею майже збігається з графіком.",
+          "en": "The line touches the graph at (x₀, f(x₀)) and nearly coincides with it nearby."
+        }
+      }
+    },
+    {
+      "key": "math.derivatives.velocity_meaning",
+      "domain": "mathematics",
+      "topic": "derivatives",
+      "title": { "ru": "Физический смысл производной — скорость", "uk": "Фізичний зміст похідної — швидкість", "en": "Derivative as velocity" },
+      "short": {
+        "ru": "Производная координаты по времени — мгновенная скорость: v(t) = v₀ + a·t.",
+        "uk": "Похідна координати за часом — миттєва швидкість: v(t) = v₀ + a·t.",
+        "en": "The time derivative of position is instantaneous velocity: v(t) = v₀ + a·t."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим скорость как производную координаты в момент t: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо швидкість як похідну координати в момент t: {result_symbol} = {result_value}.",
+          "en": "Find velocity as the derivative of position at time t: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Для равноускоренного движения x(t) = x₀ + v₀·t + a·t²/2; производная от t даёт v₀ + a·t.",
+          "uk": "Для рівноприскореного руху x(t) = x₀ + v₀·t + a·t²/2; похідна від t дає v₀ + a·t.",
+          "en": "For uniformly accelerated motion x(t) = x₀ + v₀·t + a·t²/2; differentiating in t gives v₀ + a·t."
+        },
+        "formula": "vel_v = v0 + accel_a * point_t",
+        "substitution": "{v0} + {accel_a} · {point_t} = {result_value}",
+        "result": {
+          "ru": "Скорость в момент t равна {result_value}.",
+          "uk": "Швидкість у момент t дорівнює {result_value}.",
+          "en": "The velocity at time t equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему скорость — это производная координаты.",
+          "uk": "Чому швидкість — це похідна координати.",
+          "en": "Why velocity is the derivative of position."
+        },
+        "micro_steps": [
+          { "ru": "Средняя скорость — это отношение изменения координаты к промежутку времени Δx/Δt.", "uk": "Середня швидкість — це відношення зміни координати до проміжку часу Δx/Δt.", "en": "Average velocity is the ratio of displacement to the time interval Δx/Δt." },
+          { "ru": "При Δt → 0 средняя скорость превращается в мгновенную — производную x′(t).", "uk": "При Δt → 0 середня швидкість перетворюється на миттєву — похідну x′(t).", "en": "As Δt → 0 the average velocity becomes instantaneous — the derivative x′(t)." },
+          { "ru": "Для x(t) = x₀ + v₀t + at²/2 производная равна v₀ + a·t.", "uk": "Для x(t) = x₀ + v₀t + at²/2 похідна дорівнює v₀ + a·t.", "en": "For x(t) = x₀ + v₀t + at²/2 the derivative is v₀ + a·t." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Скорость — это производная пути по времени.",
+          "uk": "Швидкість — це похідна шляху за часом.",
+          "en": "Velocity is the derivative of position with respect to time."
+        },
+        "why": {
+          "ru": "Ускорение — производная скорости: a = v′(t) = x″(t).",
+          "uk": "Прискорення — похідна швидкості: a = v′(t) = x″(t).",
+          "en": "Acceleration is the derivative of velocity: a = v′(t) = x″(t)."
+        },
+        "visual": {
+          "ru": "На графике x(t) мгновенная скорость — наклон касательной в момент t.",
+          "uk": "На графіку x(t) миттєва швидкість — нахил дотичної в момент t.",
+          "en": "On the x(t) graph the instantaneous velocity is the tangent slope at time t."
+        }
+      }
+    }
+  ]
+}

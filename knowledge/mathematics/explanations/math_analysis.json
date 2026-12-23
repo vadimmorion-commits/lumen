@@ -1,0 +1,650 @@
+{
+  "package_id": "mathematics.explanations.math_analysis",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "math_analysis",
+  "source": "LUMEN mathematics wave 6",
+  "templates": [
+    {
+      "key": "math.math_analysis.limit_ratio_infinity",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Предел отношения на бесконечности", "uk": "Границя відношення на нескінченності", "en": "Limit of a ratio at infinity" },
+      "short": {
+        "ru": "При x → ∞ у отношения многочленов остаётся отношение старших коэффициентов: {result_symbol} = {result_value}.",
+        "uk": "При x → ∞ у відношення многочленів залишається відношення старших коефіцієнтів: {result_symbol} = {result_value}.",
+        "en": "As x → ∞ a ratio of polynomials tends to the ratio of leading coefficients: {result_symbol} = {result_value}."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим предел отношения старших коэффициентов: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо границю відношення старших коефіцієнтів: {result_symbol} = {result_value}.",
+          "en": "Find the limit of the ratio of leading coefficients: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Делим числитель и знаменатель на старшую степень x. Все младшие члены стремятся к нулю, и остаётся отношение коэффициентов при старшей степени.",
+          "uk": "Ділимо чисельник і знаменник на старший степінь x. Усі молодші члени прямують до нуля, і залишається відношення коефіцієнтів при старшому степені.",
+          "en": "Divide numerator and denominator by the highest power of x. All lower-order terms vanish and the ratio of leading coefficients remains."
+        },
+        "formula": "lim_inf = lead_num / lead_den",
+        "substitution": "{lead_num} / {lead_den} = {result_value}",
+        "result": {
+          "ru": "Предел равен {result_value}.",
+          "uk": "Границя дорівнює {result_value}.",
+          "en": "The limit equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему в пределе на бесконечности важны только старшие степени.",
+          "uk": "Чому в границі на нескінченності важливі лише старші степені.",
+          "en": "Why only the leading powers matter in a limit at infinity."
+        },
+        "micro_steps": [
+          { "ru": "Пусть числитель ≈ a·xⁿ, знаменатель ≈ c·xⁿ. Делим обе части на xⁿ.", "uk": "Нехай чисельник ≈ a·xⁿ, знаменник ≈ c·xⁿ. Ділимо обидві частини на xⁿ.", "en": "Let the numerator be ≈ a·xⁿ and the denominator ≈ c·xⁿ. Divide both by xⁿ." },
+          { "ru": "Получаем (a + малое)/(c + малое), где добавки → 0 при x → ∞.", "uk": "Отримуємо (a + мале)/(c + мале), де добавки → 0 при x → ∞.", "en": "We get (a + small)/(c + small), where the additions → 0 as x → ∞." },
+          { "ru": "В пределе остаётся a/c: подставляем {lead_num}/{lead_den} = {result_value}.", "uk": "У границі залишається a/c: підставляємо {lead_num}/{lead_den} = {result_value}.", "en": "In the limit only a/c remains: plug in {lead_num}/{lead_den} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Когда x огромно, младшие слагаемые ничего не значат — предел равен отношению старших коэффициентов.",
+          "uk": "Коли x величезне, молодші доданки нічого не важать — границя дорівнює відношенню старших коефіцієнтів.",
+          "en": "When x is huge the lower-order terms stop mattering — the limit is the ratio of leading coefficients."
+        },
+        "why": {
+          "ru": "Деление на старшую степень убирает неопределённость ∞/∞ и делает предел очевидным.",
+          "uk": "Ділення на старший степінь прибирає невизначеність ∞/∞ і робить границю очевидною.",
+          "en": "Dividing by the highest power removes the ∞/∞ indeterminacy and makes the limit obvious."
+        },
+        "visual": {
+          "ru": "Для больших x график отношения ведёт себя как горизонтальная прямая y = a/c — это и есть асимптота.",
+          "uk": "Для великих x графік відношення поводиться як горизонтальна пряма y = a/c — це і є асимптота.",
+          "en": "For large x the graph of the ratio behaves like the horizontal line y = a/c — that is the asymptote."
+        },
+        "reverse": {
+          "ru": "Обратно: зная предел L и знаменатель, числитель lead_num = L·lead_den.",
+          "uk": "Обернено: знаючи границю L і знаменник, чисельник lead_num = L·lead_den.",
+          "en": "Reverse: given the limit L and the denominator, lead_num = L·lead_den."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.limit_difference_squares",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Предел разности квадратов", "uk": "Границя різниці квадратів", "en": "Limit of a difference of squares" },
+      "short": {
+        "ru": "Раскрывая (x + a)² − x² = 2a·x + a², в пределе при x → ∞ главный член 2a·x, а коэффициент при x равен 2a.",
+        "uk": "Розкриваючи (x + a)² − x² = 2a·x + a², у границі при x → ∞ головний член 2a·x, а коефіцієнт при x дорівнює 2a.",
+        "en": "Expanding (x + a)² − x² = 2a·x + a², the leading term is 2a·x, so the coefficient of x is 2a."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим коэффициент при x в разности квадратов: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо коефіцієнт при x у різниці квадратів: {result_symbol} = {result_value}.",
+          "en": "Find the coefficient of x in the difference of squares: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "После раскрытия квадратов x² сокращается, остаётся линейный член 2·a·x и константа a². Коэффициент при x равен 2·a.",
+          "uk": "Після розкриття квадратів x² скорочується, залишається лінійний член 2·a·x і константа a². Коефіцієнт при x дорівнює 2·a.",
+          "en": "After expanding, x² cancels and the linear term 2·a·x plus a² remains. The coefficient of x is 2·a."
+        },
+        "formula": "lim_sq = 2 * limit_a",
+        "substitution": "2 · {limit_a} = {result_value}",
+        "result": {
+          "ru": "Коэффициент равен {result_value}.",
+          "uk": "Коефіцієнт дорівнює {result_value}.",
+          "en": "The coefficient equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда двойка в (x + a)² − x².",
+          "uk": "Звідки двійка в (x + a)² − x².",
+          "en": "Where the 2 comes from in (x + a)² − x²."
+        },
+        "micro_steps": [
+          { "ru": "Раскрываем: (x + a)² = x² + 2a·x + a².", "uk": "Розкриваємо: (x + a)² = x² + 2a·x + a².", "en": "Expand: (x + a)² = x² + 2a·x + a²." },
+          { "ru": "Вычитаем x²: остаётся 2a·x + a².", "uk": "Віднімаємо x²: залишається 2a·x + a².", "en": "Subtract x²: 2a·x + a² remains." },
+          { "ru": "При большом x главный член — 2a·x, коэффициент 2·{limit_a} = {result_value}.", "uk": "При великому x головний член — 2a·x, коефіцієнт 2·{limit_a} = {result_value}.", "en": "For large x the leading term is 2a·x, with coefficient 2·{limit_a} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Разность квадратов — это удвоенное первое число на второе: 2a·x плюс малая поправка a².",
+          "uk": "Різниця квадратів — це подвоєне перше число на друге: 2a·x плюс мала поправка a².",
+          "en": "The difference of squares is twice the first number times the second: 2a·x plus a small a²."
+        },
+        "why": {
+          "ru": "Формула сокращённого умножения: a² − b² = (a − b)(a + b). Для (x + a) и x это (a)(2x + a) = 2a·x + a².",
+          "uk": "Формула скороченого множення: a² − b² = (a − b)(a + b). Для (x + a) і x це (a)(2x + a) = 2a·x + a².",
+          "en": "The difference-of-squares identity: (x + a)² − x² = a(2x + a) = 2a·x + a²."
+        },
+        "visual": {
+          "ru": "Квадрат со стороной x + a минус квадрат со стороной x — две полосы ширины a и длиной ~x; их суммарная площадь ≈ 2a·x.",
+          "uk": "Квадрат зі стороною x + a мінус квадрат зі стороною x — дві смуги ширини a і довжини ~x; їхня сумарна площа ≈ 2a·x.",
+          "en": "A square of side x + a minus a square of side x gives two strips of width a and length ~x, total area ≈ 2a·x."
+        },
+        "reverse": {
+          "ru": "Обратно: a = (коэффициент)/2, то есть limit_a = lim_sq / 2.",
+          "uk": "Обернено: a = (коефіцієнт)/2, тобто limit_a = lim_sq / 2.",
+          "en": "Reverse: a = (coefficient)/2, i.e. limit_a = lim_sq / 2."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.limit_first_remarkable",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Первый замечательный предел", "uk": "Перша чудова границя", "en": "First remarkable limit" },
+      "short": {
+        "ru": "lim при x → 0 от sin(k·x)/(m·x) равен k/m.",
+        "uk": "lim при x → 0 від sin(k·x)/(m·x) дорівнює k/m.",
+        "en": "lim as x → 0 of sin(k·x)/(m·x) equals k/m."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим предел отношения синуса к аргументу: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо границю відношення синуса до аргументу: {result_symbol} = {result_value}.",
+          "en": "Find the limit of sine over its argument: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Первый замечательный предел: sin t / t → 1 при t → 0. Записываем sin(k·x)/(m·x) = (k/m)·(sin(k·x)/(k·x)) → k/m.",
+          "uk": "Перша чудова границя: sin t / t → 1 при t → 0. Записуємо sin(k·x)/(m·x) = (k/m)·(sin(k·x)/(k·x)) → k/m.",
+          "en": "First remarkable limit: sin t / t → 1 as t → 0. Write sin(k·x)/(m·x) = (k/m)·(sin(k·x)/(k·x)) → k/m."
+        },
+        "formula": "lim_sinc = wave_k / wave_m",
+        "substitution": "{wave_k} / {wave_m} = {result_value}",
+        "result": {
+          "ru": "Предел равен {result_value}.",
+          "uk": "Границя дорівнює {result_value}.",
+          "en": "The limit equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему sin x / x стремится к 1 при x → 0.",
+          "uk": "Чому sin x / x прямує до 1 при x → 0.",
+          "en": "Why sin x / x tends to 1 as x → 0."
+        },
+        "micro_steps": [
+          { "ru": "Для малых x синус почти равен x: sin x ≈ x − x³/6.", "uk": "Для малих x синус майже дорівнює x: sin x ≈ x − x³/6.", "en": "For small x the sine is almost x: sin x ≈ x − x³/6." },
+          { "ru": "Делим на x: sin x / x ≈ 1 − x²/6 → 1.", "uk": "Ділимо на x: sin x / x ≈ 1 − x²/6 → 1.", "en": "Divide by x: sin x / x ≈ 1 − x²/6 → 1." },
+          { "ru": "С учётом коэффициентов: (k/m)·1 = {wave_k}/{wave_m} = {result_value}.", "uk": "З урахуванням коефіцієнтів: (k/m)·1 = {wave_k}/{wave_m} = {result_value}.", "en": "With the coefficients: (k/m)·1 = {wave_k}/{wave_m} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Для малого угла синус почти равен самому углу, поэтому предел sin(k·x)/(m·x) — отношение k к m.",
+          "uk": "Для малого кута синус майже дорівнює самому куту, тому границя sin(k·x)/(m·x) — відношення k до m.",
+          "en": "For a small angle the sine is almost the angle itself, so the limit of sin(k·x)/(m·x) is k over m."
+        },
+        "why": {
+          "ru": "Это первый замечательный предел; он позволяет заменять sin t на t при t → 0 внутри отношений.",
+          "uk": "Це перша чудова границя; вона дозволяє замінювати sin t на t при t → 0 усередині відношень.",
+          "en": "This is the first remarkable limit; it lets you replace sin t by t as t → 0 inside ratios."
+        },
+        "visual": {
+          "ru": "Графики y = sin x и y = x касаются в нуле и почти сливаются возле него — их отношение стремится к 1.",
+          "uk": "Графіки y = sin x і y = x торкаються в нулі й майже зливаються біля нього — їхнє відношення прямує до 1.",
+          "en": "The graphs y = sin x and y = x touch at zero and almost merge nearby — their ratio tends to 1."
+        },
+        "reverse": {
+          "ru": "Обратно: wave_k = lim_sinc · wave_m, wave_m = wave_k / lim_sinc.",
+          "uk": "Обернено: wave_k = lim_sinc · wave_m, wave_m = wave_k / lim_sinc.",
+          "en": "Reverse: wave_k = lim_sinc · wave_m, wave_m = wave_k / lim_sinc."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.limit_second_remarkable",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Второй замечательный предел", "uk": "Друга чудова границя", "en": "Second remarkable limit" },
+      "short": {
+        "ru": "lim при x → ∞ от (1 + k/x)^x равен e^k.",
+        "uk": "lim при x → ∞ від (1 + k/x)^x дорівнює e^k.",
+        "en": "lim as x → ∞ of (1 + k/x)^x equals e^k."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем предел: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо границю: {result_symbol} = {result_value}.",
+          "en": "Evaluate the limit: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Второй замечательный предел: (1 + 1/n)ⁿ → e. Для (1 + k/x)^x делаем замену и получаем e^k.",
+          "uk": "Друга чудова границя: (1 + 1/n)ⁿ → e. Для (1 + k/x)^x робимо заміну й отримуємо e^k.",
+          "en": "Second remarkable limit: (1 + 1/n)ⁿ → e. For (1 + k/x)^x a substitution gives e^k."
+        },
+        "formula": "lim_exp = exp(coef_k)",
+        "substitution": "e^{coef_k} = {result_value}",
+        "result": {
+          "ru": "Предел равен {result_value}.",
+          "uk": "Границя дорівнює {result_value}.",
+          "en": "The limit equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда в пределе появляется число e.",
+          "uk": "Звідки в границі з'являється число e.",
+          "en": "Where the number e comes from in the limit."
+        },
+        "micro_steps": [
+          { "ru": "Если начислять проценты чаще, вклад растёт быстрее: за n периодов множитель (1 + 1/n)ⁿ.", "uk": "Якщо нараховувати відсотки частіше, вклад зростає швидше: за n періодів множник (1 + 1/n)ⁿ.", "en": "The more often interest is compounded, the faster the deposit grows: over n periods the factor is (1 + 1/n)ⁿ." },
+          { "ru": "При n → ∞ этот множитель стремится к e ≈ 2.718.", "uk": "При n → ∞ цей множник прямує до e ≈ 2.718.", "en": "As n → ∞ this factor tends to e ≈ 2.718." },
+          { "ru": "С коэффициентом k получаем e^k: e^{coef_k} = {result_value}.", "uk": "З коефіцієнтом k отримуємо e^k: e^{coef_k} = {result_value}.", "en": "With coefficient k we get e^k: e^{coef_k} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Второй замечательный предел говорит, что (1 + k/x)^x при больших x превращается в e^k.",
+          "uk": "Друга чудова границя каже, що (1 + k/x)^x при великих x перетворюється на e^k.",
+          "en": "The second remarkable limit says that (1 + k/x)^x turns into e^k for large x."
+        },
+        "why": {
+          "ru": "Это определение экспоненты через предельную схему «малая относительная добавка, повторённая много раз».",
+          "uk": "Це визначення експоненти через граничну схему «мала відносна добавка, повторена багато разів».",
+          "en": "This defines the exponential via a limit of a small relative increase repeated many times."
+        },
+        "visual": {
+          "ru": "Графики (1 + k/x)^x при росте x подходят к горизонтальной прямой e^k.",
+          "uk": "Графіки (1 + k/x)^x при зростанні x підходять до горизонтальної прямої e^k.",
+          "en": "Graphs of (1 + k/x)^x approach the horizontal line e^k as x grows."
+        },
+        "reverse": {
+          "ru": "Обратно: coef_k = ln(lim_exp).",
+          "uk": "Обернено: coef_k = ln(lim_exp).",
+          "en": "Reverse: coef_k = ln(lim_exp)."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.horizontal_asymptote",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Горизонтальная асимптота", "uk": "Горизонтальна асимптота", "en": "Horizontal asymptote" },
+      "short": {
+        "ru": "Асимптота рациональной функции при x → ∞ — прямая y = a/c.",
+        "uk": "Асимптота раціональної функції при x → ∞ — пряма y = a/c.",
+        "en": "A horizontal asymptote of a rational function is the line y = a/c."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим горизонтальную асимптоту: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо горизонтальну асимптоту: {result_symbol} = {result_value}.",
+          "en": "Find the horizontal asymptote: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Предел функции при x → ∞ равен отношению старших коэффициентов a/c. Значит, график приближается к прямой y = a/c.",
+          "uk": "Границя функції при x → ∞ дорівнює відношенню старших коефіцієнтів a/c. Отже, графік наближається до прямої y = a/c.",
+          "en": "The limit at infinity is the ratio of the leading coefficients a/c, so the graph approaches the line y = a/c."
+        },
+        "formula": "asymptote_y = coef_a / coef_c",
+        "substitution": "{coef_a} / {coef_c} = {result_value}",
+        "result": {
+          "ru": "Асимптота: y = {result_value}.",
+          "uk": "Асимптота: y = {result_value}.",
+          "en": "The asymptote is y = {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Что означает «горизонтальная асимптота».",
+          "uk": "Що означає «горизонтальна асимптота».",
+          "en": "What a horizontal asymptote means."
+        },
+        "micro_steps": [
+          { "ru": "Асимптота — это прямая, к которой график подходит бесконечно близко, но не пересекает массово.", "uk": "Асимптота — це пряма, до якої графік підходить нескінченно близько.", "en": "An asymptote is a line the graph approaches arbitrarily closely." },
+          { "ru": "Для y = (a·x + …)/(c·x + …) на бесконечности главное — a·x/(c·x) = a/c.", "uk": "Для y = (a·x + …)/(c·x + …) на нескінченності головне — a·x/(c·x) = a/c.", "en": "For y = (a·x + …)/(c·x + …) at infinity the dominant part is a·x/(c·x) = a/c." },
+          { "ru": "Подставляем: {coef_a}/{coef_c} = {result_value}.", "uk": "Підставляємо: {coef_a}/{coef_c} = {result_value}.", "en": "Substitute: {coef_a}/{coef_c} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Когда x очень большой, график функции почти не меняется по высоте и идёт вдоль горизонтальной прямой y = a/c.",
+          "uk": "Коли x дуже великий, графік функції майже не змінюється по висоті й іде вздовж горизонтальної прямої y = a/c.",
+          "en": "For very large x the graph hardly changes height and runs along the horizontal line y = a/c."
+        },
+        "why": {
+          "ru": "Это предел функции при x → ∞; он превращает знание о пределе в геометрический факт о графике.",
+          "uk": "Це границя функції при x → ∞; вона перетворює знання про границю в геометричний факт про графік.",
+          "en": "It is the limit as x → ∞; it turns knowledge about the limit into a geometric fact about the graph."
+        },
+        "visual": {
+          "ru": "Гипербола y = a/(c·x) + a/c: ветви прижимаются сверху и снизу к пунктирной прямой y = a/c.",
+          "uk": "Гіпербола y = a/(c·x) + a/c: вітки притискаються зверху й знизу до пунктирної прямої y = a/c.",
+          "en": "The hyperbola y = a/(c·x) + a/c: its branches hug the dashed line y = a/c from above and below."
+        },
+        "reverse": {
+          "ru": "Обратно: coef_a = asymptote_y · coef_c, coef_c = coef_a / asymptote_y.",
+          "uk": "Обернено: coef_a = asymptote_y · coef_c, coef_c = coef_a / asymptote_y.",
+          "en": "Reverse: coef_a = asymptote_y · coef_c, coef_c = coef_a / asymptote_y."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.d_alembert_ratio",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Признак Д’Аламбера", "uk": "Ознака Д’Аламбера", "en": "D’Alembert ratio test" },
+      "short": {
+        "ru": "Для сходимости числового ряда рассматривают предел отношения соседних членов: L = a_{n+1}/a_n.",
+        "uk": "Для збіжності числового ряду розглядають границю відношення сусідніх членів: L = a_{n+1}/a_n.",
+        "en": "For series convergence one takes the limit of the ratio of consecutive terms: L = a_{n+1}/a_n."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим предел отношения соседних членов: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо границю відношення сусідніх членів: {result_symbol} = {result_value}.",
+          "en": "Find the limit of the ratio of consecutive terms: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Признак Д’Аламбера: если L < 1 — ряд сходится, если L > 1 — расходится, если L = 1 — признак не даёт ответа. Здесь L = term_next / term_current.",
+          "uk": "Ознака Д’Аламбера: якщо L < 1 — ряд збігається, якщо L > 1 — розбігається, якщо L = 1 — ознака не дає відповіді. Тут L = term_next / term_current.",
+          "en": "D’Alembert’s test: L < 1 means convergence, L > 1 means divergence, L = 1 is inconclusive. Here L = term_next / term_current."
+        },
+        "formula": "ratio_limit = term_next / term_current",
+        "substitution": "{term_next} / {term_current} = {result_value}",
+        "result": {
+          "ru": "Предел отношения равен {result_value}.",
+          "uk": "Границя відношення дорівнює {result_value}.",
+          "en": "The ratio limit equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему по отношению соседних членов судят о сходимости ряда.",
+          "uk": "Чому за відношенням сусідніх членів судять про збіжність ряду.",
+          "en": "Why the ratio of neighboring terms tells whether a series converges."
+        },
+        "micro_steps": [
+          { "ru": "Если каждый следующий член меньше предыдущего в q < 1 раз, ряд — геометрическая прогрессия со знаменателем q < 1 и сходится.", "uk": "Якщо кожен наступний член менший за попередній у q < 1 разів, ряд — геометрична прогресія зі знаменником q < 1 і збігається.", "en": "If each term is q < 1 times the previous one, the series is geometric with ratio q < 1 and converges." },
+          { "ru": "Предел отношения соседних членов и есть этот q (в перспективе).", "uk": "Границя відношення сусідніх членів і є це q (у перспективі).", "en": "The limit of the term ratio is exactly this q in the long run." },
+          { "ru": "Считаем: {term_next}/{term_current} = {result_value}.", "uk": "Рахуємо: {term_next}/{term_current} = {result_value}.", "en": "Compute: {term_next}/{term_current} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Смотрим, во сколько раз каждый следующий член больше или меньше предыдущего; если меньше — ряд сходится.",
+          "uk": "Дивимось, у скільки разів кожен наступний член більший або менший за попередній; якщо менший — ряд збігається.",
+          "en": "Look at how many times bigger or smaller each term is compared with the previous one; smaller means convergence."
+        },
+        "why": {
+          "ru": "Признак Д’Аламбера сравнивает ряд с геометрической прогрессией: та сходится при знаменателе меньше 1.",
+          "uk": "Ознака Д’Аламбера порівнює ряд із геометричною прогресією: та збігається при знаменнику меншому за 1.",
+          "en": "D’Alembert’s test compares the series with a geometric progression, which converges when its ratio is below 1."
+        },
+        "visual": {
+          "ru": "Столбики членов ряда: если каждый следующий заметно ниже предыдущего (L < 1), сумма стабилизируется.",
+          "uk": "Стовпчики членів ряду: якщо кожен наступний помітно нижчий за попередній (L < 1), сума стабілізується.",
+          "en": "Bars of the series terms: if each next bar is noticeably shorter (L < 1), the sum settles down."
+        },
+        "reverse": {
+          "ru": "Обратно: term_next = ratio_limit · term_current, term_current = term_next / ratio_limit.",
+          "uk": "Обернено: term_next = ratio_limit · term_current, term_current = term_next / ratio_limit.",
+          "en": "Reverse: term_next = ratio_limit · term_current, term_current = term_next / ratio_limit."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.convergence_radius",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Радиус сходимости степенного ряда", "uk": "Радіус збіжності степеневого ряду", "en": "Radius of convergence of a power series" },
+      "short": {
+        "ru": "Радиус сходимости R = 1/L, где L — предел отношения соседних коэффициентов.",
+        "uk": "Радіус збіжності R = 1/L, де L — границя відношення сусідніх коефіцієнтів.",
+        "en": "The radius of convergence is R = 1/L, where L is the limit of the ratio of consecutive coefficients."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим радиус сходимости: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо радіус збіжності: {result_symbol} = {result_value}.",
+          "en": "Find the radius of convergence: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Ряд сходится, когда |x|·L < 1, то есть |x| < 1/L. Значит, радиус сходимости R = 1/L.",
+          "uk": "Ряд збігається, коли |x|·L < 1, тобто |x| < 1/L. Отже, радіус збіжності R = 1/L.",
+          "en": "The series converges when |x|·L < 1, i.e. |x| < 1/L. So the radius of convergence is R = 1/L."
+        },
+        "formula": "radius_r = 1 / ratio_limit",
+        "substitution": "1 / {ratio_limit} = {result_value}",
+        "result": {
+          "ru": "Радиус сходимости равен {result_value}.",
+          "uk": "Радіус збіжності дорівнює {result_value}.",
+          "en": "The radius of convergence equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему радиус сходимости — обратная величина к пределу отношения.",
+          "uk": "Чому радіус збіжності — обернена величина до границі відношення.",
+          "en": "Why the radius of convergence is the reciprocal of the ratio limit."
+        },
+        "micro_steps": [
+          { "ru": "Степенной ряд: Σ c_n·xⁿ. Отношение соседних членов при больших n ≈ L·|x|.", "uk": "Степеневий ряд: Σ c_n·xⁿ. Відношення сусідніх членів при великих n ≈ L·|x|.", "en": "Power series: Σ c_n·xⁿ. The ratio of consecutive terms for large n ≈ L·|x|." },
+          { "ru": "Для сходимости нужно L·|x| < 1, то есть |x| < 1/L.", "uk": "Для збіжності потрібно L·|x| < 1, тобто |x| < 1/L.", "en": "Convergence requires L·|x| < 1, i.e. |x| < 1/L." },
+          { "ru": "Отсюда R = 1/L: 1/{ratio_limit} = {result_value}.", "uk": "Звідси R = 1/L: 1/{ratio_limit} = {result_value}.", "en": "Hence R = 1/L: 1/{ratio_limit} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Радиус сходимости — это граница по x, внутри которой ряд ещё сходится; она обратна предельному отношению коэффициентов.",
+          "uk": "Радіус збіжності — це межа по x, усередині якої ряд ще збігається; вона обернена до граничного відношення коефіцієнтів.",
+          "en": "The radius of convergence is the x-boundary inside which the series still converges; it is the reciprocal of the coefficient ratio limit."
+        },
+        "why": {
+          "ru": "Признак Д’Аламбера даёт условие L·|x| < 1; разрешая его относительно |x|, получаем R = 1/L.",
+          "uk": "Ознака Д’Аламбера дає умову L·|x| < 1; розв'язуючи її відносно |x|, отримуємо R = 1/L.",
+          "en": "The ratio test gives L·|x| < 1; solving for |x| yields R = 1/L."
+        },
+        "visual": {
+          "ru": "На числовой оси ряд сходится внутри интервала (−R, R) и расходится вне его.",
+          "uk": "На числовій осі ряд збігається всередині інтервалу (−R, R) і розбігається поза ним.",
+          "en": "On the number line the series converges inside (−R, R) and diverges outside."
+        },
+        "reverse": {
+          "ru": "Обратно: ratio_limit = 1 / radius_r.",
+          "uk": "Обернено: ratio_limit = 1 / radius_r.",
+          "en": "Reverse: ratio_limit = 1 / radius_r."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.taylor_exp2",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Приближение eˣ многочленом Тейлора", "uk": "Наближення eˣ многочленом Тейлора", "en": "Approximating eˣ by a Taylor polynomial" },
+      "short": {
+        "ru": "eˣ ≈ 1 + x + x²/2 — первые три члена ряда Маклорена.",
+        "uk": "eˣ ≈ 1 + x + x²/2 — перші три члени ряду Маклорена.",
+        "en": "eˣ ≈ 1 + x + x²/2 — the first three Maclaurin terms."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Считаем приближение eˣ многочленом второй степени: {result_symbol} = {result_value}.",
+          "uk": "Рахуємо наближення eˣ многочленом другого степеня: {result_symbol} = {result_value}.",
+          "en": "Compute the quadratic approximation to eˣ: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Ряд Маклорена для eˣ: 1 + x + x²/2! + x³/3! + … Удерживая три члена, получаем 1 + x + x²/2.",
+          "uk": "Ряд Маклорена для eˣ: 1 + x + x²/2! + x³/3! + … Утримуючи три члени, отримуємо 1 + x + x²/2.",
+          "en": "Maclaurin series for eˣ: 1 + x + x²/2! + x³/3! + … Keeping three terms gives 1 + x + x²/2."
+        },
+        "formula": "taylor_exp = 1 + point_x + point_x ^ 2 / 2",
+        "substitution": "1 + {point_x} + {point_x}² / 2 = {result_value}",
+        "result": {
+          "ru": "Приближение равно {result_value}.",
+          "uk": "Наближення дорівнює {result_value}.",
+          "en": "The approximation equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Как из производных экспоненты получаются коэффициенты 1, 1, 1/2.",
+          "uk": "Як з похідних експоненти виходять коефіцієнти 1, 1, 1/2.",
+          "en": "How the derivatives of the exponential produce the coefficients 1, 1, 1/2."
+        },
+        "micro_steps": [
+          { "ru": "Все производные eˣ в нуле равны 1: f(0) = f′(0) = f″(0) = 1.", "uk": "Усі похідні eˣ у нулі дорівнюють 1: f(0) = f′(0) = f″(0) = 1.", "en": "All derivatives of eˣ at zero equal 1: f(0) = f′(0) = f″(0) = 1." },
+          { "ru": "Коэффициенты Тейлора: f⁽ⁿ⁾(0)/n! — получаем 1, 1, 1/2, 1/6, …", "uk": "Коефіцієнти Тейлора: f⁽ⁿ⁾(0)/n! — отримуємо 1, 1, 1/2, 1/6, …", "en": "Taylor coefficients are f⁽ⁿ⁾(0)/n! — giving 1, 1, 1/2, 1/6, …" },
+          { "ru": "Подставляем x = {point_x}: 1 + {point_x} + {point_x}²/2 = {result_value}.", "uk": "Підставляємо x = {point_x}: 1 + {point_x} + {point_x}²/2 = {result_value}.", "en": "Substitute x = {point_x}: 1 + {point_x} + {point_x}²/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Экспоненту можно приблизить суммой 1 + x + x²/2 — это как «первые три кирпича» её бесконечного ряда.",
+          "uk": "Експоненту можна наблизити сумою 1 + x + x²/2 — це як «перші три цеглини» її нескінченного ряду.",
+          "en": "The exponential can be approximated by 1 + x + x²/2 — the first three bricks of its infinite series."
+        },
+        "why": {
+          "ru": "Многочлен Тейлора совпадает с функцией по значению и производным в точке 0; чем больше членов, тем точнее.",
+          "uk": "Многочлен Тейлора збігається з функцією за значенням і похідними в точці 0; чим більше членів, тим точніше.",
+          "en": "The Taylor polynomial matches the function's value and derivatives at 0; more terms mean better accuracy."
+        },
+        "visual": {
+          "ru": "График параболы 1 + x + x²/2 касается кривой eˣ в нуле и неплохо повторяет её на небольшом отрезке.",
+          "uk": "Графік параболи 1 + x + x²/2 торкається кривої eˣ у нулі й непогано повторює її на невеличкому відрізку.",
+          "en": "The parabola 1 + x + x²/2 is tangent to eˣ at zero and tracks it well over a short interval."
+        },
+        "reverse": {
+          "ru": "Обратно: по значению многочлена T находим x = −1 + √(2T − 1).",
+          "uk": "Обернено: за значенням многочлена T знаходимо x = −1 + √(2T − 1).",
+          "en": "Reverse: given the polynomial value T, x = −1 + √(2T − 1)."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.taylor_sin_correction",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Поправка третьего порядка в ряде синуса", "uk": "Поправка третього порядку в ряді синуса", "en": "Third-order correction in the sine series" },
+      "short": {
+        "ru": "После первых членов sin x ≈ x − x³/6 поправка равна x³/6.",
+        "uk": "Після перших членів sin x ≈ x − x³/6 поправка дорівнює x³/6.",
+        "en": "After the first terms sin x ≈ x − x³/6, the correction is x³/6."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим величину поправки третьего порядка: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо величину поправки третього порядку: {result_symbol} = {result_value}.",
+          "en": "Find the third-order correction: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Разложение sin x: x − x³/3! + x⁵/5! − … Третья степень входит с коэффициентом 1/3! = 1/6, поэтому поправка равна x³/6.",
+          "uk": "Розклад sin x: x − x³/3! + x⁵/5! − … Третій степінь входить із коефіцієнтом 1/3! = 1/6, тому поправка дорівнює x³/6.",
+          "en": "sin x = x − x³/3! + x⁵/5! − … The cubic term has coefficient 1/3! = 1/6, so the correction is x³/6."
+        },
+        "formula": "taylor_corr = point_x ^ 3 / 6",
+        "substitution": "{point_x}³ / 6 = {result_value}",
+        "result": {
+          "ru": "Поправка равна {result_value}.",
+          "uk": "Поправка дорівнює {result_value}.",
+          "en": "The correction equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему знаменатель поправки равен 6.",
+          "uk": "Чому знаменник поправки дорівнює 6.",
+          "en": "Why the denominator of the correction is 6."
+        },
+        "micro_steps": [
+          { "ru": "Третья производная sin x равна −cos x; в нуле это −1.", "uk": "Третя похідна sin x дорівнює −cos x; у нулі це −1.", "en": "The third derivative of sin x is −cos x, which equals −1 at zero." },
+          { "ru": "Коэффициент при x³: f‴(0)/3! = −1/6.", "uk": "Коефіцієнт при x³: f‴(0)/3! = −1/6.", "en": "The coefficient of x³ is f‴(0)/3! = −1/6." },
+          { "ru": "Значит, отбрасываемая поправка x − sin x = x³/6: {point_x}³/6 = {result_value}.", "uk": "Отже, відкидана поправка x − sin x = x³/6: {point_x}³/6 = {result_value}.", "en": "So the dropped correction is x − sin x = x³/6: {point_x}³/6 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Синус почти равен x, но чуть меньше; разницу замечает уже кубический член x³/6.",
+          "uk": "Синус майже дорівнює x, але трохи менший; різницю помічає вже кубічний член x³/6.",
+          "en": "The sine is almost x but slightly less; the difference shows up at the cubic term x³/6."
+        },
+        "why": {
+          "ru": "Ряд Тейлора содержит только нечётные степени, и первая после x — третья, с факториалом 3! в знаменателе.",
+          "uk": "Ряд Тейлора містить лише непарні степені, і перша після x — третя, з факторіалом 3! у знаменнику.",
+          "en": "The Taylor series has only odd powers, and the first after x is cubic, with 3! in the denominator."
+        },
+        "visual": {
+          "ru": "Графики y = sin x и y = x почти совпадают у нуля; их разность растёт кубически: ≈ x³/6.",
+          "uk": "Графіки y = sin x і y = x майже збігаються біля нуля; їхня різниця зростає кубічно: ≈ x³/6.",
+          "en": "Graphs of y = sin x and y = x almost coincide near zero; their difference grows cubically: ≈ x³/6."
+        },
+        "reverse": {
+          "ru": "Обратно: x = ∛(6·taylor_corr).",
+          "uk": "Обернено: x = ∛(6·taylor_corr).",
+          "en": "Reverse: x = ∛(6·taylor_corr)."
+        }
+      }
+    },
+    {
+      "key": "math.math_analysis.taylor_cos2",
+      "domain": "mathematics",
+      "topic": "math_analysis",
+      "title": { "ru": "Приближение cos x квадратичным многочленом", "uk": "Наближення cos x квадратичним многочленом", "en": "Quadratic approximation of cos x" },
+      "short": {
+        "ru": "cos x ≈ 1 − x²/2 — первые два члена ряда Маклорена.",
+        "uk": "cos x ≈ 1 − x²/2 — перші два члени ряду Маклорена.",
+        "en": "cos x ≈ 1 − x²/2 — the first two Maclaurin terms."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Считаем приближение cos x многочленом второй степени: {result_symbol} = {result_value}.",
+          "uk": "Рахуємо наближення cos x многочленом другого степеня: {result_symbol} = {result_value}.",
+          "en": "Compute the quadratic approximation of cos x: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Ряд Маклорена для cos x: 1 − x²/2! + x⁴/4! − … Оставляя два члена, получаем 1 − x²/2.",
+          "uk": "Ряд Маклорена для cos x: 1 − x²/2! + x⁴/4! − … Залишаючи два члени, отримуємо 1 − x²/2.",
+          "en": "Maclaurin series for cos x: 1 − x²/2! + x⁴/4! − … Keeping two terms gives 1 − x²/2."
+        },
+        "formula": "taylor_cos = 1 - point_x ^ 2 / 2",
+        "substitution": "1 − {point_x}² / 2 = {result_value}",
+        "result": {
+          "ru": "Приближение равно {result_value}.",
+          "uk": "Наближення дорівнює {result_value}.",
+          "en": "The approximation equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда в приближении косинуса минус x²/2.",
+          "uk": "Звідки в наближенні косинуса мінус x²/2.",
+          "en": "Where the minus x²/2 in the cosine approximation comes from."
+        },
+        "micro_steps": [
+          { "ru": "cos 0 = 1, вторая производная cos x равна −cos x, в нуле это −1.", "uk": "cos 0 = 1, друга похідна cos x дорівнює −cos x, у нулі це −1.", "en": "cos 0 = 1, and the second derivative of cos x is −cos x, which is −1 at zero." },
+          { "ru": "Коэффициент при x²: f″(0)/2! = −1/2.", "uk": "Коефіцієнт при x²: f″(0)/2! = −1/2.", "en": "The coefficient of x² is f″(0)/2! = −1/2." },
+          { "ru": "Подставляем x = {point_x}: 1 − {point_x}²/2 = {result_value}.", "uk": "Підставляємо x = {point_x}: 1 − {point_x}²/2 = {result_value}.", "en": "Substitute x = {point_x}: 1 − {point_x}²/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Около нуля косинус ведёт себя как перевёрнутая парабола 1 − x²/2.",
+          "uk": "Біля нуля косинус поводиться як перевернута парабола 1 − x²/2.",
+          "en": "Near zero the cosine behaves like the downward parabola 1 − x²/2."
+        },
+        "why": {
+          "ru": "В нуле косинус имеет максимум, поэтому первая поправка отрицательна и квадратична.",
+          "uk": "У нулі косинус має максимум, тому перша поправка від'ємна й квадратична.",
+          "en": "At zero the cosine has a maximum, so its first correction is negative and quadratic."
+        },
+        "visual": {
+          "ru": "Парабола 1 − x²/2 касается cos x в точке (0, 1) и хорошо повторяет горб косинуса возле нуля.",
+          "uk": "Парабола 1 − x²/2 торкається cos x у точці (0, 1) і добре повторює горб косинуса біля нуля.",
+          "en": "The parabola 1 − x²/2 is tangent to cos x at (0, 1) and follows the cosine hump near zero well."
+        },
+        "reverse": {
+          "ru": "Обратно: x = √(2·(1 − taylor_cos)).",
+          "uk": "Обернено: x = √(2·(1 − taylor_cos)).",
+          "en": "Reverse: x = √(2·(1 − taylor_cos))."
+        }
+      }
+    }
+  ]
+}

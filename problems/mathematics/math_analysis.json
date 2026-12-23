@@ -1,0 +1,243 @@
+{
+  "package_id": "mathematics.math_analysis.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "math_analysis",
+  "source": "LUMEN problem corpus, mathematics wave 6",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.analysis.limit_ratio_infinity.1",
+      "title": { "ru": "Предел отношения многочленов на бесконечности", "uk": "Границя відношення многочленів на нескінченності", "en": "Limit of a polynomial ratio at infinity" },
+      "statement": {
+        "ru": "Найдите предел отношения многочленов одинаковой степени при x → ∞, если коэффициент при старшей степени в числителе равен 6, а в знаменателе — 2.",
+        "uk": "Знайдіть границю відношення многочленів однакового степеня при x → ∞, якщо коефіцієнт при старшому степені в чисельнику дорівнює 6, а в знаменнику — 2.",
+        "en": "Find the limit at x → ∞ of a ratio of equal-degree polynomials whose leading coefficients are 6 in the numerator and 2 in the denominator."
+      },
+      "model": {
+        "problem_id": "problem-analysis-limit-ratio-infinity-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "lead_num", "value": 6 },
+          { "symbol": "lead_den", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "lim_inf" }],
+        "equations": [],
+        "requested_outputs": ["lim_inf"]
+      },
+      "parameters": [
+        { "symbol": "lead_num", "label": { "ru": "Старший коэффициент числителя", "uk": "Старший коефіцієнт чисельника", "en": "Leading numerator coefficient" }, "min": "1", "max": "9", "step": "1" },
+        { "symbol": "lead_den", "label": { "ru": "Старший коэффициент знаменателя", "uk": "Старший коефіцієнт знаменника", "en": "Leading denominator coefficient" }, "min": "1", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "lim_inf": "3" },
+      "difficulty": 2,
+      "tags": ["limit", "infinity", "rational_function"]
+    },
+    {
+      "id": "problem.analysis.limit_difference_squares.1",
+      "title": { "ru": "Разность квадратов: коэффициент при x", "uk": "Різниця квадратів: коефіцієнт при x", "en": "Difference of squares: coefficient of x" },
+      "statement": {
+        "ru": "Раскройте (x + 3)² − x² и найдите коэффициент при x.",
+        "uk": "Розкрийте (x + 3)² − x² і знайдіть коефіцієнт при x.",
+        "en": "Expand (x + 3)² − x² and find the coefficient of x."
+      },
+      "model": {
+        "problem_id": "problem-analysis-limit-difference-squares-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "limit_a", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "lim_sq" }],
+        "equations": [],
+        "requested_outputs": ["lim_sq"]
+      },
+      "parameters": [
+        { "symbol": "limit_a", "label": { "ru": "Число a", "uk": "Число a", "en": "Number a" }, "min": "-5", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "lim_sq": "6" },
+      "difficulty": 1,
+      "tags": ["limit", "algebraic_identity", "expansion"]
+    },
+    {
+      "id": "problem.analysis.limit_first_remarkable.1",
+      "title": { "ru": "Первый замечательный предел", "uk": "Перша чудова границя", "en": "First remarkable limit" },
+      "statement": {
+        "ru": "Найдите lim при x → 0 от sin(3x)/(2x).",
+        "uk": "Знайдіть lim при x → 0 від sin(3x)/(2x).",
+        "en": "Find lim as x → 0 of sin(3x)/(2x)."
+      },
+      "model": {
+        "problem_id": "problem-analysis-limit-first-remarkable-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "wave_k", "value": 3 },
+          { "symbol": "wave_m", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "lim_sinc" }],
+        "equations": [],
+        "requested_outputs": ["lim_sinc"]
+      },
+      "parameters": [
+        { "symbol": "wave_k", "label": { "ru": "Коэффициент в аргументе (k)", "uk": "Коефіцієнт в аргументі (k)", "en": "Argument coefficient (k)" }, "min": "1", "max": "6", "step": "1" },
+        { "symbol": "wave_m", "label": { "ru": "Коэффициент в знаменателе (m)", "uk": "Коефіцієнт у знаменнику (m)", "en": "Denominator coefficient (m)" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "lim_sinc": "1.5" },
+      "difficulty": 2,
+      "tags": ["limit", "trigonometry", "remarkable_limit"]
+    },
+    {
+      "id": "problem.analysis.limit_second_remarkable.1",
+      "title": { "ru": "Второй замечательный предел", "uk": "Друга чудова границя", "en": "Second remarkable limit" },
+      "statement": {
+        "ru": "Найдите lim при x → ∞ от (1 + 2/x)^x.",
+        "uk": "Знайдіть lim при x → ∞ від (1 + 2/x)^x.",
+        "en": "Find lim as x → ∞ of (1 + 2/x)^x."
+      },
+      "model": {
+        "problem_id": "problem-analysis-limit-second-remarkable-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_k", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "lim_exp" }],
+        "equations": [],
+        "requested_outputs": ["lim_exp"]
+      },
+      "parameters": [
+        { "symbol": "coef_k", "label": { "ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Coefficient k" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "lim_exp": "7.38905609893065" },
+      "difficulty": 2,
+      "tags": ["limit", "remarkable_limit", "exponential"]
+    },
+    {
+      "id": "problem.analysis.horizontal_asymptote.1",
+      "title": { "ru": "Горизонтальная асимптота графика", "uk": "Горизонтальна асимптота графіка", "en": "Horizontal asymptote of a graph" },
+      "statement": {
+        "ru": "Найдите уравнение горизонтальной асимптоты графика функции y = (6x + 1)/(2x − 3).",
+        "uk": "Знайдіть рівняння горизонтальної асимптоти графіка функції y = (6x + 1)/(2x − 3).",
+        "en": "Find the horizontal asymptote of the graph of y = (6x + 1)/(2x − 3)."
+      },
+      "model": {
+        "problem_id": "problem-analysis-horizontal-asymptote-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "coef_a", "value": 6 },
+          { "symbol": "coef_c", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "asymptote_y" }],
+        "equations": [],
+        "requested_outputs": ["asymptote_y"]
+      },
+      "parameters": [
+        { "symbol": "coef_a", "label": { "ru": "Коэффициент в числителе (a)", "uk": "Коефіцієнт у чисельнику (a)", "en": "Numerator coefficient (a)" }, "min": "1", "max": "8", "step": "1" },
+        { "symbol": "coef_c", "label": { "ru": "Коэффициент в знаменателе (c)", "uk": "Коефіцієнт у знаменнику (c)", "en": "Denominator coefficient (c)" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "asymptote_y": "3" },
+      "difficulty": 2,
+      "tags": ["limit", "asymptote", "rational_function"]
+    },
+    {
+      "id": "problem.analysis.d_alembert_ratio.1",
+      "title": { "ru": "Признак Д’Аламбера: предел отношения", "uk": "Ознака Д’Аламбера: границя відношення", "en": "D’Alembert ratio test: ratio limit" },
+      "statement": {
+        "ru": "Для числового ряда предел отношения соседних членов имеет вид L = lim aₙ₊₁/aₙ. Найдите L, если aₙ₊₁ = 12, aₙ = 4 при больших n.",
+        "uk": "Для числового ряду границя відношення сусідніх членів має вигляд L = lim aₙ₊₁/aₙ. Знайдіть L, якщо aₙ₊₁ = 12, aₙ = 4 при великих n.",
+        "en": "For a numerical series the ratio limit is L = lim aₙ₊₁/aₙ. Find L if aₙ₊₁ = 12 and aₙ = 4 for large n."
+      },
+      "model": {
+        "problem_id": "problem-analysis-d-alembert-ratio-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "term_next", "value": 12 },
+          { "symbol": "term_current", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "ratio_limit" }],
+        "equations": [],
+        "requested_outputs": ["ratio_limit"]
+      },
+      "parameters": [
+        { "symbol": "term_next", "label": { "ru": "Следующий член", "uk": "Наступний член", "en": "Next term" }, "min": "2", "max": "12", "step": "1" },
+        { "symbol": "term_current", "label": { "ru": "Текущий член", "uk": "Поточний член", "en": "Current term" }, "min": "1", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "ratio_limit": "3" },
+      "difficulty": 2,
+      "tags": ["limit", "series", "d_alembert"]
+    },
+    {
+      "id": "problem.analysis.convergence_radius.1",
+      "title": { "ru": "Радиус сходимости степенного ряда", "uk": "Радіус збіжності степеневого ряду", "en": "Radius of convergence of a power series" },
+      "statement": {
+        "ru": "Предел отношения соседних коэффициентов степенного ряда равен L = 0,5. Найдите радиус сходимости R.",
+        "uk": "Границя відношення сусідніх коефіцієнтів степеневого ряду дорівнює L = 0,5. Знайдіть радіус збіжності R.",
+        "en": "The ratio limit of consecutive coefficients of a power series is L = 0.5. Find the radius of convergence R."
+      },
+      "model": {
+        "problem_id": "problem-analysis-convergence-radius-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "ratio_limit", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "radius_r" }],
+        "equations": [],
+        "requested_outputs": ["radius_r"]
+      },
+      "parameters": [
+        { "symbol": "ratio_limit", "label": { "ru": "Предел отношения L", "uk": "Границя відношення L", "en": "Ratio limit L" }, "min": "0.25", "max": "1", "step": "0.25" }
+      ],
+      "expected_answer": { "radius_r": "2" },
+      "difficulty": 2,
+      "tags": ["limit", "power_series", "convergence"]
+    },
+    {
+      "id": "problem.analysis.taylor_exp2.1",
+      "title": { "ru": "Приближение eˣ многочленом Тейлора", "uk": "Наближення eˣ многочленом Тейлора", "en": "Approximating eˣ by a Taylor polynomial" },
+      "statement": {
+        "ru": "Оцените eˣ многочленом Тейлора второй степени 1 + x + x²/2 при x = 1.",
+        "uk": "Оцініть eˣ многочленом Тейлора другого степеня 1 + x + x²/2 при x = 1.",
+        "en": "Estimate eˣ by the second-degree Taylor polynomial 1 + x + x²/2 at x = 1."
+      },
+      "model": {
+        "problem_id": "problem-analysis-taylor-exp2-1",
+        "domain": "mathematics",
+        "topic": "math_analysis",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "point_x", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "taylor_exp" }],
+        "equations": [],
+        "requested_outputs": ["taylor_exp"]
+      },
+      "parameters": [
+        { "symbol": "point_x", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "0", "max": "2", "step": "0.5" }
+      ],
+      "expected_answer": { "taylor_exp": "2.5" },
+      "difficulty": 2,
+      "tags": ["taylor_series", "approximation", "exponential"]
+    }
+  ]
+}
