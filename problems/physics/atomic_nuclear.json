@@ -1,0 +1,150 @@
+{
+  "package_id": "physics.atomic_nuclear.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "atomic_nuclear",
+  "source": "LUMEN physics problem corpus, wave 12",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.atomic.rydberg_wavelength.1",
+      "title": {"ru": "Длина волны по формуле Ридберга", "uk": "Довжина хвилі за формулою Рідберга", "en": "Wavelength from the Rydberg formula"},
+      "statement": {
+        "ru": "Постоянная Ридберга равна 1,097·10⁷ м⁻¹. Найдите длину волны фотона, излучаемого при переходе электрона в атоме водорода с уровня n = 3 на уровень n = 1. Ответ дайте в метрах.",
+        "uk": "Стала Рідберга дорівнює 1,097·10⁷ м⁻¹. Знайдіть довжину хвилі фотона, що випромінюється під час переходу електрона в атомі водню з рівня n = 3 на рівень n = 1. Відповідь дайте в метрах.",
+        "en": "The Rydberg constant is 1.097·10⁷ m⁻¹. Find the wavelength of the photon emitted when an electron in a hydrogen atom jumps from level n = 3 to level n = 1. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-atomic-ryd-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "1.097e7", "unit": "1/m"}, {"symbol": "n1", "value": 1}, {"symbol": "n2", "value": 3}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Постоянная Ридберга, м⁻¹", "uk": "Стала Рідберга, м⁻¹", "en": "Rydberg constant, m⁻¹"}, "min": "5e6", "max": "2e7", "step": "1e6"},
+        {"symbol": "n1", "label": {"ru": "Нижний уровень", "uk": "Нижній рівень", "en": "Lower level"}, "min": 1, "max": 2, "step": 1},
+        {"symbol": "n2", "label": {"ru": "Верхний уровень", "uk": "Верхній рівень", "en": "Upper level"}, "min": 3, "max": 5, "step": 1}
+      ],
+      "expected_answer": {"lambda": "1.0255241567912489e-7"},
+      "difficulty": 2,
+      "tags": ["atomic_physics", "rydberg"]
+    },
+    {
+      "id": "problem.phys.atomic.bohr_energy.1",
+      "title": {"ru": "Энергия электрона на боровской орбите", "uk": "Енергія електрона на боровській орбіті", "en": "Electron energy on a Bohr orbit"},
+      "statement": {
+        "ru": "Постоянная Ридберга для водорода равна 13,6 эВ. Найдите энергию электрона на второй боровской орбите (n = 2) в атоме водорода (Z = 1). Ответ дайте в джоулях.",
+        "uk": "Стала Рідберга для водню дорівнює 13,6 еВ. Знайдіть енергію електрона на другій боровській орбіті (n = 2) в атомі водню (Z = 1). Відповідь дайте в джоулях.",
+        "en": "The Rydberg energy for hydrogen is 13.6 eV. Find the electron energy on the second Bohr orbit (n = 2) in a hydrogen atom (Z = 1). Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-atomic-bohrE-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "E_R", "value": "2.17896022224e-18", "unit": "J"}, {"symbol": "Z", "value": 1}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "E_n"}], "equations": [], "requested_outputs": ["E_n"]},
+      "parameters": [
+        {"symbol": "E_R", "label": {"ru": "Постоянная Ридберга, Дж", "uk": "Стала Рідберга, Дж", "en": "Rydberg energy, J"}, "min": 1.6e-18, "max": 3.2e-18, "step": "1.6e-19"},
+        {"symbol": "Z", "label": {"ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge"}, "min": 1, "max": 3, "step": 1},
+        {"symbol": "n", "label": {"ru": "Номер орбиты", "uk": "Номер орбіти", "en": "Orbit number"}, "min": 1, "max": 4, "step": 1}
+      ],
+      "expected_answer": {"E_n": "-5.4474005556e-19"},
+      "difficulty": 2,
+      "tags": ["atomic_physics", "bohr"]
+    },
+    {
+      "id": "problem.phys.atomic.bohr_radius.1",
+      "title": {"ru": "Радиус боровской орбиты", "uk": "Радіус боровської орбіти", "en": "Bohr orbit radius"},
+      "statement": {
+        "ru": "Радиус первой боровской орбиты атома водорода равен 5,29·10⁻¹¹ м. Найдите радиус первой орбиты (n = 1) для водородоподобного иона с зарядом ядра Z = 1. Ответ дайте в метрах.",
+        "uk": "Радіус першої боровської орбіти атома водню дорівнює 5,29·10⁻¹¹ м. Знайдіть радіус першої орбіти (n = 1) для водневоподібного іона з зарядом ядра Z = 1. Відповідь дайте в метрах.",
+        "en": "The radius of the first Bohr orbit of a hydrogen atom is 5.29·10⁻¹¹ m. Find the radius of the first orbit (n = 1) for a hydrogen-like ion with nuclear charge Z = 1. Give the answer in metres."
+      },
+      "model": {"problem_id": "problem-phys-atomic-bohrR-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "r1", "value": "5.29e-11", "unit": "m"}, {"symbol": "n", "value": 1}, {"symbol": "Z", "value": 1}], "unknowns": [{"symbol": "r_n"}], "equations": [], "requested_outputs": ["r_n"]},
+      "parameters": [
+        {"symbol": "r1", "label": {"ru": "Радиус первой орбиты, м", "uk": "Радіус першої орбіти, м", "en": "First orbit radius, m"}, "min": "3e-11", "max": "7e-11", "step": "1e-12"},
+        {"symbol": "n", "label": {"ru": "Номер орбиты", "uk": "Номер орбіти", "en": "Orbit number"}, "min": 1, "max": 4, "step": 1},
+        {"symbol": "Z", "label": {"ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge"}, "min": 1, "max": 3, "step": 1}
+      ],
+      "expected_answer": {"r_n": "5.29e-11"},
+      "difficulty": 2,
+      "tags": ["atomic_physics", "bohr"]
+    },
+    {
+      "id": "problem.phys.atomic.half_life_decay_constant.1",
+      "title": {"ru": "Период полураспада", "uk": "Період напіврозпаду", "en": "Half-life"},
+      "statement": {
+        "ru": "Постоянная радиоактивного распада изотопа равна 0,1 с⁻¹. Найдите период полураспада этого изотопа. Ответ дайте в секундах.",
+        "uk": "Стала радіоактивного розпаду ізотопу дорівнює 0,1 с⁻¹. Знайдіть період напіврозпаду цього ізотопу. Відповідь дайте в секундах.",
+        "en": "The radioactive decay constant of an isotope is 0.1 s⁻¹. Find the half-life of the isotope in seconds."
+      },
+      "model": {"problem_id": "problem-phys-atomic-hl-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.1", "unit": "Hz"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "parameters": [
+        {"symbol": "lambda_d", "label": {"ru": "Постоянная распада, с⁻¹", "uk": "Стала розпаду, с⁻¹", "en": "Decay constant, s⁻¹"}, "min": "0.01", "max": "1", "step": "0.01"}
+      ],
+      "expected_answer": {"T": "6.931471805599453"},
+      "difficulty": 1,
+      "tags": ["nuclear_physics", "radioactivity"]
+    },
+    {
+      "id": "problem.phys.atomic.activity.1",
+      "title": {"ru": "Активность радиоактивного образца", "uk": "Активність радіоактивного зразка", "en": "Activity of a radioactive sample"},
+      "statement": {
+        "ru": "В образце находится 10²⁰ радиоактивных ядер, постоянная распада равна 0,01 с⁻¹. Найдите активность образца. Ответ дайте в беккерелях (распадах в секунду).",
+        "uk": "У зразку міститься 10²⁰ радіоактивних ядер, стала розпаду дорівнює 0,01 с⁻¹. Знайдіть активність зразка. Відповідь дайте в бекерелях (розпадах за секунду).",
+        "en": "A sample contains 10²⁰ radioactive nuclei and the decay constant is 0.01 s⁻¹. Find the activity of the sample in becquerels (decays per second)."
+      },
+      "model": {"problem_id": "problem-phys-atomic-act-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.01", "unit": "Hz"}, {"symbol": "N", "value": "1e20"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "lambda_d", "label": {"ru": "Постоянная распада, с⁻¹", "uk": "Стала розпаду, с⁻¹", "en": "Decay constant, s⁻¹"}, "min": "0.001", "max": "0.1", "step": "0.001"},
+        {"symbol": "N", "label": {"ru": "Число ядер", "uk": "Число ядер", "en": "Number of nuclei"}, "min": "1e15", "max": "1e22", "step": "1e15"}
+      ],
+      "expected_answer": {"A": "1e18"},
+      "difficulty": 1,
+      "tags": ["nuclear_physics", "radioactivity"]
+    },
+    {
+      "id": "problem.phys.atomic.remaining_amount.1",
+      "title": {"ru": "Масса оставшегося вещества", "uk": "Маса речовини, що залишилася", "en": "Remaining mass of a substance"},
+      "statement": {
+        "ru": "Масса радиоактивного образца равна 0,08 кг, период полураспада — 5 с. Какая масса вещества останется через 10 с? Ответ дайте в килограммах.",
+        "uk": "Маса радіоактивного зразка дорівнює 0,08 кг, період напіврозпаду — 5 с. Яка маса речовини залишиться через 10 с? Відповідь дайте в кілограмах.",
+        "en": "The mass of a radioactive sample is 0.08 kg and its half-life is 5 s. What mass of the substance remains after 10 s? Give the answer in kilograms."
+      },
+      "model": {"problem_id": "problem-phys-atomic-rem-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m0", "value": "0.08", "unit": "kg"}, {"symbol": "T", "value": 5, "unit": "s"}, {"symbol": "t", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "parameters": [
+        {"symbol": "m0", "label": {"ru": "Начальная масса, кг", "uk": "Початкова маса, кг", "en": "Initial mass, kg"}, "min": "0.01", "max": "1", "step": "0.01"},
+        {"symbol": "T", "label": {"ru": "Период полураспада, с", "uk": "Період напіврозпаду, с", "en": "Half-life, s"}, "min": 1, "max": 20, "step": 1},
+        {"symbol": "t", "label": {"ru": "Время наблюдения, с", "uk": "Час спостереження, с", "en": "Observation time, s"}, "min": 1, "max": 100, "step": 1}
+      ],
+      "expected_answer": {"m": "0.02"},
+      "difficulty": 2,
+      "tags": ["nuclear_physics", "radioactivity"]
+    },
+    {
+      "id": "problem.phys.atomic.binding_energy_per_nucleon.1",
+      "title": {"ru": "Удельная энергия связи ядра", "uk": "Питома енергія зв'язку ядра", "en": "Binding energy per nucleon"},
+      "statement": {
+        "ru": "Дефект массы ядра равен 0,05 кг, а число нуклонов в нём A = 4. Скорость света примите равной 3·10⁸ м/с. Найдите энергию связи, приходящуюся на один нуклон. Ответ дайте в джоулях.",
+        "uk": "Дефект маси ядра дорівнює 0,05 кг, а число нуклонів у ньому A = 4. Швидкість світла візьміть рівною 3·10⁸ м/с. Знайдіть енергію зв'язку, що припадає на один нуклон. Відповідь дайте в джоулях.",
+        "en": "The mass defect of a nucleus is 0.05 kg and the number of nucleons is A = 4. Take the speed of light to be 3·10⁸ m/s. Find the binding energy per nucleon. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-atomic-bind-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "dm", "value": "0.05", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "A", "value": 4}], "unknowns": [{"symbol": "E_b"}], "equations": [], "requested_outputs": ["E_b"]},
+      "parameters": [
+        {"symbol": "dm", "label": {"ru": "Дефект массы, кг", "uk": "Дефект маси, кг", "en": "Mass defect, kg"}, "min": "0.01", "max": "1", "step": "0.01"},
+        {"symbol": "A", "label": {"ru": "Число нуклонов", "uk": "Число нуклонів", "en": "Number of nucleons"}, "min": 1, "max": 20, "step": 1}
+      ],
+      "expected_answer": {"E_b": "1.125e15"},
+      "difficulty": 2,
+      "tags": ["nuclear_physics", "binding_energy"]
+    },
+    {
+      "id": "problem.phys.atomic.reaction_energy.1",
+      "title": {"ru": "Энергетический выход ядерной реакции", "uk": "Енергетичний вихід ядерної реакції", "en": "Energy released in a nuclear reaction"},
+      "statement": {
+        "ru": "В результате ядерной реакции масса покоя системы уменьшилась с 0,01 кг до 0,005 кг. Скорость света примите равной 3·10⁸ м/с. Найдите энергию, выделившуюся в реакции. Ответ дайте в джоулях.",
+        "uk": "У результаті ядерної реакції маса спокою системи зменшилася з 0,01 кг до 0,005 кг. Швидкість світла візьміть рівною 3·10⁸ м/с. Знайдіть енергію, що виділилася в реакції. Відповідь дайте в джоулях.",
+        "en": "As a result of a nuclear reaction the rest mass of the system decreased from 0.01 kg to 0.005 kg. Take the speed of light to be 3·10⁸ m/s. Find the energy released in the reaction. Give the answer in joules."
+      },
+      "model": {"problem_id": "problem-phys-atomic-q-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": "0.01", "unit": "kg"}, {"symbol": "m2", "value": "0.005", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса до реакции, кг", "uk": "Маса до реакції, кг", "en": "Mass before the reaction, kg"}, "min": "0.006", "max": "0.02", "step": "0.001"},
+        {"symbol": "m2", "label": {"ru": "Масса после реакции, кг", "uk": "Маса після реакції, кг", "en": "Mass after the reaction, kg"}, "min": "0.001", "max": "0.006", "step": "0.001"}
+      ],
+      "expected_answer": {"Q": "4.5e14"},
+      "difficulty": 2,
+      "tags": ["nuclear_physics", "reactions"]
+    }
+  ]
+}

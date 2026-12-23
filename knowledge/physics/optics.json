@@ -130,6 +130,222 @@
       "status": "verified",
       "source": "LUMEN physics wave 4B",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.refractive_index",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Показатель преломления среды",
+      "description": "Показатель преломления равен отношению скорости света в вакууме к скорости света в среде: n = c/v.",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света в вакууме"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость света в среде"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Показатель преломления"}
+      ],
+      "expression": "n = c / v",
+      "preconditions": ["c > 0", "v > 0", "c >= v"],
+      "constraints": ["v != 0", "n != 0"],
+      "inverse_forms": ["c = n * v", "v = c / n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.refractive_index",
+      "explanation_data": {"formula": "n = c / v"},
+      "golden_examples": [
+        {"name": "c = 3e8 м/с, v = 2e8 м/с", "inputs": {"c": "3e8", "v": "2e8"}, "expected": {"n": "1.5"}},
+        {"name": "c = 3e8 м/с, v = 1.5e8 м/с", "inputs": {"c": "3e8", "v": "1.5e8"}, "expected": {"n": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.snell_law",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Снеллиуса",
+      "description": "Показатель преломления среды равен отношению синусов угла падения и угла преломления: n = sin(α)/sin(β).",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Угол падения, градусы"},
+        {"symbol": "beta", "type": "scalar", "dimension": "1", "description": "Угол преломления, градусы"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Показатель преломления"}
+      ],
+      "expression": "n = sind(alpha) / sind(beta)",
+      "preconditions": ["alpha > 0", "alpha < 90", "beta > 0", "beta < 90"],
+      "constraints": ["beta != 0", "alpha != 0", "n != 0"],
+      "inverse_forms": ["alpha = asind(n * sind(beta))", "beta = asind(sind(alpha) / n)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.snell_law",
+      "explanation_data": {"formula": "n = sind(alpha) / sind(beta)"},
+      "golden_examples": [
+        {"name": "α = 60°, β = 30°", "inputs": {"alpha": 60, "beta": 30}, "expected": {"n": "1.7320508075688772"}},
+        {"name": "α = 45°, β = 30°", "inputs": {"alpha": 45, "beta": 30}, "expected": {"n": "1.4142135623730951"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.critical_angle",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Предельный угол полного внутреннего отражения",
+      "description": "Предельный угол полного внутреннего отражения определяется соотношением sin(α_crit) = 1/n, откуда α_crit = arcsin(1/n).",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Показатель преломления среды"}
+      ],
+      "outputs": [
+        {"symbol": "alpha_crit", "type": "scalar", "dimension": "1", "description": "Предельный угол полного внутреннего отражения, градусы"}
+      ],
+      "expression": "alpha_crit = asind(1 / n)",
+      "preconditions": ["n > 1"],
+      "constraints": ["n != 0", "n != 1", "alpha_crit != 0"],
+      "inverse_forms": ["n = 1 / sind(alpha_crit)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.critical_angle",
+      "explanation_data": {"formula": "alpha_crit = asind(1 / n)"},
+      "golden_examples": [
+        {"name": "n = 2", "inputs": {"n": 2}, "expected": {"alpha_crit": 30}},
+        {"name": "n = 1.5", "inputs": {"n": "1.5"}, "expected": {"alpha_crit": "41.810314895778596"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.mirror_focus",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Фокусное расстояние сферического зеркала",
+      "description": "Фокусное расстояние сферического зеркала равно половине радиуса кривизны: F = R/2.",
+      "inputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус кривизны зеркала"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "length", "description": "Фокусное расстояние зеркала"}
+      ],
+      "expression": "F = R / 2",
+      "preconditions": ["R > 0"],
+      "constraints": ["R != 0"],
+      "inverse_forms": ["R = 2 * F"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.mirror_focus",
+      "explanation_data": {"formula": "F = R / 2"},
+      "golden_examples": [
+        {"name": "R = 0.4 м", "inputs": {"R": "0.4"}, "expected": {"F": "0.2"}},
+        {"name": "R = 0.2 м", "inputs": {"R": "0.2"}, "expected": {"F": "0.1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.lens_system_power",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Оптическая сила системы тонких линз",
+      "description": "Оптическая сила двух тонких линз, сложенных вплотную, равна сумме их оптических сил: D = D1 + D2.",
+      "inputs": [
+        {"symbol": "D1", "type": "scalar", "dimension": "1/length", "description": "Оптическая сила первой линзы"},
+        {"symbol": "D2", "type": "scalar", "dimension": "1/length", "description": "Оптическая сила второй линзы"}
+      ],
+      "outputs": [
+        {"symbol": "D", "type": "scalar", "dimension": "1/length", "description": "Оптическая сила системы"}
+      ],
+      "expression": "D = D1 + D2",
+      "preconditions": ["D1 > 0", "D2 > 0"],
+      "constraints": ["D1 != 0", "D2 != 0"],
+      "inverse_forms": ["D1 = D - D2", "D2 = D - D1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.lens_system_power",
+      "explanation_data": {"formula": "D = D1 + D2"},
+      "golden_examples": [
+        {"name": "D1 = 2 дптр, D2 = 3 дптр", "inputs": {"D1": 2, "D2": 3}, "expected": {"D": 5}},
+        {"name": "D1 = 1.5 дптр, D2 = 2.5 дптр", "inputs": {"D1": "1.5", "D2": "2.5"}, "expected": {"D": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.interference_max",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Условие максимума интерференции",
+      "description": "Максимум интерференции наблюдается, когда разность хода равна целому числу длин волн: Δ = k·λ.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1", "description": "Порядок максимума (целое число)"},
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны"}
+      ],
+      "outputs": [
+        {"symbol": "delta", "type": "scalar", "dimension": "length", "description": "Разность хода"}
+      ],
+      "expression": "delta = k * lambda",
+      "preconditions": ["k > 0", "lambda > 0"],
+      "constraints": ["lambda != 0", "k != 0", "delta != 0"],
+      "inverse_forms": ["k = delta / lambda", "lambda = delta / k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.interference_max",
+      "explanation_data": {"formula": "delta = k * lambda"},
+      "golden_examples": [
+        {"name": "k = 1, λ = 550 нм", "inputs": {"k": 1, "lambda": "5.5e-7"}, "expected": {"delta": "5.5e-7"}},
+        {"name": "k = 2, λ = 600 нм", "inputs": {"k": 2, "lambda": "6e-7"}, "expected": {"delta": "1.2e-6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.optics.diffraction_grating",
+      "version": 1,
+      "domain": "physics",
+      "topic": "optics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Формула дифракционной решётки",
+      "description": "Условие главного максимума дифракционной решётки: d·sin(φ) = k·λ, откуда λ = d·sin(φ)/k.",
+      "inputs": [
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Период дифракционной решётки"},
+        {"symbol": "phi", "type": "scalar", "dimension": "1", "description": "Угол дифракции, градусы"},
+        {"symbol": "k", "type": "scalar", "dimension": "1", "description": "Порядок максимума"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны света"}
+      ],
+      "expression": "lambda = d * sind(phi) / k",
+      "preconditions": ["d > 0", "phi > 0", "phi < 90", "k > 0"],
+      "constraints": ["k != 0", "phi != 0", "d != 0", "lambda != 0"],
+      "inverse_forms": ["phi = asind(k * lambda / d)", "d = k * lambda / sind(phi)", "k = d * sind(phi) / lambda"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.optics.diffraction_grating",
+      "explanation_data": {"formula": "lambda = d * sind(phi) / k"},
+      "golden_examples": [
+        {"name": "d = 2 мм, φ = 30°, k = 1", "inputs": {"d": "0.002", "phi": 30, "k": 1}, "expected": {"lambda": "0.001"}},
+        {"name": "d = 2 мкм, φ = 30°, k = 2", "inputs": {"d": "2e-6", "phi": 30, "k": 2}, "expected": {"lambda": "5e-7"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
     }
   ]
 }

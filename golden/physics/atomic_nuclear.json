@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "id": "phys.atomic.rydberg_wavelength.1",
+      "description": "Серия Лаймана: R = 10⁷ 1/м, n₁ = 1, n₂ = 2 → 133,3 нм",
+      "model": {"problem_id": "golden-phys-atomic-ryd-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "1e7", "unit": "1/m"}, {"symbol": "n1", "value": 1}, {"symbol": "n2", "value": 2}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "1.3333333333333333e-7"}],
+      "required_rule_ids": ["physics.atomic_nuclear.rydberg_wavelength"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.rydberg_wavelength.2",
+      "description": "Серия Бальмера: R = 10⁷ 1/м, n₁ = 2, n₂ = 4 → 533,3 нм",
+      "model": {"problem_id": "golden-phys-atomic-ryd-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "1e7", "unit": "1/m"}, {"symbol": "n1", "value": 2}, {"symbol": "n2", "value": 4}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "5.333333333333333e-7"}],
+      "required_rule_ids": ["physics.atomic_nuclear.rydberg_wavelength"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.bohr_energy.1",
+      "description": "Энергия уровня атома водорода: n = 1 → −2,179·10⁻¹⁸ Дж",
+      "model": {"problem_id": "golden-phys-atomic-bohrE-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "E_R", "value": "2.17896022224e-18", "unit": "J"}, {"symbol": "Z", "value": 1}, {"symbol": "n", "value": 1}], "unknowns": [{"symbol": "E_n"}], "equations": [], "requested_outputs": ["E_n"]},
+      "expected_status": "verified", "expected_answers": [{"E_n": "-2.17896022224e-18"}],
+      "required_rule_ids": ["physics.atomic_nuclear.bohr_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.bohr_energy.2",
+      "description": "Энергия уровня атома водорода: n = 2 → −5,447·10⁻¹⁹ Дж",
+      "model": {"problem_id": "golden-phys-atomic-bohrE-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "E_R", "value": "2.17896022224e-18", "unit": "J"}, {"symbol": "Z", "value": 1}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "E_n"}], "equations": [], "requested_outputs": ["E_n"]},
+      "expected_status": "verified", "expected_answers": [{"E_n": "-5.4474005556e-19"}],
+      "required_rule_ids": ["physics.atomic_nuclear.bohr_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.bohr_radius.1",
+      "description": "Радиус орбиты водорода: n = 1, Z = 1 → 5,292·10⁻¹¹ м",
+      "model": {"problem_id": "golden-phys-atomic-bohrR-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "r1", "value": "5.29177210903e-11", "unit": "m"}, {"symbol": "n", "value": 1}, {"symbol": "Z", "value": 1}], "unknowns": [{"symbol": "r_n"}], "equations": [], "requested_outputs": ["r_n"]},
+      "expected_status": "verified", "expected_answers": [{"r_n": "5.29177210903e-11"}],
+      "required_rule_ids": ["physics.atomic_nuclear.bohr_radius"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.bohr_radius.2",
+      "description": "Радиус орбиты водорода: n = 2, Z = 1 → 2,117·10⁻¹⁰ м",
+      "model": {"problem_id": "golden-phys-atomic-bohrR-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "r1", "value": "5.29177210903e-11", "unit": "m"}, {"symbol": "n", "value": 2}, {"symbol": "Z", "value": 1}], "unknowns": [{"symbol": "r_n"}], "equations": [], "requested_outputs": ["r_n"]},
+      "expected_status": "verified", "expected_answers": [{"r_n": "2.116708843612e-10"}],
+      "required_rule_ids": ["physics.atomic_nuclear.bohr_radius"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.half_life_decay_constant.1",
+      "description": "Период полураспада: λ_d = 0,1 1/с → 6,93 с",
+      "model": {"problem_id": "golden-phys-atomic-hl-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.1", "unit": "Hz"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "6.931471805599453"}],
+      "required_rule_ids": ["physics.atomic_nuclear.half_life_decay_constant"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.half_life_decay_constant.2",
+      "description": "Период полураспада: λ_d = 0,5 1/с → 1,386 с",
+      "model": {"problem_id": "golden-phys-atomic-hl-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.5", "unit": "Hz"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "1.3862943611198906"}],
+      "required_rule_ids": ["physics.atomic_nuclear.half_life_decay_constant"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.activity.1",
+      "description": "Активность: λ_d = 0,01 1/с, N = 10²⁰ → 10¹⁸ 1/с",
+      "model": {"problem_id": "golden-phys-atomic-act-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.01", "unit": "Hz"}, {"symbol": "N", "value": "1e20"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "1e18"}],
+      "required_rule_ids": ["physics.atomic_nuclear.activity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.activity.2",
+      "description": "Активность: λ_d = 0,05 1/с, N = 2·10¹⁵ → 10¹⁴ 1/с",
+      "model": {"problem_id": "golden-phys-atomic-act-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "lambda_d", "value": "0.05", "unit": "Hz"}, {"symbol": "N", "value": "2e15"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "expected_status": "verified", "expected_answers": [{"A": "1e14"}],
+      "required_rule_ids": ["physics.atomic_nuclear.activity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.remaining_amount.1",
+      "description": "Остаток вещества: m₀ = 80 г, T = 5 с, t = 10 с → 20 г",
+      "model": {"problem_id": "golden-phys-atomic-rem-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m0", "value": 80, "unit": "g"}, {"symbol": "T", "value": 5, "unit": "s"}, {"symbol": "t", "value": 10, "unit": "s"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "0.02"}],
+      "required_rule_ids": ["physics.atomic_nuclear.remaining_amount"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.remaining_amount.2",
+      "description": "Остаток вещества: m₀ = 40 г, T = 4 с, t = 8 с → 10 г",
+      "model": {"problem_id": "golden-phys-atomic-rem-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m0", "value": 40, "unit": "g"}, {"symbol": "T", "value": 4, "unit": "s"}, {"symbol": "t", "value": 8, "unit": "s"}], "unknowns": [{"symbol": "m"}], "equations": [], "requested_outputs": ["m"]},
+      "expected_status": "verified", "expected_answers": [{"m": "0.01"}],
+      "required_rule_ids": ["physics.atomic_nuclear.remaining_amount"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.binding_energy_per_nucleon.1",
+      "description": "Удельная энергия связи: Δm = 0,05 кг, c = 3·10⁸ м/с, A = 4 → 1,125·10¹⁵ Дж",
+      "model": {"problem_id": "golden-phys-atomic-bind-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "dm", "value": "0.05", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "A", "value": 4}], "unknowns": [{"symbol": "E_b"}], "equations": [], "requested_outputs": ["E_b"]},
+      "expected_status": "verified", "expected_answers": [{"E_b": "1.125e15"}],
+      "required_rule_ids": ["physics.atomic_nuclear.binding_energy_per_nucleon"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.binding_energy_per_nucleon.2",
+      "description": "Удельная энергия связи: Δm = 0,03 кг, c = 3·10⁸ м/с, A = 2 → 1,35·10¹⁵ Дж",
+      "model": {"problem_id": "golden-phys-atomic-bind-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "dm", "value": "0.03", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "A", "value": 2}], "unknowns": [{"symbol": "E_b"}], "equations": [], "requested_outputs": ["E_b"]},
+      "expected_status": "verified", "expected_answers": [{"E_b": "1.35e15"}],
+      "required_rule_ids": ["physics.atomic_nuclear.binding_energy_per_nucleon"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_mass_number.1",
+      "description": "Закон сохранения массового числа: 226 и α-частица → 222",
+      "model": {"problem_id": "golden-phys-atomic-mn-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "A_p", "value": 226}, {"symbol": "A_x", "value": 4}], "unknowns": [{"symbol": "A_d"}], "equations": [], "requested_outputs": ["A_d"]},
+      "expected_status": "verified", "expected_answers": [{"A_d": "222"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_mass_number.2",
+      "description": "Закон сохранения массового числа: 235 и α-частица → 231",
+      "model": {"problem_id": "golden-phys-atomic-mn-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "A_p", "value": 235}, {"symbol": "A_x", "value": 4}], "unknowns": [{"symbol": "A_d"}], "equations": [], "requested_outputs": ["A_d"]},
+      "expected_status": "verified", "expected_answers": [{"A_d": "231"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_mass_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_charge_number.1",
+      "description": "Закон сохранения зарядового числа: 88 и 2 → 86",
+      "model": {"problem_id": "golden-phys-atomic-cn-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "Z_p", "value": 88}, {"symbol": "Z_x", "value": 2}], "unknowns": [{"symbol": "Z_d"}], "equations": [], "requested_outputs": ["Z_d"]},
+      "expected_status": "verified", "expected_answers": [{"Z_d": "86"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_charge_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_charge_number.2",
+      "description": "Закон сохранения зарядового числа: 92 и 2 → 90",
+      "model": {"problem_id": "golden-phys-atomic-cn-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "Z_p", "value": 92}, {"symbol": "Z_x", "value": 2}], "unknowns": [{"symbol": "Z_d"}], "equations": [], "requested_outputs": ["Z_d"]},
+      "expected_status": "verified", "expected_answers": [{"Z_d": "90"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_charge_number"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_energy.1",
+      "description": "Энергетический выход реакции: 0,01 и 0,0099 кг → 9·10¹² Дж",
+      "model": {"problem_id": "golden-phys-atomic-q-1", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": "0.01", "unit": "kg"}, {"symbol": "m2", "value": "0.0099", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "9e12"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.atomic.reaction_energy.2",
+      "description": "Энергетический выход реакции: 0,02 и 0,0198 кг → 1,8·10¹³ Дж",
+      "model": {"problem_id": "golden-phys-atomic-q-2", "domain": "physics", "topic": "atomic_nuclear", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": "0.02", "unit": "kg"}, {"symbol": "m2", "value": "0.0198", "unit": "kg"}, {"symbol": "c", "value": "3e8", "unit": "m/s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "expected_status": "verified", "expected_answers": [{"Q": "1.8e13"}],
+      "required_rule_ids": ["physics.atomic_nuclear.reaction_energy"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "package_id": "physics.atomic_nuclear",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "atomic_nuclear",
+  "source": "LUMEN physics wave 12",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.atomic_nuclear.rydberg_wavelength",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Формула Ридберга",
+      "description": "Длина волны спектральной линии атома водорода: 1/λ = R·(1/n1² − 1/n2²), где n1 < n2.",
+      "inputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "1/length", "description": "Постоянная Ридберга"},
+        {"symbol": "n1", "type": "scalar", "dimension": "1", "description": "Номер нижнего энергетического уровня"},
+        {"symbol": "n2", "type": "scalar", "dimension": "1", "description": "Номер верхнего энергетического уровня"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны излучения"}
+      ],
+      "expression": "lambda = 1 / (R * (1 / n1 ^ 2 - 1 / n2 ^ 2))",
+      "preconditions": ["R > 0", "n1 > 0", "n2 > 0", "n1 < n2"],
+      "constraints": ["R != 0", "n1 != 0", "n2 != 0", "lambda != 0", "1 / n1 ^ 2 - 1 / n2 ^ 2 != 0"],
+      "inverse_forms": [
+        "n1 = 1 / sqrt(1 / (R * lambda) + 1 / n2 ^ 2)",
+        "n2 = 1 / sqrt(1 / n1 ^ 2 - 1 / (R * lambda))",
+        "R = 1 / (lambda * (1 / n1 ^ 2 - 1 / n2 ^ 2))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.rydberg_wavelength",
+      "explanation_data": {"formula": "lambda = 1 / (R * (1 / n1 ^ 2 - 1 / n2 ^ 2))"},
+      "golden_examples": [
+        {"name": "R = 1e7 1/м, n1 = 1, n2 = 2", "inputs": {"R": "1e7", "n1": 1, "n2": 2}, "expected": {"lambda": "1/7500000"}},
+        {"name": "R = 1e7 1/м, n1 = 2, n2 = 4", "inputs": {"R": "1e7", "n1": 2, "n2": 4}, "expected": {"lambda": "1/1875000"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.bohr_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергия электрона на уровне Бора",
+      "description": "Энергия электрона на n-м уровне водородоподобного иона: E_n = −E_R·Z²/n², где E_R — энергия ионизации водорода.",
+      "inputs": [
+        {"symbol": "E_R", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия ионизации водорода (постоянная Ридберга в энергии)"},
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Заряд ядра (число протонов)"},
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Номер энергетического уровня"}
+      ],
+      "outputs": [
+        {"symbol": "E_n", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия электрона на уровне n"}
+      ],
+      "expression": "E_n = -E_R * Z ^ 2 / n ^ 2",
+      "preconditions": ["E_R > 0", "Z > 0", "n > 0"],
+      "constraints": ["E_R != 0", "Z != 0", "n != 0", "E_n != 0"],
+      "inverse_forms": ["Z = n * sqrt(-E_n / E_R)", "n = sqrt(-E_R * Z ^ 2 / E_n)", "E_R = -E_n * n ^ 2 / Z ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.bohr_energy",
+      "explanation_data": {"formula": "E_n = -E_R * Z ^ 2 / n ^ 2"},
+      "golden_examples": [
+        {"name": "E_R = 13.6 эВ, Z = 1, n = 1", "inputs": {"E_R": "13.6", "Z": 1, "n": 1}, "expected": {"E_n": "-13.6"}},
+        {"name": "E_R = 13.6 эВ, Z = 1, n = 2", "inputs": {"E_R": "13.6", "Z": 1, "n": 2}, "expected": {"E_n": "-3.4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.bohr_radius",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Радиус n-й боровской орбиты",
+      "description": "Радиус орбиты электрона в водородоподобном ионе: r_n = r1·n²/Z, где r1 — радиус первой орбиты водорода.",
+      "inputs": [
+        {"symbol": "r1", "type": "scalar", "dimension": "length", "description": "Радиус первой боровской орбиты водорода"},
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Номер орбиты"},
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Заряд ядра (число протонов)"}
+      ],
+      "outputs": [
+        {"symbol": "r_n", "type": "scalar", "dimension": "length", "description": "Радиус n-й орбиты"}
+      ],
+      "expression": "r_n = r1 * n ^ 2 / Z",
+      "preconditions": ["r1 > 0", "n > 0", "Z > 0"],
+      "constraints": ["r1 != 0", "n != 0", "Z != 0", "r_n != 0"],
+      "inverse_forms": ["n = sqrt(r_n * Z / r1)", "Z = r1 * n ^ 2 / r_n", "r1 = r_n * Z / n ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.bohr_radius",
+      "explanation_data": {"formula": "r_n = r1 * n ^ 2 / Z"},
+      "golden_examples": [
+        {"name": "r1 = 5.29e-11 м, n = 1, Z = 1", "inputs": {"r1": "5.29e-11", "n": 1, "Z": 1}, "expected": {"r_n": "5.29e-11"}},
+        {"name": "r1 = 5.3e-11 м, n = 2, Z = 1", "inputs": {"r1": "5.3e-11", "n": 2, "Z": 1}, "expected": {"r_n": "2.12e-10"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.half_life_decay_constant",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Период полураспада и постоянная распада",
+      "description": "Период полураспада связан с постоянной распада соотношением T = ln(2)/λ_d.",
+      "inputs": [
+        {"symbol": "lambda_d", "type": "scalar", "dimension": "1/time", "description": "Постоянная распада"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период полураспада"}
+      ],
+      "expression": "T = ln(2) / lambda_d",
+      "preconditions": ["lambda_d > 0"],
+      "constraints": ["lambda_d != 0", "T != 0"],
+      "inverse_forms": ["lambda_d = ln(2) / T"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.half_life_decay_constant",
+      "explanation_data": {"formula": "T = ln(2) / lambda_d"},
+      "golden_examples": [
+        {"name": "λ_d = 0.1 1/с", "inputs": {"lambda_d": "0.1"}, "expected": {"T": "6.931471805599453"}},
+        {"name": "λ_d = 0.01 1/с", "inputs": {"lambda_d": "0.01"}, "expected": {"T": "69.31471805599453"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.activity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Активность радиоактивного образца",
+      "description": "Активность равна произведению постоянной распада на число нераспавшихся ядер: A = λ_d·N.",
+      "inputs": [
+        {"symbol": "lambda_d", "type": "scalar", "dimension": "1/time", "description": "Постоянная распада"},
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число нераспавшихся ядер"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "1/time", "description": "Активность (распадов в секунду)"}
+      ],
+      "expression": "A = lambda_d * N",
+      "preconditions": ["lambda_d > 0", "N > 0"],
+      "constraints": ["lambda_d != 0", "N != 0"],
+      "inverse_forms": ["lambda_d = A / N", "N = A / lambda_d"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.activity",
+      "explanation_data": {"formula": "A = lambda_d * N"},
+      "golden_examples": [
+        {"name": "λ_d = 0.01 1/с, N = 1e20", "inputs": {"lambda_d": "0.01", "N": "1e20"}, "expected": {"A": "1e18"}},
+        {"name": "λ_d = 0.05 1/с, N = 2e15", "inputs": {"lambda_d": "0.05", "N": "2e15"}, "expected": {"A": "1e14"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.remaining_amount",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса вещества после радиоактивного распада",
+      "description": "За каждый период полураспада остаётся половина вещества: m = m0·(1/2)^(t/T).",
+      "inputs": [
+        {"symbol": "m0", "type": "scalar", "dimension": "mass", "description": "Начальная масса вещества"},
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период полураспада"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Прошедшее время"}
+      ],
+      "outputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Оставшаяся масса"}
+      ],
+      "expression": "m = m0 * (1 / 2) ^ (t / T)",
+      "preconditions": ["m0 > 0", "T > 0", "t > 0"],
+      "constraints": ["T != 0", "m0 != 0", "m != 0", "m0 != m"],
+      "inverse_forms": [
+        "t = T * ln(m0 / m) / ln(2)",
+        "T = t * ln(2) / ln(m0 / m)",
+        "m0 = m * 2 ^ (t / T)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.remaining_amount",
+      "explanation_data": {"formula": "m = m0 * (1 / 2) ^ (t / T)"},
+      "golden_examples": [
+        {"name": "m0 = 80 г, T = 5 сут, t = 10 сут", "inputs": {"m0": 80, "T": 5, "t": 10}, "expected": {"m": 20}},
+        {"name": "m0 = 40 г, T = 4 сут, t = 8 сут", "inputs": {"m0": 40, "T": 4, "t": 8}, "expected": {"m": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.binding_energy_per_nucleon",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Удельная энергия связи ядра",
+      "description": "Энергия связи, приходящаяся на один нуклон: E_b = Δm·c²/A.",
+      "inputs": [
+        {"symbol": "dm", "type": "scalar", "dimension": "mass", "description": "Дефект массы ядра"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света в вакууме"},
+        {"symbol": "A", "type": "scalar", "dimension": "1", "description": "Массовое число (число нуклонов)"}
+      ],
+      "outputs": [
+        {"symbol": "E_b", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Удельная энергия связи на нуклон"}
+      ],
+      "expression": "E_b = dm * c ^ 2 / A",
+      "preconditions": ["dm > 0", "c > 0", "A > 0"],
+      "constraints": ["c != 0", "A != 0", "E_b != 0"],
+      "inverse_forms": ["dm = E_b * A / c ^ 2", "c = sqrt(E_b * A / dm)", "A = dm * c ^ 2 / E_b"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.binding_energy_per_nucleon",
+      "explanation_data": {"formula": "E_b = dm * c ^ 2 / A"},
+      "golden_examples": [
+        {"name": "Δm = 0.05 кг, c = 3e8 м/с, A = 4", "inputs": {"dm": "0.05", "c": "3e8", "A": 4}, "expected": {"E_b": "1.125e15"}},
+        {"name": "Δm = 0.03 кг, c = 3e8 м/с, A = 2", "inputs": {"dm": "0.03", "c": "3e8", "A": 2}, "expected": {"E_b": "1.35e15"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.reaction_mass_number",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон сохранения массового числа",
+      "description": "Сумма массовых чисел частиц до реакции равна сумме после: A_p = A_d + A_x, откуда A_d = A_p − A_x.",
+      "inputs": [
+        {"symbol": "A_p", "type": "scalar", "dimension": "1", "description": "Массовое число исходного ядра"},
+        {"symbol": "A_x", "type": "scalar", "dimension": "1", "description": "Массовое число вылетающей частицы"}
+      ],
+      "outputs": [
+        {"symbol": "A_d", "type": "scalar", "dimension": "1", "description": "Массовое число дочернего ядра"}
+      ],
+      "expression": "A_d = A_p - A_x",
+      "preconditions": ["A_p > 0", "A_x > 0"],
+      "constraints": ["A_p != 0", "A_x != 0"],
+      "inverse_forms": ["A_p = A_d + A_x", "A_x = A_p - A_d"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.reaction_mass_number",
+      "explanation_data": {"formula": "A_d = A_p - A_x"},
+      "golden_examples": [
+        {"name": "Радий-226 испускает α-частицу", "inputs": {"A_p": 226, "A_x": 4}, "expected": {"A_d": 222}},
+        {"name": "Уран-235 испускает α-частицу", "inputs": {"A_p": 235, "A_x": 4}, "expected": {"A_d": 231}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.reaction_charge_number",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон сохранения зарядового числа",
+      "description": "Сумма зарядовых чисел частиц до реакции равна сумме после: Z_p = Z_d + Z_x, откуда Z_d = Z_p − Z_x.",
+      "inputs": [
+        {"symbol": "Z_p", "type": "scalar", "dimension": "1", "description": "Зарядовое число исходного ядра"},
+        {"symbol": "Z_x", "type": "scalar", "dimension": "1", "description": "Зарядовое число вылетающей частицы"}
+      ],
+      "outputs": [
+        {"symbol": "Z_d", "type": "scalar", "dimension": "1", "description": "Зарядовое число дочернего ядра"}
+      ],
+      "expression": "Z_d = Z_p - Z_x",
+      "preconditions": ["Z_p > 0", "Z_x > 0"],
+      "constraints": ["Z_p != 0", "Z_x != 0"],
+      "inverse_forms": ["Z_p = Z_d + Z_x", "Z_x = Z_p - Z_d"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.reaction_charge_number",
+      "explanation_data": {"formula": "Z_d = Z_p - Z_x"},
+      "golden_examples": [
+        {"name": "Радий (Z = 88) испускает α-частицу", "inputs": {"Z_p": 88, "Z_x": 2}, "expected": {"Z_d": 86}},
+        {"name": "Уран (Z = 92) испускает α-частицу", "inputs": {"Z_p": 92, "Z_x": 2}, "expected": {"Z_d": 90}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.atomic_nuclear.reaction_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергетический выход ядерной реакции",
+      "description": "Энергия, выделяющаяся в ядерной реакции: Q = (m1 − m2)·c², где m1 и m2 — суммарные массы до и после реакции.",
+      "inputs": [
+        {"symbol": "m1", "type": "scalar", "dimension": "mass", "description": "Суммарная масса частиц до реакции"},
+        {"symbol": "m2", "type": "scalar", "dimension": "mass", "description": "Суммарная масса частиц после реакции"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света в вакууме"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергетический выход реакции"}
+      ],
+      "expression": "Q = (m1 - m2) * c ^ 2",
+      "preconditions": ["m1 > 0", "m2 > 0", "c > 0", "m1 > m2"],
+      "constraints": ["m1 - m2 != 0", "c != 0", "Q != 0"],
+      "inverse_forms": ["m1 = m2 + Q / c ^ 2", "m2 = m1 - Q / c ^ 2", "c = sqrt(Q / (m1 - m2))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.atomic_nuclear.reaction_energy",
+      "explanation_data": {"formula": "Q = (m1 - m2) * c ^ 2"},
+      "golden_examples": [
+        {"name": "m1 = 0.01 кг, m2 = 0.0099 кг, c = 3e8 м/с", "inputs": {"m1": "0.01", "m2": "0.0099", "c": "3e8"}, "expected": {"Q": "9e12"}},
+        {"name": "m1 = 0.02 кг, m2 = 0.0198 кг, c = 3e8 м/с", "inputs": {"m1": "0.02", "m2": "0.0198", "c": "3e8"}, "expected": {"Q": "1.8e13"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 12",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

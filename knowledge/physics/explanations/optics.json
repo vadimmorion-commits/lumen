@@ -101,6 +101,181 @@
           { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "physics.optics.refractive_index", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "В среде свет идёт медленнее, чем в вакууме. Во сколько раз медленнее — таков и показатель преломления: n = c/v.", "uk": "У середовищі світло йде повільніше, ніж у вакуумі. У скільки разів повільніше — такий і показник заломлення: n = c/v.", "en": "Light travels slower in a medium than in vacuum. The slow-down factor is the refractive index: n = c/v." },
+        "why": { "ru": "Показатель преломления показывает, во сколько раз скорость света в среде меньше скорости света в вакууме.", "uk": "Показник заломлення показує, у скільки разів швидкість світла в середовищі менша за швидкість світла у вакуумі.", "en": "The refractive index shows how many times slower light moves in the medium than in vacuum." },
+        "visual": { "ru": "Луч входит в стекло и «замедляется»: на рисунке волна в среде сжимается в n раз, а луч преломляется к нормали.", "uk": "Промінь входить у скло й «сповільнюється»: на рисунку хвиля в середовищі стискається в n разів, а промінь заломлюється до нормалі.", "en": "A ray enters glass and slows down: in the picture the wave in the medium is squeezed n times and the ray bends toward the normal." }
+      },
+      "title": { "ru": "Показатель преломления среды", "uk": "Показник заломлення середовища", "en": "Refractive index of a medium" },
+      "short": { "ru": "Делим скорость света в вакууме на скорость света в среде: n = c / v.", "uk": "Ділимо швидкість світла у вакуумі на швидкість світла в середовищі: n = c / v.", "en": "Divide the speed of light in vacuum by the speed in the medium: n = c / v." },
+      "detailed": {
+        "what": { "ru": "Находим показатель преломления: {result_symbol} = {c} / {v}.", "uk": "Знаходимо показник заломлення: {result_symbol} = {c} / {v}.", "en": "Find the refractive index: {result_symbol} = {c} / {v}." },
+        "why": { "ru": "Скорость света в среде равна c/n, поэтому n — это отношение скоростей c и v.", "uk": "Швидкість світла в середовищі дорівнює c/n, тому n — це відношення швидкостей c і v.", "en": "The speed of light in a medium is c/n, so n is the ratio of speeds c and v." },
+        "formula": "n = c / v",
+        "substitution": "{c} / {v} = {result_value}",
+        "result": { "ru": "Показатель преломления равен {result_value}.", "uk": "Показник заломлення дорівнює {result_value}.", "en": "The refractive index is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему показатель преломления — это отношение скоростей.", "uk": "Чому показник заломлення — це відношення швидкостей.", "en": "Why the refractive index is a ratio of speeds." },
+        "micro_steps": [
+          { "ru": "В вакууме свет проходит расстояние L за время L/c.", "uk": "У вакуумі світло проходить відстань L за час L/c.", "en": "In vacuum light covers a distance L in time L/c." },
+          { "ru": "В среде то же расстояние занимает больше времени, в n раз: скорость v = c/n.", "uk": "У середовищі та сама відстань займає більше часу, у n разів: швидкість v = c/n.", "en": "In the medium the same distance takes n times longer: speed v = c/n." },
+          { "ru": "Отсюда n = c/v. Подставляем: {substitution}.", "uk": "Звідси n = c/v. Підставляємо: {substitution}.", "en": "Hence n = c/v. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.snell_law", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "На границе двух сред луч изгибается: синус угла падения больше синуса угла преломления ровно в n раз.", "uk": "На межі двох середовищ промінь вигинається: синус кута падіння більший за синус кута заломлення рівно в n разів.", "en": "At the boundary between media the ray bends: the sine of the angle of incidence is n times the sine of the refraction angle." },
+        "why": { "ru": "Закон Снеллиуса n = sin α / sin β следует из того, что гребни волны на границе должны успевать непрерывно: отношение синусов равно отношению скоростей v1/v2 = n.", "uk": "Закон Снелліуса n = sin α / sin β випливає з того, що гребені хвилі на межі мають узгоджуватися: відношення синусів дорівнює відношенню швидкостей v1/v2 = n.", "en": "Snell's law n = sin α / sin β follows from the wave fronts matching at the boundary: the ratio of sines equals the ratio of speeds v1/v2 = n." },
+        "visual": { "ru": "Рисуем нормаль к границе, угол α между лучом и нормалью в воздухе и угол β в среде; β всегда меньше α при переходе в более плотную среду.", "uk": "Малюємо нормаль до межі, кут α між променем і нормаллю у повітрі та кут β у середовищі; β завжди менший за α при переході в густіше середовище.", "en": "Draw the normal to the boundary, angle α between the ray and the normal in air and angle β in the medium; β is always smaller than α when entering a denser medium." }
+      },
+      "title": { "ru": "Закон Снеллиуса", "uk": "Закон Снелліуса", "en": "Snell's law" },
+      "short": { "ru": "Отношение синусов угла падения и угла преломления равно показателю преломления: n = sin α / sin β.", "uk": "Відношення синусів кута падіння і кута заломлення дорівнює показнику заломлення: n = sin α / sin β.", "en": "The ratio of the sines of the angles of incidence and refraction equals the refractive index: n = sin α / sin β." },
+      "detailed": {
+        "what": { "ru": "Находим показатель преломления: {result_symbol} = sin({alpha}) / sin({beta}).", "uk": "Знаходимо показник заломлення: {result_symbol} = sin({alpha}) / sin({beta}).", "en": "Find the refractive index: {result_symbol} = sin({alpha}) / sin({beta})." },
+        "why": { "ru": "Свет входит в среду под углом, и из-за меньшей скорости фронт поворачивается: отношение синусов углов и есть n.", "uk": "Світло входить у середовище під кутом, і через меншу швидкість фронт повертається: відношення синусів кутів і є n.", "en": "Light enters the medium at an angle and the slower speed rotates the wave front: the ratio of the sines is n." },
+        "formula": "n = sin(alpha) / sin(beta)",
+        "substitution": "sin({alpha}) / sin({beta}) = {result_value}",
+        "result": { "ru": "Показатель преломления равен {result_value}.", "uk": "Показник заломлення дорівнює {result_value}.", "en": "The refractive index is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся отношение синусов.", "uk": "Звідки береться відношення синусів.", "en": "Where the ratio of sines comes from." },
+        "micro_steps": [
+          { "ru": "За время, пока один край фронта проходит в среде путь v·t, другой ещё идёт в воздухе со скоростью c.", "uk": "За час, поки один край фронту проходить у середовищі шлях v·t, інший ще йде у повітрі зі швидкістю c.", "en": "While one edge of the front travels v·t in the medium, the other still moves in air at speed c." },
+          { "ru": "Общий катет в двух прямоугольных треугольниках даёт sin α / sin β = c/v = n.", "uk": "Спільний катет у двох прямокутних трикутниках дає sin α / sin β = c/v = n.", "en": "A shared leg in two right triangles gives sin α / sin β = c/v = n." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.critical_angle", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "При выходе из плотной среды в воздух луч может не выйти совсем — отразиться внутрь. Порог и есть предельный угол: sin α_crit = 1/n.", "uk": "При виході з густого середовища в повітря промінь може не вийти зовсім — відбитися всередину. Поріг і є граничний кут: sin α_crit = 1/n.", "en": "Going from a dense medium into air the ray may not leave at all — it reflects inside. That threshold is the critical angle: sin α_crit = 1/n." },
+        "why": { "ru": "По закону Снеллиуса sin β = n·sin α, но синус не бывает больше 1. При α с sin α = 1/n преломлённый луч идёт вдоль границы.", "uk": "За законом Снелліуса sin β = n·sin α, але синус не буває більшим за 1. При α з sin α = 1/n заломлений промінь іде вздовж межі.", "en": "Snell's law gives sin β = n·sin α, but a sine cannot exceed 1. At sin α = 1/n the refracted ray runs along the boundary." },
+        "visual": { "ru": "Рисуем границу «стекло — воздух»: при α меньше предельного луч выходит, при предельном скользит по границе, при большем — полностью отражается.", "uk": "Малюємо межу «скло — повітря»: при α меншому за граничний промінь виходить, при граничному ковзає по межі, при більшому — повністю відбивається.", "en": "Draw a glass–air boundary: below the critical angle the ray leaves, at the critical angle it grazes the boundary, above it reflects completely." }
+      },
+      "title": { "ru": "Предельный угол полного внутреннего отражения", "uk": "Граничний кут повного внутрішнього відбиття", "en": "Critical angle for total internal reflection" },
+      "short": { "ru": "Предельный угол находится из условия sin α_crit = 1/n: α_crit = arcsin(1/n).", "uk": "Граничний кут знаходиться з умови sin α_crit = 1/n: α_crit = arcsin(1/n).", "en": "The critical angle follows from sin α_crit = 1/n: α_crit = arcsin(1/n)." },
+      "detailed": {
+        "what": { "ru": "Находим предельный угол: {result_symbol} = arcsin(1/{n}).", "uk": "Знаходимо граничний кут: {result_symbol} = arcsin(1/{n}).", "en": "Find the critical angle: {result_symbol} = arcsin(1/{n})." },
+        "why": { "ru": "Полное внутреннее отражение начинается, когда угол преломления достигает 90°: sin 90° = 1 = n·sin α_crit.", "uk": "Повне внутрішнє відбиття починається, коли кут заломлення сягає 90°: sin 90° = 1 = n·sin α_crit.", "en": "Total internal reflection starts when the refraction angle reaches 90°: sin 90° = 1 = n·sin α_crit." },
+        "formula": "alpha_crit = asind(1 / n)",
+        "substitution": "arcsin(1/{n}) = {result_value}",
+        "result": { "ru": "Предельный угол равен {result_value}°.", "uk": "Граничний кут дорівнює {result_value}°.", "en": "The critical angle is {result_value}°." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему при большом угле луч не выходит наружу.", "uk": "Чому при великому куті промінь не виходить назовні.", "en": "Why the ray stops leaving at a large angle." },
+        "micro_steps": [
+          { "ru": "Точек на границе больше у угла падения, чем может дать преломлённый луч: sin β = n·sin α.", "uk": "Точок на межі більше у кута падіння, ніж може дати заломлений промінь: sin β = n·sin α.", "en": "The incidence angle demands more boundary points than the refracted ray can give: sin β = n·sin α." },
+          { "ru": "Когда n·sin α = 1, угол β = 90°, дальше sin β > 1 — решения нет, свет отражается обратно.", "uk": "Коли n·sin α = 1, кут β = 90°, далі sin β > 1 — розв'язку немає, світло відбивається назад.", "en": "When n·sin α = 1, angle β = 90°, beyond that sin β > 1 — no solution, the light reflects back." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.mirror_focus", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Сферическое зеркало собирает параллельные лучи в точке фокуса, которая стоит ровно посередине между зеркалом и центром кривизны.", "uk": "Сферичне дзеркало збирає паралельні промені в точці фокуса, яка стоїть рівно посередині між дзеркалом і центром кривизни.", "en": "A spherical mirror focuses parallel rays at the focal point, exactly halfway between the mirror and the centre of curvature." },
+        "why": { "ru": "Радиус кривизны R — расстояние до центра сферы, а фокус лежит на половине этого расстояния: F = R/2.", "uk": "Радіус кривизни R — відстань до центра сфери, а фокус лежить на половині цієї відстані: F = R/2.", "en": "The radius of curvature R is the distance to the sphere centre, and the focus lies halfway there: F = R/2." },
+        "visual": { "ru": "Дуга зеркала, центр O на расстоянии R, фокус F на расстоянии R/2; параллельные лучи после отражения сходятся в F.", "uk": "Дуга дзеркала, центр O на відстані R, фокус F на відстані R/2; паралельні промені після відбиття сходяться у F.", "en": "Arc of the mirror, centre O at distance R, focus F at distance R/2; parallel rays converge to F after reflection." }
+      },
+      "title": { "ru": "Фокусное расстояние сферического зеркала", "uk": "Фокусна відстань сферичного дзеркала", "en": "Focal length of a spherical mirror" },
+      "short": { "ru": "Фокусное расстояние зеркала вдвое меньше радиуса кривизны: F = R / 2.", "uk": "Фокусна відстань дзеркала вдвічі менша за радіус кривизни: F = R / 2.", "en": "The focal length of a mirror is half its radius of curvature: F = R / 2." },
+      "detailed": {
+        "what": { "ru": "Находим фокусное расстояние: {result_symbol} = {R} / 2.", "uk": "Знаходимо фокусну відстань: {result_symbol} = {R} / 2.", "en": "Find the focal length: {result_symbol} = {R} / 2." },
+        "why": { "ru": "Луч, идущий параллельно оси, отражается так, что пересекает ось в середине отрезка от зеркала до центра сферы.", "uk": "Промінь, що йде паралельно осі, відбивається так, що перетинає вісь посередині відрізка від дзеркала до центра сфери.", "en": "A ray parallel to the axis reflects and crosses it at the midpoint between the mirror and the sphere centre." },
+        "formula": "F = R / 2",
+        "substitution": "{R} / 2 = {result_value}",
+        "result": { "ru": "Фокусное расстояние равно {result_value}.", "uk": "Фокусна відстань дорівнює {result_value}.", "en": "The focal length is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему фокус — ровно половина радиуса.", "uk": "Чому фокус — рівно половина радіуса.", "en": "Why the focus is exactly half the radius." },
+        "micro_steps": [
+          { "ru": "Радиус, проведённый в точку падения, — это нормаль к зеркалу.", "uk": "Радіус, проведений у точку падіння, — це нормаль до дзеркала.", "en": "The radius drawn to the point of incidence is the normal to the mirror." },
+          { "ru": "Угол падения равен углу отражения, и треугольник получается равнобедренным: фокус делит радиус пополам.", "uk": "Кут падіння дорівнює куту відбиття, і трикутник виходить рівнобедреним: фокус ділить радіус навпіл.", "en": "Angle of incidence equals angle of reflection, giving an isosceles triangle: the focus bisects the radius." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.lens_system_power", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Две линзы вплотную работают как одна, и их оптические силы складываются: D = D1 + D2.", "uk": "Дві лінзи впритул працюють як одна, і їхні оптичні сили додаються: D = D1 + D2.", "en": "Two lenses placed together act as one, and their optical powers add up: D = D1 + D2." },
+        "why": { "ru": "Оптическая сила — это 1/F. Для двух близких тонких линз 1/F = 1/F1 + 1/F2, то есть D = D1 + D2.", "uk": "Оптична сила — це 1/F. Для двох близьких тонких лінз 1/F = 1/F1 + 1/F2, тобто D = D1 + D2.", "en": "Optical power is 1/F. For two thin lenses in contact 1/F = 1/F1 + 1/F2, i.e. D = D1 + D2." },
+        "visual": { "ru": "Луч проходит сначала первую линзу (поворот на D1), потом вторую (поворот на D2) — суммарный поворот D1 + D2.", "uk": "Промінь проходить спочатку першу лінзу (поворот на D1), потім другу (поворот на D2) — сумарний поворот D1 + D2.", "en": "The ray passes the first lens (turn D1), then the second (turn D2) — the total turn is D1 + D2." }
+      },
+      "title": { "ru": "Оптическая сила системы тонких линз", "uk": "Оптична сила системи тонких лінз", "en": "Optical power of a thin-lens system" },
+      "short": { "ru": "Оптические силы линз, сложенных вплотную, складываются: D = D1 + D2.", "uk": "Оптичні сили лінз, складених впритул, додаються: D = D1 + D2.", "en": "Optical powers of lenses in contact add up: D = D1 + D2." },
+      "detailed": {
+        "what": { "ru": "Находим оптическую силу системы: {result_symbol} = {D1} + {D2}.", "uk": "Знаходимо оптичну силу системи: {result_symbol} = {D1} + {D2}.", "en": "Find the optical power of the system: {result_symbol} = {D1} + {D2}." },
+        "why": { "ru": "Каждая линза добавляет свой поворот луча; при малых углах повороты складываются.", "uk": "Кожна лінза додає свій поворот променю; при малих кутах повороти додаються.", "en": "Each lens adds its own turn of the ray; for small angles the turns add." },
+        "formula": "D = D1 + D2",
+        "substitution": "{D1} + {D2} = {result_value}",
+        "result": { "ru": "Оптическая сила системы равна {result_value} дптр.", "uk": "Оптична сила системи дорівнює {result_value} дптр.", "en": "The optical power of the system is {result_value} diopters." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему силы линз складываются.", "uk": "Чому сили лінз додаються.", "en": "Why lens powers add." },
+        "micro_steps": [
+          { "ru": "Оптическая сила линзы D = 1/F измеряет, насколько она отклоняет луч.", "uk": "Оптична сила лінзи D = 1/F вимірює, наскільки вона відхиляє промінь.", "en": "The optical power D = 1/F measures how strongly a lens deflects a ray." },
+          { "ru": "Луч вплотную стоящих линз отклоняется дважды, поэтому D = D1 + D2.", "uk": "Промінь лінз, що стоять впритул, відхиляється двічі, тому D = D1 + D2.", "en": "A ray through touching lenses is deflected twice, so D = D1 + D2." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.interference_max", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Волны усиливают друг друга, когда гребень одной совпадает с гребнем другой — разность хода равна целому числу длин волн.", "uk": "Хвилі підсилюють одна одну, коли гребінь однієї збігається з гребенем іншої — різниця ходу дорівнює цілому числу довжин хвиль.", "en": "Waves reinforce each other when crest meets crest — the path difference equals a whole number of wavelengths." },
+        "why": { "ru": "Максимум интерференции: Δ = k·λ, где k = 0, 1, 2… — порядок максимума.", "uk": "Максимум інтерференції: Δ = k·λ, де k = 0, 1, 2… — порядок максимуму.", "en": "Interference maximum: Δ = k·λ, where k = 0, 1, 2… is the order of the maximum." },
+        "visual": { "ru": "Два луча идут разными путями и сходятся: если разность путей равна 0, λ, 2λ…, волны приходят в фазе и дают яркую полосу.", "uk": "Два промені йдуть різними шляхами й сходяться: якщо різниця шляхів дорівнює 0, λ, 2λ…, хвилі приходять у фазі й дають яскраву смугу.", "en": "Two rays travel different paths and meet: if the path difference is 0, λ, 2λ…, the waves arrive in phase and give a bright fringe." }
+      },
+      "title": { "ru": "Условие максимума интерференции", "uk": "Умова максимуму інтерференції", "en": "Condition for an interference maximum" },
+      "short": { "ru": "Разность хода при максимуме равна целому числу длин волн: Δ = k·λ.", "uk": "Різниця ходу при максимумі дорівнює цілому числу довжин хвиль: Δ = k·λ.", "en": "The path difference at a maximum is a whole number of wavelengths: Δ = k·λ." },
+      "detailed": {
+        "what": { "ru": "Находим разность хода: {result_symbol} = {k}·{lambda}.", "uk": "Знаходимо різницю ходу: {result_symbol} = {k}·{lambda}.", "en": "Find the path difference: {result_symbol} = {k}·{lambda}." },
+        "why": { "ru": "Чтобы волны пришли в фазе, одна должна отстать от другой на целое число периодов — на k длин волн.", "uk": "Щоб хвилі прийшли у фазі, одна має відстати від іншої на ціле число періодів — на k довжин хвиль.", "en": "For the waves to arrive in phase, one must lag the other by a whole number of periods — k wavelengths." },
+        "formula": "delta = k * lambda",
+        "substitution": "{k} * {lambda} = {result_value}",
+        "result": { "ru": "Разность хода равна {result_value}.", "uk": "Різниця ходу дорівнює {result_value}.", "en": "The path difference is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему максимум — это целое число длин волн.", "uk": "Чому максимум — це ціле число довжин хвиль.", "en": "Why the maximum is a whole number of wavelengths." },
+        "micro_steps": [
+          { "ru": "Волна за один период сдвигается на одну длину волны λ.", "uk": "Хвиля за один період зсувається на одну довжину хвилі λ.", "en": "In one period a wave shifts by one wavelength λ." },
+          { "ru": "Если один луч прошёл на k·λ больше, гребни совпадают и амплитуды складываются.", "uk": "Якщо один промінь пройшов на k·λ більше, гребені збігаються й амплітуди додаються.", "en": "If one ray covered k·λ more, the crests coincide and the amplitudes add." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.optics.diffraction_grating", "domain": "physics", "topic": "optics",
+      "angles": {
+        "plain": { "ru": "Решётка — ряд щелей с периодом d. Под углом φ волны от соседних щелей усиливают друг друга, когда d·sin φ = k·λ.", "uk": "Ґратка — ряд щілин із періодом d. Під кутом φ хвилі від сусідніх щілин підсилюють одна одну, коли d·sin φ = k·λ.", "en": "A grating is a row of slits with period d. At angle φ waves from neighbouring slits reinforce when d·sin φ = k·λ." },
+        "why": { "ru": "Соседние щели посылают лучи с разностью хода d·sin φ; максимум получается, когда эта разность равна k·λ.", "uk": "Сусідні щілини посилають промені з різницею ходу d·sin φ; максимум виходить, коли ця різниця дорівнює k·λ.", "en": "Neighbouring slits send rays with path difference d·sin φ; a maximum appears when that difference equals k·λ." },
+        "visual": { "ru": "Рисуем решётку с периодом d, параллельные лучи под углом φ и перпендикуляр к ним: лишний отрезок d·sin φ у соседнего луча.", "uk": "Малюємо ґратку з періодом d, паралельні промені під кутом φ і перпендикуляр до них: зайвий відрізок d·sin φ у сусіднього променя.", "en": "Draw the grating with period d, parallel rays at angle φ and a perpendicular: the extra segment d·sin φ of the neighbouring ray." }
+      },
+      "title": { "ru": "Формула дифракционной решётки", "uk": "Формула дифракційної ґратки", "en": "Diffraction grating formula" },
+      "short": { "ru": "Длина волны по дифракционной решётке: λ = d·sin φ / k.", "uk": "Довжина хвилі за дифракційною ґраткою: λ = d·sin φ / k.", "en": "Wavelength from a diffraction grating: λ = d·sin φ / k." },
+      "detailed": {
+        "what": { "ru": "Находим длину волны: {result_symbol} = {d}·sin({phi}) / {k}.", "uk": "Знаходимо довжину хвилі: {result_symbol} = {d}·sin({phi}) / {k}.", "en": "Find the wavelength: {result_symbol} = {d}·sin({phi}) / {k}." },
+        "why": { "ru": "Из условия максимума d·sin φ = k·λ выражаем λ: делим обе части на k.", "uk": "З умови максимуму d·sin φ = k·λ виражаємо λ: ділимо обидві частини на k.", "en": "From the maximum condition d·sin φ = k·λ we express λ: divide both sides by k." },
+        "formula": "lambda = d * sind(phi) / k",
+        "substitution": "{d} * sin({phi}) / {k} = {result_value}",
+        "result": { "ru": "Длина волны равна {result_value}.", "uk": "Довжина хвилі дорівнює {result_value}.", "en": "The wavelength is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся d·sin φ.", "uk": "Звідки береться d·sin φ.", "en": "Where d·sin φ comes from." },
+        "micro_steps": [
+          { "ru": "Соседние щели разнесены на d; лучи к ним идут под одним углом φ.", "uk": "Сусідні щілини рознесені на d; промені до них ідуть під одним кутом φ.", "en": "Neighbouring slits are d apart; rays reach them at the same angle φ." },
+          { "ru": "Опустив перпендикуляр, получаем прямоугольный треугольник с гипотенузой d и катетом d·sin φ.", "uk": "Опустивши перпендикуляр, отримуємо прямокутний трикутник із гіпотенузою d і катетом d·sin φ.", "en": "Dropping a perpendicular gives a right triangle with hypotenuse d and leg d·sin φ." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
     }
   ]
 }

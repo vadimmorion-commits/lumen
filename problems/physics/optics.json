@@ -140,6 +140,140 @@
       "expected_answer": {"k": "0.5"},
       "difficulty": 1,
       "tags": ["optics", "magnification"]
+    },
+    {
+      "id": "problem.phys.optics.refractive_index.1",
+      "title": {"ru": "Показатель преломления", "uk": "Показник заломлення", "en": "Refractive index"},
+      "statement": {
+        "ru": "Скорость света в вакууме равна 3·10⁸ м/с, а в среде свет распространяется со скоростью 2·10⁸ м/с. Найдите показатель преломления среды. Ответ дайте числом.",
+        "uk": "Швидкість світла у вакуумі дорівнює 3·10⁸ м/с, а в середовищі світло поширюється зі швидкістю 2·10⁸ м/с. Знайдіть показник заломлення середовища. Відповідь дайте числом.",
+        "en": "The speed of light in vacuum is 3·10⁸ m/s, and in a medium light travels at 2·10⁸ m/s. Find the refractive index of the medium. Give the answer as a number."
+      },
+      "model": {"problem_id": "problem-phys-optics-refractive-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "v", "value": "2e8", "unit": "m/s"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость света в среде, м/с", "uk": "Швидкість світла в середовищі, м/с", "en": "Speed of light in the medium, m/s"}, "min": "1e8", "max": "2.5e8", "step": "1e7"}
+      ],
+      "expected_answer": {"n": "1.5"},
+      "difficulty": 1,
+      "tags": ["optics", "refraction"]
+    },
+    {
+      "id": "problem.phys.optics.snell_law.1",
+      "title": {"ru": "Закон преломления света", "uk": "Закон заломлення світла", "en": "Snell's law"},
+      "statement": {
+        "ru": "Луч света падает на границу раздела сред под углом 60° и преломляется под углом 30°. Найдите относительный показатель преломления второй среды относительно первой. Ответ дайте числом.",
+        "uk": "Промінь світла падає на межу поділу середовищ під кутом 60° і заломлюється під кутом 30°. Знайдіть відносний показник заломлення другого середовища відносно першого. Відповідь дайте числом.",
+        "en": "A light ray strikes the boundary between two media at an angle of 60° and refracts at 30°. Find the relative refractive index of the second medium with respect to the first. Give the answer as a number."
+      },
+      "model": {"problem_id": "problem-phys-optics-snell-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": 60}, {"symbol": "beta", "value": 30}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "alpha", "label": {"ru": "Угол падения, °", "uk": "Кут падіння, °", "en": "Angle of incidence, °"}, "min": 20, "max": 80, "step": 5},
+        {"symbol": "beta", "label": {"ru": "Угол преломления, °", "uk": "Кут заломлення, °", "en": "Angle of refraction, °"}, "min": 10, "max": 50, "step": 5}
+      ],
+      "expected_answer": {"n": "1.7320508075688772"},
+      "difficulty": 2,
+      "tags": ["optics", "refraction", "snell"]
+    },
+    {
+      "id": "problem.phys.optics.snell_law.2",
+      "title": {"ru": "Закон преломления света", "uk": "Закон заломлення світла", "en": "Snell's law"},
+      "statement": {
+        "ru": "Луч света падает на границу раздела сред под углом 45° и преломляется под углом 30°. Найдите относительный показатель преломления второй среды относительно первой. Ответ дайте числом.",
+        "uk": "Промінь світла падає на межу поділу середовищ під кутом 45° і заломлюється під кутом 30°. Знайдіть відносний показник заломлення другого середовища відносно першого. Відповідь дайте числом.",
+        "en": "A light ray strikes the boundary between two media at an angle of 45° and refracts at 30°. Find the relative refractive index of the second medium with respect to the first. Give the answer as a number."
+      },
+      "model": {"problem_id": "problem-phys-optics-snell-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": 45}, {"symbol": "beta", "value": 30}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "parameters": [
+        {"symbol": "alpha", "label": {"ru": "Угол падения, °", "uk": "Кут падіння, °", "en": "Angle of incidence, °"}, "min": 20, "max": 80, "step": 5},
+        {"symbol": "beta", "label": {"ru": "Угол преломления, °", "uk": "Кут заломлення, °", "en": "Angle of refraction, °"}, "min": 10, "max": 40, "step": 5}
+      ],
+      "expected_answer": {"n": "1.4142135623730951"},
+      "difficulty": 2,
+      "tags": ["optics", "refraction", "snell"]
+    },
+    {
+      "id": "problem.phys.optics.critical_angle.1",
+      "title": {"ru": "Предельный угол полного отражения", "uk": "Граничний кут повного відбиття", "en": "Critical angle of total reflection"},
+      "statement": {
+        "ru": "Свет переходит из стекла с показателем преломления 1,5 в воздух (показатель преломления воздуха примите равным 1). Найдите предельный угол полного внутреннего отражения. Ответ дайте в градусах.",
+        "uk": "Світло переходить зі скла з показником заломлення 1,5 у повітря (показник заломлення повітря вважайте рівним 1). Знайдіть граничний кут повного внутрішнього відбиття. Відповідь дайте в градусах.",
+        "en": "Light passes from glass with refractive index 1.5 into air (take the refractive index of air to be 1). Find the critical angle for total internal reflection in degrees."
+      },
+      "model": {"problem_id": "problem-phys-optics-crit-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": "1.5"}], "unknowns": [{"symbol": "alpha_crit"}], "equations": [], "requested_outputs": ["alpha_crit"]},
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Показатель преломления стекла", "uk": "Показник заломлення скла", "en": "Refractive index of glass"}, "min": "1.1", "max": "3", "step": "0.1"}
+      ],
+      "expected_answer": {"alpha_crit": "41.810314895778596"},
+      "difficulty": 2,
+      "tags": ["optics", "refraction", "total_internal_reflection"]
+    },
+    {
+      "id": "problem.phys.optics.mirror_focus.1",
+      "title": {"ru": "Фокус сферического зеркала", "uk": "Фокус сферичного дзеркала", "en": "Spherical mirror focus"},
+      "statement": {
+        "ru": "Радиус кривизны сферического зеркала равен 0,4 м. Найдите его фокусное расстояние. Ответ дайте в метрах.",
+        "uk": "Радіус кривизни сферичного дзеркала дорівнює 0,4 м. Знайдіть його фокусну відстань. Відповідь дайте в метрах.",
+        "en": "The radius of curvature of a spherical mirror is 0.4 m. Find its focal length in metres."
+      },
+      "model": {"problem_id": "problem-phys-optics-mirror-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "0.4", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Радиус кривизны, м", "uk": "Радіус кривизни, м", "en": "Radius of curvature, m"}, "min": "0.1", "max": "2", "step": "0.1"}
+      ],
+      "expected_answer": {"F": "0.2"},
+      "difficulty": 1,
+      "tags": ["optics", "mirrors"]
+    },
+    {
+      "id": "problem.phys.optics.lens_system_power.1",
+      "title": {"ru": "Оптическая сила системы линз", "uk": "Оптична сила системи лінз", "en": "Power of a lens system"},
+      "statement": {
+        "ru": "Две тонкие линзы с оптическими силами 2 дптр и 3 дптр сложены вплотную. Найдите оптическую силу системы. Ответ дайте в диоптриях.",
+        "uk": "Дві тонкі лінзи з оптичними силами 2 дптр і 3 дптр складені впритул. Знайдіть оптичну силу системи. Відповідь дайте в діоптріях.",
+        "en": "Two thin lenses with powers 2 D and 3 D are placed in contact. Find the power of the system in dioptres."
+      },
+      "model": {"problem_id": "problem-phys-optics-lenssys-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "D1", "value": 2, "unit": "1/m"}, {"symbol": "D2", "value": 3, "unit": "1/m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "parameters": [
+        {"symbol": "D1", "label": {"ru": "Оптическая сила первой линзы, дптр", "uk": "Оптична сила першої лінзи, дптр", "en": "Power of the first lens, D"}, "min": "0.5", "max": "10", "step": "0.5"},
+        {"symbol": "D2", "label": {"ru": "Оптическая сила второй линзы, дптр", "uk": "Оптична сила другої лінзи, дптр", "en": "Power of the second lens, D"}, "min": "0.5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"D": "5"},
+      "difficulty": 1,
+      "tags": ["optics", "lenses"]
+    },
+    {
+      "id": "problem.phys.optics.interference_max.1",
+      "title": {"ru": "Разность хода при интерференции", "uk": "Різниця ходу при інтерференції", "en": "Path difference in interference"},
+      "statement": {
+        "ru": "В точке наблюдения виден максимум интерференции первого порядка для света с длиной волны 550 нм. Найдите разность хода двух волн. Ответ дайте в метрах.",
+        "uk": "У точці спостереження видно максимум інтерференції першого порядку для світла з довжиною хвилі 550 нм. Знайдіть різницю ходу двох хвиль. Відповідь дайте в метрах.",
+        "en": "A first-order interference maximum is observed for light of wavelength 550 nm. Find the path difference between the two waves in metres."
+      },
+      "model": {"problem_id": "problem-phys-optics-interf-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 1}, {"symbol": "lambda", "value": "5.5e-7", "unit": "m"}], "unknowns": [{"symbol": "delta"}], "equations": [], "requested_outputs": ["delta"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Порядок максимума", "uk": "Порядок максимуму", "en": "Order of the maximum"}, "min": 1, "max": 3, "step": 1},
+        {"symbol": "lambda", "label": {"ru": "Длина волны, м", "uk": "Довжина хвилі, м", "en": "Wavelength, m"}, "min": "4e-7", "max": "7e-7", "step": "5e-9"}
+      ],
+      "expected_answer": {"delta": "5.5e-7"},
+      "difficulty": 1,
+      "tags": ["optics", "interference"]
+    },
+    {
+      "id": "problem.phys.optics.diffraction_grating.1",
+      "title": {"ru": "Дифракционная решётка", "uk": "Дифракційні ґрати", "en": "Diffraction grating"},
+      "statement": {
+        "ru": "Дифракционная решётка с периодом 1 мкм освещается монохроматическим светом. Максимум первого порядка наблюдается под углом 30°. Найдите длину волны света. Ответ дайте в метрах.",
+        "uk": "Дифракційні ґрати з періодом 1 мкм освітлюються монохроматичним світлом. Максимум першого порядку спостерігається під кутом 30°. Знайдіть довжину хвилі світла. Відповідь дайте в метрах.",
+        "en": "A diffraction grating with a period of 1 μm is illuminated with monochromatic light. The first-order maximum is observed at an angle of 30°. Find the wavelength of the light in metres."
+      },
+      "model": {"problem_id": "problem-phys-optics-grating-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "1e-6", "unit": "m"}, {"symbol": "phi", "value": 30}, {"symbol": "k", "value": 1}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "parameters": [
+        {"symbol": "d", "label": {"ru": "Период решётки, м", "uk": "Період ґрат, м", "en": "Grating period, m"}, "min": "5e-7", "max": "5e-6", "step": "1e-7"},
+        {"symbol": "phi", "label": {"ru": "Угол дифракции, °", "uk": "Кут дифракції, °", "en": "Diffraction angle, °"}, "min": 10, "max": 60, "step": 5},
+        {"symbol": "k", "label": {"ru": "Порядок максимума", "uk": "Порядок максимуму", "en": "Order of the maximum"}, "min": 1, "max": 3, "step": 1}
+      ],
+      "expected_answer": {"lambda": "5e-7"},
+      "difficulty": 2,
+      "tags": ["optics", "diffraction", "grating"]
     }
   ]
 }

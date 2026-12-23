@@ -1,0 +1,310 @@
+{
+  "package_id": "physics.explanations.oscillations_ac",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "oscillations_ac",
+  "source": "LUMEN physics wave 12 explanations",
+  "templates": [
+    {
+      "key": "physics.oscillations_ac.harmonic_coordinate", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Точка колеблется около положения равновесия: её смещение x меняется по синусу с амплитудой {A} и частотой {omega}.", "uk": "Точка коливається біля положення рівноваги: її зміщення x змінюється за синусом з амплітудою {A} і частотою {omega}.", "en": "A point oscillates about equilibrium: its displacement x changes as a sine with amplitude {A} and frequency {omega}." },
+        "why": { "ru": "Гармонические колебания — это проекция равномерного движения по окружности: угол поворота растёт как ω·t, а его синус даёт координату.", "uk": "Гармонічні коливання — це проєкція рівномірного руху по колу: кут повороту зростає як ω·t, а його синус дає координату.", "en": "Harmonic motion is the projection of uniform circular motion: the angle grows as ω·t, and its sine gives the coordinate." },
+        "visual": { "ru": "График x(t) — синусоида: максимум на высоте A, через период 2π/ω всё повторяется.", "uk": "Графік x(t) — синусоїда: максимум на висоті A, через період 2π/ω усе повторюється.", "en": "The graph x(t) is a sine wave: peak at height A, repeating every period 2π/ω." }
+      },
+      "title": { "ru": "Координата при гармонических колебаниях", "uk": "Координата при гармонічних коливаннях", "en": "Coordinate in harmonic oscillation" },
+      "short": { "ru": "Координата колеблющейся точки: x = A·sin(ω·t).", "uk": "Координата точки, що коливається: x = A·sin(ω·t).", "en": "Coordinate of an oscillating point: x = A·sin(ω·t)." },
+      "detailed": {
+        "what": { "ru": "Находим координату: {result_symbol} = {A}·sin({omega}·{t}).", "uk": "Знаходимо координату: {result_symbol} = {A}·sin({omega}·{t}).", "en": "Find the coordinate: {result_symbol} = {A}·sin({omega}·{t})." },
+        "why": { "ru": "Смещение равно проекции вращающегося вектора амплитуды на ось; проекция равна A·sin(ωt).", "uk": "Зміщення дорівнює проєкції обертового вектора амплітуди на вісь; проєкція дорівнює A·sin(ωt).", "en": "The displacement is the projection of a rotating amplitude vector onto an axis: A·sin(ωt)." },
+        "formula": "x = A * sin(omega * t)",
+        "substitution": "{A} * sin({omega} * {t}) = {result_value}",
+        "result": { "ru": "Координата равна {result_value}.", "uk": "Координата дорівнює {result_value}.", "en": "The coordinate is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему колебание описывается синусом.", "uk": "Чому коливання описується синусом.", "en": "Why oscillation is described by a sine." },
+        "micro_steps": [
+          { "ru": "Возьмём вектор длины A, вращающийся с угловой скоростью ω: его угол равен ω·t.", "uk": "Візьмемо вектор довжини A, що обертається з кутовою швидкістю ω: його кут дорівнює ω·t.", "en": "Take a vector of length A rotating at angular speed ω: its angle is ω·t." },
+          { "ru": "Проекция на ось y = A·sin(ω·t) — это и есть гармоническое колебание.", "uk": "Проєкція на вісь y = A·sin(ω·t) — це і є гармонічне коливання.", "en": "Its projection onto an axis, y = A·sin(ω·t), is the harmonic oscillation." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.harmonic_velocity_amplitude", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "В положении равновесия точка движется быстрее всего; эта максимальная скорость равна ω·A.", "uk": "У положенні рівноваги точка рухається найшвидше; ця максимальна швидкість дорівнює ω·A.", "en": "At equilibrium the point moves fastest; that maximum speed equals ω·A." },
+        "why": { "ru": "Скорость — производная координаты: v = (A·sin ωt)′ = A·ω·cos ωt, максимум при cos = 1.", "uk": "Швидкість — похідна координати: v = (A·sin ωt)′ = A·ω·cos ωt, максимум при cos = 1.", "en": "Velocity is the derivative of the coordinate: v = (A·sin ωt)′ = A·ω·cos ωt, maximal when cos = 1." },
+        "visual": { "ru": "Проекция вектора скорости на ось: когда радиус-вектор горизонтален, скорость направлена по оси и максимальна.", "uk": "Проєкція вектора швидкості на вісь: коли радіус-вектор горизонтальний, швидкість напрямлена по осі й максимальна.", "en": "The velocity vector projects onto the axis: when the radius is horizontal the speed is along the axis and maximal." }
+      },
+      "title": { "ru": "Максимальная скорость при колебаниях", "uk": "Максимальна швидкість при коливаннях", "en": "Maximum speed in oscillation" },
+      "short": { "ru": "Максимальная скорость: v_max = ω·A.", "uk": "Максимальна швидкість: v_max = ω·A.", "en": "Maximum speed: v_max = ω·A." },
+      "detailed": {
+        "what": { "ru": "Находим максимальную скорость: {result_symbol} = {omega}·{A}.", "uk": "Знаходимо максимальну швидкість: {result_symbol} = {omega}·{A}.", "en": "Find the maximum speed: {result_symbol} = {omega}·{A}." },
+        "why": { "ru": "Амплитуда скорости берётся из производной x = A·sin ωt: v_max = A·ω.", "uk": "Амплітуда швидкості береться з похідної x = A·sin ωt: v_max = A·ω.", "en": "The speed amplitude comes from differentiating x = A·sin ωt: v_max = A·ω." },
+        "formula": "v_max = omega * A",
+        "substitution": "{omega} * {A} = {result_value}",
+        "result": { "ru": "Максимальная скорость равна {result_value}.", "uk": "Максимальна швидкість дорівнює {result_value}.", "en": "The maximum speed is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся множитель ω.", "uk": "Звідки береться множник ω.", "en": "Where the factor ω comes from." },
+        "micro_steps": [
+          { "ru": "За один период точка проходит путь 4A за время T = 2π/ω.", "uk": "За один період точка проходить шлях 4A за час T = 2π/ω.", "en": "In one period the point covers 4A in time T = 2π/ω." },
+          { "ru": "Средняя скорость порядка 4A/T = 2Aω/π, а пиковая — в π/2 раз больше: A·ω.", "uk": "Середня швидкість порядку 4A/T = 2Aω/π, а пікова — у π/2 разів більша: A·ω.", "en": "Average speed is about 4A/T = 2Aω/π, and the peak is π/2 times larger: A·ω." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.harmonic_acceleration_amplitude", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "В крайних точках точка на миг останавливается и меняет направление — там ускорение максимально и равно ω²·A.", "uk": "У крайніх точках точка на мить зупиняється й змінює напрям — там прискорення максимальне й дорівнює ω²·A.", "en": "At the turning points the point stops and reverses — there the acceleration is maximal: ω²·A." },
+        "why": { "ru": "Ускорение — вторая производная координаты: a = −A·ω²·sin ωt, его модуль максимален при |sin| = 1.", "uk": "Прискорення — друга похідна координати: a = −A·ω²·sin ωt, його модуль максимальний при |sin| = 1.", "en": "Acceleration is the second derivative of the coordinate: a = −A·ω²·sin ωt, maximal in modulus when |sin| = 1." },
+        "visual": { "ru": "Графики x, v и a сдвинуты по фазе: когда x = ±A, скорость 0, а ускорение направлено к равновесию и максимально.", "uk": "Графіки x, v і a зсунуті за фазою: коли x = ±A, швидкість 0, а прискорення напрямлене до рівноваги й максимальне.", "en": "The graphs x, v and a are phase-shifted: at x = ±A speed is 0 and acceleration points to equilibrium at its largest." }
+      },
+      "title": { "ru": "Максимальное ускорение при колебаниях", "uk": "Максимальне прискорення при коливаннях", "en": "Maximum acceleration in oscillation" },
+      "short": { "ru": "Максимальное ускорение: a_max = ω²·A.", "uk": "Максимальне прискорення: a_max = ω²·A.", "en": "Maximum acceleration: a_max = ω²·A." },
+      "detailed": {
+        "what": { "ru": "Находим максимальное ускорение: {result_symbol} = {omega}²·{A}.", "uk": "Знаходимо максимальне прискорення: {result_symbol} = {omega}²·{A}.", "en": "Find the maximum acceleration: {result_symbol} = {omega}²·{A}." },
+        "why": { "ru": "Дифференцируя v = A·ω·cos ωt, получаем a = −A·ω²·sin ωt; амплитуда ускорения A·ω².", "uk": "Диференціюючи v = A·ω·cos ωt, отримуємо a = −A·ω²·sin ωt; амплітуда прискорення A·ω².", "en": "Differentiating v = A·ω·cos ωt gives a = −A·ω²·sin ωt; the acceleration amplitude is A·ω²." },
+        "formula": "a_max = omega ^ 2 * A",
+        "substitution": "{omega}² * {A} = {result_value}",
+        "result": { "ru": "Максимальное ускорение равно {result_value}.", "uk": "Максимальне прискорення дорівнює {result_value}.", "en": "The maximum acceleration is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему ускорение пропорционально смещению.", "uk": "Чому прискорення пропорційне зміщенню.", "en": "Why acceleration is proportional to displacement." },
+        "micro_steps": [
+          { "ru": "У пружинного маятника сила равна −k·x, а сила и ускорение связаны a = F/m.", "uk": "У пружинного маятника сила дорівнює −k·x, а сила й прискорення пов'язані a = F/m.", "en": "For a spring pendulum the force is −k·x, and force and acceleration are linked by a = F/m." },
+          { "ru": "Значит, a = −(k/m)·x = −ω²·x — ускорение всегда к равновесию и максимально на краю.", "uk": "Отже, a = −(k/m)·x = −ω²·x — прискорення завжди до рівноваги й максимальне на краю.", "en": "So a = −(k/m)·x = −ω²·x — acceleration always points to equilibrium and is largest at the edge." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.ac_rms_voltage", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Переменное напряжение 220 В — это действующее значение; амплитуда у него в √2 раз больше: около 311 В.", "uk": "Змінна напруга 220 В — це дійсне значення; амплітуда у нього в √2 разів більша: близько 311 В.", "en": "The 220 V mains voltage is an RMS value; its amplitude is √2 times larger, about 311 V." },
+        "why": { "ru": "Действующее значение даёт ту же мощность, что и постоянный ток: U = U_m/√2, потому что среднее значение sin² по периоду равно 1/2.", "uk": "Дійсне значення дає ту саму потужність, що й постійний струм: U = U_m/√2, бо середнє значення sin² за період дорівнює 1/2.", "en": "The RMS value delivers the same power as a DC voltage: U = U_m/√2 because the average of sin² over a period is 1/2." },
+        "visual": { "ru": "Синусоида с размахом U_m; пунктирная линия U = U_m/√2 проходит так, что площадь «мощности» сверху и снизу одинакова.", "uk": "Синусоїда з розмахом U_m; пунктирна лінія U = U_m/√2 проходить так, що площа «потужності» зверху й знизу однакова.", "en": "A sine wave of amplitude U_m; the dotted line U = U_m/√2 splits the power area equally." }
+      },
+      "title": { "ru": "Действующее значение напряжения", "uk": "Дійсне значення напруги", "en": "RMS (effective) voltage" },
+      "short": { "ru": "Действующее напряжение: U = U_m/√2.", "uk": "Дійсна напруга: U = U_m/√2.", "en": "RMS voltage: U = U_m/√2." },
+      "detailed": {
+        "what": { "ru": "Находим действующее напряжение: {result_symbol} = {U_m}/√2.", "uk": "Знаходимо дійсну напругу: {result_symbol} = {U_m}/√2.", "en": "Find the RMS voltage: {result_symbol} = {U_m}/√2." },
+        "why": { "ru": "Средняя мощность пропорциональна среднему квадрата напряжения; для синуса оно равно U_m²/2, откуда U = U_m/√2.", "uk": "Середня потужність пропорційна середньому квадрата напруги; для синуса воно дорівнює U_m²/2, звідки U = U_m/√2.", "en": "Average power is proportional to the mean square voltage; for a sine that is U_m²/2, hence U = U_m/√2." },
+        "formula": "U = U_m / sqrt(2)",
+        "substitution": "{U_m} / √2 = {result_value}",
+        "result": { "ru": "Действующее напряжение равно {result_value}.", "uk": "Дійсна напруга дорівнює {result_value}.", "en": "The RMS voltage is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему именно √2, а не 2.", "uk": "Чому саме √2, а не 2.", "en": "Why √2, not 2." },
+        "micro_steps": [
+          { "ru": "Мгновенная мощность на резисторе: p = U_m²·sin²(ωt)/R.", "uk": "Миттєва потужність на резисторі: p = U_m²·sin²(ωt)/R.", "en": "Instantaneous power on a resistor: p = U_m²·sin²(ωt)/R." },
+          { "ru": "Среднее sin²(ωt) за период равно 1/2, поэтому средняя мощность U_m²/(2R).", "uk": "Середнє sin²(ωt) за період дорівнює 1/2, тому середня потужність U_m²/(2R).", "en": "The period average of sin²(ωt) is 1/2, so average power is U_m²/(2R)." },
+          { "ru": "Та же мощность от постоянного U: U²/R = U_m²/(2R), откуда U = U_m/√2. Подставляем: {substitution}.", "uk": "Та сама потужність від постійного U: U²/R = U_m²/(2R), звідки U = U_m/√2. Підставляємо: {substitution}.", "en": "The same power from DC U gives U²/R = U_m²/(2R), so U = U_m/√2. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.lc_period", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "В колебательном контуре энергия переходит из конденсатора в катушку и обратно; период таких колебаний T = 2π√(L·C).", "uk": "У коливальному контурі енергія переходить із конденсатора в котушку й назад; період таких коливань T = 2π√(L·C).", "en": "In an LC circuit energy moves from the capacitor to the coil and back; the period is T = 2π√(L·C)." },
+        "why": { "ru": "Это формула Томсона: она получается сравнением колебания заряда в контуре с механическими колебаниями, где ω = 1/√(LC).", "uk": "Це формула Томсона: вона випливає з порівняння коливання заряду в контурі з механічними коливаннями, де ω = 1/√(LC).", "en": "This is Thomson's formula: it follows by comparing charge oscillation in the circuit to mechanical oscillation with ω = 1/√(LC)." },
+        "visual": { "ru": "График заряда на конденсаторе — косинусоида; один период — время между двумя максимумами.", "uk": "Графік заряду на конденсаторі — косинусоїда; один період — час між двома максимумами.", "en": "The capacitor charge graph is a cosine; one period is the time between two maxima." }
+      },
+      "title": { "ru": "Период колебаний в колебательном контуре", "uk": "Період коливань у коливальному контурі", "en": "Period of an LC circuit" },
+      "short": { "ru": "Формула Томсона: T = 2π·√(L·C).", "uk": "Формула Томсона: T = 2π·√(L·C).", "en": "Thomson's formula: T = 2π·√(L·C)." },
+      "detailed": {
+        "what": { "ru": "Находим период: {result_symbol} = 2π·√({L}·{C}).", "uk": "Знаходимо період: {result_symbol} = 2π·√({L}·{C}).", "en": "Find the period: {result_symbol} = 2π·√({L}·{C})." },
+        "why": { "ru": "Заряд колеблется с циклической частотой ω = 1/√(LC), а период T = 2π/ω = 2π√(LC).", "uk": "Заряд коливається з циклічною частотою ω = 1/√(LC), а період T = 2π/ω = 2π√(LC).", "en": "The charge oscillates with angular frequency ω = 1/√(LC), and T = 2π/ω = 2π√(LC)." },
+        "formula": "T = 2 * pi * sqrt(L * C)",
+        "substitution": "2π·√({L}·{C}) = {result_value}",
+        "result": { "ru": "Период равен {result_value}.", "uk": "Період дорівнює {result_value}.", "en": "The period is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Аналогия с пружинным маятником.", "uk": "Аналогія з пружинним маятником.", "en": "The analogy with a spring pendulum." },
+        "micro_steps": [
+          { "ru": "Заряд q — как координата x, ток I — как скорость, индуктивность L — как масса, а 1/C — как жёсткость пружины.", "uk": "Заряд q — як координата x, струм I — як швидкість, індуктивність L — як маса, а 1/C — як жорсткість пружини.", "en": "Charge q is like position x, current I like velocity, inductance L like mass, and 1/C like spring stiffness." },
+          { "ru": "Для маятника T = 2π√(m/k), заменяя m → L, k → 1/C, получаем 2π√(LC).", "uk": "Для маятника T = 2π√(m/k), замінюючи m → L, k → 1/C, отримуємо 2π√(LC).", "en": "For a pendulum T = 2π√(m/k); with m → L and k → 1/C it becomes 2π√(LC)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.lc_resonance_frequency", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Контур сам по себе колеблется с частотой ω = 1/√(L·C); на этой частоте наступает резонанс.", "uk": "Контур сам по собі коливається з частотою ω = 1/√(L·C); на цій частоті настає резонанс.", "en": "The circuit oscillates on its own at ω = 1/√(L·C); resonance occurs at this frequency." },
+        "why": { "ru": "На резонансе X_L = X_C: ωL = 1/(ωC), откуда ω² = 1/(LC) и ω = 1/√(LC).", "uk": "На резонансі X_L = X_C: ωL = 1/(ωC), звідки ω² = 1/(LC) і ω = 1/√(LC).", "en": "At resonance X_L = X_C: ωL = 1/(ωC), hence ω² = 1/(LC) and ω = 1/√(LC)." },
+        "visual": { "ru": "Больше L или C — медленнее колебания; на графике резонансная кривая тока имеет острый пик на этой частоте.", "uk": "Більше L або C — повільніші коливання; на графіку резонансна крива струму має гострий пік на цій частоті.", "en": "Larger L or C means slower oscillations; the resonance current curve has a sharp peak at this frequency." }
+      },
+      "title": { "ru": "Собственная (резонансная) частота контура", "uk": "Власна (резонансна) частота контуру", "en": "Natural (resonant) frequency of an LC circuit" },
+      "short": { "ru": "Собственная частота контура: ω = 1/√(L·C).", "uk": "Власна частота контуру: ω = 1/√(L·C).", "en": "Natural frequency of the circuit: ω = 1/√(L·C)." },
+      "detailed": {
+        "what": { "ru": "Находим частоту: {result_symbol} = 1/√({L}·{C}).", "uk": "Знаходимо частоту: {result_symbol} = 1/√({L}·{C}).", "en": "Find the frequency: {result_symbol} = 1/√({L}·{C})." },
+        "why": { "ru": "Колебания в контуре — гармонические с ω = 1/√(LC); это и есть резонансная частота.", "uk": "Коливання в контурі — гармонічні з ω = 1/√(LC); це і є резонансна частота.", "en": "Oscillations in the circuit are harmonic with ω = 1/√(LC); that is the resonant frequency." },
+        "formula": "omega = 1 / sqrt(L * C)",
+        "substitution": "1/√({L}·{C}) = {result_value}",
+        "result": { "ru": "Частота равна {result_value}.", "uk": "Частота дорівнює {result_value}.", "en": "The frequency is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Что происходит на резонансе в цепи переменного тока.", "uk": "Що відбувається на резонансі в колі змінного струму.", "en": "What happens at resonance in an AC circuit." },
+        "micro_steps": [
+          { "ru": "Индуктивное и ёмкостное сопротивления противоположны по фазе и вычитаются.", "uk": "Індуктивний і ємнісний опори протилежні за фазою й віднімаються.", "en": "Inductive and capacitive reactances are opposite in phase and subtract." },
+          { "ru": "Когда ωL = 1/(ωC), они гасят друг друга, сопротивление минимально (только R), ток максимален.", "uk": "Коли ωL = 1/(ωC), вони гасять одне одного, опір мінімальний (тільки R), струм максимальний.", "en": "When ωL = 1/(ωC) they cancel, impedance is minimal (only R) and the current is maximal." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.transformer_voltage", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "У трансформатора сколько витков на вторичной обмотке по сравнению с первичной, во столько же раз больше и напряжение.", "uk": "У трансформатора скільки витків на вторинній обмотці порівняно з первинною, у стільки ж разів більша й напруга.", "en": "In a transformer, the secondary voltage is as many times larger as the secondary has more turns than the primary." },
+        "why": { "ru": "Один виток даёт одно и то же ЭДС индукции; напряжение на обмотке пропорционально числу витков: U1/N1 = U2/N2.", "uk": "Один виток дає ту саму ЕРС індукції; напруга на обмотці пропорційна числу витків: U1/N1 = U2/N2.", "en": "Each turn gives the same induced EMF; winding voltage is proportional to turns: U1/N1 = U2/N2." },
+        "visual": { "ru": "Две катушки на общем сердечнике: 1100 витков → 220 В, 100 витков → 20 В.", "uk": "Дві котушки на спільному осерді: 1100 витків → 220 В, 100 витків → 20 В.", "en": "Two coils on a shared core: 1100 turns → 220 V, 100 turns → 20 V." }
+      },
+      "title": { "ru": "Коэффициент трансформации", "uk": "Коефіцієнт трансформації", "en": "Transformer turns ratio" },
+      "short": { "ru": "Напряжение меняется пропорционально числу витков: U2 = U1·N2/N1.", "uk": "Напруга змінюється пропорційно числу витків: U2 = U1·N2/N1.", "en": "Voltage scales with the number of turns: U2 = U1·N2/N1." },
+      "detailed": {
+        "what": { "ru": "Находим напряжение на вторичной обмотке: {result_symbol} = {U1}·{N2}/{N1}.", "uk": "Знаходимо напругу на вторинній обмотці: {result_symbol} = {U1}·{N2}/{N1}.", "en": "Find the secondary voltage: {result_symbol} = {U1}·{N2}/{N1}." },
+        "why": { "ru": "Из равенства U1/N1 = U2/N2 выражаем U2: умножаем U1 на отношение витков N2/N1.", "uk": "З рівності U1/N1 = U2/N2 виражаємо U2: множимо U1 на відношення витків N2/N1.", "en": "From U1/N1 = U2/N2 we get U2 by multiplying U1 by the turns ratio N2/N1." },
+        "formula": "U2 = U1 * N2 / N1",
+        "substitution": "{U1} * {N2} / {N1} = {result_value}",
+        "result": { "ru": "Напряжение на вторичной обмотке равно {result_value}.", "uk": "Напруга на вторинній обмотці дорівнює {result_value}.", "en": "The secondary voltage is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему трансформатор повышает или понижает напряжение.", "uk": "Чому трансформатор підвищує або знижує напругу.", "en": "Why a transformer steps voltage up or down." },
+        "micro_steps": [
+          { "ru": "Переменный ток создаёт меняющийся магнитный поток в сердечнике.", "uk": "Змінний струм створює змінний магнітний потік в осерді.", "en": "Alternating current creates a changing magnetic flux in the core." },
+          { "ru": "Этот поток пронизывает каждый виток обеих обмоток, поэтому ЭДС одного витка одинакова.", "uk": "Цей потік пронизує кожен виток обох обмоток, тому ЕРС одного витка однакова.", "en": "The flux threads every turn of both windings, so one turn has the same EMF everywhere." },
+          { "ru": "Значит U ∝ N. Подставляем: {substitution}.", "uk": "Отже U ∝ N. Підставляємо: {substitution}.", "en": "Hence U ∝ N. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.capacitive_reactance", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Конденсатор пропускает переменный ток тем хуже, чем ниже частота: X_C = 1/(ω·C).", "uk": "Конденсатор пропускає змінний струм тим гірше, чим нижча частота: X_C = 1/(ω·C).", "en": "A capacitor passes alternating current worse at lower frequency: X_C = 1/(ω·C)." },
+        "why": { "ru": "Чем больше ёмкость и частота, тем быстрее конденсатор перезаряжается и тем меньше его сопротивление току.", "uk": "Чим більша ємність і частота, тим швидше конденсатор перезаряджається й тим менший його опір струму.", "en": "The larger the capacitance and frequency, the faster the capacitor recharges and the smaller its opposition to current." },
+        "visual": { "ru": "На высокой частоте конденсатор почти «закорочен», на постоянном токе (ω = 0) — разрыв цепи.", "uk": "На високій частоті конденсатор майже «закорочений», на постійному струмі (ω = 0) — розрив кола.", "en": "At high frequency the capacitor is nearly a short; at DC (ω = 0) it breaks the circuit." }
+      },
+      "title": { "ru": "Ёмкостное сопротивление", "uk": "Ємнісний опір", "en": "Capacitive reactance" },
+      "short": { "ru": "Ёмкостное сопротивление: X_C = 1/(ω·C).", "uk": "Ємнісний опір: X_C = 1/(ω·C).", "en": "Capacitive reactance: X_C = 1/(ω·C)." },
+      "detailed": {
+        "what": { "ru": "Находим ёмкостное сопротивление: {result_symbol} = 1/({omega}·{C}).", "uk": "Знаходимо ємнісний опір: {result_symbol} = 1/({omega}·{C}).", "en": "Find the capacitive reactance: {result_symbol} = 1/({omega}·{C})." },
+        "why": { "ru": "Из закона Ома для конденсатора I = U·ωC следует X_C = U/I = 1/(ωC).", "uk": "Із закону Ома для конденсатора I = U·ωC випливає X_C = U/I = 1/(ωC).", "en": "From Ohm's law for a capacitor, I = U·ωC, it follows X_C = U/I = 1/(ωC)." },
+        "formula": "X_C = 1 / (omega * C)",
+        "substitution": "1 / ({omega} * {C}) = {result_value}",
+        "result": { "ru": "Ёмкостное сопротивление равно {result_value}.", "uk": "Ємнісний опір дорівнює {result_value}.", "en": "The capacitive reactance is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда появляется 1/(ωC).", "uk": "Звідки з'являється 1/(ωC).", "en": "Where 1/(ωC) comes from." },
+        "micro_steps": [
+          { "ru": "Заряд конденсатора q = C·U, а ток — скорость изменения заряда.", "uk": "Заряд конденсатора q = C·U, а струм — швидкість зміни заряду.", "en": "Capacitor charge q = C·U, and current is the rate of charge change." },
+          { "ru": "Для синусоидального напряжения dq/dt = C·ω·U, так что I = U·ωC.", "uk": "Для синусоїдальної напруги dq/dt = C·ω·U, тож I = U·ωC.", "en": "For sinusoidal voltage dq/dt = C·ω·U, so I = U·ωC." },
+          { "ru": "Сопротивление U/I = 1/(ωC). Подставляем: {substitution}.", "uk": "Опір U/I = 1/(ωC). Підставляємо: {substitution}.", "en": "The impedance U/I = 1/(ωC). Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.inductive_reactance", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Катушка мешает переменному току тем сильнее, чем выше частота: X_L = ω·L.", "uk": "Котушка перешкоджає змінному струму тим сильніше, чим вища частота: X_L = ω·L.", "en": "A coil opposes alternating current more at higher frequency: X_L = ω·L." },
+        "why": { "ru": "Катушка создаёт ЭДС самоиндукции, противодействующую изменению тока; при частоте ω ток меняется быстрее, и противодействие растёт.", "uk": "Котушка створює ЕРС самоіндукції, що протидіє зміні струму; при частоті ω струм змінюється швидше, і протидія зростає.", "en": "The coil induces a back-EMF against current change; at higher ω the change is faster and opposition grows." },
+        "visual": { "ru": "На постоянном токе (ω = 0) идеальная катушка — проводник, на высокой частоте — почти разрыв.", "uk": "На постійному струмі (ω = 0) ідеальна котушка — провідник, на високій частоті — майже розрив.", "en": "At DC (ω = 0) an ideal coil is a wire; at high frequency it is nearly an open circuit." }
+      },
+      "title": { "ru": "Индуктивное сопротивление", "uk": "Індуктивний опір", "en": "Inductive reactance" },
+      "short": { "ru": "Индуктивное сопротивление: X_L = ω·L.", "uk": "Індуктивний опір: X_L = ω·L.", "en": "Inductive reactance: X_L = ω·L." },
+      "detailed": {
+        "what": { "ru": "Находим индуктивное сопротивление: {result_symbol} = {omega}·{L}.", "uk": "Знаходимо індуктивний опір: {result_symbol} = {omega}·{L}.", "en": "Find the inductive reactance: {result_symbol} = {omega}·{L}." },
+        "why": { "ru": "Из закона Ома для катушки U = I·ωL следует X_L = U/I = ωL.", "uk": "Із закону Ома для котушки U = I·ωL випливає X_L = U/I = ωL.", "en": "From Ohm's law for a coil, U = I·ωL, it follows X_L = U/I = ωL." },
+        "formula": "X_L = omega * L",
+        "substitution": "{omega} * {L} = {result_value}",
+        "result": { "ru": "Индуктивное сопротивление равно {result_value}.", "uk": "Індуктивний опір дорівнює {result_value}.", "en": "The inductive reactance is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда появляется ωL.", "uk": "Звідки з'являється ωL.", "en": "Where ωL comes from." },
+        "micro_steps": [
+          { "ru": "ЭДС самоиндукции ε = −L·dI/dt пропорциональна скорости изменения тока.", "uk": "ЕРС самоіндукції ε = −L·dI/dt пропорційна швидкості зміни струму.", "en": "Self-induced EMF ε = −L·dI/dt is proportional to the rate of current change." },
+          { "ru": "Для синусоидального тока dI/dt по амплитуде равно ω·I_m, значит U_m = ωL·I_m.", "uk": "Для синусоїдального струму dI/dt за амплітудою дорівнює ω·I_m, отже U_m = ωL·I_m.", "en": "For sinusoidal current the amplitude of dI/dt is ω·I_m, so U_m = ωL·I_m." },
+          { "ru": "Сопротивление U/I = ωL. Подставляем: {substitution}.", "uk": "Опір U/I = ωL. Підставляємо: {substitution}.", "en": "The impedance U/I = ωL. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.ac_impedance", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "В RLC-цепи активное сопротивление и разность реактивных складываются «по Пифагору»: Z = √(R² + (X_L − X_C)²).", "uk": "У RLC-колі активний опір і різниця реактивних додаються «за Піфагором»: Z = √(R² + (X_L − X_C)²).", "en": "In an RLC circuit the resistance and the net reactance add in quadrature: Z = √(R² + (X_L − X_C)²)." },
+        "why": { "ru": "Напряжения на R, L и C сдвинуты по фазе: на резисторе совпадает с током, на L опережает на 90°, на C отстаёт на 90°; поэтому корень из суммы квадратов.", "uk": "Напруги на R, L і C зсунуті за фазою: на резисторі збігається зі струмом, на L випереджає на 90°, на C відстає на 90°; тому корінь із суми квадратів.", "en": "Voltages on R, L and C are phase-shifted: across R in phase with current, across L leads by 90°, across C lags by 90°; hence the square root of the sum of squares." },
+        "visual": { "ru": "Векторная диаграмма: горизонтальный катет R, вертикальный X_L − X_C, гипотенуза — полное сопротивление Z.", "uk": "Векторна діаграма: горизонтальний катет R, вертикальний X_L − X_C, гіпотенуза — повний опір Z.", "en": "Phasor diagram: horizontal leg R, vertical leg X_L − X_C, hypotenuse is the impedance Z." }
+      },
+      "title": { "ru": "Полное сопротивление цепи переменного тока", "uk": "Повний опір кола змінного струму", "en": "Impedance of an AC circuit" },
+      "short": { "ru": "Полное сопротивление RLC-цепи: Z = √(R² + (X_L − X_C)²).", "uk": "Повний опір RLC-кола: Z = √(R² + (X_L − X_C)²).", "en": "Impedance of an RLC circuit: Z = √(R² + (X_L − X_C)²)." },
+      "detailed": {
+        "what": { "ru": "Находим полное сопротивление: {result_symbol} = √({R}² + ({X_L} − {X_C})²).", "uk": "Знаходимо повний опір: {result_symbol} = √({R}² + ({X_L} − {X_C})²).", "en": "Find the impedance: {result_symbol} = √({R}² + ({X_L} − {X_C})²)." },
+        "why": { "ru": "Складываем векторы напряжений: активное U_R = I·R направлено по току, реактивное U_X = I·(X_L − X_C) — перпендикулярно.", "uk": "Додаємо вектори напруг: активна U_R = I·R напрямлена за струмом, реактивна U_X = I·(X_L − X_C) — перпендикулярно.", "en": "Add the voltage phasors: active U_R = I·R is along the current, reactive U_X = I·(X_L − X_C) is perpendicular." },
+        "formula": "Z = sqrt(R ^ 2 + (X_L - X_C) ^ 2)",
+        "substitution": "√({R}² + ({X_L} − {X_C})²) = {result_value}",
+        "result": { "ru": "Полное сопротивление равно {result_value}.", "uk": "Повний опір дорівнює {result_value}.", "en": "The impedance is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему нельзя просто сложить сопротивления.", "uk": "Чому не можна просто додати опори.", "en": "Why we cannot just add the resistances." },
+        "micro_steps": [
+          { "ru": "Ток в последовательной цепи один, а напряжения на элементах сдвинуты по фазе.", "uk": "Струм у послідовному колі один, а напруги на елементах зсунуті за фазою.", "en": "Current is the same in a series circuit, but element voltages are phase-shifted." },
+          { "ru": "Полное напряжение — векторная сумма U_R и U_X, её длина равна I·√(R² + (X_L − X_C)²).", "uk": "Повна напруга — векторна сума U_R і U_X, її довжина дорівнює I·√(R² + (X_L − X_C)²).", "en": "Total voltage is the vector sum of U_R and U_X, whose length is I·√(R² + (X_L − X_C)²)." },
+          { "ru": "Делим на I и получаем Z. Подставляем: {substitution}.", "uk": "Ділимо на I й отримуємо Z. Підставляємо: {substitution}.", "en": "Divide by I to get Z. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.ac_current", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Для переменного тока закон Ома тот же: действующий ток равен действующему напряжению, делённому на полное сопротивление.", "uk": "Для змінного струму закон Ома той самий: дійсний струм дорівнює дійсній напрузі, поділеній на повний опір.", "en": "Ohm's law works for AC too: RMS current equals RMS voltage divided by impedance." },
+        "why": { "ru": "Сопротивление переменному току — это Z; подставляя U и Z, получаем I = U/Z.", "uk": "Опір змінному струму — це Z; підставляючи U і Z, отримуємо I = U/Z.", "en": "The opposition to alternating current is Z; plugging in U and Z gives I = U/Z." },
+        "visual": { "ru": "Цепь: источник U, последовательно R, L, C; амперметр показывает I = U/Z.", "uk": "Коло: джерело U, послідовно R, L, C; амперметр показує I = U/Z.", "en": "Circuit: source U with R, L, C in series; the ammeter reads I = U/Z." }
+      },
+      "title": { "ru": "Закон Ома для цепи переменного тока", "uk": "Закон Ома для кола змінного струму", "en": "Ohm's law for an AC circuit" },
+      "short": { "ru": "Действующий ток: I = U/Z.", "uk": "Дійсний струм: I = U/Z.", "en": "RMS current: I = U/Z." },
+      "detailed": {
+        "what": { "ru": "Находим силу тока: {result_symbol} = {U}/{Z}.", "uk": "Знаходимо силу струму: {result_symbol} = {U}/{Z}.", "en": "Find the current: {result_symbol} = {U}/{Z}." },
+        "why": { "ru": "Амплитуды и действующие значения напряжения и тока связаны через полное сопротивление Z.", "uk": "Амплітуди й дійсні значення напруги та струму пов'язані через повний опір Z.", "en": "Amplitudes and RMS values of voltage and current are linked through the impedance Z." },
+        "formula": "I = U / Z",
+        "substitution": "{U} / {Z} = {result_value}",
+        "result": { "ru": "Сила тока равна {result_value}.", "uk": "Сила струму дорівнює {result_value}.", "en": "The current is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему закон Ома работает и для переменного тока.", "uk": "Чому закон Ома працює й для змінного струму.", "en": "Why Ohm's law works for AC as well." },
+        "micro_steps": [
+          { "ru": "Полное напряжение U = I·Z по векторной диаграмме.", "uk": "Повна напруга U = I·Z за векторною діаграмою.", "en": "Total voltage U = I·Z by the phasor diagram." },
+          { "ru": "Делим обе части на Z: I = U/Z.", "uk": "Ділимо обидві частини на Z: I = U/Z.", "en": "Divide both sides by Z: I = U/Z." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.oscillations_ac.doppler_frequency", "domain": "physics", "topic": "oscillations_ac",
+      "angles": {
+        "plain": { "ru": "Если источник звука едет к нам, волны «догоняют» друг друга, длина волны уменьшается, а частота растёт.", "uk": "Якщо джерело звуку їде до нас, хвилі «наздоганяють» одна одну, довжина хвилі зменшується, а частота зростає.", "en": "When a sound source moves toward us, wave crests bunch up, the wavelength shrinks and the frequency rises." },
+        "why": { "ru": "За время периода T волна уходит на v·T, а источник приближается на v_s·T; длина волны (v − v_s)·T, частота f_r = v/λ = f·v/(v − v_s).", "uk": "За час періоду T хвиля йде на v·T, а джерело наближається на v_s·T; довжина хвилі (v − v_s)·T, частота f_r = v/λ = f·v/(v − v_s).", "en": "During one period T the wave travels v·T while the source approaches by v_s·T; wavelength is (v − v_s)·T and f_r = v/λ = f·v/(v − v_s)." },
+        "visual": { "ru": "Круги волн перед движущимся источником сгущаются, за ним — разрежаются; приёмник спереди слышит более высокий тон.", "uk": "Кола хвиль перед рухомим джерелом згущуються, за ним — розріджуються; приймач спереду чує вищий тон.", "en": "Wave circles bunch in front of a moving source and spread behind it; a receiver ahead hears a higher pitch." }
+      },
+      "title": { "ru": "Эффект Доплера для звука", "uk": "Ефект Доплера для звуку", "en": "Doppler effect for sound" },
+      "short": { "ru": "Источник приближается: f_r = f·v/(v − v_s).", "uk": "Джерело наближається: f_r = f·v/(v − v_s).", "en": "Source approaching: f_r = f·v/(v − v_s)." },
+      "detailed": {
+        "what": { "ru": "Находим частоту: {result_symbol} = {f}·{v}/({v} − {v_s}).", "uk": "Знаходимо частоту: {result_symbol} = {f}·{v}/({v} − {v_s}).", "en": "Find the frequency: {result_symbol} = {f}·{v}/({v} − {v_s})." },
+        "why": { "ru": "Скорость волны относительно приёмника остаётся v, а длина волны из-за движения источника короче, поэтому частота выше.", "uk": "Швидкість хвилі відносно приймача залишається v, а довжина хвилі через рух джерела коротша, тому частота вища.", "en": "Wave speed relative to the receiver stays v, but the wavelength is shorter because of the source motion, so the frequency is higher." },
+        "formula": "f_r = f * v / (v - v_s)",
+        "substitution": "{f} * {v} / ({v} − {v_s}) = {result_value}",
+        "result": { "ru": "Приёмник слышит частоту {result_value}.", "uk": "Приймач чує частоту {result_value}.", "en": "The receiver hears frequency {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему тон меняется, хотя скорость звука та же.", "uk": "Чому тон змінюється, хоча швидкість звуку та сама.", "en": "Why the pitch changes while sound speed stays the same." },
+        "micro_steps": [
+          { "ru": "Гребни излучаются каждый период T; из-за движения источника они отстают на (v − v_s)·T.", "uk": "Гребені випромінюються щоперіоду T; через рух джерела вони відстають на (v − v_s)·T.", "en": "Crests are emitted every period T; source motion reduces spacing to (v − v_s)·T." },
+          { "ru": "Частота у приёмника — скорость волны, делённая на эту длину: v/((v − v_s)·T) = f·v/(v − v_s).", "uk": "Частота в приймача — швидкість хвилі, поділена на цю довжину: v/((v − v_s)·T) = f·v/(v − v_s).", "en": "Receiver frequency is wave speed over that spacing: v/((v − v_s)·T) = f·v/(v − v_s)." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "package_id": "physics.oscillations_ac.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "oscillations_ac",
+  "source": "LUMEN physics problem corpus, wave 12",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.osc.harmonic_coordinate.1",
+      "title": {"ru": "Координата гармонического колебания", "uk": "Координата гармонічного коливання", "en": "Coordinate of a harmonic oscillation"},
+      "statement": {
+        "ru": "Точка совершает гармонические колебания по закону x = A·sin(ω·t) с амплитудой 0,2 м и циклической частотой 2 рад/с. Найдите координату точки в момент времени t = 0,5 с. Ответ дайте в метрах.",
+        "uk": "Точка здійснює гармонічні коливання за законом x = A·sin(ω·t) з амплітудою 0,2 м і циклічною частотою 2 рад/с. Знайдіть координату точки в момент часу t = 0,5 с. Відповідь дайте в метрах.",
+        "en": "A point oscillates harmonically according to x = A·sin(ω·t) with amplitude 0.2 m and angular frequency 2 rad/s. Find the coordinate of the point at t = 0.5 s in metres."
+      },
+      "model": {"problem_id": "problem-phys-osc-coord-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": "0.2", "unit": "m"}, {"symbol": "omega", "value": 2, "unit": "Hz"}, {"symbol": "t", "value": "0.5", "unit": "s"}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Амплитуда, м", "uk": "Амплітуда, м", "en": "Amplitude, m"}, "min": "0.05", "max": "1", "step": "0.05"},
+        {"symbol": "omega", "label": {"ru": "Циклическая частота, рад/с", "uk": "Циклічна частота, рад/с", "en": "Angular frequency, rad/s"}, "min": "0.5", "max": "10", "step": "0.5"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "0.1", "max": "2", "step": "0.1"}
+      ],
+      "expected_answer": {"x": "0.16829419696157932"},
+      "difficulty": 1,
+      "tags": ["oscillations", "harmonic"]
+    },
+    {
+      "id": "problem.phys.osc.harmonic_velocity_amplitude.1",
+      "title": {"ru": "Максимальная скорость колебаний", "uk": "Максимальна швидкість коливань", "en": "Maximum speed of oscillation"},
+      "statement": {
+        "ru": "Точка совершает гармонические колебания с амплитудой 0,5 м и циклической частотой 2 рад/с. Найдите максимальную скорость точки. Ответ дайте в метрах в секунду.",
+        "uk": "Точка здійснює гармонічні коливання з амплітудою 0,5 м і циклічною частотою 2 рад/с. Знайдіть максимальну швидкість точки. Відповідь дайте в метрах за секунду.",
+        "en": "A point oscillates harmonically with amplitude 0.5 m and angular frequency 2 rad/s. Find the maximum speed of the point in metres per second."
+      },
+      "model": {"problem_id": "problem-phys-osc-vmax-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 2, "unit": "Hz"}, {"symbol": "A", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "v_max"}], "equations": [], "requested_outputs": ["v_max"]},
+      "parameters": [
+        {"symbol": "omega", "label": {"ru": "Циклическая частота, рад/с", "uk": "Циклічна частота, рад/с", "en": "Angular frequency, rad/s"}, "min": "0.5", "max": "10", "step": "0.5"},
+        {"symbol": "A", "label": {"ru": "Амплитуда, м", "uk": "Амплітуда, м", "en": "Amplitude, m"}, "min": "0.05", "max": "1", "step": "0.05"}
+      ],
+      "expected_answer": {"v_max": "1"},
+      "difficulty": 1,
+      "tags": ["oscillations", "harmonic"]
+    },
+    {
+      "id": "problem.phys.osc.ac_rms_voltage.1",
+      "title": {"ru": "Действующее значение напряжения", "uk": "Дійсне значення напруги", "en": "RMS voltage"},
+      "statement": {
+        "ru": "Амплитуда переменного напряжения равна 220 В. Найдите действующее значение напряжения. Ответ дайте в вольтах.",
+        "uk": "Амплітуда змінної напруги дорівнює 220 В. Знайдіть дійсне значення напруги. Відповідь дайте у вольтах.",
+        "en": "The amplitude of an alternating voltage is 220 V. Find the RMS voltage in volts."
+      },
+      "model": {"problem_id": "problem-phys-osc-rms-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U_m", "value": 220, "unit": "V"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "parameters": [
+        {"symbol": "U_m", "label": {"ru": "Амплитуда напряжения, В", "uk": "Амплітуда напруги, В", "en": "Voltage amplitude, V"}, "min": 10, "max": 1000, "step": 10}
+      ],
+      "expected_answer": {"U": "155.56349186104043"},
+      "difficulty": 1,
+      "tags": ["electrical_engineering", "ac"]
+    },
+    {
+      "id": "problem.phys.osc.lc_period.1",
+      "title": {"ru": "Период LC-контура", "uk": "Період LC-контуру", "en": "Period of an LC circuit"},
+      "statement": {
+        "ru": "В колебательном контуре индуктивность катушки равна 0,01 Гн, а ёмкость конденсатора — 1 мкФ. Найдите период собственных колебаний. Ответ дайте в секундах.",
+        "uk": "У коливальному контурі індуктивність котушки дорівнює 0,01 Гн, а ємність конденсатора — 1 мкФ. Знайдіть період власних коливань. Відповідь дайте в секундах.",
+        "en": "In an LC circuit the inductance is 0.01 H and the capacitance is 1 μF. Find the period of natural oscillations in seconds."
+      },
+      "model": {"problem_id": "problem-phys-osc-lcperiod-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.01", "unit": "H"}, {"symbol": "C", "value": "1e-6", "unit": "C/V"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Индуктивность, Гн", "uk": "Індуктивність, Гн", "en": "Inductance, H"}, "min": "0.002", "max": "1", "step": "0.002"},
+        {"symbol": "C", "label": {"ru": "Ёмкость, Ф", "uk": "Ємність, Ф", "en": "Capacitance, F"}, "min": "1e-7", "max": "1e-5", "step": "1e-7"}
+      ],
+      "expected_answer": {"T": "6.283185307179586e-4"},
+      "difficulty": 1,
+      "tags": ["oscillations", "lc_circuit"]
+    },
+    {
+      "id": "problem.phys.osc.transformer_voltage.1",
+      "title": {"ru": "Напряжение на вторичной обмотке трансформатора", "uk": "Напруга на вторинній обмотці трансформатора", "en": "Transformer secondary voltage"},
+      "statement": {
+        "ru": "В первичной обмотке трансформатора 1100 витков, во вторичной — 100 витков. Напряжение на первичной обмотке равно 220 В. Найдите напряжение на вторичной обмотке. Ответ дайте в вольтах.",
+        "uk": "У первинній обмотці трансформатора 1100 витків, у вторинній — 100 витків. Напруга на первинній обмотці дорівнює 220 В. Знайдіть напругу на вторинній обмотці. Відповідь дайте у вольтах.",
+        "en": "A transformer has 1100 turns in the primary winding and 100 turns in the secondary. The voltage on the primary is 220 V. Find the voltage on the secondary in volts."
+      },
+      "model": {"problem_id": "problem-phys-osc-trans-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U1", "value": 220, "unit": "V"}, {"symbol": "N1", "value": 1100}, {"symbol": "N2", "value": 100}], "unknowns": [{"symbol": "U2"}], "equations": [], "requested_outputs": ["U2"]},
+      "parameters": [
+        {"symbol": "U1", "label": {"ru": "Напряжение первичной обмотки, В", "uk": "Напруга первинної обмотки, В", "en": "Primary voltage, V"}, "min": 10, "max": 1000, "step": 10},
+        {"symbol": "N1", "label": {"ru": "Число витков первичной обмотки", "uk": "Число витків первинної обмотки", "en": "Primary turns"}, "min": 100, "max": 5000, "step": 100},
+        {"symbol": "N2", "label": {"ru": "Число витков вторичной обмотки", "uk": "Число витків вторинної обмотки", "en": "Secondary turns"}, "min": 10, "max": 1000, "step": 10}
+      ],
+      "expected_answer": {"U2": "20"},
+      "difficulty": 1,
+      "tags": ["electrical_engineering", "transformer"]
+    },
+    {
+      "id": "problem.phys.osc.capacitive_reactance.1",
+      "title": {"ru": "Ёмкостное сопротивление", "uk": "Ємнісний опір", "en": "Capacitive reactance"},
+      "statement": {
+        "ru": "Конденсатор ёмкостью 100 мкФ включён в цепь переменного тока с циклической частотой 100 рад/с. Найдите ёмкостное сопротивление конденсатора. Ответ дайте в омах.",
+        "uk": "Конденсатор ємністю 100 мкФ увімкнено в коло змінного струму з циклічною частотою 100 рад/с. Знайдіть ємнісний опір конденсатора. Відповідь дайте в омах.",
+        "en": "A 100 μF capacitor is connected to an AC circuit with angular frequency 100 rad/s. Find the capacitive reactance of the capacitor in ohms."
+      },
+      "model": {"problem_id": "problem-phys-osc-xc-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 100, "unit": "Hz"}, {"symbol": "C", "value": "1e-4", "unit": "C/V"}], "unknowns": [{"symbol": "X_C"}], "equations": [], "requested_outputs": ["X_C"]},
+      "parameters": [
+        {"symbol": "omega", "label": {"ru": "Циклическая частота, рад/с", "uk": "Циклічна частота, рад/с", "en": "Angular frequency, rad/s"}, "min": 10, "max": 1000, "step": 10},
+        {"symbol": "C", "label": {"ru": "Ёмкость, Ф", "uk": "Ємність, Ф", "en": "Capacitance, F"}, "min": "1e-5", "max": "1e-3", "step": "1e-5"}
+      ],
+      "expected_answer": {"X_C": "100"},
+      "difficulty": 1,
+      "tags": ["electrical_engineering", "ac", "capacitor"]
+    },
+    {
+      "id": "problem.phys.osc.ac_impedance.1",
+      "title": {"ru": "Полное сопротивление RLC-цепи", "uk": "Повний опір RLC-кола", "en": "Impedance of an RLC circuit"},
+      "statement": {
+        "ru": "В цепи переменного тока последовательно соединены резистор сопротивлением 3 Ом, катушка с индуктивным сопротивлением 10 Ом и конденсатор с ёмкостным сопротивлением 6 Ом. Найдите полное сопротивление цепи. Ответ дайте в омах.",
+        "uk": "У колі змінного струму послідовно з'єднані резистор опором 3 Ом, котушка з індуктивним опором 10 Ом і конденсатор із ємнісним опором 6 Ом. Знайдіть повний опір кола. Відповідь дайте в омах.",
+        "en": "An AC circuit contains in series a resistor of 3 Ω, an inductor with inductive reactance 10 Ω and a capacitor with capacitive reactance 6 Ω. Find the impedance of the circuit in ohms."
+      },
+      "model": {"problem_id": "problem-phys-osc-z-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": 3, "unit": "ohm"}, {"symbol": "X_L", "value": 10, "unit": "ohm"}, {"symbol": "X_C", "value": 6, "unit": "ohm"}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Активное сопротивление, Ом", "uk": "Активний опір, Ом", "en": "Resistance, Ω"}, "min": "0.5", "max": 100, "step": "0.5"},
+        {"symbol": "X_L", "label": {"ru": "Индуктивное сопротивление, Ом", "uk": "Індуктивний опір, Ом", "en": "Inductive reactance, Ω"}, "min": "0.5", "max": 100, "step": "0.5"},
+        {"symbol": "X_C", "label": {"ru": "Ёмкостное сопротивление, Ом", "uk": "Ємнісний опір, Ом", "en": "Capacitive reactance, Ω"}, "min": "0.5", "max": 100, "step": "0.5"}
+      ],
+      "expected_answer": {"Z": "5"},
+      "difficulty": 2,
+      "tags": ["electrical_engineering", "ac", "impedance"]
+    },
+    {
+      "id": "problem.phys.osc.doppler_frequency.1",
+      "title": {"ru": "Эффект Доплера для звука", "uk": "Ефект Доплера для звуку", "en": "Doppler effect for sound"},
+      "statement": {
+        "ru": "Источник звука частотой 500 Гц приближается к неподвижному наблюдателю со скоростью 40 м/с. Скорость звука в воздухе равна 340 м/с. Какую частоту воспринимает наблюдатель? Ответ дайте в герцах.",
+        "uk": "Джерело звуку частотою 500 Гц наближається до нерухомого спостерігача зі швидкістю 40 м/с. Швидкість звуку в повітрі дорівнює 340 м/с. Яку частоту сприймає спостерігач? Відповідь дайте в герцах.",
+        "en": "A sound source of 500 Hz approaches a stationary observer at 40 m/s. The speed of sound in air is 340 m/s. What frequency does the observer hear? Give the answer in hertz."
+      },
+      "model": {"problem_id": "problem-phys-osc-doppler-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": 500, "unit": "Hz"}, {"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "v_s", "value": 40, "unit": "m/s"}], "unknowns": [{"symbol": "f_r"}], "equations": [], "requested_outputs": ["f_r"]},
+      "parameters": [
+        {"symbol": "f", "label": {"ru": "Частота источника, Гц", "uk": "Частота джерела, Гц", "en": "Source frequency, Hz"}, "min": 100, "max": 2000, "step": 50},
+        {"symbol": "v", "label": {"ru": "Скорость звука, м/с", "uk": "Швидкість звуку, м/с", "en": "Speed of sound, m/s"}, "min": 300, "max": 400, "step": 10},
+        {"symbol": "v_s", "label": {"ru": "Скорость источника, м/с", "uk": "Швидкість джерела, м/с", "en": "Source speed, m/s"}, "min": 10, "max": 100, "step": 10}
+      ],
+      "expected_answer": {"f_r": "566.6666666666666"},
+      "difficulty": 2,
+      "tags": ["oscillations", "waves", "doppler"]
+    }
+  ]
+}

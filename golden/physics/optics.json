@@ -27,6 +27,104 @@
       "model": {"problem_id": "golden-phys-optics-mag-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": "0.6", "unit": "m"}, {"symbol": "d", "value": "0.3", "unit": "m"}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
       "expected_status": "verified", "expected_answers": [{"k": "2"}],
       "required_rule_ids": ["physics.optics.magnification"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.refractive_index.1",
+      "description": "Показатель преломления: c = 3·10⁸ м/с, v = 2·10⁸ м/с → 1,5",
+      "model": {"problem_id": "golden-phys-optics-n-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "v", "value": "2e8", "unit": "m/s"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "1.5"}],
+      "required_rule_ids": ["physics.optics.refractive_index"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.refractive_index.2",
+      "description": "Показатель преломления: c = 3·10⁸ м/с, v = 1,5·10⁸ м/с → 2",
+      "model": {"problem_id": "golden-phys-optics-n-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": "3e8", "unit": "m/s"}, {"symbol": "v", "value": "1.5e8", "unit": "m/s"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "2"}],
+      "required_rule_ids": ["physics.optics.refractive_index"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.snell_law.1",
+      "description": "Закон Снеллиуса: α = 60°, β = 30° → n = √3",
+      "model": {"problem_id": "golden-phys-optics-snell-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": 60}, {"symbol": "beta", "value": 30}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "1.7320508075688772"}],
+      "required_rule_ids": ["physics.optics.snell_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.snell_law.2",
+      "description": "Закон Снеллиуса: α = 45°, β = 30° → n = √2",
+      "model": {"problem_id": "golden-phys-optics-snell-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": 45}, {"symbol": "beta", "value": 30}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "1.4142135623730951"}],
+      "required_rule_ids": ["physics.optics.snell_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.critical_angle.1",
+      "description": "Предельный угол: n = 2 → 30°",
+      "model": {"problem_id": "golden-phys-optics-crit-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 2}], "unknowns": [{"symbol": "alpha_crit"}], "equations": [], "requested_outputs": ["alpha_crit"]},
+      "expected_status": "verified", "expected_answers": [{"alpha_crit": "30"}],
+      "required_rule_ids": ["physics.optics.critical_angle"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.critical_angle.2",
+      "description": "Предельный угол: n = 1,5 → 41,81°",
+      "model": {"problem_id": "golden-phys-optics-crit-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": "1.5"}], "unknowns": [{"symbol": "alpha_crit"}], "equations": [], "requested_outputs": ["alpha_crit"]},
+      "expected_status": "verified", "expected_answers": [{"alpha_crit": "41.810314895778596"}],
+      "required_rule_ids": ["physics.optics.critical_angle"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.mirror_focus.1",
+      "description": "Фокус зеркала: R = 0,4 м → F = 0,2 м",
+      "model": {"problem_id": "golden-phys-optics-mirror-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "0.4", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "0.2"}],
+      "required_rule_ids": ["physics.optics.mirror_focus"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.mirror_focus.2",
+      "description": "Фокус зеркала: R = 0,2 м → F = 0,1 м",
+      "model": {"problem_id": "golden-phys-optics-mirror-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": "0.2", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "0.1"}],
+      "required_rule_ids": ["physics.optics.mirror_focus"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.lens_system_power.1",
+      "description": "Оптическая сила системы линз: 2 и 3 дптр → 5 дптр",
+      "model": {"problem_id": "golden-phys-optics-lenssys-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "D1", "value": 2, "unit": "1/m"}, {"symbol": "D2", "value": 3, "unit": "1/m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "expected_status": "verified", "expected_answers": [{"D": "5"}],
+      "required_rule_ids": ["physics.optics.lens_system_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.lens_system_power.2",
+      "description": "Оптическая сила системы линз: 1,5 и 2,5 дптр → 4 дптр",
+      "model": {"problem_id": "golden-phys-optics-lenssys-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "D1", "value": "1.5", "unit": "1/m"}, {"symbol": "D2", "value": "2.5", "unit": "1/m"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "expected_status": "verified", "expected_answers": [{"D": "4"}],
+      "required_rule_ids": ["physics.optics.lens_system_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.interference_max.1",
+      "description": "Разность хода: k = 1, λ = 550 нм → 5,5·10⁻⁷ м",
+      "model": {"problem_id": "golden-phys-optics-interf-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 1}, {"symbol": "lambda", "value": "5.5e-7", "unit": "m"}], "unknowns": [{"symbol": "delta"}], "equations": [], "requested_outputs": ["delta"]},
+      "expected_status": "verified", "expected_answers": [{"delta": "5.5e-7"}],
+      "required_rule_ids": ["physics.optics.interference_max"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.interference_max.2",
+      "description": "Разность хода: k = 2, λ = 600 нм → 1,2·10⁻⁶ м",
+      "model": {"problem_id": "golden-phys-optics-interf-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 2}, {"symbol": "lambda", "value": "6e-7", "unit": "m"}], "unknowns": [{"symbol": "delta"}], "equations": [], "requested_outputs": ["delta"]},
+      "expected_status": "verified", "expected_answers": [{"delta": "1.2e-6"}],
+      "required_rule_ids": ["physics.optics.interference_max"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.diffraction_grating.1",
+      "description": "Дифракционная решётка: d = 2 мм, φ = 30°, k = 1 → λ = 1 мм",
+      "model": {"problem_id": "golden-phys-optics-grating-1", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "0.002", "unit": "m"}, {"symbol": "phi", "value": 30}, {"symbol": "k", "value": 1}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "0.001"}],
+      "required_rule_ids": ["physics.optics.diffraction_grating"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.optics.diffraction_grating.2",
+      "description": "Дифракционная решётка: d = 2 мкм, φ = 30°, k = 2 → λ = 500 нм",
+      "model": {"problem_id": "golden-phys-optics-grating-2", "domain": "physics", "topic": "optics", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": "2e-6", "unit": "m"}, {"symbol": "phi", "value": 30}, {"symbol": "k", "value": 2}], "unknowns": [{"symbol": "lambda"}], "equations": [], "requested_outputs": ["lambda"]},
+      "expected_status": "verified", "expected_answers": [{"lambda": "5e-7"}],
+      "required_rule_ids": ["physics.optics.diffraction_grating"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

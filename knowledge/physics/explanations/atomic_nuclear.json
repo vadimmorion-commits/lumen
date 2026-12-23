@@ -1,0 +1,260 @@
+{
+  "package_id": "physics.explanations.atomic_nuclear",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "atomic_nuclear",
+  "source": "LUMEN physics wave 12 explanations",
+  "templates": [
+    {
+      "key": "physics.atomic_nuclear.rydberg_wavelength", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Атом водорода излучает только на определённых длинах волн: линии спектра задаются формулой Ридберга.", "uk": "Атом водню випромінює лише на певних довжинах хвиль: лінії спектра задаються формулою Рідберга.", "en": "A hydrogen atom radiates only at certain wavelengths: spectral lines are given by the Rydberg formula." },
+        "why": { "ru": "При переходе электрона с уровня n2 на уровень n1 разность энергий равна постоянной Ридберга, умноженной на разность 1/n1² − 1/n2²; из E = hc/λ получается 1/λ = R(1/n1² − 1/n2²).", "uk": "При переході електрона з рівня n2 на рівень n1 різниця енергій дорівнює сталій Рідберга, помноженій на різницю 1/n1² − 1/n2²; з E = hc/λ виходить 1/λ = R(1/n1² − 1/n2²).", "en": "For an electron transition from level n2 to n1 the energy gap equals the Rydberg constant times (1/n1² − 1/n2²); E = hc/λ gives 1/λ = R(1/n1² − 1/n2²)." },
+        "visual": { "ru": "Схема уровней: стрелка сверху вниз от n2 к n1 — испущенный фотон с длиной волны λ.", "uk": "Схема рівнів: стрілка зверху вниз від n2 до n1 — випромінений фотон із довжиною хвилі λ.", "en": "Energy-level diagram: an arrow down from n2 to n1 is the emitted photon with wavelength λ." }
+      },
+      "title": { "ru": "Формула Ридберга", "uk": "Формула Рідберга", "en": "Rydberg formula" },
+      "short": { "ru": "Длина волны спектральной линии: 1/λ = R·(1/n1² − 1/n2²).", "uk": "Довжина хвилі спектральної лінії: 1/λ = R·(1/n1² − 1/n2²).", "en": "Spectral line wavelength: 1/λ = R·(1/n1² − 1/n2²)." },
+      "detailed": {
+        "what": { "ru": "Находим длину волны: {result_symbol} = 1/({R}·(1/{n1}² − 1/{n2}²)).", "uk": "Знаходимо довжину хвилі: {result_symbol} = 1/({R}·(1/{n1}² − 1/{n2}²)).", "en": "Find the wavelength: {result_symbol} = 1/({R}·(1/{n1}² − 1/{n2}²))." },
+        "why": { "ru": "Разность обратных квадратов номеров уровней задаёт частоту линии; R — постоянная Ридберга.", "uk": "Різниця обернених квадратів номерів рівнів задає частоту лінії; R — стала Рідберга.", "en": "The difference of inverse squares of the level numbers sets the line frequency; R is the Rydberg constant." },
+        "formula": "lambda = 1 / (R * (1 / n1 ^ 2 - 1 / n2 ^ 2))",
+        "substitution": "1/({R}·(1/{n1}² − 1/{n2}²)) = {result_value}",
+        "result": { "ru": "Длина волны равна {result_value}.", "uk": "Довжина хвилі дорівнює {result_value}.", "en": "The wavelength is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему спектр водорода линейчатый.", "uk": "Чому спектр водню лінійчастий.", "en": "Why the hydrogen spectrum is discrete." },
+        "micro_steps": [
+          { "ru": "Электрон может находиться только на разрешённых уровнях E_n = −13.6/n² эВ.", "uk": "Електрон може перебувати лише на дозволених рівнях E_n = −13.6/n² еВ.", "en": "The electron can occupy only allowed levels E_n = −13.6/n² eV." },
+          { "ru": "При переходе n2 → n1 излучается фотон с энергией E_n2 − E_n1 = hc/λ.", "uk": "При переході n2 → n1 випромінюється фотон з енергією E_n2 − E_n1 = hc/λ.", "en": "On transition n2 → n1 a photon is emitted with energy E_n2 − E_n1 = hc/λ." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.bohr_energy", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Энергия электрона на n-й орбите отрицательна: E_n = −E_R·Z²/n². Чем выше уровень, тем ближе энергия к нулю.", "uk": "Енергія електрона на n-й орбіті від'ємна: E_n = −E_R·Z²/n². Чим вищий рівень, тим ближча енергія до нуля.", "en": "Electron energy on orbit n is negative: E_n = −E_R·Z²/n². The higher the level, the closer the energy to zero." },
+        "why": { "ru": "По модели Бора кулоновское притяжение к ядру с зарядом Z сильнее в Z² раз, а масштаб уровней падает как 1/n².", "uk": "За моделлю Бора кулонівське притягання до ядра із зарядом Z сильніше в Z² разів, а масштаб рівнів падає як 1/n².", "en": "In the Bohr model Coulomb attraction to a nucleus of charge Z is Z² stronger, and the level scale falls as 1/n²." },
+        "visual": { "ru": "Диаграмма уровней водорода: −13.6 эВ, −3.4 эВ, −1.51 эВ… — они сгущаются к нулю.", "uk": "Діаграма рівнів водню: −13.6 еВ, −3.4 еВ, −1.51 еВ… — вони згущуються до нуля.", "en": "Hydrogen level diagram: −13.6 eV, −3.4 eV, −1.51 eV… crowding toward zero." }
+      },
+      "title": { "ru": "Энергия электрона на уровне Бора", "uk": "Енергія електрона на рівні Бора", "en": "Electron energy at a Bohr level" },
+      "short": { "ru": "Энергия уровня: E_n = −E_R·Z²/n².", "uk": "Енергія рівня: E_n = −E_R·Z²/n².", "en": "Level energy: E_n = −E_R·Z²/n²." },
+      "detailed": {
+        "what": { "ru": "Находим энергию: {result_symbol} = −{E_R}·{Z}²/{n}².", "uk": "Знаходимо енергію: {result_symbol} = −{E_R}·{Z}²/{n}².", "en": "Find the energy: {result_symbol} = −{E_R}·{Z}²/{n}²." },
+        "why": { "ru": "E_R — энергия ионизации водорода (13.6 эВ); для ядра с зарядом Z и уровня n энергия масштабируется как Z²/n².", "uk": "E_R — енергія йонізації водню (13.6 еВ); для ядра із зарядом Z і рівня n енергія масштабується як Z²/n².", "en": "E_R is the hydrogen ionization energy (13.6 eV); for nuclear charge Z and level n the energy scales as Z²/n²." },
+        "formula": "E_n = -E_R * Z ^ 2 / n ^ 2",
+        "substitution": "−{E_R}·{Z}²/{n}² = {result_value}",
+        "result": { "ru": "Энергия равна {result_value}.", "uk": "Енергія дорівнює {result_value}.", "en": "The energy is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему энергия зависит от Z² и n².", "uk": "Чому енергія залежить від Z² і n².", "en": "Why energy depends on Z² and n²." },
+        "micro_steps": [
+          { "ru": "Сила притяжения к ядру пропорциональна Z, потенциальная энергия — Z·e²/r.", "uk": "Сила притягання до ядра пропорційна Z, потенціальна енергія — Z·e²/r.", "en": "Attraction to the nucleus scales with Z, potential energy is Z·e²/r." },
+          { "ru": "Радиус орбиты r ∝ n²/Z, поэтому E = −const·Z²/n².", "uk": "Радіус орбіти r ∝ n²/Z, тому E = −const·Z²/n².", "en": "Orbit radius r ∝ n²/Z, so E = −const·Z²/n²." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.bohr_radius", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Орбиты электрона в атоме — сферы с радиусами r_n = r1·n²/Z: каждая следующая в n² раз больше.", "uk": "Орбіти електрона в атомі — сфери з радіусами r_n = r1·n²/Z: кожна наступна в n² разів більша.", "en": "Electron orbits are spheres of radius r_n = r1·n²/Z: each next orbit is n² times larger." },
+        "why": { "ru": "Радиус первой боровской орбиты водорода r1 ≈ 5.29·10⁻¹¹ м; при переходе на уровень n радиус растёт как n², а заряд ядра Z стягивает орбиту в Z раз.", "uk": "Радіус першої боровської орбіти водню r1 ≈ 5.29·10⁻¹¹ м; при переході на рівень n радіус зростає як n², а заряд ядра Z стягує орбіту в Z разів.", "en": "The first Bohr radius of hydrogen is r1 ≈ 5.29·10⁻¹¹ m; level n scales the radius as n², and nuclear charge Z pulls it in by factor Z." },
+        "visual": { "ru": "Концентрические окружности: первая орбита r1, вторая 4r1, третья 9r1.", "uk": "Концентричні кола: перша орбіта r1, друга 4r1, третя 9r1.", "en": "Concentric circles: first orbit r1, second 4r1, third 9r1." }
+      },
+      "title": { "ru": "Радиус n-й боровской орбиты", "uk": "Радіус n-ї боровської орбіти", "en": "Radius of the n-th Bohr orbit" },
+      "short": { "ru": "Радиус орбиты: r_n = r1·n²/Z.", "uk": "Радіус орбіти: r_n = r1·n²/Z.", "en": "Orbit radius: r_n = r1·n²/Z." },
+      "detailed": {
+        "what": { "ru": "Находим радиус: {result_symbol} = {r1}·{n}²/{Z}.", "uk": "Знаходимо радіус: {result_symbol} = {r1}·{n}²/{Z}.", "en": "Find the radius: {result_symbol} = {r1}·{n}²/{Z}." },
+        "why": { "ru": "Радиус пропорционален квадрату номера орбиты и обратно пропорционален заряду ядра.", "uk": "Радіус пропорційний квадрату номера орбіти й обернено пропорційний заряду ядра.", "en": "The radius is proportional to the orbit number squared and inversely proportional to the nuclear charge." },
+        "formula": "r_n = r1 * n ^ 2 / Z",
+        "substitution": "{r1}·{n}²/{Z} = {result_value}",
+        "result": { "ru": "Радиус равен {result_value}.", "uk": "Радіус дорівнює {result_value}.", "en": "The radius is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему радиус растёт как n².", "uk": "Чому радіус зростає як n².", "en": "Why the radius grows as n²." },
+        "micro_steps": [
+          { "ru": "Момент импульса на орбите кратен ħ: m·v·r = n·ħ.", "uk": "Момент імпульсу на орбіті кратний ħ: m·v·r = n·ħ.", "en": "Angular momentum is quantized: m·v·r = n·ħ." },
+          { "ru": "Из баланса сил m·v²/r = k·Z·e²/r² получается r ∝ n²/Z.", "uk": "З балансу сил m·v²/r = k·Z·e²/r² виходить r ∝ n²/Z.", "en": "Force balance m·v²/r = k·Z·e²/r² yields r ∝ n²/Z." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.half_life_decay_constant", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Постоянная распада λ_d — доля ядер, распадающихся за секунду; период полураспада T = ln 2 / λ_d.", "uk": "Стала розпаду λ_d — частка ядер, що розпадаються за секунду; період напіврозпаду T = ln 2 / λ_d.", "en": "The decay constant λ_d is the fraction of nuclei decaying per second; the half-life is T = ln 2 / λ_d." },
+        "why": { "ru": "За время T остаётся половина ядер: e^(−λ_d·T) = 1/2, логарифмируем и получаем T = ln 2 / λ_d.", "uk": "За час T залишається половина ядер: e^(−λ_d·T) = 1/2, логарифмуємо й отримуємо T = ln 2 / λ_d.", "en": "In time T half the nuclei remain: e^(−λ_d·T) = 1/2; taking logs gives T = ln 2 / λ_d." },
+        "visual": { "ru": "Экспоненциальный график N(t): за каждый промежуток T высота уменьшается вдвое.", "uk": "Експоненційний графік N(t): за кожен проміжок T висота зменшується вдвічі.", "en": "Exponential graph N(t): every interval T halves the height." }
+      },
+      "title": { "ru": "Период полураспада и постоянная распада", "uk": "Період напіврозпаду і стала розпаду", "en": "Half-life and decay constant" },
+      "short": { "ru": "Период полураспада: T = ln(2)/λ_d.", "uk": "Період напіврозпаду: T = ln(2)/λ_d.", "en": "Half-life: T = ln(2)/λ_d." },
+      "detailed": {
+        "what": { "ru": "Находим период полураспада: {result_symbol} = ln(2)/{lambda_d}.", "uk": "Знаходимо період напіврозпаду: {result_symbol} = ln(2)/{lambda_d}.", "en": "Find the half-life: {result_symbol} = ln(2)/{lambda_d}." },
+        "why": { "ru": "Из закона радиоактивного распада N = N0·e^(−λ_d t) при N = N0/2 получаем t = ln 2 / λ_d.", "uk": "Із закону радіоактивного розпаду N = N0·e^(−λ_d t) при N = N0/2 отримуємо t = ln 2 / λ_d.", "en": "From N = N0·e^(−λ_d t), setting N = N0/2 gives t = ln 2 / λ_d." },
+        "formula": "T = ln(2) / lambda_d",
+        "substitution": "ln(2)/{lambda_d} = {result_value}",
+        "result": { "ru": "Период полураспада равен {result_value}.", "uk": "Період напіврозпаду дорівнює {result_value}.", "en": "The half-life is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Откуда берётся ln 2.", "uk": "Звідки береться ln 2.", "en": "Where ln 2 comes from." },
+        "micro_steps": [
+          { "ru": "Вероятность распада ядра за малый шаг dt равна λ_d·dt, поэтому dN/dt = −λ_d·N.", "uk": "Ймовірність розпаду ядра за малий крок dt дорівнює λ_d·dt, тому dN/dt = −λ_d·N.", "en": "Decay probability in a small step dt is λ_d·dt, so dN/dt = −λ_d·N." },
+          { "ru": "Решение — экспонента N = N0·e^(−λ_d t).", "uk": "Розв'язок — експонента N = N0·e^(−λ_d t).", "en": "The solution is the exponential N = N0·e^(−λ_d t)." },
+          { "ru": "Полагаем N/N0 = 1/2: e^(−λ_d T) = 1/2 ⇒ T = ln 2/λ_d. Подставляем: {substitution}.", "uk": "Покладаємо N/N0 = 1/2: e^(−λ_d T) = 1/2 ⇒ T = ln 2/λ_d. Підставляємо: {substitution}.", "en": "Set N/N0 = 1/2: e^(−λ_d T) = 1/2 ⇒ T = ln 2/λ_d. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.activity", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Активность — сколько ядер распадается за секунду: A = λ_d·N.", "uk": "Активність — скільки ядер розпадається за секунду: A = λ_d·N.", "en": "Activity is how many nuclei decay per second: A = λ_d·N." },
+        "why": { "ru": "Каждое ядро распадается с вероятностью λ_d за секунду; из N ядер в секунду распадается λ_d·N.", "uk": "Кожне ядро розпадається з імовірністю λ_d за секунду; із N ядер за секунду розпадається λ_d·N.", "en": "Each nucleus decays with probability λ_d per second; out of N nuclei λ_d·N decay per second." },
+        "visual": { "ru": "Счётчик фиксирует щелчки: при большем N или большей λ_d щелчков в секунду больше.", "uk": "Лічильник фіксує клацання: при більшому N або більшій λ_d клацань за секунду більше.", "en": "A counter clicks: larger N or larger λ_d means more clicks per second." }
+      },
+      "title": { "ru": "Активность радиоактивного образца", "uk": "Активність радіоактивного зразка", "en": "Activity of a radioactive sample" },
+      "short": { "ru": "Активность: A = λ_d·N.", "uk": "Активність: A = λ_d·N.", "en": "Activity: A = λ_d·N." },
+      "detailed": {
+        "what": { "ru": "Находим активность: {result_symbol} = {lambda_d}·{N}.", "uk": "Знаходимо активність: {result_symbol} = {lambda_d}·{N}.", "en": "Find the activity: {result_symbol} = {lambda_d}·{N}." },
+        "why": { "ru": "Активность прямо пропорциональна числу ядер и постоянной распада.", "uk": "Активність прямо пропорційна числу ядер і сталій розпаду.", "en": "Activity is directly proportional to the number of nuclei and the decay constant." },
+        "formula": "A = lambda_d * N",
+        "substitution": "{lambda_d} * {N} = {result_value}",
+        "result": { "ru": "Активность равна {result_value}.", "uk": "Активність дорівнює {result_value}.", "en": "The activity is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему активность падает со временем.", "uk": "Чому активність падає з часом.", "en": "Why activity falls over time." },
+        "micro_steps": [
+          { "ru": "Активность A = λ_d·N зависит от N(t) = N0·e^(−λ_d t).", "uk": "Активність A = λ_d·N залежить від N(t) = N0·e^(−λ_d t).", "en": "Activity A = λ_d·N depends on N(t) = N0·e^(−λ_d t)." },
+          { "ru": "Значит, A(t) = A0·e^(−λ_d t): за период полураспада активность тоже падает вдвое.", "uk": "Отже, A(t) = A0·e^(−λ_d t): за період напіврозпаду активність теж падає вдвічі.", "en": "So A(t) = A0·e^(−λ_d t): activity also halves each half-life." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.remaining_amount", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Радиоактивное вещество тает «пополам»: каждый период полураспада остаётся половина.", "uk": "Радіоактивна речовина тане «наполовину»: кожен період напіврозпаду залишається половина.", "en": "Radioactive matter halves: each half-life leaves half of it." },
+        "why": { "ru": "Число периодов равно t/T, за каждый остаётся 1/2, поэтому m = m0·(1/2)^(t/T).", "uk": "Число періодів дорівнює t/T, за кожен залишається 1/2, тому m = m0·(1/2)^(t/T).", "en": "The number of half-lives is t/T, each leaves 1/2, so m = m0·(1/2)^(t/T)." },
+        "visual": { "ru": "Ступеньки: 80 г → 40 г → 20 г → 10 г через каждые T суток.", "uk": "Сходинки: 80 г → 40 г → 20 г → 10 г через кожні T діб.", "en": "Steps: 80 g → 40 g → 20 g → 10 g every T days." }
+      },
+      "title": { "ru": "Масса вещества после распада", "uk": "Маса речовини після розпаду", "en": "Mass remaining after decay" },
+      "short": { "ru": "Остаток вещества: m = m0·(1/2)^(t/T).", "uk": "Залишок речовини: m = m0·(1/2)^(t/T).", "en": "Remaining mass: m = m0·(1/2)^(t/T)." },
+      "detailed": {
+        "what": { "ru": "Находим массу: {result_symbol} = {m0}·(1/2)^({t}/{T}).", "uk": "Знаходимо масу: {result_symbol} = {m0}·(1/2)^({t}/{T}).", "en": "Find the mass: {result_symbol} = {m0}·(1/2)^({t}/{T})." },
+        "why": { "ru": "За время t проходит t/T периодов полураспада, каждый делит массу на 2.", "uk": "За час t проходить t/T періодів напіврозпаду, кожен ділить масу на 2.", "en": "In time t there are t/T half-lives, each dividing the mass by 2." },
+        "formula": "m = m0 * (1 / 2) ^ (t / T)",
+        "substitution": "{m0}·(1/2)^({t}/{T}) = {result_value}",
+        "result": { "ru": "Оставшаяся масса равна {result_value}.", "uk": "Залишкова маса дорівнює {result_value}.", "en": "The remaining mass is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Связь с экспоненциальным законом.", "uk": "Зв'язок з експоненційним законом.", "en": "Link to the exponential law." },
+        "micro_steps": [
+          { "ru": "(1/2)^(t/T) = 2^(−t/T); так как T = ln2/λ_d, показатель равен −λ_d·t.", "uk": "(1/2)^(t/T) = 2^(−t/T); оскільки T = ln2/λ_d, показник дорівнює −λ_d·t.", "en": "(1/2)^(t/T) = 2^(−t/T); since T = ln2/λ_d the exponent is −λ_d·t." },
+          { "ru": "Значит, m = m0·e^(−λ_d t) — то же самое в другой записи.", "uk": "Отже, m = m0·e^(−λ_d t) — те саме в іншому записі.", "en": "So m = m0·e^(−λ_d t) is the same law in another form." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.binding_energy_per_nucleon", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Ядро весит меньше, чем его нуклоны по отдельности. Куда делась разница? Она превратилась в энергию связи: E = Δm·c².", "uk": "Ядро важить менше, ніж його нуклони окремо. Куди поділася різниця? Вона перетворилася в енергію зв'язку: E = Δm·c².", "en": "A nucleus weighs less than its separate nucleons. Where did the difference go? Into binding energy: E = Δm·c²." },
+        "why": { "ru": "Энергия связи на один нуклон равна Δm·c², делённой на массовое число A.", "uk": "Енергія зв'язку на один нуклон дорівнює Δm·c², поділеній на масове число A.", "en": "Binding energy per nucleon is Δm·c² divided by mass number A." },
+        "visual": { "ru": "Кривая удельной энергии связи: у железа-56 максимум — самые устойчивые ядра; лёгкие и тяжёлые менее связаны.", "uk": "Крива питомої енергії зв'язку: у заліза-56 максимум — найстійкіші ядра; легкі й важкі менш зв'язані.", "en": "Binding-energy-per-nucleon curve: iron-56 peaks — the most tightly bound nuclei; light and heavy are looser." }
+      },
+      "title": { "ru": "Удельная энергия связи ядра", "uk": "Питома енергія зв'язку ядра", "en": "Binding energy per nucleon" },
+      "short": { "ru": "Энергия связи на нуклон: E_b = Δm·c²/A.", "uk": "Енергія зв'язку на нуклон: E_b = Δm·c²/A.", "en": "Binding energy per nucleon: E_b = Δm·c²/A." },
+      "detailed": {
+        "what": { "ru": "Находим удельную энергию связи: {result_symbol} = {dm}·{c}²/{A}.", "uk": "Знаходимо питому енергію зв'язку: {result_symbol} = {dm}·{c}²/{A}.", "en": "Find the binding energy per nucleon: {result_symbol} = {dm}·{c}²/{A}." },
+        "why": { "ru": "Дефект массы Δm — разность между массой нуклонов и массой ядра; по формуле Эйнштейна он соответствует энергии Δm·c².", "uk": "Дефект маси Δm — різниця між масою нуклонів і масою ядра; за формулою Ейнштейна він відповідає енергії Δm·c².", "en": "The mass defect Δm is the difference between nucleon masses and the nucleus mass; by E = mc² it equals energy Δm·c²." },
+        "formula": "E_b = dm * c ^ 2 / A",
+        "substitution": "{dm}·{c}²/{A} = {result_value}",
+        "result": { "ru": "Удельная энергия связи равна {result_value}.", "uk": "Питома енергія зв'язку дорівнює {result_value}.", "en": "The binding energy per nucleon is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему масса ядра меньше суммы масс нуклонов.", "uk": "Чому маса ядра менша за суму мас нуклонів.", "en": "Why a nucleus is lighter than the sum of its nucleons." },
+        "micro_steps": [
+          { "ru": "Нуклоны в ядре связаны сильным взаимодействием и находятся в «энергетической яме».", "uk": "Нуклони в ядрі зв'язані сильною взаємодією й перебувають в «енергетичній ямі».", "en": "Nucleons are bound by the strong force and sit in an energy well." },
+          { "ru": "Чтобы вырвать нуклон, нужно затратить энергию; эквивалентная масса — дефект массы Δm.", "uk": "Щоб вирвати нуклон, потрібно затратити енергію; еквівалентна маса — дефект маси Δm.", "en": "To pull a nucleon out costs energy; the equivalent mass is the mass defect Δm." },
+          { "ru": "Делим на число нуклонов. Подставляем: {substitution}.", "uk": "Ділимо на число нуклонів. Підставляємо: {substitution}.", "en": "Divide by the number of nucleons. Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.reaction_mass_number", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "При ядерной реакции общее число нуклонов сохраняется: сколько было до, столько и после.", "uk": "При ядерній реакції загальне число нуклонів зберігається: скільки було до, стільки й після.", "en": "In a nuclear reaction the total number of nucleons is conserved: as many before as after." },
+        "why": { "ru": "Массовое число A — число нуклонов; закон сохранения A: A_p = A_d + A_x, откуда A_d = A_p − A_x.", "uk": "Масове число A — число нуклонів; закон збереження A: A_p = A_d + A_x, звідки A_d = A_p − A_x.", "en": "Mass number A counts nucleons; conservation A: A_p = A_d + A_x, so A_d = A_p − A_x." },
+        "visual": { "ru": "Запись реакции: 226 = 222 + 4 — число сверху слева у ядра до реакции равно сумме чисел продуктов.", "uk": "Запис реакції: 226 = 222 + 4 — число зверху ліворуч у ядра до реакції дорівнює сумі чисел продуктів.", "en": "Reaction record: 226 = 222 + 4 — the top-left number of the parent equals the sum for the products." }
+      },
+      "title": { "ru": "Закон сохранения массового числа", "uk": "Закон збереження масового числа", "en": "Conservation of mass number" },
+      "short": { "ru": "Массовое число дочернего ядра: A_d = A_p − A_x.", "uk": "Масове число дочірнього ядра: A_d = A_p − A_x.", "en": "Daughter mass number: A_d = A_p − A_x." },
+      "detailed": {
+        "what": { "ru": "Находим массовое число: {result_symbol} = {A_p} − {A_x}.", "uk": "Знаходимо масове число: {result_symbol} = {A_p} − {A_x}.", "en": "Find the mass number: {result_symbol} = {A_p} − {A_x}." },
+        "why": { "ru": "Нуклоны не исчезают и не рождаются из ничего: сумма A слева равна сумме A справа.", "uk": "Нуклони не зникають і не народжуються з нічого: сума A ліворуч дорівнює сумі A праворуч.", "en": "Nucleons neither vanish nor appear: the sum of A on the left equals the sum on the right." },
+        "formula": "A_d = A_p - A_x",
+        "substitution": "{A_p} − {A_x} = {result_value}",
+        "result": { "ru": "Массовое число дочернего ядра равно {result_value}.", "uk": "Масове число дочірнього ядра дорівнює {result_value}.", "en": "The daughter mass number is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Как читать запись ядерной реакции.", "uk": "Як читати запис ядерної реакції.", "en": "How to read a nuclear reaction record." },
+        "micro_steps": [
+          { "ru": "Сверху слева у символа элемента пишут массовое число A, снизу слева — заряд Z.", "uk": "Зверху ліворуч у символу елемента пишуть масове число A, знизу ліворуч — заряд Z.", "en": "Top-left of the element symbol is mass number A, bottom-left is charge Z." },
+          { "ru": "В α-распаде A уменьшается на 4, в β-распаде A не меняется.", "uk": "В α-розпаді A зменшується на 4, у β-розпаді A не змінюється.", "en": "In alpha decay A decreases by 4; in beta decay A is unchanged." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.reaction_charge_number", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Суммарный заряд ядер до реакции равен суммарному заряду после: Z_p = Z_d + Z_x.", "uk": "Сумарний заряд ядер до реакції дорівнює сумарному заряду після: Z_p = Z_d + Z_x.", "en": "Total nuclear charge before the reaction equals total charge after: Z_p = Z_d + Z_x." },
+        "why": { "ru": "Электрический заряд сохраняется: зарядовое число A→Z меняется так, что Z_d = Z_p − Z_x.", "uk": "Електричний заряд зберігається: зарядове число Z змінюється так, що Z_d = Z_p − Z_x.", "en": "Electric charge is conserved: the charge number changes so that Z_d = Z_p − Z_x." },
+        "visual": { "ru": "У радия Z = 88, α-частица уносит 2 протона, остаётся радон с Z = 86.", "uk": "У радію Z = 88, α-частинка забирає 2 протони, залишається радон із Z = 86.", "en": "Radium has Z = 88, the alpha particle takes 2 protons, leaving radon with Z = 86." }
+      },
+      "title": { "ru": "Закон сохранения зарядового числа", "uk": "Закон збереження зарядового числа", "en": "Conservation of charge number" },
+      "short": { "ru": "Зарядовое число дочернего ядра: Z_d = Z_p − Z_x.", "uk": "Зарядове число дочірнього ядра: Z_d = Z_p − Z_x.", "en": "Daughter charge number: Z_d = Z_p − Z_x." },
+      "detailed": {
+        "what": { "ru": "Находим зарядовое число: {result_symbol} = {Z_p} − {Z_x}.", "uk": "Знаходимо зарядове число: {result_symbol} = {Z_p} − {Z_x}.", "en": "Find the charge number: {result_symbol} = {Z_p} − {Z_x}." },
+        "why": { "ru": "Протоны и электроны при реакции не исчезают: суммарный заряд сохраняется.", "uk": "Протони й електрони при реакції не зникають: сумарний заряд зберігається.", "en": "Protons and electrons do not vanish in a reaction: total charge is conserved." },
+        "formula": "Z_d = Z_p - Z_x",
+        "substitution": "{Z_p} − {Z_x} = {result_value}",
+        "result": { "ru": "Зарядовое число дочернего ядра равно {result_value}.", "uk": "Зарядове число дочірнього ядра дорівнює {result_value}.", "en": "The daughter charge number is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Как по реакции узнать новый элемент.", "uk": "Як за реакцією впізнати новий елемент.", "en": "How to identify the new element from a reaction." },
+        "micro_steps": [
+          { "ru": "Зарядовое число Z — это номер элемента в таблице Менделеева.", "uk": "Зарядове число Z — це номер елемента в таблиці Менделєєва.", "en": "The charge number Z is the element's position in the periodic table." },
+          { "ru": "При α-распаде Z падает на 2, при β⁻-распаде растёт на 1.", "uk": "При α-розпаді Z падає на 2, при β⁻-розпаді зростає на 1.", "en": "Alpha decay lowers Z by 2; beta-minus decay raises it by 1." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    },
+    {
+      "key": "physics.atomic_nuclear.reaction_energy", "domain": "physics", "topic": "atomic_nuclear",
+      "angles": {
+        "plain": { "ru": "Если суммарная масса до реакции больше, чем после, разница уносится энергией: Q = (m1 − m2)·c².", "uk": "Якщо сумарна маса до реакції більша, ніж після, різниця забирається енергією: Q = (m1 − m2)·c².", "en": "If the total mass before a reaction exceeds the mass after, the difference carries away as energy: Q = (m1 − m2)·c²." },
+        "why": { "ru": "По формуле Эйнштейна E = m·c²: потеря массы Δm = m1 − m2 даёт энергию Q = Δm·c².", "uk": "За формулою Ейнштейна E = m·c²: втрата маси Δm = m1 − m2 дає енергію Q = Δm·c².", "en": "By Einstein's E = mc² the mass loss Δm = m1 − m2 gives energy Q = Δm·c²." },
+        "visual": { "ru": "До реакции: два ядра на входе; после: продукты плюс вылетевшая энергия Q (кинетическая энергия осколков и γ-квантов).", "uk": "До реакції: два ядра на вході; після: продукти плюс вилетіла енергія Q (кінетична енергія уламків і γ-квантів).", "en": "Before: two nuclei; after: products plus released energy Q (kinetic energy of fragments and gamma rays)." }
+      },
+      "title": { "ru": "Энергетический выход ядерной реакции", "uk": "Енергетичний вихід ядерної реакції", "en": "Energy yield of a nuclear reaction" },
+      "short": { "ru": "Выход реакции: Q = (m1 − m2)·c².", "uk": "Вихід реакції: Q = (m1 − m2)·c².", "en": "Reaction yield: Q = (m1 − m2)·c²." },
+      "detailed": {
+        "what": { "ru": "Находим энергию: {result_symbol} = ({m1} − {m2})·{c}².", "uk": "Знаходимо енергію: {result_symbol} = ({m1} − {m2})·{c}².", "en": "Find the energy: {result_symbol} = ({m1} − {m2})·{c}²." },
+        "why": { "ru": "Дефект масс умножаем на квадрат скорости света — получаем энергетический выход реакции.", "uk": "Дефект мас множимо на квадрат швидкості світла — отримуємо енергетичний вихід реакції.", "en": "Multiply the mass defect by the speed of light squared to get the energy yield." },
+        "formula": "Q = (m1 - m2) * c ^ 2",
+        "substitution": "({m1} − {m2})·{c}² = {result_value}",
+        "result": { "ru": "Энергия реакции равна {result_value}.", "uk": "Енергія реакції дорівнює {result_value}.", "en": "The reaction energy is {result_value}." }
+      },
+      "deep": {
+        "intro": { "ru": "Почему при реакции выделяется энергия.", "uk": "Чому при реакції виділяється енергія.", "en": "Why a reaction releases energy." },
+        "micro_steps": [
+          { "ru": "Суммарная масса покоя продуктов меньше, чем у исходных частиц — разница Δm.", "uk": "Сумарна маса спокою продуктів менша, ніж у вихідних частинок — різниця Δm.", "en": "The total rest mass of products is smaller than that of the input particles — the difference Δm." },
+          { "ru": "Эта масса превращается в кинетическую энергию продуктов и излучение: Q = Δm·c².", "uk": "Ця маса перетворюється на кінетичну енергію продуктів і випромінювання: Q = Δm·c².", "en": "That mass turns into kinetic energy of products and radiation: Q = Δm·c²." },
+          { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
+        ]
+      }
+    }
+  ]
+}

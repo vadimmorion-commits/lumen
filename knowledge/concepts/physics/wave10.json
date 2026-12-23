@@ -1,0 +1,286 @@
+{
+  "package_id": "physics.concepts.wave10",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "oscillations_ac",
+  "source": "LUMEN physics concepts wave 12",
+  "concepts": [
+    {
+      "id": "physics.oscillations_ac.harmonic_motion",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Гармонические колебания",
+        "uk": "Гармонічні коливання",
+        "en": "Harmonic oscillations"
+      },
+      "definition": {
+        "ru": "Гармонические колебания — периодические колебания, при которых координата точки меняется по закону синуса или косинуса: x = A·sin(ω·t). Максимальная скорость точки v_max = ω·A, максимальное ускорение a_max = ω²·A.",
+        "uk": "Гармонічні коливання — періодичні коливання, за яких координата точки змінюється за законом синуса або косинуса: x = A·sin(ω·t). Максимальна швидкість точки v_max = ω·A, максимальне прискорення a_max = ω²·A.",
+        "en": "Harmonic oscillations are periodic motions in which the coordinate changes as a sine or cosine: x = A·sin(ω·t). The maximum speed is v_max = ω·A and the maximum acceleration is a_max = ω²·A."
+      },
+      "examples": [
+        {
+          "ru": "A = 0,2 м, ω = 2 рад/с, t = 0,5 с → x = 0,2·sin(1) ≈ 0,168 м; v_max = 2·0,2 = 0,4 м/с.",
+          "uk": "A = 0,2 м, ω = 2 рад/с, t = 0,5 с → x = 0,2·sin(1) ≈ 0,168 м; v_max = 2·0,2 = 0,4 м/с.",
+          "en": "A = 0.2 m, ω = 2 rad/s, t = 0.5 s → x = 0.2·sin(1) ≈ 0.168 m; v_max = 2·0.2 = 0.4 m/s."
+        }
+      ],
+      "prerequisites": ["physics.waves.pendulum_period", "physics.waves.spring_period"],
+      "related": ["physics.oscillations_ac.lc_circuit"],
+      "rule_ids": [
+        "physics.oscillations_ac.harmonic_coordinate",
+        "physics.oscillations_ac.harmonic_velocity_amplitude",
+        "physics.oscillations_ac.harmonic_acceleration_amplitude"
+      ]
+    },
+    {
+      "id": "physics.oscillations_ac.ac_values",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Переменный ток и действующие значения",
+        "uk": "Змінний струм і дійсні значення",
+        "en": "Alternating current and RMS values"
+      },
+      "definition": {
+        "ru": "Переменный ток периодически меняет направление и величину. Действующее (эффективное) значение синусоидального напряжения U = U_m/√2, где U_m — амплитуда напряжения; действующий ток по закону Ома для участка цепи I = U/Z, где Z — полное сопротивление.",
+        "uk": "Змінний струм періодично змінює напрямок і величину. Дійсне (ефективне) значення синусоїдальної напруги U = U_m/√2, де U_m — амплітуда напруги; дійсний струм за законом Ома для ділянки кола I = U/Z, де Z — повний опір.",
+        "en": "Alternating current periodically reverses direction and magnitude. For a sinusoidal voltage the RMS value is U = U_m/√2, where U_m is the voltage amplitude; the RMS current is I = U/Z, where Z is the impedance."
+      },
+      "examples": [
+        {
+          "ru": "U_m = 220 В → U = 220/√2 ≈ 155,6 В.",
+          "uk": "U_m = 220 В → U = 220/√2 ≈ 155,6 В.",
+          "en": "U_m = 220 V → U = 220/√2 ≈ 155.6 V."
+        }
+      ],
+      "prerequisites": ["physics.electricity.ohm_law"],
+      "related": ["physics.oscillations_ac.reactance", "physics.oscillations_ac.transformer"],
+      "rule_ids": [
+        "physics.oscillations_ac.ac_rms_voltage",
+        "physics.oscillations_ac.ac_current"
+      ]
+    },
+    {
+      "id": "physics.oscillations_ac.reactance",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Ёмкостное, индуктивное и полное сопротивление",
+        "uk": "Ємнісний, індуктивний і повний опір",
+        "en": "Capacitive and inductive reactance, impedance"
+      },
+      "definition": {
+        "ru": "В цепи переменного тока конденсатор оказывает ёмкостное сопротивление X_C = 1/(ω·C), а катушка индуктивности — индуктивное X_L = ω·L. Полное сопротивление последовательной RLC-цепи Z = √(R² + (X_L − X_C)²).",
+        "uk": "У колі змінного струму конденсатор чинить ємнісний опір X_C = 1/(ω·C), а котушка індуктивності — індуктивний X_L = ω·L. Повний опір послідовного RLC-кола Z = √(R² + (X_L − X_C)²).",
+        "en": "In an AC circuit a capacitor offers capacitive reactance X_C = 1/(ω·C), and an inductor offers inductive reactance X_L = ω·L. The impedance of a series RLC circuit is Z = √(R² + (X_L − X_C)²)."
+      },
+      "examples": [
+        {
+          "ru": "R = 3 Ом, X_L = 10 Ом, X_C = 6 Ом → Z = √(9 + 16) = 5 Ом.",
+          "uk": "R = 3 Ом, X_L = 10 Ом, X_C = 6 Ом → Z = √(9 + 16) = 5 Ом.",
+          "en": "R = 3 Ω, X_L = 10 Ω, X_C = 6 Ω → Z = √(9 + 16) = 5 Ω."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.capacitance_charge", "physics.magnetism.self_induction_emf"],
+      "related": ["physics.oscillations_ac.ac_values", "physics.oscillations_ac.lc_circuit"],
+      "rule_ids": [
+        "physics.oscillations_ac.capacitive_reactance",
+        "physics.oscillations_ac.inductive_reactance",
+        "physics.oscillations_ac.ac_impedance"
+      ]
+    },
+    {
+      "id": "physics.oscillations_ac.lc_circuit",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Колебательный контур",
+        "uk": "Коливальний контур",
+        "en": "LC circuit"
+      },
+      "definition": {
+        "ru": "Идеальный колебательный контур состоит из катушки индуктивности L и конденсатора ёмкости C. Период собственных колебаний T = 2π·√(L·C), а циклическая частота ω = 1/√(L·C).",
+        "uk": "Ідеальний коливальний контур складається з котушки індуктивності L і конденсатора ємності C. Період власних коливань T = 2π·√(L·C), а циклічна частота ω = 1/√(L·C).",
+        "en": "An ideal LC circuit consists of an inductor L and a capacitor C. The period of natural oscillations is T = 2π·√(L·C) and the angular frequency is ω = 1/√(L·C)."
+      },
+      "examples": [
+        {
+          "ru": "L = 0,01 Гн, C = 1 мкФ → T = 2π·√(10⁻⁸) ≈ 0,628 мс, ω ≈ 10⁴ рад/с.",
+          "uk": "L = 0,01 Гн, C = 1 мкФ → T = 2π·√(10⁻⁸) ≈ 0,628 мс, ω ≈ 10⁴ рад/с.",
+          "en": "L = 0.01 H, C = 1 μF → T = 2π·√(10⁻⁸) ≈ 0.628 ms, ω ≈ 10⁴ rad/s."
+        }
+      ],
+      "prerequisites": ["physics.magnetism.self_induction_emf", "physics.electrostatics.capacitance_charge"],
+      "related": ["physics.oscillations_ac.ac_values"],
+      "rule_ids": [
+        "physics.oscillations_ac.lc_period",
+        "physics.oscillations_ac.lc_resonance_frequency"
+      ]
+    },
+    {
+      "id": "physics.oscillations_ac.transformer",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Трансформатор",
+        "uk": "Трансформатор",
+        "en": "Transformer"
+      },
+      "definition": {
+        "ru": "Трансформатор изменяет переменное напряжение без изменения частоты: отношение напряжений на обмотках равно отношению чисел их витков U1/U2 = N1/N2, откуда U2 = U1·N2/N1.",
+        "uk": "Трансформатор змінює змінну напругу без зміни частоти: відношення напруг на обмотках дорівнює відношенню чисел їхніх витків U1/U2 = N1/N2, звідки U2 = U1·N2/N1.",
+        "en": "A transformer changes an alternating voltage without changing its frequency: the voltage ratio equals the turns ratio U1/U2 = N1/N2, hence U2 = U1·N2/N1."
+      },
+      "examples": [
+        {
+          "ru": "U1 = 220 В, N1 = 1100, N2 = 100 → U2 = 220·100/1100 = 20 В.",
+          "uk": "U1 = 220 В, N1 = 1100, N2 = 100 → U2 = 220·100/1100 = 20 В.",
+          "en": "U1 = 220 V, N1 = 1100, N2 = 100 → U2 = 220·100/1100 = 20 V."
+        }
+      ],
+      "prerequisites": ["physics.magnetism.induction_emf"],
+      "related": ["physics.oscillations_ac.ac_values"],
+      "rule_ids": ["physics.oscillations_ac.transformer_voltage"]
+    },
+    {
+      "id": "physics.oscillations_ac.doppler_effect",
+      "domain": "physics",
+      "topic": "oscillations_ac",
+      "title": {
+        "ru": "Эффект Доплера для звука",
+        "uk": "Ефект Доплера для звуку",
+        "en": "Doppler effect for sound"
+      },
+      "definition": {
+        "ru": "Эффект Доплера — изменение частоты звука, которое регистрирует наблюдатель при движении источника или наблюдателя. Для источника, приближающегося к неподвижному наблюдателю, воспринимаемая частота f_r = f·v/(v − v_s), где f — частота источника, v — скорость звука, v_s — скорость источника.",
+        "uk": "Ефект Доплера — зміна частоти звуку, яку реєструє спостерігач під час руху джерела або спостерігача. Для джерела, що наближається до нерухомого спостерігача, сприймана частота f_r = f·v/(v − v_s), де f — частота джерела, v — швидкість звуку, v_s — швидкість джерела.",
+        "en": "The Doppler effect is the change in sound frequency registered by an observer when the source or the observer moves. For a source approaching a stationary observer the perceived frequency is f_r = f·v/(v − v_s), where f is the source frequency, v is the speed of sound and v_s is the source speed."
+      },
+      "examples": [
+        {
+          "ru": "f = 500 Гц, v = 340 м/с, v_s = 40 м/с → f_r = 500·340/300 ≈ 566,7 Гц.",
+          "uk": "f = 500 Гц, v = 340 м/с, v_s = 40 м/с → f_r = 500·340/300 ≈ 566,7 Гц.",
+          "en": "f = 500 Hz, v = 340 m/s, v_s = 40 m/s → f_r = 500·340/300 ≈ 566.7 Hz."
+        }
+      ],
+      "prerequisites": ["physics.waves.frequency_period", "physics.waves.wavelength_period"],
+      "related": ["physics.waves.intensity"],
+      "rule_ids": ["physics.oscillations_ac.doppler_frequency"]
+    },
+    {
+      "id": "physics.atomic_nuclear.rydberg",
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "title": {
+        "ru": "Формула Ридберга",
+        "uk": "Формула Рідберга",
+        "en": "Rydberg formula"
+      },
+      "definition": {
+        "ru": "Длина волны фотона, излучаемого или поглощаемого атомом при переходе электрона между уровнями n1 и n2, определяется формулой Ридберга: 1/λ = R·(1/n1² − 1/n2²), где R — постоянная Ридберга.",
+        "uk": "Довжина хвилі фотона, що випромінюється або поглинається атомом під час переходу електрона між рівнями n1 і n2, визначається формулою Рідберга: 1/λ = R·(1/n1² − 1/n2²), де R — стала Рідберга.",
+        "en": "The wavelength of a photon emitted or absorbed when an electron jumps between levels n1 and n2 is given by the Rydberg formula: 1/λ = R·(1/n1² − 1/n2²), where R is the Rydberg constant."
+      },
+      "examples": [
+        {
+          "ru": "R = 1,097·10⁷ м⁻¹, n1 = 1, n2 = 3 → λ = 1/(R·(1 − 1/9)) ≈ 1,026·10⁻⁷ м.",
+          "uk": "R = 1,097·10⁷ м⁻¹, n1 = 1, n2 = 3 → λ = 1/(R·(1 − 1/9)) ≈ 1,026·10⁻⁷ м.",
+          "en": "R = 1.097·10⁷ m⁻¹, n1 = 1, n2 = 3 → λ = 1/(R·(1 − 1/9)) ≈ 1.026·10⁻⁷ m."
+        }
+      ],
+      "prerequisites": ["physics.quantum.photon_energy"],
+      "related": ["physics.atomic_nuclear.bohr_atom"],
+      "rule_ids": ["physics.atomic_nuclear.rydberg_wavelength"]
+    },
+    {
+      "id": "physics.atomic_nuclear.bohr_atom",
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "title": {
+        "ru": "Модель атома Бора",
+        "uk": "Модель атома Бора",
+        "en": "Bohr model of the atom"
+      },
+      "definition": {
+        "ru": "В модели Бора электрон движется по круговым орбитам с квантованными радиусом r_n = r1·n²/Z и энергией E_n = −E_R·Z²/n², где r1 — радиус первой боровской орбиты, E_R — постоянная Ридберга (энергия ионизации водорода), Z — заряд ядра.",
+        "uk": "У моделі Бора електрон рухається круговими орбітами з квантованими радіусом r_n = r1·n²/Z і енергією E_n = −E_R·Z²/n², де r1 — радіус першої боровської орбіти, E_R — стала Рідберга (енергія іонізації водню), Z — заряд ядра.",
+        "en": "In the Bohr model an electron moves along circular orbits with quantized radius r_n = r1·n²/Z and energy E_n = −E_R·Z²/n², where r1 is the first Bohr radius, E_R is the Rydberg energy (the hydrogen ionization energy) and Z is the nuclear charge."
+      },
+      "examples": [
+        {
+          "ru": "E_R = 13,6 эВ, Z = 1, n = 2 → E_n = −3,4 эВ ≈ −5,45·10⁻¹⁹ Дж; r_n = 4·r1 ≈ 2,12·10⁻¹⁰ м.",
+          "uk": "E_R = 13,6 еВ, Z = 1, n = 2 → E_n = −3,4 еВ ≈ −5,45·10⁻¹⁹ Дж; r_n = 4·r1 ≈ 2,12·10⁻¹⁰ м.",
+          "en": "E_R = 13.6 eV, Z = 1, n = 2 → E_n = −3.4 eV ≈ −5.45·10⁻¹⁹ J; r_n = 4·r1 ≈ 2.12·10⁻¹⁰ m."
+        }
+      ],
+      "prerequisites": ["physics.atomic_nuclear.rydberg"],
+      "related": ["physics.quantum.photoelectric_effect"],
+      "rule_ids": [
+        "physics.atomic_nuclear.bohr_energy",
+        "physics.atomic_nuclear.bohr_radius"
+      ]
+    },
+    {
+      "id": "physics.atomic_nuclear.radioactivity",
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "title": {
+        "ru": "Радиоактивный распад",
+        "uk": "Радіоактивний розпад",
+        "en": "Radioactive decay"
+      },
+      "definition": {
+        "ru": "Радиоактивный распад — самопроизвольное превращение ядер. Период полураспада T связан с постоянной распада λ_d: T = ln 2 / λ_d. Активность образца A = λ_d·N — число распадов в секунду. Через время t остаётся масса m = m0·(1/2)^(t/T).",
+        "uk": "Радіоактивний розпад — самовільне перетворення ядер. Період напіврозпаду T пов'язаний зі сталою розпаду λ_d: T = ln 2 / λ_d. Активність зразка A = λ_d·N — число розпадів за секунду. Через час t залишається маса m = m0·(1/2)^(t/T).",
+        "en": "Radioactive decay is the spontaneous transformation of nuclei. The half-life T is related to the decay constant λ_d by T = ln 2 / λ_d. The activity of a sample is A = λ_d·N decays per second. After time t the remaining mass is m = m0·(1/2)^(t/T)."
+      },
+      "examples": [
+        {
+          "ru": "λ_d = 0,1 с⁻¹ → T = ln 2/0,1 ≈ 6,93 с; m0 = 80 г, T = 5 с, t = 10 с → m = 20 г.",
+          "uk": "λ_d = 0,1 с⁻¹ → T = ln 2/0,1 ≈ 6,93 с; m0 = 80 г, T = 5 с, t = 10 с → m = 20 г.",
+          "en": "λ_d = 0.1 s⁻¹ → T = ln 2/0.1 ≈ 6.93 s; m0 = 80 g, T = 5 s, t = 10 s → m = 20 g."
+        }
+      ],
+      "prerequisites": ["physics.particles.radioactive_decay"],
+      "related": ["physics.atomic_nuclear.nuclear_reactions"],
+      "rule_ids": [
+        "physics.atomic_nuclear.half_life_decay_constant",
+        "physics.atomic_nuclear.activity",
+        "physics.atomic_nuclear.remaining_amount"
+      ]
+    },
+    {
+      "id": "physics.atomic_nuclear.nuclear_reactions",
+      "domain": "physics",
+      "topic": "atomic_nuclear",
+      "title": {
+        "ru": "Ядерные реакции и энергия связи",
+        "uk": "Ядерні реакції та енергія зв'язку",
+        "en": "Nuclear reactions and binding energy"
+      },
+      "definition": {
+        "ru": "В ядерных реакциях сохраняются массовое число (A_p = A_d + A_x) и зарядовое число (Z_p = Z_d + Z_x). Удельная энергия связи E_b = Δm·c²/A — энергия связи, приходящаяся на один нуклон. Энергетический выход реакции Q = (m1 − m2)·c², где m1 и m2 — суммарные массы до и после реакции.",
+        "uk": "У ядерних реакціях зберігаються масове число (A_p = A_d + A_x) і зарядове число (Z_p = Z_d + Z_x). Питома енергія зв'язку E_b = Δm·c²/A — енергія зв'язку, що припадає на один нуклон. Енергетичний вихід реакції Q = (m1 − m2)·c², де m1 і m2 — сумарні маси до і після реакції.",
+        "en": "In nuclear reactions the mass number (A_p = A_d + A_x) and the charge number (Z_p = Z_d + Z_x) are conserved. The binding energy per nucleon is E_b = Δm·c²/A. The energy released in a reaction is Q = (m1 − m2)·c², where m1 and m2 are the total masses before and after the reaction."
+      },
+      "examples": [
+        {
+          "ru": "m1 = 0,01 кг, m2 = 0,005 кг, c = 3·10⁸ м/с → Q = 0,005·9·10¹⁶ = 4,5·10¹⁴ Дж.",
+          "uk": "m1 = 0,01 кг, m2 = 0,005 кг, c = 3·10⁸ м/с → Q = 0,005·9·10¹⁶ = 4,5·10¹⁴ Дж.",
+          "en": "m1 = 0.01 kg, m2 = 0.005 kg, c = 3·10⁸ m/s → Q = 0.005·9·10¹⁶ = 4.5·10¹⁴ J."
+        }
+      ],
+      "prerequisites": ["physics.relativity.mass_energy", "physics.particles.mass_defect_energy"],
+      "related": ["physics.atomic_nuclear.radioactivity"],
+      "rule_ids": [
+        "physics.atomic_nuclear.binding_energy_per_nucleon",
+        "physics.atomic_nuclear.reaction_mass_number",
+        "physics.atomic_nuclear.reaction_charge_number",
+        "physics.atomic_nuclear.reaction_energy"
+      ]
+    }
+  ]
+}

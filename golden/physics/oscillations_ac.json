@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "id": "phys.osc.harmonic_coordinate.1",
+      "description": "Координата гармонического колебания: A = 2 м, ω = 2 Гц, t = 0,2 с",
+      "model": {"problem_id": "golden-phys-osc-coord-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 2, "unit": "m"}, {"symbol": "omega", "value": 2, "unit": "Hz"}, {"symbol": "t", "value": "0.2", "unit": "s"}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "expected_status": "verified", "expected_answers": [{"x": "0.778836684617301"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_coordinate"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.harmonic_coordinate.2",
+      "description": "Координата гармонического колебания: A = 1 м, ω = 3 Гц, t = 0,2 с",
+      "model": {"problem_id": "golden-phys-osc-coord-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 1, "unit": "m"}, {"symbol": "omega", "value": 3, "unit": "Hz"}, {"symbol": "t", "value": "0.2", "unit": "s"}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "expected_status": "verified", "expected_answers": [{"x": "0.5646424733950354"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_coordinate"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.harmonic_velocity_amplitude.1",
+      "description": "Максимальная скорость: ω = 2 Гц, A = 0,1 м → 0,2 м/с",
+      "model": {"problem_id": "golden-phys-osc-vmax-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 2, "unit": "Hz"}, {"symbol": "A", "value": "0.1", "unit": "m"}], "unknowns": [{"symbol": "v_max"}], "equations": [], "requested_outputs": ["v_max"]},
+      "expected_status": "verified", "expected_answers": [{"v_max": "0.2"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_velocity_amplitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.harmonic_velocity_amplitude.2",
+      "description": "Максимальная скорость: ω = 4 Гц, A = 0,5 м → 2 м/с",
+      "model": {"problem_id": "golden-phys-osc-vmax-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 4, "unit": "Hz"}, {"symbol": "A", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "v_max"}], "equations": [], "requested_outputs": ["v_max"]},
+      "expected_status": "verified", "expected_answers": [{"v_max": "2"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_velocity_amplitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.harmonic_acceleration_amplitude.1",
+      "description": "Максимальное ускорение: ω = 2 Гц, A = 0,1 м → 0,4 м/с²",
+      "model": {"problem_id": "golden-phys-osc-amax-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 2, "unit": "Hz"}, {"symbol": "A", "value": "0.1", "unit": "m"}], "unknowns": [{"symbol": "a_max"}], "equations": [], "requested_outputs": ["a_max"]},
+      "expected_status": "verified", "expected_answers": [{"a_max": "0.4"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_acceleration_amplitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.harmonic_acceleration_amplitude.2",
+      "description": "Максимальное ускорение: ω = 3 Гц, A = 0,2 м → 1,8 м/с²",
+      "model": {"problem_id": "golden-phys-osc-amax-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 3, "unit": "Hz"}, {"symbol": "A", "value": "0.2", "unit": "m"}], "unknowns": [{"symbol": "a_max"}], "equations": [], "requested_outputs": ["a_max"]},
+      "expected_status": "verified", "expected_answers": [{"a_max": "1.8"}],
+      "required_rule_ids": ["physics.oscillations_ac.harmonic_acceleration_amplitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_rms_voltage.1",
+      "description": "Действующее напряжение: U_m = 220 В → 155,56 В",
+      "model": {"problem_id": "golden-phys-osc-rms-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U_m", "value": 220, "unit": "V"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "expected_status": "verified", "expected_answers": [{"U": "155.56349186104046"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_rms_voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_rms_voltage.2",
+      "description": "Действующее напряжение: U_m = 100 В → 70,71 В",
+      "model": {"problem_id": "golden-phys-osc-rms-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U_m", "value": 100, "unit": "V"}], "unknowns": [{"symbol": "U"}], "equations": [], "requested_outputs": ["U"]},
+      "expected_status": "verified", "expected_answers": [{"U": "70.71067811865476"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_rms_voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.lc_period.1",
+      "description": "Период LC-контура: L = 0,01 Гн, C = 1 мкФ → 0,628 мс",
+      "model": {"problem_id": "golden-phys-osc-lcperiod-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.01", "unit": "H"}, {"symbol": "C", "value": "1e-6", "unit": "C/V"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "6.283185307179586e-4"}],
+      "required_rule_ids": ["physics.oscillations_ac.lc_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.lc_period.2",
+      "description": "Период LC-контура: L = 0,04 Гн, C = 1 мкФ → 1,257 мс",
+      "model": {"problem_id": "golden-phys-osc-lcperiod-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.04", "unit": "H"}, {"symbol": "C", "value": "1e-6", "unit": "C/V"}], "unknowns": [{"symbol": "T"}], "equations": [], "requested_outputs": ["T"]},
+      "expected_status": "verified", "expected_answers": [{"T": "0.0012566370614359172"}],
+      "required_rule_ids": ["physics.oscillations_ac.lc_period"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.lc_resonance_frequency.1",
+      "description": "Частота LC-контура: L = 0,01 Гн, C = 1 мкФ → 10⁴ Гц",
+      "model": {"problem_id": "golden-phys-osc-lcfreq-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.01", "unit": "H"}, {"symbol": "C", "value": "1e-6", "unit": "C/V"}], "unknowns": [{"symbol": "omega"}], "equations": [], "requested_outputs": ["omega"]},
+      "expected_status": "verified", "expected_answers": [{"omega": "10000"}],
+      "required_rule_ids": ["physics.oscillations_ac.lc_resonance_frequency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.lc_resonance_frequency.2",
+      "description": "Частота LC-контура: L = 0,04 Гн, C = 1 мкФ → 5000 Гц",
+      "model": {"problem_id": "golden-phys-osc-lcfreq-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "L", "value": "0.04", "unit": "H"}, {"symbol": "C", "value": "1e-6", "unit": "C/V"}], "unknowns": [{"symbol": "omega"}], "equations": [], "requested_outputs": ["omega"]},
+      "expected_status": "verified", "expected_answers": [{"omega": "5000"}],
+      "required_rule_ids": ["physics.oscillations_ac.lc_resonance_frequency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.transformer_voltage.1",
+      "description": "Трансформатор: U1 = 220 В, N1 = 1100, N2 = 100 → 20 В",
+      "model": {"problem_id": "golden-phys-osc-trans-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U1", "value": 220, "unit": "V"}, {"symbol": "N1", "value": 1100}, {"symbol": "N2", "value": 100}], "unknowns": [{"symbol": "U2"}], "equations": [], "requested_outputs": ["U2"]},
+      "expected_status": "verified", "expected_answers": [{"U2": "20"}],
+      "required_rule_ids": ["physics.oscillations_ac.transformer_voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.transformer_voltage.2",
+      "description": "Трансформатор: U1 = 100 В, N1 = 500, N2 = 1500 → 300 В",
+      "model": {"problem_id": "golden-phys-osc-trans-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U1", "value": 100, "unit": "V"}, {"symbol": "N1", "value": 500}, {"symbol": "N2", "value": 1500}], "unknowns": [{"symbol": "U2"}], "equations": [], "requested_outputs": ["U2"]},
+      "expected_status": "verified", "expected_answers": [{"U2": "300"}],
+      "required_rule_ids": ["physics.oscillations_ac.transformer_voltage"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.capacitive_reactance.1",
+      "description": "Ёмкостное сопротивление: ω = 100 Гц, C = 100 мкФ → 100 Ом",
+      "model": {"problem_id": "golden-phys-osc-xc-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 100, "unit": "Hz"}, {"symbol": "C", "value": "1e-4", "unit": "C/V"}], "unknowns": [{"symbol": "X_C"}], "equations": [], "requested_outputs": ["X_C"]},
+      "expected_status": "verified", "expected_answers": [{"X_C": "100"}],
+      "required_rule_ids": ["physics.oscillations_ac.capacitive_reactance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.capacitive_reactance.2",
+      "description": "Ёмкостное сопротивление: ω = 50 Гц, C = 20 мкФ → 1000 Ом",
+      "model": {"problem_id": "golden-phys-osc-xc-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 50, "unit": "Hz"}, {"symbol": "C", "value": "2e-5", "unit": "C/V"}], "unknowns": [{"symbol": "X_C"}], "equations": [], "requested_outputs": ["X_C"]},
+      "expected_status": "verified", "expected_answers": [{"X_C": "1000"}],
+      "required_rule_ids": ["physics.oscillations_ac.capacitive_reactance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.inductive_reactance.1",
+      "description": "Индуктивное сопротивление: ω = 100 Гц, L = 0,2 Гн → 20 Ом",
+      "model": {"problem_id": "golden-phys-osc-xl-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 100, "unit": "Hz"}, {"symbol": "L", "value": "0.2", "unit": "H"}], "unknowns": [{"symbol": "X_L"}], "equations": [], "requested_outputs": ["X_L"]},
+      "expected_status": "verified", "expected_answers": [{"X_L": "20"}],
+      "required_rule_ids": ["physics.oscillations_ac.inductive_reactance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.inductive_reactance.2",
+      "description": "Индуктивное сопротивление: ω = 200 Гц, L = 0,05 Гн → 10 Ом",
+      "model": {"problem_id": "golden-phys-osc-xl-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 200, "unit": "Hz"}, {"symbol": "L", "value": "0.05", "unit": "H"}], "unknowns": [{"symbol": "X_L"}], "equations": [], "requested_outputs": ["X_L"]},
+      "expected_status": "verified", "expected_answers": [{"X_L": "10"}],
+      "required_rule_ids": ["physics.oscillations_ac.inductive_reactance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_impedance.1",
+      "description": "Полное сопротивление: R = 3 Ом, X_L = 10 Ом, X_C = 6 Ом → 5 Ом",
+      "model": {"problem_id": "golden-phys-osc-z-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": 3, "unit": "ohm"}, {"symbol": "X_L", "value": 10, "unit": "ohm"}, {"symbol": "X_C", "value": 6, "unit": "ohm"}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "expected_status": "verified", "expected_answers": [{"Z": "5"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_impedance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_impedance.2",
+      "description": "Полное сопротивление: R = 8 Ом, X_L = 14 Ом, X_C = 8 Ом → 10 Ом",
+      "model": {"problem_id": "golden-phys-osc-z-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": 8, "unit": "ohm"}, {"symbol": "X_L", "value": 14, "unit": "ohm"}, {"symbol": "X_C", "value": 8, "unit": "ohm"}], "unknowns": [{"symbol": "Z"}], "equations": [], "requested_outputs": ["Z"]},
+      "expected_status": "verified", "expected_answers": [{"Z": "10"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_impedance"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_current.1",
+      "description": "Действующий ток: U = 220 В, Z = 110 Ом → 2 А",
+      "model": {"problem_id": "golden-phys-osc-i-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 220, "unit": "V"}, {"symbol": "Z", "value": 110, "unit": "ohm"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "2"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_current"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.ac_current.2",
+      "description": "Действующий ток: U = 100 В, Z = 25 Ом → 4 А",
+      "model": {"problem_id": "golden-phys-osc-i-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "U", "value": 100, "unit": "V"}, {"symbol": "Z", "value": 25, "unit": "ohm"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "4"}],
+      "required_rule_ids": ["physics.oscillations_ac.ac_current"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.doppler_frequency.1",
+      "description": "Эффект Доплера: f = 500 Гц, v = 340 м/с, v_s = 40 м/с → 566,67 Гц",
+      "model": {"problem_id": "golden-phys-osc-doppler-1", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": 500, "unit": "Hz"}, {"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "v_s", "value": 40, "unit": "m/s"}], "unknowns": [{"symbol": "f_r"}], "equations": [], "requested_outputs": ["f_r"]},
+      "expected_status": "verified", "expected_answers": [{"f_r": "566.6666666666666"}],
+      "required_rule_ids": ["physics.oscillations_ac.doppler_frequency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.osc.doppler_frequency.2",
+      "description": "Эффект Доплера: f = 1000 Гц, v = 340 м/с, v_s = 20 м/с → 1062,5 Гц",
+      "model": {"problem_id": "golden-phys-osc-doppler-2", "domain": "physics", "topic": "oscillations_ac", "level": "school", "language": "ru", "knowns": [{"symbol": "f", "value": 1000, "unit": "Hz"}, {"symbol": "v", "value": 340, "unit": "m/s"}, {"symbol": "v_s", "value": 20, "unit": "m/s"}], "unknowns": [{"symbol": "f_r"}], "equations": [], "requested_outputs": ["f_r"]},
+      "expected_status": "verified", "expected_answers": [{"f_r": "1062.5"}],
+      "required_rule_ids": ["physics.oscillations_ac.doppler_frequency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}
