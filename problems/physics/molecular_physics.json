@@ -1,0 +1,254 @@
+{
+  "package_id": "physics.molecular_physics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "molecular_physics",
+  "source": "LUMEN physics problem corpus, wave 11",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.mol.particle_count.1",
+      "title": {"ru": "Число молекул в веществе", "uk": "Число молекул у речовині", "en": "Number of molecules in a substance"},
+      "statement": {
+        "ru": "Сколько молекул содержится в 2 моль вещества? Постоянная Авогадро N_A = 6·10²³ 1/моль. Ответ дайте числом.",
+        "uk": "Скільки молекул міститься у 2 моль речовини? Стала Авогадро N_A = 6·10²³ 1/моль. Відповідь дайте числом.",
+        "en": "How many molecules are there in 2 mol of a substance? Avogadro's constant N_A = 6·10²³ 1/mol. Give the answer as a number."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-particle-count-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "N"}],
+        "equations": [],
+        "requested_outputs": ["N"]
+      },
+      "parameters": [
+        {"symbol": "nu", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "0.5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"N": "1.2e24"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "particle_count"]
+    },
+    {
+      "id": "problem.phys.mol.molecule_mass.1",
+      "title": {"ru": "Масса одной молекулы", "uk": "Маса однієї молекули", "en": "Mass of a single molecule"},
+      "statement": {
+        "ru": "Молярная масса вещества 0,018 кг/моль. Найдите массу одной молекулы. Постоянная Авогадро N_A = 6·10²³ 1/моль. Ответ дайте в килограммах.",
+        "uk": "Молярна маса речовини 0,018 кг/моль. Знайдіть масу однієї молекули. Стала Авогадро N_A = 6·10²³ 1/моль. Відповідь дайте в кілограмах.",
+        "en": "The molar mass of a substance is 0.018 kg/mol. Find the mass of one molecule. Avogadro's constant N_A = 6·10²³ 1/mol. Give the answer in kilograms."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-molecule-mass-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "M", "value": "0.018", "unit": "kg/mol"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "m0"}],
+        "equations": [],
+        "requested_outputs": ["m0"]
+      },
+      "parameters": [
+        {"symbol": "M", "label": {"ru": "Молярная масса, кг/моль", "uk": "Молярна маса, кг/моль", "en": "Molar mass, kg/mol"}, "min": "0.002", "max": "0.1", "step": "0.001"}
+      ],
+      "expected_answer": {"m0": "3e-26"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "molecule_mass"]
+    },
+    {
+      "id": "problem.phys.mol.ideal_gas_pressure.1",
+      "title": {"ru": "Давление идеального газа", "uk": "Тиск ідеального газу", "en": "Ideal gas pressure"},
+      "statement": {
+        "ru": "Концентрация молекул идеального газа 3·10²⁵ м⁻³, температура 300 К. Найдите давление газа. Постоянная Больцмана k = 1,38·10⁻²³ Дж/К. Ответ дайте в паскалях.",
+        "uk": "Концентрація молекул ідеального газу 3·10²⁵ м⁻³, температура 300 К. Знайдіть тиск газу. Стала Больцмана k = 1,38·10⁻²³ Дж/К. Відповідь дайте в паскалях.",
+        "en": "The number density of ideal gas molecules is 3·10²⁵ m⁻³ and the temperature is 300 K. Find the gas pressure. Boltzmann's constant k = 1.38·10⁻²³ J/K. Give the answer in pascals."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-ideal-gas-pressure-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": "3e25", "unit": "1/m^3"},
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "p"}],
+        "equations": [],
+        "requested_outputs": ["p"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "200", "max": "500", "step": "50"}
+      ],
+      "expected_answer": {"p": "124200"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "ideal_gas_pressure"]
+    },
+    {
+      "id": "problem.phys.mol.average_kinetic_energy.1",
+      "title": {"ru": "Средняя кинетическая энергия молекулы", "uk": "Середня кінетична енергія молекули", "en": "Average kinetic energy of a molecule"},
+      "statement": {
+        "ru": "Найдите среднюю кинетическую энергию поступательного движения одной молекулы идеального газа при температуре 300 К. Постоянная Больцмана k = 1,38·10⁻²³ Дж/К. Ответ дайте в джоулях.",
+        "uk": "Знайдіть середню кінетичну енергію поступального руху однієї молекули ідеального газу за температури 300 К. Стала Больцмана k = 1,38·10⁻²³ Дж/К. Відповідь дайте в джоулях.",
+        "en": "Find the average translational kinetic energy of one ideal gas molecule at 300 K. Boltzmann's constant k = 1.38·10⁻²³ J/K. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-avg-kinetic-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "100", "max": "1000", "step": "100"}
+      ],
+      "expected_answer": {"E": "6.21e-21"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "average_kinetic_energy"]
+    },
+    {
+      "id": "problem.phys.mol.rms_speed.1",
+      "title": {"ru": "Средняя квадратичная скорость", "uk": "Середня квадратична швидкість", "en": "Root-mean-square speed"},
+      "statement": {
+        "ru": "Масса молекулы идеального газа 1,38·10⁻²³ кг, температура 300 К. Найдите среднюю квадратичную скорость молекулы. Постоянная Больцмана k = 1,38·10⁻²³ Дж/К. Ответ дайте в м/с.",
+        "uk": "Маса молекули ідеального газу 1,38·10⁻²³ кг, температура 300 К. Знайдіть середню квадратичну швидкість молекули. Стала Больцмана k = 1,38·10⁻²³ Дж/К. Відповідь дайте в м/с.",
+        "en": "The mass of an ideal gas molecule is 1.38·10⁻²³ kg and the temperature is 300 K. Find the root-mean-square speed of the molecule. Boltzmann's constant k = 1.38·10⁻²³ J/K. Give the answer in m/s."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-rms-speed-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "m", "value": "1.38e-23", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "300", "max": "1200", "step": "300"}
+      ],
+      "expected_answer": {"v": "30"},
+      "difficulty": 2,
+      "tags": ["molecular_physics", "rms_speed"]
+    },
+    {
+      "id": "problem.phys.mol.ideal_gas_law.1",
+      "title": {"ru": "Давление газа по уравнению Менделеева — Клапейрона", "uk": "Тиск газу за рівнянням Менделєєва — Клапейрона", "en": "Pressure from the ideal gas law"},
+      "statement": {
+        "ru": "Газ в количестве 1 моль занимает объём 0,025 м³ при температуре 300 К. Найдите давление газа. Универсальная газовая постоянная R = 8,31 Дж/(моль·К). Ответ дайте в паскалях.",
+        "uk": "Газ у кількості 1 моль займає об'єм 0,025 м³ за температури 300 К. Знайдіть тиск газу. Універсальна газова стала R = 8,31 Дж/(моль·К). Відповідь дайте в паскалях.",
+        "en": "A gas of 1 mol occupies a volume of 0.025 m³ at 300 K. Find the gas pressure. The universal gas constant R = 8.31 J/(mol·K). Give the answer in pascals."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-ideal-gas-law-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 1, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "V", "value": "0.025", "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "P"}],
+        "equations": [],
+        "requested_outputs": ["P"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "200", "max": "600", "step": "50"},
+        {"symbol": "V", "label": {"ru": "Объём, м³", "uk": "Об'єм, м³", "en": "Volume, m³"}, "min": "0.01", "max": "0.1", "step": "0.005"}
+      ],
+      "expected_answer": {"P": "99720"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "ideal_gas_law"]
+    },
+    {
+      "id": "problem.phys.mol.combined_gas_law.1",
+      "title": {"ru": "Изменение состояния газа", "uk": "Зміна стану газу", "en": "Change of gas state"},
+      "statement": {
+        "ru": "Газ находился при давлении 200 кПа, объёме 3 м³ и температуре 300 К. Его нагрели до 400 К, а объём увеличился до 4 м³. Найдите конечное давление газа. Ответ дайте в паскалях.",
+        "uk": "Газ перебував під тиском 200 кПа, об'ємом 3 м³ і за температури 300 К. Його нагріли до 400 К, а об'єм збільшився до 4 м³. Знайдіть кінцевий тиск газу. Відповідь дайте в паскалях.",
+        "en": "A gas was at a pressure of 200 kPa, a volume of 3 m³ and a temperature of 300 K. It was heated to 400 K and its volume increased to 4 m³. Find the final pressure. Give the answer in pascals."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-combined-gas-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P1", "value": 200000, "unit": "Pa"},
+          {"symbol": "V1", "value": 3, "unit": "m^3"},
+          {"symbol": "T1", "value": 300, "unit": "K"},
+          {"symbol": "T2", "value": 400, "unit": "K"},
+          {"symbol": "V2", "value": 4, "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "P2"}],
+        "equations": [],
+        "requested_outputs": ["P2"]
+      },
+      "parameters": [
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "200", "max": "600", "step": "50"},
+        {"symbol": "V2", "label": {"ru": "Конечный объём, м³", "uk": "Кінцевий об'єм, м³", "en": "Final volume, m³"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"P2": "200000"},
+      "difficulty": 2,
+      "tags": ["molecular_physics", "combined_gas_law"]
+    },
+    {
+      "id": "problem.phys.mol.internal_energy.1",
+      "title": {"ru": "Внутренняя энергия идеального газа", "uk": "Внутрішня енергія ідеального газу", "en": "Internal energy of an ideal gas"},
+      "statement": {
+        "ru": "Найдите внутреннюю энергию 2 моль одноатомного идеального газа при температуре 300 К. Универсальная газовая постоянная R = 8,31 Дж/(моль·К). Ответ дайте в джоулях.",
+        "uk": "Знайдіть внутрішню енергію 2 моль одноатомного ідеального газу за температури 300 К. Універсальна газова стала R = 8,31 Дж/(моль·К). Відповідь дайте в джоулях.",
+        "en": "Find the internal energy of 2 mol of a monatomic ideal gas at 300 K. The universal gas constant R = 8.31 J/(mol·K). Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-mol-internal-energy-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "parameters": [
+        {"symbol": "nu", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "0.5", "max": "5", "step": "0.5"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "200", "max": "600", "step": "100"}
+      ],
+      "expected_answer": {"U": "7479"},
+      "difficulty": 1,
+      "tags": ["molecular_physics", "internal_energy_ideal_gas"]
+    }
+  ]
+}

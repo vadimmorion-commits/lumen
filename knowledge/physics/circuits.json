@@ -1,0 +1,139 @@
+{
+  "package_id": "physics.circuits",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "circuits",
+  "source": "LUMEN physics wave 11",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.circuits.conductor_resistance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "circuits",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сопротивление проводника через удельное сопротивление",
+      "description": "Сопротивление однородного проводника: R = ρ·l/S.",
+      "inputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass*length^3/(time^3*current^2)", "description": "Удельное сопротивление"},
+        {"symbol": "l", "type": "scalar", "dimension": "length", "description": "Длина проводника"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь поперечного сечения"}
+      ],
+      "outputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Сопротивление проводника"}
+      ],
+      "expression": "R = rho * l / S",
+      "preconditions": ["rho > 0", "l > 0", "S > 0"],
+      "constraints": ["S != 0"],
+      "inverse_forms": ["rho = R * S / l", "l = R * S / rho", "S = rho * l / R"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.circuits.conductor_resistance",
+      "explanation_data": {"formula": "R = rho * l / S"},
+      "golden_examples": [
+        {"name": "ρ = 1.7·10⁻⁸ Ом·м, l = 100 м, S = 10⁻⁶ м²", "inputs": {"rho": "1.7e-8", "l": 100, "S": "1e-6"}, "expected": {"R": "1.7"}},
+        {"name": "ρ = 10⁻⁶ Ом·м, l = 2 м, S = 4·10⁻⁶ м²", "inputs": {"rho": "1e-6", "l": 2, "S": "4e-6"}, "expected": {"R": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.circuits.source_current",
+      "version": 1,
+      "domain": "physics",
+      "topic": "circuits",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Ома для полной цепи: сила тока",
+      "description": "Сила тока в замкнутой цепи равна отношению ЭДС источника к сумме внешнего и внутреннего сопротивлений: I = ε/(R + r).",
+      "inputs": [
+        {"symbol": "emf", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "ЭДС источника"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Внешнее сопротивление"},
+        {"symbol": "r", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Внутреннее сопротивление источника"}
+      ],
+      "outputs": [
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока в цепи"}
+      ],
+      "expression": "I = emf / (R + r)",
+      "preconditions": ["emf > 0", "R > 0", "r > 0"],
+      "constraints": ["R + r != 0"],
+      "inverse_forms": ["emf = I * (R + r)", "R = emf / I - r", "r = emf / I - R"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.circuits.source_current",
+      "explanation_data": {"formula": "I = emf / (R + r)"},
+      "golden_examples": [
+        {"name": "ε = 12 В, R = 5 Ом, r = 1 Ом", "inputs": {"emf": 12, "R": 5, "r": 1}, "expected": {"I": 2}},
+        {"name": "ε = 10 В, R = 4 Ом, r = 1 Ом", "inputs": {"emf": 10, "R": 4, "r": 1}, "expected": {"I": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.circuits.terminal_voltage",
+      "version": 1,
+      "domain": "physics",
+      "topic": "circuits",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Напряжение на зажимах источника тока",
+      "description": "Напряжение на зажимах источника меньше его ЭДС на падение напряжения на внутреннем сопротивлении: U = ε − I·r.",
+      "inputs": [
+        {"symbol": "emf", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "ЭДС источника"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "r", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Внутреннее сопротивление источника"}
+      ],
+      "outputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение на зажимах источника"}
+      ],
+      "expression": "U = emf - I * r",
+      "preconditions": ["emf > 0", "I > 0", "r > 0"],
+      "constraints": ["r != 0", "I != 0"],
+      "inverse_forms": ["emf = U + I * r", "I = (emf - U) / r", "r = (emf - U) / I"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.circuits.terminal_voltage",
+      "explanation_data": {"formula": "U = emf - I * r"},
+      "golden_examples": [
+        {"name": "ε = 12 В, I = 2 А, r = 1 Ом", "inputs": {"emf": 12, "I": 2, "r": 1}, "expected": {"U": 10}},
+        {"name": "ε = 6 В, I = 1 А, r = 2 Ом", "inputs": {"emf": 6, "I": 1, "r": 2}, "expected": {"U": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.circuits.source_efficiency",
+      "version": 1,
+      "domain": "physics",
+      "topic": "circuits",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "КПД источника тока",
+      "description": "КПД источника тока равен отношению внешнего сопротивления к полному сопротивлению цепи: η = R/(R + r).",
+      "inputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Внешнее сопротивление"},
+        {"symbol": "r", "type": "scalar", "dimension": "mass*length^2/(time^3*current^2)", "description": "Внутреннее сопротивление источника"}
+      ],
+      "outputs": [
+        {"symbol": "eta", "type": "scalar", "dimension": "1", "description": "КПД источника тока"}
+      ],
+      "expression": "eta = R / (R + r)",
+      "preconditions": ["R > 0", "r > 0"],
+      "constraints": ["R + r != 0"],
+      "inverse_forms": ["R = eta * r / (1 - eta)", "r = R * (1 - eta) / eta"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.circuits.source_efficiency",
+      "explanation_data": {"formula": "eta = R / (R + r)"},
+      "golden_examples": [
+        {"name": "R = 4 Ом, r = 1 Ом", "inputs": {"R": 4, "r": 1}, "expected": {"eta": "0.8"}},
+        {"name": "R = 3 Ом, r = 2 Ом", "inputs": {"R": 3, "r": 2}, "expected": {"eta": "0.6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

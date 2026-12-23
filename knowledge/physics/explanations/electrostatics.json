@@ -1,0 +1,580 @@
+{
+  "package_id": "physics.electrostatics.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrostatics",
+  "source": "LUMEN physics wave 11 explanations",
+  "templates": [
+    {
+      "key": "physics.electrostatics.coulomb_force",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Два заряда {q1} и {q2} находятся на расстоянии {r}. Они отталкиваются тем сильнее, чем больше заряды и чем ближе друг к другу.",
+          "uk": "Два заряди {q1} і {q2} перебувають на відстані {r}. Вони відштовхуються тим сильніше, чим більші заряди й чим ближче один до одного.",
+          "en": "Two charges {q1} and {q2} sit at distance {r}. They repel harder when the charges are larger and the distance smaller."
+        },
+        "why": {
+          "ru": "Закон Кулона: сила прямо пропорциональна произведению зарядов и обратно пропорциональна квадрату расстояния: F = k·q₁·q₂/r².",
+          "uk": "Закон Кулона: сила прямо пропорційна добутку зарядів і обернено пропорційна квадрату відстані: F = k·q₁·q₂/r².",
+          "en": "Coulomb's law: the force is proportional to the product of charges and inversely proportional to distance squared: F = k·q₁·q₂/r²."
+        },
+        "dimension": {
+          "ru": "Коэффициент k = 1/(4πε₀) ≈ 9·10⁹ Н·м²/Кл²: он переводит Кл²/м² в ньютоны.",
+          "uk": "Коефіцієнт k = 1/(4πε₀) ≈ 9·10⁹ Н·м²/Кл²: він переводить Кл²/м² у ньютони.",
+          "en": "The coefficient k = 1/(4πε₀) ≈ 9·10⁹ N·m²/C² converts C²/m² into newtons."
+        }
+      },
+      "title": {
+        "ru": "Закон Кулона: сила взаимодействия зарядов",
+        "uk": "Закон Кулона: сила взаємодії зарядів",
+        "en": "Coulomb's law: force between charges"
+      },
+      "short": {
+        "ru": "Сила взаимодействия зарядов: F = k·q₁·q₂/r².",
+        "uk": "Сила взаємодії зарядів: F = k·q₁·q₂/r².",
+        "en": "Force between charges: F = k·q₁·q₂/r²."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим силу взаимодействия: {result_symbol} = {k}·{q1}·{q2}/{r}².",
+          "uk": "Знаходимо силу взаємодії: {result_symbol} = {k}·{q1}·{q2}/{r}².",
+          "en": "Find the interaction force: {result_symbol} = {k}·{q1}·{q2}/{r}²."
+        },
+        "why": {
+          "ru": "Заряды действуют друг на друга с силой, пропорциональной обоим зарядам. При удалении вдвое сила падает вчетверо — отсюда r² в знаменателе.",
+          "uk": "Заряди діють один на одного із силою, пропорційною обом зарядам. При віддаленні вдвічі сила падає вчетверо — звідси r² у знаменнику.",
+          "en": "Charges act on each other with a force proportional to both. Doubling the distance cuts the force fourfold — hence r² in the denominator."
+        },
+        "formula": "F = k * q1 * q2 / r^2",
+        "substitution": "{k} * {q1} * {q2} / {r}^2 = {result_value}",
+        "result": {
+          "ru": "Сила взаимодействия равна {result_value} (в единицах СИ — Н).",
+          "uk": "Сила взаємодії дорівнює {result_value} (в одиницях СІ — Н).",
+          "en": "The interaction force is {result_value} (SI units — N)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему сила убывает именно как 1/r².",
+          "uk": "Розберемо, чому сила спадає саме як 1/r².",
+          "en": "Let us see why the force falls off as 1/r²."
+        },
+        "micro_steps": [
+          {
+            "ru": "Закон Кулона — прямой аналог закона всемирного тяготения, только вместо масс — заряды.",
+            "uk": "Закон Кулона — прямий аналог закону всесвітнього тяжіння, лише замість мас — заряди.",
+            "en": "Coulomb's law mirrors universal gravitation, with charges instead of masses."
+          },
+          {
+            "ru": "Сила действует вдоль прямой, соединяющей заряды; для одноимённых — отталкивание, для разноимённых — притяжение.",
+            "uk": "Сила діє вздовж прямої, що з'єднує заряди; для однойменних — відштовхування, для різнойменних — притягання.",
+            "en": "The force acts along the line joining the charges; like charges repel, opposite charges attract."
+          },
+          {
+            "ru": "Подставляем значения: {substitution}.",
+            "uk": "Підставляємо значення: {substitution}.",
+            "en": "Substitute the values: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.field_strength",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "На заряд {q} в поле действует сила {F}. Напряжённость показывает, с какой силой поле подействовало бы на единичный заряд.",
+          "uk": "На заряд {q} у полі діє сила {F}. Напруженість показує, з якою силою поле подіяло б на одиничний заряд.",
+          "en": "A charge {q} in the field feels force {F}. Field strength shows the force the field would exert on a unit charge."
+        },
+        "why": {
+          "ru": "Напряжённость — это сила, делённая на величину заряда: E = F/q.",
+          "uk": "Напруженість — це сила, поділена на величину заряду: E = F/q.",
+          "en": "Field strength is force divided by charge magnitude: E = F/q."
+        }
+      },
+      "title": {
+        "ru": "Напряжённость электрического поля",
+        "uk": "Напруженість електричного поля",
+        "en": "Electric field strength"
+      },
+      "short": {
+        "ru": "Напряжённость поля: E = F/q.",
+        "uk": "Напруженість поля: E = F/q.",
+        "en": "Field strength: E = F/q."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим напряжённость: {result_symbol} = {F}/{q}.",
+          "uk": "Знаходимо напруженість: {result_symbol} = {F}/{q}.",
+          "en": "Find the field strength: {result_symbol} = {F}/{q}."
+        },
+        "why": {
+          "ru": "Сила в каждой точке поля пропорциональна заряду, поэтому отношение F/q уже не зависит от заряда и само характеризует поле.",
+          "uk": "Сила в кожній точці поля пропорційна заряду, тому відношення F/q вже не залежить від заряду й саме характеризує поле.",
+          "en": "The force at each point is proportional to the charge, so F/q no longer depends on the charge and characterizes the field itself."
+        },
+        "formula": "E = F / q",
+        "substitution": "{F} / {q} = {result_value}",
+        "result": {
+          "ru": "Напряжённость поля равна {result_value} (в единицах СИ — Н/Кл, или В/м).",
+          "uk": "Напруженість поля дорівнює {result_value} (в одиницях СІ — Н/Кл, або В/м).",
+          "en": "The field strength is {result_value} (SI units — N/C or V/m)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, зачем делить силу на заряд.",
+          "uk": "Розберемо, навіщо ділити силу на заряд.",
+          "en": "Let us see why we divide force by charge."
+        },
+        "micro_steps": [
+          {
+            "ru": "Чем больше пробный заряд, тем больше сила — значит сила сама по себе не описывает поле.",
+            "uk": "Чим більший пробний заряд, тим більша сила — отже сила сама по собі не описує поле.",
+            "en": "The larger the test charge, the larger the force — so force alone does not describe the field."
+          },
+          {
+            "ru": "Делим силу на заряд — получаем величину, зависящую только от поля.",
+            "uk": "Ділимо силу на заряд — отримуємо величину, що залежить лише від поля.",
+            "en": "Divide force by charge — the result depends only on the field."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.electric_field_work",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Заряд {q} перемещается между точками с разностью потенциалов {U}. Электрическое поле при этом совершает работу — чем больше заряд и напряжение, тем она больше.",
+          "uk": "Заряд {q} переміщується між точками з різницею потенціалів {U}. Електричне поле при цьому виконує роботу — чим більші заряд і напруга, тим вона більша.",
+          "en": "A charge {q} moves between points with potential difference {U}. The field does work — larger charge and voltage give more work."
+        },
+        "why": {
+          "ru": "Напряжение — это работа поля по переносу единичного заряда, поэтому для заряда q работа W = q·U.",
+          "uk": "Напруга — це робота поля з перенесення одиничного заряду, тому для заряду q робота W = q·U.",
+          "en": "Voltage is the work done by the field on a unit charge, so for charge q the work is W = q·U."
+        }
+      },
+      "title": {
+        "ru": "Работа электрического поля по переносу заряда",
+        "uk": "Робота електричного поля з перенесення заряду",
+        "en": "Work of the electric field on a charge"
+      },
+      "short": {
+        "ru": "Работа поля: W = q·U.",
+        "uk": "Робота поля: W = q·U.",
+        "en": "Field work: W = q·U."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим работу поля: {result_symbol} = {q}·{U}.",
+          "uk": "Знаходимо роботу поля: {result_symbol} = {q}·{U}.",
+          "en": "Find the field work: {result_symbol} = {q}·{U}."
+        },
+        "why": {
+          "ru": "Напряжение U — работа поля по перемещению заряда 1 Кл. Для заряда q работа во столько же раз больше.",
+          "uk": "Напруга U — робота поля з переміщення заряду 1 Кл. Для заряду q робота у стільки ж разів більша.",
+          "en": "Voltage U is the field's work on a 1 C charge. For charge q the work is that many times larger."
+        },
+        "formula": "W = q * U",
+        "substitution": "{q} * {U} = {result_value}",
+        "result": {
+          "ru": "Работа поля равна {result_value} (в единицах СИ — Дж).",
+          "uk": "Робота поля дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The field work is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём связь напряжения и работы.",
+          "uk": "Розберемо зв'язок напруги й роботи.",
+          "en": "Let us see how voltage and work are connected."
+        },
+        "micro_steps": [
+          {
+            "ru": "Напряжение измеряют в вольтах: 1 В = 1 Дж/Кл.",
+            "uk": "Напругу вимірюють у вольтах: 1 В = 1 Дж/Кл.",
+            "en": "Voltage is measured in volts: 1 V = 1 J/C."
+          },
+          {
+            "ru": "Умножая вольты на кулоны, получаем джоули работы.",
+            "uk": "Помножуючи вольти на кулони, отримуємо джоулі роботи.",
+            "en": "Multiplying volts by coulombs gives joules of work."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.capacitance_charge",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Конденсатор накопил заряд {q} при напряжении {U}. Электроёмкость показывает, сколько заряда он накапливает на каждый вольт.",
+          "uk": "Конденсатор накопичив заряд {q} за напруги {U}. Електроємність показує, скільки заряду він накопичує на кожен вольт.",
+          "en": "A capacitor stored charge {q} at voltage {U}. Capacitance shows how much charge it stores per volt."
+        },
+        "why": {
+          "ru": "Электроёмкость — отношение заряда к напряжению: C = q/U.",
+          "uk": "Електроємність — відношення заряду до напруги: C = q/U.",
+          "en": "Capacitance is charge over voltage: C = q/U."
+        }
+      },
+      "title": {
+        "ru": "Электроёмкость конденсатора через заряд и напряжение",
+        "uk": "Електроємність конденсатора через заряд і напругу",
+        "en": "Capacitance from charge and voltage"
+      },
+      "short": {
+        "ru": "Электроёмкость: C = q/U.",
+        "uk": "Електроємність: C = q/U.",
+        "en": "Capacitance: C = q/U."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим электроёмкость: {result_symbol} = {q}/{U}.",
+          "uk": "Знаходимо електроємність: {result_symbol} = {q}/{U}.",
+          "en": "Find the capacitance: {result_symbol} = {q}/{U}."
+        },
+        "why": {
+          "ru": "Для данного конденсатора заряд прямо пропорционален напряжению, а коэффициент пропорциональности — его ёмкость.",
+          "uk": "Для даного конденсатора заряд прямо пропорційний напрузі, а коефіцієнт пропорційності — його ємність.",
+          "en": "For a given capacitor the charge is proportional to voltage, and the proportionality factor is its capacitance."
+        },
+        "formula": "C = q / U",
+        "substitution": "{q} / {U} = {result_value}",
+        "result": {
+          "ru": "Электроёмкость равна {result_value} (в единицах СИ — Ф).",
+          "uk": "Електроємність дорівнює {result_value} (в одиницях СІ — Ф).",
+          "en": "The capacitance is {result_value} (SI units — F)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, что означает один фарад.",
+          "uk": "Розберемо, що означає один фарад.",
+          "en": "Let us see what one farad means."
+        },
+        "micro_steps": [
+          {
+            "ru": "1 Ф — это ёмкость, при которой 1 Кл даёт напряжение 1 В.",
+            "uk": "1 Ф — це ємність, за якої 1 Кл дає напругу 1 В.",
+            "en": "1 F is the capacitance where 1 C gives 1 V."
+          },
+          {
+            "ru": "Фарад — большая единица, поэтому на практике встречаются мкФ и пФ.",
+            "uk": "Фарад — велика одиниця, тому на практиці трапляються мкФ і пФ.",
+            "en": "The farad is large, so microfarads and picofarads are common in practice."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.flat_capacitor_capacitance",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Плоский конденсатор — две пластины площадью {S} на расстоянии {d} с диэлектриком проницаемостью {eps}. Его ёмкость тем больше, чем больше площадь и проницаемость и чем меньше зазор.",
+          "uk": "Плоский конденсатор — дві пластини площею {S} на відстані {d} з діелектриком проникністю {eps}. Його ємність тим більша, чим більші площа й проникність і чим менший зазор.",
+          "en": "A flat capacitor is two plates of area {S} separated by {d} with a dielectric of permittivity {eps}. Larger area and permittivity, smaller gap — more capacitance."
+        },
+        "why": {
+          "ru": "Ёмкость плоского конденсатора: C = ε·ε₀·S/d. Диэлектрик ослабляет поле между обкладками, позволяя накопить больше заряда при том же напряжении.",
+          "uk": "Ємність плоского конденсатора: C = ε·ε₀·S/d. Діелектрик послаблює поле між обкладками, дозволяючи накопичити більше заряду за тієї ж напруги.",
+          "en": "Capacitance of a flat capacitor: C = ε·ε₀·S/d. The dielectric weakens the field between the plates, allowing more charge at the same voltage."
+        }
+      },
+      "title": {
+        "ru": "Электроёмкость плоского конденсатора",
+        "uk": "Електроємність плоского конденсатора",
+        "en": "Capacitance of a flat capacitor"
+      },
+      "short": {
+        "ru": "Ёмкость плоского конденсатора: C = ε·ε₀·S/d.",
+        "uk": "Ємність плоского конденсатора: C = ε·ε₀·S/d.",
+        "en": "Flat capacitor capacitance: C = ε·ε₀·S/d."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим ёмкость: {result_symbol} = {eps}·{eps0}·{S}/{d}.",
+          "uk": "Знаходимо ємність: {result_symbol} = {eps}·{eps0}·{S}/{d}.",
+          "en": "Find the capacitance: {result_symbol} = {eps}·{eps0}·{S}/{d}."
+        },
+        "why": {
+          "ru": "Заряд на обкладках пропорционален площади пластин и поверхностной плотности заряда, а она — напряжённости поля, которая пропорциональна ε₀·ε·U/d.",
+          "uk": "Заряд на обкладках пропорційний площі пластин і поверхневій густині заряду, а вона — напруженості поля, яка пропорційна ε₀·ε·U/d.",
+          "en": "Charge on the plates is proportional to plate area and surface charge density, which follows field strength proportional to ε₀·ε·U/d."
+        },
+        "formula": "C = eps * eps0 * S / d",
+        "substitution": "{eps} * {eps0} * {S} / {d} = {result_value}",
+        "result": {
+          "ru": "Ёмкость конденсатора равна {result_value} (в единицах СИ — Ф).",
+          "uk": "Ємність конденсатора дорівнює {result_value} (в одиницях СІ — Ф).",
+          "en": "The capacitor capacitance is {result_value} (SI units — F)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём каждую величину в формуле.",
+          "uk": "Розберемо кожну величину у формулі.",
+          "en": "Let us go through each quantity in the formula."
+        },
+        "micro_steps": [
+          {
+            "ru": "ε₀ ≈ 8.85·10⁻¹² Ф/м — электрическая постоянная, ε — относительная проницаемость диэлектрика (у воздуха ≈ 1).",
+            "uk": "ε₀ ≈ 8.85·10⁻¹² Ф/м — електрична стала, ε — відносна проникність діелектрика (у повітря ≈ 1).",
+            "en": "ε₀ ≈ 8.85·10⁻¹² F/m is the electric constant, ε is the dielectric permittivity (≈ 1 for air)."
+          },
+          {
+            "ru": "Площадь S увеличивает ёмкость, зазор d — уменьшает.",
+            "uk": "Площа S збільшує ємність, зазор d — зменшує.",
+            "en": "Area S raises capacitance, gap d lowers it."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.capacitor_energy",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Заряженный конденсатор ёмкостью {C} при напряжении {U} хранит энергию электрического поля — её можно вернуть при разрядке.",
+          "uk": "Заряджений конденсатор ємністю {C} за напруги {U} зберігає енергію електричного поля — її можна повернути під час розрядки.",
+          "en": "A charged capacitor of capacitance {C} at voltage {U} stores electric field energy — it can be returned on discharge."
+        },
+        "why": {
+          "ru": "При зарядке напряжение растёт от нуля до U, поэтому средняя работа на единицу заряда — U/2. Умножая на заряд C·U, получаем W = C·U²/2.",
+          "uk": "Під час заряджання напруга зростає від нуля до U, тому середня робота на одиницю заряду — U/2. Помножуючи на заряд C·U, отримуємо W = C·U²/2.",
+          "en": "While charging, voltage rises from zero to U, so the average work per unit charge is U/2. Multiplying by charge C·U gives W = C·U²/2."
+        }
+      },
+      "title": {
+        "ru": "Энергия заряженного конденсатора",
+        "uk": "Енергія зарядженого конденсатора",
+        "en": "Energy of a charged capacitor"
+      },
+      "short": {
+        "ru": "Энергия конденсатора: W = C·U²/2.",
+        "uk": "Енергія конденсатора: W = C·U²/2.",
+        "en": "Capacitor energy: W = C·U²/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим энергию: {result_symbol} = {C}·{U}²/2.",
+          "uk": "Знаходимо енергію: {result_symbol} = {C}·{U}²/2.",
+          "en": "Find the energy: {result_symbol} = {C}·{U}²/2."
+        },
+        "why": {
+          "ru": "Работа зарядки идёт на создание электрического поля между обкладками; для конденсатора она равна половине произведения ёмкости на квадрат напряжения.",
+          "uk": "Робота заряджання йде на створення електричного поля між обкладками; для конденсатора вона дорівнює половині добутку ємності на квадрат напруги.",
+          "en": "Charging work creates the electric field between the plates; for a capacitor it equals half the capacitance times voltage squared."
+        },
+        "formula": "W = C * U^2 / 2",
+        "substitution": "{C} * {U}^2 / 2 = {result_value}",
+        "result": {
+          "ru": "Энергия конденсатора равна {result_value} (в единицах СИ — Дж).",
+          "uk": "Енергія конденсатора дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The capacitor energy is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, откуда множитель 1/2.",
+          "uk": "Розберемо, звідки множник 1/2.",
+          "en": "Let us see where the factor 1/2 comes from."
+        },
+        "micro_steps": [
+          {
+            "ru": "В начале зарядки напряжение равно нулю, в конце — U.",
+            "uk": "На початку заряджання напруга дорівнює нулю, в кінці — U.",
+            "en": "At the start of charging the voltage is zero, at the end — U."
+          },
+          {
+            "ru": "Работа затрачивается постепенно, со средним напряжением U/2.",
+            "uk": "Робота витрачається поступово, із середньою напругою U/2.",
+            "en": "Work is spent gradually, at average voltage U/2."
+          },
+          {
+            "ru": "W = q·U/2 = (C·U)·(U/2) = C·U²/2. Подставляем: {substitution}.",
+            "uk": "W = q·U/2 = (C·U)·(U/2) = C·U²/2. Підставляємо: {substitution}.",
+            "en": "W = q·U/2 = (C·U)·(U/2) = C·U²/2. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.capacitors_parallel",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Два конденсатора {C1} и {C2} соединены параллельно — их обкладки подключены к одним и тем же точкам, поэтому ёмкости складываются.",
+          "uk": "Два конденсатори {C1} і {C2} з'єднані паралельно — їхні обкладки підключені до одних і тих самих точок, тому ємності додаються.",
+          "en": "Two capacitors {C1} and {C2} are connected in parallel — their plates share the same nodes, so capacitances add."
+        },
+        "why": {
+          "ru": "Напряжение на обоих одинаково, заряды складываются: q = q₁ + q₂ = (C₁ + C₂)·U, значит C = C₁ + C₂.",
+          "uk": "Напруга на обох однакова, заряди додаються: q = q₁ + q₂ = (C₁ + C₂)·U, отже C = C₁ + C₂.",
+          "en": "Both share the same voltage and charges add: q = q₁ + q₂ = (C₁ + C₂)·U, so C = C₁ + C₂."
+        }
+      },
+      "title": {
+        "ru": "Параллельное соединение конденсаторов",
+        "uk": "Паралельне з'єднання конденсаторів",
+        "en": "Parallel connection of capacitors"
+      },
+      "short": {
+        "ru": "Параллельное соединение: C = C₁ + C₂.",
+        "uk": "Паралельне з'єднання: C = C₁ + C₂.",
+        "en": "Parallel connection: C = C₁ + C₂."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим ёмкость: {result_symbol} = {C1} + {C2}.",
+          "uk": "Знаходимо ємність: {result_symbol} = {C1} + {C2}.",
+          "en": "Find the capacitance: {result_symbol} = {C1} + {C2}."
+        },
+        "why": {
+          "ru": "При параллельном соединении конденсаторы работают как один с большей площадью обкладок, поэтому их ёмкости складываются.",
+          "uk": "За паралельного з'єднання конденсатори працюють як один із більшою площею обкладок, тому їхні ємності додаються.",
+          "en": "In parallel the capacitors act as one with larger plate area, so capacitances add."
+        },
+        "formula": "C_par = C1 + C2",
+        "substitution": "{C1} + {C2} = {result_value}",
+        "result": {
+          "ru": "Ёмкость параллельного соединения равна {result_value} (в единицах СИ — Ф).",
+          "uk": "Ємність паралельного з'єднання дорівнює {result_value} (в одиницях СІ — Ф).",
+          "en": "The parallel connection capacitance is {result_value} (SI units — F)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему параллельно ёмкости складываются.",
+          "uk": "Розберемо, чому паралельно ємності додаються.",
+          "en": "Let us see why capacitances add in parallel."
+        },
+        "micro_steps": [
+          {
+            "ru": "Напряжение U на обоих конденсаторах одно и то же.",
+            "uk": "Напруга U на обох конденсаторах одна й та сама.",
+            "en": "The voltage U across both capacitors is the same."
+          },
+          {
+            "ru": "Заряды: q₁ = C₁·U и q₂ = C₂·U, а общий заряд q = q₁ + q₂.",
+            "uk": "Заряди: q₁ = C₁·U і q₂ = C₂·U, а загальний заряд q = q₁ + q₂.",
+            "en": "Charges: q₁ = C₁·U and q₂ = C₂·U, and the total charge is q = q₁ + q₂."
+          },
+          {
+            "ru": "Делим на U: C = C₁ + C₂. Подставляем: {substitution}.",
+            "uk": "Ділимо на U: C = C₁ + C₂. Підставляємо: {substitution}.",
+            "en": "Divide by U: C = C₁ + C₂. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.electrostatics.capacitors_series",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "angles": {
+        "plain": {
+          "ru": "Два конденсатора {C1} и {C2} соединены последовательно — заряды на них одинаковы, а напряжения складываются. Общая ёмкость меньше каждой из них.",
+          "uk": "Два конденсатори {C1} і {C2} з'єднані послідовно — заряди на них однакові, а напруги додаються. Загальна ємність менша за кожну з них.",
+          "en": "Two capacitors {C1} and {C2} are in series — their charges are equal and voltages add. The total capacitance is smaller than either."
+        },
+        "why": {
+          "ru": "Складываются обратные величины: 1/C = 1/C₁ + 1/C₂, откуда C = C₁·C₂/(C₁ + C₂).",
+          "uk": "Додаються обернені величини: 1/C = 1/C₁ + 1/C₂, звідки C = C₁·C₂/(C₁ + C₂).",
+          "en": "Reciprocals add: 1/C = 1/C₁ + 1/C₂, hence C = C₁·C₂/(C₁ + C₂)."
+        },
+        "reverse": {
+          "ru": "Из формулы можно найти и ёмкость одного из конденсаторов: C₁ = C·C₂/(C₂ − C). Для двух одинаковых C1 = C2 = 2C.",
+          "uk": "З формули можна знайти й ємність одного з конденсаторів: C₁ = C·C₂/(C₂ − C). Для двох однакових C1 = C2 = 2C.",
+          "en": "The formula also yields one capacitor: C₁ = C·C₂/(C₂ − C). For two equal ones, C1 = C2 = 2C."
+        }
+      },
+      "title": {
+        "ru": "Последовательное соединение конденсаторов",
+        "uk": "Послідовне з'єднання конденсаторів",
+        "en": "Series connection of capacitors"
+      },
+      "short": {
+        "ru": "Последовательное соединение: C = C₁·C₂/(C₁ + C₂).",
+        "uk": "Послідовне з'єднання: C = C₁·C₂/(C₁ + C₂).",
+        "en": "Series connection: C = C₁·C₂/(C₁ + C₂)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим ёмкость: {result_symbol} = {C1}·{C2}/({C1} + {C2}).",
+          "uk": "Знаходимо ємність: {result_symbol} = {C1}·{C2}/({C1} + {C2}).",
+          "en": "Find the capacitance: {result_symbol} = {C1}·{C2}/({C1} + {C2})."
+        },
+        "why": {
+          "ru": "При последовательном соединении одинаковый заряд q даёт напряжения q/C₁ и q/C₂; их сумма q/C равна q/C₁ + q/C₂.",
+          "uk": "За послідовного з'єднання однаковий заряд q дає напруги q/C₁ і q/C₂; їхня сума q/C дорівнює q/C₁ + q/C₂.",
+          "en": "In series the same charge q produces voltages q/C₁ and q/C₂; their sum q/C equals q/C₁ + q/C₂."
+        },
+        "formula": "C_series = C1 * C2 / (C1 + C2)",
+        "substitution": "{C1} * {C2} / ({C1} + {C2}) = {result_value}",
+        "result": {
+          "ru": "Ёмкость последовательного соединения равна {result_value} (в единицах СИ — Ф).",
+          "uk": "Ємність послідовного з'єднання дорівнює {result_value} (в одиницях СІ — Ф).",
+          "en": "The series connection capacitance is {result_value} (SI units — F)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему при последовательном соединении ёмкость уменьшается.",
+          "uk": "Розберемо, чому за послідовного з'єднання ємність зменшується.",
+          "en": "Let us see why series connection lowers the capacitance."
+        },
+        "micro_steps": [
+          {
+            "ru": "Через оба конденсатора проходит один и тот же заряд q.",
+            "uk": "Через обидва конденсатори проходить один і той самий заряд q.",
+            "en": "The same charge q passes through both capacitors."
+          },
+          {
+            "ru": "Напряжения складываются: U = q/C₁ + q/C₂.",
+            "uk": "Напруги додаються: U = q/C₁ + q/C₂.",
+            "en": "Voltages add: U = q/C₁ + q/C₂."
+          },
+          {
+            "ru": "Делим q на полное U и получаем C = C₁·C₂/(C₁ + C₂). Подставляем: {substitution}.",
+            "uk": "Ділимо q на повне U й отримуємо C = C₁·C₂/(C₁ + C₂). Підставляємо: {substitution}.",
+            "en": "Divide q by total U to get C = C₁·C₂/(C₁ + C₂). Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

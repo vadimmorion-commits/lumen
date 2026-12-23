@@ -39,7 +39,7 @@ const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 27] = [
+const TOPIC_ORDER: [&str; 31] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
@@ -58,6 +58,10 @@ const TOPIC_ORDER: [&str; 27] = [
     "work_energy",
     "thermal",
     "electricity",
+    "electrostatics",
+    "circuits",
+    "molecular_physics",
+    "thermodynamics",
     "optics",
     "mole",
     "solutions",
@@ -197,6 +201,18 @@ fn topic_label(topic: &str) -> JsonValue {
             json!({"ru": "Тепловые явления", "uk": "Теплові явища", "en": "Thermal phenomena"})
         }
         "electricity" => json!({"ru": "Электричество", "uk": "Електрика", "en": "Electricity"}),
+        "electrostatics" => json!({"ru": "Электростатика", "uk": "Електростатика", "en": "Electrostatics"}),
+        "circuits" => json!({"ru": "Электрические цепи", "uk": "Електричні кола", "en": "Electric circuits"}),
+        "molecular_physics" => json!({
+            "ru": "Молекулярная физика",
+            "uk": "Молекулярна фізика",
+            "en": "Molecular physics"
+        }),
+        "thermodynamics" => json!({
+            "ru": "Термодинамика",
+            "uk": "Термодинаміка",
+            "en": "Thermodynamics"
+        }),
         "optics" => json!({"ru": "Оптика", "uk": "Оптика", "en": "Optics"}),
         "magnetism" => json!({"ru": "Магнетизм", "uk": "Магнетизм", "en": "Magnetism"}),
         "waves" => json!({"ru": "Волны", "uk": "Хвилі", "en": "Waves"}),
@@ -1502,14 +1518,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 46);
+        assert_eq!(packages.len(), 50);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 353);
+        assert_eq!(total, 381);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

@@ -1,0 +1,167 @@
+{
+  "package_id": "physics.thermodynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermodynamics",
+  "source": "LUMEN physics wave 11",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.thermodynamics.first_law_heat",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Первый закон термодинамики: количество теплоты",
+      "description": "Количество теплоты, переданное газу, идёт на изменение его внутренней энергии и на работу против внешних сил: Q = ΔU + A.",
+      "inputs": [
+        {"symbol": "dU", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Изменение внутренней энергии"},
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа газа"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Количество теплоты"}
+      ],
+      "expression": "Q = dU + A",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["dU = Q - A", "A = Q - dU"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermodynamics.first_law_heat",
+      "explanation_data": {"formula": "Q = dU + A"},
+      "golden_examples": [
+        {"name": "ΔU = 300 Дж, A = 200 Дж", "inputs": {"dU": 300, "A": 200}, "expected": {"Q": 500}},
+        {"name": "ΔU = 150 Дж, A = 50 Дж", "inputs": {"dU": 150, "A": 50}, "expected": {"Q": 200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermodynamics.gas_work",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Работа газа при изобарном расширении",
+      "description": "При постоянном давлении газ совершает работу A = p·ΔV.",
+      "inputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"},
+        {"symbol": "dV", "type": "scalar", "dimension": "length^3", "description": "Изменение объёма"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа газа"}
+      ],
+      "expression": "A = p * dV",
+      "preconditions": ["p > 0", "dV > 0"],
+      "constraints": ["p != 0", "dV != 0"],
+      "inverse_forms": ["p = A / dV", "dV = A / p"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermodynamics.gas_work",
+      "explanation_data": {"formula": "A = p * dV"},
+      "golden_examples": [
+        {"name": "p = 200 000 Па, ΔV = 0.01 м³", "inputs": {"p": 200000, "dV": "0.01"}, "expected": {"A": 2000}},
+        {"name": "p = 100 000 Па, ΔV = 0.002 м³", "inputs": {"p": 100000, "dV": "0.002"}, "expected": {"A": 200}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermodynamics.heat_engine_efficiency",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "КПД теплового двигателя",
+      "description": "КПД теплового двигателя равен отношению полезной работы к полученной теплоте: η = (Q₁ − Q₂)/Q₁.",
+      "inputs": [
+        {"symbol": "Q1", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Теплота, полученная от нагревателя"},
+        {"symbol": "Q2", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Теплота, отданная холодильнику"}
+      ],
+      "outputs": [
+        {"symbol": "eta", "type": "scalar", "dimension": "1", "description": "КПД теплового двигателя"}
+      ],
+      "expression": "eta = (Q1 - Q2) / Q1",
+      "preconditions": ["Q1 > 0", "Q2 > 0"],
+      "constraints": ["Q1 != 0"],
+      "inverse_forms": ["Q2 = Q1 * (1 - eta)", "Q1 = Q2 / (1 - eta)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermodynamics.heat_engine_efficiency",
+      "explanation_data": {"formula": "eta = (Q1 - Q2) / Q1"},
+      "golden_examples": [
+        {"name": "Q₁ = 1000 Дж, Q₂ = 400 Дж", "inputs": {"Q1": 1000, "Q2": 400}, "expected": {"eta": "0.6"}},
+        {"name": "Q₁ = 500 Дж, Q₂ = 300 Дж", "inputs": {"Q1": 500, "Q2": 300}, "expected": {"eta": "0.4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermodynamics.carnot_efficiency",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "КПД идеальной тепловой машины (Карно)",
+      "description": "Максимальный КПД тепловой машины зависит только от температур нагревателя и холодильника: η = (T₁ − T₂)/T₁.",
+      "inputs": [
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Температура нагревателя"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Температура холодильника"}
+      ],
+      "outputs": [
+        {"symbol": "eta", "type": "scalar", "dimension": "1", "description": "КПД идеальной тепловой машины"}
+      ],
+      "expression": "eta = (T1 - T2) / T1",
+      "preconditions": ["T1 > 0", "T2 > 0"],
+      "constraints": ["T1 != 0"],
+      "inverse_forms": ["T2 = T1 * (1 - eta)", "T1 = T2 / (1 - eta)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermodynamics.carnot_efficiency",
+      "explanation_data": {"formula": "eta = (T1 - T2) / T1"},
+      "golden_examples": [
+        {"name": "T₁ = 500 К, T₂ = 300 К", "inputs": {"T1": 500, "T2": 300}, "expected": {"eta": "0.4"}},
+        {"name": "T₁ = 600 К, T₂ = 450 К", "inputs": {"T1": 600, "T2": 450}, "expected": {"eta": "0.25"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.thermodynamics.entropy_change",
+      "version": 1,
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Изменение энтропии при передаче теплоты",
+      "description": "При обратимом процессе изменение энтропии равно отношению переданной теплоты к температуре: ΔS = Q/T.",
+      "inputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Переданная теплота"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "dS", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Изменение энтропии"}
+      ],
+      "expression": "dS = Q / T",
+      "preconditions": ["Q > 0", "T > 0"],
+      "constraints": ["T != 0"],
+      "inverse_forms": ["Q = dS * T", "T = Q / dS"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.thermodynamics.entropy_change",
+      "explanation_data": {"formula": "dS = Q / T"},
+      "golden_examples": [
+        {"name": "Q = 600 Дж, T = 300 К", "inputs": {"Q": 600, "T": 300}, "expected": {"dS": 2}},
+        {"name": "Q = 1000 Дж, T = 400 К", "inputs": {"Q": 1000, "T": 400}, "expected": {"dS": "2.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

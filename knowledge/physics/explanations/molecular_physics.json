@@ -1,0 +1,665 @@
+{
+  "package_id": "physics.molecular_physics.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "molecular_physics",
+  "source": "LUMEN physics wave 11 explanations",
+  "templates": [
+    {
+      "key": "physics.molecular_physics.particle_count",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "У нас есть {nu} моль вещества. В каждом моле — постоянная Авогадро молекул, поэтому всего молекул во столько раз больше, чем молей.",
+          "uk": "Маємо {nu} моль речовини. У кожному молі — стала Авогадро молекул, тому всього молекул у стільки разів більше, ніж молів.",
+          "en": "We have {nu} moles of substance. Each mole holds Avogadro's number of molecules, so the total number of molecules is that many times larger."
+        },
+        "why": {
+          "ru": "Количество вещества — это число молей, а один моль содержит N_A частиц. Значит N = ν·N_A.",
+          "uk": "Кількість речовини — це число молів, а один моль містить N_A частинок. Отже N = ν·N_A.",
+          "en": "Amount of substance counts moles, and one mole contains N_A particles. Hence N = ν·N_A."
+        }
+      },
+      "title": {
+        "ru": "Число молекул через количество вещества",
+        "uk": "Число молекул через кількість речовини",
+        "en": "Number of molecules from amount of substance"
+      },
+      "short": {
+        "ru": "Число молекул равно количеству вещества, умноженному на постоянную Авогадро: N = ν·N_A.",
+        "uk": "Число молекул дорівнює кількості речовини, помноженій на сталу Авогадро: N = ν·N_A.",
+        "en": "The number of molecules is the amount of substance times Avogadro's number: N = ν·N_A."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим число молекул: {result_symbol} = {nu}·{N_A}.",
+          "uk": "Знаходимо число молекул: {result_symbol} = {nu}·{N_A}.",
+          "en": "Find the number of molecules: {result_symbol} = {nu}·{N_A}."
+        },
+        "why": {
+          "ru": "В одном моле любого вещества содержится N_A ≈ 6·10²³ частиц, поэтому число молекул прямо пропорционально количеству вещества.",
+          "uk": "В одному молі будь-якої речовини міститься N_A ≈ 6·10²³ частинок, тому число молекул прямо пропорційне кількості речовини.",
+          "en": "One mole of any substance contains N_A ≈ 6·10²³ particles, so the number of molecules is proportional to the amount of substance."
+        },
+        "formula": "N = nu * N_A",
+        "substitution": "{nu} * {N_A} = {result_value}",
+        "result": {
+          "ru": "Число молекул равно {result_value}.",
+          "uk": "Число молекул дорівнює {result_value}.",
+          "en": "The number of molecules is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, откуда берётся постоянная Авогадро.",
+          "uk": "Розберемо, звідки береться стала Авогадро.",
+          "en": "Let us see where Avogadro's number comes from."
+        },
+        "micro_steps": [
+          {
+            "ru": "Моль — это порция вещества, в которой столько же частиц, сколько атомов в 12 г углерода-12.",
+            "uk": "Моль — це порція речовини, у якій стільки ж частинок, скільки атомів у 12 г вуглецю-12.",
+            "en": "A mole is the portion of substance containing as many particles as there are atoms in 12 g of carbon-12."
+          },
+          {
+            "ru": "Это число и есть постоянная Авогадро: N_A ≈ 6.02·10²³ 1/моль.",
+            "uk": "Це число й є стала Авогадро: N_A ≈ 6.02·10²³ 1/моль.",
+            "en": "That number is Avogadro's constant: N_A ≈ 6.02·10²³ 1/mol."
+          },
+          {
+            "ru": "Умножаем число молей на число частиц в одном моле: {substitution}.",
+            "uk": "Множимо число молів на число частинок в одному молі: {substitution}.",
+            "en": "Multiply moles by particles per mole: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.molecule_mass",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "Один моль вещества весит {M}. Если разделить эту массу на число молекул в моле, получим массу одной молекулы.",
+          "uk": "Один моль речовини важить {M}. Якщо поділити цю масу на число молекул у молі, отримаємо масу однієї молекули.",
+          "en": "One mole of the substance has mass {M}. Dividing that mass by the number of molecules in a mole gives the mass of one molecule."
+        },
+        "why": {
+          "ru": "Молярная масса — это масса N_A молекул, значит масса одной молекулы m₀ = M/N_A.",
+          "uk": "Молярна маса — це маса N_A молекул, отже маса однієї молекули m₀ = M/N_A.",
+          "en": "Molar mass is the mass of N_A molecules, so the mass of one molecule is m₀ = M/N_A."
+        }
+      },
+      "title": {
+        "ru": "Масса одной молекулы",
+        "uk": "Маса однієї молекули",
+        "en": "Mass of one molecule"
+      },
+      "short": {
+        "ru": "Масса молекулы равна молярной массе, делённой на постоянную Авогадро: m₀ = M/N_A.",
+        "uk": "Маса молекули дорівнює молярній масі, поділеній на сталу Авогадро: m₀ = M/N_A.",
+        "en": "The mass of a molecule is molar mass divided by Avogadro's number: m₀ = M/N_A."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим массу одной молекулы: {result_symbol} = {M}/{N_A}.",
+          "uk": "Знаходимо масу однієї молекули: {result_symbol} = {M}/{N_A}.",
+          "en": "Find the mass of one molecule: {result_symbol} = {M}/{N_A}."
+        },
+        "why": {
+          "ru": "Молярная масса равна массе N_A молекул, поэтому масса одной молекулы в N_A раз меньше.",
+          "uk": "Молярна маса дорівнює масі N_A молекул, тому маса однієї молекули в N_A разів менша.",
+          "en": "Molar mass equals the mass of N_A molecules, so one molecule's mass is N_A times smaller."
+        },
+        "formula": "m0 = M / N_A",
+        "substitution": "{M} / {N_A} = {result_value}",
+        "result": {
+          "ru": "Масса одной молекулы равна {result_value} (в единицах СИ — кг).",
+          "uk": "Маса однієї молекули дорівнює {result_value} (в одиницях СІ — кг).",
+          "en": "The mass of one molecule is {result_value} (SI units — kg)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём связь молярной массы и массы молекулы.",
+          "uk": "Розберемо зв'язок молярної маси й маси молекули.",
+          "en": "Let us see how molar mass and molecule mass are related."
+        },
+        "micro_steps": [
+          {
+            "ru": "Молярная масса M — масса одного моля вещества, то есть N_A молекул.",
+            "uk": "Молярна маса M — маса одного моля речовини, тобто N_A молекул.",
+            "en": "Molar mass M is the mass of one mole, that is, of N_A molecules."
+          },
+          {
+            "ru": "Делим массу моля на число молекул: {substitution}.",
+            "uk": "Ділимо масу моля на число молекул: {substitution}.",
+            "en": "Divide the molar mass by the number of molecules: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.ideal_gas_pressure",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "В газе {n} молекул в каждом кубометре, и каждая молекула при температуре {T} бьёт по стенке с энергией порядка k·T. Чем гуще и горячее газ, тем выше давление.",
+          "uk": "У газі {n} молекул у кожному кубометрі, і кожна молекула за температури {T} б'є по стінці з енергією порядку k·T. Чим густіший і гарячіший газ, тим вищий тиск.",
+          "en": "The gas holds {n} molecules per cubic metre, and each molecule at temperature {T} hits the wall with energy of order k·T. Denser and hotter means higher pressure."
+        },
+        "why": {
+          "ru": "Давление создаётся ударами молекул о стенку. Основное уравнение МКТ связывает его с концентрацией и температурой: p = n·k·T.",
+          "uk": "Тиск створюється ударами молекул об стінку. Основне рівняння МКТ пов'язує його з концентрацією й температурою: p = n·k·T.",
+          "en": "Pressure comes from molecules striking the wall. The basic kinetic theory equation links it to concentration and temperature: p = n·k·T."
+        },
+        "dimension": {
+          "ru": "Проверим единицы: концентрация [1/м³] · постоянная Больцмана [Дж/К] · температура [К] = Дж/м³ = Н/м² = Па.",
+          "uk": "Перевіримо одиниці: концентрація [1/м³] · стала Больцмана [Дж/К] · температура [К] = Дж/м³ = Н/м² = Па.",
+          "en": "Check units: concentration [1/m³] · Boltzmann constant [J/K] · temperature [K] = J/m³ = N/m² = Pa."
+        }
+      },
+      "title": {
+        "ru": "Давление идеального газа через концентрацию",
+        "uk": "Тиск ідеального газу через концентрацію",
+        "en": "Ideal gas pressure from concentration"
+      },
+      "short": {
+        "ru": "Давление равно концентрации молекул, умноженной на постоянную Больцмана и температуру: p = n·k·T.",
+        "uk": "Тиск дорівнює концентрації молекул, помноженій на сталу Больцмана й температуру: p = n·k·T.",
+        "en": "Pressure equals concentration times Boltzmann's constant times temperature: p = n·k·T."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим давление газа: {result_symbol} = {n}·{k}·{T}.",
+          "uk": "Знаходимо тиск газу: {result_symbol} = {n}·{k}·{T}.",
+          "en": "Find the gas pressure: {result_symbol} = {n}·{k}·{T}."
+        },
+        "why": {
+          "ru": "Основное уравнение МКТ: p = n·k·T. Оно следует из того, что средняя кинетическая энергия молекулы пропорциональна температуре, а давление пропорционально концентрации и этой энергии.",
+          "uk": "Основне рівняння МКТ: p = n·k·T. Воно випливає з того, що середня кінетична енергія молекули пропорційна температурі, а тиск пропорційний концентрації та цій енергії.",
+          "en": "Basic kinetic theory equation: p = n·k·T. It follows because a molecule's mean kinetic energy is proportional to temperature and pressure is proportional to concentration and that energy."
+        },
+        "formula": "p = n * k * T",
+        "substitution": "{n} * {k} * {T} = {result_value}",
+        "result": {
+          "ru": "Давление газа равно {result_value} (в единицах СИ — Па).",
+          "uk": "Тиск газу дорівнює {result_value} (в одиницях СІ — Па).",
+          "en": "The gas pressure is {result_value} (SI units — Pa)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему давление зависит именно от концентрации, а не от общего числа молекул.",
+          "uk": "Розберемо, чому тиск залежить саме від концентрації, а не від загального числа молекул.",
+          "en": "Let us see why pressure depends on concentration rather than total number of molecules."
+        },
+        "micro_steps": [
+          {
+            "ru": "Каждая молекула переносит импульс при ударе о стенку; за единицу времени ударов тем больше, чем больше молекул в единице объёма.",
+            "uk": "Кожна молекула переносить імпульс під час удару об стінку; за одиницю часу ударів тим більше, чим більше молекул в одиниці об'єму.",
+            "en": "Each molecule carries momentum when it hits the wall; the more molecules per unit volume, the more hits per unit time."
+          },
+          {
+            "ru": "Чем выше температура, тем быстрее движутся молекулы и тем сильнее каждый удар.",
+            "uk": "Чим вища температура, тим швидше рухаються молекули й тим сильніший кожен удар.",
+            "en": "The higher the temperature, the faster the molecules move and the harder each hit."
+          },
+          {
+            "ru": "Итог: p пропорционально n и T с коэффициентом k — постоянной Больцмана.",
+            "uk": "Підсумок: p пропорційне n і T з коефіцієнтом k — сталою Больцмана.",
+            "en": "Result: p is proportional to n and T, with k — Boltzmann's constant — as the coefficient."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.average_kinetic_energy",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "При температуре {T} молекула в среднем обладает энергией теплового движения порядка k·T. Для поступательного движения в трёх направлениях это ровно (3/2)·k·T.",
+          "uk": "За температури {T} молекула в середньому має енергію теплового руху порядку k·T. Для поступального руху в трьох напрямках це рівно (3/2)·k·T.",
+          "en": "At temperature {T} a molecule has mean thermal energy of order k·T. For motion in three directions it is exactly (3/2)·k·T."
+        },
+        "why": {
+          "ru": "Температура — мера средней кинетической энергии теплового движения молекул. По теории, на каждую степень свободы приходится (1/2)·k·T, у молекулы три степени свободы поступательного движения.",
+          "uk": "Температура — міра середньої кінетичної енергії теплового руху молекул. За теорією, на кожний ступінь вільності припадає (1/2)·k·T, у молекули три ступені вільності поступального руху.",
+          "en": "Temperature measures the mean kinetic energy of thermal motion. Theory gives (1/2)·k·T per degree of freedom, and a molecule has three translational degrees of freedom."
+        }
+      },
+      "title": {
+        "ru": "Средняя кинетическая энергия молекулы",
+        "uk": "Середня кінетична енергія молекули",
+        "en": "Average kinetic energy of a molecule"
+      },
+      "short": {
+        "ru": "Средняя кинетическая энергия поступательного движения молекулы: E = (3/2)·k·T.",
+        "uk": "Середня кінетична енергія поступального руху молекули: E = (3/2)·k·T.",
+        "en": "Mean translational kinetic energy of a molecule: E = (3/2)·k·T."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим среднюю кинетическую энергию молекулы: {result_symbol} = 3·{k}·{T}/2.",
+          "uk": "Знаходимо середню кінетичну енергію молекули: {result_symbol} = 3·{k}·{T}/2.",
+          "en": "Find the mean kinetic energy of a molecule: {result_symbol} = 3·{k}·{T}/2."
+        },
+        "why": {
+          "ru": "Молекула идеального газа движется по трём независимым направлениям, на каждое из которых в среднем приходится (1/2)·k·T энергии.",
+          "uk": "Молекула ідеального газу рухається за трьома незалежними напрямками, на кожен з яких у середньому припадає (1/2)·k·T енергії.",
+          "en": "An ideal gas molecule moves along three independent directions, each carrying (1/2)·k·T of energy on average."
+        },
+        "formula": "E = 3 * k * T / 2",
+        "substitution": "3 * {k} * {T} / 2 = {result_value}",
+        "result": {
+          "ru": "Средняя кинетическая энергия молекулы равна {result_value} (в единицах СИ — Дж).",
+          "uk": "Середня кінетична енергія молекули дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The mean kinetic energy of a molecule is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему в формуле именно 3/2.",
+          "uk": "Розберемо, чому у формулі саме 3/2.",
+          "en": "Let us see why the factor is 3/2."
+        },
+        "micro_steps": [
+          {
+            "ru": "Молекула может двигаться вдоль трёх осей — три степени свободы.",
+            "uk": "Молекула може рухатися вздовж трьох осей — три ступені вільності.",
+            "en": "A molecule can move along three axes — three degrees of freedom."
+          },
+          {
+            "ru": "На каждую степень свободы в среднем приходится (1/2)·k·T.",
+            "uk": "На кожний ступінь вільності в середньому припадає (1/2)·k·T.",
+            "en": "Each degree of freedom carries (1/2)·k·T on average."
+          },
+          {
+            "ru": "Складываем три вклада: 3·(1/2)·k·T, подставляем: {substitution}.",
+            "uk": "Додаємо три внески: 3·(1/2)·k·T, підставляємо: {substitution}.",
+            "en": "Add the three contributions: 3·(1/2)·k·T, substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.rms_speed",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "Молекулы газа летают с самыми разными скоростями, но средняя квадратичная скорость зависит только от температуры и массы молекулы. При {T} и массе {m} она равна v.",
+          "uk": "Молекули газу літають з найрізноманітнішими швидкостями, але середня квадратична швидкість залежить лише від температури й маси молекули. За {T} і маси {m} вона дорівнює v.",
+          "en": "Gas molecules fly at many speeds, but the root-mean-square speed depends only on temperature and molecular mass. At {T} and mass {m} it equals v."
+        },
+        "why": {
+          "ru": "Средняя кинетическая энергия молекулы E = (3/2)·k·T, а из механики E = m·v²/2. Приравнивая их, получаем v = √(3kT/m).",
+          "uk": "Середня кінетична енергія молекули E = (3/2)·k·T, а з механіки E = m·v²/2. Прирівнюючи їх, отримуємо v = √(3kT/m).",
+          "en": "A molecule's mean kinetic energy is E = (3/2)·k·T, while mechanics gives E = m·v²/2. Equating them yields v = √(3kT/m)."
+        }
+      },
+      "title": {
+        "ru": "Средняя квадратичная скорость молекул",
+        "uk": "Середня квадратична швидкість молекул",
+        "en": "Root-mean-square speed of molecules"
+      },
+      "short": {
+        "ru": "Средняя квадратичная скорость молекул: v = √(3·k·T/m).",
+        "uk": "Середня квадратична швидкість молекул: v = √(3·k·T/m).",
+        "en": "Root-mean-square speed of molecules: v = √(3·k·T/m)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим среднюю квадратичную скорость: {result_symbol} = √(3·{k}·{T}/{m}).",
+          "uk": "Знаходимо середню квадратичну швидкість: {result_symbol} = √(3·{k}·{T}/{m}).",
+          "en": "Find the root-mean-square speed: {result_symbol} = √(3·{k}·{T}/{m})."
+        },
+        "why": {
+          "ru": "Приравниваем среднюю кинетическую энергию молекулы из МКТ к обычной кинетической энергии m·v²/2 и выражаем скорость.",
+          "uk": "Прирівнюємо середню кінетичну енергію молекули з МКТ до звичайної кінетичної енергії m·v²/2 і виражаємо швидкість.",
+          "en": "Equate the kinetic-theory mean energy to the usual kinetic energy m·v²/2 and solve for speed."
+        },
+        "formula": "v = sqrt(3 * k * T / m)",
+        "substitution": "sqrt(3 * {k} * {T} / {m}) = {result_value}",
+        "result": {
+          "ru": "Средняя квадратичная скорость равна {result_value} (в единицах СИ — м/с).",
+          "uk": "Середня квадратична швидкість дорівнює {result_value} (в одиницях СІ — м/с).",
+          "en": "The root-mean-square speed is {result_value} (SI units — m/s)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему скорость растёт с температурой как корень.",
+          "uk": "Розберемо, чому швидкість зростає з температурою як корінь.",
+          "en": "Let us see why speed grows with temperature like a square root."
+        },
+        "micro_steps": [
+          {
+            "ru": "Кинетическая энергия пропорциональна квадрату скорости: E = m·v²/2.",
+            "uk": "Кінетична енергія пропорційна квадрату швидкості: E = m·v²/2.",
+            "en": "Kinetic energy is proportional to speed squared: E = m·v²/2."
+          },
+          {
+            "ru": "А средняя энергия растёт линейно с температурой: E = (3/2)·k·T.",
+            "uk": "А середня енергія зростає лінійно з температурою: E = (3/2)·k·T.",
+            "en": "And mean energy grows linearly with temperature: E = (3/2)·k·T."
+          },
+          {
+            "ru": "Поэтому v² ∝ T, а сама v ∝ √T. Тяжёлые молекулы при той же температуре движутся медленнее.",
+            "uk": "Тому v² ∝ T, а сама v ∝ √T. Важчі молекули за тієї ж температури рухаються повільніше.",
+            "en": "So v² ∝ T and v ∝ √T. Heavier molecules move slower at the same temperature."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.ideal_gas_law",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "Газ количеством {nu} моль при температуре {T} занимает объём {V}. Из уравнения состояния находим его давление.",
+          "uk": "Газ кількістю {nu} моль за температури {T} займає об'єм {V}. З рівняння стану знаходимо його тиск.",
+          "en": "A gas of {nu} moles at temperature {T} fills volume {V}. The equation of state gives its pressure."
+        },
+        "why": {
+          "ru": "Уравнение Менделеева–Клапейрона связывает давление, объём, температуру и количество вещества: P·V = ν·R·T.",
+          "uk": "Рівняння Менделєєва–Клапейрона пов'язує тиск, об'єм, температуру й кількість речовини: P·V = ν·R·T.",
+          "en": "The ideal gas law links pressure, volume, temperature and amount of substance: P·V = ν·R·T."
+        },
+        "reverse": {
+          "ru": "Закон обратимый: з того же уравнения можно найти и объём, и температуру, и количество вещества — нужно лишь выразить нужную величину.",
+          "uk": "Закон оборотний: з того ж рівняння можна знайти й об'єм, і температуру, і кількість речовини — потрібно лише виразити потрібну величину.",
+          "en": "The law is reversible: the same equation yields volume, temperature or amount — just solve for the needed quantity."
+        },
+        "dimension": {
+          "ru": "Проверим единицы: ν [моль] · R [Дж/(моль·К)] · T [К] / V [м³] = Дж/м³ = Па.",
+          "uk": "Перевіримо одиниці: ν [моль] · R [Дж/(моль·К)] · T [К] / V [м³] = Дж/м³ = Па.",
+          "en": "Check units: ν [mol] · R [J/(mol·K)] · T [K] / V [m³] = J/m³ = Pa."
+        }
+      },
+      "title": {
+        "ru": "Уравнение Менделеева–Клапейрона: давление",
+        "uk": "Рівняння Менделєєва–Клапейрона: тиск",
+        "en": "Ideal gas law: pressure"
+      },
+      "short": {
+        "ru": "Давление идеального газа: P = ν·R·T/V.",
+        "uk": "Тиск ідеального газу: P = ν·R·T/V.",
+        "en": "Ideal gas pressure: P = ν·R·T/V."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим давление: {result_symbol} = {nu}·{R}·{T}/{V}.",
+          "uk": "Знаходимо тиск: {result_symbol} = {nu}·{R}·{T}/{V}.",
+          "en": "Find the pressure: {result_symbol} = {nu}·{R}·{T}/{V}."
+        },
+        "why": {
+          "ru": "Уравнение состояния идеального газа: произведение давления на объём равно количеству вещества, умноженному на универсальную газовую постоянную и температуру.",
+          "uk": "Рівняння стану ідеального газу: добуток тиску на об'єм дорівнює кількості речовини, помноженій на універсальну газову сталу й температуру.",
+          "en": "The ideal gas equation of state: pressure times volume equals amount of substance times the universal gas constant times temperature."
+        },
+        "formula": "P = nu * R * T / V",
+        "substitution": "{nu} * {R} * {T} / {V} = {result_value}",
+        "result": {
+          "ru": "Давление газа равно {result_value} (в единицах СИ — Па).",
+          "uk": "Тиск газу дорівнює {result_value} (в одиницях СІ — Па).",
+          "en": "The gas pressure is {result_value} (SI units — Pa)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Уравнение Менделеева–Клапейрона — это основное уравнение МКТ, переписанное через количество вещества.",
+          "uk": "Рівняння Менделєєва–Клапейрона — це основне рівняння МКТ, переписане через кількість речовини.",
+          "en": "The ideal gas law is the basic kinetic theory equation rewritten in terms of amount of substance."
+        },
+        "micro_steps": [
+          {
+            "ru": "Концентрация молекул n = N/V, а число молекул N = ν·N_A.",
+            "uk": "Концентрація молекул n = N/V, а число молекул N = ν·N_A.",
+            "en": "Molecule concentration is n = N/V, and N = ν·N_A."
+          },
+          {
+            "ru": "В основном уравнении p = n·k·T произведение k·N_A равно универсальной газовой постоянной R.",
+            "uk": "В основному рівнянні p = n·k·T добуток k·N_A дорівнює універсальній газовій сталій R.",
+            "en": "In p = n·k·T the product k·N_A is the universal gas constant R."
+          },
+          {
+            "ru": "Отсюда P·V = ν·R·T, и для давления: {substitution}.",
+            "uk": "Звідси P·V = ν·R·T, і для тиску: {substitution}.",
+            "en": "Hence P·V = ν·R·T, and for pressure: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.combined_gas_law",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "Газ переходит из состояния с давлением {P1}, объёмом {V1} и температурой {T1} в новое состояние с объёмом {V2} и температурой {T2}. Находим новое давление {P2}.",
+          "uk": "Газ переходить зі стану з тиском {P1}, об'ємом {V1} і температурою {T1} у новий стан з об'ємом {V2} і температурою {T2}. Знаходимо новий тиск {P2}.",
+          "en": "A gas moves from pressure {P1}, volume {V1}, temperature {T1} to a new state with volume {V2} and temperature {T2}. We find the new pressure {P2}."
+        },
+        "why": {
+          "ru": "Для неизменной массы газа величина P·V/T сохраняется при любых изменениях, поэтому P₁·V₁/T₁ = P₂·V₂/T₂.",
+          "uk": "Для незмінної маси газу величина P·V/T зберігається за будь-яких змін, тому P₁·V₁/T₁ = P₂·V₂/T₂.",
+          "en": "For a fixed amount of gas the quantity P·V/T stays constant, so P₁·V₁/T₁ = P₂·V₂/T₂."
+        },
+        "reverse": {
+          "ru": "Формулу можно разрешить относительно любой из шести величин: из неё выводят и конечный объём, и конечную температуру, и параметры начального состояния.",
+          "uk": "Формулу можна розв'язати відносно будь-якої з шести величин: з неї виводять і кінцевий об'єм, і кінцеву температуру, і параметри початкового стану.",
+          "en": "The formula can be solved for any of its six quantities: it yields final volume, final temperature, or initial-state parameters."
+        }
+      },
+      "title": {
+        "ru": "Объединённый газовый закон",
+        "uk": "Об'єднаний газовий закон",
+        "en": "Combined gas law"
+      },
+      "short": {
+        "ru": "Для данной массы газа P₁·V₁/T₁ = P₂·V₂/T₂.",
+        "uk": "Для даної маси газу P₁·V₁/T₁ = P₂·V₂/T₂.",
+        "en": "For a fixed amount of gas, P₁·V₁/T₁ = P₂·V₂/T₂."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим конечное давление: {result_symbol} = {P1}·{V1}·{T2}/({T1}·{V2}).",
+          "uk": "Знаходимо кінцевий тиск: {result_symbol} = {P1}·{V1}·{T2}/({T1}·{V2}).",
+          "en": "Find the final pressure: {result_symbol} = {P1}·{V1}·{T2}/({T1}·{V2})."
+        },
+        "why": {
+          "ru": "Объединённый газовый закон получается из уравнения Менделеева–Клапейрона: при постоянном количестве вещества ν·R = P·V/T не меняется.",
+          "uk": "Об'єднаний газовий закон випливає з рівняння Менделєєва–Клапейрона: за сталої кількості речовини ν·R = P·V/T не змінюється.",
+          "en": "The combined gas law follows from the ideal gas law: with fixed amount of substance ν·R = P·V/T is constant."
+        },
+        "formula": "P1 * V1 / T1 = P2 * V2 / T2",
+        "substitution": "{P1} * {V1} * {T2} / ({T1} * {V2}) = {result_value}",
+        "result": {
+          "ru": "Конечное давление равно {result_value} (в единицах СИ — Па).",
+          "uk": "Кінцевий тиск дорівнює {result_value} (в одиницях СІ — Па).",
+          "en": "The final pressure is {result_value} (SI units — Pa)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему сохраняется именно P·V/T.",
+          "uk": "Розберемо, чому зберігається саме P·V/T.",
+          "en": "Let us see why P·V/T is the conserved quantity."
+        },
+        "micro_steps": [
+          {
+            "ru": "Из уравнения Менделеева–Клапейрона: P·V/T = ν·R.",
+            "uk": "З рівняння Менделєєва–Клапейрона: P·V/T = ν·R.",
+            "en": "From the ideal gas law: P·V/T = ν·R."
+          },
+          {
+            "ru": "Если газ не вытекает и не добавляется, ν неизменно, значит неизменно и P·V/T.",
+            "uk": "Якщо газ не витікає й не додається, ν незмінне, отже незмінне й P·V/T.",
+            "en": "If gas neither leaks nor is added, ν is constant, so P·V/T is constant too."
+          },
+          {
+            "ru": "Приравниваем два состояния и выражаем нужную величину: {substitution}.",
+            "uk": "Прирівнюємо два стани й виражаємо потрібну величину: {substitution}.",
+            "en": "Equate the two states and solve for the needed quantity: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.internal_energy_ideal_gas",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "У {nu} моль идеального одноатомного газа при температуре {T} внутренняя энергия складывается из кинетической энергии всех его молекул.",
+          "uk": "У {nu} моль ідеального одноатомного газу за температури {T} внутрішня енергія складається з кінетичної енергії всіх його молекул.",
+          "en": "In {nu} moles of an ideal monatomic gas at temperature {T}, internal energy is the kinetic energy of all its molecules."
+        },
+        "why": {
+          "ru": "Одна молекула в среднем имеет (3/2)·k·T, а молекул ν·N_A; произведение k·N_A = R, поэтому U = (3/2)·ν·R·T.",
+          "uk": "Одна молекула в середньому має (3/2)·k·T, а молекул ν·N_A; добуток k·N_A = R, тому U = (3/2)·ν·R·T.",
+          "en": "One molecule holds (3/2)·k·T on average and there are ν·N_A molecules; since k·N_A = R, U = (3/2)·ν·R·T."
+        }
+      },
+      "title": {
+        "ru": "Внутренняя энергия идеального одноатомного газа",
+        "uk": "Внутрішня енергія ідеального одноатомного газу",
+        "en": "Internal energy of an ideal monatomic gas"
+      },
+      "short": {
+        "ru": "Внутренняя энергия идеального одноатомного газа: U = (3/2)·ν·R·T.",
+        "uk": "Внутрішня енергія ідеального одноатомного газу: U = (3/2)·ν·R·T.",
+        "en": "Internal energy of an ideal monatomic gas: U = (3/2)·ν·R·T."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим внутреннюю энергию: {result_symbol} = 3·{nu}·{R}·{T}/2.",
+          "uk": "Знаходимо внутрішню енергію: {result_symbol} = 3·{nu}·{R}·{T}/2.",
+          "en": "Find the internal energy: {result_symbol} = 3·{nu}·{R}·{T}/2."
+        },
+        "why": {
+          "ru": "Внутренняя энергия идеального одноатомного газа — сумма кинетических энергий молекул: U = N·(3/2)·k·T = ν·N_A·(3/2)·k·T.",
+          "uk": "Внутрішня енергія ідеального одноатомного газу — сума кінетичних енергій молекул: U = N·(3/2)·k·T = ν·N_A·(3/2)·k·T.",
+          "en": "Internal energy of an ideal monatomic gas is the sum of molecular kinetic energies: U = N·(3/2)·k·T = ν·N_A·(3/2)·k·T."
+        },
+        "formula": "U = 3 * nu * R * T / 2",
+        "substitution": "3 * {nu} * {R} * {T} / 2 = {result_value}",
+        "result": {
+          "ru": "Внутренняя энергия газа равна {result_value} (в единицах СИ — Дж).",
+          "uk": "Внутрішня енергія газу дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The gas internal energy is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, откуда 3/2 в формуле внутренней энергии.",
+          "uk": "Розберемо, звідки 3/2 у формулі внутрішньої енергії.",
+          "en": "Let us see where 3/2 comes from in the internal energy formula."
+        },
+        "micro_steps": [
+          {
+            "ru": "Средняя энергия одной молекулы: E = (3/2)·k·T.",
+            "uk": "Середня енергія однієї молекули: E = (3/2)·k·T.",
+            "en": "Mean energy of one molecule: E = (3/2)·k·T."
+          },
+          {
+            "ru": "Всего молекул N = ν·N_A, поэтому U = ν·N_A·(3/2)·k·T.",
+            "uk": "Усього молекул N = ν·N_A, тому U = ν·N_A·(3/2)·k·T.",
+            "en": "There are N = ν·N_A molecules, so U = ν·N_A·(3/2)·k·T."
+          },
+          {
+            "ru": "Так как N_A·k = R, получаем U = (3/2)·ν·R·T. Подставляем: {substitution}.",
+            "uk": "Оскільки N_A·k = R, отримуємо U = (3/2)·ν·R·T. Підставляємо: {substitution}.",
+            "en": "Since N_A·k = R, we get U = (3/2)·ν·R·T. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.molecular_physics.heat_balance",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "angles": {
+        "plain": {
+          "ru": "Горячее тело отдало {Q1} теплоты. Если потерь нет, ровно столько же теплоты получило холодное тело.",
+          "uk": "Гаряче тіло віддало {Q1} теплоти. Якщо втрат немає, рівно стільки ж теплоти отримало холодне тіло.",
+          "en": "A hot body released {Q1} of heat. With no losses, the cold body received exactly the same amount."
+        },
+        "why": {
+          "ru": "Закон сохранения энергии: теплота не исчезает и не появляется, а лишь переходит от одного тела к другому, поэтому Q₂ = Q₁.",
+          "uk": "Закон збереження енергії: теплота не зникає й не з'являється, а лише переходить від одного тіла до іншого, тому Q₂ = Q₁.",
+          "en": "Energy conservation: heat does not vanish or appear, it only moves between bodies, so Q₂ = Q₁."
+        }
+      },
+      "title": {
+        "ru": "Уравнение теплового баланса",
+        "uk": "Рівняння теплового балансу",
+        "en": "Heat balance equation"
+      },
+      "short": {
+        "ru": "Без потерь теплота, отданная горячим телом, равна теплоте, полученной холодным: Q₂ = Q₁.",
+        "uk": "Без втрат теплота, віддана гарячим тілом, дорівнює теплоті, отриманій холодним: Q₂ = Q₁.",
+        "en": "Without losses, heat given by the hot body equals heat received by the cold one: Q₂ = Q₁."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим теплоту, полученную холодным телом: {result_symbol} = {Q1}.",
+          "uk": "Знаходимо теплоту, отриману холодним тілом: {result_symbol} = {Q1}.",
+          "en": "Find the heat received by the cold body: {result_symbol} = {Q1}."
+        },
+        "why": {
+          "ru": "В замкнутой системе без потерь энергия только перераспределяется между телами, поэтому сколько отдано, столько и получено.",
+          "uk": "У замкненій системі без втрат енергія лише перерозподіляється між тілами, тому скільки віддано, стільки й отримано.",
+          "en": "In an insulated system without losses energy is only redistributed, so what is given is exactly what is received."
+        },
+        "formula": "Q2 = Q1",
+        "substitution": "Q2 = {Q1} = {result_value}",
+        "result": {
+          "ru": "Холодное тело получило {result_value} (в единицах СИ — Дж).",
+          "uk": "Холодне тіло отримало {result_value} (в одиницях СІ — Дж).",
+          "en": "The cold body received {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём смысл уравнения теплового баланса.",
+          "uk": "Розберемо зміст рівняння теплового балансу.",
+          "en": "Let us see what the heat balance equation means."
+        },
+        "micro_steps": [
+          {
+            "ru": "Горячее тело остывает и отдаёт теплоту Q₁.",
+            "uk": "Гаряче тіло охолоджується й віддає теплоту Q₁.",
+            "en": "The hot body cools and gives off heat Q₁."
+          },
+          {
+            "ru": "Холодное тело нагревается и забирает теплоту Q₂.",
+            "uk": "Холодне тіло нагрівається й забирає теплоту Q₂.",
+            "en": "The cold body warms and takes in heat Q₂."
+          },
+          {
+            "ru": "Если тепло никуда не ушло, Q₁ = Q₂. Подставляем: {substitution}.",
+            "uk": "Якщо тепло нікуди не пішло, Q₁ = Q₂. Підставляємо: {substitution}.",
+            "en": "If no heat escapes, Q₁ = Q₂. Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

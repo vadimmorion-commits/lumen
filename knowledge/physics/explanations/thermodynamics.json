@@ -1,0 +1,380 @@
+{
+  "package_id": "physics.thermodynamics.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermodynamics",
+  "source": "LUMEN physics wave 11 explanations",
+  "templates": [
+    {
+      "key": "physics.thermodynamics.first_law_heat",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "angles": {
+        "plain": {
+          "ru": "Газу передали теплоту. Часть её пошла на изменение внутренней энергии ({dU}), часть — на работу газа ({A}). Значит, всего теплоты нужно сумма этих частей.",
+          "uk": "Газу передали теплоту. Частина її пішла на зміну внутрішньої енергії ({dU}), частина — на роботу газу ({A}). Отже, всього теплоти потрібно сума цих частин.",
+          "en": "Heat is supplied to a gas. Part of it changes the internal energy ({dU}), part does work ({A}). So the total heat is the sum of the two."
+        },
+        "why": {
+          "ru": "Первый закон термодинамики — это закон сохранения энергии для тепловых процессов: Q = ΔU + A.",
+          "uk": "Перший закон термодинаміки — це закон збереження енергії для теплових процесів: Q = ΔU + A.",
+          "en": "The first law of thermodynamics is energy conservation for thermal processes: Q = ΔU + A."
+        }
+      },
+      "title": {
+        "ru": "Первый закон термодинамики: количество теплоты",
+        "uk": "Перший закон термодинаміки: кількість теплоти",
+        "en": "First law of thermodynamics: heat amount"
+      },
+      "short": {
+        "ru": "Количество теплоты идёт на изменение внутренней энергии и на работу газа: Q = ΔU + A.",
+        "uk": "Кількість теплоти йде на зміну внутрішньої енергії та на роботу газу: Q = ΔU + A.",
+        "en": "Heat goes into changing internal energy and doing gas work: Q = ΔU + A."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим количество теплоты: {result_symbol} = {dU} + {A}.",
+          "uk": "Знаходимо кількість теплоти: {result_symbol} = {dU} + {A}.",
+          "en": "Find the amount of heat: {result_symbol} = {dU} + {A}."
+        },
+        "why": {
+          "ru": "Энергия не берётся из ниоткуда: переданная теплота целиком расходуется на приращение внутренней энергии и на работу против внешних сил.",
+          "uk": "Енергія не береться з нізвідки: передана теплота цілком витрачається на приріст внутрішньої енергії та на роботу проти зовнішніх сил.",
+          "en": "Energy does not appear from nowhere: the supplied heat is fully spent on increasing internal energy and doing work against external forces."
+        },
+        "formula": "Q = dU + A",
+        "substitution": "{dU} + {A} = {result_value}",
+        "result": {
+          "ru": "Количество теплоты равно {result_value} (в единицах СИ — Дж).",
+          "uk": "Кількість теплоти дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The heat amount is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, куда уходит переданная теплота.",
+          "uk": "Розберемо, куди йде передана теплота.",
+          "en": "Let us see where the supplied heat goes."
+        },
+        "micro_steps": [
+          {
+            "ru": "Теплота Q подводится к газу.",
+            "uk": "Теплота Q підводиться до газу.",
+            "en": "Heat Q is supplied to the gas."
+          },
+          {
+            "ru": "Часть увеличивает внутреннюю энергию — газ нагревается (ΔU).",
+            "uk": "Частина збільшує внутрішню енергію — газ нагрівається (ΔU).",
+            "en": "Part raises internal energy — the gas heats up (ΔU)."
+          },
+          {
+            "ru": "Часть идёт на работу расширения против внешнего давления (A).",
+            "uk": "Частина йде на роботу розширення проти зовнішнього тиску (A).",
+            "en": "Part does expansion work against external pressure (A)."
+          },
+          {
+            "ru": "Складываем: Q = ΔU + A. Подставляем: {substitution}.",
+            "uk": "Додаємо: Q = ΔU + A. Підставляємо: {substitution}.",
+            "en": "Add them: Q = ΔU + A. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermodynamics.gas_work",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "angles": {
+        "plain": {
+          "ru": "Газ расширяется при давлении {p}, и его объём вырос на {dV}. Поршень при этом сдвигается, газ толкает его и совершает работу.",
+          "uk": "Газ розширюється за тиску {p}, і його об'єм виріс на {dV}. Поршень при цьому зсувається, газ штовхає його й виконує роботу.",
+          "en": "A gas expands at pressure {p}, and its volume grows by {dV}. The piston moves, the gas pushes it and does work."
+        },
+        "why": {
+          "ru": "При постоянном давлении работа силы давления равна произведению давления на изменение объёма: A = p·ΔV.",
+          "uk": "За сталого тиску робота сили тиску дорівнює добутку тиску на зміну об'єму: A = p·ΔV.",
+          "en": "At constant pressure the work of the pressure force is pressure times volume change: A = p·ΔV."
+        }
+      },
+      "title": {
+        "ru": "Работа газа при изобарном расширении",
+        "uk": "Робота газу при ізобарному розширенні",
+        "en": "Gas work at isobaric expansion"
+      },
+      "short": {
+        "ru": "Работа газа при постоянном давлении: A = p·ΔV.",
+        "uk": "Робота газу за сталого тиску: A = p·ΔV.",
+        "en": "Gas work at constant pressure: A = p·ΔV."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим работу газа: {result_symbol} = {p}·{dV}.",
+          "uk": "Знаходимо роботу газу: {result_symbol} = {p}·{dV}.",
+          "en": "Find the gas work: {result_symbol} = {p}·{dV}."
+        },
+        "why": {
+          "ru": "Сила давления на поршень равна p·S, а смещение поршня Δh связано с изменением объёма: ΔV = S·Δh. Перемножая, получаем A = p·ΔV.",
+          "uk": "Сила тиску на поршень дорівнює p·S, а зсув поршня Δh пов'язаний зі зміною об'єму: ΔV = S·Δh. Перемножуючи, отримуємо A = p·ΔV.",
+          "en": "The pressure force on the piston is p·S, and the piston displacement Δh relates to volume change: ΔV = S·Δh. Multiplying gives A = p·ΔV."
+        },
+        "formula": "A = p * dV",
+        "substitution": "{p} * {dV} = {result_value}",
+        "result": {
+          "ru": "Работа газа равна {result_value} (в единицах СИ — Дж).",
+          "uk": "Робота газу дорівнює {result_value} (в одиницях СІ — Дж).",
+          "en": "The gas work is {result_value} (SI units — J)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему работа зависит только от давления и изменения объёма.",
+          "uk": "Розберемо, чому робота залежить лише від тиску та зміни об'єму.",
+          "en": "Let us see why the work depends only on pressure and volume change."
+        },
+        "micro_steps": [
+          {
+            "ru": "На поршень площадью S газ давит с силой F = p·S.",
+            "uk": "На поршень площею S газ тисне із силою F = p·S.",
+            "en": "On a piston of area S the gas pushes with force F = p·S."
+          },
+          {
+            "ru": "Работа силы: A = F·Δh = p·S·Δh.",
+            "uk": "Робота сили: A = F·Δh = p·S·Δh.",
+            "en": "The work is A = F·Δh = p·S·Δh."
+          },
+          {
+            "ru": "Но S·Δh — это изменение объёма ΔV. Значит A = p·ΔV. Подставляем: {substitution}.",
+            "uk": "Але S·Δh — це зміна об'єму ΔV. Отже A = p·ΔV. Підставляємо: {substitution}.",
+            "en": "But S·Δh is the volume change ΔV. So A = p·ΔV. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermodynamics.heat_engine_efficiency",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "angles": {
+        "plain": {
+          "ru": "Двигатель получил от нагревателя {Q1} теплоты, а холодильнику отдал {Q2}. Полезная работа — это разность, а КПД показывает, какая доля теплоты превратилась в работу.",
+          "uk": "Двигун отримав від нагрівача {Q1} теплоти, а холодильнику віддав {Q2}. Корисна робота — це різниця, а ККД показує, яка частка теплоти перетворилася на роботу.",
+          "en": "An engine receives {Q1} of heat from the heater and gives {Q2} to the cooler. Useful work is the difference, and efficiency shows what share of heat became work."
+        },
+        "why": {
+          "ru": "Полезная работа A = Q₁ − Q₂, а КПД — это отношение полезной работы к полученной теплоте: η = (Q₁ − Q₂)/Q₁.",
+          "uk": "Корисна робота A = Q₁ − Q₂, а ККД — це відношення корисної роботи до отриманої теплоти: η = (Q₁ − Q₂)/Q₁.",
+          "en": "Useful work is A = Q₁ − Q₂, and efficiency is useful work over supplied heat: η = (Q₁ − Q₂)/Q₁."
+        },
+        "reverse": {
+          "ru": "Из формулы видно, что часть теплоты Q₂ всегда уходит холодильнику — поэтому КПД теплового двигателя всегда меньше единицы.",
+          "uk": "З формули видно, що частина теплоти Q₂ завжди йде холодильнику — тому ККД теплового двигуна завжди менший за одиницю.",
+          "en": "The formula shows that heat Q₂ always goes to the cooler — that is why a heat engine's efficiency is always below one."
+        }
+      },
+      "title": {
+        "ru": "КПД теплового двигателя",
+        "uk": "ККД теплового двигуна",
+        "en": "Heat engine efficiency"
+      },
+      "short": {
+        "ru": "КПД теплового двигателя: η = (Q₁ − Q₂)/Q₁.",
+        "uk": "ККД теплового двигуна: η = (Q₁ − Q₂)/Q₁.",
+        "en": "Heat engine efficiency: η = (Q₁ − Q₂)/Q₁."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим КПД: {result_symbol} = ({Q1} − {Q2})/{Q1}.",
+          "uk": "Знаходимо ККД: {result_symbol} = ({Q1} − {Q2})/{Q1}.",
+          "en": "Find the efficiency: {result_symbol} = ({Q1} − {Q2})/{Q1}."
+        },
+        "why": {
+          "ru": "КПД — отношение полезной работы ко всей затраченной энергии. Работа равна разности полученной и отданной теплоты.",
+          "uk": "ККД — відношення корисної роботи до всієї витраченої енергії. Робота дорівнює різниці отриманої та відданої теплоти.",
+          "en": "Efficiency is useful work over total energy spent. The work equals supplied heat minus rejected heat."
+        },
+        "formula": "eta = (Q1 - Q2) / Q1",
+        "substitution": "({Q1} - {Q2}) / {Q1} = {result_value}",
+        "result": {
+          "ru": "КПД двигателя равен {result_value} (доля, безразмерная величина; в процентах — умножьте на 100%).",
+          "uk": "ККД двигуна дорівнює {result_value} (частка, безрозмірна величина; у відсотках — помножте на 100%).",
+          "en": "The engine efficiency is {result_value} (a dimensionless fraction; multiply by 100% for percent)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему КПД — это именно доля.",
+          "uk": "Розберемо, чому ККД — це саме частка.",
+          "en": "Let us see why efficiency is a fraction."
+        },
+        "micro_steps": [
+          {
+            "ru": "Нагреватель отдаёт двигателю Q₁.",
+            "uk": "Нагрівач віддає двигуну Q₁.",
+            "en": "The heater supplies Q₁ to the engine."
+          },
+          {
+            "ru": "Часть теплоты Q₂ неизбежно уходит холодильнику.",
+            "uk": "Частина теплоти Q₂ неминуче йде холодильнику.",
+            "en": "Part of the heat, Q₂, necessarily goes to the cooler."
+          },
+          {
+            "ru": "В работу превращается Q₁ − Q₂. Делим на затраченное Q₁: {substitution}.",
+            "uk": "У роботу перетворюється Q₁ − Q₂. Ділимо на витрачене Q₁: {substitution}.",
+            "en": "The work produced is Q₁ − Q₂. Divide by the heat spent Q₁: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermodynamics.carnot_efficiency",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "angles": {
+        "plain": {
+          "ru": "У идеальной машины нагреватель имеет температуру {T1}, холодильник — {T2}. Даже идеальный двигатель не может превратить в работу всю теплоту — предел задают температуры.",
+          "uk": "В ідеальної машини нагрівач має температуру {T1}, холодильник — {T2}. Навіть ідеальний двигун не може перетворити на роботу всю теплоту — межу задають температури.",
+          "en": "In an ideal engine the heater is at {T1} and the cooler at {T2}. Even an ideal engine cannot turn all heat into work — the temperatures set the limit."
+        },
+        "why": {
+          "ru": "Теорема Карно: максимальный КПД зависит только от температур нагревателя и холодильника: η = (T₁ − T₂)/T₁.",
+          "uk": "Теорема Карно: максимальний ККД залежить лише від температур нагрівача й холодильника: η = (T₁ − T₂)/T₁.",
+          "en": "Carnot's theorem: the maximum efficiency depends only on heater and cooler temperatures: η = (T₁ − T₂)/T₁."
+        }
+      },
+      "title": {
+        "ru": "КПД идеальной тепловой машины (Карно)",
+        "uk": "ККД ідеальної теплової машини (Карно)",
+        "en": "Ideal heat engine efficiency (Carnot)"
+      },
+      "short": {
+        "ru": "КПД идеальной машины Карно: η = (T₁ − T₂)/T₁.",
+        "uk": "ККД ідеальної машини Карно: η = (T₁ − T₂)/T₁.",
+        "en": "Carnot ideal engine efficiency: η = (T₁ − T₂)/T₁."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим КПД: {result_symbol} = ({T1} − {T2})/{T1}.",
+          "uk": "Знаходимо ККД: {result_symbol} = ({T1} − {T2})/{T1}.",
+          "en": "Find the efficiency: {result_symbol} = ({T1} − {T2})/{T1}."
+        },
+        "why": {
+          "ru": "Для цикла Карно отношение отданной и полученной теплоты равно отношению абсолютных температур: Q₂/Q₁ = T₂/T₁, откуда η = 1 − T₂/T₁.",
+          "uk": "Для циклу Карно відношення відданої та отриманої теплоти дорівнює відношенню абсолютних температур: Q₂/Q₁ = T₂/T₁, звідки η = 1 − T₂/T₁.",
+          "en": "For the Carnot cycle the ratio of rejected to supplied heat equals the ratio of absolute temperatures: Q₂/Q₁ = T₂/T₁, hence η = 1 − T₂/T₁."
+        },
+        "formula": "eta = (T1 - T2) / T1",
+        "substitution": "({T1} - {T2}) / {T1} = {result_value}",
+        "result": {
+          "ru": "КПД идеальной машины равен {result_value} (доля).",
+          "uk": "ККД ідеальної машини дорівнює {result_value} (частка).",
+          "en": "The ideal engine efficiency is {result_value} (a fraction)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему идеальный КПД всегда меньше 100%.",
+          "uk": "Розберемо, чому ідеальний ККД завжди менший за 100%.",
+          "en": "Let us see why ideal efficiency is always below 100%."
+        },
+        "micro_steps": [
+          {
+            "ru": "Температуры T₁ и T₂ берутся по абсолютной шкале Кельвина.",
+            "uk": "Температури T₁ і T₂ беруться за абсолютною шкалою Кельвіна.",
+            "en": "Temperatures T₁ and T₂ are on the absolute Kelvin scale."
+          },
+          {
+            "ru": "Чтобы КПД был равен 1, нужно T₂ = 0 К, что недостижимо.",
+            "uk": "Щоб ККД дорівнював 1, потрібно T₂ = 0 К, що недосяжно.",
+            "en": "For efficiency 1 one would need T₂ = 0 K, which is unreachable."
+          },
+          {
+            "ru": "Формула показывает верхнюю границу для любой машины: {substitution}.",
+            "uk": "Формула показує верхню межу для будь-якої машини: {substitution}.",
+            "en": "The formula gives the upper bound for any engine: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.thermodynamics.entropy_change",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "angles": {
+        "plain": {
+          "ru": "Телу при температуре {T} передали {Q} теплоты. Насколько при этом выросло беспорядка — то есть энтропия — зависит от того, насколько высока температура.",
+          "uk": "Тілу за температури {T} передали {Q} теплоти. Наскільки при цьому зросла невпорядкованість — тобто ентропія — залежить від того, наскільки висока температура.",
+          "en": "A body at temperature {T} receives {Q} of heat. How much disorder — entropy — grows depends on how high the temperature is."
+        },
+        "why": {
+          "ru": "Для обратимого процесса изменение энтропии равно отношению переданной теплоты к температуре: ΔS = Q/T.",
+          "uk": "Для оборотного процесу зміна ентропії дорівнює відношенню переданої теплоти до температури: ΔS = Q/T.",
+          "en": "For a reversible process the entropy change equals heat supplied over temperature: ΔS = Q/T."
+        },
+        "dimension": {
+          "ru": "Единицы энтропии: Дж/К — как у теплоёмкости. Отсюда видно, что ΔS = Q/T имеет размерность энергии, делённой на температуру.",
+          "uk": "Одиниці ентропії: Дж/К — як у теплоємності. Звідси видно, що ΔS = Q/T має розмірність енергії, поділеної на температуру.",
+          "en": "Entropy units: J/K, like heat capacity. So ΔS = Q/T has the dimension of energy divided by temperature."
+        }
+      },
+      "title": {
+        "ru": "Изменение энтропии при передаче теплоты",
+        "uk": "Зміна ентропії під час передачі теплоти",
+        "en": "Entropy change on heat transfer"
+      },
+      "short": {
+        "ru": "Изменение энтропии: ΔS = Q/T.",
+        "uk": "Зміна ентропії: ΔS = Q/T.",
+        "en": "Entropy change: ΔS = Q/T."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим изменение энтропии: {result_symbol} = {Q}/{T}.",
+          "uk": "Знаходимо зміну ентропії: {result_symbol} = {Q}/{T}.",
+          "en": "Find the entropy change: {result_symbol} = {Q}/{T}."
+        },
+        "why": {
+          "ru": "Клаузиус ввёл энтропию так, что при обратимом подводе теплоты dS = dQ/T. Для процесса при постоянной температуре ΔS = Q/T.",
+          "uk": "Клаузіус увів ентропію так, що за оборотного підведення теплоти dS = dQ/T. Для процесу за сталої температури ΔS = Q/T.",
+          "en": "Clausius defined entropy so that for reversible heating dS = dQ/T. At constant temperature ΔS = Q/T."
+        },
+        "formula": "dS = Q / T",
+        "substitution": "{Q} / {T} = {result_value}",
+        "result": {
+          "ru": "Изменение энтропии равно {result_value} (в единицах СИ — Дж/К).",
+          "uk": "Зміна ентропії дорівнює {result_value} (в одиницях СІ — Дж/К).",
+          "en": "The entropy change is {result_value} (SI units — J/K)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, что такое энтропия в этом контексте.",
+          "uk": "Розберемо, що таке ентропія в цьому контексті.",
+          "en": "Let us see what entropy means here."
+        },
+        "micro_steps": [
+          {
+            "ru": "Энтропия — мера неупорядоченности системы.",
+            "uk": "Ентропія — міра невпорядкованості системи.",
+            "en": "Entropy is a measure of a system's disorder."
+          },
+          {
+            "ru": "Чем больше теплоты подведено при данной температуре, тем сильнее растёт энтропия.",
+            "uk": "Чим більше теплоти підведено за даної температури, тим сильніше зростає ентропія.",
+            "en": "The more heat supplied at a given temperature, the more entropy grows."
+          },
+          {
+            "ru": "При той же теплоте высокая температура даёт меньший прирост энтропии — делить нужно на T.",
+            "uk": "За тієї ж теплоти висока температура дає менший приріст ентропії — ділити потрібно на T.",
+            "en": "For the same heat, higher temperature gives a smaller entropy rise — we divide by T."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

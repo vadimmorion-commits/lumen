@@ -1,0 +1,277 @@
+{
+  "package_id": "physics.electrostatics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrostatics",
+  "source": "LUMEN physics wave 11",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.electrostatics.coulomb_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Кулона: сила взаимодействия зарядов",
+      "description": "Сила взаимодействия двух точечных зарядов в вакууме: F = k·q₁·q₂/r².",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^3/(current^2*time^4)", "description": "Коэффициент пропорциональности k = 1/(4πε₀)"},
+        {"symbol": "q1", "type": "scalar", "dimension": "current*time", "description": "Первый заряд"},
+        {"symbol": "q2", "type": "scalar", "dimension": "current*time", "description": "Второй заряд"},
+        {"symbol": "r", "type": "scalar", "dimension": "length", "description": "Расстояние между зарядами"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила взаимодействия"}
+      ],
+      "expression": "F = k * q1 * q2 / r^2",
+      "preconditions": ["k > 0", "q1 > 0", "q2 > 0", "r > 0"],
+      "constraints": ["r != 0"],
+      "inverse_forms": [
+        "q1 = F * r^2 / (k * q2)",
+        "q2 = F * r^2 / (k * q1)",
+        "r = sqrt(k * q1 * q2 / F)",
+        "k = F * r^2 / (q1 * q2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.coulomb_force",
+      "explanation_data": {"formula": "F = k * q1 * q2 / r^2"},
+      "golden_examples": [
+        {"name": "k = 9·10⁹ Н·м²/Кл², q₁ = 2 мкКл, q₂ = 3 мкКл, r = 3 м", "inputs": {"k": "9e9", "q1": "2e-6", "q2": "3e-6", "r": 3}, "expected": {"F": "0.006"}},
+        {"name": "k = 9·10⁹ Н·м²/Кл², q₁ = 1 мкКл, q₂ = 1 мкКл, r = 1 м", "inputs": {"k": "9e9", "q1": "1e-6", "q2": "1e-6", "r": 1}, "expected": {"F": "0.009"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.field_strength",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Напряжённость электрического поля",
+      "description": "Напряжённость поля равна отношению силы, действующей на заряд, к величине этого заряда: E = F/q.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила, действующая на заряд"},
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length/(current*time^3)", "description": "Напряжённость электрического поля"}
+      ],
+      "expression": "E = F / q",
+      "preconditions": ["F > 0", "q > 0"],
+      "constraints": ["q != 0"],
+      "inverse_forms": ["F = E * q", "q = F / E"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.field_strength",
+      "explanation_data": {"formula": "E = F / q"},
+      "golden_examples": [
+        {"name": "F = 0.02 Н, q = 10 мкКл", "inputs": {"F": "0.02", "q": "1e-5"}, "expected": {"E": 2000}},
+        {"name": "F = 0.003 Н, q = 10 мкКл", "inputs": {"F": "0.003", "q": "1e-5"}, "expected": {"E": 300}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.electric_field_work",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Работа электрического поля по переносу заряда",
+      "description": "Работа электрического поля при перемещении заряда между точками с разностью потенциалов U: W = q·U.",
+      "inputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд"},
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение (разность потенциалов)"}
+      ],
+      "outputs": [
+        {"symbol": "W", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа электрического поля"}
+      ],
+      "expression": "W = q * U",
+      "preconditions": ["q > 0", "U > 0"],
+      "constraints": ["q != 0", "U != 0"],
+      "inverse_forms": ["q = W / U", "U = W / q"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.electric_field_work",
+      "explanation_data": {"formula": "W = q * U"},
+      "golden_examples": [
+        {"name": "q = 2 мкКл, U = 100 В", "inputs": {"q": "2e-6", "U": 100}, "expected": {"W": "0.0002"}},
+        {"name": "q = 5 Кл, U = 20 В", "inputs": {"q": 5, "U": 20}, "expected": {"W": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.capacitance_charge",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Электроёмкость конденсатора через заряд и напряжение",
+      "description": "Электроёмкость равна отношению заряда конденсатора к напряжению на его обкладках: C = q/U.",
+      "inputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд конденсатора"},
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение на обкладках"}
+      ],
+      "outputs": [
+        {"symbol": "C", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Электроёмкость"}
+      ],
+      "expression": "C = q / U",
+      "preconditions": ["q > 0", "U > 0"],
+      "constraints": ["U != 0"],
+      "inverse_forms": ["q = C * U", "U = q / C"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.capacitance_charge",
+      "explanation_data": {"formula": "C = q / U"},
+      "golden_examples": [
+        {"name": "q = 100 мкКл, U = 200 В", "inputs": {"q": "1e-4", "U": 200}, "expected": {"C": "5e-7"}},
+        {"name": "q = 600 мкКл, U = 300 В", "inputs": {"q": "6e-4", "U": 300}, "expected": {"C": "2e-6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.flat_capacitor_capacitance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Электроёмкость плоского конденсатора",
+      "description": "Электроёмкость плоского конденсатора: C = ε·ε₀·S/d.",
+      "inputs": [
+        {"symbol": "eps", "type": "scalar", "dimension": "1", "description": "Диэлектрическая проницаемость среды"},
+        {"symbol": "eps0", "type": "scalar", "dimension": "current^2*time^4/(mass*length^3)", "description": "Электрическая постоянная"},
+        {"symbol": "S", "type": "scalar", "dimension": "length^2", "description": "Площадь обкладок"},
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Расстояние между обкладками"}
+      ],
+      "outputs": [
+        {"symbol": "C", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Электроёмкость плоского конденсатора"}
+      ],
+      "expression": "C = eps * eps0 * S / d",
+      "preconditions": ["eps > 0", "eps0 > 0", "S > 0", "d > 0"],
+      "constraints": ["d != 0"],
+      "inverse_forms": [
+        "eps = C * d / (eps0 * S)",
+        "eps0 = C * d / (eps * S)",
+        "S = C * d / (eps * eps0)",
+        "d = eps * eps0 * S / C"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.flat_capacitor_capacitance",
+      "explanation_data": {"formula": "C = eps * eps0 * S / d"},
+      "golden_examples": [
+        {"name": "ε = 2, ε₀ = 8.85·10⁻¹² Ф/м, S = 0.01 м², d = 0.001 м", "inputs": {"eps": 2, "eps0": "8.85e-12", "S": "0.01", "d": "0.001"}, "expected": {"C": "1.77e-10"}},
+        {"name": "ε = 1, ε₀ = 8.85·10⁻¹² Ф/м, S = 0.5 м², d = 0.005 м", "inputs": {"eps": 1, "eps0": "8.85e-12", "S": "0.5", "d": "0.005"}, "expected": {"C": "8.85e-10"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.capacitor_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Энергия заряженного конденсатора",
+      "description": "Энергия электрического поля заряженного конденсатора: W = C·U²/2.",
+      "inputs": [
+        {"symbol": "C", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Электроёмкость конденсатора"},
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/(time^3*current)", "description": "Напряжение на обкладках"}
+      ],
+      "outputs": [
+        {"symbol": "W", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия заряженного конденсатора"}
+      ],
+      "expression": "W = C * U^2 / 2",
+      "preconditions": ["C > 0", "U > 0"],
+      "constraints": ["C != 0", "U != 0"],
+      "inverse_forms": ["U = sqrt(2 * W / C)", "C = 2 * W / U^2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.capacitor_energy",
+      "explanation_data": {"formula": "W = C * U^2 / 2"},
+      "golden_examples": [
+        {"name": "C = 2 мкФ, U = 100 В", "inputs": {"C": "2e-6", "U": 100}, "expected": {"W": "0.01"}},
+        {"name": "C = 4 мкФ, U = 200 В", "inputs": {"C": "4e-6", "U": 200}, "expected": {"W": "0.08"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.capacitors_parallel",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Параллельное соединение конденсаторов",
+      "description": "При параллельном соединении ёмкости складываются: C = C₁ + C₂.",
+      "inputs": [
+        {"symbol": "C1", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость первого конденсатора"},
+        {"symbol": "C2", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость второго конденсатора"}
+      ],
+      "outputs": [
+        {"symbol": "C_par", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость при параллельном соединении"}
+      ],
+      "expression": "C_par = C1 + C2",
+      "preconditions": ["C1 > 0", "C2 > 0"],
+      "constraints": [],
+      "inverse_forms": ["C1 = C_par - C2", "C2 = C_par - C1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.capacitors_parallel",
+      "explanation_data": {"formula": "C_par = C1 + C2"},
+      "golden_examples": [
+        {"name": "C₁ = 2 мкФ, C₂ = 3 мкФ", "inputs": {"C1": "2e-6", "C2": "3e-6"}, "expected": {"C_par": "5e-6"}},
+        {"name": "C₁ = 0.5 мкФ, C₂ = 1.5 мкФ", "inputs": {"C1": "5e-7", "C2": "1.5e-6"}, "expected": {"C_par": "2e-6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrostatics.capacitors_series",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrostatics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Последовательное соединение конденсаторов",
+      "description": "При последовательном соединении складываются обратные величины ёмкостей: 1/C = 1/C₁ + 1/C₂, то есть C = C₁·C₂/(C₁ + C₂).",
+      "inputs": [
+        {"symbol": "C1", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость первого конденсатора"},
+        {"symbol": "C2", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость второго конденсатора"}
+      ],
+      "outputs": [
+        {"symbol": "C_series", "type": "scalar", "dimension": "current^2*time^4/(mass*length^2)", "description": "Ёмкость при последовательном соединении"}
+      ],
+      "expression": "C_series = C1 * C2 / (C1 + C2)",
+      "preconditions": ["C1 > 0", "C2 > 0"],
+      "constraints": ["C1 + C2 != 0"],
+      "inverse_forms": [
+        "C1 = C_series * C2 / (C2 - C_series)",
+        "C2 = C_series * C1 / (C1 - C_series)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrostatics.capacitors_series",
+      "explanation_data": {"formula": "C_series = C1 * C2 / (C1 + C2)"},
+      "golden_examples": [
+        {"name": "C₁ = 2 мкФ, C₂ = 2 мкФ", "inputs": {"C1": "2e-6", "C2": "2e-6"}, "expected": {"C_series": "1e-6"}},
+        {"name": "C₁ = 3 мкФ, C₂ = 6 мкФ", "inputs": {"C1": "3e-6", "C2": "6e-6"}, "expected": {"C_series": "2e-6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

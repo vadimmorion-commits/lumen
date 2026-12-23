@@ -1,0 +1,195 @@
+{
+  "package_id": "physics.circuits.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "circuits",
+  "source": "LUMEN physics problem corpus, wave 11",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.circuits.conductor_resistance.1",
+      "title": {"ru": "Сопротивление медного провода", "uk": "Опір мідного дроту", "en": "Resistance of a copper wire"},
+      "statement": {
+        "ru": "Удельное сопротивление меди 1,7·10⁻⁸ Ом·м. Найдите сопротивление медного провода длиной 100 м и площадью сечения 10⁻⁶ м². Ответ дайте в омах.",
+        "uk": "Питомий опір міді 1,7·10⁻⁸ Ом·м. Знайдіть опір мідного дроту завдовжки 100 м і площею перерізу 10⁻⁶ м². Відповідь дайте в омах.",
+        "en": "The resistivity of copper is 1.7·10⁻⁸ Ω·m. Find the resistance of a copper wire 100 m long with a cross-sectional area of 10⁻⁶ m². Give the answer in ohms."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-conduct-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "rho", "value": "1.7e-8", "unit": "ohm*m"},
+          {"symbol": "l", "value": 100, "unit": "m"},
+          {"symbol": "S", "value": "1e-6", "unit": "m^2"}
+        ],
+        "unknowns": [{"symbol": "R"}],
+        "equations": [],
+        "requested_outputs": ["R"]
+      },
+      "parameters": [
+        {"symbol": "l", "label": {"ru": "Длина провода, м", "uk": "Довжина дроту, м", "en": "Wire length, m"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "S", "label": {"ru": "Площадь сечения, м²", "uk": "Площа перерізу, м²", "en": "Cross-sectional area, m²"}, "min": "0.5e-6", "max": "5e-6", "step": "0.5e-6"}
+      ],
+      "expected_answer": {"R": "1.7"},
+      "difficulty": 1,
+      "tags": ["circuits", "conductor_resistance"]
+    },
+    {
+      "id": "problem.phys.circuits.conductor_resistance.2",
+      "title": {"ru": "Сопротивление проводника из сплава", "uk": "Опір провідника зі сплаву", "en": "Resistance of an alloy conductor"},
+      "statement": {
+        "ru": "Удельное сопротивление сплава 1,1·10⁻⁶ Ом·м. Найдите сопротивление проводника длиной 2 м и площадью сечения 4·10⁻⁶ м². Ответ дайте в омах.",
+        "uk": "Питомий опір сплаву 1,1·10⁻⁶ Ом·м. Знайдіть опір провідника завдовжки 2 м і площею перерізу 4·10⁻⁶ м². Відповідь дайте в омах.",
+        "en": "The resistivity of an alloy is 1.1·10⁻⁶ Ω·m. Find the resistance of a conductor 2 m long with a cross-sectional area of 4·10⁻⁶ m². Give the answer in ohms."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-conduct-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "rho", "value": "1.1e-6", "unit": "ohm*m"},
+          {"symbol": "l", "value": 2, "unit": "m"},
+          {"symbol": "S", "value": "4e-6", "unit": "m^2"}
+        ],
+        "unknowns": [{"symbol": "R"}],
+        "equations": [],
+        "requested_outputs": ["R"]
+      },
+      "parameters": [
+        {"symbol": "l", "label": {"ru": "Длина проводника, м", "uk": "Довжина провідника, м", "en": "Conductor length, m"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "S", "label": {"ru": "Площадь сечения, м²", "uk": "Площа перерізу, м²", "en": "Cross-sectional area, m²"}, "min": "1e-6", "max": "1e-5", "step": "1e-6"}
+      ],
+      "expected_answer": {"R": "0.55"},
+      "difficulty": 1,
+      "tags": ["circuits", "conductor_resistance"]
+    },
+    {
+      "id": "problem.phys.circuits.source_current.1",
+      "title": {"ru": "Сила тока в полной цепи", "uk": "Сила струму в повному колі", "en": "Current in a complete circuit"},
+      "statement": {
+        "ru": "Источник с ЭДС 12 В и внутренним сопротивлением 1 Ом замкнут на резистор сопротивлением 5 Ом. Найдите силу тока в цепи. Ответ дайте в амперах.",
+        "uk": "Джерело з ЕРС 12 В і внутрішнім опором 1 Ом замкнено на резистор опором 5 Ом. Знайдіть силу струму в колі. Відповідь дайте в амперах.",
+        "en": "A source with an EMF of 12 V and an internal resistance of 1 Ω is connected to a 5 Ω resistor. Find the current in the circuit. Give the answer in amperes."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-source-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 12, "unit": "V"},
+          {"symbol": "R", "value": 5, "unit": "ohm"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "I"}],
+        "equations": [],
+        "requested_outputs": ["I"]
+      },
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Сопротивление резистора, Ом", "uk": "Опір резистора, Ом", "en": "Resistor resistance, Ω"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "r", "label": {"ru": "Внутреннее сопротивление, Ом", "uk": "Внутрішній опір, Ом", "en": "Internal resistance, Ω"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"I": "2"},
+      "difficulty": 1,
+      "tags": ["circuits", "source_current"]
+    },
+    {
+      "id": "problem.phys.circuits.terminal_voltage.1",
+      "title": {"ru": "Напряжение на зажимах источника", "uk": "Напруга на затискачах джерела", "en": "Terminal voltage of a source"},
+      "statement": {
+        "ru": "ЭДС источника 12 В, внутреннее сопротивление 1 Ом, сила тока в цепи 2 А. Найдите напряжение на зажимах источника. Ответ дайте в вольтах.",
+        "uk": "ЕРС джерела 12 В, внутрішній опір 1 Ом, сила струму в колі 2 А. Знайдіть напругу на затискачах джерела. Відповідь дайте у вольтах.",
+        "en": "The EMF of a source is 12 V, its internal resistance is 1 Ω and the current is 2 A. Find the terminal voltage of the source. Give the answer in volts."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-terminal-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 12, "unit": "V"},
+          {"symbol": "I", "value": 2, "unit": "A"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.5", "max": "5", "step": "0.5"},
+        {"symbol": "r", "label": {"ru": "Внутреннее сопротивление, Ом", "uk": "Внутрішній опір, Ом", "en": "Internal resistance, Ω"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"U": "10"},
+      "difficulty": 1,
+      "tags": ["circuits", "terminal_voltage"]
+    },
+    {
+      "id": "problem.phys.circuits.source_efficiency.1",
+      "title": {"ru": "КПД источника тока", "uk": "ККД джерела струму", "en": "Efficiency of a current source"},
+      "statement": {
+        "ru": "Внешнее сопротивление цепи 4 Ом, внутреннее сопротивление источника 1 Ом. Найдите КПД источника. Ответ дайте десятичной дробью.",
+        "uk": "Зовнішній опір кола 4 Ом, внутрішній опір джерела 1 Ом. Знайдіть ККД джерела. Відповідь дайте десятковим дробом.",
+        "en": "The external resistance is 4 Ω and the internal resistance of the source is 1 Ω. Find the efficiency of the source. Give the answer as a decimal."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-eff-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 4, "unit": "ohm"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Внешнее сопротивление, Ом", "uk": "Зовнішній опір, Ом", "en": "External resistance, Ω"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "r", "label": {"ru": "Внутреннее сопротивление, Ом", "uk": "Внутрішній опір, Ом", "en": "Internal resistance, Ω"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"eta": "0.8"},
+      "difficulty": 1,
+      "tags": ["circuits", "source_efficiency"]
+    },
+    {
+      "id": "problem.phys.circuits.source_efficiency.2",
+      "title": {"ru": "КПД источника при другом сопротивлении", "uk": "ККД джерела за іншого опору", "en": "Efficiency of a source at a different resistance"},
+      "statement": {
+        "ru": "Внешнее сопротивление цепи 9 Ом, внутреннее сопротивление источника 1 Ом. Найдите КПД источника. Ответ дайте десятичной дробью.",
+        "uk": "Зовнішній опір кола 9 Ом, внутрішній опір джерела 1 Ом. Знайдіть ККД джерела. Відповідь дайте десятковим дробом.",
+        "en": "The external resistance is 9 Ω and the internal resistance of the source is 1 Ω. Find the efficiency of the source. Give the answer as a decimal."
+      },
+      "model": {
+        "problem_id": "problem-phys-circ-eff-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 9, "unit": "ohm"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Внешнее сопротивление, Ом", "uk": "Зовнішній опір, Ом", "en": "External resistance, Ω"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "r", "label": {"ru": "Внутреннее сопротивление, Ом", "uk": "Внутрішній опір, Ом", "en": "Internal resistance, Ω"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"eta": "0.9"},
+      "difficulty": 1,
+      "tags": ["circuits", "source_efficiency"]
+    }
+  ]
+}

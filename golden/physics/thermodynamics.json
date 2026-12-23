@@ -1,0 +1,244 @@
+{
+  "cases": [
+    {
+      "id": "phys.thermo.first_law_heat.1",
+      "description": "Первый закон: ΔU = 300 Дж, A = 200 Дж → Q = 500 Дж",
+      "model": {
+        "problem_id": "golden-phys-thermo-first-law-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dU", "value": 300, "unit": "J"},
+          {"symbol": "A", "value": 200, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "Q"}],
+        "equations": [],
+        "requested_outputs": ["Q"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Q": "500"}],
+      "required_rule_ids": ["physics.thermodynamics.first_law_heat"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.first_law_heat.2",
+      "description": "Работа по первому закону: Q = 500 Дж, ΔU = 300 Дж → A = 200 Дж",
+      "model": {
+        "problem_id": "golden-phys-thermo-first-law-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 500, "unit": "J"},
+          {"symbol": "dU", "value": 300, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "A"}],
+        "equations": [],
+        "requested_outputs": ["A"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"A": "200"}],
+      "required_rule_ids": ["physics.thermodynamics.first_law_heat"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.gas_work.1",
+      "description": "Работа газа: p = 200000 Па, ΔV = 0.01 м³ → A = 2000 Дж",
+      "model": {
+        "problem_id": "golden-phys-thermo-gas-work-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p", "value": 200000, "unit": "Pa"},
+          {"symbol": "dV", "value": "0.01", "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "A"}],
+        "equations": [],
+        "requested_outputs": ["A"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"A": "2000"}],
+      "required_rule_ids": ["physics.thermodynamics.gas_work"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.gas_work.2",
+      "description": "Изменение объёма: A = 200 Дж, p = 100000 Па → ΔV = 0.002 м³",
+      "model": {
+        "problem_id": "golden-phys-thermo-gas-work-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "A", "value": 200, "unit": "J"},
+          {"symbol": "p", "value": 100000, "unit": "Pa"}
+        ],
+        "unknowns": [{"symbol": "dV"}],
+        "equations": [],
+        "requested_outputs": ["dV"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dV": "0.002"}],
+      "required_rule_ids": ["physics.thermodynamics.gas_work"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.heat_engine_efficiency.1",
+      "description": "КПД теплового двигателя: Q1 = 1000 Дж, Q2 = 400 Дж → η = 0.6",
+      "model": {
+        "problem_id": "golden-phys-thermo-eff-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q1", "value": 1000, "unit": "J"},
+          {"symbol": "Q2", "value": 400, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"eta": "0.6"}],
+      "required_rule_ids": ["physics.thermodynamics.heat_engine_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.heat_engine_efficiency.2",
+      "description": "Теплота холодильника: Q1 = 500 Дж, η = 0.4 → Q2 = 300 Дж",
+      "model": {
+        "problem_id": "golden-phys-thermo-eff-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q1", "value": 500, "unit": "J"},
+          {"symbol": "eta", "value": "0.4"}
+        ],
+        "unknowns": [{"symbol": "Q2"}],
+        "equations": [],
+        "requested_outputs": ["Q2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Q2": "300"}],
+      "required_rule_ids": ["physics.thermodynamics.heat_engine_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.carnot_efficiency.1",
+      "description": "КПД Карно: T1 = 500 К, T2 = 300 К → η = 0.4",
+      "model": {
+        "problem_id": "golden-phys-thermo-carnot-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "T1", "value": 500, "unit": "K"},
+          {"symbol": "T2", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"eta": "0.4"}],
+      "required_rule_ids": ["physics.thermodynamics.carnot_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.carnot_efficiency.2",
+      "description": "Температура холодильника Карно: T1 = 600 К, η = 0.25 → T2 = 450 К",
+      "model": {
+        "problem_id": "golden-phys-thermo-carnot-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "T1", "value": 600, "unit": "K"},
+          {"symbol": "eta", "value": "0.25"}
+        ],
+        "unknowns": [{"symbol": "T2"}],
+        "equations": [],
+        "requested_outputs": ["T2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T2": "450"}],
+      "required_rule_ids": ["physics.thermodynamics.carnot_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.entropy_change.1",
+      "description": "Изменение энтропии: Q = 600 Дж, T = 300 К → ΔS = 2 Дж/К",
+      "model": {
+        "problem_id": "golden-phys-thermo-entropy-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 600, "unit": "J"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "dS"}],
+        "equations": [],
+        "requested_outputs": ["dS"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dS": "2"}],
+      "required_rule_ids": ["physics.thermodynamics.entropy_change"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.thermo.entropy_change.2",
+      "description": "Температура по энтропии: Q = 1000 Дж, ΔS = 2.5 Дж/К → T = 400 К",
+      "model": {
+        "problem_id": "golden-phys-thermo-entropy-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 1000, "unit": "J"},
+          {"symbol": "dS", "value": "2.5", "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "400"}],
+      "required_rule_ids": ["physics.thermodynamics.entropy_change"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

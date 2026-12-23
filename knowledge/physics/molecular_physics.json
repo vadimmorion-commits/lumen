@@ -1,0 +1,304 @@
+{
+  "package_id": "physics.molecular_physics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "molecular_physics",
+  "source": "LUMEN physics wave 11",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.molecular_physics.particle_count",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число молекул через количество вещества",
+      "description": "Число молекул равно произведению количества вещества на постоянную Авогадро: N = ν·N_A.",
+      "inputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "amount", "description": "Количество вещества"},
+        {"symbol": "N_A", "type": "scalar", "dimension": "1/amount", "description": "Постоянная Авогадро"}
+      ],
+      "outputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число молекул"}
+      ],
+      "expression": "N = nu * N_A",
+      "preconditions": ["nu > 0", "N_A > 0"],
+      "constraints": ["nu != 0", "N_A != 0"],
+      "inverse_forms": ["nu = N / N_A", "N_A = N / nu"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.particle_count",
+      "explanation_data": {"formula": "N = nu * N_A"},
+      "golden_examples": [
+        {"name": "ν = 2 моль, N_A = 6·10²³ 1/моль", "inputs": {"nu": 2, "N_A": "6e23"}, "expected": {"N": "1.2e24"}},
+        {"name": "ν = 0.5 моль, N_A = 6·10²³ 1/моль", "inputs": {"nu": "0.5", "N_A": "6e23"}, "expected": {"N": "3e23"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.molecule_mass",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса одной молекулы",
+      "description": "Масса одной молекулы равна молярной массе, делённой на постоянную Авогадро: m₀ = M/N_A.",
+      "inputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса"},
+        {"symbol": "N_A", "type": "scalar", "dimension": "1/amount", "description": "Постоянная Авогадро"}
+      ],
+      "outputs": [
+        {"symbol": "m0", "type": "scalar", "dimension": "mass", "description": "Масса одной молекулы"}
+      ],
+      "expression": "m0 = M / N_A",
+      "preconditions": ["M > 0", "N_A > 0"],
+      "constraints": ["N_A != 0"],
+      "inverse_forms": ["M = m0 * N_A", "N_A = M / m0"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.molecule_mass",
+      "explanation_data": {"formula": "m0 = M / N_A"},
+      "golden_examples": [
+        {"name": "M = 0.018 кг/моль, N_A = 6·10²³ 1/моль", "inputs": {"M": "0.018", "N_A": "6e23"}, "expected": {"m0": "3e-26"}},
+        {"name": "M = 0.036 кг/моль, N_A = 6·10²³ 1/моль", "inputs": {"M": "0.036", "N_A": "6e23"}, "expected": {"m0": "6e-26"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.ideal_gas_pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Давление идеального газа через концентрацию",
+      "description": "Давление идеального газа равно произведению концентрации молекул на постоянную Больцмана и температуру: p = n·k·T.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1/length^3", "description": "Концентрация молекул"},
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"}
+      ],
+      "expression": "p = n * k * T",
+      "preconditions": ["n > 0", "k > 0", "T > 0"],
+      "constraints": ["k != 0", "T != 0"],
+      "inverse_forms": ["n = p / (k * T)", "k = p / (n * T)", "T = p / (n * k)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.ideal_gas_pressure",
+      "explanation_data": {"formula": "p = n * k * T"},
+      "golden_examples": [
+        {"name": "n = 10²⁵ м⁻³, k = 1.38·10⁻²³ Дж/К, T = 300 К", "inputs": {"n": "1e25", "k": "1.38e-23", "T": 300}, "expected": {"p": "41400"}},
+        {"name": "n = 2·10²⁵ м⁻³, k = 1.38·10⁻²³ Дж/К, T = 400 К", "inputs": {"n": "2e25", "k": "1.38e-23", "T": 400}, "expected": {"p": "110400"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.average_kinetic_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Средняя кинетическая энергия молекулы",
+      "description": "Средняя кинетическая энергия поступательного движения молекулы идеального газа: E = (3/2)·k·T.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Средняя кинетическая энергия молекулы"}
+      ],
+      "expression": "E = 3 * k * T / 2",
+      "preconditions": ["k > 0", "T > 0"],
+      "constraints": ["k != 0", "T != 0"],
+      "inverse_forms": ["T = 2 * E / (3 * k)", "k = 2 * E / (3 * T)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.average_kinetic_energy",
+      "explanation_data": {"formula": "E = 3 * k * T / 2"},
+      "golden_examples": [
+        {"name": "k = 1.38·10⁻²³ Дж/К, T = 300 К", "inputs": {"k": "1.38e-23", "T": 300}, "expected": {"E": "6.21e-21"}},
+        {"name": "k = 1.38·10⁻²³ Дж/К, T = 400 К", "inputs": {"k": "1.38e-23", "T": 400}, "expected": {"E": "8.28e-21"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.rms_speed",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Средняя квадратичная скорость молекул",
+      "description": "Средняя квадратичная скорость молекул идеального газа: v = √(3·k·T/m).",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса одной молекулы"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Средняя квадратичная скорость"}
+      ],
+      "expression": "v = sqrt(3 * k * T / m)",
+      "preconditions": ["k > 0", "T > 0", "m > 0"],
+      "constraints": ["m != 0"],
+      "inverse_forms": ["k = m * v^2 / (3 * T)", "T = m * v^2 / (3 * k)", "m = 3 * k * T / v^2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.rms_speed",
+      "explanation_data": {"formula": "v = sqrt(3 * k * T / m)"},
+      "golden_examples": [
+        {"name": "k = 1.38·10⁻²³ Дж/К, T = 200 К, m = 2.07·10⁻²³ кг", "inputs": {"k": "1.38e-23", "T": 200, "m": "2.07e-23"}, "expected": {"v": 20}},
+        {"name": "k = 1.38·10⁻²³ Дж/К, T = 300 К, m = 1.38·10⁻²³ кг", "inputs": {"k": "1.38e-23", "T": 300, "m": "1.38e-23"}, "expected": {"v": 30}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.ideal_gas_law",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Уравнение Менделеева–Клапейрона: давление",
+      "description": "Давление идеального газа через уравнение состояния: P = ν·R·T/V.",
+      "inputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "amount", "description": "Количество вещества"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature*amount)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём газа"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"}
+      ],
+      "expression": "P = nu * R * T / V",
+      "preconditions": ["nu > 0", "R > 0", "T > 0", "V > 0"],
+      "constraints": ["R != 0", "T != 0", "V != 0"],
+      "inverse_forms": ["nu = P * V / (R * T)", "R = P * V / (nu * T)", "T = P * V / (nu * R)", "V = nu * R * T / P"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.ideal_gas_law",
+      "explanation_data": {"formula": "P = nu * R * T / V"},
+      "golden_examples": [
+        {"name": "ν = 2 моль, R = 8.31 Дж/(моль·К), T = 300 К, V = 0.1662 м³", "inputs": {"nu": 2, "R": "8.31", "T": 300, "V": "0.1662"}, "expected": {"P": 30000}},
+        {"name": "ν = 1 моль, R = 8.31 Дж/(моль·К), T = 300 К, V = 24.93 м³", "inputs": {"nu": 1, "R": "8.31", "T": 300, "V": "24.93"}, "expected": {"P": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.combined_gas_law",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объединённый газовый закон",
+      "description": "Для данной массы газа отношение P·V/T сохраняется: P₁·V₁/T₁ = P₂·V₂/T₂.",
+      "inputs": [
+        {"symbol": "P1", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Начальное давление"},
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Начальный объём"},
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Начальная температура"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Конечная температура"},
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Конечный объём"}
+      ],
+      "outputs": [
+        {"symbol": "P2", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Конечное давление"}
+      ],
+      "expression": "P2 = P1 * V1 * T2 / (T1 * V2)",
+      "preconditions": ["P1 > 0", "V1 > 0", "T1 > 0", "T2 > 0", "V2 > 0"],
+      "constraints": ["T1 != 0", "V2 != 0"],
+      "inverse_forms": [
+        "P1 = P2 * V2 * T1 / (T2 * V1)",
+        "V1 = P2 * V2 * T1 / (T2 * P1)",
+        "T1 = P1 * V1 * T2 / (P2 * V2)",
+        "T2 = P2 * V2 * T1 / (P1 * V1)",
+        "V2 = P1 * V1 * T2 / (P2 * T1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.combined_gas_law",
+      "explanation_data": {"formula": "P1 * V1 / T1 = P2 * V2 / T2"},
+      "golden_examples": [
+        {"name": "P₁ = 100 кПа, V₁ = 2 м³, T₁ = 300 К, T₂ = 600 К, V₂ = 1 м³", "inputs": {"P1": 100, "V1": 2, "T1": 300, "T2": 600, "V2": 1}, "expected": {"P2": 400}},
+        {"name": "P₁ = 200 кПа, V₁ = 3 м³, T₁ = 400 К, T₂ = 500 К, V₂ = 10 м³", "inputs": {"P1": 200, "V1": 3, "T1": 400, "T2": 500, "V2": 10}, "expected": {"P2": 75}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.internal_energy_ideal_gas",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Внутренняя энергия идеального одноатомного газа",
+      "description": "Внутренняя энергия идеального одноатомного газа: U = (3/2)·ν·R·T.",
+      "inputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "amount", "description": "Количество вещества"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature*amount)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Внутренняя энергия газа"}
+      ],
+      "expression": "U = 3 * nu * R * T / 2",
+      "preconditions": ["nu > 0", "R > 0", "T > 0"],
+      "constraints": ["nu != 0", "R != 0", "T != 0"],
+      "inverse_forms": ["nu = 2 * U / (3 * R * T)", "R = 2 * U / (3 * nu * T)", "T = 2 * U / (3 * nu * R)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.internal_energy_ideal_gas",
+      "explanation_data": {"formula": "U = 3 * nu * R * T / 2"},
+      "golden_examples": [
+        {"name": "ν = 2 моль, R = 8.31 Дж/(моль·К), T = 300 К", "inputs": {"nu": 2, "R": "8.31", "T": 300}, "expected": {"U": 7479}},
+        {"name": "ν = 1 моль, R = 8.31 Дж/(моль·К), T = 400 К", "inputs": {"nu": 1, "R": "8.31", "T": 400}, "expected": {"U": 4986}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.molecular_physics.heat_balance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Уравнение теплового баланса",
+      "description": "Без потерь теплота, отданная горячим телом, равна теплоте, полученной холодным телом: Q₂ = Q₁.",
+      "inputs": [
+        {"symbol": "Q1", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Теплота, отданная горячим телом"}
+      ],
+      "outputs": [
+        {"symbol": "Q2", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Теплота, полученная холодным телом"}
+      ],
+      "expression": "Q2 = Q1",
+      "preconditions": ["Q1 > 0"],
+      "constraints": [],
+      "inverse_forms": ["Q1 = Q2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.molecular_physics.heat_balance",
+      "explanation_data": {"formula": "Q2 = Q1"},
+      "golden_examples": [
+        {"name": "Q₁ = 8400 Дж", "inputs": {"Q1": 8400}, "expected": {"Q2": 8400}},
+        {"name": "Q₁ = 250 Дж", "inputs": {"Q1": 250}, "expected": {"Q2": 250}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 11",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

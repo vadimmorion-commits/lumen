@@ -1,0 +1,295 @@
+{
+  "package_id": "physics.circuits.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "circuits",
+  "source": "LUMEN physics wave 11 explanations",
+  "templates": [
+    {
+      "key": "physics.circuits.conductor_resistance",
+      "domain": "physics",
+      "topic": "circuits",
+      "angles": {
+        "plain": {
+          "ru": "Проводник из материала с удельным сопротивлением {rho} имеет длину {l} и сечение {S}. Чем он длиннее, тем сопротивление больше; чем толще, тем меньше.",
+          "uk": "Провідник із матеріалу з питомим опором {rho} має довжину {l} і переріз {S}. Чим він довший, тим опір більший; чим товщий, тим менший.",
+          "en": "A conductor of resistivity {rho} has length {l} and cross-section {S}. Longer means more resistance; thicker means less."
+        },
+        "why": {
+          "ru": "Сопротивление прямо пропорционально длине и обратно пропорционально площади сечения: R = ρ·l/S.",
+          "uk": "Опір прямо пропорційний довжині й обернено пропорційний площі перерізу: R = ρ·l/S.",
+          "en": "Resistance is proportional to length and inversely proportional to cross-sectional area: R = ρ·l/S."
+        },
+        "dimension": {
+          "ru": "Проверим единицы: ρ [Ом·м] · l [м] / S [м²] = Ом·м²/м² = Ом.",
+          "uk": "Перевіримо одиниці: ρ [Ом·м] · l [м] / S [м²] = Ом·м²/м² = Ом.",
+          "en": "Check units: ρ [Ω·m] · l [m] / S [m²] = Ω·m²/m² = Ω."
+        }
+      },
+      "title": {
+        "ru": "Сопротивление проводника через удельное сопротивление",
+        "uk": "Опір провідника через питомий опір",
+        "en": "Conductor resistance from resistivity"
+      },
+      "short": {
+        "ru": "Сопротивление проводника: R = ρ·l/S.",
+        "uk": "Опір провідника: R = ρ·l/S.",
+        "en": "Conductor resistance: R = ρ·l/S."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим сопротивление: {result_symbol} = {rho}·{l}/{S}.",
+          "uk": "Знаходимо опір: {result_symbol} = {rho}·{l}/{S}.",
+          "en": "Find the resistance: {result_symbol} = {rho}·{l}/{S}."
+        },
+        "why": {
+          "ru": "Электроны на длинном пути встречают больше помех, а широкое сечение пропускает ток свободнее. Отсюда R = ρ·l/S, где ρ — свойство материала.",
+          "uk": "Електрони на довгому шляху зустрічають більше перешкод, а широкий переріз пропускає струм вільніше. Звідси R = ρ·l/S, де ρ — властивість матеріалу.",
+          "en": "Electrons face more obstacles along a longer path, and a wider section lets current flow more freely. Hence R = ρ·l/S, where ρ is a material property."
+        },
+        "formula": "R = rho * l / S",
+        "substitution": "{rho} * {l} / {S} = {result_value}",
+        "result": {
+          "ru": "Сопротивление проводника равно {result_value} (в единицах СИ — Ом).",
+          "uk": "Опір провідника дорівнює {result_value} (в одиницях СІ — Ом).",
+          "en": "The conductor resistance is {result_value} (SI units — Ω)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, от чего зависит сопротивление проводника.",
+          "uk": "Розберемо, від чого залежить опір провідника.",
+          "en": "Let us see what conductor resistance depends on."
+        },
+        "micro_steps": [
+          {
+            "ru": "Удельное сопротивление ρ — это сопротивление куска длиной 1 м и сечением 1 м².",
+            "uk": "Питомий опір ρ — це опір шматка довжиною 1 м і перерізом 1 м².",
+            "en": "Resistivity ρ is the resistance of a piece 1 m long with a 1 m² cross-section."
+          },
+          {
+            "ru": "Вдвое длиннее — вдвое больше сопротивление; вдвое толще — вдвое меньше.",
+            "uk": "Удвічі довший — удвічі більший опір; удвічі товщий — удвічі менший.",
+            "en": "Twice as long means twice the resistance; twice as thick means half."
+          },
+          {
+            "ru": "Обе зависимости вместе: R = ρ·l/S. Подставляем: {substitution}.",
+            "uk": "Обидві залежності разом: R = ρ·l/S. Підставляємо: {substitution}.",
+            "en": "Both dependencies together: R = ρ·l/S. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.circuits.source_current",
+      "domain": "physics",
+      "topic": "circuits",
+      "angles": {
+        "plain": {
+          "ru": "Источник с ЭДС {emf} и внутренним сопротивлением {r} замкнут на внешнее сопротивление {R}. Ток в цепи находим по закону Ома для полной цепи.",
+          "uk": "Джерело з ЕРС {emf} і внутрішнім опором {r} замкнене на зовнішній опір {R}. Струм у колі знаходимо за законом Ома для повного кола.",
+          "en": "A source with EMF {emf} and internal resistance {r} feeds an external resistance {R}. The current follows from Ohm's law for a complete circuit."
+        },
+        "why": {
+          "ru": "ЭДС равна падению напряжения и на внешнем, и на внутреннем участке: ε = I·(R + r), поэтому I = ε/(R + r).",
+          "uk": "ЕРС дорівнює падінню напруги і на зовнішній, і на внутрішній ділянці: ε = I·(R + r), тому I = ε/(R + r).",
+          "en": "EMF equals the voltage drop across both the external and the internal section: ε = I·(R + r), so I = ε/(R + r)."
+        }
+      },
+      "title": {
+        "ru": "Закон Ома для полной цепи: сила тока",
+        "uk": "Закон Ома для повного кола: сила струму",
+        "en": "Ohm's law for a complete circuit: current"
+      },
+      "short": {
+        "ru": "Сила тока в полной цепи: I = ε/(R + r).",
+        "uk": "Сила струму в повному колі: I = ε/(R + r).",
+        "en": "Current in a complete circuit: I = ε/(R + r)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим силу тока: {result_symbol} = {emf}/({R} + {r}).",
+          "uk": "Знаходимо силу струму: {result_symbol} = {emf}/({R} + {r}).",
+          "en": "Find the current: {result_symbol} = {emf}/({R} + {r})."
+        },
+        "why": {
+          "ru": "Ток течёт по всей замкнутой цепи, преодолевая и внешнее, и внутреннее сопротивление источника.",
+          "uk": "Струм тече по всьому замкненому колу, долаючи і зовнішній, і внутрішній опір джерела.",
+          "en": "Current flows around the whole closed circuit, overcoming both the external and internal source resistance."
+        },
+        "formula": "I = emf / (R + r)",
+        "substitution": "{emf} / ({R} + {r}) = {result_value}",
+        "result": {
+          "ru": "Сила тока равна {result_value} (в единицах СИ — А).",
+          "uk": "Сила струму дорівнює {result_value} (в одиницях СІ — А).",
+          "en": "The current is {result_value} (SI units — A)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, зачем в формуле внутреннее сопротивление.",
+          "uk": "Розберемо, навіщо у формулі внутрішній опір.",
+          "en": "Let us see why the internal resistance is in the formula."
+        },
+        "micro_steps": [
+          {
+            "ru": "ЭДС ε — работа стороны на единицу заряда, она вся «тратится» в цепи.",
+            "uk": "ЕРС ε — робота сторонніх сил на одиницю заряду, вона вся «витрачається» в колі.",
+            "en": "EMF ε is work per unit charge, and all of it is spent around the circuit."
+          },
+          {
+            "ru": "На внешнем участке падает I·R, на внутреннем — I·r.",
+            "uk": "На зовнішній ділянці падає I·R, на внутрішній — I·r.",
+            "en": "The external section drops I·R, the internal one drops I·r."
+          },
+          {
+            "ru": "ε = I·R + I·r, откуда I = ε/(R + r). Подставляем: {substitution}.",
+            "uk": "ε = I·R + I·r, звідки I = ε/(R + r). Підставляємо: {substitution}.",
+            "en": "ε = I·R + I·r, hence I = ε/(R + r). Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.circuits.terminal_voltage",
+      "domain": "physics",
+      "topic": "circuits",
+      "angles": {
+        "plain": {
+          "ru": "При токе {I} часть ЭДС {emf} теряется на внутреннем сопротивлении {r}. На зажимах остаётся меньшее напряжение.",
+          "uk": "За струму {I} частина ЕРС {emf} губиться на внутрішньому опорі {r}. На клемах залишається менша напруга.",
+          "en": "At current {I} part of the EMF {emf} is lost across the internal resistance {r}. Less voltage remains at the terminals."
+        },
+        "why": {
+          "ru": "Падение напряжения внутри источника равно I·r, поэтому на зажимах U = ε − I·r.",
+          "uk": "Падіння напруги всередині джерела дорівнює I·r, тому на клемах U = ε − I·r.",
+          "en": "The voltage drop inside the source is I·r, so the terminal voltage is U = ε − I·r."
+        }
+      },
+      "title": {
+        "ru": "Напряжение на зажимах источника тока",
+        "uk": "Напруга на клемах джерела струму",
+        "en": "Terminal voltage of a current source"
+      },
+      "short": {
+        "ru": "Напряжение на зажимах: U = ε − I·r.",
+        "uk": "Напруга на клемах: U = ε − I·r.",
+        "en": "Terminal voltage: U = ε − I·r."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим напряжение на зажимах: {result_symbol} = {emf} − {I}·{r}.",
+          "uk": "Знаходимо напругу на клемах: {result_symbol} = {emf} − {I}·{r}.",
+          "en": "Find the terminal voltage: {result_symbol} = {emf} − {I}·{r}."
+        },
+        "why": {
+          "ru": "Полная ЭДС делится между внешним участком и внутренним сопротивлением источника. Внешнему участку достаётся U = ε − I·r.",
+          "uk": "Повна ЕРС ділиться між зовнішньою ділянкою та внутрішнім опором джерела. Зовнішній ділянці дістається U = ε − I·r.",
+          "en": "The total EMF is shared between the external section and the source internal resistance. The external section gets U = ε − I·r."
+        },
+        "formula": "U = emf - I * r",
+        "substitution": "{emf} - {I} * {r} = {result_value}",
+        "result": {
+          "ru": "Напряжение на зажимах равно {result_value} (в единицах СИ — В).",
+          "uk": "Напруга на клемах дорівнює {result_value} (в одиницях СІ — В).",
+          "en": "The terminal voltage is {result_value} (SI units — V)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему напряжение на зажимах зависит от тока.",
+          "uk": "Розберемо, чому напруга на клемах залежить від струму.",
+          "en": "Let us see why terminal voltage depends on current."
+        },
+        "micro_steps": [
+          {
+            "ru": "Пока цепь разомкнута, ток равен нулю и напряжение на зажимах равно ЭДС.",
+            "uk": "Поки коло розімкнене, струм дорівнює нулю і напруга на клемах дорівнює ЕРС.",
+            "en": "While the circuit is open the current is zero and the terminal voltage equals the EMF."
+          },
+          {
+            "ru": "При токе I внутри источника «теряется» I·r.",
+            "uk": "За струму I всередині джерела «губиться» I·r.",
+            "en": "At current I, an amount I·r is lost inside the source."
+          },
+          {
+            "ru": "Остаётся U = ε − I·r. Подставляем: {substitution}.",
+            "uk": "Залишається U = ε − I·r. Підставляємо: {substitution}.",
+            "en": "What remains is U = ε − I·r. Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "physics.circuits.source_efficiency",
+      "domain": "physics",
+      "topic": "circuits",
+      "angles": {
+        "plain": {
+          "ru": "Источник отдаёт энергию во внешнюю цепь с сопротивлением {R}, но часть теряется на его собственном сопротивлении {r}. КПД показывает, какая доля мощности досталась внешней цепи.",
+          "uk": "Джерело віддає енергію в зовнішнє коло з опором {R}, але частина губиться на його власному опорі {r}. ККД показує, яка частка потужності дісталася зовнішньому колу.",
+          "en": "The source delivers energy to the external circuit of resistance {R}, but part is lost on its own resistance {r}. Efficiency shows what share of power reaches the external circuit."
+        },
+        "why": {
+          "ru": "Полная мощность пропорциональна (R + r), полезная — R, поэтому η = R/(R + r).",
+          "uk": "Повна потужність пропорційна (R + r), корисна — R, тому η = R/(R + r).",
+          "en": "Total power is proportional to (R + r), useful power to R, so η = R/(R + r)."
+        }
+      },
+      "title": {
+        "ru": "КПД источника тока",
+        "uk": "ККД джерела струму",
+        "en": "Source efficiency"
+      },
+      "short": {
+        "ru": "КПД источника тока: η = R/(R + r).",
+        "uk": "ККД джерела струму: η = R/(R + r).",
+        "en": "Source efficiency: η = R/(R + r)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим КПД: {result_symbol} = {R}/({R} + {r}).",
+          "uk": "Знаходимо ККД: {result_symbol} = {R}/({R} + {r}).",
+          "en": "Find the efficiency: {result_symbol} = {R}/({R} + {r})."
+        },
+        "why": {
+          "ru": "Полезная мощность выделяется на внешнем сопротивлении (I²·R), полная — на всей цепи (I²·(R + r)). Их отношение — КПД.",
+          "uk": "Корисна потужність виділяється на зовнішньому опорі (I²·R), повна — на всьому колі (I²·(R + r)). Їхнє відношення — ККД.",
+          "en": "Useful power is released on the external resistance (I²·R), total power on the whole circuit (I²·(R + r)). Their ratio is the efficiency."
+        },
+        "formula": "eta = R / (R + r)",
+        "substitution": "{R} / ({R} + {r}) = {result_value}",
+        "result": {
+          "ru": "КПД источника равен {result_value} (доля).",
+          "uk": "ККД джерела дорівнює {result_value} (частка).",
+          "en": "The source efficiency is {result_value} (a fraction)."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разберём, почему КПД растёт с ростом внешнего сопротивления.",
+          "uk": "Розберемо, чому ККД зростає зі зростанням зовнішнього опору.",
+          "en": "Let us see why efficiency grows with external resistance."
+        },
+        "micro_steps": [
+          {
+            "ru": "Ток один и тот же в обоих сопротивлениях.",
+            "uk": "Струм один і той самий в обох опорах.",
+            "en": "The same current flows through both resistances."
+          },
+          {
+            "ru": "Мощность на участке равна I²·R, поэтому доля энергии пропорциональна сопротивлению.",
+            "uk": "Потужність на ділянці дорівнює I²·R, тому частка енергії пропорційна опору.",
+            "en": "Power on a section is I²·R, so the energy share is proportional to resistance."
+          },
+          {
+            "ru": "Чем больше R по сравнению с r, тем выше КПД: {substitution}.",
+            "uk": "Чим більший R порівняно з r, тим вищий ККД: {substitution}.",
+            "en": "The larger R is compared to r, the higher the efficiency: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

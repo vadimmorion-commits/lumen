@@ -1,0 +1,202 @@
+{
+  "cases": [
+    {
+      "id": "phys.circuits.conductor_resistance.1",
+      "description": "Сопротивление проводника: ρ = 1.7·10⁻⁸ Ом·м, l = 100 м, S = 10⁻⁶ м² → R = 1.7 Ом",
+      "model": {
+        "problem_id": "golden-phys-circ-conduct-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "rho", "value": "1.7e-8", "unit": "ohm*m"},
+          {"symbol": "l", "value": 100, "unit": "m"},
+          {"symbol": "S", "value": "1e-6", "unit": "m^2"}
+        ],
+        "unknowns": [{"symbol": "R"}],
+        "equations": [],
+        "requested_outputs": ["R"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"R": "1.7"}],
+      "required_rule_ids": ["physics.circuits.conductor_resistance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.conductor_resistance.2",
+      "description": "Площадь сечения: R = 0.5 Ом, ρ = 10⁻⁶ Ом·м, l = 2 м → S = 4·10⁻⁶ м²",
+      "model": {
+        "problem_id": "golden-phys-circ-conduct-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": "0.5", "unit": "ohm"},
+          {"symbol": "rho", "value": "1e-6", "unit": "ohm*m"},
+          {"symbol": "l", "value": 2, "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "S"}],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"S": "4e-6"}],
+      "required_rule_ids": ["physics.circuits.conductor_resistance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.source_current.1",
+      "description": "Ток в цепи: ЭДС = 12 В, R = 5 Ом, r = 1 Ом → I = 2 А",
+      "model": {
+        "problem_id": "golden-phys-circ-source-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 12, "unit": "V"},
+          {"symbol": "R", "value": 5, "unit": "ohm"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "I"}],
+        "equations": [],
+        "requested_outputs": ["I"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"I": "2"}],
+      "required_rule_ids": ["physics.circuits.source_current"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.source_current.2",
+      "description": "Внутреннее сопротивление: ЭДС = 10 В, R = 4 Ом, I = 2 А → r = 1 Ом",
+      "model": {
+        "problem_id": "golden-phys-circ-source-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 10, "unit": "V"},
+          {"symbol": "R", "value": 4, "unit": "ohm"},
+          {"symbol": "I", "value": 2, "unit": "A"}
+        ],
+        "unknowns": [{"symbol": "r"}],
+        "equations": [],
+        "requested_outputs": ["r"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"r": "1"}],
+      "required_rule_ids": ["physics.circuits.source_current"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.terminal_voltage.1",
+      "description": "Напряжение на зажимах: ЭДС = 12 В, I = 2 А, r = 1 Ом → U = 10 В",
+      "model": {
+        "problem_id": "golden-phys-circ-terminal-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 12, "unit": "V"},
+          {"symbol": "I", "value": 2, "unit": "A"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"U": "10"}],
+      "required_rule_ids": ["physics.circuits.terminal_voltage"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.terminal_voltage.2",
+      "description": "Внутреннее сопротивление по напряжению: ЭДС = 6 В, I = 1 А, U = 4 В → r = 2 Ом",
+      "model": {
+        "problem_id": "golden-phys-circ-terminal-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "emf", "value": 6, "unit": "V"},
+          {"symbol": "I", "value": 1, "unit": "A"},
+          {"symbol": "U", "value": 4, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "r"}],
+        "equations": [],
+        "requested_outputs": ["r"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"r": "2"}],
+      "required_rule_ids": ["physics.circuits.terminal_voltage"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.source_efficiency.1",
+      "description": "КПД источника: R = 4 Ом, r = 1 Ом → η = 0.8",
+      "model": {
+        "problem_id": "golden-phys-circ-eff-1",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 4, "unit": "ohm"},
+          {"symbol": "r", "value": 1, "unit": "ohm"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"eta": "0.8"}],
+      "required_rule_ids": ["physics.circuits.source_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.circuits.source_efficiency.2",
+      "description": "Внутреннее сопротивление по КПД: R = 3 Ом, η = 0.6 → r = 2 Ом",
+      "model": {
+        "problem_id": "golden-phys-circ-eff-2",
+        "domain": "physics",
+        "topic": "circuits",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 3, "unit": "ohm"},
+          {"symbol": "eta", "value": "0.6"}
+        ],
+        "unknowns": [{"symbol": "r"}],
+        "equations": [],
+        "requested_outputs": ["r"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"r": "2"}],
+      "required_rule_ids": ["physics.circuits.source_efficiency"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

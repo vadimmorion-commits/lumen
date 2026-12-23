@@ -1,0 +1,450 @@
+{
+  "cases": [
+    {
+      "id": "phys.mol.particle_count.1",
+      "description": "Число молекул: ν = 2 моль, N_A = 6·10²³ 1/моль",
+      "model": {
+        "problem_id": "golden-phys-mol-count-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "N"}],
+        "equations": [],
+        "requested_outputs": ["N"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"N": "1.2e24"}],
+      "required_rule_ids": ["physics.molecular_physics.particle_count"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.particle_count.2",
+      "description": "Количество вещества по числу молекул: N = 3·10²³, N_A = 6·10²³ 1/моль",
+      "model": {
+        "problem_id": "golden-phys-mol-count-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N", "value": "3e23"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "nu"}],
+        "equations": [],
+        "requested_outputs": ["nu"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"nu": "0.5"}],
+      "required_rule_ids": ["physics.molecular_physics.particle_count"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.molecule_mass.1",
+      "description": "Масса молекулы: M = 0.018 кг/моль, N_A = 6·10²³ 1/моль",
+      "model": {
+        "problem_id": "golden-phys-mol-mass-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "M", "value": "0.018", "unit": "kg/mol"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "m0"}],
+        "equations": [],
+        "requested_outputs": ["m0"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m0": "3e-26"}],
+      "required_rule_ids": ["physics.molecular_physics.molecule_mass"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.molecule_mass.2",
+      "description": "Молярная масса по массе молекулы: m₀ = 6·10⁻²⁶ кг, N_A = 6·10²³ 1/моль",
+      "model": {
+        "problem_id": "golden-phys-mol-mass-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "m0", "value": "6e-26", "unit": "kg"},
+          {"symbol": "N_A", "value": "6e23", "unit": "1/mol"}
+        ],
+        "unknowns": [{"symbol": "M"}],
+        "equations": [],
+        "requested_outputs": ["M"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"M": "0.036"}],
+      "required_rule_ids": ["physics.molecular_physics.molecule_mass"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.ideal_gas_pressure.1",
+      "description": "Давление через концентрацию: n = 10²⁵ м⁻³, T = 300 К",
+      "model": {
+        "problem_id": "golden-phys-mol-press-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": "1e25", "unit": "1/m^3"},
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "p"}],
+        "equations": [],
+        "requested_outputs": ["p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"p": "41400"}],
+      "required_rule_ids": ["physics.molecular_physics.ideal_gas_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.ideal_gas_pressure.2",
+      "description": "Температура по давлению: p = 110400 Па, n = 2·10²⁵ м⁻³",
+      "model": {
+        "problem_id": "golden-phys-mol-press-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p", "value": 110400, "unit": "Pa"},
+          {"symbol": "n", "value": "2e25", "unit": "1/m^3"},
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "400"}],
+      "required_rule_ids": ["physics.molecular_physics.ideal_gas_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.average_kinetic_energy.1",
+      "description": "Средняя кинетическая энергия молекулы при T = 300 К",
+      "model": {
+        "problem_id": "golden-phys-mol-ekin-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"E": "6.21e-21"}],
+      "required_rule_ids": ["physics.molecular_physics.average_kinetic_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.average_kinetic_energy.2",
+      "description": "Температура по средней энергии: E = 8.28·10⁻²¹ Дж",
+      "model": {
+        "problem_id": "golden-phys-mol-ekin-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E", "value": "8.28e-21", "unit": "J"},
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "400"}],
+      "required_rule_ids": ["physics.molecular_physics.average_kinetic_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.rms_speed.1",
+      "description": "Средняя квадратичная скорость: T = 200 К, m = 2.07·10⁻²³ кг",
+      "model": {
+        "problem_id": "golden-phys-mol-rms-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 200, "unit": "K"},
+          {"symbol": "m", "value": "2.07e-23", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "20"}],
+      "required_rule_ids": ["physics.molecular_physics.rms_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.rms_speed.2",
+      "description": "Температура по средней квадратичной скорости: v = 30 м/с",
+      "model": {
+        "problem_id": "golden-phys-mol-rms-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "v", "value": 30, "unit": "m/s"},
+          {"symbol": "k", "value": "1.38e-23", "unit": "J/K"},
+          {"symbol": "m", "value": "1.38e-23", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "300"}],
+      "required_rule_ids": ["physics.molecular_physics.rms_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.ideal_gas_law.1",
+      "description": "Уравнение Менделеева–Клапейрона: ν = 2 моль, T = 300 К, V = 0.1662 м³",
+      "model": {
+        "problem_id": "golden-phys-mol-law-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "V", "value": "0.1662", "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "P"}],
+        "equations": [],
+        "requested_outputs": ["P"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"P": "30000"}],
+      "required_rule_ids": ["physics.molecular_physics.ideal_gas_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.ideal_gas_law.2",
+      "description": "Объём газа из уравнения состояния: P = 100 Па, ν = 1 моль, T = 300 К",
+      "model": {
+        "problem_id": "golden-phys-mol-law-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P", "value": 100, "unit": "Pa"},
+          {"symbol": "nu", "value": 1, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "V"}],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"V": "24.93"}],
+      "required_rule_ids": ["physics.molecular_physics.ideal_gas_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.combined_gas_law.1",
+      "description": "Объединённый газовый закон: P₁ = 100 Па, V₁ = 2 м³, T₁ = 300 К, T₂ = 600 К, V₂ = 1 м³",
+      "model": {
+        "problem_id": "golden-phys-mol-comb-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P1", "value": 100, "unit": "Pa"},
+          {"symbol": "V1", "value": 2, "unit": "m^3"},
+          {"symbol": "T1", "value": 300, "unit": "K"},
+          {"symbol": "T2", "value": 600, "unit": "K"},
+          {"symbol": "V2", "value": 1, "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "P2"}],
+        "equations": [],
+        "requested_outputs": ["P2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"P2": "400"}],
+      "required_rule_ids": ["physics.molecular_physics.combined_gas_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.combined_gas_law.2",
+      "description": "Конечная температура: P₁ = 200 Па, V₁ = 3 м³, T₁ = 400 К, P₂ = 75 Па, V₂ = 10 м³",
+      "model": {
+        "problem_id": "golden-phys-mol-comb-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P1", "value": 200, "unit": "Pa"},
+          {"symbol": "V1", "value": 3, "unit": "m^3"},
+          {"symbol": "T1", "value": 400, "unit": "K"},
+          {"symbol": "P2", "value": 75, "unit": "Pa"},
+          {"symbol": "V2", "value": 10, "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "T2"}],
+        "equations": [],
+        "requested_outputs": ["T2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T2": "500"}],
+      "required_rule_ids": ["physics.molecular_physics.combined_gas_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.internal_energy.1",
+      "description": "Внутренняя энергия: ν = 2 моль, T = 300 К",
+      "model": {
+        "problem_id": "golden-phys-mol-uint-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"U": "7479"}],
+      "required_rule_ids": ["physics.molecular_physics.internal_energy_ideal_gas"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.internal_energy.2",
+      "description": "Температура по внутренней энергии: U = 4986 Дж, ν = 1 моль",
+      "model": {
+        "problem_id": "golden-phys-mol-uint-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "U", "value": 4986, "unit": "J"},
+          {"symbol": "nu", "value": 1, "unit": "mol"},
+          {"symbol": "R", "value": "8.31", "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "400"}],
+      "required_rule_ids": ["physics.molecular_physics.internal_energy_ideal_gas"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.heat_balance.1",
+      "description": "Тепловой баланс: горячее тело отдало Q₁ = 8400 Дж",
+      "model": {
+        "problem_id": "golden-phys-mol-balance-1",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q1", "value": 8400, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "Q2"}],
+        "equations": [],
+        "requested_outputs": ["Q2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Q2": "8400"}],
+      "required_rule_ids": ["physics.molecular_physics.heat_balance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.mol.heat_balance.2",
+      "description": "Тепловой баланс: Q₁ = 250 Дж, найти Q₂",
+      "model": {
+        "problem_id": "golden-phys-mol-balance-2",
+        "domain": "physics",
+        "topic": "molecular_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q1", "value": 250, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "Q2"}],
+        "equations": [],
+        "requested_outputs": ["Q2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Q2": "250"}],
+      "required_rule_ids": ["physics.molecular_physics.heat_balance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "package_id": "physics.concepts.wave9",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "molecular_physics",
+  "source": "LUMEN physics concepts wave 11",
+  "concepts": [
+    {
+      "id": "physics.molecular_physics.particle_count",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Число молекул и количество вещества",
+        "uk": "Число молекул і кількість речовини",
+        "en": "Number of molecules and amount of substance"
+      },
+      "definition": {
+        "ru": "Число молекул N равно произведению количества вещества ν (в молях) на постоянную Авогадро N_A = 6·10²³ 1/моль: N = ν·N_A. Один моль любого вещества содержит одно и то же число частиц.",
+        "uk": "Число молекул N дорівнює добутку кількості речовини ν (у молях) на сталу Авогадро N_A = 6·10²³ 1/моль: N = ν·N_A. Один моль будь-якої речовини містить однакове число частинок.",
+        "en": "The number of molecules N equals the amount of substance ν (in moles) times Avogadro's constant N_A = 6·10²³ 1/mol: N = ν·N_A. One mole of any substance contains the same number of particles."
+      },
+      "examples": [
+        {
+          "ru": "ν = 2 моль → N = 2 · 6·10²³ = 1,2·10²⁴ молекул.",
+          "uk": "ν = 2 моль → N = 2 · 6·10²³ = 1,2·10²⁴ молекул.",
+          "en": "ν = 2 mol → N = 2 · 6·10²³ = 1.2·10²⁴ molecules."
+        }
+      ],
+      "prerequisites": [],
+      "related": ["physics.molecular_physics.molecule_mass"],
+      "rule_ids": ["physics.molecular_physics.particle_count"]
+    },
+    {
+      "id": "physics.molecular_physics.molecule_mass",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Масса одной молекулы",
+        "uk": "Маса однієї молекули",
+        "en": "Mass of one molecule"
+      },
+      "definition": {
+        "ru": "Масса одной молекулы m₀ равна молярной массе M, делённой на постоянную Авогадро: m₀ = M/N_A. Молярная масса выражается в кг/моль, масса молекулы — в килограммах.",
+        "uk": "Маса однієї молекули m₀ дорівнює молярній масі M, поділеній на сталу Авогадро: m₀ = M/N_A. Молярна маса виражається в кг/моль, маса молекули — у кілограмах.",
+        "en": "The mass of one molecule m₀ equals the molar mass M divided by Avogadro's constant: m₀ = M/N_A. Molar mass is given in kg/mol and molecular mass in kilograms."
+      },
+      "examples": [
+        {
+          "ru": "M = 0,018 кг/моль → m₀ = 0,018 / (6·10²³) = 3·10⁻²⁶ кг.",
+          "uk": "M = 0,018 кг/моль → m₀ = 0,018 / (6·10²³) = 3·10⁻²⁶ кг.",
+          "en": "M = 0.018 kg/mol → m₀ = 0.018 / (6·10²³) = 3·10⁻²⁶ kg."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.particle_count"],
+      "related": ["physics.molecular_physics.rms_speed"],
+      "rule_ids": ["physics.molecular_physics.molecule_mass"]
+    },
+    {
+      "id": "physics.molecular_physics.average_kinetic_energy",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Средняя кинетическая энергия молекулы",
+        "uk": "Середня кінетична енергія молекули",
+        "en": "Average kinetic energy of a molecule"
+      },
+      "definition": {
+        "ru": "Средняя кинетическая энергия поступательного движения одной молекулы идеального газа зависит только от температуры: E = 3kT/2, где k = 1,38·10⁻²³ Дж/К — постоянная Больцмана.",
+        "uk": "Середня кінетична енергія поступального руху однієї молекули ідеального газу залежить лише від температури: E = 3kT/2, де k = 1,38·10⁻²³ Дж/К — стала Больцмана.",
+        "en": "The average translational kinetic energy of one ideal gas molecule depends only on temperature: E = 3kT/2, where k = 1.38·10⁻²³ J/K is Boltzmann's constant."
+      },
+      "examples": [
+        {
+          "ru": "T = 300 К → E = 1,5 · 1,38·10⁻²³ · 300 = 6,21·10⁻²¹ Дж.",
+          "uk": "T = 300 К → E = 1,5 · 1,38·10⁻²³ · 300 = 6,21·10⁻²¹ Дж.",
+          "en": "T = 300 K → E = 1.5 · 1.38·10⁻²³ · 300 = 6.21·10⁻²¹ J."
+        }
+      ],
+      "prerequisites": ["physics.thermal.heat_quantity"],
+      "related": ["physics.molecular_physics.rms_speed", "physics.molecular_physics.internal_energy_ideal_gas"],
+      "rule_ids": ["physics.molecular_physics.average_kinetic_energy"]
+    },
+    {
+      "id": "physics.molecular_physics.rms_speed",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Средняя квадратичная скорость молекул",
+        "uk": "Середня квадратична швидкість молекул",
+        "en": "Root-mean-square speed of molecules"
+      },
+      "definition": {
+        "ru": "Средняя квадратичная скорость молекул v = √(3kT/m), где m — масса одной молекулы. Она растёт с температурой и уменьшается с ростом массы молекулы.",
+        "uk": "Середня квадратична швидкість молекул v = √(3kT/m), де m — маса однієї молекули. Вона зростає з температурою і зменшується зі зростанням маси молекули.",
+        "en": "The root-mean-square speed of molecules is v = √(3kT/m), where m is the mass of one molecule. It grows with temperature and decreases as the molecular mass increases."
+      },
+      "examples": [
+        {
+          "ru": "k = 1,38·10⁻²³ Дж/К, T = 300 К, m = 1,38·10⁻²³ кг → v = √(3·300) = 30 м/с.",
+          "uk": "k = 1,38·10⁻²³ Дж/К, T = 300 К, m = 1,38·10⁻²³ кг → v = √(3·300) = 30 м/с.",
+          "en": "k = 1.38·10⁻²³ J/K, T = 300 K, m = 1.38·10⁻²³ kg → v = √(3·300) = 30 m/s."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.average_kinetic_energy"],
+      "related": ["physics.molecular_physics.ideal_gas_pressure"],
+      "rule_ids": ["physics.molecular_physics.rms_speed"]
+    },
+    {
+      "id": "physics.molecular_physics.ideal_gas_pressure",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Давление идеального газа",
+        "uk": "Тиск ідеального газу",
+        "en": "Ideal gas pressure"
+      },
+      "definition": {
+        "ru": "Давление идеального газа равно произведению концентрации молекул n на постоянную Больцмана и температуру: p = n·k·T. Концентрация n — это число молекул в единице объёма.",
+        "uk": "Тиск ідеального газу дорівнює добутку концентрації молекул n на сталу Больцмана і температуру: p = n·k·T. Концентрація n — це число молекул в одиниці об'єму.",
+        "en": "The pressure of an ideal gas equals the number density of molecules n times Boltzmann's constant and the temperature: p = n·k·T. The number density n is the number of molecules per unit volume."
+      },
+      "examples": [
+        {
+          "ru": "n = 3·10²⁵ м⁻³, T = 300 К → p = 3·10²⁵ · 1,38·10⁻²³ · 300 = 124200 Па.",
+          "uk": "n = 3·10²⁵ м⁻³, T = 300 К → p = 3·10²⁵ · 1,38·10⁻²³ · 300 = 124200 Па.",
+          "en": "n = 3·10²⁵ m⁻³, T = 300 K → p = 3·10²⁵ · 1.38·10⁻²³ · 300 = 124200 Pa."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.average_kinetic_energy"],
+      "related": ["physics.molecular_physics.ideal_gas_law"],
+      "rule_ids": ["physics.molecular_physics.ideal_gas_pressure"]
+    },
+    {
+      "id": "physics.molecular_physics.ideal_gas_law",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Уравнение Менделеева — Клапейрона",
+        "uk": "Рівняння Менделєєва — Клапейрона",
+        "en": "Ideal gas law"
+      },
+      "definition": {
+        "ru": "Связь давления, объёма и температуры идеального газа: P·V = ν·R·T, то есть P = νRT/V. Универсальная газовая постоянная R = 8,31 Дж/(моль·К).",
+        "uk": "Зв'язок тиску, об'єму і температури ідеального газу: P·V = ν·R·T, тобто P = νRT/V. Універсальна газова стала R = 8,31 Дж/(моль·К).",
+        "en": "The relation between pressure, volume and temperature of an ideal gas: P·V = ν·R·T, that is P = νRT/V. The universal gas constant is R = 8.31 J/(mol·K)."
+      },
+      "examples": [
+        {
+          "ru": "ν = 1 моль, T = 300 К, V = 0,025 м³ → P = 8,31·300 / 0,025 = 99720 Па.",
+          "uk": "ν = 1 моль, T = 300 К, V = 0,025 м³ → P = 8,31·300 / 0,025 = 99720 Па.",
+          "en": "ν = 1 mol, T = 300 K, V = 0.025 m³ → P = 8.31·300 / 0.025 = 99720 Pa."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.ideal_gas_pressure"],
+      "related": ["physics.molecular_physics.combined_gas_law"],
+      "rule_ids": ["physics.molecular_physics.ideal_gas_law"]
+    },
+    {
+      "id": "physics.molecular_physics.combined_gas_law",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Объединённый газовый закон",
+        "uk": "Об'єднаний газовий закон",
+        "en": "Combined gas law"
+      },
+      "definition": {
+        "ru": "При переходе газа из состояния 1 в состояние 2 отношение P·V/T остаётся постоянным: P₁V₁/T₁ = P₂V₂/T₂, откуда P₂ = P₁V₁T₂/(T₁V₂).",
+        "uk": "Під час переходу газу зі стану 1 у стан 2 відношення P·V/T залишається сталим: P₁V₁/T₁ = P₂V₂/T₂, звідки P₂ = P₁V₁T₂/(T₁V₂).",
+        "en": "When a gas goes from state 1 to state 2 the ratio P·V/T stays constant: P₁V₁/T₁ = P₂V₂/T₂, hence P₂ = P₁V₁T₂/(T₁V₂)."
+      },
+      "examples": [
+        {
+          "ru": "P₁ = 200 кПа, V₁ = 3 м³, T₁ = 300 К, T₂ = 400 К, V₂ = 4 м³ → P₂ = 200000·3·400 / (300·4) = 200000 Па.",
+          "uk": "P₁ = 200 кПа, V₁ = 3 м³, T₁ = 300 К, T₂ = 400 К, V₂ = 4 м³ → P₂ = 200000·3·400 / (300·4) = 200000 Па.",
+          "en": "P₁ = 200 kPa, V₁ = 3 m³, T₁ = 300 K, T₂ = 400 K, V₂ = 4 m³ → P₂ = 200000·3·400 / (300·4) = 200000 Pa."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.ideal_gas_law"],
+      "related": ["physics.molecular_physics.ideal_gas_law"],
+      "rule_ids": ["physics.molecular_physics.combined_gas_law"]
+    },
+    {
+      "id": "physics.molecular_physics.internal_energy_ideal_gas",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Внутренняя энергия идеального газа",
+        "uk": "Внутрішня енергія ідеального газу",
+        "en": "Internal energy of an ideal gas"
+      },
+      "definition": {
+        "ru": "Внутренняя энергия одноатомного идеального газа U = 3νRT/2. Она определяется числом молекул и температурой и не зависит от объёма.",
+        "uk": "Внутрішня енергія одноатомного ідеального газу U = 3νRT/2. Вона визначається числом молекул і температурою й не залежить від об'єму.",
+        "en": "The internal energy of a monatomic ideal gas is U = 3νRT/2. It depends on the number of molecules and the temperature and not on the volume."
+      },
+      "examples": [
+        {
+          "ru": "ν = 2 моль, T = 300 К → U = 1,5 · 2 · 8,31 · 300 = 7479 Дж.",
+          "uk": "ν = 2 моль, T = 300 К → U = 1,5 · 2 · 8,31 · 300 = 7479 Дж.",
+          "en": "ν = 2 mol, T = 300 K → U = 1.5 · 2 · 8.31 · 300 = 7479 J."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.average_kinetic_energy"],
+      "related": ["physics.thermodynamics.first_law_heat"],
+      "rule_ids": ["physics.molecular_physics.internal_energy_ideal_gas"]
+    },
+    {
+      "id": "physics.molecular_physics.heat_balance",
+      "domain": "physics",
+      "topic": "molecular_physics",
+      "title": {
+        "ru": "Тепловой баланс",
+        "uk": "Тепловий баланс",
+        "en": "Heat balance"
+      },
+      "definition": {
+        "ru": "В замкнутой системе при теплообмене количество теплоты, отданное горячим телом, равно количеству теплоты, полученному холодным: Q₁ = Q₂.",
+        "uk": "У замкненій системі під час теплообміну кількість теплоти, віддана гарячим тілом, дорівнює кількості теплоти, отриманій холодним: Q₁ = Q₂.",
+        "en": "In an isolated system during heat exchange the heat given away by the hot body equals the heat received by the cold one: Q₁ = Q₂."
+      },
+      "examples": [
+        {
+          "ru": "Горячее тело отдало Q₁ = 200 Дж → холодное получило Q₂ = 200 Дж.",
+          "uk": "Гаряче тіло віддало Q₁ = 200 Дж → холодне отримало Q₂ = 200 Дж.",
+          "en": "A hot body gave away Q₁ = 200 J → the cold body received Q₂ = 200 J."
+        }
+      ],
+      "prerequisites": ["physics.thermal.heat_quantity"],
+      "related": ["physics.molecular_physics.internal_energy_ideal_gas"],
+      "rule_ids": ["physics.molecular_physics.heat_balance"]
+    },
+    {
+      "id": "physics.thermodynamics.first_law_heat",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "title": {
+        "ru": "Первый закон термодинамики",
+        "uk": "Перший закон термодинаміки",
+        "en": "First law of thermodynamics"
+      },
+      "definition": {
+        "ru": "Количество теплоты, переданное системе, идёт на изменение её внутренней энергии и на работу, совершённую системой: Q = ΔU + A.",
+        "uk": "Кількість теплоти, передана системі, йде на зміну її внутрішньої енергії та на роботу, виконану системою: Q = ΔU + A.",
+        "en": "The heat transferred to a system goes into changing its internal energy and into the work done by the system: Q = ΔU + A."
+      },
+      "examples": [
+        {
+          "ru": "ΔU = 300 Дж, A = 200 Дж → Q = 300 + 200 = 500 Дж.",
+          "uk": "ΔU = 300 Дж, A = 200 Дж → Q = 300 + 200 = 500 Дж.",
+          "en": "ΔU = 300 J, A = 200 J → Q = 300 + 200 = 500 J."
+        }
+      ],
+      "prerequisites": ["physics.molecular_physics.internal_energy_ideal_gas"],
+      "related": ["physics.thermodynamics.gas_work"],
+      "rule_ids": ["physics.thermodynamics.first_law_heat"]
+    },
+    {
+      "id": "physics.thermodynamics.gas_work",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "title": {
+        "ru": "Работа газа при расширении",
+        "uk": "Робота газу під час розширення",
+        "en": "Work done by a gas during expansion"
+      },
+      "definition": {
+        "ru": "При постоянном давлении работа газа равна произведению давления на изменение объёма: A = p·ΔV.",
+        "uk": "За постійного тиску робота газу дорівнює добутку тиску на зміну об'єму: A = p·ΔV.",
+        "en": "At constant pressure the work done by a gas equals the pressure times the change in volume: A = p·ΔV."
+      },
+      "examples": [
+        {
+          "ru": "p = 200000 Па, ΔV = 0,01 м³ → A = 200000 · 0,01 = 2000 Дж.",
+          "uk": "p = 200000 Па, ΔV = 0,01 м³ → A = 200000 · 0,01 = 2000 Дж.",
+          "en": "p = 200000 Pa, ΔV = 0.01 m³ → A = 200000 · 0.01 = 2000 J."
+        }
+      ],
+      "prerequisites": ["physics.work_energy.work"],
+      "related": ["physics.thermodynamics.first_law_heat"],
+      "rule_ids": ["physics.thermodynamics.gas_work"]
+    },
+    {
+      "id": "physics.thermodynamics.heat_engine_efficiency",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "title": {
+        "ru": "КПД теплового двигателя",
+        "uk": "ККД теплового двигуна",
+        "en": "Efficiency of a heat engine"
+      },
+      "definition": {
+        "ru": "КПД теплового двигателя равен отношению полезной работы к количеству теплоты, полученному от нагревателя: η = (Q₁ − Q₂)/Q₁, где Q₂ — теплота, отданная холодильнику.",
+        "uk": "ККД теплового двигуна дорівнює відношенню корисної роботи до кількості теплоти, отриманої від нагрівача: η = (Q₁ − Q₂)/Q₁, де Q₂ — теплота, віддана холодильнику.",
+        "en": "The efficiency of a heat engine equals the useful work divided by the heat received from the heater: η = (Q₁ − Q₂)/Q₁, where Q₂ is the heat given to the cooler."
+      },
+      "examples": [
+        {
+          "ru": "Q₁ = 1000 Дж, Q₂ = 400 Дж → η = (1000 − 400)/1000 = 0,6.",
+          "uk": "Q₁ = 1000 Дж, Q₂ = 400 Дж → η = (1000 − 400)/1000 = 0,6.",
+          "en": "Q₁ = 1000 J, Q₂ = 400 J → η = (1000 − 400)/1000 = 0.6."
+        }
+      ],
+      "prerequisites": ["physics.work_energy.efficiency"],
+      "related": ["physics.thermodynamics.carnot_efficiency"],
+      "rule_ids": ["physics.thermodynamics.heat_engine_efficiency"]
+    },
+    {
+      "id": "physics.thermodynamics.carnot_efficiency",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "title": {
+        "ru": "КПД идеального двигателя Карно",
+        "uk": "ККД ідеального двигуна Карно",
+        "en": "Efficiency of an ideal Carnot engine"
+      },
+      "definition": {
+        "ru": "Максимально возможный КПД теплового двигателя зависит только от температур нагревателя T₁ и холодильника T₂: η = (T₁ − T₂)/T₁.",
+        "uk": "Максимально можливий ККД теплового двигуна залежить лише від температур нагрівача T₁ і холодильника T₂: η = (T₁ − T₂)/T₁.",
+        "en": "The maximum possible efficiency of a heat engine depends only on the heater temperature T₁ and the cooler temperature T₂: η = (T₁ − T₂)/T₁."
+      },
+      "examples": [
+        {
+          "ru": "T₁ = 500 К, T₂ = 300 К → η = (500 − 300)/500 = 0,4.",
+          "uk": "T₁ = 500 К, T₂ = 300 К → η = (500 − 300)/500 = 0,4.",
+          "en": "T₁ = 500 K, T₂ = 300 K → η = (500 − 300)/500 = 0.4."
+        }
+      ],
+      "prerequisites": ["physics.thermodynamics.heat_engine_efficiency"],
+      "related": ["physics.thermodynamics.entropy_change"],
+      "rule_ids": ["physics.thermodynamics.carnot_efficiency"]
+    },
+    {
+      "id": "physics.thermodynamics.entropy_change",
+      "domain": "physics",
+      "topic": "thermodynamics",
+      "title": {
+        "ru": "Изменение энтропии",
+        "uk": "Зміна ентропії",
+        "en": "Change of entropy"
+      },
+      "definition": {
+        "ru": "При передаче теплоты Q при температуре T изменение энтропии равно ΔS = Q/T. Энтропия измеряется в Дж/К и характеризует меру необратимости процесса.",
+        "uk": "Під час передачі теплоти Q за температури T зміна ентропії дорівнює ΔS = Q/T. Ентропія вимірюється в Дж/К і характеризує міру необоротності процесу.",
+        "en": "When heat Q is transferred at temperature T the change of entropy is ΔS = Q/T. Entropy is measured in J/K and characterizes the irreversibility of a process."
+      },
+      "examples": [
+        {
+          "ru": "Q = 600 Дж, T = 300 К → ΔS = 600/300 = 2 Дж/К.",
+          "uk": "Q = 600 Дж, T = 300 К → ΔS = 600/300 = 2 Дж/К.",
+          "en": "Q = 600 J, T = 300 K → ΔS = 600/300 = 2 J/K."
+        }
+      ],
+      "prerequisites": ["physics.thermal.heat_quantity"],
+      "related": ["physics.thermodynamics.carnot_efficiency"],
+      "rule_ids": ["physics.thermodynamics.entropy_change"]
+    },
+    {
+      "id": "physics.electrostatics.coulomb_force",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Закон Кулона",
+        "uk": "Закон Кулона",
+        "en": "Coulomb's law"
+      },
+      "definition": {
+        "ru": "Сила взаимодействия двух точечных зарядов прямо пропорциональна произведению зарядов и обратно пропорциональна квадрату расстояния между ними: F = k·q₁·q₂/r², где k = 9·10⁹ Н·м²/Кл².",
+        "uk": "Сила взаємодії двох точкових зарядів прямо пропорційна добутку зарядів і обернено пропорційна квадрату відстані між ними: F = k·q₁·q₂/r², де k = 9·10⁹ Н·м²/Кл².",
+        "en": "The force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k·q₁·q₂/r², where k = 9·10⁹ N·m²/C²."
+      },
+      "examples": [
+        {
+          "ru": "q₁ = 2·10⁻⁶ Кл, q₂ = 3·10⁻⁶ Кл, r = 3 м → F = 9·10⁹ · 6·10⁻¹² / 9 = 0,006 Н.",
+          "uk": "q₁ = 2·10⁻⁶ Кл, q₂ = 3·10⁻⁶ Кл, r = 3 м → F = 9·10⁹ · 6·10⁻¹² / 9 = 0,006 Н.",
+          "en": "q₁ = 2·10⁻⁶ C, q₂ = 3·10⁻⁶ C, r = 3 m → F = 9·10⁹ · 6·10⁻¹² / 9 = 0.006 N."
+        }
+      ],
+      "prerequisites": ["physics.electricity.charge"],
+      "related": ["physics.electrostatics.field_strength"],
+      "rule_ids": ["physics.electrostatics.coulomb_force"]
+    },
+    {
+      "id": "physics.electrostatics.field_strength",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Напряжённость электрического поля",
+        "uk": "Напруженість електричного поля",
+        "en": "Electric field strength"
+      },
+      "definition": {
+        "ru": "Напряжённость электрического поля равна отношению силы, действующей на заряд, к величине этого заряда: E = F/q. Она измеряется в Н/Кл (или В/м).",
+        "uk": "Напруженість електричного поля дорівнює відношенню сили, що діє на заряд, до величини цього заряду: E = F/q. Вона вимірюється в Н/Кл (або В/м).",
+        "en": "The electric field strength equals the force acting on a charge divided by the charge: E = F/q. It is measured in N/C (or V/m)."
+      },
+      "examples": [
+        {
+          "ru": "F = 0,02 Н, q = 10⁻⁵ Кл → E = 0,02 / 10⁻⁵ = 2000 Н/Кл.",
+          "uk": "F = 0,02 Н, q = 10⁻⁵ Кл → E = 0,02 / 10⁻⁵ = 2000 Н/Кл.",
+          "en": "F = 0.02 N, q = 10⁻⁵ C → E = 0.02 / 10⁻⁵ = 2000 N/C."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.coulomb_force"],
+      "related": ["physics.electrostatics.electric_field_work"],
+      "rule_ids": ["physics.electrostatics.field_strength"]
+    },
+    {
+      "id": "physics.electrostatics.electric_field_work",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Работа электрического поля",
+        "uk": "Робота електричного поля",
+        "en": "Work done by an electric field"
+      },
+      "definition": {
+        "ru": "Работа электрического поля при перемещении заряда между точками с разностью потенциалов U равна W = q·U.",
+        "uk": "Робота електричного поля під час переміщення заряду між точками з різницею потенціалів U дорівнює W = q·U.",
+        "en": "The work done by an electric field when a charge moves between points with a potential difference U is W = q·U."
+      },
+      "examples": [
+        {
+          "ru": "q = 2·10⁻⁶ Кл, U = 100 В → W = 2·10⁻⁶ · 100 = 0,0002 Дж.",
+          "uk": "q = 2·10⁻⁶ Кл, U = 100 В → W = 2·10⁻⁶ · 100 = 0,0002 Дж.",
+          "en": "q = 2·10⁻⁶ C, U = 100 V → W = 2·10⁻⁶ · 100 = 0.0002 J."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.field_strength"],
+      "related": ["physics.electrostatics.capacitance_charge"],
+      "rule_ids": ["physics.electrostatics.electric_field_work"]
+    },
+    {
+      "id": "physics.electrostatics.capacitance_charge",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Электроёмкость и заряд конденсатора",
+        "uk": "Електроємність і заряд конденсатора",
+        "en": "Capacitance and charge of a capacitor"
+      },
+      "definition": {
+        "ru": "Электроёмкость конденсатора равна отношению заряда на его обкладках к напряжению между ними: C = q/U. Она измеряется в фарадах (Ф).",
+        "uk": "Електроємність конденсатора дорівнює відношенню заряду на його обкладках до напруги між ними: C = q/U. Вона вимірюється у фарадах (Ф).",
+        "en": "The capacitance of a capacitor equals the charge on its plates divided by the voltage between them: C = q/U. It is measured in farads (F)."
+      },
+      "examples": [
+        {
+          "ru": "q = 10⁻⁴ Кл, U = 200 В → C = 10⁻⁴ / 200 = 5·10⁻⁷ Ф.",
+          "uk": "q = 10⁻⁴ Кл, U = 200 В → C = 10⁻⁴ / 200 = 5·10⁻⁷ Ф.",
+          "en": "q = 10⁻⁴ C, U = 200 V → C = 10⁻⁴ / 200 = 5·10⁻⁷ F."
+        }
+      ],
+      "prerequisites": ["physics.electricity.charge"],
+      "related": ["physics.electrostatics.capacitor_energy"],
+      "rule_ids": ["physics.electrostatics.capacitance_charge"]
+    },
+    {
+      "id": "physics.electrostatics.flat_capacitor_capacitance",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Ёмкость плоского конденсатора",
+        "uk": "Ємність плоского конденсатора",
+        "en": "Capacitance of a parallel-plate capacitor"
+      },
+      "definition": {
+        "ru": "Электроёмкость плоского конденсатора равна C = ε·ε₀·S/d, где S — площадь пластин, d — расстояние между ними, ε — диэлектрическая проницаемость среды, ε₀ = 8,85·10⁻¹² Ф/м.",
+        "uk": "Електроємність плоского конденсатора дорівнює C = ε·ε₀·S/d, де S — площа пластин, d — відстань між ними, ε — діелектрична проникність середовища, ε₀ = 8,85·10⁻¹² Ф/м.",
+        "en": "The capacitance of a parallel-plate capacitor is C = ε·ε₀·S/d, where S is the plate area, d is the plate separation, ε is the dielectric permittivity, ε₀ = 8.85·10⁻¹² F/m."
+      },
+      "examples": [
+        {
+          "ru": "ε = 2, S = 0,01 м², d = 0,001 м → C = 2 · 8,85·10⁻¹² · 0,01 / 0,001 = 1,77·10⁻¹⁰ Ф.",
+          "uk": "ε = 2, S = 0,01 м², d = 0,001 м → C = 2 · 8,85·10⁻¹² · 0,01 / 0,001 = 1,77·10⁻¹⁰ Ф.",
+          "en": "ε = 2, S = 0.01 m², d = 0.001 m → C = 2 · 8.85·10⁻¹² · 0.01 / 0.001 = 1.77·10⁻¹⁰ F."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.capacitance_charge"],
+      "related": ["physics.electrostatics.capacitor_energy"],
+      "rule_ids": ["physics.electrostatics.flat_capacitor_capacitance"]
+    },
+    {
+      "id": "physics.electrostatics.capacitor_energy",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Энергия заряженного конденсатора",
+        "uk": "Енергія зарядженого конденсатора",
+        "en": "Energy of a charged capacitor"
+      },
+      "definition": {
+        "ru": "Энергия электрического поля заряженного конденсатора равна W = C·U²/2.",
+        "uk": "Енергія електричного поля зарядженого конденсатора дорівнює W = C·U²/2.",
+        "en": "The energy of the electric field of a charged capacitor is W = C·U²/2."
+      },
+      "examples": [
+        {
+          "ru": "C = 2·10⁻⁶ Ф, U = 100 В → W = 2·10⁻⁶ · 100² / 2 = 0,01 Дж.",
+          "uk": "C = 2·10⁻⁶ Ф, U = 100 В → W = 2·10⁻⁶ · 100² / 2 = 0,01 Дж.",
+          "en": "C = 2·10⁻⁶ F, U = 100 V → W = 2·10⁻⁶ · 100² / 2 = 0.01 J."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.capacitance_charge"],
+      "related": ["physics.electrostatics.flat_capacitor_capacitance"],
+      "rule_ids": ["physics.electrostatics.capacitor_energy"]
+    },
+    {
+      "id": "physics.electrostatics.capacitors_parallel",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Параллельное соединение конденсаторов",
+        "uk": "Паралельне з'єднання конденсаторів",
+        "en": "Capacitors connected in parallel"
+      },
+      "definition": {
+        "ru": "При параллельном соединении общая электроёмкость равна сумме электроёмкостей: C = C₁ + C₂.",
+        "uk": "Під час паралельного з'єднання загальна електроємність дорівнює сумі електроємностей: C = C₁ + C₂.",
+        "en": "For capacitors in parallel the total capacitance is the sum of the capacitances: C = C₁ + C₂."
+      },
+      "examples": [
+        {
+          "ru": "C₁ = 2·10⁻⁶ Ф, C₂ = 3·10⁻⁶ Ф → C = 5·10⁻⁶ Ф.",
+          "uk": "C₁ = 2·10⁻⁶ Ф, C₂ = 3·10⁻⁶ Ф → C = 5·10⁻⁶ Ф.",
+          "en": "C₁ = 2·10⁻⁶ F, C₂ = 3·10⁻⁶ F → C = 5·10⁻⁶ F."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.capacitance_charge"],
+      "related": ["physics.electricity.resistance_connection", "physics.electrostatics.capacitors_series"],
+      "rule_ids": ["physics.electrostatics.capacitors_parallel"]
+    },
+    {
+      "id": "physics.electrostatics.capacitors_series",
+      "domain": "physics",
+      "topic": "electrostatics",
+      "title": {
+        "ru": "Последовательное соединение конденсаторов",
+        "uk": "Послідовне з'єднання конденсаторів",
+        "en": "Capacitors connected in series"
+      },
+      "definition": {
+        "ru": "При последовательном соединении конденсаторов общая электроёмкость меньше каждой из них и находится по формуле C = C₁·C₂/(C₁ + C₂).",
+        "uk": "Під час послідовного з'єднання конденсаторів загальна електроємність менша за кожну з них і обчислюється за формулою C = C₁·C₂/(C₁ + C₂).",
+        "en": "For capacitors in series the total capacitance is smaller than each of them and is given by C = C₁·C₂/(C₁ + C₂)."
+      },
+      "examples": [
+        {
+          "ru": "C₁ = 3·10⁻⁶ Ф, C₂ = 6·10⁻⁶ Ф → C = 3·6/(3 + 6)·10⁻⁶ = 2·10⁻⁶ Ф.",
+          "uk": "C₁ = 3·10⁻⁶ Ф, C₂ = 6·10⁻⁶ Ф → C = 3·6/(3 + 6)·10⁻⁶ = 2·10⁻⁶ Ф.",
+          "en": "C₁ = 3·10⁻⁶ F, C₂ = 6·10⁻⁶ F → C = 3·6/(3 + 6)·10⁻⁶ = 2·10⁻⁶ F."
+        }
+      ],
+      "prerequisites": ["physics.electrostatics.capacitance_charge"],
+      "related": ["physics.electrostatics.capacitors_parallel"],
+      "rule_ids": ["physics.electrostatics.capacitors_series"]
+    },
+    {
+      "id": "physics.circuits.conductor_resistance",
+      "domain": "physics",
+      "topic": "circuits",
+      "title": {
+        "ru": "Сопротивление проводника",
+        "uk": "Опір провідника",
+        "en": "Resistance of a conductor"
+      },
+      "definition": {
+        "ru": "Сопротивление проводника прямо пропорционально его длине l и удельному сопротивлению ρ и обратно пропорционально площади сечения S: R = ρ·l/S.",
+        "uk": "Опір провідника прямо пропорційний його довжині l і питомому опору ρ та обернено пропорційний площі перерізу S: R = ρ·l/S.",
+        "en": "The resistance of a conductor is proportional to its length l and resistivity ρ and inversely proportional to its cross-sectional area S: R = ρ·l/S."
+      },
+      "examples": [
+        {
+          "ru": "ρ = 1,7·10⁻⁸ Ом·м, l = 100 м, S = 10⁻⁶ м² → R = 1,7·10⁻⁸ · 100 / 10⁻⁶ = 1,7 Ом.",
+          "uk": "ρ = 1,7·10⁻⁸ Ом·м, l = 100 м, S = 10⁻⁶ м² → R = 1,7·10⁻⁸ · 100 / 10⁻⁶ = 1,7 Ом.",
+          "en": "ρ = 1.7·10⁻⁸ Ω·m, l = 100 m, S = 10⁻⁶ m² → R = 1.7·10⁻⁸ · 100 / 10⁻⁶ = 1.7 Ω."
+        }
+      ],
+      "prerequisites": ["physics.electricity.ohm_law", "physics.electricity.resistance_connection"],
+      "related": ["physics.circuits.source_current"],
+      "rule_ids": ["physics.circuits.conductor_resistance"]
+    },
+    {
+      "id": "physics.circuits.source_current",
+      "domain": "physics",
+      "topic": "circuits",
+      "title": {
+        "ru": "Закон Ома для полной цепи",
+        "uk": "Закон Ома для повного кола",
+        "en": "Ohm's law for a complete circuit"
+      },
+      "definition": {
+        "ru": "Сила тока в полной цепи равна ЭДС источника, делённой на сумму внешнего и внутреннего сопротивлений: I = ε/(R + r).",
+        "uk": "Сила струму в повному колі дорівнює ЕРС джерела, поділеній на суму зовнішнього і внутрішнього опорів: I = ε/(R + r).",
+        "en": "The current in a complete circuit equals the EMF of the source divided by the sum of the external and internal resistances: I = ε/(R + r)."
+      },
+      "examples": [
+        {
+          "ru": "ε = 12 В, R = 5 Ом, r = 1 Ом → I = 12/(5 + 1) = 2 А.",
+          "uk": "ε = 12 В, R = 5 Ом, r = 1 Ом → I = 12/(5 + 1) = 2 А.",
+          "en": "ε = 12 V, R = 5 Ω, r = 1 Ω → I = 12/(5 + 1) = 2 A."
+        }
+      ],
+      "prerequisites": ["physics.electricity.ohm_law"],
+      "related": ["physics.circuits.terminal_voltage"],
+      "rule_ids": ["physics.circuits.source_current"]
+    },
+    {
+      "id": "physics.circuits.terminal_voltage",
+      "domain": "physics",
+      "topic": "circuits",
+      "title": {
+        "ru": "Напряжение на зажимах источника",
+        "uk": "Напруга на затискачах джерела",
+        "en": "Terminal voltage of a source"
+      },
+      "definition": {
+        "ru": "Напряжение на зажимах источника меньше его ЭДС на падение напряжения внутри источника: U = ε − I·r.",
+        "uk": "Напруга на затискачах джерела менша за його ЕРС на падіння напруги всередині джерела: U = ε − I·r.",
+        "en": "The terminal voltage of a source is less than its EMF by the voltage drop inside the source: U = ε − I·r."
+      },
+      "examples": [
+        {
+          "ru": "ε = 12 В, I = 2 А, r = 1 Ом → U = 12 − 2·1 = 10 В.",
+          "uk": "ε = 12 В, I = 2 А, r = 1 Ом → U = 12 − 2·1 = 10 В.",
+          "en": "ε = 12 V, I = 2 A, r = 1 Ω → U = 12 − 2·1 = 10 V."
+        }
+      ],
+      "prerequisites": ["physics.circuits.source_current"],
+      "related": ["physics.circuits.source_efficiency"],
+      "rule_ids": ["physics.circuits.terminal_voltage"]
+    },
+    {
+      "id": "physics.circuits.source_efficiency",
+      "domain": "physics",
+      "topic": "circuits",
+      "title": {
+        "ru": "КПД источника тока",
+        "uk": "ККД джерела струму",
+        "en": "Efficiency of a current source"
+      },
+      "definition": {
+        "ru": "КПД источника тока равен отношению внешнего сопротивления к полному сопротивлению цепи: η = R/(R + r).",
+        "uk": "ККД джерела струму дорівнює відношенню зовнішнього опору до повного опору кола: η = R/(R + r).",
+        "en": "The efficiency of a current source equals the external resistance divided by the total resistance of the circuit: η = R/(R + r)."
+      },
+      "examples": [
+        {
+          "ru": "R = 4 Ом, r = 1 Ом → η = 4/(4 + 1) = 0,8.",
+          "uk": "R = 4 Ом, r = 1 Ом → η = 4/(4 + 1) = 0,8.",
+          "en": "R = 4 Ω, r = 1 Ω → η = 4/(4 + 1) = 0.8."
+        }
+      ],
+      "prerequisites": ["physics.circuits.source_current", "physics.work_energy.efficiency"],
+      "related": ["physics.circuits.terminal_voltage"],
+      "rule_ids": ["physics.circuits.source_efficiency"]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "cases": [
+    {
+      "id": "phys.elstat.coulomb_force.1",
+      "description": "Закон Кулона: q1 = 2·10⁻⁶ Кл, q2 = 3·10⁻⁶ Кл, r = 3 м → F = 0.006 Н",
+      "model": {
+        "problem_id": "golden-phys-elstat-coulomb-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "9e9", "unit": "N*m^2/C^2"},
+          {"symbol": "q1", "value": "2e-6", "unit": "C"},
+          {"symbol": "q2", "value": "3e-6", "unit": "C"},
+          {"symbol": "r", "value": 3, "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "F"}],
+        "equations": [],
+        "requested_outputs": ["F"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"F": "0.006"}],
+      "required_rule_ids": ["physics.electrostatics.coulomb_force"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.coulomb_force.2",
+      "description": "Расстояние из закона Кулона: q1 = q2 = 10⁻⁶ Кл, F = 0.009 Н → r = 1 м",
+      "model": {
+        "problem_id": "golden-phys-elstat-coulomb-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "9e9", "unit": "N*m^2/C^2"},
+          {"symbol": "q1", "value": "1e-6", "unit": "C"},
+          {"symbol": "q2", "value": "1e-6", "unit": "C"},
+          {"symbol": "F", "value": "0.009", "unit": "N"}
+        ],
+        "unknowns": [{"symbol": "r"}],
+        "equations": [],
+        "requested_outputs": ["r"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"r": "1"}],
+      "required_rule_ids": ["physics.electrostatics.coulomb_force"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.field_strength.1",
+      "description": "Напряжённость поля: F = 0.02 Н, q = 10⁻⁵ Кл → E = 2000 Н/Кл",
+      "model": {
+        "problem_id": "golden-phys-elstat-field-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "F", "value": "0.02", "unit": "N"},
+          {"symbol": "q", "value": "1e-5", "unit": "C"}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"E": "2000"}],
+      "required_rule_ids": ["physics.electrostatics.field_strength"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.field_strength.2",
+      "description": "Заряд по силе и напряжённости: F = 0.003 Н, E = 300 Н/Кл → q = 10⁻⁵ Кл",
+      "model": {
+        "problem_id": "golden-phys-elstat-field-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "F", "value": "0.003", "unit": "N"},
+          {"symbol": "E", "value": 300, "unit": "N/C"}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"q": "1e-5"}],
+      "required_rule_ids": ["physics.electrostatics.field_strength"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.electric_field_work.1",
+      "description": "Работа поля: q = 2·10⁻⁶ Кл, U = 100 В → W = 0.0002 Дж",
+      "model": {
+        "problem_id": "golden-phys-elstat-work-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "2e-6", "unit": "C"},
+          {"symbol": "U", "value": 100, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "W"}],
+        "equations": [],
+        "requested_outputs": ["W"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"W": "0.0002"}],
+      "required_rule_ids": ["physics.electrostatics.electric_field_work"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.electric_field_work.2",
+      "description": "Напряжение по работе поля: W = 100 Дж, q = 5 Кл → U = 20 В",
+      "model": {
+        "problem_id": "golden-phys-elstat-work-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "W", "value": 100, "unit": "J"},
+          {"symbol": "q", "value": 5, "unit": "C"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"U": "20"}],
+      "required_rule_ids": ["physics.electrostatics.electric_field_work"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitance_charge.1",
+      "description": "Ёмкость конденсатора: q = 10⁻⁴ Кл, U = 200 В → C = 5·10⁻⁷ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-cap-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "1e-4", "unit": "C"},
+          {"symbol": "U", "value": 200, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "C"}],
+        "equations": [],
+        "requested_outputs": ["C"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C": "5e-7"}],
+      "required_rule_ids": ["physics.electrostatics.capacitance_charge"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitance_charge.2",
+      "description": "Заряд конденсатора: C = 2·10⁻⁶ Ф, U = 300 В → q = 6·10⁻⁴ Кл",
+      "model": {
+        "problem_id": "golden-phys-elstat-cap-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "U", "value": 300, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"q": "0.0006"}],
+      "required_rule_ids": ["physics.electrostatics.capacitance_charge"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.flat_capacitor_capacitance.1",
+      "description": "Плоский конденсатор: ε = 2, S = 0.01 м², d = 0.001 м → C = 1.77·10⁻¹⁰ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-flat-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "eps", "value": 2},
+          {"symbol": "eps0", "value": "8.85e-12", "unit": "C/(V*m)"},
+          {"symbol": "S", "value": "0.01", "unit": "m^2"},
+          {"symbol": "d", "value": "0.001", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "C"}],
+        "equations": [],
+        "requested_outputs": ["C"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C": "1.77e-10"}],
+      "required_rule_ids": ["physics.electrostatics.flat_capacitor_capacitance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.flat_capacitor_capacitance.2",
+      "description": "Расстояние между пластинами: C = 8.85·10⁻¹⁰ Ф, ε = 1, S = 0.5 м² → d = 0.005 м",
+      "model": {
+        "problem_id": "golden-phys-elstat-flat-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "eps", "value": 1},
+          {"symbol": "eps0", "value": "8.85e-12", "unit": "C/(V*m)"},
+          {"symbol": "S", "value": "0.5", "unit": "m^2"},
+          {"symbol": "C", "value": "8.85e-10", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "d"}],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"d": "0.005"}],
+      "required_rule_ids": ["physics.electrostatics.flat_capacitor_capacitance"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitor_energy.1",
+      "description": "Энергия конденсатора: C = 2·10⁻⁶ Ф, U = 100 В → W = 0.01 Дж",
+      "model": {
+        "problem_id": "golden-phys-elstat-energy-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "U", "value": 100, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "W"}],
+        "equations": [],
+        "requested_outputs": ["W"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"W": "0.01"}],
+      "required_rule_ids": ["physics.electrostatics.capacitor_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitor_energy.2",
+      "description": "Напряжение по энергии конденсатора: W = 0.08 Дж, C = 4·10⁻⁶ Ф → U = 200 В",
+      "model": {
+        "problem_id": "golden-phys-elstat-energy-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "W", "value": "0.08", "unit": "J"},
+          {"symbol": "C", "value": "4e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"U": "200"}],
+      "required_rule_ids": ["physics.electrostatics.capacitor_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitors_parallel.1",
+      "description": "Параллельное соединение: C1 = 2·10⁻⁶ Ф, C2 = 3·10⁻⁶ Ф → C = 5·10⁻⁶ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-par-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C1", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "C2", "value": "3e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C_par"}],
+        "equations": [],
+        "requested_outputs": ["C_par"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C_par": "5e-6"}],
+      "required_rule_ids": ["physics.electrostatics.capacitors_parallel"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitors_parallel.2",
+      "description": "Второй конденсатор параллельно: C = 2·10⁻⁶ Ф, C1 = 5·10⁻⁷ Ф → C2 = 1.5·10⁻⁶ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-par-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C_par", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "C1", "value": "5e-7", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C2"}],
+        "equations": [],
+        "requested_outputs": ["C2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C2": "1.5e-6"}],
+      "required_rule_ids": ["physics.electrostatics.capacitors_parallel"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitors_series.1",
+      "description": "Последовательное соединение: C1 = 3·10⁻⁶ Ф, C2 = 6·10⁻⁶ Ф → C = 2·10⁻⁶ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-series-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C1", "value": "3e-6", "unit": "C/V"},
+          {"symbol": "C2", "value": "6e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C_series"}],
+        "equations": [],
+        "requested_outputs": ["C_series"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C_series": "2e-6"}],
+      "required_rule_ids": ["physics.electrostatics.capacitors_series"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.elstat.capacitors_series.2",
+      "description": "Первый конденсатор последовательно: C = 10⁻⁶ Ф, C2 = 2·10⁻⁶ Ф → C1 = 2·10⁻⁶ Ф",
+      "model": {
+        "problem_id": "golden-phys-elstat-series-2",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C_series", "value": "1e-6", "unit": "C/V"},
+          {"symbol": "C2", "value": "2e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C1"}],
+        "equations": [],
+        "requested_outputs": ["C1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C1": "2e-6"}],
+      "required_rule_ids": ["physics.electrostatics.capacitors_series"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

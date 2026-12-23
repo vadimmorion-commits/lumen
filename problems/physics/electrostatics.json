@@ -1,0 +1,248 @@
+{
+  "package_id": "physics.electrostatics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrostatics",
+  "source": "LUMEN physics problem corpus, wave 11",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.elstat.coulomb_force.1",
+      "title": {"ru": "Сила взаимодействия зарядов", "uk": "Сила взаємодії зарядів", "en": "Force between two charges"},
+      "statement": {
+        "ru": "Два точечных заряда 2·10⁻⁶ Кл и 3·10⁻⁶ Кл находятся в вакууме на расстоянии 3 м. Найдите силу их взаимодействия. Коэффициент k = 9·10⁹ Н·м²/Кл². Ответ дайте в ньютонах.",
+        "uk": "Два точкові заряди 2·10⁻⁶ Кл і 3·10⁻⁶ Кл перебувають у вакуумі на відстані 3 м. Знайдіть силу їхньої взаємодії. Коефіцієнт k = 9·10⁹ Н·м²/Кл². Відповідь дайте в ньютонах.",
+        "en": "Two point charges of 2·10⁻⁶ C and 3·10⁻⁶ C are 3 m apart in vacuum. Find the force between them. The constant k = 9·10⁹ N·m²/C². Give the answer in newtons."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-coulomb-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "9e9", "unit": "N*m^2/C^2"},
+          {"symbol": "q1", "value": "2e-6", "unit": "C"},
+          {"symbol": "q2", "value": "3e-6", "unit": "C"},
+          {"symbol": "r", "value": 3, "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "F"}],
+        "equations": [],
+        "requested_outputs": ["F"]
+      },
+      "parameters": [
+        {"symbol": "r", "label": {"ru": "Расстояние, м", "uk": "Відстань, м", "en": "Distance, m"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"F": "0.006"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "coulomb_force"]
+    },
+    {
+      "id": "problem.phys.elstat.field_strength.1",
+      "title": {"ru": "Напряжённость электрического поля", "uk": "Напруженість електричного поля", "en": "Electric field strength"},
+      "statement": {
+        "ru": "На заряд 10⁻⁵ Кл в электрическом поле действует сила 0,02 Н. Найдите напряжённость поля. Ответ дайте в Н/Кл.",
+        "uk": "На заряд 10⁻⁵ Кл в електричному полі діє сила 0,02 Н. Знайдіть напруженість поля. Відповідь дайте в Н/Кл.",
+        "en": "A force of 0.02 N acts on a charge of 10⁻⁵ C in an electric field. Find the field strength. Give the answer in N/C."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-field-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "F", "value": "0.02", "unit": "N"},
+          {"symbol": "q", "value": "1e-5", "unit": "C"}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "0.001", "max": "0.1", "step": "0.001"}
+      ],
+      "expected_answer": {"E": "2000"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "field_strength"]
+    },
+    {
+      "id": "problem.phys.elstat.electric_field_work.1",
+      "title": {"ru": "Работа электрического поля", "uk": "Робота електричного поля", "en": "Work done by an electric field"},
+      "statement": {
+        "ru": "Заряд 2·10⁻⁶ Кл перемещается между точками с разностью потенциалов 100 В. Найдите работу электрического поля. Ответ дайте в джоулях.",
+        "uk": "Заряд 2·10⁻⁶ Кл переміщується між точками з різницею потенціалів 100 В. Знайдіть роботу електричного поля. Відповідь дайте в джоулях.",
+        "en": "A charge of 2·10⁻⁶ C moves between points with a potential difference of 100 V. Find the work done by the electric field. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-work-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "2e-6", "unit": "C"},
+          {"symbol": "U", "value": 100, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "W"}],
+        "equations": [],
+        "requested_outputs": ["W"]
+      },
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "10", "max": "1000", "step": "10"}
+      ],
+      "expected_answer": {"W": "0.0002"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "electric_field_work"]
+    },
+    {
+      "id": "problem.phys.elstat.capacitance_charge.1",
+      "title": {"ru": "Электроёмкость конденсатора", "uk": "Електроємність конденсатора", "en": "Capacitance of a capacitor"},
+      "statement": {
+        "ru": "При напряжении 200 В на обкладках конденсатора находится заряд 10⁻⁴ Кл. Найдите электроёмкость конденсатора. Ответ дайте в фарадах.",
+        "uk": "За напруги 200 В на обкладках конденсатора є заряд 10⁻⁴ Кл. Знайдіть електроємність конденсатора. Відповідь дайте у фарадах.",
+        "en": "At a voltage of 200 V the charge on a capacitor's plates is 10⁻⁴ C. Find the capacitance of the capacitor. Give the answer in farads."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-cap-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "1e-4", "unit": "C"},
+          {"symbol": "U", "value": 200, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "C"}],
+        "equations": [],
+        "requested_outputs": ["C"]
+      },
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "10", "max": "500", "step": "10"}
+      ],
+      "expected_answer": {"C": "5e-7"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "capacitance_charge"]
+    },
+    {
+      "id": "problem.phys.elstat.flat_capacitor_capacitance.1",
+      "title": {"ru": "Ёмкость плоского конденсатора", "uk": "Ємність плоского конденсатора", "en": "Capacitance of a parallel-plate capacitor"},
+      "statement": {
+        "ru": "Плоский конденсатор имеет площадь пластин 0,01 м² и расстояние между ними 0,001 м; диэлектрическая проницаемость среды 2. Найдите электроёмкость. Электрическая постоянная ε₀ = 8,85·10⁻¹² Ф/м. Ответ дайте в фарадах.",
+        "uk": "Плоский конденсатор має площу пластин 0,01 м² і відстань між ними 0,001 м; діелектрична проникність середовища 2. Знайдіть електроємність. Електрична стала ε₀ = 8,85·10⁻¹² Ф/м. Відповідь дайте у фарадах.",
+        "en": "A parallel-plate capacitor has a plate area of 0.01 m² and a plate separation of 0.001 m; the dielectric permittivity is 2. Find the capacitance. The electric constant ε₀ = 8.85·10⁻¹² F/m. Give the answer in farads."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-flat-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "eps", "value": 2},
+          {"symbol": "eps0", "value": "8.85e-12", "unit": "C/(V*m)"},
+          {"symbol": "S", "value": "0.01", "unit": "m^2"},
+          {"symbol": "d", "value": "0.001", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "C"}],
+        "equations": [],
+        "requested_outputs": ["C"]
+      },
+      "parameters": [
+        {"symbol": "S", "label": {"ru": "Площадь пластин, м²", "uk": "Площа пластин, м²", "en": "Plate area, m²"}, "min": "0.001", "max": "0.1", "step": "0.001"},
+        {"symbol": "d", "label": {"ru": "Расстояние между пластинами, м", "uk": "Відстань між пластинами, м", "en": "Plate separation, m"}, "min": "0.0005", "max": "0.01", "step": "0.0005"}
+      ],
+      "expected_answer": {"C": "1.77e-10"},
+      "difficulty": 2,
+      "tags": ["electrostatics", "flat_capacitor_capacitance"]
+    },
+    {
+      "id": "problem.phys.elstat.capacitor_energy.1",
+      "title": {"ru": "Энергия конденсатора", "uk": "Енергія конденсатора", "en": "Energy of a capacitor"},
+      "statement": {
+        "ru": "Конденсатор электроёмкостью 2·10⁻⁶ Ф заряжен до напряжения 100 В. Найдите энергию электрического поля конденсатора. Ответ дайте в джоулях.",
+        "uk": "Конденсатор електроємністю 2·10⁻⁶ Ф заряджений до напруги 100 В. Знайдіть енергію електричного поля конденсатора. Відповідь дайте в джоулях.",
+        "en": "A capacitor of 2·10⁻⁶ F is charged to 100 V. Find the energy of the electric field of the capacitor. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-energy-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "U", "value": 100, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "W"}],
+        "equations": [],
+        "requested_outputs": ["W"]
+      },
+      "parameters": [
+        {"symbol": "U", "label": {"ru": "Напряжение, В", "uk": "Напруга, В", "en": "Voltage, V"}, "min": "10", "max": "400", "step": "10"}
+      ],
+      "expected_answer": {"W": "0.01"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "capacitor_energy"]
+    },
+    {
+      "id": "problem.phys.elstat.capacitors_parallel.1",
+      "title": {"ru": "Параллельное соединение конденсаторов", "uk": "Паралельне з'єднання конденсаторів", "en": "Capacitors in parallel"},
+      "statement": {
+        "ru": "Два конденсатора электроёмкостью 2·10⁻⁶ Ф и 3·10⁻⁶ Ф соединены параллельно. Найдите общую электроёмкость. Ответ дайте в фарадах.",
+        "uk": "Два конденсатори електроємністю 2·10⁻⁶ Ф і 3·10⁻⁶ Ф з'єднані паралельно. Знайдіть загальну електроємність. Відповідь дайте у фарадах.",
+        "en": "Two capacitors of 2·10⁻⁶ F and 3·10⁻⁶ F are connected in parallel. Find the total capacitance. Give the answer in farads."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-par-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C1", "value": "2e-6", "unit": "C/V"},
+          {"symbol": "C2", "value": "3e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C_par"}],
+        "equations": [],
+        "requested_outputs": ["C_par"]
+      },
+      "parameters": [
+        {"symbol": "C2", "label": {"ru": "Ёмкость второго конденсатора, Ф", "uk": "Ємність другого конденсатора, Ф", "en": "Capacitance of the second capacitor, F"}, "min": "1e-6", "max": "1e-5", "step": "1e-6"}
+      ],
+      "expected_answer": {"C_par": "5e-6"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "capacitors_parallel"]
+    },
+    {
+      "id": "problem.phys.elstat.capacitors_series.1",
+      "title": {"ru": "Последовательное соединение конденсаторов", "uk": "Послідовне з'єднання конденсаторів", "en": "Capacitors in series"},
+      "statement": {
+        "ru": "Два конденсатора электроёмкостью 3·10⁻⁶ Ф и 6·10⁻⁶ Ф соединены последовательно. Найдите общую электроёмкость. Ответ дайте в фарадах.",
+        "uk": "Два конденсатори електроємністю 3·10⁻⁶ Ф і 6·10⁻⁶ Ф з'єднані послідовно. Знайдіть загальну електроємність. Відповідь дайте у фарадах.",
+        "en": "Two capacitors of 3·10⁻⁶ F and 6·10⁻⁶ F are connected in series. Find the total capacitance. Give the answer in farads."
+      },
+      "model": {
+        "problem_id": "problem-phys-elstat-series-1",
+        "domain": "physics",
+        "topic": "electrostatics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C1", "value": "3e-6", "unit": "C/V"},
+          {"symbol": "C2", "value": "6e-6", "unit": "C/V"}
+        ],
+        "unknowns": [{"symbol": "C_series"}],
+        "equations": [],
+        "requested_outputs": ["C_series"]
+      },
+      "parameters": [
+        {"symbol": "C2", "label": {"ru": "Ёмкость второго конденсатора, Ф", "uk": "Ємність другого конденсатора, Ф", "en": "Capacitance of the second capacitor, F"}, "min": "2e-6", "max": "1.2e-5", "step": "1e-6"}
+      ],
+      "expected_answer": {"C_series": "2e-6"},
+      "difficulty": 1,
+      "tags": ["electrostatics", "capacitors_series"]
+    }
+  ]
+}

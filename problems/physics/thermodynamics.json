@@ -1,0 +1,191 @@
+{
+  "package_id": "physics.thermodynamics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "thermodynamics",
+  "source": "LUMEN physics problem corpus, wave 11",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.thermo.first_law_heat.1",
+      "title": {"ru": "Теплота по первому закону термодинамики", "uk": "Теплота за першим законом термодинаміки", "en": "Heat from the first law of thermodynamics"},
+      "statement": {
+        "ru": "Газ получил некоторое количество теплоты, при этом его внутренняя энергия увеличилась на 300 Дж, а газ совершил работу 200 Дж. Найдите количество полученной теплоты. Ответ дайте в джоулях.",
+        "uk": "Газ отримав деяку кількість теплоти, при цьому його внутрішня енергія збільшилася на 300 Дж, а газ виконав роботу 200 Дж. Знайдіть кількість отриманої теплоти. Відповідь дайте в джоулях.",
+        "en": "A gas received some heat; its internal energy increased by 300 J and the gas did 200 J of work. Find the amount of heat received. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-first-law-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dU", "value": 300, "unit": "J"},
+          {"symbol": "A", "value": 200, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "Q"}],
+        "equations": [],
+        "requested_outputs": ["Q"]
+      },
+      "parameters": [
+        {"symbol": "dU", "label": {"ru": "Изменение внутренней энергии, Дж", "uk": "Зміна внутрішньої енергії, Дж", "en": "Change in internal energy, J"}, "min": "100", "max": "1000", "step": "100"},
+        {"symbol": "A", "label": {"ru": "Работа газа, Дж", "uk": "Робота газу, Дж", "en": "Work done by the gas, J"}, "min": "50", "max": "500", "step": "50"}
+      ],
+      "expected_answer": {"Q": "500"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "first_law_heat"]
+    },
+    {
+      "id": "problem.phys.thermo.gas_work.1",
+      "title": {"ru": "Работа газа при расширении", "uk": "Робота газу під час розширення", "en": "Work done by a gas during expansion"},
+      "statement": {
+        "ru": "Газ расширяется при постоянном давлении 200 кПа, его объём увеличивается на 0,01 м³. Найдите работу газа. Ответ дайте в джоулях.",
+        "uk": "Газ розширюється за постійного тиску 200 кПа, його об'єм збільшується на 0,01 м³. Знайдіть роботу газу. Відповідь дайте в джоулях.",
+        "en": "A gas expands at a constant pressure of 200 kPa and its volume increases by 0.01 m³. Find the work done by the gas. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-gas-work-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p", "value": 200000, "unit": "Pa"},
+          {"symbol": "dV", "value": "0.01", "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "A"}],
+        "equations": [],
+        "requested_outputs": ["A"]
+      },
+      "parameters": [
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": "100000", "max": "500000", "step": "50000"},
+        {"symbol": "dV", "label": {"ru": "Изменение объёма, м³", "uk": "Зміна об'єму, м³", "en": "Volume change, m³"}, "min": "0.001", "max": "0.05", "step": "0.001"}
+      ],
+      "expected_answer": {"A": "2000"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "gas_work"]
+    },
+    {
+      "id": "problem.phys.thermo.heat_engine_efficiency.1",
+      "title": {"ru": "КПД теплового двигателя", "uk": "ККД теплового двигуна", "en": "Efficiency of a heat engine"},
+      "statement": {
+        "ru": "Тепловой двигатель получает от нагревателя 1000 Дж теплоты и отдаёт холодильнику 400 Дж. Найдите КПД двигателя. Ответ дайте десятичной дробью.",
+        "uk": "Тепловий двигун отримує від нагрівача 1000 Дж теплоти й віддає холодильнику 400 Дж. Знайдіть ККД двигуна. Відповідь дайте десятковим дробом.",
+        "en": "A heat engine receives 1000 J of heat from a heater and gives 400 J to a cooler. Find the efficiency of the engine. Give the answer as a decimal."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-eff-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q1", "value": 1000, "unit": "J"},
+          {"symbol": "Q2", "value": 400, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "parameters": [
+        {"symbol": "Q1", "label": {"ru": "Теплота нагревателя, Дж", "uk": "Теплота нагрівача, Дж", "en": "Heat from the heater, J"}, "min": "500", "max": "2000", "step": "100"},
+        {"symbol": "Q2", "label": {"ru": "Теплота холодильника, Дж", "uk": "Теплота холодильника, Дж", "en": "Heat to the cooler, J"}, "min": "100", "max": "800", "step": "100"}
+      ],
+      "expected_answer": {"eta": "0.6"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "heat_engine_efficiency"]
+    },
+    {
+      "id": "problem.phys.thermo.carnot_efficiency.1",
+      "title": {"ru": "КПД идеального двигателя Карно", "uk": "ККД ідеального двигуна Карно", "en": "Efficiency of an ideal Carnot engine"},
+      "statement": {
+        "ru": "Температура нагревателя 500 К, температура холодильника 300 К. Найдите КПД идеального теплового двигателя. Ответ дайте десятичной дробью.",
+        "uk": "Температура нагрівача 500 К, температура холодильника 300 К. Знайдіть ККД ідеального теплового двигуна. Відповідь дайте десятковим дробом.",
+        "en": "The heater temperature is 500 K and the cooler temperature is 300 K. Find the efficiency of an ideal heat engine. Give the answer as a decimal."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-carnot-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "T1", "value": 500, "unit": "K"},
+          {"symbol": "T2", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "parameters": [
+        {"symbol": "T1", "label": {"ru": "Температура нагревателя, К", "uk": "Температура нагрівача, К", "en": "Heater temperature, K"}, "min": "400", "max": "1000", "step": "100"},
+        {"symbol": "T2", "label": {"ru": "Температура холодильника, К", "uk": "Температура холодильника, К", "en": "Cooler temperature, K"}, "min": "250", "max": "350", "step": "50"}
+      ],
+      "expected_answer": {"eta": "0.4"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "carnot_efficiency"]
+    },
+    {
+      "id": "problem.phys.thermo.entropy_change.1",
+      "title": {"ru": "Изменение энтропии", "uk": "Зміна ентропії", "en": "Change of entropy"},
+      "statement": {
+        "ru": "Газ получает 600 Дж теплоты при температуре 300 К. Найдите изменение энтропии газа. Ответ дайте в Дж/К.",
+        "uk": "Газ отримує 600 Дж теплоти за температури 300 К. Знайдіть зміну ентропії газу. Відповідь дайте в Дж/К.",
+        "en": "A gas receives 600 J of heat at a temperature of 300 K. Find the change in entropy of the gas. Give the answer in J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-entropy-1",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 600, "unit": "J"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "dS"}],
+        "equations": [],
+        "requested_outputs": ["dS"]
+      },
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Теплота, Дж", "uk": "Теплота, Дж", "en": "Heat, J"}, "min": "100", "max": "1000", "step": "100"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "200", "max": "500", "step": "50"}
+      ],
+      "expected_answer": {"dS": "2"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "entropy_change"]
+    },
+    {
+      "id": "problem.phys.thermo.gas_work.2",
+      "title": {"ru": "Работа газа при другом давлении", "uk": "Робота газу за іншого тиску", "en": "Work done by a gas at a different pressure"},
+      "statement": {
+        "ru": "Газ расширяется при постоянном давлении 150 кПа, его объём увеличивается на 0,02 м³. Найдите работу газа. Ответ дайте в джоулях.",
+        "uk": "Газ розширюється за постійного тиску 150 кПа, його об'єм збільшується на 0,02 м³. Знайдіть роботу газу. Відповідь дайте в джоулях.",
+        "en": "A gas expands at a constant pressure of 150 kPa and its volume increases by 0.02 m³. Find the work done by the gas. Give the answer in joules."
+      },
+      "model": {
+        "problem_id": "problem-phys-thermo-gas-work-2",
+        "domain": "physics",
+        "topic": "thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p", "value": 150000, "unit": "Pa"},
+          {"symbol": "dV", "value": "0.02", "unit": "m^3"}
+        ],
+        "unknowns": [{"symbol": "A"}],
+        "equations": [],
+        "requested_outputs": ["A"]
+      },
+      "parameters": [
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": "100000", "max": "500000", "step": "50000"},
+        {"symbol": "dV", "label": {"ru": "Изменение объёма, м³", "uk": "Зміна об'єму, м³", "en": "Volume change, m³"}, "min": "0.001", "max": "0.05", "step": "0.001"}
+      ],
+      "expected_answer": {"A": "3000"},
+      "difficulty": 1,
+      "tags": ["thermodynamics", "gas_work"]
+    }
+  ]
+}
