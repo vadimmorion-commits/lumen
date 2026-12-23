@@ -39,6 +39,371 @@
       "status": "verified",
       "source": "LUMEN chemistry wave 5C",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.alkane_hydrogen",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Общая формула алканов CnH2n+2",
+      "description": "Число атомов водорода в молекуле алкана с n_alkane атомами углерода равно H = 2*n_alkane + 2.",
+      "inputs": [
+        {"symbol": "n_alkane", "type": "scalar", "dimension": "1", "description": "Число атомов углерода в молекуле алкана"}
+      ],
+      "outputs": [
+        {"symbol": "H", "type": "scalar", "dimension": "1", "description": "Число атомов водорода в молекуле"}
+      ],
+      "expression": "H = 2 * n_alkane + 2",
+      "preconditions": ["n_alkane > 0"],
+      "constraints": ["H > 2"],
+      "inverse_forms": ["n_alkane = (H - 2) / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.alkane_hydrogen",
+      "explanation_data": {"formula": "H = 2 * n_alkane + 2"},
+      "golden_examples": [
+        {"name": "Пропан C3H8: n_alkane = 3 → H = 8", "inputs": {"n_alkane": 3}, "expected": {"H": 8}},
+        {"name": "Пентан C5H12: n_alkane = 5 → H = 12", "inputs": {"n_alkane": 5}, "expected": {"H": 12}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.alkene_hydrogen",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Общая формула алкенов CnH2n",
+      "description": "Число атомов водорода в молекуле алкена с n_alkene атомами углерода равно H = 2*n_alkene.",
+      "inputs": [
+        {"symbol": "n_alkene", "type": "scalar", "dimension": "1", "description": "Число атомов углерода в молекуле алкена"}
+      ],
+      "outputs": [
+        {"symbol": "H", "type": "scalar", "dimension": "1", "description": "Число атомов водорода в молекуле"}
+      ],
+      "expression": "H = 2 * n_alkene",
+      "preconditions": ["n_alkene > 0"],
+      "constraints": ["n_alkene != 0"],
+      "inverse_forms": ["n_alkene = H / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.alkene_hydrogen",
+      "explanation_data": {"formula": "H = 2 * n_alkene"},
+      "golden_examples": [
+        {"name": "Этилен C2H4: n_alkene = 2 → H = 4", "inputs": {"n_alkene": 2}, "expected": {"H": 4}},
+        {"name": "Бутен C4H8: n_alkene = 4 → H = 8", "inputs": {"n_alkene": 4}, "expected": {"H": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.alkyne_hydrogen",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Общая формула алкинов CnH2n−2",
+      "description": "Число атомов водорода в молекуле алкина с n_alkyne атомами углерода равно H = 2*n_alkyne - 2.",
+      "inputs": [
+        {"symbol": "n_alkyne", "type": "scalar", "dimension": "1", "description": "Число атомов углерода в молекуле алкина"}
+      ],
+      "outputs": [
+        {"symbol": "H", "type": "scalar", "dimension": "1", "description": "Число атомов водорода в молекуле"}
+      ],
+      "expression": "H = 2 * n_alkyne - 2",
+      "preconditions": ["n_alkyne > 1"],
+      "constraints": ["H > 0"],
+      "inverse_forms": ["n_alkyne = (H + 2) / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.alkyne_hydrogen",
+      "explanation_data": {"formula": "H = 2 * n_alkyne - 2"},
+      "golden_examples": [
+        {"name": "Ацетилен C2H2: n_alkyne = 2 → H = 2", "inputs": {"n_alkyne": 2}, "expected": {"H": 2}},
+        {"name": "Бутин C4H6: n_alkyne = 4 → H = 6", "inputs": {"n_alkyne": 4}, "expected": {"H": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.arene_hydrogen",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Общая формула аренов CnH2n−6",
+      "description": "Число атомов водорода в молекуле арена с n_arene атомами углерода равно H = 2*n_arene - 6.",
+      "inputs": [
+        {"symbol": "n_arene", "type": "scalar", "dimension": "1", "description": "Число атомов углерода в молекуле арена (с одним бензольным кольцом)"}
+      ],
+      "outputs": [
+        {"symbol": "H", "type": "scalar", "dimension": "1", "description": "Число атомов водорода в молекуле"}
+      ],
+      "expression": "H = 2 * n_arene - 6",
+      "preconditions": ["n_arene > 3"],
+      "constraints": ["H > 0"],
+      "inverse_forms": ["n_arene = (H + 6) / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.arene_hydrogen",
+      "explanation_data": {"formula": "H = 2 * n_arene - 6"},
+      "golden_examples": [
+        {"name": "Бензол C6H6: n_arene = 6 → H = 6", "inputs": {"n_arene": 6}, "expected": {"H": 6}},
+        {"name": "Толуол C7H8: n_arene = 7 → H = 8", "inputs": {"n_arene": 7}, "expected": {"H": 8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.vapor_density_molar_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Молярная масса по плотности паров",
+      "description": "Молярная масса газа равна его относительной плотности D по газу сравнения, умноженной на молярную массу газа сравнения: M = D * M_ref.",
+      "inputs": [
+        {"symbol": "D", "type": "scalar", "dimension": "1", "description": "Относительная плотность по газу сравнения"},
+        {"symbol": "M_ref", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса газа сравнения"}
+      ],
+      "outputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса газа"}
+      ],
+      "expression": "M = D * M_ref",
+      "preconditions": ["D > 0", "M_ref > 0"],
+      "constraints": ["D != 0", "M_ref != 0"],
+      "inverse_forms": ["D = M / M_ref", "M_ref = M / D"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.vapor_density_molar_mass",
+      "explanation_data": {"formula": "M = D * M_ref"},
+      "golden_examples": [
+        {"name": "D = 16 по водороду (M_ref = 0,002 кг/моль) → M = 0,032 кг/моль", "inputs": {"D": 16, "M_ref": "0.002"}, "expected": {"M": "0.032"}},
+        {"name": "D = 22 по водороду (M_ref = 0,002 кг/моль) → M = 0,044 кг/моль", "inputs": {"D": 22, "M_ref": "0.002"}, "expected": {"M": "0.044"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.mass_fraction_element",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Массовая доля элемента в веществе",
+      "description": "Массовая доля элемента (%) равна числу его атомов в молекуле, умноженному на относительную атомную массу и на 100, делённому на молярную массу вещества: w = n * A_r * 100 / M.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Число атомов элемента в молекуле"},
+        {"symbol": "A_r", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса атомов элемента, кг/моль"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества, кг/моль"}
+      ],
+      "outputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "1", "description": "Массовая доля элемента, %"}
+      ],
+      "expression": "w = n * A_r * 100 / M",
+      "preconditions": ["n > 0", "A_r > 0", "M > 0"],
+      "constraints": ["M != 0", "A_r != 0", "n != 0", "w != 0"],
+      "inverse_forms": ["n = w * M / (100 * A_r)", "A_r = w * M / (100 * n)", "M = n * A_r * 100 / w"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.mass_fraction_element",
+      "explanation_data": {"formula": "w = n * A_r * 100 / M"},
+      "golden_examples": [
+        {"name": "Углерод в метане CH4: n = 1, A_r = 0,012, M = 0,016 кг/моль → w = 75 %", "inputs": {"n": 1, "A_r": "0.012", "M": "0.016"}, "expected": {"w": "75"}},
+        {"name": "Углерод в этане C2H6: n = 2, A_r = 0,012, M = 0,03 кг/моль → w = 80 %", "inputs": {"n": 2, "A_r": "0.012", "M": "0.03"}, "expected": {"w": "80"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.hydrogenation_alkyne_full",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Полное гидрирование алкина",
+      "description": "На полное гидрирование одного моль алкина до алкана нужно 2 моль водорода: n_H2 = 2 * n_alkyne.",
+      "inputs": [
+        {"symbol": "n_alkyne", "type": "scalar", "dimension": "amount", "description": "Количество вещества алкина"}
+      ],
+      "outputs": [
+        {"symbol": "n_H2", "type": "scalar", "dimension": "amount", "description": "Количество вещества водорода"}
+      ],
+      "expression": "n_H2 = 2 * n_alkyne",
+      "preconditions": ["n_alkyne > 0"],
+      "constraints": ["n_alkyne != 0"],
+      "inverse_forms": ["n_alkyne = n_H2 / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.hydrogenation_alkyne_full",
+      "explanation_data": {"formula": "n_H2 = 2 * n_alkyne"},
+      "golden_examples": [
+        {"name": "1 моль ацетилена → 2 моль H2", "inputs": {"n_alkyne": 1}, "expected": {"n_H2": 2}},
+        {"name": "0,5 моль пропина → 1 моль H2", "inputs": {"n_alkyne": "0.5"}, "expected": {"n_H2": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.hydration_alkyne",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Гидратация алкина (реакция Кучерова)",
+      "description": "При гидратации алкина один моль алкина присоединяет один моль воды: n_H2O = n_alkyne.",
+      "inputs": [
+        {"symbol": "n_alkyne", "type": "scalar", "dimension": "amount", "description": "Количество вещества алкина"}
+      ],
+      "outputs": [
+        {"symbol": "n_H2O", "type": "scalar", "dimension": "amount", "description": "Количество вещества воды"}
+      ],
+      "expression": "n_H2O = n_alkyne",
+      "preconditions": ["n_alkyne > 0"],
+      "constraints": ["n_alkyne != 0"],
+      "inverse_forms": ["n_alkyne = n_H2O"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.hydration_alkyne",
+      "explanation_data": {"formula": "n_H2O = n_alkyne"},
+      "golden_examples": [
+        {"name": "2 моль ацетилена → 2 моль воды", "inputs": {"n_alkyne": 2}, "expected": {"n_H2O": 2}},
+        {"name": "0,5 моль пропина → 0,5 моль воды", "inputs": {"n_alkyne": "0.5"}, "expected": {"n_H2O": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.halogenation_alkene",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Галогенирование алкена",
+      "description": "Один моль алкена присоединяет один моль галогена (например, брома): n_Hal2 = n_alkene.",
+      "inputs": [
+        {"symbol": "n_alkene", "type": "scalar", "dimension": "amount", "description": "Количество вещества алкена"}
+      ],
+      "outputs": [
+        {"symbol": "n_Hal2", "type": "scalar", "dimension": "amount", "description": "Количество вещества галогена"}
+      ],
+      "expression": "n_Hal2 = n_alkene",
+      "preconditions": ["n_alkene > 0"],
+      "constraints": ["n_alkene != 0"],
+      "inverse_forms": ["n_alkene = n_Hal2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.halogenation_alkene",
+      "explanation_data": {"formula": "n_Hal2 = n_alkene"},
+      "golden_examples": [
+        {"name": "2 моль этилена → 2 моль брома", "inputs": {"n_alkene": 2}, "expected": {"n_Hal2": 2}},
+        {"name": "0,5 моль пропена → 0,5 моль брома", "inputs": {"n_alkene": "0.5"}, "expected": {"n_Hal2": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.polymerization_degree",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Степень полимеризации",
+      "description": "Степень полимеризации равна отношению молярной массы полимера к молярной массе мономера: n = M_pol / M_mon.",
+      "inputs": [
+        {"symbol": "M_pol", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса полимера"},
+        {"symbol": "M_mon", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса мономера"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Степень полимеризации"}
+      ],
+      "expression": "n = M_pol / M_mon",
+      "preconditions": ["M_pol > 0", "M_mon > 0"],
+      "constraints": ["M_mon != 0", "n != 0"],
+      "inverse_forms": ["M_pol = n * M_mon", "M_mon = M_pol / n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.polymerization_degree",
+      "explanation_data": {"formula": "n = M_pol / M_mon"},
+      "golden_examples": [
+        {"name": "Полиэтилен: M_pol = 42000 г/моль, M_mon = 42 г/моль → n = 1000", "inputs": {"M_pol": 42000, "M_mon": 42}, "expected": {"n": 1000}},
+        {"name": "Полиэтилен: M_pol = 84000 г/моль, M_mon = 28 г/моль → n = 3000", "inputs": {"M_pol": 84000, "M_mon": 28}, "expected": {"n": 3000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.esterification_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Масса сложного эфира при этерификации",
+      "description": "При этерификации из одного моль кислоты образуется один моль эфира, поэтому его масса равна m_ester = n_acid * M_ester.",
+      "inputs": [
+        {"symbol": "n_acid", "type": "scalar", "dimension": "amount", "description": "Количество вещества кислоты"},
+        {"symbol": "M_ester", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса эфира"}
+      ],
+      "outputs": [
+        {"symbol": "m_ester", "type": "scalar", "dimension": "mass", "description": "Масса эфира"}
+      ],
+      "expression": "m_ester = n_acid * M_ester",
+      "preconditions": ["n_acid > 0", "M_ester > 0"],
+      "constraints": ["M_ester != 0", "n_acid != 0"],
+      "inverse_forms": ["n_acid = m_ester / M_ester", "M_ester = m_ester / n_acid"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.esterification_mass",
+      "explanation_data": {"formula": "m_ester = n_acid * M_ester"},
+      "golden_examples": [
+        {"name": "0,5 моль кислоты, M = 88 г/моль → 44 г эфира", "inputs": {"n_acid": "0.5", "M_ester": 88}, "expected": {"m_ester": 44}},
+        {"name": "0,25 моль кислоты, M = 60 г/моль → 15 г эфира", "inputs": {"n_acid": "0.25", "M_ester": 60}, "expected": {"m_ester": 15}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.organic.fermentation_ethanol",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "organic",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Спиртовое брожение глюкозы",
+      "description": "При спиртовом брожении из одного моль глюкозы образуется два моль этанола: n_ethanol = 2 * n_glucose.",
+      "inputs": [
+        {"symbol": "n_glucose", "type": "scalar", "dimension": "amount", "description": "Количество вещества глюкозы"}
+      ],
+      "outputs": [
+        {"symbol": "n_ethanol", "type": "scalar", "dimension": "amount", "description": "Количество вещества этанола"}
+      ],
+      "expression": "n_ethanol = 2 * n_glucose",
+      "preconditions": ["n_glucose > 0"],
+      "constraints": ["n_glucose != 0"],
+      "inverse_forms": ["n_glucose = n_ethanol / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.organic.fermentation_ethanol",
+      "explanation_data": {"formula": "n_ethanol = 2 * n_glucose"},
+      "golden_examples": [
+        {"name": "1 моль глюкозы → 2 моль этанола", "inputs": {"n_glucose": 1}, "expected": {"n_ethanol": 2}},
+        {"name": "0,5 моль глюкозы → 1 моль этанола", "inputs": {"n_glucose": "0.5"}, "expected": {"n_ethanol": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
     }
   ]
 }

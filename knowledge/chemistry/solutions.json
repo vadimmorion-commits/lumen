@@ -102,6 +102,226 @@
       "status": "verified",
       "source": "LUMEN chemistry wave 5A",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.mole_fraction",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Мольная доля компонента",
+      "description": "Мольная доля растворённого вещества равна отношению его количества к суммарному количеству всех компонентов раствора: x = n_solute / (n_solute + n_solvent).",
+      "inputs": [
+        {"symbol": "n_solute", "type": "scalar", "dimension": "amount", "description": "Количество растворённого вещества"},
+        {"symbol": "n_solvent", "type": "scalar", "dimension": "amount", "description": "Количество растворителя"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "dimension": "1", "description": "Мольная доля растворённого вещества (доля от 0 до 1)"}
+      ],
+      "expression": "x = n_solute / (n_solute + n_solvent)",
+      "preconditions": ["n_solute > 0", "n_solvent > 0"],
+      "constraints": ["n_solute + n_solvent != 0", "1 - x != 0", "x != 0"],
+      "inverse_forms": ["n_solute = x * n_solvent / (1 - x)", "n_solvent = n_solute * (1 - x) / x"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.mole_fraction",
+      "explanation_data": {"formula": "x = n_solute / (n_solute + n_solvent)"},
+      "golden_examples": [
+        {"name": "1 моль вещества и 3 моль растворителя → x = 0,25", "inputs": {"n_solute": 1, "n_solvent": 3}, "expected": {"x": "0.25"}},
+        {"name": "2 моль вещества и 8 моль растворителя → x = 0,2", "inputs": {"n_solute": 2, "n_solvent": 8}, "expected": {"x": "0.2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.normality",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Нормальность (эквивалентная концентрация)",
+      "description": "Нормальность равна молярной концентрации, умноженной на число эквивалентов в одном моле вещества: N = c * z.",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число эквивалентов (фактор эквивалентности)"}
+      ],
+      "outputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "amount/length^3", "description": "Нормальная концентрация (нормальность)"}
+      ],
+      "expression": "N = c * z",
+      "preconditions": ["c > 0", "z > 0"],
+      "constraints": ["c != 0", "z != 0"],
+      "inverse_forms": ["c = N / z", "z = N / c"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.normality",
+      "explanation_data": {"formula": "N = c * z"},
+      "golden_examples": [
+        {"name": "c = 0,5, z = 2 → N = 1", "inputs": {"c": "0.5", "z": 2}, "expected": {"N": 1}},
+        {"name": "c = 0,2, z = 3 → N = 0,6", "inputs": {"c": "0.2", "z": 3}, "expected": {"N": "0.6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.titer",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Титр раствора",
+      "description": "Титр — масса растворённого вещества, содержащаяся в единице объёма раствора: T = m / V.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса растворённого вещества"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём раствора"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "mass/length^3", "description": "Титр раствора"}
+      ],
+      "expression": "T = m / V",
+      "preconditions": ["m > 0", "V > 0"],
+      "constraints": ["V != 0", "T != 0"],
+      "inverse_forms": ["m = T * V", "V = m / T"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.titer",
+      "explanation_data": {"formula": "T = m / V"},
+      "golden_examples": [
+        {"name": "m = 5, V = 0,1 → T = 50 (единицы СИ)", "inputs": {"m": 5, "V": "0.1"}, "expected": {"T": 50}},
+        {"name": "m = 10, V = 0,5 → T = 20 (единицы СИ)", "inputs": {"m": 10, "V": "0.5"}, "expected": {"T": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.mixing_concentration",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Концентрация при смешении растворов",
+      "description": "При смешении двух растворов одного вещества итоговая концентрация равна отношению суммарного количества вещества к суммарному объёму: c = (c1 * V1 + c2 * V2) / (V1 + V2).",
+      "inputs": [
+        {"symbol": "c1", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация первого раствора"},
+        {"symbol": "c2", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация второго раствора"},
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Объём первого раствора"},
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Объём второго раствора"}
+      ],
+      "outputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация смеси"}
+      ],
+      "expression": "c = (c1 * V1 + c2 * V2) / (V1 + V2)",
+      "preconditions": ["c1 > 0", "c2 > 0", "V1 > 0", "V2 > 0"],
+      "constraints": ["V1 + V2 != 0", "V1 != 0", "V2 != 0", "c != c1", "c != c2"],
+      "inverse_forms": ["c1 = (c * (V1 + V2) - c2 * V2) / V1", "c2 = (c * (V1 + V2) - c1 * V1) / V2", "V1 = (c2 * V2 - c * V2) / (c - c1)", "V2 = (c1 * V1 - c * V1) / (c - c2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.mixing_concentration",
+      "explanation_data": {"formula": "c = (c1 * V1 + c2 * V2) / (V1 + V2)"},
+      "golden_examples": [
+        {"name": "c1 = 0,1, c2 = 0,4, V1 = 2, V2 = 1 → c = 0,2", "inputs": {"c1": "0.1", "c2": "0.4", "V1": 2, "V2": 1}, "expected": {"c": "0.2"}},
+        {"name": "c1 = 0,2, c2 = 0,6, V1 = 1, V2 = 3 → c = 0,5", "inputs": {"c1": "0.2", "c2": "0.6", "V1": 1, "V2": 3}, "expected": {"c": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.cryoscopy",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Криоскопический закон",
+      "description": "Понижение температуры замерзания раствора прямо пропорционально моляльной концентрации растворённого вещества: dT = K * m.",
+      "inputs": [
+        {"symbol": "K", "type": "scalar", "dimension": "temperature*mass/amount", "description": "Криоскопическая постоянная растворителя"},
+        {"symbol": "m", "type": "scalar", "dimension": "amount/mass", "description": "Моляльная концентрация растворённого вещества"}
+      ],
+      "outputs": [
+        {"symbol": "dT", "type": "scalar", "dimension": "temperature", "description": "Понижение температуры замерзания"}
+      ],
+      "expression": "dT = K * m",
+      "preconditions": ["K > 0", "m > 0"],
+      "constraints": ["m != 0", "K != 0"],
+      "inverse_forms": ["K = dT / m", "m = dT / K"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.cryoscopy",
+      "explanation_data": {"formula": "dT = K * m"},
+      "golden_examples": [
+        {"name": "Вода: K = 1,86, m = 1 → dT = 1,86", "inputs": {"K": 1.86, "m": 1}, "expected": {"dT": 1.86}},
+        {"name": "Вода: K = 1,86, m = 2 → dT = 3,72", "inputs": {"K": 1.86, "m": 2}, "expected": {"dT": 3.72}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.osmotic_pressure",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Осмотическое давление (закон Вант-Гоффа)",
+      "description": "Осмотическое давление разбавленного раствора неэлектролита равно произведению молярной концентрации, газовой постоянной и температуры: p = c * R * T.",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация растворённого вещества"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура раствора"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Осмотическое давление"}
+      ],
+      "expression": "p = c * R * T",
+      "preconditions": ["c > 0", "R > 0", "T > 0"],
+      "constraints": ["R != 0", "T != 0", "c != 0"],
+      "inverse_forms": ["c = p / (R * T)", "R = p / (c * T)", "T = p / (c * R)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.osmotic_pressure",
+      "explanation_data": {"formula": "p = c * R * T"},
+      "golden_examples": [
+        {"name": "c = 100 (0,1 моль/л), R = 8,31, T = 300 → p = 249300 Па", "inputs": {"c": 100, "R": 8.31, "T": 300}, "expected": {"p": 249300}},
+        {"name": "c = 1000 (1 моль/л), R = 8,31, T = 300 → p = 2493000 Па", "inputs": {"c": 1000, "R": 8.31, "T": 300}, "expected": {"p": 2493000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.solutions.raoult_law",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "solutions",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Рауля (понижение давления пара)",
+      "description": "Понижение давления насыщенного пара над раствором равно произведению давления пара над чистым растворителем на мольную долю растворённого вещества: dp = p0 * x.",
+      "inputs": [
+        {"symbol": "p0", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление насыщенного пара над чистым растворителем"},
+        {"symbol": "x", "type": "scalar", "dimension": "1", "description": "Мольная доля растворённого вещества"}
+      ],
+      "outputs": [
+        {"symbol": "dp", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Понижение давления насыщенного пара"}
+      ],
+      "expression": "dp = p0 * x",
+      "preconditions": ["p0 > 0", "x > 0"],
+      "constraints": ["x != 0", "p0 != 0"],
+      "inverse_forms": ["p0 = dp / x", "x = dp / p0"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.solutions.raoult_law",
+      "explanation_data": {"formula": "dp = p0 * x"},
+      "golden_examples": [
+        {"name": "p0 = 101300 Па, x = 0,1 → dp = 10130 Па", "inputs": {"p0": 101300, "x": "0.1"}, "expected": {"dp": 10130}},
+        {"name": "p0 = 50000 Па, x = 0,2 → dp = 10000 Па", "inputs": {"p0": 50000, "x": "0.2"}, "expected": {"dp": 10000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
     }
   ]
 }

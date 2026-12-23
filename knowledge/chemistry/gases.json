@@ -103,6 +103,168 @@
       "status": "verified",
       "source": "LUMEN chemistry wave 5A",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.combined_gas_law",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объединённый газовый закон",
+      "description": "Для данной массы газа отношение P*V/T постоянно: P1*V1/T1 = P2*V2/T2, откуда P2 = P1 * V1 * T2 / (T1 * V2).",
+      "inputs": [
+        {"symbol": "P1", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Начальное давление"},
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Начальный объём"},
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Начальная температура"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Конечная температура"},
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Конечный объём"}
+      ],
+      "outputs": [
+        {"symbol": "P2", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Конечное давление"}
+      ],
+      "expression": "P2 = P1 * V1 * T2 / (T1 * V2)",
+      "preconditions": ["P1 > 0", "V1 > 0", "T1 > 0", "T2 > 0", "V2 > 0"],
+      "constraints": ["T1 != 0", "V2 != 0", "T2 != 0", "V1 != 0", "P1 != 0", "P2 != 0"],
+      "inverse_forms": ["P1 = P2 * V2 * T1 / (T2 * V1)", "V1 = P2 * V2 * T1 / (P1 * T2)", "T1 = P1 * V1 * T2 / (P2 * V2)", "T2 = P2 * V2 * T1 / (P1 * V1)", "V2 = P1 * V1 * T2 / (P2 * T1)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.combined_gas_law",
+      "explanation_data": {"formula": "P2 = P1 * V1 * T2 / (T1 * V2)"},
+      "golden_examples": [
+        {"name": "100 кПа, 2 л, 300 К → 600 К, 4 л → P2 = 100 кПа", "inputs": {"P1": 100000, "V1": 2, "T1": 300, "T2": 600, "V2": 4}, "expected": {"P2": 100000}},
+        {"name": "200 кПа, 3 л, 300 К → 300 К, 1 л → P2 = 600 кПа", "inputs": {"P1": 200000, "V1": 3, "T1": 300, "T2": 300, "V2": 1}, "expected": {"P2": 600000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.ideal_gas_law_pressure",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Уравнение Менделеева — Клапейрона: давление",
+      "description": "Давление идеального газа равно P = nu * R * T / V, где nu — количество вещества, R — универсальная газовая постоянная, T — температура, V — объём.",
+      "inputs": [
+        {"symbol": "nu", "type": "scalar", "dimension": "amount", "description": "Количество вещества газа"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура газа"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём газа"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"}
+      ],
+      "expression": "P = nu * R * T / V",
+      "preconditions": ["nu > 0", "R > 0", "T > 0", "V > 0"],
+      "constraints": ["R != 0", "T != 0", "V != 0", "nu != 0", "P != 0"],
+      "inverse_forms": ["nu = P * V / (R * T)", "R = P * V / (nu * T)", "T = P * V / (nu * R)", "V = nu * R * T / P"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.ideal_gas_law_pressure",
+      "explanation_data": {"formula": "P = nu * R * T / V"},
+      "golden_examples": [
+        {"name": "1 моль, 8,31, 300 К, 0,02493 м³ → P = 100 кПа", "inputs": {"nu": 1, "R": 8.31, "T": 300, "V": "0.02493"}, "expected": {"P": 100000}},
+        {"name": "2 моль, 8,31, 300 К, 0,04986 м³ → P = 100 кПа", "inputs": {"nu": 2, "R": 8.31, "T": 300, "V": "0.04986"}, "expected": {"P": 100000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.dalton_law",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон Дальтона",
+      "description": "Давление смеси невзаимодействующих газов равно сумме их парциальных давлений: P_total = P1 + P2.",
+      "inputs": [
+        {"symbol": "P1", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Парциальное давление первого газа"},
+        {"symbol": "P2", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Парциальное давление второго газа"}
+      ],
+      "outputs": [
+        {"symbol": "P_total", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Общее давление смеси"}
+      ],
+      "expression": "P_total = P1 + P2",
+      "preconditions": ["P1 > 0", "P2 > 0"],
+      "constraints": ["P_total > 0"],
+      "inverse_forms": ["P1 = P_total - P2", "P2 = P_total - P1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.dalton_law",
+      "explanation_data": {"formula": "P_total = P1 + P2"},
+      "golden_examples": [
+        {"name": "100 кПа + 50 кПа → 150 кПа", "inputs": {"P1": 100000, "P2": 50000}, "expected": {"P_total": 150000}},
+        {"name": "80 кПа + 20 кПа → 100 кПа", "inputs": {"P1": 80000, "P2": 20000}, "expected": {"P_total": 100000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.gas_density",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Плотность газа",
+      "description": "Из уравнения Менделеева — Клапейрона плотность газа равна rho = P * M / (R * T), где M — молярная масса.",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса газа"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура газа"}
+      ],
+      "outputs": [
+        {"symbol": "rho", "type": "scalar", "dimension": "mass/length^3", "description": "Плотность газа"}
+      ],
+      "expression": "rho = P * M / (R * T)",
+      "preconditions": ["P > 0", "M > 0", "R > 0", "T > 0"],
+      "constraints": ["R != 0", "T != 0", "M != 0", "P != 0", "rho != 0"],
+      "inverse_forms": ["P = rho * R * T / M", "M = rho * R * T / P", "R = P * M / (rho * T)", "T = P * M / (R * rho)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.gas_density",
+      "explanation_data": {"formula": "rho = P * M / (R * T)"},
+      "golden_examples": [
+        {"name": "Кислород: 249,3 кПа, M = 0,032 кг/моль, 300 К → rho = 3,2 кг/м³", "inputs": {"P": 249300, "M": "0.032", "R": 8.31, "T": 300}, "expected": {"rho": "3.2"}},
+        {"name": "Углекислый газ: 166,2 кПа, M = 0,044 кг/моль, 200 К → rho = 4,4 кг/м³", "inputs": {"P": 166200, "M": "0.044", "R": 8.31, "T": 200}, "expected": {"rho": "4.4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.gases.relative_density",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "gases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Относительная плотность газа",
+      "description": "Относительная плотность одного газа по другому равна отношению их молярных масс: D = M / M1.",
+      "inputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса исследуемого газа"},
+        {"symbol": "M1", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса газа сравнения"}
+      ],
+      "outputs": [
+        {"symbol": "D", "type": "scalar", "dimension": "1", "description": "Относительная плотность"}
+      ],
+      "expression": "D = M / M1",
+      "preconditions": ["M > 0", "M1 > 0"],
+      "constraints": ["M1 != 0", "D != 0"],
+      "inverse_forms": ["M = D * M1", "M1 = M / D"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.gases.relative_density",
+      "explanation_data": {"formula": "D = M / M1"},
+      "golden_examples": [
+        {"name": "Кислород по водороду: 0,032 / 0,002 → D = 16", "inputs": {"M": "0.032", "M1": "0.002"}, "expected": {"D": 16}},
+        {"name": "Углекислый газ по водороду: 0,044 / 0,002 → D = 22", "inputs": {"M": "0.044", "M1": "0.002"}, "expected": {"D": 22}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
     }
   ]
 }

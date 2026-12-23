@@ -1525,7 +1525,7 @@ mod tests {
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 381);
+        assert_eq!(total, 409);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

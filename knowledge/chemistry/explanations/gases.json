@@ -86,6 +86,146 @@
           {"ru": "Подставим значения и получим P2 = {result_value} Па.", "uk": "Підставимо значення й отримаємо P2 = {result_value} Па.", "en": "Substitute the values and get P2 = {result_value} Pa."}
         ]
       }
+    },
+    {
+      "key": "chemistry.gases.combined_gas_law",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Объединённый газовый закон", "uk": "Об'єднаний газовий закон", "en": "Combined gas law"},
+      "short": {"ru": "P1·V1/T1 = P2·V2/T2, откуда P2 = P1·V1·T2 / (T1·V2).", "uk": "P1·V1/T1 = P2·V2/T2, звідки P2 = P1·V1·T2 / (T1·V2).", "en": "P1·V1/T1 = P2·V2/T2, hence P2 = P1·V1·T2 / (T1·V2)."},
+      "detailed": {
+        "what": {"ru": "Находим конечное давление газа P2 по начальным P1, V1, T1 и конечным T2, V2 при неизменной массе газа.", "uk": "Знаходимо кінцевий тиск газу P2 за початковими P1, V1, T1 і кінцевими T2, V2 за незмінної маси газу.", "en": "Find the final gas pressure P2 from initial P1, V1, T1 and final T2, V2 at constant gas mass."},
+        "why": {"ru": "Для данной массы газа отношение P·V/T постоянно, поэтому можно связать два состояния: P1·V1/T1 = P2·V2/T2.", "uk": "Для даної маси газу відношення P·V/T стале, тому можна пов'язати два стани: P1·V1/T1 = P2·V2/T2.", "en": "For a fixed mass of gas the ratio P·V/T is constant, linking two states: P1·V1/T1 = P2·V2/T2."},
+        "formula": "P2 = P1 * V1 * T2 / (T1 * V2)",
+        "substitution": "P2 = {P1} * {V1} * {T2} / ({T1} * {V2})",
+        "result": {"ru": "Конечное давление P2 = {result_value}.", "uk": "Кінцевий тиск P2 = {result_value}.", "en": "The final pressure is P2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Из чего собран объединённый закон.", "uk": "З чого зібраний об'єднаний закон.", "en": "What the combined law is built from."},
+        "micro_steps": [
+          {"ru": "Закон Бойля — Мариотта: при T = const P1·V1 = P2·V2.", "uk": "Закон Бойля — Маріотта: за T = const P1·V1 = P2·V2.", "en": "Boyle's law: at T = const P1·V1 = P2·V2."},
+          {"ru": "Закон Гей-Люссака: при V = const P1/T1 = P2/T2. Объединяя, получаем P1·V1/T1 = P2·V2/T2.", "uk": "Закон Гей-Люссака: за V = const P1/T1 = P2/T2. Об'єднуючи, отримуємо P1·V1/T1 = P2·V2/T2.", "en": "Gay-Lussac's law: at V = const P1/T1 = P2/T2. Combining gives P1·V1/T1 = P2·V2/T2."},
+          {"ru": "Выражаем P2: P2 = P1·V1·T2 / (T1·V2) = {result_value}.", "uk": "Виражаємо P2: P2 = P1·V1·T2 / (T1·V2) = {result_value}.", "en": "Solve for P2: P2 = P1·V1·T2 / (T1·V2) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Если газ одновременно нагрели и сжали, давление меняется по обоим законам сразу: P·V/T остаётся постоянным.", "uk": "Якщо газ одночасно нагріли й стиснули, тиск змінюється за обома законами відразу: P·V/T лишається сталим.", "en": "If a gas is heated and compressed at once, pressure follows both laws together: P·V/T stays constant."},
+        "why": {"ru": "Температуру всегда подставляем в кельвинах, а давление и объём — в любых согласованных единицах.", "uk": "Температуру завжди підставляємо в кельвінах, а тиск і об'єм — у будь-яких узгоджених одиницях.", "en": "Always use temperature in kelvins; pressure and volume may be in any consistent units."},
+        "dimension": {"ru": "[P]·[V]/[T] = (mass/(length·time²))·length³/temperature = mass·length²/(time²·temperature) — одна и та же размерность у обоих состояний.", "uk": "[P]·[V]/[T] = (mass/(length·time²))·length³/temperature — та сама розмірність в обох станів.", "en": "[P]·[V]/[T] = (mass/(length·time²))·length³/temperature — the same dimension for both states."},
+        "reverse": {"ru": "Наоборот: T2 = P2·V2·T1 / (P1·V1).", "uk": "Навпаки: T2 = P2·V2·T1 / (P1·V1).", "en": "Inverse: T2 = P2·V2·T1 / (P1·V1)."}
+      }
+    },
+    {
+      "key": "chemistry.gases.ideal_gas_law_pressure",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Уравнение Менделеева — Клапейрона: давление", "uk": "Рівняння Менделєєва — Клапейрона: тиск", "en": "Ideal gas law: pressure"},
+      "short": {"ru": "P = nu·R·T / V.", "uk": "P = nu·R·T / V.", "en": "P = nu·R·T / V."},
+      "detailed": {
+        "what": {"ru": "Находим давление идеального газа P по количеству вещества nu, температуре T и объёму V.", "uk": "Знаходимо тиск ідеального газу P за кількістю речовини nu, температурою T і об'ємом V.", "en": "Find the ideal gas pressure P from the amount of substance nu, temperature T and volume V."},
+        "why": {"ru": "Уравнение состояния идеального газа: P·V = nu·R·T, откуда P = nu·R·T / V.", "uk": "Рівняння стану ідеального газу: P·V = nu·R·T, звідки P = nu·R·T / V.", "en": "The ideal gas equation of state: P·V = nu·R·T, hence P = nu·R·T / V."},
+        "formula": "P = nu * R * T / V",
+        "substitution": "P = {nu} * {R} * {T} / {V}",
+        "result": {"ru": "Давление газа P = {result_value}.", "uk": "Тиск газу P = {result_value}.", "en": "The gas pressure is P = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как получить давление из уравнения состояния.", "uk": "Як отримати тиск із рівняння стану.", "en": "How to get pressure from the equation of state."},
+        "micro_steps": [
+          {"ru": "Записываем уравнение: P·V = nu·R·T.", "uk": "Записуємо рівняння: P·V = nu·R·T.", "en": "Write the equation: P·V = nu·R·T."},
+          {"ru": "Делим обе части на V: P = nu·R·T / V.", "uk": "Ділимо обидві частини на V: P = nu·R·T / V.", "en": "Divide both sides by V: P = nu·R·T / V."},
+          {"ru": "Подставляем: P = {nu} * {R} * {T} / {V} = {result_value}.", "uk": "Підставляємо: P = {nu} * {R} * {T} / {V} = {result_value}.", "en": "Substitute: P = {nu} * {R} * {T} / {V} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Давление газа растёт с количеством вещества и температурой и падает с объёмом.", "uk": "Тиск газу зростає з кількістю речовини й температурою і падає з об'ємом.", "en": "Gas pressure grows with the amount of substance and temperature and falls with volume."},
+        "why": {"ru": "R = 8,31 Дж/(моль·К) — универсальная газовая постоянная; в школьных задачах объём удобно перевести в м³.", "uk": "R = 8,31 Дж/(моль·К) — універсальна газова стала; у шкільних задачах об'єм зручно перевести в м³.", "en": "R = 8.31 J/(mol·K) is the universal gas constant; in school problems convert volume to m³."},
+        "dimension": {"ru": "[amount]·[energy/(amount·temperature)]·[temperature] / [length³] = [energy/length³] = [mass/(length·time²)] — паскали.", "uk": "[amount]·[energy/(amount·temperature)]·[temperature] / [length³] = [mass/(length·time²)] — паскалі.", "en": "[amount]·[energy/(amount·temperature)]·[temperature] / [length³] = [mass/(length·time²)] — pascals."},
+        "reverse": {"ru": "Наоборот: V = nu·R·T / P, T = P·V / (nu·R).", "uk": "Навпаки: V = nu·R·T / P, T = P·V / (nu·R).", "en": "Inverse: V = nu·R·T / P, T = P·V / (nu·R)."}
+      }
+    },
+    {
+      "key": "chemistry.gases.dalton_law",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Закон Дальтона", "uk": "Закон Дальтона", "en": "Dalton's law"},
+      "short": {"ru": "P_total = P1 + P2 — общее давление равно сумме парциальных.", "uk": "P_total = P1 + P2 — загальний тиск дорівнює сумі парціальних.", "en": "P_total = P1 + P2 — total pressure equals the sum of partial pressures."},
+      "detailed": {
+        "what": {"ru": "Находим общее давление смеси газов P_total по парциальным давлениям компонентов.", "uk": "Знаходимо загальний тиск суміші газів P_total за парціальними тисками компонентів.", "en": "Find the total pressure P_total of a gas mixture from the partial pressures of its components."},
+        "why": {"ru": "Газы в смеси не взаимодействуют и каждый оказывает своё давление на стенки; общее давление — их сумма.", "uk": "Гази в суміші не взаємодіють і кожен чинить свій тиск на стінки; загальний тиск — їхня сума.", "en": "Gases in a mixture do not interact and each exerts its own pressure on the walls; total pressure is their sum."},
+        "formula": "P_total = P1 + P2",
+        "substitution": "P_total = {P1} + {P2}",
+        "result": {"ru": "Общее давление P_total = {result_value}.", "uk": "Загальний тиск P_total = {result_value}.", "en": "The total pressure is P_total = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что такое парциальное давление.", "uk": "Що таке парціальний тиск.", "en": "What partial pressure means."},
+        "micro_steps": [
+          {"ru": "Парциальное давление — давление, которое газ оказывал бы, занимая весь объём смеси один.", "uk": "Парціальний тиск — тиск, який газ чинив би, займаючи весь об'єм суміші сам.", "en": "Partial pressure is the pressure a gas would exert alone in the whole volume of the mixture."},
+          {"ru": "По закону Дальтона P_total = P1 + P2.", "uk": "За законом Дальтона P_total = P1 + P2.", "en": "By Dalton's law P_total = P1 + P2."},
+          {"ru": "Подставляем: P_total = {P1} + {P2} = {result_value}.", "uk": "Підставляємо: P_total = {P1} + {P2} = {result_value}.", "en": "Substitute: P_total = {P1} + {P2} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Воздух — смесь газов, и его давление около 100 кПа складывается из парциальных давлений азота, кислорода и других газов.", "uk": "Повітря — суміш газів, і його тиск близько 100 кПа складається з парціальних тисків азоту, кисню та інших газів.", "en": "Air is a gas mixture; its ~100 kPa pressure is the sum of partial pressures of nitrogen, oxygen and other gases."},
+        "why": {"ru": "Закон Дальтона позволяет находить парциальное давление компонента: P1 = P_total − P2, а также пользоваться объёмными долями.", "uk": "Закон Дальтона дозволяє знаходити парціальний тиск компонента: P1 = P_total − P2, а також користуватися об'ємними частками.", "en": "Dalton's law gives the partial pressure of a component: P1 = P_total − P2, and works with volume fractions."},
+        "dimension": {"ru": "[pressure] = [pressure] + [pressure] — паскали.", "uk": "[pressure] = [pressure] + [pressure] — паскалі.", "en": "[pressure] = [pressure] + [pressure] — pascals."},
+        "reverse": {"ru": "Наоборот: P1 = P_total − P2.", "uk": "Навпаки: P1 = P_total − P2.", "en": "Inverse: P1 = P_total − P2."}
+      }
+    },
+    {
+      "key": "chemistry.gases.gas_density",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Плотность газа", "uk": "Густина газу", "en": "Gas density"},
+      "short": {"ru": "rho = P·M / (R·T).", "uk": "rho = P·M / (R·T).", "en": "rho = P·M / (R·T)."},
+      "detailed": {
+        "what": {"ru": "Находим плотность газа rho по его давлению P, молярной массе M и температуре T.", "uk": "Знаходимо густину газу rho за його тиском P, молярною масою M і температурою T.", "en": "Find the gas density rho from its pressure P, molar mass M and temperature T."},
+        "why": {"ru": "Из уравнения Менделеева — Клапейрона получим: масса m = nu·M, а rho = m/V = P·M/(R·T).", "uk": "З рівняння Менделєєва — Клапейрона отримаємо: маса m = nu·M, а rho = m/V = P·M/(R·T).", "en": "From the ideal gas law: mass m = nu·M and rho = m/V = P·M/(R·T)."},
+        "formula": "rho = P * M / (R * T)",
+        "substitution": "rho = {P} * {M} / ({R} * {T})",
+        "result": {"ru": "Плотность газа rho = {result_value}.", "uk": "Густина газу rho = {result_value}.", "en": "The gas density is rho = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как вывести плотность из уравнения состояния.", "uk": "Як вивести густину з рівняння стану.", "en": "How to derive density from the equation of state."},
+        "micro_steps": [
+          {"ru": "P·V = nu·R·T, а масса газа m = nu·M.", "uk": "P·V = nu·R·T, а маса газу m = nu·M.", "en": "P·V = nu·R·T and gas mass m = nu·M."},
+          {"ru": "Плотность rho = m / V = nu·M / (nu·R·T/P) = P·M/(R·T).", "uk": "Густина rho = m / V = nu·M / (nu·R·T/P) = P·M/(R·T).", "en": "Density rho = m / V = nu·M / (nu·R·T/P) = P·M/(R·T)."},
+          {"ru": "Подставляем: rho = {P} * {M} / ({R} * {T}) = {result_value}.", "uk": "Підставляємо: rho = {P} * {M} / ({R} * {T}) = {result_value}.", "en": "Substitute: rho = {P} * {M} / ({R} * {T}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "При одинаковых условиях более тяжёлые газы (с большей молярной массой) плотнее: углекислый газ тяжелее кислорода.", "uk": "За однакових умов важчі гази (з більшою молярною масою) густіші: вуглекислий газ важчий за кисень.", "en": "At equal conditions heavier gases (larger molar mass) are denser: carbon dioxide is denser than oxygen."},
+        "why": {"ru": "Плотность прямо пропорциональна давлению и молярной массе и обратно пропорциональна температуре.", "uk": "Густина прямо пропорційна тиску й молярній масі та обернено пропорційна температурі.", "en": "Density is directly proportional to pressure and molar mass and inversely proportional to temperature."},
+        "dimension": {"ru": "[pressure]·[mass/amount] / ([energy/(amount·temperature)]·[temperature]) = [mass/length³] — кг/м³.", "uk": "[pressure]·[mass/amount] / ([energy/(amount·temperature)]·[temperature]) = [mass/length³] — кг/м³.", "en": "[pressure]·[mass/amount] / ([energy/(amount·temperature)]·[temperature]) = [mass/length³] — kg/m³."},
+        "reverse": {"ru": "Наоборот: M = rho·R·T / P.", "uk": "Навпаки: M = rho·R·T / P.", "en": "Inverse: M = rho·R·T / P."}
+      }
+    },
+    {
+      "key": "chemistry.gases.relative_density",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Относительная плотность газа", "uk": "Відносна густина газу", "en": "Relative density of a gas"},
+      "short": {"ru": "D = M / M1 — отношение молярных масс двух газов.", "uk": "D = M / M1 — відношення молярних мас двох газів.", "en": "D = M / M1 — the ratio of two gas molar masses."},
+      "detailed": {
+        "what": {"ru": "Находим относительную плотность газа D по отношению его молярной массы M к молярной массе газа сравнения M1.", "uk": "Знаходимо відносну густину газу D за відношенням його молярної маси M до молярної маси газу порівняння M1.", "en": "Find the relative gas density D as the ratio of its molar mass M to the reference gas molar mass M1."},
+        "why": {"ru": "При одинаковых условиях плотности газов пропорциональны молярным массам, поэтому D = M / M1.", "uk": "За однакових умов густини газів пропорційні молярним масам, тому D = M / M1.", "en": "At equal conditions gas densities are proportional to molar masses, so D = M / M1."},
+        "formula": "D = M / M1",
+        "substitution": "D = {M} / {M1}",
+        "result": {"ru": "Относительная плотность D = {result_value}.", "uk": "Відносна густина D = {result_value}.", "en": "The relative density is D = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему относительная плотность — это отношение молярных масс.", "uk": "Чому відносна густина — це відношення молярних мас.", "en": "Why relative density is a ratio of molar masses."},
+        "micro_steps": [
+          {"ru": "По закону Авогадро 1 моль любого газа при одинаковых условиях занимает одинаковый объём (22,4 л при н. у.).", "uk": "За законом Авогадро 1 моль будь-якого газу за однакових умов займає однаковий об'єм (22,4 л за н. у.).", "en": "By Avogadro's law 1 mol of any gas occupies the same volume at equal conditions (22.4 L at STP)."},
+          {"ru": "Значит, отношение плотностей равно отношению масс одного и того же объёма — то есть отношению молярных масс: D = M / M1.", "uk": "Отже, відношення густин дорівнює відношенню мас того самого об'єму — тобто відношенню молярних мас: D = M / M1.", "en": "Hence the density ratio equals the mass ratio of equal volumes — the molar mass ratio: D = M / M1."},
+          {"ru": "Подставляем: D = {M} / {M1} = {result_value}.", "uk": "Підставляємо: D = {M} / {M1} = {result_value}.", "en": "Substitute: D = {M} / {M1} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Относительная плотность по водороду показывает, во сколько раз газ тяжелее водорода (M(H2) = 2 г/моль). По воздуху берут M ≈ 29 г/моль.", "uk": "Відносна густина за воднем показує, у скільки разів газ важчий за водень (M(H2) = 2 г/моль). За повітрям беруть M ≈ 29 г/моль.", "en": "Density relative to hydrogen shows how many times heavier the gas is than H2 (M = 2 g/mol). For air use M ≈ 29 g/mol."},
+        "why": {"ru": "Относительная плотность — безразмерная величина, поэтому молярные массы в числителе и знаменателе должны быть в одних единицах.", "uk": "Відносна густина — безрозмірна величина, тому молярні маси в чисельнику й знаменнику мають бути в одних одиницях.", "en": "Relative density is dimensionless, so both molar masses must be in the same units."},
+        "dimension": {"ru": "[mass/amount] / [mass/amount] = [1] — безразмерно.", "uk": "[mass/amount] / [mass/amount] = [1] — безрозмірно.", "en": "[mass/amount] / [mass/amount] = [1] — dimensionless."},
+        "reverse": {"ru": "Наоборот: M = D · M1.", "uk": "Навпаки: M = D · M1.", "en": "Inverse: M = D · M1."}
+      }
     }
   ]
 }

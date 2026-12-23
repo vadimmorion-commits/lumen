@@ -27,6 +27,146 @@
       "model": {"problem_id": "golden-chem-acids-ph-4", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH", "value": 3}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
       "expected_status": "verified", "expected_answers": [{"c": "0.001"}],
       "required_rule_ids": ["chemistry.acids_bases.ph_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.poh_from_concentration.1",
+      "description": "c_OH = 0,001 моль/л → pOH = 3",
+      "model": {"problem_id": "golden-chem-acids-bases-poh-from-concentration-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_OH", "value": "0.001"}], "unknowns": [{"symbol": "pOH"}], "equations": [], "requested_outputs": ["pOH"]},
+      "expected_status": "verified", "expected_answers": [{"pOH": "3"}],
+      "required_rule_ids": ["chemistry.acids_bases.poh_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.poh_from_concentration.2",
+      "description": "c_OH = 0,0001 моль/л → pOH = 4",
+      "model": {"problem_id": "golden-chem-acids-bases-poh-from-concentration-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_OH", "value": "0.0001"}], "unknowns": [{"symbol": "pOH"}], "equations": [], "requested_outputs": ["pOH"]},
+      "expected_status": "verified", "expected_answers": [{"pOH": "4"}],
+      "required_rule_ids": ["chemistry.acids_bases.poh_from_concentration"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ph_from_poh.1",
+      "description": "pOH = 3 → pH = 14 − 3 = 11",
+      "model": {"problem_id": "golden-chem-acids-bases-ph-from-poh-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pOH", "value": 3}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "11"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_poh"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ph_from_poh.2",
+      "description": "pOH = 4 → pH = 14 − 4 = 10",
+      "model": {"problem_id": "golden-chem-acids-bases-ph-from-poh-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pOH", "value": 4}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "10"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_from_poh"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.water_ion_product.1",
+      "description": "Нейтральная вода: c_H = 10⁻⁷, c_OH = 10⁻⁷ → Kw = 10⁻¹⁴",
+      "model": {"problem_id": "golden-chem-acids-bases-water-ion-product-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_H", "value": "1e-7"}, {"symbol": "c_OH", "value": "1e-7"}], "unknowns": [{"symbol": "Kw"}], "equations": [], "requested_outputs": ["Kw"]},
+      "expected_status": "verified", "expected_answers": [{"Kw": "1e-14"}],
+      "required_rule_ids": ["chemistry.acids_bases.water_ion_product"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.water_ion_product.2",
+      "description": "Кислый раствор: c_H = 10⁻³, c_OH = 10⁻¹¹ → Kw = 10⁻¹⁴",
+      "model": {"problem_id": "golden-chem-acids-bases-water-ion-product-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_H", "value": "1e-3"}, {"symbol": "c_OH", "value": "1e-11"}], "unknowns": [{"symbol": "Kw"}], "equations": [], "requested_outputs": ["Kw"]},
+      "expected_status": "verified", "expected_answers": [{"Kw": "1e-14"}],
+      "required_rule_ids": ["chemistry.acids_bases.water_ion_product"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ph_after_dilution.1",
+      "description": "pH 2 в 1 л разбавили до 10 л → pH = 2 + log10(10) = 3",
+      "model": {"problem_id": "golden-chem-acids-bases-ph-after-dilution-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH1", "value": 2}, {"symbol": "V1", "value": 1, "unit": "L"}, {"symbol": "V2", "value": 10, "unit": "L"}], "unknowns": [{"symbol": "pH2"}], "equations": [], "requested_outputs": ["pH2"]},
+      "expected_status": "verified", "expected_answers": [{"pH2": "3"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_after_dilution"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ph_after_dilution.2",
+      "description": "pH 4 в 0,5 л разбавили до 5 л → pH = 4 + log10(10) = 5",
+      "model": {"problem_id": "golden-chem-acids-bases-ph-after-dilution-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pH1", "value": 4}, {"symbol": "V1", "value": "0.5", "unit": "L"}, {"symbol": "V2", "value": 5, "unit": "L"}], "unknowns": [{"symbol": "pH2"}], "equations": [], "requested_outputs": ["pH2"]},
+      "expected_status": "verified", "expected_answers": [{"pH2": "5"}],
+      "required_rule_ids": ["chemistry.acids_bases.ph_after_dilution"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.dissociation_degree.1",
+      "description": "0,2 моль распалось из 1 моль → alpha = 0,2",
+      "model": {"problem_id": "golden-chem-acids-bases-dissociation-degree-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "n_diss", "value": "0.2", "unit": "mol"}, {"symbol": "n_total", "value": 1, "unit": "mol"}], "unknowns": [{"symbol": "alpha"}], "equations": [], "requested_outputs": ["alpha"]},
+      "expected_status": "verified", "expected_answers": [{"alpha": "0.2"}],
+      "required_rule_ids": ["chemistry.acids_bases.dissociation_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.dissociation_degree.2",
+      "description": "0,01 моль распалось из 0,1 моль → alpha = 0,1",
+      "model": {"problem_id": "golden-chem-acids-bases-dissociation-degree-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "n_diss", "value": "0.01", "unit": "mol"}, {"symbol": "n_total", "value": "0.1", "unit": "mol"}], "unknowns": [{"symbol": "alpha"}], "equations": [], "requested_outputs": ["alpha"]},
+      "expected_status": "verified", "expected_answers": [{"alpha": "0.1"}],
+      "required_rule_ids": ["chemistry.acids_bases.dissociation_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ostwald_dilution_law.1",
+      "description": "alpha = 0,5, C = 0,02 → K = 0,25·0,02/0,5 = 0,01",
+      "model": {"problem_id": "golden-chem-acids-bases-ostwald-dilution-law-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": "0.5"}, {"symbol": "C", "value": "0.02"}], "unknowns": [{"symbol": "K"}], "equations": [], "requested_outputs": ["K"]},
+      "expected_status": "verified", "expected_answers": [{"K": "0.01"}],
+      "required_rule_ids": ["chemistry.acids_bases.ostwald_dilution_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.ostwald_dilution_law.2",
+      "description": "alpha = 0,2, C = 0,03 → K = 0,04·0,03/0,8 = 0,0015",
+      "model": {"problem_id": "golden-chem-acids-bases-ostwald-dilution-law-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "alpha", "value": "0.2"}, {"symbol": "C", "value": "0.03"}], "unknowns": [{"symbol": "K"}], "equations": [], "requested_outputs": ["K"]},
+      "expected_status": "verified", "expected_answers": [{"K": "0.0015"}],
+      "required_rule_ids": ["chemistry.acids_bases.ostwald_dilution_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.hydrolysis_constant.1",
+      "description": "Kw = 10⁻¹⁴, Ka = 10⁻⁵ → Kh = 10⁻⁹",
+      "model": {"problem_id": "golden-chem-acids-bases-hydrolysis-constant-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "Kw", "value": "1e-14"}, {"symbol": "Ka", "value": "1e-5"}], "unknowns": [{"symbol": "Kh"}], "equations": [], "requested_outputs": ["Kh"]},
+      "expected_status": "verified", "expected_answers": [{"Kh": "1e-9"}],
+      "required_rule_ids": ["chemistry.acids_bases.hydrolysis_constant"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.hydrolysis_constant.2",
+      "description": "Kw = 10⁻¹⁴, Ka = 10⁻⁴ → Kh = 10⁻¹⁰",
+      "model": {"problem_id": "golden-chem-acids-bases-hydrolysis-constant-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "Kw", "value": "1e-14"}, {"symbol": "Ka", "value": "1e-4"}], "unknowns": [{"symbol": "Kh"}], "equations": [], "requested_outputs": ["Kh"]},
+      "expected_status": "verified", "expected_answers": [{"Kh": "1e-10"}],
+      "required_rule_ids": ["chemistry.acids_bases.hydrolysis_constant"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.hydrolysis_degree.1",
+      "description": "Kh = 10⁻¹⁰, C = 0,01 → h = √(10⁻⁸) = 10⁻⁴",
+      "model": {"problem_id": "golden-chem-acids-bases-hydrolysis-degree-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "Kh", "value": "1e-10"}, {"symbol": "C", "value": "0.01"}], "unknowns": [{"symbol": "h"}], "equations": [], "requested_outputs": ["h"]},
+      "expected_status": "verified", "expected_answers": [{"h": "1e-4"}],
+      "required_rule_ids": ["chemistry.acids_bases.hydrolysis_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.hydrolysis_degree.2",
+      "description": "Kh = 10⁻⁸, C = 1 → h = √(10⁻⁸) = 10⁻⁴",
+      "model": {"problem_id": "golden-chem-acids-bases-hydrolysis-degree-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "Kh", "value": "1e-8"}, {"symbol": "C", "value": 1}], "unknowns": [{"symbol": "h"}], "equations": [], "requested_outputs": ["h"]},
+      "expected_status": "verified", "expected_answers": [{"h": "1e-4"}],
+      "required_rule_ids": ["chemistry.acids_bases.hydrolysis_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.buffer_ph.1",
+      "description": "pKa = 4,76, равные концентрации соли и кислоты → pH = 4,76",
+      "model": {"problem_id": "golden-chem-acids-bases-buffer-ph-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pKa", "value": 4.76}, {"symbol": "c_salt", "value": "0.1"}, {"symbol": "c_acid", "value": "0.1"}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "4.76"}],
+      "required_rule_ids": ["chemistry.acids_bases.buffer_ph"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.buffer_ph.2",
+      "description": "pKa = 9,25, c_salt = 0,01, c_acid = 1 → pH = 9,25 + log10(0,01) = 7,25",
+      "model": {"problem_id": "golden-chem-acids-bases-buffer-ph-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "pKa", "value": 9.25}, {"symbol": "c_salt", "value": "0.01"}, {"symbol": "c_acid", "value": 1}], "unknowns": [{"symbol": "pH"}], "equations": [], "requested_outputs": ["pH"]},
+      "expected_status": "verified", "expected_answers": [{"pH": "7.25"}],
+      "required_rule_ids": ["chemistry.acids_bases.buffer_ph"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.neutralization_volume.1",
+      "description": "0,1 М кислота 0,02 л и 0,2 М основание (z = 1) → V_base = 0,01 л = 10⁻⁵ м³",
+      "model": {"problem_id": "golden-chem-acids-bases-neutralization-volume-1", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_acid", "value": "0.1"}, {"symbol": "V_acid", "value": "0.02", "unit": "L"}, {"symbol": "z_acid", "value": 1}, {"symbol": "c_base", "value": "0.2"}, {"symbol": "z_base", "value": 1}], "unknowns": [{"symbol": "V_base"}], "equations": [], "requested_outputs": ["V_base"]},
+      "expected_status": "verified", "expected_answers": [{"V_base": "0.00001"}],
+      "required_rule_ids": ["chemistry.acids_bases.neutralization_volume"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.acids_bases.neutralization_volume.2",
+      "description": "0,5 М двухосновная кислота 0,1 л и 1 М основание → V_base = 0,1 л = 10⁻⁴ м³",
+      "model": {"problem_id": "golden-chem-acids-bases-neutralization-volume-2", "domain": "chemistry", "topic": "acids_bases", "level": "school", "language": "ru", "knowns": [{"symbol": "c_acid", "value": "0.5"}, {"symbol": "V_acid", "value": "0.1", "unit": "L"}, {"symbol": "z_acid", "value": 2}, {"symbol": "c_base", "value": 1}, {"symbol": "z_base", "value": 1}], "unknowns": [{"symbol": "V_base"}], "equations": [], "requested_outputs": ["V_base"]},
+      "expected_status": "verified", "expected_answers": [{"V_base": "0.0001"}],
+      "required_rule_ids": ["chemistry.acids_bases.neutralization_volume"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

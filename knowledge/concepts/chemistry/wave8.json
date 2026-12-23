@@ -1,0 +1,276 @@
+{
+  "package_id": "chemistry.concepts.wave8",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "organic",
+  "source": "LUMEN chemistry concepts wave 12",
+  "concepts": [
+    {
+      "id": "chemistry.organic.hydrocarbon_formulas",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Общие формулы углеводородов", "uk": "Загальні формули вуглеводнів", "en": "General formulas of hydrocarbons"},
+      "definition": {"ru": "Число атомов водорода в молекуле углеводорода задаёт его класс: алкан CnH2n+2 (H = 2·n_alkane + 2), алкен CnH2n (H = 2·n_alkene), алкин CnH2n−2 (H = 2·n_alkyne − 2), арен с одним бензольным кольцом CnH2n−6 (H = 2·n_arene − 6). Здесь n — число атомов углерода.", "uk": "Число атомів водню в молекулі вуглеводню задає його клас: алкан CnH2n+2 (H = 2·n_alkane + 2), алкен CnH2n (H = 2·n_alkene), алкін CnH2n−2 (H = 2·n_alkyne − 2), арен з одним бензольним кільцем CnH2n−6 (H = 2·n_arene − 6). Тут n — число атомів вуглецю.", "en": "The number of hydrogen atoms determines the class of a hydrocarbon: alkane CnH2n+2 (H = 2·n_alkane + 2), alkene CnH2n (H = 2·n_alkene), alkyne CnH2n−2 (H = 2·n_alkyne − 2), one-ring arene CnH2n−6 (H = 2·n_arene − 6), where n is the number of carbon atoms."},
+      "examples": [
+        {"ru": "Пропан (алкан, n = 3): H = 2·3 + 2 = 8; этилен (алкен, n = 2): H = 4; ацетилен (алкин, n = 2): H = 2; бензол (арен, n = 6): H = 6.", "uk": "Пропан (алкан, n = 3): H = 2·3 + 2 = 8; етилен (алкен, n = 2): H = 4; ацетилен (алкін, n = 2): H = 2; бензол (арен, n = 6): H = 6.", "en": "Propane (alkane, n = 3): H = 2·3 + 2 = 8; ethylene (alkene, n = 2): H = 4; acetylene (alkyne, n = 2): H = 2; benzene (arene, n = 6): H = 6."}
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.organic.combustion_oxygen"],
+      "rule_ids": ["chemistry.organic.alkane_hydrogen", "chemistry.organic.alkene_hydrogen", "chemistry.organic.alkyne_hydrogen", "chemistry.organic.arene_hydrogen"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.vapor_density_molar_mass",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Молярная масса по относительной плотности", "uk": "Молярна маса за відносною густиною", "en": "Molar mass from relative density"},
+      "definition": {"ru": "Относительная плотность газа X по газу Y равна отношению их молярных масс: D = M(X) / M(Y), откуда M(X) = D · M(Y). Если M(Y) дана в г/моль, результат переводят в кг/моль делением на 1000.", "uk": "Відносна густина газу X за газом Y дорівнює відношенню їхніх молярних мас: D = M(X) / M(Y), звідки M(X) = D · M(Y). Якщо M(Y) подана в г/моль, результат переводять у кг/моль діленням на 1000.", "en": "The relative density of gas X with respect to gas Y is the ratio of their molar masses: D = M(X) / M(Y), so M(X) = D · M(Y). If M(Y) is given in g/mol, the result is converted to kg/mol by dividing by 1000."},
+      "examples": [
+        {"ru": "D = 16 по водороду (M(H₂) = 2 г/моль): M = 16 · 2 = 32 г/моль = 0,032 кг/моль.", "uk": "D = 16 за воднем (M(H₂) = 2 г/моль): M = 16 · 2 = 32 г/моль = 0,032 кг/моль.", "en": "D = 16 relative to hydrogen (M(H₂) = 2 g/mol): M = 16 · 2 = 32 g/mol = 0.032 kg/mol."}
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.gases.gas_density"],
+      "rule_ids": ["chemistry.organic.vapor_density_molar_mass"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.mass_fraction_element",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Массовая доля элемента в веществе", "uk": "Масова частка елемента в речовині", "en": "Mass fraction of an element in a substance"},
+      "definition": {"ru": "Массовая доля элемента в веществе равна w = n · A_r · 100 / M, где n — число атомов элемента в молекуле, A_r — его относительная атомная масса (г/моль), M — молярная масса вещества (г/моль); результат выражен в процентах.", "uk": "Масова частка елемента в речовині дорівнює w = n · A_r · 100 / M, де n — число атомів елемента в молекулі, A_r — його відносна атомна маса (г/моль), M — молярна маса речовини (г/моль); результат у відсотках.", "en": "The mass fraction of an element in a substance is w = n · A_r · 100 / M, where n is the number of atoms of the element in the molecule, A_r its relative atomic mass (g/mol) and M the molar mass of the substance (g/mol); the result is in percent."},
+      "examples": [
+        {"ru": "CH₄: w(C) = 1 · 12 · 100 / 16 = 75 %.", "uk": "CH₄: w(C) = 1 · 12 · 100 / 16 = 75 %.", "en": "CH₄: w(C) = 1 · 12 · 100 / 16 = 75 %."}
+      ],
+      "prerequisites": [],
+      "related": [],
+      "rule_ids": ["chemistry.organic.mass_fraction_element"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.addition_reactions",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Реакции присоединения непредельных углеводородов", "uk": "Реакції приєднання ненасичених вуглеводнів", "en": "Addition reactions of unsaturated hydrocarbons"},
+      "definition": {"ru": "Непредельные углеводороды присоединяют реагенты по кратной связи: полное гидрирование алкина до алкана требует 2 моль H₂ на 1 моль алкина (n_H2 = 2·n_alkyne); гидратация алкина даёт 1 моль воды на 1 моль алкина (n_H2O = n_alkyne); алкен присоединяет 1 моль галогена на 1 моль (n_Hal2 = n_alkene).", "uk": "Ненасичені вуглеводні приєднують реагенти за кратним зв'язком: повне гідрування алкіну до алкану потребує 2 моль H₂ на 1 моль алкіну (n_H2 = 2·n_alkyne); гідратація алкіну дає 1 моль води на 1 моль алкіну (n_H2O = n_alkyne); алкен приєднує 1 моль галогену на 1 моль (n_Hal2 = n_alkene).", "en": "Unsaturated hydrocarbons add reagents across the multiple bond: complete hydrogenation of an alkyne to an alkane needs 2 mol H₂ per 1 mol of alkyne (n_H2 = 2·n_alkyne); alkyne hydration gives 1 mol of water per 1 mol of alkyne (n_H2O = n_alkyne); an alkene adds 1 mol of halogen per 1 mol (n_Hal2 = n_alkene)."},
+      "examples": [
+        {"ru": "1 моль ацетилена C₂H₂ + 2 моль H₂ → этан; 2 моль ацетилена + 2 моль H₂O → ацетальдегид; 2 моль этилена + 2 моль Br₂ → дибромэтан.", "uk": "1 моль ацетилену C₂H₂ + 2 моль H₂ → етан; 2 моль ацетилену + 2 моль H₂O → ацетальдегід; 2 моль етилену + 2 моль Br₂ → диброметан.", "en": "1 mol acetylene C₂H₂ + 2 mol H₂ → ethane; 2 mol acetylene + 2 mol H₂O → acetaldehyde; 2 mol ethylene + 2 mol Br₂ → dibromoethane."}
+      ],
+      "prerequisites": ["chemistry.organic.hydrocarbon_formulas"],
+      "related": ["chemistry.stoichiometry.reaction"],
+      "rule_ids": ["chemistry.organic.hydrogenation_alkyne_full", "chemistry.organic.hydration_alkyne", "chemistry.organic.halogenation_alkene"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.polymerization_degree",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Степень полимеризации", "uk": "Ступінь полімеризації", "en": "Degree of polymerization"},
+      "definition": {"ru": "Степень полимеризации показывает, сколько молекул мономера соединилось в одну макромолекулу: n = M(полимера) / M(мономера). Молярные массы берут в одинаковых единицах.", "uk": "Ступінь полімеризації показує, скільки молекул мономеру з'єдналося в одну макромолекулу: n = M(полімеру) / M(мономеру). Молярні маси беруть в однакових одиницях.", "en": "The degree of polymerization shows how many monomer molecules joined into one macromolecule: n = M(polymer) / M(monomer). Molar masses are taken in the same units."},
+      "examples": [
+        {"ru": "Полиэтилен: M(полимера) = 42000 г/моль, M(мономера) = 42 г/моль → n = 1000.", "uk": "Поліетилен: M(полімеру) = 42000 г/моль, M(мономеру) = 42 г/моль → n = 1000.", "en": "Polyethylene: M(polymer) = 42000 g/mol, M(monomer) = 42 g/mol → n = 1000."}
+      ],
+      "prerequisites": [],
+      "related": [],
+      "rule_ids": ["chemistry.organic.polymerization_degree"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.esterification",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Реакция этерификации", "uk": "Реакція етерифікації", "en": "Esterification"},
+      "definition": {"ru": "Карбоновая кислота и спирт реагируют 1:1 с образованием сложного эфира и воды: RCOOH + R'OH → RCOOR' + H₂O. Масса полученного эфира m_ester = n_acid · M_ester.", "uk": "Карбонова кислота та спирт реагують 1:1 з утворенням складного ефіру та води: RCOOH + R'OH → RCOOR' + H₂O. Маса одержаного ефіру m_ester = n_acid · M_ester.", "en": "A carboxylic acid and an alcohol react 1:1 to give an ester and water: RCOOH + R'OH → RCOOR' + H₂O. The mass of the ester is m_ester = n_acid · M_ester."},
+      "examples": [
+        {"ru": "0,5 моль кислоты, M(эфира) = 88 г/моль → m = 0,5 · 88 = 44 г = 0,044 кг.", "uk": "0,5 моль кислоти, M(ефіру) = 88 г/моль → m = 0,5 · 88 = 44 г = 0,044 кг.", "en": "0.5 mol of acid, M(ester) = 88 g/mol → m = 0.5 · 88 = 44 g = 0.044 kg."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.organic.addition_reactions"],
+      "rule_ids": ["chemistry.organic.esterification_mass"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.organic.fermentation_ethanol",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Спиртовое брожение глюкозы", "uk": "Спиртове бродіння глюкози", "en": "Alcoholic fermentation of glucose"},
+      "definition": {"ru": "При спиртовом брожении глюкоза распадается по уравнению C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂: из 1 моль глюкозы образуется 2 моль этанола (n_ethanol = 2 · n_glucose).", "uk": "Під час спиртового бродіння глюкоза розпадається за рівнянням C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂: з 1 моль глюкози утворюється 2 моль етанолу (n_ethanol = 2 · n_glucose).", "en": "During alcoholic fermentation glucose decomposes as C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂: 1 mol of glucose gives 2 mol of ethanol (n_ethanol = 2 · n_glucose)."},
+      "examples": [
+        {"ru": "1 моль глюкозы → 2 моль этанола и 2 моль CO₂.", "uk": "1 моль глюкози → 2 моль етанолу і 2 моль CO₂.", "en": "1 mol of glucose → 2 mol of ethanol and 2 mol of CO₂."}
+      ],
+      "prerequisites": ["chemistry.stoichiometry.reaction"],
+      "related": [],
+      "rule_ids": ["chemistry.organic.fermentation_ethanol"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.ph_poh_relations",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Связь pH, pOH и ионного произведения воды", "uk": "Зв'язок pH, pOH та йонного добутку води", "en": "Relation of pH, pOH and the ionic product of water"},
+      "definition": {"ru": "pH = −lg c(H⁺), pOH = −lg c(OH⁻). При 25 °C произведение концентраций ионов в воде постоянно: Kw = c(H⁺)·c(OH⁻) = 10⁻¹⁴, поэтому pH + pOH = 14.", "uk": "pH = −lg c(H⁺), pOH = −lg c(OH⁻). За 25 °C добуток концентрацій йонів у воді сталий: Kw = c(H⁺)·c(OH⁻) = 10⁻¹⁴, тому pH + pOH = 14.", "en": "pH = −lg c(H⁺), pOH = −lg c(OH⁻). At 25 °C the product of ion concentrations in water is constant: Kw = c(H⁺)·c(OH⁻) = 10⁻¹⁴, so pH + pOH = 14."},
+      "examples": [
+        {"ru": "c(OH⁻) = 0,001 моль/л → pOH = 3 → pH = 14 − 3 = 11; c(H⁺) = c(OH⁻) = 10⁻⁷ → Kw = 10⁻¹⁴.", "uk": "c(OH⁻) = 0,001 моль/л → pOH = 3 → pH = 14 − 3 = 11; c(H⁺) = c(OH⁻) = 10⁻⁷ → Kw = 10⁻¹⁴.", "en": "c(OH⁻) = 0.001 mol/L → pOH = 3 → pH = 14 − 3 = 11; c(H⁺) = c(OH⁻) = 10⁻⁷ → Kw = 10⁻¹⁴."}
+      ],
+      "prerequisites": ["chemistry.acids_bases.ph_from_concentration"],
+      "related": [],
+      "rule_ids": ["chemistry.acids_bases.poh_from_concentration", "chemistry.acids_bases.ph_from_poh", "chemistry.acids_bases.water_ion_product"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.dilution_ph",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Изменение pH при разбавлении", "uk": "Зміна pH під час розбавлення", "en": "pH change on dilution"},
+      "definition": {"ru": "При разбавлении сильной кислоты водой в V₂/V₁ раз концентрация ионов H⁺ уменьшается во столько же раз, поэтому pH растёт на логарифм отношения объёмов: pH₂ = pH₁ + lg(V₂/V₁).", "uk": "Під час розбавлення сильної кислоти водою у V₂/V₁ разів концентрація йонів H⁺ зменшується у стільки ж разів, тому pH зростає на логарифм відношення об'ємів: pH₂ = pH₁ + lg(V₂/V₁).", "en": "When a strong acid is diluted with water by a factor V₂/V₁, the H⁺ concentration drops by the same factor, so pH increases by the logarithm of the volume ratio: pH₂ = pH₁ + lg(V₂/V₁)."},
+      "examples": [
+        {"ru": "pH₁ = 2, разбавление от 1 л до 10 л → pH₂ = 2 + lg 10 = 3.", "uk": "pH₁ = 2, розбавлення від 1 л до 10 л → pH₂ = 2 + lg 10 = 3.", "en": "pH₁ = 2, dilution from 1 L to 10 L → pH₂ = 2 + lg 10 = 3."}
+      ],
+      "prerequisites": ["chemistry.solutions.concentration"],
+      "related": ["chemistry.acids_bases.ph_poh_relations"],
+      "rule_ids": ["chemistry.acids_bases.ph_after_dilution"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.dissociation_degree",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Степень диссоциации и закон Оствальда", "uk": "Ступінь дисоціації та закон Оствальда", "en": "Degree of dissociation and Ostwald's law"},
+      "definition": {"ru": "Степень диссоциации α = n(распавшихся) / n(общего) — доля молекул электролита, распавшихся на ионы. Для слабого электролита закон разведения Оствальда связывает α и концентрацию C: K = C · α² / (1 − α).", "uk": "Ступінь дисоціації α = n(розпалих) / n(загального) — частка молекул електроліту, що розпалися на йони. Для слабкого електроліту закон розведення Оствальда пов'язує α та концентрацію C: K = C · α² / (1 − α).", "en": "The degree of dissociation α = n(dissociated) / n(total) is the fraction of electrolyte molecules that split into ions. For a weak electrolyte Ostwald's dilution law relates α and concentration C: K = C · α² / (1 − α)."},
+      "examples": [
+        {"ru": "Диссоциировало 0,2 из 1 моль → α = 0,2; C = 0,02 моль/л, α = 0,5 → K = 0,02 · 0,25 / 0,5 = 0,01.", "uk": "Дисоціювало 0,2 з 1 моль → α = 0,2; C = 0,02 моль/л, α = 0,5 → K = 0,02 · 0,25 / 0,5 = 0,01.", "en": "0.2 mol of 1 mol dissociated → α = 0.2; C = 0.02 mol/L, α = 0.5 → K = 0.02 · 0.25 / 0.5 = 0.01."}
+      ],
+      "prerequisites": [],
+      "related": ["chemistry.solutions.concentration"],
+      "rule_ids": ["chemistry.acids_bases.dissociation_degree", "chemistry.acids_bases.ostwald_dilution_law"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.hydrolysis",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Гидролиз соли слабой кислоты", "uk": "Гідроліз солі слабкої кислоти", "en": "Hydrolysis of a weak-acid salt"},
+      "definition": {"ru": "При гидролизе соли, образованной слабой кислотой, константа гидролиза равна K_h = Kw / Ka, а степень гидролиза h = √(K_h / c), где c — концентрация соли.", "uk": "Під час гідролізу солі, утвореної слабкою кислотою, константа гідролізу дорівнює K_h = Kw / Ka, а ступінь гідролізу h = √(K_h / c), де c — концентрація солі.", "en": "For hydrolysis of a salt of a weak acid the hydrolysis constant is K_h = Kw / Ka and the degree of hydrolysis is h = √(K_h / c), where c is the salt concentration."},
+      "examples": [
+        {"ru": "Kw = 10⁻¹⁴, Ka = 10⁻⁵ → K_h = 10⁻¹⁴ / 10⁻⁵ = 10⁻⁹.", "uk": "Kw = 10⁻¹⁴, Ka = 10⁻⁵ → K_h = 10⁻¹⁴ / 10⁻⁵ = 10⁻⁹.", "en": "Kw = 10⁻¹⁴, Ka = 10⁻⁵ → K_h = 10⁻¹⁴ / 10⁻⁵ = 10⁻⁹."}
+      ],
+      "prerequisites": ["chemistry.acids_bases.ph_poh_relations"],
+      "related": ["chemistry.acids_bases.dissociation_degree"],
+      "rule_ids": ["chemistry.acids_bases.hydrolysis_constant", "chemistry.acids_bases.hydrolysis_degree"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.buffer_solution",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Буферный раствор", "uk": "Буферний розчин", "en": "Buffer solution"},
+      "definition": {"ru": "Буферный раствор из слабой кислоты и её соли поддерживает pH: pH = pKa + lg(c_salt / c_acid) (уравнение Гендерсона — Хассельбаха). При равных концентрациях соли и кислоты pH = pKa.", "uk": "Буферний розчин зі слабкої кислоти та її солі підтримує pH: pH = pKa + lg(c_salt / c_acid) (рівняння Гендерсона — Гассельбаха). За рівних концентрацій солі та кислоти pH = pKa.", "en": "A buffer solution of a weak acid and its salt keeps pH: pH = pKa + lg(c_salt / c_acid) (Henderson–Hasselbalch equation). When salt and acid concentrations are equal, pH = pKa."},
+      "examples": [
+        {"ru": "pKa = 4,76, c_salt = c_acid = 0,1 моль/л → pH = 4,76 + lg 1 = 4,76.", "uk": "pKa = 4,76, c_salt = c_acid = 0,1 моль/л → pH = 4,76 + lg 1 = 4,76.", "en": "pKa = 4.76, c_salt = c_acid = 0.1 mol/L → pH = 4.76 + lg 1 = 4.76."}
+      ],
+      "prerequisites": ["chemistry.acids_bases.dissociation_degree"],
+      "related": ["chemistry.acids_bases.ph_poh_relations"],
+      "rule_ids": ["chemistry.acids_bases.buffer_ph"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.acids_bases.neutralization",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Нейтрализация и эквиваленты", "uk": "Нейтралізація та еквіваленти", "en": "Neutralization and equivalents"},
+      "definition": {"ru": "При нейтрализации количества вещества эквивалентов кислоты и основания равны: c_acid · V_acid · z_acid = c_base · V_base · z_base, откуда V_base = c_acid · V_acid · z_acid / (c_base · z_base).", "uk": "Під час нейтралізації кількості речовини еквівалентів кислоти та лугу рівні: c_acid · V_acid · z_acid = c_base · V_base · z_base, звідки V_base = c_acid · V_acid · z_acid / (c_base · z_base).", "en": "In neutralization the equivalent amounts of acid and base are equal: c_acid · V_acid · z_acid = c_base · V_base · z_base, hence V_base = c_acid · V_acid · z_acid / (c_base · z_base)."},
+      "examples": [
+        {"ru": "0,02 л 0,1 М кислоты (z = 1) и 0,2 М щёлочи (z = 1) → V_base = 0,1·0,02/0,2 = 0,01 л = 10⁻⁵ м³.", "uk": "0,02 л 0,1 М кислоти (z = 1) і 0,2 М лугу (z = 1) → V_base = 0,1·0,02/0,2 = 0,01 л = 10⁻⁵ м³.", "en": "0.02 L of 0.1 M acid (z = 1) and 0.2 M base (z = 1) → V_base = 0.1·0.02/0.2 = 0.01 L = 10⁻⁵ m³."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.acids_bases.dissociation_degree"],
+      "rule_ids": ["chemistry.acids_bases.neutralization_volume"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.solutions.mole_fraction",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Мольная доля", "uk": "Мольна частка", "en": "Mole fraction"},
+      "definition": {"ru": "Мольная доля растворённого вещества x = n(растворённого) / (n(растворённого) + n(растворителя)) — отношение количества вещества компонента к общему количеству вещества всех компонентов раствора.", "uk": "Мольна частка розчиненої речовини x = n(розчиненої) / (n(розчиненої) + n(розчинника)) — відношення кількості речовини компонента до загальної кількості речовини всіх компонентів розчину.", "en": "The mole fraction of a solute is x = n(solute) / (n(solute) + n(solvent)) — the amount of the component divided by the total amount of all components in the solution."},
+      "examples": [
+        {"ru": "1 моль вещества и 3 моль растворителя → x = 1 / (1 + 3) = 0,25.", "uk": "1 моль речовини і 3 моль розчинника → x = 1 / (1 + 3) = 0,25.", "en": "1 mol of solute and 3 mol of solvent → x = 1 / (1 + 3) = 0.25."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.solutions.concentration"],
+      "rule_ids": ["chemistry.solutions.mole_fraction"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.solutions.normality_titer",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Нормальная концентрация и титр", "uk": "Нормальна концентрація та титр", "en": "Normality and titre"},
+      "definition": {"ru": "Нормальная концентрация N = c · z — молярная концентрация, умноженная на фактор эквивалентности z. Титр T = m / V — масса растворённого вещества в единице объёма раствора (в СИ кг/м³).", "uk": "Нормальна концентрація N = c · z — молярна концентрація, помножена на фактор еквівалентності z. Титр T = m / V — маса розчиненої речовини в одиниці об'єму розчину (у СІ кг/м³).", "en": "Normality N = c · z is the molar concentration multiplied by the equivalence factor z. Titre T = m / V is the mass of solute per unit volume of solution (in SI, kg/m³)."},
+      "examples": [
+        {"ru": "c = 0,5 моль/м³, z = 2 → N = 1; 5 г в 0,1 л → T = 0,005 / 0,0001 = 50 кг/м³.", "uk": "c = 0,5 моль/м³, z = 2 → N = 1; 5 г в 0,1 л → T = 0,005 / 0,0001 = 50 кг/м³.", "en": "c = 0.5 mol/m³, z = 2 → N = 1; 5 g in 0.1 L → T = 0.005 / 0.0001 = 50 kg/m³."}
+      ],
+      "prerequisites": ["chemistry.solutions.concentration"],
+      "related": ["chemistry.acids_bases.neutralization"],
+      "rule_ids": ["chemistry.solutions.normality", "chemistry.solutions.titer"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.solutions.mixing_concentration",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Смешивание растворов", "uk": "Змішування розчинів", "en": "Mixing solutions"},
+      "definition": {"ru": "При смешивании двух растворов одного вещества сохраняется суммарное количество растворённого вещества: c = (c₁·V₁ + c₂·V₂) / (V₁ + V₂).", "uk": "Під час змішування двох розчинів однієї речовини зберігається сумарна кількість розчиненої речовини: c = (c₁·V₁ + c₂·V₂) / (V₁ + V₂).", "en": "When two solutions of the same substance are mixed, the total amount of solute is conserved: c = (c₁·V₁ + c₂·V₂) / (V₁ + V₂)."},
+      "examples": [
+        {"ru": "2 л 0,1 моль/м³ и 1 л 0,4 моль/м³ → c = (0,1·2 + 0,4·1) / 3 = 0,2 моль/м³.", "uk": "2 л 0,1 моль/м³ і 1 л 0,4 моль/м³ → c = (0,1·2 + 0,4·1) / 3 = 0,2 моль/м³.", "en": "2 L of 0.1 mol/m³ and 1 L of 0.4 mol/m³ → c = (0.1·2 + 0.4·1) / 3 = 0.2 mol/m³."}
+      ],
+      "prerequisites": ["chemistry.solutions.concentration"],
+      "related": ["chemistry.solutions.concentration"],
+      "rule_ids": ["chemistry.solutions.mixing_concentration"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.solutions.colligative_properties",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Коллигативные свойства растворов", "uk": "Колігативні властивості розчинів", "en": "Colligative properties of solutions"},
+      "definition": {"ru": "Коллигативные свойства зависят от концентрации частиц: понижение температуры замерзания ΔT = K · m (K — криоскопическая константа, m — моляльная концентрация); осмотическое давление p = c · R · T (закон Вант-Гоффа); понижение давления пара Δp = p₀ · x (закон Рауля).", "uk": "Колігативні властивості залежать від концентрації частинок: зниження температури замерзання ΔT = K · m (K — кріоскопічна константа, m — моляльна концентрація); осмотичний тиск p = c · R · T (закон Вант-Гоффа); зниження тиску пари Δp = p₀ · x (закон Рауля).", "en": "Colligative properties depend on the concentration of particles: freezing point depression ΔT = K · m (K is the cryoscopic constant, m the molal concentration); osmotic pressure p = c · R · T (van 't Hoff's law); vapour pressure lowering Δp = p₀ · x (Raoult's law)."},
+      "examples": [
+        {"ru": "K = 1,86 К·кг/моль, m = 1 моль/кг → ΔT = 1,86 К; c = 100 моль/м³, T = 300 К → p = 249300 Па; p₀ = 101300 Па, x = 0,1 → Δp = 10130 Па.", "uk": "K = 1,86 К·кг/моль, m = 1 моль/кг → ΔT = 1,86 К; c = 100 моль/м³, T = 300 К → p = 249300 Па; p₀ = 101300 Па, x = 0,1 → Δp = 10130 Па.", "en": "K = 1.86 K·kg/mol, m = 1 mol/kg → ΔT = 1.86 K; c = 100 mol/m³, T = 300 K → p = 249300 Pa; p₀ = 101300 Pa, x = 0.1 → Δp = 10130 Pa."}
+      ],
+      "prerequisites": ["chemistry.solutions.mole_fraction"],
+      "related": [],
+      "rule_ids": ["chemistry.solutions.cryoscopy", "chemistry.solutions.osmotic_pressure", "chemistry.solutions.raoult_law"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.gases.gas_laws",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Газовые законы", "uk": "Газові закони", "en": "Gas laws"},
+      "definition": {"ru": "Объединённый газовый закон: P₁V₁/T₁ = P₂V₂/T₂. Уравнение состояния идеального газа: P · V = ν · R · T. Закон Дальтона: общее давление смеси равно сумме парциальных давлений газа: P = P₁ + P₂.", "uk": "Об'єднаний газовий закон: P₁V₁/T₁ = P₂V₂/T₂. Рівняння стану ідеального газу: P · V = ν · R · T. Закон Дальтона: загальний тиск суміші дорівнює сумі парціальних тисків газів: P = P₁ + P₂.", "en": "Combined gas law: P₁V₁/T₁ = P₂V₂/T₂. Ideal gas equation of state: P · V = ν · R · T. Dalton's law: the total pressure of a mixture equals the sum of partial pressures: P = P₁ + P₂."},
+      "examples": [
+        {"ru": "100 кПа, 2 л, 300 К → 600 К, 4 л: P₂ = 100 кПа; 1 моль при 300 К и 24,93 л → P = 100 кПа; 100 кПа + 50 кПа → 150 кПа.", "uk": "100 кПа, 2 л, 300 К → 600 К, 4 л: P₂ = 100 кПа; 1 моль за 300 К і 24,93 л → P = 100 кПа; 100 кПа + 50 кПа → 150 кПа.", "en": "100 kPa, 2 L, 300 K → 600 K, 4 L: P₂ = 100 kPa; 1 mol at 300 K and 24.93 L → P = 100 kPa; 100 kPa + 50 kPa → 150 kPa."}
+      ],
+      "prerequisites": ["chemistry.gases.state_change"],
+      "related": ["chemistry.gases.gas_density"],
+      "rule_ids": ["chemistry.gases.combined_gas_law", "chemistry.gases.ideal_gas_law_pressure", "chemistry.gases.dalton_law"],
+      "source": "LUMEN chemistry concepts wave 12"
+    },
+    {
+      "id": "chemistry.gases.gas_density",
+      "domain": "chemistry",
+      "topic": "gases",
+      "title": {"ru": "Плотность газа и относительная плотность", "uk": "Густина газу та відносна густина", "en": "Gas density and relative density"},
+      "definition": {"ru": "Плотность газа ρ = P · M / (R · T) следует из уравнения Менделеева — Клапейрона. Относительная плотность одного газа по другому D = M / M₁ — отношение их молярных масс, безразмерная величина.", "uk": "Густина газу ρ = P · M / (R · T) випливає з рівняння Менделєєва — Клапейрона. Відносна густина одного газу за іншим D = M / M₁ — відношення їхніх молярних мас, безрозмірна величина.", "en": "Gas density ρ = P · M / (R · T) follows from the Mendeleev–Clapeyron equation. The relative density of one gas with respect to another is D = M / M₁, the ratio of their molar masses, a dimensionless quantity."},
+      "examples": [
+        {"ru": "P = 249,3 кПа, M = 32 г/моль, T = 300 К → ρ = 3,2 кг/м³; M = 32 г/моль, M₁ = 2 г/моль → D = 16.", "uk": "P = 249,3 кПа, M = 32 г/моль, T = 300 К → ρ = 3,2 кг/м³; M = 32 г/моль, M₁ = 2 г/моль → D = 16.", "en": "P = 249.3 kPa, M = 32 g/mol, T = 300 K → ρ = 3.2 kg/m³; M = 32 g/mol, M₁ = 2 g/mol → D = 16."}
+      ],
+      "prerequisites": ["chemistry.gases.gas_laws", "chemistry.solutions.concentration"],
+      "related": ["chemistry.organic.vapor_density_molar_mass"],
+      "rule_ids": ["chemistry.gases.gas_density", "chemistry.gases.relative_density"],
+      "source": "LUMEN chemistry concepts wave 12"
+    }
+  ]
+}

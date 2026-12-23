@@ -86,6 +86,202 @@
           {"ru": "Подставим значения и получим c2 = {result_value} моль/м³.", "uk": "Підставимо значення й отримаємо c2 = {result_value} моль/м³.", "en": "Substitute the values and get c2 = {result_value} mol/m³."}
         ]
       }
+    },
+    {
+      "key": "chemistry.solutions.mole_fraction",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Мольная доля компонента", "uk": "Мольна частка компонента", "en": "Mole fraction of a component"},
+      "short": {"ru": "x = n_solute / (n_solute + n_solvent).", "uk": "x = n_solute / (n_solute + n_solvent).", "en": "x = n_solute / (n_solute + n_solvent)."},
+      "detailed": {
+        "what": {"ru": "Находим мольную долю растворённого вещества — отношение его количества к суммарному количеству всех компонентов раствора.", "uk": "Знаходимо мольну частку розчиненої речовини — відношення її кількості до сумарної кількості всіх компонентів розчину.", "en": "Find the mole fraction of the solute — its amount divided by the total amount of all solution components."},
+        "why": {"ru": "Мольная доля показывает, какую часть всех частиц (молекул или ионов) составляет данное вещество. Она не зависит от объёма и температуры.", "uk": "Мольна частка показує, яку частину всіх частинок (молекул або йонів) становить ця речовина. Вона не залежить від об'єму й температури.", "en": "The mole fraction shows what share of all particles (molecules or ions) is this substance. It does not depend on volume or temperature."},
+        "formula": "x = n_solute / (n_solute + n_solvent)",
+        "substitution": "x = {n_solute} / ({n_solute} + {n_solvent})",
+        "result": {"ru": "Мольная доля x = {result_value}.", "uk": "Мольна частка x = {result_value}.", "en": "The mole fraction is x = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему в знаменателе оба количества.", "uk": "Чому в знаменнику обидві кількості.", "en": "Why both amounts are in the denominator."},
+        "micro_steps": [
+          {"ru": "В растворе есть n_solute моль растворённого вещества и n_solvent моль растворителя.", "uk": "У розчині є n_solute моль розчиненої речовини та n_solvent моль розчинника.", "en": "The solution contains n_solute mol of solute and n_solvent mol of solvent."},
+          {"ru": "Всего частиц: n_total = n_solute + n_solvent. Доля растворённого вещества: x = n_solute / n_total.", "uk": "Усього частинок: n_total = n_solute + n_solvent. Частка розчиненої речовини: x = n_solute / n_total.", "en": "Total particles: n_total = n_solute + n_solvent. The solute share: x = n_solute / n_total."},
+          {"ru": "Подставляем: x = {n_solute} / ({n_solute} + {n_solvent}) = {result_value}.", "uk": "Підставляємо: x = {n_solute} / ({n_solute} + {n_solvent}) = {result_value}.", "en": "Substitute: x = {n_solute} / ({n_solute} + {n_solvent}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Мольная доля — это сколько молекул вещества приходится на одну молекулу смеси: если 1 моль вещества и 3 моль воды, доля равна 1/4 = 0,25.", "uk": "Мольна частка — це скільки молекул речовини припадає на одну молекулу суміші: якщо 1 моль речовини й 3 моль води, частка дорівнює 1/4 = 0,25.", "en": "The mole fraction is how many molecules of a substance per one molecule of mixture: 1 mol solute and 3 mol water give 1/4 = 0.25."},
+        "why": {"ru": "Через мольную долю записывают закон Рауля (понижение давления пара) и состав газовых смесей.", "uk": "Через мольну частку записують закон Рауля (пониження тиску пари) і склад газових сумішей.", "en": "The mole fraction enters Raoult's law (vapour pressure lowering) and gas mixture composition."},
+        "dimension": {"ru": "[amount] / [amount] = [1] — безразмерная доля.", "uk": "[amount] / [amount] = [1] — безрозмірна частка.", "en": "[amount] / [amount] = [1] — a dimensionless fraction."},
+        "reverse": {"ru": "Наоборот: n_solute = x · n_solvent / (1 − x).", "uk": "Навпаки: n_solute = x · n_solvent / (1 − x).", "en": "Inverse: n_solute = x · n_solvent / (1 − x)."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.normality",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Нормальность (эквивалентная концентрация)", "uk": "Нормальність (еквівалентна концентрація)", "en": "Normality (equivalent concentration)"},
+      "short": {"ru": "N = c · z — молярная концентрация, умноженная на число эквивалентов.", "uk": "N = c · z — молярна концентрація, помножена на число еквівалентів.", "en": "N = c · z — molar concentration times the number of equivalents."},
+      "detailed": {
+        "what": {"ru": "Находим нормальность N — число эквивалентов растворённого вещества в единице объёма.", "uk": "Знаходимо нормальність N — число еквівалентів розчиненої речовини в одиниці об'єму.", "en": "Find the normality N — the number of solute equivalents per unit volume."},
+        "why": {"ru": "Один моль вещества содержит z эквивалентов (например, для H2SO4 z = 2), поэтому N = c · z.", "uk": "Один моль речовини містить z еквівалентів (наприклад, для H2SO4 z = 2), тому N = c · z.", "en": "One mole of a substance contains z equivalents (e.g. z = 2 for H2SO4), so N = c · z."},
+        "formula": "N = c * z",
+        "substitution": "N = {c} * {z}",
+        "result": {"ru": "Нормальность N = {result_value}.", "uk": "Нормальність N = {result_value}.", "en": "The normality is N = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Зачем нужна нормальность.", "uk": "Навіщо потрібна нормальність.", "en": "Why normality is used."},
+        "micro_steps": [
+          {"ru": "Молярная концентрация c говорит, сколько молей вещества в литре.", "uk": "Молярна концентрація c говорить, скільки молей речовини в літрі.", "en": "Molar concentration c tells how many moles are in a litre."},
+          {"ru": "Нормальность N говорит, сколько молей эквивалентов в литре: N = c · z.", "uk": "Нормальність N говорить, скільки молей еквівалентів у літрі: N = c · z.", "en": "Normality N tells how many moles of equivalents are in a litre: N = c · z."},
+          {"ru": "Подставляем: N = {c} * {z} = {result_value}.", "uk": "Підставляємо: N = {c} * {z} = {result_value}.", "en": "Substitute: N = {c} * {z} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Нормальность удобна для титрования: растворы одинаковой нормальности реагируют в равных объёмах.", "uk": "Нормальність зручна для титрування: розчини однакової нормальності реагують у рівних об'ємах.", "en": "Normality is handy for titration: solutions of equal normality react in equal volumes."},
+        "why": {"ru": "Например, 0,1 М H2SO4 — это 0,2 н. раствор, потому что одна молекула кислоты даёт два иона H⁺.", "uk": "Наприклад, 0,1 М H2SO4 — це 0,2 н. розчин, бо одна молекула кислоти дає два йони H⁺.", "en": "For example, 0.1 M H2SO4 is 0.2 N because one acid molecule gives two H⁺ ions."},
+        "dimension": {"ru": "[amount/length³] · [1] = [amount/length³] — та же размерность, что и у молярной концентрации.", "uk": "[amount/length³] · [1] = [amount/length³] — та сама розмірність, що й у молярної концентрації.", "en": "[amount/length³] · [1] = [amount/length³] — same dimension as molar concentration."},
+        "reverse": {"ru": "Наоборот: c = N / z, z = N / c.", "uk": "Навпаки: c = N / z, z = N / c.", "en": "Inverse: c = N / z, z = N / c."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.titer",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Титр раствора", "uk": "Титр розчину", "en": "Titre of a solution"},
+      "short": {"ru": "T = m / V — масса растворённого вещества в единице объёма.", "uk": "T = m / V — маса розчиненої речовини в одиниці об'єму.", "en": "T = m / V — mass of solute per unit volume."},
+      "detailed": {
+        "what": {"ru": "Находим титр раствора T — массу растворённого вещества в 1 единице объёма раствора.", "uk": "Знаходимо титр розчину T — масу розчиненої речовини в 1 одиниці об'єму розчину.", "en": "Find the titre T — the mass of solute per unit volume of solution."},
+        "why": {"ru": "Титр — это концентрация, выраженная через массу: T = m / V. В аналитической химии часто используют г/мл и мг/мл.", "uk": "Титр — це концентрація, виражена через масу: T = m / V. В аналітичній хімії часто використовують г/мл і мг/мл.", "en": "Titre is a concentration expressed through mass: T = m / V. Analytical chemistry often uses g/mL and mg/mL."},
+        "formula": "T = m / V",
+        "substitution": "T = {m} / {V}",
+        "result": {"ru": "Титр раствора T = {result_value}.", "uk": "Титр розчину T = {result_value}.", "en": "The titre is T = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём определение на числах.", "uk": "Розберемо визначення на числах.", "en": "The definition in numbers."},
+        "micro_steps": [
+          {"ru": "В объёме V растворено m вещества.", "uk": "В об'ємі V розчинено m речовини.", "en": "Mass m of solute is dissolved in volume V."},
+          {"ru": "Титр — сколько массы приходится на единицу объёма: T = m / V.", "uk": "Титр — скільки маси припадає на одиницю об'єму: T = m / V.", "en": "Titre is how much mass per unit volume: T = m / V."},
+          {"ru": "Подставляем: T = {m} / {V} = {result_value}.", "uk": "Підставляємо: T = {m} / {V} = {result_value}.", "en": "Substitute: T = {m} / {V} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Титр — это просто плотность растворённого вещества в растворе: сколько граммов приходится на миллилитр.", "uk": "Титр — це просто густина розчиненої речовини в розчині: скільки грамів припадає на мілілітр.", "en": "Titre is simply the solute mass per volume: how many grams per millilitre."},
+        "why": {"ru": "Титр связан с молярной концентрацией: T = c · M, где M — молярная масса вещества.", "uk": "Титр пов'язаний з молярною концентрацією: T = c · M, де M — молярна маса речовини.", "en": "Titre relates to molar concentration: T = c · M, where M is the molar mass."},
+        "dimension": {"ru": "[mass] / [length³] = [mass/length³] — кг/м³ или г/мл.", "uk": "[mass] / [length³] = [mass/length³] — кг/м³ або г/мл.", "en": "[mass] / [length³] = [mass/length³] — kg/m³ or g/mL."},
+        "reverse": {"ru": "Наоборот: m = T · V, V = m / T.", "uk": "Навпаки: m = T · V, V = m / T.", "en": "Inverse: m = T · V, V = m / T."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.mixing_concentration",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Концентрация при смешении растворов", "uk": "Концентрація під час змішування розчинів", "en": "Concentration when mixing solutions"},
+      "short": {"ru": "c = (c1·V1 + c2·V2) / (V1 + V2).", "uk": "c = (c1·V1 + c2·V2) / (V1 + V2).", "en": "c = (c1·V1 + c2·V2) / (V1 + V2)."},
+      "detailed": {
+        "what": {"ru": "Находим концентрацию смеси двух растворов одного вещества после их сливания.", "uk": "Знаходимо концентрацію суміші двох розчинів однієї речовини після їх злиття.", "en": "Find the concentration of a mixture of two solutions of the same substance after combining them."},
+        "why": {"ru": "Количество вещества складывается: c1·V1 + c2·V2, а общий объём равен V1 + V2. Отсюда c = (c1·V1 + c2·V2)/(V1 + V2).", "uk": "Кількість речовини додається: c1·V1 + c2·V2, а загальний об'єм дорівнює V1 + V2. Звідси c = (c1·V1 + c2·V2)/(V1 + V2).", "en": "Amounts of solute add up: c1·V1 + c2·V2, while total volume is V1 + V2. Hence c = (c1·V1 + c2·V2)/(V1 + V2)."},
+        "formula": "c = (c1 * V1 + c2 * V2) / (V1 + V2)",
+        "substitution": "c = ({c1} * {V1} + {c2} * {V2}) / ({V1} + {V2})",
+        "result": {"ru": "Концентрация смеси c = {result_value}.", "uk": "Концентрація суміші c = {result_value}.", "en": "The mixture concentration is c = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Закон сохранения количества вещества при смешении.", "uk": "Закон збереження кількості речовини під час змішування.", "en": "Conservation of the amount of substance when mixing."},
+        "micro_steps": [
+          {"ru": "В первом растворе c1·V1 моль вещества, во втором — c2·V2 моль.", "uk": "У першому розчині c1·V1 моль речовини, у другому — c2·V2 моль.", "en": "The first solution holds c1·V1 mol of solute, the second c2·V2 mol."},
+          {"ru": "После сливания общее количество то же, объём V1 + V2: c = (c1·V1 + c2·V2) / (V1 + V2).", "uk": "Після злиття загальна кількість та сама, об'єм V1 + V2: c = (c1·V1 + c2·V2) / (V1 + V2).", "en": "After mixing the total amount is unchanged and volume is V1 + V2: c = (c1·V1 + c2·V2) / (V1 + V2)."},
+          {"ru": "Подставляем: c = ({c1}·{V1} + {c2}·{V2}) / ({V1} + {V2}) = {result_value}.", "uk": "Підставляємо: c = ({c1}·{V1} + {c2}·{V2}) / ({V1} + {V2}) = {result_value}.", "en": "Substitute: c = ({c1}·{V1} + {c2}·{V2}) / ({V1} + {V2}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Концентрация смеси — средневзвешенная по объёмам: если смешать равные объёмы 0,1 М и 0,3 М, получится 0,2 М.", "uk": "Концентрація суміші — середньозважена за об'ємами: якщо змішати рівні об'єми 0,1 М і 0,3 М, вийде 0,2 М.", "en": "The mixture concentration is volume-weighted: equal volumes of 0.1 M and 0.3 M give 0.2 M."},
+        "why": {"ru": "Формула предполагает, что объёмы складываются; для реальных растворов бывает небольшое изменение объёма, которым в школьных задачах пренебрегают.", "uk": "Формула припускає, що об'єми додаються; для реальних розчинів буває невелика зміна об'єму, якою в шкільних задачах нехтують.", "en": "The formula assumes volumes add up; real solutions have a small volume change ignored in school problems."},
+        "dimension": {"ru": "(c·V + c·V) / V = c — размерность amount/length³ сохраняется.", "uk": "(c·V + c·V) / V = c — розмірність amount/length³ зберігається.", "en": "(c·V + c·V) / V = c — the amount/length³ dimension is preserved."},
+        "reverse": {"ru": "Наоборот: c1 = (c·(V1 + V2) − c2·V2) / V1.", "uk": "Навпаки: c1 = (c·(V1 + V2) − c2·V2) / V1.", "en": "Inverse: c1 = (c·(V1 + V2) − c2·V2) / V1."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.cryoscopy",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Криоскопический закон", "uk": "Кріоскопічний закон", "en": "Cryoscopic law"},
+      "short": {"ru": "dT = K · m — понижение температуры замерзания пропорционально моляльности.", "uk": "dT = K · m — пониження температури замерзання пропорційне моляльності.", "en": "dT = K · m — freezing point depression is proportional to molality."},
+      "detailed": {
+        "what": {"ru": "Находим понижение температуры замерзания раствора dT по криоскопической постоянной K и моляльной концентрации m.", "uk": "Знаходимо пониження температури замерзання розчину dT за кріоскопічною константою K і моляльною концентрацією m.", "en": "Find the freezing point depression dT from the cryoscopic constant K and molality m."},
+        "why": {"ru": "Растворённое вещество мешает кристаллизации растворителя; понижение температуры пропорционально числу моль растворённого вещества на 1 кг растворителя.", "uk": "Розчинена речовина заважає кристалізації розчинника; пониження температури пропорційне числу моль розчиненої речовини на 1 кг розчинника.", "en": "Solute hinders solvent crystallisation; the depression is proportional to moles of solute per 1 kg of solvent."},
+        "formula": "dT = K * m",
+        "substitution": "dT = {K} * {m}",
+        "result": {"ru": "Понижение температуры замерзания dT = {result_value}.", "uk": "Пониження температури замерзання dT = {result_value}.", "en": "The freezing point depression is dT = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что такое криоскопическая постоянная.", "uk": "Що таке кріоскопічна константа.", "en": "What the cryoscopic constant is."},
+        "micro_steps": [
+          {"ru": "Для воды K = 1,86 К·кг/моль: раствор с m = 1 моль/кг замерзает при −1,86 °C.", "uk": "Для води K = 1,86 К·кг/моль: розчин з m = 1 моль/кг замерзає за −1,86 °C.", "en": "For water K = 1.86 K·kg/mol: a solution with m = 1 mol/kg freezes at −1.86 °C."},
+          {"ru": "Понижение прямо пропорционально моляльности: dT = K · m.", "uk": "Пониження прямо пропорційне моляльності: dT = K · m.", "en": "The depression is directly proportional to molality: dT = K · m."},
+          {"ru": "Подставляем: dT = {K} * {m} = {result_value}.", "uk": "Підставляємо: dT = {K} * {m} = {result_value}.", "en": "Substitute: dT = {K} * {m} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Соль или сахар в воде понижают температуру её замерзания: чем больше моль вещества на килограмм воды, тем сильнее.", "uk": "Сіль або цукор у воді знижують температуру її замерзання: чим більше моль речовини на кілограм води, тим сильніше.", "en": "Salt or sugar in water lowers its freezing point: the more moles per kilogram of water, the stronger the effect."},
+        "why": {"ru": "Закон позволяет определить молярную массу растворённого вещества, измерив температуру замерзания.", "uk": "Закон дозволяє визначити молярну масу розчиненої речовини, вимірявши температуру замерзання.", "en": "The law allows finding the solute molar mass by measuring the freezing point."},
+        "dimension": {"ru": "[K] · [m] = (temperature·mass/amount) · (amount/mass) = temperature.", "uk": "[K] · [m] = (temperature·mass/amount) · (amount/mass) = temperature.", "en": "[K] · [m] = (temperature·mass/amount) · (amount/mass) = temperature."},
+        "reverse": {"ru": "Наоборот: m = dT / K, K = dT / m.", "uk": "Навпаки: m = dT / K, K = dT / m.", "en": "Inverse: m = dT / K, K = dT / m."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.osmotic_pressure",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Осмотическое давление", "uk": "Осмотичний тиск", "en": "Osmotic pressure"},
+      "short": {"ru": "p = c · R · T — закон Вант-Гоффа.", "uk": "p = c · R · T — закон Вант-Гоффа.", "en": "p = c · R · T — van 't Hoff's law."},
+      "detailed": {
+        "what": {"ru": "Находим осмотическое давление разбавленного раствора неэлектролита по его концентрации, газовой постоянной и температуре.", "uk": "Знаходимо осмотичний тиск розбавленого розчину неелектроліту за його концентрацією, газовою сталою й температурою.", "en": "Find the osmotic pressure of a dilute non-electrolyte solution from its concentration, the gas constant and temperature."},
+        "why": {"ru": "Осмотическое давление подчиняется уравнению, внешне совпадающему с уравнением Менделеева — Клапейрона: p = c · R · T.", "uk": "Осмотичний тиск підпорядковується рівнянню, зовні схожому на рівняння Менделєєва — Клапейрона: p = c · R · T.", "en": "Osmotic pressure obeys an equation shaped like the ideal gas law: p = c · R · T."},
+        "formula": "p = c * R * T",
+        "substitution": "p = {c} * {R} * {T}",
+        "result": {"ru": "Осмотическое давление p = {result_value}.", "uk": "Осмотичний тиск p = {result_value}.", "en": "The osmotic pressure is p = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему раствор ведёт себя как газ.", "uk": "Чому розчин поводиться як газ.", "en": "Why the solution behaves like a gas."},
+        "micro_steps": [
+          {"ru": "Молекулы растворённого вещества хаотически движутся, как частицы газа, и создают давление на полупроницаемую мембрану.", "uk": "Молекули розчиненої речовини хаотично рухаються, як частинки газу, і створюють тиск на напівпроникну мембрану.", "en": "Solute molecules move randomly like gas particles and create pressure on a semipermeable membrane."},
+          {"ru": "По Вант-Гоффу p = c · R · T, где c — молярная концентрация (моль/м³), R = 8,31 Дж/(моль·К), T — в кельвинах.", "uk": "За Вант-Гоффом p = c · R · T, де c — молярна концентрація (моль/м³), R = 8,31 Дж/(моль·К), T — у кельвінах.", "en": "By van 't Hoff p = c · R · T, where c is molar concentration (mol/m³), R = 8.31 J/(mol·K), T in kelvins."},
+          {"ru": "Подставляем: p = {c} * {R} * {T} = {result_value}.", "uk": "Підставляємо: p = {c} * {R} * {T} = {result_value}.", "en": "Substitute: p = {c} * {R} * {T} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Осмотическое давление — сила, с которой раствор «тянет» воду через мембрану. Оно растёт с концентрацией и температурой.", "uk": "Осмотичний тиск — сила, з якою розчин «тягне» воду через мембрану. Він зростає з концентрацією й температурою.", "en": "Osmotic pressure is how strongly a solution draws water through a membrane. It grows with concentration and temperature."},
+        "why": {"ru": "Для электролитов добавляют изотонический коэффициент i: p = i · c · R · T.", "uk": "Для електролітів додають ізотонічний коефіцієнт i: p = i · c · R · T.", "en": "For electrolytes an isotonic factor i is added: p = i · c · R · T."},
+        "dimension": {"ru": "[amount/length³] · [energy/(amount·temperature)] · [temperature] = [mass/(length·time²)] — паскали.", "uk": "[amount/length³] · [energy/(amount·temperature)] · [temperature] = [mass/(length·time²)] — паскалі.", "en": "[amount/length³] · [energy/(amount·temperature)] · [temperature] = [mass/(length·time²)] — pascals."},
+        "reverse": {"ru": "Наоборот: c = p / (R · T).", "uk": "Навпаки: c = p / (R · T).", "en": "Inverse: c = p / (R · T)."}
+      }
+    },
+    {
+      "key": "chemistry.solutions.raoult_law",
+      "domain": "chemistry",
+      "topic": "solutions",
+      "title": {"ru": "Закон Рауля", "uk": "Закон Рауля", "en": "Raoult's law"},
+      "short": {"ru": "dp = p0 · x — понижение давления пара пропорционально мольной доле растворённого вещества.", "uk": "dp = p0 · x — пониження тиску пари пропорційне мольній частці розчиненої речовини.", "en": "dp = p0 · x — vapour pressure lowering is proportional to the solute mole fraction."},
+      "detailed": {
+        "what": {"ru": "Находим понижение давления насыщенного пара над раствором dp по давлению пара над чистым растворителем p0 и мольной доле растворённого вещества x.", "uk": "Знаходимо пониження тиску насиченої пари над розчином dp за тиском пари над чистим розчинником p0 і мольною часткою розчиненої речовини x.", "en": "Find the vapour pressure lowering dp from the pure solvent vapour pressure p0 and the solute mole fraction x."},
+        "why": {"ru": "Часть поверхности раствора занята молекулами растворённого вещества, поэтому испаряется меньше молекул растворителя — давление пара падает на dp = p0 · x.", "uk": "Частину поверхні розчину займають молекули розчиненої речовини, тому випаровується менше молекул розчинника — тиск пари падає на dp = p0 · x.", "en": "Part of the solution surface is occupied by solute molecules, so fewer solvent molecules evaporate — vapour pressure drops by dp = p0 · x."},
+        "formula": "dp = p0 * x",
+        "substitution": "dp = {p0} * {x}",
+        "result": {"ru": "Понижение давления пара dp = {result_value}.", "uk": "Пониження тиску пари dp = {result_value}.", "en": "The vapour pressure lowering is dp = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему давление пара падает.", "uk": "Чому тиск пари падає.", "en": "Why vapour pressure drops."},
+        "micro_steps": [
+          {"ru": "Давление насыщенного пара чистой воды при 25 °C около 3,17 кПа.", "uk": "Тиск насиченої пари чистої води за 25 °C близько 3,17 кПа.", "en": "The saturated vapour pressure of pure water at 25 °C is about 3.17 kPa."},
+          {"ru": "Мольная доля растворённого вещества x = 0,1 снижает давление на 10 %: dp = p0 · x.", "uk": "Мольна частка розчиненої речовини x = 0,1 знижує тиск на 10 %: dp = p0 · x.", "en": "A solute mole fraction x = 0.1 lowers the pressure by 10 %: dp = p0 · x."},
+          {"ru": "Подставляем: dp = {p0} * {x} = {result_value}.", "uk": "Підставляємо: dp = {p0} * {x} = {result_value}.", "en": "Substitute: dp = {p0} * {x} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Чем больше растворённого вещества в растворе, тем ниже давление его пара при той же температуре.", "uk": "Чим більше розчиненої речовини в розчині, тим нижчий тиск його пари за тієї самої температури.", "en": "The more solute in the solution, the lower its vapour pressure at the same temperature."},
+        "why": {"ru": "Закон Рауля работает для идеальных растворов и разбавленных растворов неэлектролитов.", "uk": "Закон Рауля працює для ідеальних розчинів і розбавлених розчинів неелектролітів.", "en": "Raoult's law holds for ideal solutions and dilute non-electrolyte solutions."},
+        "dimension": {"ru": "x безразмерно, поэтому [dp] = [p0] = давление: [mass/(length·time²)].", "uk": "x безрозмірне, тому [dp] = [p0] = тиск: [mass/(length·time²)].", "en": "x is dimensionless, so [dp] = [p0] = pressure: [mass/(length·time²)]."},
+        "reverse": {"ru": "Наоборот: x = dp / p0.", "uk": "Навпаки: x = dp / p0.", "en": "Inverse: x = dp / p0."}
+      }
     }
   ]
 }

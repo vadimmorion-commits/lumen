@@ -37,6 +37,319 @@
       "status": "verified",
       "source": "LUMEN chemistry wave 5C",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.poh_from_concentration",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Гидроксидный показатель pOH",
+      "description": "Гидроксидный показатель равен отрицательному десятичному логарифму молярной концентрации гидроксид-ионов (в моль/л): pOH = -log10(c_OH).",
+      "inputs": [
+        {"symbol": "c_OH", "type": "scalar", "dimension": "1", "description": "Молярная концентрация гидроксид-ионов, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "pOH", "type": "scalar", "dimension": "1", "description": "Гидроксидный показатель"}
+      ],
+      "expression": "pOH = -log10(c_OH)",
+      "preconditions": ["c_OH > 0"],
+      "constraints": ["c_OH > 0"],
+      "inverse_forms": ["c_OH = 10 ^ (-pOH)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.poh_from_concentration",
+      "explanation_data": {"formula": "pOH = -log10(c_OH)"},
+      "golden_examples": [
+        {"name": "c_OH = 0,001 моль/л → pOH = 3", "inputs": {"c_OH": "0.001"}, "expected": {"pOH": "3"}},
+        {"name": "c_OH = 0,0001 моль/л → pOH = 4", "inputs": {"c_OH": "0.0001"}, "expected": {"pOH": "4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.ph_from_poh",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Связь pH и pOH",
+      "description": "При 25 °C сумма водородного и гидроксидного показателей равна 14: pH = 14 - pOH.",
+      "inputs": [
+        {"symbol": "pOH", "type": "scalar", "dimension": "1", "description": "Гидроксидный показатель"}
+      ],
+      "outputs": [
+        {"symbol": "pH", "type": "scalar", "dimension": "1", "description": "Водородный показатель"}
+      ],
+      "expression": "pH = 14 - pOH",
+      "preconditions": ["pOH > 0"],
+      "constraints": ["pOH > 0"],
+      "inverse_forms": ["pOH = 14 - pH"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.ph_from_poh",
+      "explanation_data": {"formula": "pH = 14 - pOH"},
+      "golden_examples": [
+        {"name": "pOH = 3 → pH = 11", "inputs": {"pOH": 3}, "expected": {"pH": 11}},
+        {"name": "pOH = 4 → pH = 10", "inputs": {"pOH": 4}, "expected": {"pH": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.water_ion_product",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Ионное произведение воды",
+      "description": "В водных растворах произведение концентраций ионов водорода и гидроксид-ионов постоянно: Kw = c_H * c_OH (при 25 °C Kw = 10^-14).",
+      "inputs": [
+        {"symbol": "c_H", "type": "scalar", "dimension": "1", "description": "Молярная концентрация ионов водорода, моль/л (число)"},
+        {"symbol": "c_OH", "type": "scalar", "dimension": "1", "description": "Молярная концентрация гидроксид-ионов, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "Kw", "type": "scalar", "dimension": "1", "description": "Ионное произведение воды"}
+      ],
+      "expression": "Kw = c_H * c_OH",
+      "preconditions": ["c_H > 0", "c_OH > 0"],
+      "constraints": ["c_H != 0", "c_OH != 0"],
+      "inverse_forms": ["c_H = Kw / c_OH", "c_OH = Kw / c_H"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.water_ion_product",
+      "explanation_data": {"formula": "Kw = c_H * c_OH"},
+      "golden_examples": [
+        {"name": "c_H = 10^-7, c_OH = 10^-7 → Kw = 10^-14", "inputs": {"c_H": "1e-7", "c_OH": "1e-7"}, "expected": {"Kw": "1e-14"}},
+        {"name": "c_H = 10^-3, c_OH = 10^-11 → Kw = 10^-14", "inputs": {"c_H": "1e-3", "c_OH": "1e-11"}, "expected": {"Kw": "1e-14"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.ph_after_dilution",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "pH при разбавлении кислоты",
+      "description": "При разбавлении раствора кислоты в V2/V1 раз концентрация ионов водорода уменьшается во столько же раз, поэтому pH растёт на логарифм этого отношения: pH2 = pH1 + log10(V2 / V1).",
+      "inputs": [
+        {"symbol": "pH1", "type": "scalar", "dimension": "1", "description": "Исходный водородный показатель"},
+        {"symbol": "V1", "type": "scalar", "dimension": "length^3", "description": "Исходный объём раствора"},
+        {"symbol": "V2", "type": "scalar", "dimension": "length^3", "description": "Объём после разбавления"}
+      ],
+      "outputs": [
+        {"symbol": "pH2", "type": "scalar", "dimension": "1", "description": "Водородный показатель после разбавления"}
+      ],
+      "expression": "pH2 = pH1 + log10(V2 / V1)",
+      "preconditions": ["pH1 > 0", "V1 > 0", "V2 > 0"],
+      "constraints": ["V1 != 0", "V2 != 0"],
+      "inverse_forms": ["pH1 = pH2 - log10(V2 / V1)", "V2 = V1 * 10 ^ (pH2 - pH1)", "V1 = V2 / 10 ^ (pH2 - pH1)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.ph_after_dilution",
+      "explanation_data": {"formula": "pH2 = pH1 + log10(V2 / V1)"},
+      "golden_examples": [
+        {"name": "pH 2 в 1 л разбавили до 10 л → pH 3", "inputs": {"pH1": 2, "V1": 1, "V2": 10}, "expected": {"pH2": 3}},
+        {"name": "pH 4 в 0,5 л разбавили до 5 л → pH 5", "inputs": {"pH1": 4, "V1": "0.5", "V2": 5}, "expected": {"pH2": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.dissociation_degree",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Степень диссоциации",
+      "description": "Степень диссоциации равна отношению количества продиссоциированных молекул к общему количеству растворённых молекул: alpha = n_diss / n_total.",
+      "inputs": [
+        {"symbol": "n_diss", "type": "scalar", "dimension": "amount", "description": "Количество вещества, распавшегося на ионы"},
+        {"symbol": "n_total", "type": "scalar", "dimension": "amount", "description": "Общее количество растворённого вещества"}
+      ],
+      "outputs": [
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Степень диссоциации (доля от 0 до 1)"}
+      ],
+      "expression": "alpha = n_diss / n_total",
+      "preconditions": ["n_diss > 0", "n_total > 0"],
+      "constraints": ["n_total != 0", "alpha != 0"],
+      "inverse_forms": ["n_diss = alpha * n_total", "n_total = n_diss / alpha"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.dissociation_degree",
+      "explanation_data": {"formula": "alpha = n_diss / n_total"},
+      "golden_examples": [
+        {"name": "0,2 моль диссоциировало из 1 моль → alpha = 0,2", "inputs": {"n_diss": "0.2", "n_total": 1}, "expected": {"alpha": "0.2"}},
+        {"name": "0,01 моль диссоциировало из 0,1 моль → alpha = 0,1", "inputs": {"n_diss": "0.01", "n_total": "0.1"}, "expected": {"alpha": "0.1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.ostwald_dilution_law",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Закон разбавления Оствальда",
+      "description": "Константа диссоциации слабого электролита связана со степенью диссоциации и концентрацией: K = alpha^2 * C / (1 - alpha).",
+      "inputs": [
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Степень диссоциации (0 < alpha < 1)"},
+        {"symbol": "C", "type": "scalar", "dimension": "1", "description": "Молярная концентрация раствора, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "K", "type": "scalar", "dimension": "1", "description": "Константа диссоциации"}
+      ],
+      "expression": "K = alpha ^ 2 * C / (1 - alpha)",
+      "preconditions": ["alpha > 0", "alpha < 1", "C > 0"],
+      "constraints": ["1 - alpha != 0", "alpha != 0", "C != 0"],
+      "inverse_forms": ["alpha = (-K + sqrt(K ^ 2 + 4 * K * C)) / (2 * C)", "C = K * (1 - alpha) / alpha ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.ostwald_dilution_law",
+      "explanation_data": {"formula": "K = alpha ^ 2 * C / (1 - alpha)"},
+      "golden_examples": [
+        {"name": "alpha = 0,5, C = 0,02 → K = 0,01", "inputs": {"alpha": "0.5", "C": "0.02"}, "expected": {"K": "0.01"}},
+        {"name": "alpha = 0,2, C = 0,03 → K = 0,0015", "inputs": {"alpha": "0.2", "C": "0.03"}, "expected": {"K": "0.0015"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.hydrolysis_constant",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Константа гидролиза соли",
+      "description": "Константа гидролиза соли слабой кислоты равна ионному произведению воды, делённому на константу диссоциации кислоты: Kh = Kw / Ka.",
+      "inputs": [
+        {"symbol": "Kw", "type": "scalar", "dimension": "1", "description": "Ионное произведение воды"},
+        {"symbol": "Ka", "type": "scalar", "dimension": "1", "description": "Константа диссоциации слабой кислоты"}
+      ],
+      "outputs": [
+        {"symbol": "Kh", "type": "scalar", "dimension": "1", "description": "Константа гидролиза"}
+      ],
+      "expression": "Kh = Kw / Ka",
+      "preconditions": ["Kw > 0", "Ka > 0"],
+      "constraints": ["Ka != 0", "Kh != 0"],
+      "inverse_forms": ["Kw = Kh * Ka", "Ka = Kw / Kh"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.hydrolysis_constant",
+      "explanation_data": {"formula": "Kh = Kw / Ka"},
+      "golden_examples": [
+        {"name": "Kw = 10^-14, Ka = 10^-5 → Kh = 10^-9", "inputs": {"Kw": "1e-14", "Ka": "1e-5"}, "expected": {"Kh": "1e-9"}},
+        {"name": "Kw = 10^-14, Ka = 10^-4 → Kh = 10^-10", "inputs": {"Kw": "1e-14", "Ka": "1e-4"}, "expected": {"Kh": "1e-10"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.hydrolysis_degree",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Степень гидролиза",
+      "description": "Для малой степени гидролиза h = sqrt(Kh / C), где Kh — константа гидролиза, C — концентрация соли.",
+      "inputs": [
+        {"symbol": "Kh", "type": "scalar", "dimension": "1", "description": "Константа гидролиза"},
+        {"symbol": "C", "type": "scalar", "dimension": "1", "description": "Молярная концентрация соли, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "1", "description": "Степень гидролиза (доля от 0 до 1)"}
+      ],
+      "expression": "h = sqrt(Kh / C)",
+      "preconditions": ["Kh > 0", "C > 0"],
+      "constraints": ["C != 0", "h != 0"],
+      "inverse_forms": ["Kh = h ^ 2 * C", "C = Kh / h ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.hydrolysis_degree",
+      "explanation_data": {"formula": "h = sqrt(Kh / C)"},
+      "golden_examples": [
+        {"name": "Kh = 10^-10, C = 0,01 → h = 10^-4", "inputs": {"Kh": "1e-10", "C": "0.01"}, "expected": {"h": "1e-4"}},
+        {"name": "Kh = 10^-8, C = 1 → h = 10^-4", "inputs": {"Kh": "1e-8", "C": 1}, "expected": {"h": "1e-4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.buffer_ph",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "pH буферной смеси (уравнение Гендерсона — Хассельбаха)",
+      "description": "Водородный показатель буферной смеси слабой кислоты и её соли равен pH = pKa + log10(c_salt / c_acid).",
+      "inputs": [
+        {"symbol": "pKa", "type": "scalar", "dimension": "1", "description": "Показатель константы диссоциации кислоты"},
+        {"symbol": "c_salt", "type": "scalar", "dimension": "1", "description": "Молярная концентрация соли, моль/л (число)"},
+        {"symbol": "c_acid", "type": "scalar", "dimension": "1", "description": "Молярная концентрация кислоты, моль/л (число)"}
+      ],
+      "outputs": [
+        {"symbol": "pH", "type": "scalar", "dimension": "1", "description": "Водородный показатель буфера"}
+      ],
+      "expression": "pH = pKa + log10(c_salt / c_acid)",
+      "preconditions": ["pKa > 0", "c_salt > 0", "c_acid > 0"],
+      "constraints": ["c_acid != 0", "c_salt != 0"],
+      "inverse_forms": ["pKa = pH - log10(c_salt / c_acid)", "c_salt = c_acid * 10 ^ (pH - pKa)", "c_acid = c_salt * 10 ^ (pKa - pH)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.buffer_ph",
+      "explanation_data": {"formula": "pH = pKa + log10(c_salt / c_acid)"},
+      "golden_examples": [
+        {"name": "pKa = 4,76, равные концентрации → pH = 4,76", "inputs": {"pKa": 4.76, "c_salt": "0.1", "c_acid": "0.1"}, "expected": {"pH": 4.76}},
+        {"name": "pKa = 9,25, c_salt/c_acid = 0,01 → pH = 7,25", "inputs": {"pKa": 9.25, "c_salt": "0.01", "c_acid": 1}, "expected": {"pH": 7.25}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.acids_bases.neutralization_volume",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Объём основания для нейтрализации кислоты",
+      "description": "В точке нейтрализации количества эквивалентов кислоты и основания равны: c_acid * V_acid * z_acid = c_base * V_base * z_base, откуда V_base = c_acid * V_acid * z_acid / (c_base * z_base).",
+      "inputs": [
+        {"symbol": "c_acid", "type": "scalar", "dimension": "1", "description": "Молярная концентрация кислоты, моль/л (число)"},
+        {"symbol": "V_acid", "type": "scalar", "dimension": "length^3", "description": "Объём кислоты"},
+        {"symbol": "z_acid", "type": "scalar", "dimension": "1", "description": "Число эквивалентов (основность) кислоты"},
+        {"symbol": "c_base", "type": "scalar", "dimension": "1", "description": "Молярная концентрация основания, моль/л (число)"},
+        {"symbol": "z_base", "type": "scalar", "dimension": "1", "description": "Число эквивалентов (кислотность) основания"}
+      ],
+      "outputs": [
+        {"symbol": "V_base", "type": "scalar", "dimension": "length^3", "description": "Объём основания, необходимый для нейтрализации"}
+      ],
+      "expression": "V_base = c_acid * V_acid * z_acid / (c_base * z_base)",
+      "preconditions": ["c_acid > 0", "V_acid > 0", "z_acid > 0", "c_base > 0", "z_base > 0"],
+      "constraints": ["c_base != 0", "z_base != 0", "V_acid != 0", "z_acid != 0", "V_base != 0", "c_acid != 0"],
+      "inverse_forms": ["c_acid = V_base * c_base * z_base / (V_acid * z_acid)", "V_acid = V_base * c_base * z_base / (c_acid * z_acid)", "z_acid = V_base * c_base * z_base / (c_acid * V_acid)", "c_base = c_acid * V_acid * z_acid / (V_base * z_base)", "z_base = c_acid * V_acid * z_acid / (c_base * V_base)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.acids_bases.neutralization_volume",
+      "explanation_data": {"formula": "V_base = c_acid * V_acid * z_acid / (c_base * z_base)"},
+      "golden_examples": [
+        {"name": "0,1 М кислота 0,02 л и 0,2 М основание (z = 1) → V_base = 0,01", "inputs": {"c_acid": "0.1", "V_acid": "0.02", "z_acid": 1, "c_base": "0.2", "z_base": 1}, "expected": {"V_base": "0.01"}},
+        {"name": "0,5 М двухосновная кислота 0,1 л и 1 М основание → V_base = 0,1", "inputs": {"c_acid": "0.5", "V_acid": "0.1", "z_acid": 2, "c_base": 1, "z_base": 1}, "expected": {"V_base": "0.1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 12",
+      "license": "CC-BY-4.0"
     }
   ]
 }

@@ -27,6 +27,174 @@
       "model": {"problem_id": "golden-chem-organic-combustion-oxygen-4", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_O2", "value": 5, "unit": "mol"}, {"symbol": "n_fuel", "value": 1, "unit": "mol"}, {"symbol": "y", "value": 8}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
       "expected_status": "verified", "expected_answers": [{"x": "3"}],
       "required_rule_ids": ["chemistry.organic.combustion_oxygen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkane_hydrogen.1",
+      "description": "Пропан C3H8: n_alkane = 3 атома углерода → H = 2·3 + 2 = 8 атомов водорода",
+      "model": {"problem_id": "golden-chem-organic-alkane-hydrogen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkane", "value": 3}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "8"}],
+      "required_rule_ids": ["chemistry.organic.alkane_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkane_hydrogen.2",
+      "description": "Пентан C5H12: n_alkane = 5 → H = 2·5 + 2 = 12",
+      "model": {"problem_id": "golden-chem-organic-alkane-hydrogen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkane", "value": 5}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "12"}],
+      "required_rule_ids": ["chemistry.organic.alkane_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkene_hydrogen.1",
+      "description": "Этилен C2H4: n_alkene = 2 → H = 2·2 = 4",
+      "model": {"problem_id": "golden-chem-organic-alkene-hydrogen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkene", "value": 2}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "4"}],
+      "required_rule_ids": ["chemistry.organic.alkene_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkene_hydrogen.2",
+      "description": "Бутен C4H8: n_alkene = 4 → H = 2·4 = 8",
+      "model": {"problem_id": "golden-chem-organic-alkene-hydrogen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkene", "value": 4}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "8"}],
+      "required_rule_ids": ["chemistry.organic.alkene_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkyne_hydrogen.1",
+      "description": "Ацетилен C2H2: n_alkyne = 2 → H = 2·2 − 2 = 2",
+      "model": {"problem_id": "golden-chem-organic-alkyne-hydrogen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": 2}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "2"}],
+      "required_rule_ids": ["chemistry.organic.alkyne_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.alkyne_hydrogen.2",
+      "description": "Бутин C4H6: n_alkyne = 4 → H = 2·4 − 2 = 6",
+      "model": {"problem_id": "golden-chem-organic-alkyne-hydrogen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": 4}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "6"}],
+      "required_rule_ids": ["chemistry.organic.alkyne_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.arene_hydrogen.1",
+      "description": "Бензол C6H6: n_arene = 6 → H = 2·6 − 6 = 6",
+      "model": {"problem_id": "golden-chem-organic-arene-hydrogen-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_arene", "value": 6}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "6"}],
+      "required_rule_ids": ["chemistry.organic.arene_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.arene_hydrogen.2",
+      "description": "Толуол C7H8: n_arene = 7 → H = 2·7 − 6 = 8",
+      "model": {"problem_id": "golden-chem-organic-arene-hydrogen-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_arene", "value": 7}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified", "expected_answers": [{"H": "8"}],
+      "required_rule_ids": ["chemistry.organic.arene_hydrogen"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.vapor_density_molar_mass.1",
+      "description": "Плотность паров по водороду D = 16 → M = 16·2 = 32 г/моль = 0,032 кг/моль (кислород)",
+      "model": {"problem_id": "golden-chem-organic-vapor-density-molar-mass-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "D", "value": 16}, {"symbol": "M_ref", "value": 2, "unit": "g/mol"}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "expected_status": "verified", "expected_answers": [{"M": "0.032"}],
+      "required_rule_ids": ["chemistry.organic.vapor_density_molar_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.vapor_density_molar_mass.2",
+      "description": "Плотность паров по водороду D = 22 → M = 22·2 = 44 г/моль = 0,044 кг/моль (углекислый газ)",
+      "model": {"problem_id": "golden-chem-organic-vapor-density-molar-mass-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "D", "value": 22}, {"symbol": "M_ref", "value": 2, "unit": "g/mol"}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "expected_status": "verified", "expected_answers": [{"M": "0.044"}],
+      "required_rule_ids": ["chemistry.organic.vapor_density_molar_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.mass_fraction_element.1",
+      "description": "Водород в метане CH4: w = 1·12·100/16 = 75 % (доля углерода)",
+      "model": {"problem_id": "golden-chem-organic-mass-fraction-element-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 1}, {"symbol": "A_r", "value": 12, "unit": "g/mol"}, {"symbol": "M", "value": 16, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "75"}],
+      "required_rule_ids": ["chemistry.organic.mass_fraction_element"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.mass_fraction_element.2",
+      "description": "В этане C2H6: w = 2·12·100/30 = 80 % (доля углерода)",
+      "model": {"problem_id": "golden-chem-organic-mass-fraction-element-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 2}, {"symbol": "A_r", "value": 12, "unit": "g/mol"}, {"symbol": "M", "value": 30, "unit": "g/mol"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "80"}],
+      "required_rule_ids": ["chemistry.organic.mass_fraction_element"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.hydrogenation_alkyne_full.1",
+      "description": "Полное гидрирование 1 моль алкина: n_H2 = 2·1 = 2 моль",
+      "model": {"problem_id": "golden-chem-organic-hydrogenation-alkyne-full-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": 1, "unit": "mol"}], "unknowns": [{"symbol": "n_H2"}], "equations": [], "requested_outputs": ["n_H2"]},
+      "expected_status": "verified", "expected_answers": [{"n_H2": "2"}],
+      "required_rule_ids": ["chemistry.organic.hydrogenation_alkyne_full"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.hydrogenation_alkyne_full.2",
+      "description": "Полное гидрирование 0,5 моль алкина: n_H2 = 2·0,5 = 1 моль",
+      "model": {"problem_id": "golden-chem-organic-hydrogenation-alkyne-full-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "n_H2"}], "equations": [], "requested_outputs": ["n_H2"]},
+      "expected_status": "verified", "expected_answers": [{"n_H2": "1"}],
+      "required_rule_ids": ["chemistry.organic.hydrogenation_alkyne_full"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.hydration_alkyne.1",
+      "description": "Гидратация 2 моль алкина: n_H2O = 2 моль",
+      "model": {"problem_id": "golden-chem-organic-hydration-alkyne-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "n_H2O"}], "equations": [], "requested_outputs": ["n_H2O"]},
+      "expected_status": "verified", "expected_answers": [{"n_H2O": "2"}],
+      "required_rule_ids": ["chemistry.organic.hydration_alkyne"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.hydration_alkyne.2",
+      "description": "Гидратация 0,5 моль алкина: n_H2O = 0,5 моль",
+      "model": {"problem_id": "golden-chem-organic-hydration-alkyne-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkyne", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "n_H2O"}], "equations": [], "requested_outputs": ["n_H2O"]},
+      "expected_status": "verified", "expected_answers": [{"n_H2O": "0.5"}],
+      "required_rule_ids": ["chemistry.organic.hydration_alkyne"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.halogenation_alkene.1",
+      "description": "Галогенирование 2 моль алкена: n_Hal2 = 2 моль",
+      "model": {"problem_id": "golden-chem-organic-halogenation-alkene-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkene", "value": 2, "unit": "mol"}], "unknowns": [{"symbol": "n_Hal2"}], "equations": [], "requested_outputs": ["n_Hal2"]},
+      "expected_status": "verified", "expected_answers": [{"n_Hal2": "2"}],
+      "required_rule_ids": ["chemistry.organic.halogenation_alkene"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.halogenation_alkene.2",
+      "description": "Галогенирование 0,5 моль алкена: n_Hal2 = 0,5 моль",
+      "model": {"problem_id": "golden-chem-organic-halogenation-alkene-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_alkene", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "n_Hal2"}], "equations": [], "requested_outputs": ["n_Hal2"]},
+      "expected_status": "verified", "expected_answers": [{"n_Hal2": "0.5"}],
+      "required_rule_ids": ["chemistry.organic.halogenation_alkene"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.polymerization_degree.1",
+      "description": "Полиэтилен: M_pol = 42000 г/моль, M_mon = 42 г/моль → n = 1000",
+      "model": {"problem_id": "golden-chem-organic-polymerization-degree-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "M_pol", "value": 42000, "unit": "g/mol"}, {"symbol": "M_mon", "value": 42, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "1000"}],
+      "required_rule_ids": ["chemistry.organic.polymerization_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.polymerization_degree.2",
+      "description": "Полиэтилен: M_pol = 84000 г/моль, M_mon = 28 г/моль → n = 3000",
+      "model": {"problem_id": "golden-chem-organic-polymerization-degree-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "M_pol", "value": 84000, "unit": "g/mol"}, {"symbol": "M_mon", "value": 28, "unit": "g/mol"}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified", "expected_answers": [{"n": "3000"}],
+      "required_rule_ids": ["chemistry.organic.polymerization_degree"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.esterification_mass.1",
+      "description": "Этерификация: 0,5 моль кислоты, M_ester = 88 г/моль → m_ester = 44 г = 0,044 кг",
+      "model": {"problem_id": "golden-chem-organic-esterification-mass-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_acid", "value": "0.5", "unit": "mol"}, {"symbol": "M_ester", "value": 88, "unit": "g/mol"}], "unknowns": [{"symbol": "m_ester"}], "equations": [], "requested_outputs": ["m_ester"]},
+      "expected_status": "verified", "expected_answers": [{"m_ester": "0.044"}],
+      "required_rule_ids": ["chemistry.organic.esterification_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.esterification_mass.2",
+      "description": "Этерификация: 0,25 моль кислоты, M_ester = 60 г/моль → m_ester = 15 г = 0,015 кг",
+      "model": {"problem_id": "golden-chem-organic-esterification-mass-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_acid", "value": "0.25", "unit": "mol"}, {"symbol": "M_ester", "value": 60, "unit": "g/mol"}], "unknowns": [{"symbol": "m_ester"}], "equations": [], "requested_outputs": ["m_ester"]},
+      "expected_status": "verified", "expected_answers": [{"m_ester": "0.015"}],
+      "required_rule_ids": ["chemistry.organic.esterification_mass"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.fermentation_ethanol.1",
+      "description": "Брожение 1 моль глюкозы: n_ethanol = 2 моль",
+      "model": {"problem_id": "golden-chem-organic-fermentation-ethanol-1", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_glucose", "value": 1, "unit": "mol"}], "unknowns": [{"symbol": "n_ethanol"}], "equations": [], "requested_outputs": ["n_ethanol"]},
+      "expected_status": "verified", "expected_answers": [{"n_ethanol": "2"}],
+      "required_rule_ids": ["chemistry.organic.fermentation_ethanol"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.organic.fermentation_ethanol.2",
+      "description": "Брожение 0,5 моль глюкозы: n_ethanol = 1 моль",
+      "model": {"problem_id": "golden-chem-organic-fermentation-ethanol-2", "domain": "chemistry", "topic": "organic", "level": "school", "language": "ru", "knowns": [{"symbol": "n_glucose", "value": "0.5", "unit": "mol"}], "unknowns": [{"symbol": "n_ethanol"}], "equations": [], "requested_outputs": ["n_ethanol"]},
+      "expected_status": "verified", "expected_answers": [{"n_ethanol": "1"}],
+      "required_rule_ids": ["chemistry.organic.fermentation_ethanol"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

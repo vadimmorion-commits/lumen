@@ -41,6 +41,76 @@
       "model": {"problem_id": "golden-chem-gases-isochoric-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 150, "unit": "K"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
       "expected_status": "verified", "expected_answers": [{"P2": "100000"}],
       "required_rule_ids": ["chemistry.gases.isochoric"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.combined_gas_law.1",
+      "description": "100 кПа, 2 л, 300 К → 600 К, 4 л → P2 = 100000 Па",
+      "model": {"problem_id": "golden-chem-gases-combined-gas-law-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "V1", "value": 2, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 600, "unit": "K"}, {"symbol": "V2", "value": 4, "unit": "L"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "expected_status": "verified", "expected_answers": [{"P2": "100000"}],
+      "required_rule_ids": ["chemistry.gases.combined_gas_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.combined_gas_law.2",
+      "description": "200 кПа, 3 л, 300 К → 300 К, 1 л → P2 = 600000 Па",
+      "model": {"problem_id": "golden-chem-gases-combined-gas-law-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 200000, "unit": "Pa"}, {"symbol": "V1", "value": 3, "unit": "L"}, {"symbol": "T1", "value": 300, "unit": "K"}, {"symbol": "T2", "value": 300, "unit": "K"}, {"symbol": "V2", "value": 1, "unit": "L"}], "unknowns": [{"symbol": "P2"}], "equations": [], "requested_outputs": ["P2"]},
+      "expected_status": "verified", "expected_answers": [{"P2": "600000"}],
+      "required_rule_ids": ["chemistry.gases.combined_gas_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.ideal_gas_law_pressure.1",
+      "description": "1 моль, R = 8,31, 300 К, 24,93 л → P = 100000 Па",
+      "model": {"problem_id": "golden-chem-gases-ideal-gas-law-pressure-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "nu", "value": 1, "unit": "mol"}, {"symbol": "R", "value": 8.31, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 300, "unit": "K"}, {"symbol": "V", "value": 24.93, "unit": "L"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified", "expected_answers": [{"P": "100000"}],
+      "required_rule_ids": ["chemistry.gases.ideal_gas_law_pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.ideal_gas_law_pressure.2",
+      "description": "2 моль, R = 8,31, 300 К, 49,86 л → P = 100000 Па",
+      "model": {"problem_id": "golden-chem-gases-ideal-gas-law-pressure-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "nu", "value": 2, "unit": "mol"}, {"symbol": "R", "value": 8.31, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 300, "unit": "K"}, {"symbol": "V", "value": 49.86, "unit": "L"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified", "expected_answers": [{"P": "100000"}],
+      "required_rule_ids": ["chemistry.gases.ideal_gas_law_pressure"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.dalton_law.1",
+      "description": "100 кПа + 50 кПа → P_total = 150000 Па",
+      "model": {"problem_id": "golden-chem-gases-dalton-law-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 100000, "unit": "Pa"}, {"symbol": "P2", "value": 50000, "unit": "Pa"}], "unknowns": [{"symbol": "P_total"}], "equations": [], "requested_outputs": ["P_total"]},
+      "expected_status": "verified", "expected_answers": [{"P_total": "150000"}],
+      "required_rule_ids": ["chemistry.gases.dalton_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.dalton_law.2",
+      "description": "80 кПа + 20 кПа → P_total = 100000 Па",
+      "model": {"problem_id": "golden-chem-gases-dalton-law-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P1", "value": 80000, "unit": "Pa"}, {"symbol": "P2", "value": 20000, "unit": "Pa"}], "unknowns": [{"symbol": "P_total"}], "equations": [], "requested_outputs": ["P_total"]},
+      "expected_status": "verified", "expected_answers": [{"P_total": "100000"}],
+      "required_rule_ids": ["chemistry.gases.dalton_law"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.gas_density.1",
+      "description": "Кислород: 249,3 кПа, M = 32 г/моль, R = 8,31, 300 К → rho = 3,2 кг/м³",
+      "model": {"problem_id": "golden-chem-gases-gas-density-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 249300, "unit": "Pa"}, {"symbol": "M", "value": 32, "unit": "g/mol"}, {"symbol": "R", "value": 8.31, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 300, "unit": "K"}], "unknowns": [{"symbol": "rho"}], "equations": [], "requested_outputs": ["rho"]},
+      "expected_status": "verified", "expected_answers": [{"rho": "3.2"}],
+      "required_rule_ids": ["chemistry.gases.gas_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.gas_density.2",
+      "description": "Углекислый газ: 166,2 кПа, M = 44 г/моль, R = 8,31, 200 К → rho = 4,4 кг/м³",
+      "model": {"problem_id": "golden-chem-gases-gas-density-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 166200, "unit": "Pa"}, {"symbol": "M", "value": 44, "unit": "g/mol"}, {"symbol": "R", "value": 8.31, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 200, "unit": "K"}], "unknowns": [{"symbol": "rho"}], "equations": [], "requested_outputs": ["rho"]},
+      "expected_status": "verified", "expected_answers": [{"rho": "4.4"}],
+      "required_rule_ids": ["chemistry.gases.gas_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.relative_density.1",
+      "description": "Кислород по водороду: M = 32 г/моль, M1 = 2 г/моль → D = 16",
+      "model": {"problem_id": "golden-chem-gases-relative-density-1", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 32, "unit": "g/mol"}, {"symbol": "M1", "value": 2, "unit": "g/mol"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "expected_status": "verified", "expected_answers": [{"D": "16"}],
+      "required_rule_ids": ["chemistry.gases.relative_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.gases.relative_density.2",
+      "description": "Углекислый газ по водороду: M = 44 г/моль, M1 = 2 г/моль → D = 22",
+      "model": {"problem_id": "golden-chem-gases-relative-density-2", "domain": "chemistry", "topic": "gases", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 44, "unit": "g/mol"}, {"symbol": "M1", "value": 2, "unit": "g/mol"}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "expected_status": "verified", "expected_answers": [{"D": "22"}],
+      "required_rule_ids": ["chemistry.gases.relative_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

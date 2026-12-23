@@ -29,6 +29,286 @@
           { "ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "chemistry.acids_bases.poh_from_concentration",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Гидроксидный показатель pOH", "uk": "Гідроксидний показник pOH", "en": "Hydroxide index pOH"},
+      "short": {"ru": "pOH = −log10(c_OH), где c_OH — концентрация гидроксид-ионов в моль/л.", "uk": "pOH = −log10(c_OH), де c_OH — концентрація гідроксид-іонів у моль/л.", "en": "pOH = −log10(c_OH), where c_OH is the hydroxide concentration in mol/L."},
+      "detailed": {
+        "what": {"ru": "Находим гидроксидный показатель pOH по молярной концентрации гидроксид-ионов.", "uk": "Знаходимо гідроксидний показник pOH за молярною концентрацією гідроксид-іонів.", "en": "Find the hydroxide index pOH from the molar concentration of hydroxide ions."},
+        "why": {"ru": "pOH — это отрицательный десятичный логарифм концентрации OH⁻, записанной в моль/л. Так удобно работать с очень малыми концентрациями.", "uk": "pOH — це від'ємний десятковий логарифм концентрації OH⁻, записаної в моль/л. Так зручно працювати з дуже малими концентраціями.", "en": "pOH is the negative base-10 logarithm of the OH⁻ concentration in mol/L. This makes very small concentrations easy to handle."},
+        "formula": "pOH = -log10(c_OH)",
+        "substitution": "pOH = -log10({c_OH})",
+        "result": {"ru": "Гидроксидный показатель pOH = {result_value}.", "uk": "Гідроксидний показник pOH = {result_value}.", "en": "The hydroxide index is pOH = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как логарифм превращает концентрацию в показатель.", "uk": "Як логарифм перетворює концентрацію на показник.", "en": "How a logarithm turns a concentration into an index."},
+        "micro_steps": [
+          {"ru": "Концентрацию c_OH записываем в моль/л и представляем степенью десяти: 0,001 = 10⁻³.", "uk": "Концентрацію c_OH записуємо в моль/л і подаємо степенем десяти: 0,001 = 10⁻³.", "en": "Write c_OH in mol/L as a power of ten: 0.001 = 10⁻³."},
+          {"ru": "Логарифм степени — это показатель: log10(10⁻³) = −3, поэтому pOH = −log10(c_OH) = 3.", "uk": "Логарифм степеня — це показник: log10(10⁻³) = −3, тому pOH = −log10(c_OH) = 3.", "en": "The log of a power is its exponent: log10(10⁻³) = −3, so pOH = −log10(c_OH) = 3."},
+          {"ru": "Подставляем c_OH = {c_OH}: pOH = {result_value}.", "uk": "Підставляємо c_OH = {c_OH}: pOH = {result_value}.", "en": "Substitute c_OH = {c_OH}: pOH = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "pOH — укороченная запись концентрации OH⁻: pOH = 3 значит c_OH = 10⁻³ моль/л.", "uk": "pOH — скорочений запис концентрації OH⁻: pOH = 3 означає c_OH = 10⁻³ моль/л.", "en": "pOH is shorthand for OH⁻ concentration: pOH = 3 means c_OH = 10⁻³ mol/L."},
+        "why": {"ru": "Шкала pH/pOH удобна тем, что вместо чисел вида 0,0000001 мы пишем 7.", "uk": "Шкала pH/pOH зручна тим, що замість чисел вигляду 0,0000001 ми пишемо 7.", "en": "The pH/pOH scale is convenient: instead of numbers like 0.0000001 we write 7."},
+        "dimension": {"ru": "c_OH — безразмерное число (моль/л), pOH — тоже безразмерный показатель: [1].", "uk": "c_OH — безрозмірне число (моль/л), pOH — також безрозмірний показник: [1].", "en": "c_OH is a dimensionless number (mol/L) and pOH is dimensionless too: [1]."},
+        "reverse": {"ru": "Наоборот: c_OH = 10^(−pOH).", "uk": "Навпаки: c_OH = 10^(−pOH).", "en": "Inverse: c_OH = 10^(−pH) = 10^(−pOH)."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.ph_from_poh",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Связь pH и pOH", "uk": "Зв'язок pH і pOH", "en": "Relation between pH and pOH"},
+      "short": {"ru": "При 25 °C: pH = 14 − pOH.", "uk": "За 25 °C: pH = 14 − pOH.", "en": "At 25 °C: pH = 14 − pOH."},
+      "detailed": {
+        "what": {"ru": "Находим водородный показатель pH по известному гидроксидному показателю pOH.", "uk": "Знаходимо водневий показник pH за відомим гідроксидним показником pOH.", "en": "Find the hydrogen index pH from the known hydroxide index pOH."},
+        "why": {"ru": "В воде при 25 °C Kw = c_H * c_OH = 10⁻¹⁴. Логарифмируя, получаем pH + pOH = 14.", "uk": "У воді за 25 °C Kw = c_H * c_OH = 10⁻¹⁴. Логарифмуючи, отримуємо pH + pOH = 14.", "en": "In water at 25 °C Kw = c_H * c_OH = 10⁻¹⁴. Taking logs gives pH + pOH = 14."},
+        "formula": "pH = 14 - pOH",
+        "substitution": "pH = 14 - {pOH}",
+        "result": {"ru": "Водородный показатель pH = {result_value}.", "uk": "Водневий показник pH = {result_value}.", "en": "The hydrogen index is pH = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда берётся число 14.", "uk": "Звідки береться число 14.", "en": "Where the number 14 comes from."},
+        "micro_steps": [
+          {"ru": "Ионное произведение воды: c_H * c_OH = 10⁻¹⁴.", "uk": "Іонний добуток води: c_H * c_OH = 10⁻¹⁴.", "en": "The water ion product: c_H * c_OH = 10⁻¹⁴."},
+          {"ru": "Берём отрицательный логарифм: (−log c_H) + (−log c_OH) = 14, то есть pH + pOH = 14.", "uk": "Беремо від'ємний логарифм: (−log c_H) + (−log c_OH) = 14, тобто pH + pOH = 14.", "en": "Take negative logs: (−log c_H) + (−log c_OH) = 14, i.e. pH + pOH = 14."},
+          {"ru": "Подставляем pOH = {pOH}: pH = 14 − {pOH} = {result_value}.", "uk": "Підставляємо pOH = {pOH}: pH = 14 − {pOH} = {result_value}.", "en": "Substitute pOH = {pOH}: pH = 14 − {pOH} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "В нейтральном растворе pH = pOH = 7. Если pOH = 3 (щелочная среда), то pH = 11.", "uk": "У нейтральному розчині pH = pOH = 7. Якщо pOH = 3 (лужне середовище), то pH = 11.", "en": "In a neutral solution pH = pOH = 7. If pOH = 3 (alkaline), then pH = 11."},
+        "why": {"ru": "Чем меньше pOH, тем больше OH⁻ и тем щелочнее раствор — pH при этом больше 7.", "uk": "Чим менший pOH, тим більше OH⁻ і тим лужніший розчин — pH при цьому більший за 7.", "en": "The lower pOH, the more OH⁻ and the more alkaline the solution — pH is then above 7."},
+        "dimension": {"ru": "pH и pOH — безразмерные показатели: [1].", "uk": "pH і pOH — безрозмірні показники: [1].", "en": "pH and pOH are dimensionless indices: [1]."},
+        "reverse": {"ru": "Наоборот: pOH = 14 − pH.", "uk": "Навпаки: pOH = 14 − pH.", "en": "Inverse: pOH = 14 − pH."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.water_ion_product",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Ионное произведение воды", "uk": "Іонний добуток води", "en": "Ion product of water"},
+      "short": {"ru": "Kw = c_H * c_OH; при 25 °C Kw = 10⁻¹⁴.", "uk": "Kw = c_H * c_OH; за 25 °C Kw = 10⁻¹⁴.", "en": "Kw = c_H * c_OH; at 25 °C Kw = 10⁻¹⁴."},
+      "detailed": {
+        "what": {"ru": "Находим ионное произведение воды Kw — произведение концентраций ионов водорода и гидроксид-ионов.", "uk": "Знаходимо іонний добуток води Kw — добуток концентрацій іонів водню та гідроксид-іонів.", "en": "Find the ion product of water Kw — the product of hydrogen and hydroxide ion concentrations."},
+        "why": {"ru": "Вода обратимо диссоциирует: H2O ⇄ H⁺ + OH⁻. При 25 °C произведение концентраций постоянно и равно 10⁻¹⁴.", "uk": "Вода оборотно дисоціює: H2O ⇄ H⁺ + OH⁻. За 25 °C добуток концентрацій сталий і дорівнює 10⁻¹⁴.", "en": "Water dissociates reversibly: H2O ⇄ H⁺ + OH⁻. At 25 °C the product of concentrations is constant and equals 10⁻¹⁴."},
+        "formula": "Kw = c_H * c_OH",
+        "substitution": "Kw = {c_H} * {c_OH}",
+        "result": {"ru": "Ионное произведение Kw = {result_value}.", "uk": "Іонний добуток Kw = {result_value}.", "en": "The ion product is Kw = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему произведение концентраций постоянно.", "uk": "Чому добуток концентрацій сталий.", "en": "Why the product of concentrations is constant."},
+        "micro_steps": [
+          {"ru": "В чистой воде концентрации H⁺ и OH⁻ равны: c_H = c_OH = 10⁻⁷ моль/л.", "uk": "У чистій воді концентрації H⁺ і OH⁻ рівні: c_H = c_OH = 10⁻⁷ моль/л.", "en": "In pure water the H⁺ and OH⁻ concentrations are equal: c_H = c_OH = 10⁻⁷ mol/L."},
+          {"ru": "Их произведение: Kw = 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴ при 25 °C.", "uk": "Їхній добуток: Kw = 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴ за 25 °C.", "en": "Their product: Kw = 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴ at 25 °C."},
+          {"ru": "Подставляем: Kw = {c_H} * {c_OH} = {result_value}.", "uk": "Підставляємо: Kw = {c_H} * {c_OH} = {result_value}.", "en": "Substitute: Kw = {c_H} * {c_OH} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Kw связывает pH и pOH: pH + pOH = 14 при 25 °C. Если добавить кислоту (c_H растёт), c_OH падает ровно настолько, чтобы произведение осталось 10⁻¹⁴.", "uk": "Kw пов'язує pH і pOH: pH + pOH = 14 за 25 °C. Якщо додати кислоту (c_H зростає), c_OH падає рівно настільки, щоб добуток лишився 10⁻¹⁴.", "en": "Kw links pH and pOH: pH + pOH = 14 at 25 °C. Adding acid (c_H rises) makes c_OH drop exactly enough to keep the product at 10⁻¹⁴."},
+        "why": {"ru": "Это константа равновесия диссоциации воды с учётом того, что концентрация воды практически постоянна.", "uk": "Це константа рівноваги дисоціації води з урахуванням того, що концентрація води практично стала.", "en": "It is the equilibrium constant of water dissociation, since water concentration is practically constant."},
+        "dimension": {"ru": "Правило «размерности»: c_H, c_OH, Kw — безразмерные числа (концентрации в моль/л), [1].", "uk": "Правило «розмірності»: c_H, c_OH, Kw — безрозмірні числа (концентрації в моль/л), [1].", "en": "Dimensionally c_H, c_OH and Kw are dimensionless numbers (concentrations in mol/L), [1]."},
+        "reverse": {"ru": "Наоборот: c_H = Kw / c_OH, c_OH = Kw / c_H.", "uk": "Навпаки: c_H = Kw / c_OH, c_OH = Kw / c_H.", "en": "Inverse: c_H = Kw / c_OH, c_OH = Kw / c_H."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.ph_after_dilution",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "pH при разбавлении кислоты", "uk": "pH під час розбавлення кислоти", "en": "pH on diluting an acid"},
+      "short": {"ru": "При разбавлении в k раз pH растёт на log10(k): pH2 = pH1 + log10(V2 / V1).", "uk": "Під час розбавлення у k разів pH зростає на log10(k): pH2 = pH1 + log10(V2 / V1).", "en": "On dilution by a factor k the pH rises by log10(k): pH2 = pH1 + log10(V2 / V1)."},
+      "detailed": {
+        "what": {"ru": "Находим pH кислоты после разбавления: pH2 = pH1 + log10(V2 / V1).", "uk": "Знаходимо pH кислоти після розбавлення: pH2 = pH1 + log10(V2 / V1).", "en": "Find the acid pH after dilution: pH2 = pH1 + log10(V2 / V1)."},
+        "why": {"ru": "При разбавлении количество вещества не меняется, а объём растёт в V2/V1 раз — концентрация уменьшается во столько же раз, и pH растёт на логарифм этого отношения.", "uk": "Під час розбавлення кількість речовини не змінюється, а об'єм зростає в V2/V1 разів — концентрація зменшується у стільки ж разів, і pH зростає на логарифм цього відношення.", "en": "On dilution the amount of substance is unchanged while volume grows by V2/V1, so concentration drops by the same factor and pH rises by its logarithm."},
+        "formula": "pH2 = pH1 + log10(V2 / V1)",
+        "substitution": "pH2 = {pH1} + log10({V2} / {V1})",
+        "result": {"ru": "Водородный показатель pH2 = {result_value}.", "uk": "Водневий показник pH2 = {result_value}.", "en": "The hydrogen index is pH2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что происходит с pH при разбавлении в 10 раз.", "uk": "Що відбувається з pH під час розбавлення в 10 разів.", "en": "What happens to pH when diluted tenfold."},
+        "micro_steps": [
+          {"ru": "При разбавлении в 10 раз концентрация H⁺ падает в 10 раз: 10⁻² → 10⁻³ моль/л.", "uk": "Під час розбавлення в 10 разів концентрація H⁺ падає в 10 разів: 10⁻² → 10⁻³ моль/л.", "en": "Diluting tenfold lowers c_H tenfold: 10⁻² → 10⁻³ mol/L."},
+          {"ru": "pH = −log10(c_H) растёт на 1: 2 → 3. В общем случае прибавка равна log10(V2 / V1).", "uk": "pH = −log10(c_H) зростає на 1: 2 → 3. Загалом приріст дорівнює log10(V2 / V1).", "en": "pH = −log10(c_H) rises by 1: 2 → 3. In general the increase equals log10(V2 / V1)."},
+          {"ru": "Подставляем: pH2 = {pH1} + log10({V2} / {V1}) = {result_value}.", "uk": "Підставляємо: pH2 = {pH1} + log10({V2} / {V1}) = {result_value}.", "en": "Substitute: pH2 = {pH1} + log10({V2} / {V1}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Разбавили кислоту в 10 раз — pH вырос на единицу (кислота стала слабее в 10 раз).", "uk": "Розбавили кислоту в 10 разів — pH виріс на одиницю (кислота стала слабшою в 10 разів).", "en": "Diluted the acid tenfold — pH rises by one unit (the acid becomes ten times weaker)."},
+        "why": {"ru": "Формула точна для сильной кислоты в разбавленном растворе; для слабой нужно учитывать степень диссоциации.", "uk": "Формула точна для сильної кислоти в розбавленому розчині; для слабкої треба враховувати ступінь дисоціації.", "en": "The formula is exact for a strong acid in dilute solution; for a weak acid the dissociation degree must be accounted for."},
+        "dimension": {"ru": "V2/V1 — отношение объёмов, безразмерное; log10 — тоже, pH безразмерен: [1].", "uk": "V2/V1 — відношення об'ємів, безрозмірне; log10 — також, pH безрозмірний: [1].", "en": "V2/V1 is a dimensionless volume ratio; log10 is dimensionless too, pH is dimensionless: [1]."},
+        "reverse": {"ru": "Наоборот: V2 = V1 * 10^(pH2 − pH1).", "uk": "Навпаки: V2 = V1 * 10^(pH2 − pH1).", "en": "Inverse: V2 = V1 * 10^(pH2 − pH1)."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.dissociation_degree",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Степень диссоциации", "uk": "Ступінь дисоціації", "en": "Degree of dissociation"},
+      "short": {"ru": "alpha = n_diss / n_total — доля молекул, распавшихся на ионы.", "uk": "alpha = n_diss / n_total — частка молекул, що розпалися на йони.", "en": "alpha = n_diss / n_total — the fraction of molecules that split into ions."},
+      "detailed": {
+        "what": {"ru": "Находим степень диссоциации alpha — отношение количества продиссоциировавших молекул к общему количеству.", "uk": "Знаходимо ступінь дисоціації alpha — відношення кількості продисоційованих молекул до загальної кількості.", "en": "Find the degree of dissociation alpha — the ratio of dissociated molecules to the total amount."},
+        "why": {"ru": "Электролиты диссоциируют не полностью; доля распавшихся молекул — количественная мера силы электролита в данном растворе.", "uk": "Електроліти дисоціюють не повністю; частка розпалих молекул — кількісна міра сили електроліту в даному розчині.", "en": "Electrolytes do not dissociate completely; the fraction of dissociated molecules measures electrolyte strength in this solution."},
+        "formula": "alpha = n_diss / n_total",
+        "substitution": "alpha = {n_diss} / {n_total}",
+        "result": {"ru": "Степень диссоциации alpha = {result_value}.", "uk": "Ступінь дисоціації alpha = {result_value}.", "en": "The degree of dissociation is alpha = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что означает степень диссоциации.", "uk": "Що означає ступінь дисоціації.", "en": "What the degree of dissociation means."},
+        "micro_steps": [
+          {"ru": "Если из n_total молекул на ионы распалось n_diss, то alpha = n_diss / n_total.", "uk": "Якщо з n_total молекул на йони розпалося n_diss, то alpha = n_diss / n_total.", "en": "If n_diss out of n_total molecules split into ions, then alpha = n_diss / n_total."},
+          {"ru": "alpha = 1 (100 %) — сильный электролит, alpha < 0,03 — слабый.", "uk": "alpha = 1 (100 %) — сильний електроліт, alpha < 0,03 — слабкий.", "en": "alpha = 1 (100 %) — strong electrolyte; alpha < 0.03 — weak."},
+          {"ru": "Подставляем: alpha = {n_diss} / {n_total} = {result_value}.", "uk": "Підставляємо: alpha = {n_diss} / {n_total} = {result_value}.", "en": "Substitute: alpha = {n_diss} / {n_total} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Степень диссоциации показывает, какая часть молекул вещества распалась на ионы. Обычно её выражают долей от 1 или в процентах.", "uk": "Ступінь дисоціації показує, яка частина молекул речовини розпалася на йони. Зазвичай її виражають часткою від 1 або у відсотках.", "en": "The degree of dissociation shows what fraction of molecules split into ions. It is usually given as a fraction of 1 or in percent."},
+        "why": {"ru": "В растворе слабого электролита одновременно есть ионы и целые молекулы — alpha отражает соотношение между ними.", "uk": "У розчині слабкого електроліту одночасно є йони й цілі молекули — alpha відображає співвідношення між ними.", "en": "A weak electrolyte solution contains both ions and intact molecules — alpha reflects their ratio."},
+        "dimension": {"ru": "[amount] / [amount] = [1] — безразмерная доля.", "uk": "[amount] / [amount] = [1] — безрозмірна частка.", "en": "[amount] / [amount] = [1] — a dimensionless fraction."},
+        "reverse": {"ru": "Наоборот: n_diss = alpha * n_total.", "uk": "Навпаки: n_diss = alpha * n_total.", "en": "Inverse: n_diss = alpha * n_total."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.ostwald_dilution_law",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Закон разбавления Оствальда", "uk": "Закон розбавлення Оствальда", "en": "Ostwald dilution law"},
+      "short": {"ru": "K = alpha² · C / (1 − alpha).", "uk": "K = alpha² · C / (1 − alpha).", "en": "K = alpha² · C / (1 − alpha)."},
+      "detailed": {
+        "what": {"ru": "Находим константу диссоциации слабого электролита K по степени диссоциации alpha и концентрации C.", "uk": "Знаходимо константу дисоціації слабкого електроліту K за ступенем дисоціації alpha і концентрацією C.", "en": "Find the dissociation constant K of a weak electrolyte from its degree of dissociation alpha and concentration C."},
+        "why": {"ru": "Запишем константу равновесия диссоциации; при степени alpha концентрация ионов равна alpha·C, а непродиссоциированных молекул — (1 − alpha)·C.", "uk": "Запишемо константу рівноваги дисоціації; за ступеня alpha концентрація йонів дорівнює alpha·C, а недисоційованих молекул — (1 − alpha)·C.", "en": "Write the dissociation equilibrium constant; for degree alpha the ion concentration is alpha·C and undissociated molecules (1 − alpha)·C."},
+        "formula": "K = alpha ^ 2 * C / (1 - alpha)",
+        "substitution": "K = {alpha} ^ 2 * {C} / (1 - {alpha})",
+        "result": {"ru": "Константа диссоциации K = {result_value}.", "uk": "Константа дисоціації K = {result_value}.", "en": "The dissociation constant is K = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда формула K = alpha²·C/(1 − alpha).", "uk": "Звідки формула K = alpha²·C/(1 − alpha).", "en": "Where K = alpha²·C/(1 − alpha) comes from."},
+        "micro_steps": [
+          {"ru": "Диссоциация: HA ⇄ H⁺ + A⁻. Из C моль/л распалось alpha·C, значит [H⁺] = [A⁻] = alpha·C и [HA] = C − alpha·C = C·(1 − alpha).", "uk": "Дисоціація: HA ⇄ H⁺ + A⁻. З C моль/л розпалося alpha·C, отже [H⁺] = [A⁻] = alpha·C і [HA] = C − alpha·C = C·(1 − alpha).", "en": "Dissociation: HA ⇄ H⁺ + A⁻. Out of C mol/L, alpha·C dissociates, so [H⁺] = [A⁻] = alpha·C and [HA] = C − alpha·C = C·(1 − alpha)."},
+          {"ru": "K = [H⁺]·[A⁻] / [HA] = alpha²·C / (1 − alpha).", "uk": "K = [H⁺]·[A⁻] / [HA] = alpha²·C / (1 − alpha).", "en": "K = [H⁺]·[A⁻] / [HA] = alpha²·C / (1 − alpha)."},
+          {"ru": "Подставляем: K = {alpha}² · {C} / (1 − {alpha}) = {result_value}.", "uk": "Підставляємо: K = {alpha}² · {C} / (1 − {alpha}) = {result_value}.", "en": "Substitute: K = {alpha}² · {C} / (1 − {alpha}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Закон Оствальда связывает три величины: константу диссоциации K (характеристика кислоты), степень диссоциации alpha и концентрацию раствора C.", "uk": "Закон Оствальда пов'язує три величини: константу дисоціації K (характеристика кислоти), ступінь дисоціації alpha і концентрацію розчину C.", "en": "Ostwald's law links three quantities: dissociation constant K (acid property), dissociation degree alpha and solution concentration C."},
+        "why": {"ru": "Для слабого электролита при alpha << 1 знаменатель ≈ 1, и K ≈ alpha²·C — чем меньше концентрация, тем больше степень диссоциации.", "uk": "Для слабкого електроліту за alpha << 1 знаменник ≈ 1, і K ≈ alpha²·C — чим менша концентрація, тим більший ступінь дисоціації.", "en": "For a weak electrolyte with alpha << 1 the denominator is ≈ 1 and K ≈ alpha²·C — the lower the concentration, the higher the dissociation degree."},
+        "dimension": {"ru": "alpha и (1 − alpha) безразмерны; K и C имеют одну размерность (моль/л), в правиле числа безразмерны: [1].", "uk": "alpha і (1 − alpha) безрозмірні; K і C мають одну розмірність (моль/л), у правилі числа безрозмірні: [1].", "en": "alpha and (1 − alpha) are dimensionless; K and C share the same dimension (mol/L); in this rule numbers are dimensionless: [1]."},
+        "reverse": {"ru": "Наоборот: alpha = (√(K² + 4KC) − K) / (2C) — квадратное уравнение относительно alpha.", "uk": "Навпаки: alpha = (√(K² + 4KC) − K) / (2C) — квадратне рівняння щодо alpha.", "en": "Inverse: alpha = (√(K² + 4KC) − K) / (2C) — a quadratic in alpha."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.hydrolysis_constant",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Константа гидролиза соли", "uk": "Константа гідролізу солі", "en": "Hydrolysis constant of a salt"},
+      "short": {"ru": "Kh = Kw / Ka — гидролиз соли слабой кислоты.", "uk": "Kh = Kw / Ka — гідроліз солі слабкої кислоти.", "en": "Kh = Kw / Ka — hydrolysis of a salt of a weak acid."},
+      "detailed": {
+        "what": {"ru": "Находим константу гидролиза Kh соли, образованной слабой кислотой, по ионному произведению воды Kw и константе кислоты Ka.", "uk": "Знаходимо константу гідролізу Kh солі, утвореної слабкою кислотою, за іонним добутком води Kw і константою кислоти Ka.", "en": "Find the hydrolysis constant Kh of a salt of a weak acid from the water ion product Kw and the acid constant Ka."},
+        "why": {"ru": "Анион слабой кислоты гидролизуется: A⁻ + H2O ⇄ HA + OH⁻. Константа этого равновесия равна Kw / Ka.", "uk": "Аніон слабкої кислоти гідролізується: A⁻ + H2O ⇄ HA + OH⁻. Константа цієї рівноваги дорівнює Kw / Ka.", "en": "The weak-acid anion hydrolyses: A⁻ + H2O ⇄ HA + OH⁻. The equilibrium constant equals Kw / Ka."},
+        "formula": "Kh = Kw / Ka",
+        "substitution": "Kh = {Kw} / {Ka}",
+        "result": {"ru": "Константа гидролиза Kh = {result_value}.", "uk": "Константа гідролізу Kh = {result_value}.", "en": "The hydrolysis constant is Kh = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему константа гидролиза — это Kw/Ka.", "uk": "Чому константа гідролізу — це Kw/Ka.", "en": "Why the hydrolysis constant is Kw/Ka."},
+        "micro_steps": [
+          {"ru": "Умножим числитель и знаменатель выражения Kh = [HA]·[OH⁻]/[A⁻] на [H⁺].", "uk": "Помножимо чисельник і знаменник виразу Kh = [HA]·[OH⁻]/[A⁻] на [H⁺].", "en": "Multiply numerator and denominator of Kh = [HA]·[OH⁻]/[A⁻] by [H⁺]."},
+          {"ru": "Получим ([HA]/([H⁺]·[A⁻])) · ([H⁺]·[OH⁻]) = (1/Ka) · Kw.", "uk": "Отримаємо ([HA]/([H⁺]·[A⁻])) · ([H⁺]·[OH⁻]) = (1/Ka) · Kw.", "en": "We get ([HA]/([H⁺]·[A⁻])) · ([H⁺]·[OH⁻]) = (1/Ka) · Kw."},
+          {"ru": "Подставляем: Kh = {Kw} / {Ka} = {result_value}.", "uk": "Підставляємо: Kh = {Kw} / {Ka} = {result_value}.", "en": "Substitute: Kh = {Kw} / {Ka} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Чем слабее кислота (меньше Ka), тем сильнее гидролизуется её соль (больше Kh).", "uk": "Чим слабша кислота (менше Ka), тим сильніше гідролізується її сіль (більше Kh).", "en": "The weaker the acid (smaller Ka), the stronger the hydrolysis of its salt (larger Kh)."},
+        "why": {"ru": "Kw = 10⁻¹⁴ при 25 °C, поэтому Kh = 10⁻¹⁴/Ka: для Ka = 10⁻⁵ получаем Kh = 10⁻⁹.", "uk": "Kw = 10⁻¹⁴ за 25 °C, тому Kh = 10⁻¹⁴/Ka: для Ka = 10⁻⁵ отримуємо Kh = 10⁻⁹.", "en": "Kw = 10⁻¹⁴ at 25 °C, so Kh = 10⁻¹⁴/Ka: for Ka = 10⁻⁵ we get Kh = 10⁻⁹."},
+        "dimension": {"ru": "Kw и Ka безразмерны (концентрации в моль/л), поэтому и Kh безразмерна: [1].", "uk": "Kw і Ka безрозмірні (концентрації в моль/л), тому й Kh безрозмірна: [1].", "en": "Kw and Ka are dimensionless (concentrations in mol/L), so Kh is dimensionless too: [1]."},
+        "reverse": {"ru": "Наоборот: Ka = Kw / Kh.", "uk": "Навпаки: Ka = Kw / Kh.", "en": "Inverse: Ka = Kw / Kh."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.hydrolysis_degree",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Степень гидролиза", "uk": "Ступінь гідролізу", "en": "Degree of hydrolysis"},
+      "short": {"ru": "h = √(Kh / C) — для малой степени гидролиза.", "uk": "h = √(Kh / C) — для малого ступеня гідролізу.", "en": "h = √(Kh / C) — for a small degree of hydrolysis."},
+      "detailed": {
+        "what": {"ru": "Находим степень гидролиза h — долю гидролизованных ионов соли.", "uk": "Знаходимо ступінь гідролізу h — частку гідролізованих йонів солі.", "en": "Find the degree of hydrolysis h — the fraction of hydrolysed salt ions."},
+        "why": {"ru": "По аналогии с законом Оствальда h = √(Kh / C): константа гидролиза делится на концентрацию соли.", "uk": "За аналогією із законом Оствальда h = √(Kh / C): константа гідролізу ділиться на концентрацію солі.", "en": "By analogy with Ostwald's law h = √(Kh / C): the hydrolysis constant is divided by the salt concentration."},
+        "formula": "h = sqrt(Kh / C)",
+        "substitution": "h = sqrt({Kh} / {C})",
+        "result": {"ru": "Степень гидролиза h = {result_value}.", "uk": "Ступінь гідролізу h = {result_value}.", "en": "The degree of hydrolysis is h = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему корень из отношения.", "uk": "Чому корінь з відношення.", "en": "Why the square root of the ratio."},
+        "micro_steps": [
+          {"ru": "Запишем диссоциацию соли: ион A⁻ гидролизуется с константой Kh.", "uk": "Запишемо дисоціацію солі: йон A⁻ гідролізується з константою Kh.", "en": "Write the salt dissociation: ion A⁻ hydrolyses with constant Kh."},
+          {"ru": "Если h — доля гидролизованных ионов, то [HA] = [OH⁻] = h·C, а [A⁻] ≈ C; Kh = (h·C)² / C = h²·C, откуда h = √(Kh / C).", "uk": "Якщо h — частка гідролізованих йонів, то [HA] = [OH⁻] = h·C, а [A⁻] ≈ C; Kh = (h·C)² / C = h²·C, звідки h = √(Kh / C).", "en": "If h is the hydrolysed fraction, [HA] = [OH⁻] = h·C and [A⁻] ≈ C; Kh = (h·C)² / C = h²·C, hence h = √(Kh / C)."},
+          {"ru": "Подставляем: h = √({Kh} / {C}) = {result_value}.", "uk": "Підставляємо: h = √({Kh} / {C}) = {result_value}.", "en": "Substitute: h = √({Kh} / {C}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Степень гидролиза растёт при разбавлении: чем меньше концентрация соли C, тем больше h.", "uk": "Ступінь гідролізу зростає під час розбавлення: чим менша концентрація солі C, тим більше h.", "en": "The degree of hydrolysis grows on dilution: the lower the salt concentration C, the larger h."},
+        "why": {"ru": "Формула работает при h < 0,05; если гидролиз идёт сильно, нужно решать квадратное уравнение.", "uk": "Формула працює за h < 0,05; якщо гідроліз іде сильно, треба розв'язувати квадратне рівняння.", "en": "The formula works for h < 0.05; for strong hydrolysis solve the quadratic equation."},
+        "dimension": {"ru": "Kh и C безразмерны (концентрации в моль/л), h — безразмерная доля: [1].", "uk": "Kh і C безрозмірні (концентрації в моль/л), h — безрозмірна частка: [1].", "en": "Kh and C are dimensionless (concentrations in mol/L), h is a dimensionless fraction: [1]."},
+        "reverse": {"ru": "Наоборот: Kh = h²·C, C = Kh / h².", "uk": "Навпаки: Kh = h²·C, C = Kh / h².", "en": "Inverse: Kh = h²·C, C = Kh / h²."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.buffer_ph",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "pH буферной смеси", "uk": "pH буферної суміші", "en": "pH of a buffer mixture"},
+      "short": {"ru": "pH = pKa + log10(c_salt / c_acid) — уравнение Гендерсона — Хассельбаха.", "uk": "pH = pKa + log10(c_salt / c_acid) — рівняння Гендерсона — Хассельбаха.", "en": "pH = pKa + log10(c_salt / c_acid) — the Henderson–Hasselbalch equation."},
+      "detailed": {
+        "what": {"ru": "Находим pH буферной смеси слабой кислоты и её соли по показателю константы кислоты pKa и концентрациям компонентов.", "uk": "Знаходимо pH буферної суміші слабкої кислоти та її солі за показником константи кислоти pKa і концентраціями компонентів.", "en": "Find the pH of a weak acid/salt buffer from the acid pKa and the component concentrations."},
+        "why": {"ru": "Из выражения для Ka = c_H · c_salt / c_acid следует c_H = Ka · c_acid / c_salt; логарифмируя, получаем pH = pKa + log10(c_salt / c_acid).", "uk": "Із виразу для Ka = c_H · c_salt / c_acid випливає c_H = Ka · c_acid / c_salt; логарифмуючи, отримуємо pH = pKa + log10(c_salt / c_acid).", "en": "From Ka = c_H · c_salt / c_acid we get c_H = Ka · c_acid / c_salt; taking logs yields pH = pKa + log10(c_salt / c_acid)."},
+        "formula": "pH = pKa + log10(c_salt / c_acid)",
+        "substitution": "pH = {pKa} + log10({c_salt} / {c_acid})",
+        "result": {"ru": "Водородный показатель pH = {result_value}.", "uk": "Водневий показник pH = {result_value}.", "en": "The hydrogen index is pH = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как буфер удерживает pH.", "uk": "Як буфер утримує pH.", "en": "How a buffer holds pH."},
+        "micro_steps": [
+          {"ru": "Буфер — слабая кислота HA и её соль с анионом A⁻.", "uk": "Буфер — слабка кислота HA та її сіль з аніоном A⁻.", "en": "A buffer is a weak acid HA and its salt with anion A⁻."},
+          {"ru": "При равных концентрациях c_salt = c_acid: pH = pKa. Добавка кислоты или щёлочи смещает отношение, но pH меняется слабо.", "uk": "За рівних концентрацій c_salt = c_acid: pH = pKa. Додавання кислоти чи лугу зміщує відношення, але pH змінюється слабко.", "en": "At equal concentrations c_salt = c_acid: pH = pKa. Adding acid or base shifts the ratio, yet pH changes only slightly."},
+          {"ru": "Подставляем: pH = {pKa} + log10({c_salt} / {c_acid}) = {result_value}.", "uk": "Підставляємо: pH = {pKa} + log10({c_salt} / {c_acid}) = {result_value}.", "en": "Substitute: pH = {pKa} + log10({c_salt} / {c_acid}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Буферная смесь сопротивляется изменению pH: при равных концентрациях кислоты и соли её pH равен pKa кислоты.", "uk": "Буферна суміш чинить опір зміні pH: за рівних концентрацій кислоти й солі її pH дорівнює pKa кислоти.", "en": "A buffer resists pH change: with equal acid and salt concentrations its pH equals the acid pKa."},
+        "why": {"ru": "Формула выведена из константы диссоциации слабой кислоты; она точна для разбавленных буферов, где концентрации достаточно больше Ka.", "uk": "Формула виведена з константи дисоціації слабкої кислоти; вона точна для розбавлених буферів, де концентрації достатньо більші за Ka.", "en": "The formula follows from the weak acid dissociation constant; it is accurate for dilute buffers where concentrations are well above Ka."},
+        "dimension": {"ru": "Отношение c_salt/c_acid безразмерное, pKa и pH — показатели: [1].", "uk": "Відношення c_salt/c_acid безрозмірне, pKa і pH — показники: [1].", "en": "The ratio c_salt/c_acid is dimensionless; pKa and pH are indices: [1]."},
+        "reverse": {"ru": "Наоборот: c_salt = c_acid · 10^(pH − pKa).", "uk": "Навпаки: c_salt = c_acid · 10^(pH − pKa).", "en": "Inverse: c_salt = c_acid · 10^(pH − pKa)."}
+      }
+    },
+    {
+      "key": "chemistry.acids_bases.neutralization_volume",
+      "domain": "chemistry",
+      "topic": "acids_bases",
+      "title": {"ru": "Объём основания для нейтрализации кислоты", "uk": "Об'єм основи для нейтралізації кислоти", "en": "Base volume for acid neutralization"},
+      "short": {"ru": "V_base = c_acid · V_acid · z_acid / (c_base · z_base).", "uk": "V_base = c_acid · V_acid · z_acid / (c_base · z_base).", "en": "V_base = c_acid · V_acid · z_acid / (c_base · z_base)."},
+      "detailed": {
+        "what": {"ru": "Находим объём раствора основания, необходимый для полной нейтрализации кислоты.", "uk": "Знаходимо об'єм розчину основи, потрібний для повної нейтралізації кислоти.", "en": "Find the base solution volume needed to fully neutralize an acid."},
+        "why": {"ru": "В точке нейтрализации числа эквивалентов кислоты и основания равны: c_acid·V_acid·z_acid = c_base·V_base·z_base.", "uk": "У точці нейтралізації числа еквівалентів кислоти й основи рівні: c_acid·V_acid·z_acid = c_base·V_base·z_base.", "en": "At the equivalence point the equivalent amounts of acid and base are equal: c_acid·V_acid·z_acid = c_base·V_base·z_base."},
+        "formula": "V_base = c_acid * V_acid * z_acid / (c_base * z_base)",
+        "substitution": "V_base = {c_acid} * {V_acid} * {z_acid} / ({c_base} * {z_base})",
+        "result": {"ru": "Объём основания V_base = {result_value}.", "uk": "Об'єм основи V_base = {result_value}.", "en": "The base volume is V_base = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему учитывают эквиваленты z.", "uk": "Чому враховують еквіваленти z.", "en": "Why the equivalent factors z matter."},
+        "micro_steps": [
+          {"ru": "Одна молекула кислоты может отдать z_acid протонов, одна молекула основания — принять z_base протонов.", "uk": "Одна молекула кислоти може віддати z_acid протонів, одна молекула основи — прийняти z_base протонів.", "en": "One acid molecule can donate z_acid protons and one base molecule accept z_base protons."},
+          {"ru": "Поэтому приравнивают число эквивалентов: c_acid·V_acid·z_acid = c_base·V_base·z_base.", "uk": "Тому прирівнюють число еквівалентів: c_acid·V_acid·z_acid = c_base·V_base·z_base.", "en": "So we equate equivalent amounts: c_acid·V_acid·z_acid = c_base·V_base·z_base."},
+          {"ru": "Выражаем V_base: V_base = {c_acid} * {V_acid} * {z_acid} / ({c_base} * {z_base}) = {result_value}.", "uk": "Виражаємо V_base: V_base = {c_acid} * {V_acid} * {z_acid} / ({c_base} * {z_base}) = {result_value}.", "en": "Solve for V_base: V_base = {c_acid} * {V_acid} * {z_acid} / ({c_base} * {z_base}) = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Кислоту и основание смешивают в таких объёмах, чтобы количество эквивалентов совпало. Для одноосновной кислоты и однокислотного основания z = 1: c_acid·V_acid = c_base·V_base.", "uk": "Кислоту й основу змішують у таких об'ємах, щоб кількість еквівалентів збіглася. Для одноосновної кислоти й однокислотної основи z = 1: c_acid·V_acid = c_base·V_base.", "en": "Acid and base are mixed so that the equivalent amounts match. For a monobasic acid and monoacidic base z = 1: c_acid·V_acid = c_base·V_base."},
+        "why": {"ru": "Это обычная задача «сколько нужно титранта»: при титровании точка эквивалентности определяется индикатором.", "uk": "Це звичайна задача «скільки потрібно титранту»: під час титрування точку еквівалентності визначає індикатор.", "en": "This is the usual titrant volume problem: during titration the equivalence point is shown by an indicator."},
+        "dimension": {"ru": "c·V — моли эквивалентов (моль/л · м³ = 1000 моль, но единицы сокращаются), z безразмерно, V_base — длина³: [length^3].", "uk": "c·V — моли еквівалентів, z безрозмірно, V_base — довжина³: [length^3].", "en": "c·V gives equivalent moles, z is dimensionless, V_base is a volume: [length^3]."},
+        "reverse": {"ru": "Наоборот: c_base = c_acid·V_acid·z_acid / (V_base·z_base).", "uk": "Навпаки: c_base = c_acid·V_acid·z_acid / (V_base·z_base).", "en": "Inverse: c_base = c_acid·V_acid·z_acid / (V_base·z_base)."}
+      }
     }
   ]
 }

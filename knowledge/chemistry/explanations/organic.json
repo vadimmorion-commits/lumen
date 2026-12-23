@@ -29,6 +29,342 @@
           { "ru": "Итого на 1 моль углеводорода: x + y/4 моль O2. Подставляем: {substitution}.", "uk": "Разом на 1 моль вуглеводню: x + y/4 моль O2. Підставляємо: {substitution}.", "en": "Total per 1 mole of hydrocarbon: x + y/4 mol O2. Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "chemistry.organic.alkane_hydrogen",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Общая формула алканов CnH2n+2", "uk": "Загальна формула алканів CnH2n+2", "en": "General formula of alkanes CnH2n+2"},
+      "short": {"ru": "Число атомов водорода в алкане: H = 2n + 2.", "uk": "Число атомів водню в алкані: H = 2n + 2.", "en": "Number of hydrogen atoms in an alkane: H = 2n + 2."},
+      "detailed": {
+        "what": {"ru": "Находим число атомов водорода H по числу атомов углерода n в молекуле алкана.", "uk": "Знаходимо число атомів водню H за числом атомів вуглецю n у молекулі алкану.", "en": "Find the number of hydrogen atoms H from the number of carbon atoms n in the alkane molecule."},
+        "why": {"ru": "Алканы — предельные углеводороды: все связи одинарные, каждый атом углерода образует четыре связи, поэтому на n атомов C приходится 2n + 2 атомов H.", "uk": "Алкани — граничні вуглеводні: усі зв'язки одинарні, кожен атом вуглецю утворює чотири зв'язки, тому на n атомів C припадає 2n + 2 атомів H.", "en": "Alkanes are saturated hydrocarbons: all bonds are single and each carbon forms four bonds, so n carbon atoms carry 2n + 2 hydrogen atoms."},
+        "formula": "H = 2 * n_alkane + 2",
+        "substitution": "H = 2 * {n_alkane} + 2",
+        "result": {"ru": "Число атомов водорода H = {result_value}.", "uk": "Число атомів водню H = {result_value}.", "en": "The number of hydrogen atoms is H = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему у алкана 2n + 2 атомов водорода.", "uk": "Чому в алкану 2n + 2 атомів водню.", "en": "Why an alkane has 2n + 2 hydrogen atoms."},
+        "micro_steps": [
+          {"ru": "Углеродный скелет алкана — цепь из n_alkane атомов: внутри цепи n_alkane − 1 связей C–C.", "uk": "Вуглецевий скелет алкану — ланцюг із n_alkane атомів: усередині ланцюга n_alkane − 1 зв'язків C–C.", "en": "The carbon skeleton is a chain of n_alkane atoms with n_alkane − 1 C–C bonds inside it."},
+          {"ru": "У каждого атома C четыре валентные связи: 2(n_alkane − 1) заняты связями C–C, остаётся 4n_alkane − 2(n_alkane − 1) = 2n_alkane + 2 связей C–H.", "uk": "Кожен атом C має чотири валентні зв'язки: 2(n_alkane − 1) зайняті зв'язками C–C, лишається 4n_alkane − 2(n_alkane − 1) = 2n_alkane + 2 зв'язків C–H.", "en": "Each carbon has four valences: 2(n_alkane − 1) are used by C–C bonds, leaving 4n_alkane − 2(n_alkane − 1) = 2n_alkane + 2 C–H bonds."},
+          {"ru": "Подставляем n_alkane = {n_alkane}: H = 2 * {n_alkane} + 2 = {result_value}.", "uk": "Підставляємо n_alkane = {n_alkane}: H = 2 * {n_alkane} + 2 = {result_value}.", "en": "Substitute n_alkane = {n_alkane}: H = 2 * {n_alkane} + 2 = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Алкан — «предельный» углеводород, где все связи одинарные. На n атомов углерода водорода всегда 2n + 2: метан CH4 (n = 1), этан C2H6 (n = 2), пропан C3H8 (n = 3).", "uk": "Алкан — «граничний» вуглеводень, де всі зв'язки одинарні. На n атомів вуглецю водню завжди 2n + 2: метан CH4 (n = 1), етан C2H6 (n = 2), пропан C3H8 (n = 3).", "en": "An alkane is a saturated hydrocarbon with only single bonds. For n carbons there are always 2n + 2 hydrogens: methane CH4 (n = 1), ethane C2H6 (n = 2), propane C3H8 (n = 3)."},
+        "why": {"ru": "Каждый атом углерода четырёхвалентен: связи C–C «съедают» по валентности у соседей, а на концах цепи остаётся по лишнему месту для водорода — отсюда +2.", "uk": "Кожен атом вуглецю чотиривалентний: зв'язки C–C «з'їдають» по валентності в сусідів, а на кінцях ланцюга лишається по зайвому місцю для водню — звідси +2.", "en": "Each carbon is tetravalent: C–C bonds take one valence from each neighbour, and the chain ends have an extra free place for hydrogen — hence +2."},
+        "dimension": {"ru": "H и n_alkane — счётчики атомов, безразмерные целые числа: [1].", "uk": "H і n_alkane — лічильники атомів, безрозмірні цілі числа: [1].", "en": "H and n_alkane are atom counts, dimensionless integers: [1]."},
+        "reverse": {"ru": "Обратная задача: n_alkane = (H − 2) / 2.", "uk": "Обернена задача: n_alkane = (H − 2) / 2.", "en": "Inverse problem: n_alkane = (H − 2) / 2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.alkene_hydrogen",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Общая формула алкенов CnH2n", "uk": "Загальна формула алкенів CnH2n", "en": "General formula of alkenes CnH2n"},
+      "short": {"ru": "Число атомов водорода в алкене: H = 2n.", "uk": "Число атомів водню в алкені: H = 2n.", "en": "Number of hydrogen atoms in an alkene: H = 2n."},
+      "detailed": {
+        "what": {"ru": "Находим число атомов водорода H по числу атомов углерода n в молекуле алкена.", "uk": "Знаходимо число атомів водню H за числом атомів вуглецю n у молекулі алкену.", "en": "Find the number of hydrogen atoms H from the number of carbon atoms n in the alkene molecule."},
+        "why": {"ru": "Двойная связь C=C отнимает у алкана два атома водорода, поэтому общая формула алкенов CnH2n.", "uk": "Подвійний зв'язок C=C забирає в алкану два атоми водню, тому загальна формула алкенів CnH2n.", "en": "A C=C double bond removes two hydrogens from an alkane, so the general formula of alkenes is CnH2n."},
+        "formula": "H = 2 * n_alkene",
+        "substitution": "H = 2 * {n_alkene}",
+        "result": {"ru": "Число атомов водорода H = {result_value}.", "uk": "Число атомів водню H = {result_value}.", "en": "The number of hydrogen atoms is H = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему у алкена 2n атомов водорода.", "uk": "Чому в алкені 2n атомів водню.", "en": "Why an alkene has 2n hydrogen atoms."},
+        "micro_steps": [
+          {"ru": "Сравним с алканом: у него H = 2n + 2.", "uk": "Порівняємо з алканом: у нього H = 2n + 2.", "en": "Compare with an alkane: it has H = 2n + 2."},
+          {"ru": "Двойная связь C=C — это две связи между двумя атомами углерода, она занимает на одну валентность каждого больше, чем одинарная. Два места для водорода освобождаются.", "uk": "Подвійний зв'язок C=C — це два зв'язки між двома атомами вуглецю, він займає на одну валентність кожного більше, ніж одинарний. Два місця для водню звільняються.", "en": "A C=C double bond uses one extra valence on each of two carbons compared with a single bond. Two hydrogen places are lost."},
+          {"ru": "Подставляем n_alkene = {n_alkene}: H = 2 * {n_alkene} = {result_value}.", "uk": "Підставляємо n_alkene = {n_alkene}: H = 2 * {n_alkene} = {result_value}.", "en": "Substitute n_alkene = {n_alkene}: H = 2 * {n_alkene} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Алкен содержит одну двойную связь C=C и имеет на два атома водорода меньше, чем алкан. Формула CnH2n: этилен C2H4, пропилен C3H6.", "uk": "Алкен містить один подвійний зв'язок C=C і має на два атоми водню менше, ніж алкан. Формула CnH2n: етилен C2H4, пропілен C3H6.", "en": "An alkene has one C=C double bond and two hydrogens fewer than an alkane. Formula CnH2n: ethylene C2H4, propylene C3H6."},
+        "why": {"ru": "Двойная связь «жёстче» одинарной: два атома углерода делят четыре электрона и уже не могут удержать по два атома водорода каждый.", "uk": "Подвійний зв'язок «жорсткіший» за одинарний: два атоми вуглецю ділять чотири електрони й уже не можуть утримати по два атоми водню кожен.", "en": "The double bond is tighter: two carbons share four electrons and can no longer hold two hydrogens each."},
+        "dimension": {"ru": "H и n_alkene — безразмерные счётчики атомов: [1].", "uk": "H і n_alkene — безрозмірні лічильники атомів: [1].", "en": "H and n_alkene are dimensionless atom counts: [1]."},
+        "reverse": {"ru": "Наоборот: n_alkene = H / 2.", "uk": "Навпаки: n_alkene = H / 2.", "en": "Inverse: n_alkene = H / 2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.alkyne_hydrogen",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Общая формула алкинов CnH2n−2", "uk": "Загальна формула алкінів CnH2n−2", "en": "General formula of alkynes CnH2n−2"},
+      "short": {"ru": "Число атомов водорода в алкине: H = 2n − 2.", "uk": "Число атомів водню в алкіні: H = 2n − 2.", "en": "Number of hydrogen atoms in an alkyne: H = 2n − 2."},
+      "detailed": {
+        "what": {"ru": "Находим число атомов водорода H по числу атомов углерода n в молекуле алкина.", "uk": "Знаходимо число атомів водню H за числом атомів вуглецю n у молекулі алкіну.", "en": "Find the number of hydrogen atoms H from the number of carbon atoms n in the alkyne molecule."},
+        "why": {"ru": "Тройная связь C≡C отнимает у алкана четыре атома водорода, поэтому общая формула алкинов CnH2n−2.", "uk": "Потрійний зв'язок C≡C забирає в алкану чотири атоми водню, тому загальна формула алкінів CnH2n−2.", "en": "A C≡C triple bond removes four hydrogens from an alkane, so the general formula of alkynes is CnH2n−2."},
+        "formula": "H = 2 * n_alkyne - 2",
+        "substitution": "H = 2 * {n_alkyne} - 2",
+        "result": {"ru": "Число атомов водорода H = {result_value}.", "uk": "Число атомів водню H = {result_value}.", "en": "The number of hydrogen atoms is H = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему у алкина 2n − 2 атомов водорода.", "uk": "Чому в алкіні 2n − 2 атомів водню.", "en": "Why an alkyne has 2n − 2 hydrogen atoms."},
+        "micro_steps": [
+          {"ru": "Сравним с алканом: у него H = 2n + 2.", "uk": "Порівняємо з алканом: у нього H = 2n + 2.", "en": "Compare with an alkane: it has H = 2n + 2."},
+          {"ru": "Тройная связь C≡C — это три связи между двумя атомами углерода, она занимает на две валентности каждого больше, чем одинарная. Четыре места для водорода теряются.", "uk": "Потрійний зв'язок C≡C — це три зв'язки між двома атомами вуглецю, він займає на дві валентності кожного більше, ніж одинарний. Чотири місця для водню губляться.", "en": "A C≡C triple bond uses two extra valences on each of two carbons compared with a single bond. Four hydrogen places are lost."},
+          {"ru": "Подставляем n_alkyne = {n_alkyne}: H = 2 * {n_alkyne} − 2 = {result_value}.", "uk": "Підставляємо n_alkyne = {n_alkyne}: H = 2 * {n_alkyne} − 2 = {result_value}.", "en": "Substitute n_alkyne = {n_alkyne}: H = 2 * {n_alkyne} − 2 = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Алкин содержит одну тройную связь C≡C и имеет на четыре атома водорода меньше, чем алкан. Формула CnH2n−2: ацетилен C2H2, пропин C3H4.", "uk": "Алкін містить один потрійний зв'язок C≡C і має на чотири атоми водню менше, ніж алкан. Формула CnH2n−2: ацетилен C2H2, пропін C3H4.", "en": "An alkyne has one C≡C triple bond and four hydrogens fewer than an alkane. Formula CnH2n−2: acetylene C2H2, propyne C3H4."},
+        "why": {"ru": "Тройная связь — это одна σ- и две π-связи; она забирает у двух атомов углерода по две валентности, и водорода остаётся меньше.", "uk": "Потрійний зв'язок — це одна σ- і дві π-зв'язки; він забирає у двох атомів вуглецю по дві валентності, і водню лишається менше.", "en": "A triple bond is one σ and two π bonds; it takes two valences from each of two carbons, leaving fewer hydrogens."},
+        "dimension": {"ru": "H и n_alkyne — безразмерные счётчики атомов: [1].", "uk": "H і n_alkyne — безрозмірні лічильники атомів: [1].", "en": "H and n_alkyne are dimensionless atom counts: [1]."},
+        "reverse": {"ru": "Наоборот: n_alkyne = (H + 2) / 2.", "uk": "Навпаки: n_alkyne = (H + 2) / 2.", "en": "Inverse: n_alkyne = (H + 2) / 2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.arene_hydrogen",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Общая формула аренов CnH2n−6", "uk": "Загальна формула аренів CnH2n−6", "en": "General formula of arenes CnH2n−6"},
+      "short": {"ru": "Число атомов водорода в арене: H = 2n − 6.", "uk": "Число атомів водню в арені: H = 2n − 6.", "en": "Number of hydrogen atoms in an arene: H = 2n − 6."},
+      "detailed": {
+        "what": {"ru": "Находим число атомов водорода H по числу атомов углерода n в молекуле арена (с одним бензольным кольцом).", "uk": "Знаходимо число атомів водню H за числом атомів вуглецю n у молекулі арену (з одним бензольним кільцем).", "en": "Find the number of hydrogen atoms H from the number of carbon atoms n in an arene molecule (one benzene ring)."},
+        "why": {"ru": "Бензольное кольцо из шести атомов углерода содержит три двойные связи, поэтому арены с одним кольцом имеют формулу CnH2n−6.", "uk": "Бензольне кільце з шести атомів вуглецю містить три подвійні зв'язки, тому арени з одним кільцем мають формулу CnH2n−6.", "en": "A benzene ring of six carbons contains three double bonds, so arenes with one ring have the formula CnH2n−6."},
+        "formula": "H = 2 * n_arene - 6",
+        "substitution": "H = 2 * {n_arene} - 6",
+        "result": {"ru": "Число атомов водорода H = {result_value}.", "uk": "Число атомів водню H = {result_value}.", "en": "The number of hydrogen atoms is H = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда −6 в формуле аренов.", "uk": "Звідки −6 у формулі аренів.", "en": "Where the −6 in the arene formula comes from."},
+        "micro_steps": [
+          {"ru": "Бензольное кольцо C6H6 — это шесть атомов углерода в цикле с тремя двойными связями.", "uk": "Бензольне кільце C6H6 — це шість атомів вуглецю в циклі з трьома подвійними зв'язками.", "en": "The benzene ring C6H6 is six carbons in a cycle with three double bonds."},
+          {"ru": "Три двойные связи отнимают 6 атомов водорода у алкана с тем же числом углеродов, а замыкание цикла — ещё 2: H = (2n + 2) − 6 − 2 = 2n − 6.", "uk": "Три подвійні зв'язки забирають 6 атомів водню в алкану з тим самим числом вуглеців, а замикання циклу — ще 2: H = (2n + 2) − 6 − 2 = 2n − 6.", "en": "Three double bonds take 6 hydrogens from the alkane with the same carbon number, and ring closure takes 2 more: H = (2n + 2) − 6 − 2 = 2n − 6."},
+          {"ru": "Подставляем n_arene = {n_arene}: H = 2 * {n_arene} − 6 = {result_value}.", "uk": "Підставляємо n_arene = {n_arene}: H = 2 * {n_arene} − 6 = {result_value}.", "en": "Substitute n_arene = {n_arene}: H = 2 * {n_arene} − 6 = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Арены — углеводороды с бензольным кольцом. Для одного кольца формула CnH2n−6: бензол C6H6, толуол C7H8.", "uk": "Арени — вуглеводні з бензольним кільцем. Для одного кільця формула CnH2n−6: бензол C6H6, толуол C7H8.", "en": "Arenes are hydrocarbons with a benzene ring. For one ring the formula is CnH2n−6: benzene C6H6, toluene C7H8."},
+        "why": {"ru": "Шесть атомов углерода кольца уже связаны тремя двойными связями и циклом, поэтому водорода у них меньше, чем у обычного алкана, на 8 (для бензола: 2·6 + 2 = 14 у алкана, у бензола 6).", "uk": "Шість атомів вуглецю кільця вже зв'язані трьома подвійними зв'язками й циклом, тому водню в них менше, ніж у звичайного алкану, на 8 (для бензолу: 2·6 + 2 = 14 в алкану, у бензолу 6).", "en": "The six ring carbons are tied by three double bonds and the cycle, so they carry 8 hydrogens fewer than an acyclic alkane (benzene: 2·6 + 2 = 14 vs 6)."},
+        "dimension": {"ru": "H и n_arene — безразмерные счётчики атомов: [1].", "uk": "H і n_arene — безрозмірні лічильники атомів: [1].", "en": "H and n_arene are dimensionless atom counts: [1]."},
+        "reverse": {"ru": "Наоборот: n_arene = (H + 6) / 2.", "uk": "Навпаки: n_arene = (H + 6) / 2.", "en": "Inverse: n_arene = (H + 6) / 2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.vapor_density_molar_mass",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Молярная масса по плотности паров", "uk": "Молярна маса за густиною парів", "en": "Molar mass from vapour density"},
+      "short": {"ru": "Молярная масса газа: M = D * M_ref.", "uk": "Молярна маса газу: M = D * M_ref.", "en": "Molar mass of a gas: M = D * M_ref."},
+      "detailed": {
+        "what": {"ru": "Находим молярную массу M вещества по его относительной плотности паров D и молярной массе газа сравнения M_ref.", "uk": "Знаходимо молярну масу M речовини за її відносною густиною парів D і молярною масою газу порівняння M_ref.", "en": "Find the molar mass M from the relative vapour density D and the molar mass of the reference gas M_ref."},
+        "why": {"ru": "При одинаковых условиях плотности газов пропорциональны их молярным массам: D = M / M_ref, отсюда M = D * M_ref.", "uk": "За однакових умов густини газів пропорційні їхнім молярним масам: D = M / M_ref, звідси M = D * M_ref.", "en": "At equal conditions gas densities are proportional to molar masses: D = M / M_ref, hence M = D * M_ref."},
+        "formula": "M = D * M_ref",
+        "substitution": "M = {D} * {M_ref}",
+        "result": {"ru": "Молярная масса M = {result_value}.", "uk": "Молярна маса M = {result_value}.", "en": "The molar mass is M = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему плотность даёт молярную массу.", "uk": "Чому густина дає молярну масу.", "en": "Why density gives the molar mass."},
+        "micro_steps": [
+          {"ru": "По закону Авогадро равные объёмы газов при одинаковых условиях содержат одинаковое число молекул.", "uk": "За законом Авогадро рівні об'єми газів за однакових умов містять однакове число молекул.", "en": "By Avogadro's law equal volumes of gases at the same conditions contain equal numbers of molecules."},
+          {"ru": "Значит, массы равных объёмов относятся как молярные массы: D = M / M_ref.", "uk": "Отже, маси рівних об'ємів відносяться як молярні маси: D = M / M_ref.", "en": "So masses of equal volumes relate as molar masses: D = M / M_ref."},
+          {"ru": "Выражаем M: M = D * M_ref = {D} * {M_ref} = {result_value}.", "uk": "Виражаємо M: M = D * M_ref = {D} * {M_ref} = {result_value}.", "en": "Solve for M: M = D * M_ref = {D} * {M_ref} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Относительная плотность показывает, во сколько раз газ тяжелее газа сравнения — обычно водорода (M = 2 г/моль) или воздуха (M ≈ 29 г/моль). Умножаем D на молярную массу сравнения и получаем молярную массу газа.", "uk": "Відносна густина показує, у скільки разів газ важчий за газ порівняння — зазвичай водень (M = 2 г/моль) або повітря (M ≈ 29 г/моль). Множимо D на молярну масу порівняння й отримуємо молярну масу газу.", "en": "Relative density shows how many times heavier the gas is than the reference gas — usually hydrogen (M = 2 g/mol) or air (M ≈ 29 g/mol). Multiply D by the reference molar mass to get the gas molar mass."},
+        "why": {"ru": "Один моль любого газа занимает одинаковый объём (22,4 л при н. у.), поэтому плотность определяется только молярной массой.", "uk": "Один моль будь-якого газу займає однаковий об'єм (22,4 л за н. у.), тому густина визначається лише молярною масою.", "en": "One mole of any gas occupies the same volume (22.4 L at STP), so density is set only by molar mass."},
+        "dimension": {"ru": "D — безразмерное, поэтому [M] = [1] · [M_ref] = [mass/amount] — г/моль или кг/моль.", "uk": "D — безрозмірне, тому [M] = [1] · [M_ref] = [mass/amount] — г/моль або кг/моль.", "en": "D is dimensionless, so [M] = [1] · [M_ref] = [mass/amount] — g/mol or kg/mol."},
+        "reverse": {"ru": "Наоборот: D = M / M_ref — относительная плотность по известной молярной массе.", "uk": "Навпаки: D = M / M_ref — відносна густина за відомою молярною масою.", "en": "Inverse: D = M / M_ref — relative density from a known molar mass."}
+      }
+    },
+    {
+      "key": "chemistry.organic.mass_fraction_element",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Массовая доля элемента в веществе", "uk": "Масова частка елемента в речовині", "en": "Mass fraction of an element in a substance"},
+      "short": {"ru": "Массовая доля элемента: w = n * A_r * 100 / M.", "uk": "Масова частка елемента: w = n * A_r * 100 / M.", "en": "Element mass fraction: w = n * A_r * 100 / M."},
+      "detailed": {
+        "what": {"ru": "Находим массовую долю элемента w: число его атомов n умножаем на относительную атомную массу A_r и делим на молярную массу вещества M.", "uk": "Знаходимо масову частку елемента w: число його атомів n множимо на відносну атомну масу A_r і ділимо на молярну масу речовини M.", "en": "Find the element mass fraction w: multiply its atom count n by the relative atomic mass A_r and divide by the molar mass M."},
+        "why": {"ru": "Масса атомов элемента в одном моле вещества равна n * A_r, а масса всего моля равна M; их отношение — массовая доля.", "uk": "Маса атомів елемента в одному молі речовини дорівнює n * A_r, а маса всього моля дорівнює M; їхнє відношення — масова частка.", "en": "The mass of the element's atoms in one mole is n * A_r and the whole mole weighs M; their ratio is the mass fraction."},
+        "formula": "w = n * A_r * 100 / M",
+        "substitution": "w = {n} * {A_r} * 100 / {M}",
+        "result": {"ru": "Массовая доля w = {result_value} %.", "uk": "Масова частка w = {result_value} %.", "en": "The mass fraction is w = {result_value} %."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём расчёт массовой доли по шагам.", "uk": "Розберемо розрахунок масової частки крок за кроком.", "en": "Let us go through the mass fraction calculation step by step."},
+        "micro_steps": [
+          {"ru": "Масса атомов элемента в формульной единице: n * A_r.", "uk": "Маса атомів елемента у формульній одиниці: n * A_r.", "en": "Mass of the element's atoms in a formula unit: n * A_r."},
+          {"ru": "Масса формульной единицы вещества — молярная масса M.", "uk": "Маса формульної одиниці речовини — молярна маса M.", "en": "Mass of a formula unit of the substance is its molar mass M."},
+          {"ru": "w = n * A_r * 100 / M = {n} * {A_r} * 100 / {M} = {result_value} %.", "uk": "w = n * A_r * 100 / M = {n} * {A_r} * 100 / {M} = {result_value} %.", "en": "w = n * A_r * 100 / M = {n} * {A_r} * 100 / {M} = {result_value} %."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Делим массу атомов нужного элемента в молекуле на массу всей молекулы и умножаем на 100 %.", "uk": "Ділимо масу атомів потрібного елемента в молекулі на масу всієї молекули й множимо на 100 %.", "en": "Divide the mass of the element's atoms in the molecule by the whole molecule mass and multiply by 100 %."},
+        "why": {"ru": "Так проверяют состав вещества: например, в воде H2O на водород приходится 2·1 / 18 ≈ 11 % массы.", "uk": "Так перевіряють склад речовини: наприклад, у воді H2O на водень припадає 2·1 / 18 ≈ 11 % маси.", "en": "This is how composition is checked: for water H2O, hydrogen accounts for 2·1 / 18 ≈ 11 % of the mass."},
+        "dimension": {"ru": "g/mol · 100 / (g/mol) = [1], то есть проценты — безразмерная величина.", "uk": "г/моль · 100 / (г/моль) = [1], тобто відсотки — безрозмірна величина.", "en": "g/mol · 100 / (g/mol) = [1], so percent is dimensionless."},
+        "reverse": {"ru": "Наоборот: M = n * A_r * 100 / w.", "uk": "Навпаки: M = n * A_r * 100 / w.", "en": "Inverse: M = n * A_r * 100 / w."}
+      }
+    },
+    {
+      "key": "chemistry.organic.hydrogenation_alkyne_full",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Полное гидрирование алкина", "uk": "Повне гідрування алкіну", "en": "Complete hydrogenation of an alkyne"},
+      "short": {"ru": "На 1 моль алкина нужно 2 моль H2: n_H2 = 2 * n_alkyne.", "uk": "На 1 моль алкіну потрібно 2 моль H2: n_H2 = 2 * n_alkyne.", "en": "One mole of alkyne needs 2 mol H2: n_H2 = 2 * n_alkyne."},
+      "detailed": {
+        "what": {"ru": "Находим количество водорода n_H2 для полного гидрирования алкина: n_H2 = 2 * n_alkyne.", "uk": "Знаходимо кількість водню n_H2 для повного гідрування алкіну: n_H2 = 2 * n_alkyne.", "en": "Find the amount of hydrogen n_H2 for complete hydrogenation of an alkyne: n_H2 = 2 * n_alkyne."},
+        "why": {"ru": "Тройная связь C≡C присоединяет две молекулы H2, превращаясь в одинарную: HC≡CH + 2H2 → H3C–CH3.", "uk": "Потрійний зв'язок C≡C приєднує дві молекули H2, перетворюючись на одинарний: HC≡CH + 2H2 → H3C–CH3.", "en": "A C≡C triple bond adds two H2 molecules and becomes single: HC≡CH + 2H2 → H3C–CH3."},
+        "formula": "n_H2 = 2 * n_alkyne",
+        "substitution": "n_H2 = 2 * {n_alkyne}",
+        "result": {"ru": "Количество водорода n_H2 = {result_value}.", "uk": "Кількість водню n_H2 = {result_value}.", "en": "The amount of hydrogen is n_H2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему нужно именно две молекулы H2.", "uk": "Чому потрібні саме дві молекули H2.", "en": "Why exactly two H2 molecules are needed."},
+        "micro_steps": [
+          {"ru": "Алкин содержит одну тройную связь C≡C.", "uk": "Алкін містить один потрійний зв'язок C≡C.", "en": "An alkyne contains one C≡C triple bond."},
+          {"ru": "Полное гидрирование превращает тройную связь в одинарную: сначала алкин → алкен (1 H2), затем алкен → алкан (ещё 1 H2).", "uk": "Повне гідрування перетворює потрійний зв'язок на одинарний: спочатку алкін → алкен (1 H2), потім алкен → алкан (ще 1 H2).", "en": "Complete hydrogenation turns the triple bond into a single one: alkyne → alkene (1 H2), then alkene → alkane (one more H2)."},
+          {"ru": "n_H2 = 2 * n_alkyne = 2 * {n_alkyne} = {result_value}.", "uk": "n_H2 = 2 * n_alkyne = 2 * {n_alkyne} = {result_value}.", "en": "n_H2 = 2 * n_alkyne = 2 * {n_alkyne} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Чтобы алкин стал алканом, нужно две молекулы водорода на каждую молекулу алкина.", "uk": "Щоб алкін став алканом, потрібні дві молекули водню на кожну молекулу алкіну.", "en": "For an alkyne to become an alkane, two hydrogen molecules are needed per alkyne molecule."},
+        "why": {"ru": "Одна молекула H2 насыщает одну π-связь, а у тройной связи их две.", "uk": "Одна молекула H2 насичує одну π-зв'язок, а в потрійного зв'язку їх дві.", "en": "One H2 molecule saturates one π bond, and a triple bond has two of them."},
+        "dimension": {"ru": "[amount] = [1] · [amount] — обе величины в молях.", "uk": "[amount] = [1] · [amount] — обидві величини в молях.", "en": "[amount] = [1] · [amount] — both quantities in moles."},
+        "reverse": {"ru": "Наоборот: n_alkyne = n_H2 / 2.", "uk": "Навпаки: n_alkyne = n_H2 / 2.", "en": "Inverse: n_alkyne = n_H2 / 2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.hydration_alkyne",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Гидратация алкина (реакция Кучерова)", "uk": "Гідратація алкіну (реакція Кучерова)", "en": "Hydration of an alkyne (Kucherov reaction)"},
+      "short": {"ru": "На 1 моль алкина нужна 1 моль воды: n_H2O = n_alkyne.", "uk": "На 1 моль алкіну потрібен 1 моль води: n_H2O = n_alkyne.", "en": "One mole of alkyne needs one mole of water: n_H2O = n_alkyne."},
+      "detailed": {
+        "what": {"ru": "Находим количество воды n_H2O, присоединяющейся к алкину: n_H2O = n_alkyne.", "uk": "Знаходимо кількість води n_H2O, що приєднується до алкіну: n_H2O = n_alkyne.", "en": "Find the amount of water n_H2O that adds to the alkyne: n_H2O = n_alkyne."},
+        "why": {"ru": "По реакции Кучерова каждая молекула алкина присоединяет одну молекулу воды: HC≡CH + H2O → CH3CHO (ацетальдегид).", "uk": "За реакцією Кучерова кожна молекула алкіну приєднує одну молекулу води: HC≡CH + H2O → CH3CHO (ацетальдегід).", "en": "In the Kucherov reaction each alkyne molecule adds one water molecule: HC≡CH + H2O → CH3CHO (acetaldehyde)."},
+        "formula": "n_H2O = n_alkyne",
+        "substitution": "n_H2O = {n_alkyne}",
+        "result": {"ru": "Количество воды n_H2O = {result_value}.", "uk": "Кількість води n_H2O = {result_value}.", "en": "The amount of water is n_H2O = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Стехиометрия реакции Кучерова.", "uk": "Стехіометрія реакції Кучерова.", "en": "Stoichiometry of the Kucherov reaction."},
+        "micro_steps": [
+          {"ru": "Уравнение реакции: R–C≡CH + H2O → R–C(=O)–CH3 (кетон; для ацетилена — альдегид).", "uk": "Рівняння реакції: R–C≡CH + H2O → R–C(=O)–CH3 (кетон; для ацетилену — альдегід).", "en": "Reaction equation: R–C≡CH + H2O → R–C(=O)–CH3 (a ketone; acetaldehyde for acetylene)."},
+          {"ru": "По уравнению на 1 моль алкина приходится 1 моль воды: n_H2O = n_alkyne.", "uk": "За рівнянням на 1 моль алкіну припадає 1 моль води: n_H2O = n_alkyne.", "en": "The equation gives 1 mol of water per 1 mol of alkyne: n_H2O = n_alkyne."},
+          {"ru": "Подставляем: n_H2O = {n_alkyne} = {result_value}.", "uk": "Підставляємо: n_H2O = {n_alkyne} = {result_value}.", "en": "Substitute: n_H2O = {n_alkyne} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Одна молекула воды присоединяется к одной тройной связи алкина, и получается карбонильное соединение (альдегид или кетон).", "uk": "Одна молекула води приєднується до одного потрійного зв'язку алкіну, і утворюється карбонільна сполука (альдегід або кетон).", "en": "One water molecule adds to one alkyne triple bond to give a carbonyl compound (aldehyde or ketone)."},
+        "why": {"ru": "Реакция Кучерова идёт в присутствии солей ртути(II); одна двойная связь из тройной остаётся, а вода присоединяется по правилу Марковникова.", "uk": "Реакція Кучерова йде в присутності солей ртуті(II); один подвійний зв'язок із потрійного лишається, а вода приєднується за правилом Марковникова.", "en": "The Kucherov reaction runs with mercury(II) salts; one double bond remains from the triple bond and water adds by Markovnikov's rule."},
+        "dimension": {"ru": "[amount] = [amount] — моли.", "uk": "[amount] = [amount] — моли.", "en": "[amount] = [amount] — moles."},
+        "reverse": {"ru": "Наоборот: n_alkyne = n_H2O.", "uk": "Навпаки: n_alkyne = n_H2O.", "en": "Inverse: n_alkyne = n_H2O."}
+      }
+    },
+    {
+      "key": "chemistry.organic.halogenation_alkene",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Галогенирование алкена", "uk": "Галогенування алкену", "en": "Halogenation of an alkene"},
+      "short": {"ru": "На 1 моль алкена нужна 1 моль галогена: n_Hal2 = n_alkene.", "uk": "На 1 моль алкену потрібен 1 моль галогену: n_Hal2 = n_alkene.", "en": "One mole of alkene needs one mole of halogen: n_Hal2 = n_alkene."},
+      "detailed": {
+        "what": {"ru": "Находим количество галогена n_Hal2, вступающего в реакцию с алкеном: n_Hal2 = n_alkene.", "uk": "Знаходимо кількість галогену n_Hal2, що вступає в реакцію з алкеном: n_Hal2 = n_alkene.", "en": "Find the amount of halogen n_Hal2 reacting with the alkene: n_Hal2 = n_alkene."},
+        "why": {"ru": "Двойная связь C=C присоединяет одну молекулу галогена: CH2=CH2 + Br2 → CH2Br–CH2Br.", "uk": "Подвійний зв'язок C=C приєднує одну молекулу галогену: CH2=CH2 + Br2 → CH2Br–CH2Br.", "en": "A C=C double bond adds one halogen molecule: CH2=CH2 + Br2 → CH2Br–CH2Br."},
+        "formula": "n_Hal2 = n_alkene",
+        "substitution": "n_Hal2 = {n_alkene}",
+        "result": {"ru": "Количество галогена n_Hal2 = {result_value}.", "uk": "Кількість галогену n_Hal2 = {result_value}.", "en": "The amount of halogen is n_Hal2 = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Реакция присоединения по двойной связи.", "uk": "Реакція приєднання за подвійним зв'язком.", "en": "Addition across the double bond."},
+        "micro_steps": [
+          {"ru": "Алкен имеет одну двойную связь C=C.", "uk": "Алкен має один подвійний зв'язок C=C.", "en": "An alkene has one C=C double bond."},
+          {"ru": "Одна молекула Hal2 присоединяется по двойной связи: π-связь разрывается, атомы галогена встают к соседним атомам углерода.", "uk": "Одна молекула Hal2 приєднується за подвійним зв'язком: π-зв'язок розривається, атоми галогену стають до сусідніх атомів вуглецю.", "en": "One Hal2 molecule adds across the double bond: the π bond breaks and halogen atoms attach to neighbouring carbons."},
+          {"ru": "n_Hal2 = n_alkene = {n_alkene} = {result_value}.", "uk": "n_Hal2 = n_alkene = {n_alkene} = {result_value}.", "en": "n_Hal2 = n_alkene = {n_alkene} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Обесцвечивание бромной воды — признак алкена: на одну двойную связь расходуется одна молекула Br2.", "uk": "Знебарвлення бромної води — ознака алкену: на один подвійний зв'язок витрачається одна молекула Br2.", "en": "Decolouration of bromine water is the alkene test: one Br2 molecule is consumed per double bond."},
+        "why": {"ru": "π-связь легко разрывается, и атомы галогена присоединяются по месту разрыва — это реакция присоединения.", "uk": "π-зв'язок легко розривається, і атоми галогену приєднуються за місцем розриву — це реакція приєднання.", "en": "The π bond breaks easily and halogen atoms add at the break — an addition reaction."},
+        "dimension": {"ru": "[amount] = [amount] — моли.", "uk": "[amount] = [amount] — моли.", "en": "[amount] = [amount] — moles."},
+        "reverse": {"ru": "Наоборот: n_alkene = n_Hal2.", "uk": "Навпаки: n_alkene = n_Hal2.", "en": "Inverse: n_alkene = n_Hal2."}
+      }
+    },
+    {
+      "key": "chemistry.organic.polymerization_degree",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Степень полимеризации", "uk": "Ступінь полімеризації", "en": "Degree of polymerization"},
+      "short": {"ru": "Число звеньев в макромолекуле: n = M_pol / M_mon.", "uk": "Число ланок у макромолекулі: n = M_pol / M_mon.", "en": "Number of units in a macromolecule: n = M_pol / M_mon."},
+      "detailed": {
+        "what": {"ru": "Находим степень полимеризации n — число мономерных звеньев в макромолекуле: n = M_pol / M_mon.", "uk": "Знаходимо ступінь полімеризації n — число мономерних ланок у макромолекулі: n = M_pol / M_mon.", "en": "Find the degree of polymerization n — the number of monomer units in a macromolecule: n = M_pol / M_mon."},
+        "why": {"ru": "При полимеризации мономеры соединяются без потери атомов, поэтому молярная масса полимера равна сумме масс звеньев: M_pol = n * M_mon.", "uk": "Під час полімеризації мономери з'єднуються без втрати атомів, тому молярна маса полімеру дорівнює сумі мас ланок: M_pol = n * M_mon.", "en": "In polymerization monomers join without losing atoms, so the polymer molar mass equals the sum of unit masses: M_pol = n * M_mon."},
+        "formula": "n = M_pol / M_mon",
+        "substitution": "n = {M_pol} / {M_mon}",
+        "result": {"ru": "Степень полимеризации n = {result_value}.", "uk": "Ступінь полімеризації n = {result_value}.", "en": "The degree of polymerization is n = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как масса полимера связана с числом звеньев.", "uk": "Як маса полімеру пов'язана з числом ланок.", "en": "How polymer mass relates to the number of units."},
+        "micro_steps": [
+          {"ru": "Одно звено макромолекулы имеет молярную массу мономера M_mon.", "uk": "Одна ланка макромолекули має молярну масу мономеру M_mon.", "en": "One unit of the macromolecule has the monomer molar mass M_mon."},
+          {"ru": "Макромолекула состоит из n звеньев: M_pol = n * M_mon.", "uk": "Макромолекула складається з n ланок: M_pol = n * M_mon.", "en": "A macromolecule consists of n units: M_pol = n * M_mon."},
+          {"ru": "n = M_pol / M_mon = {M_pol} / {M_mon} = {result_value}.", "uk": "n = M_pol / M_mon = {M_pol} / {M_mon} = {result_value}.", "en": "n = M_pol / M_mon = {M_pol} / {M_mon} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Степень полимеризации — сколько молекул мономера собралось в одну длинную молекулу полимера.", "uk": "Ступінь полімеризації — скільки молекул мономеру зібралося в одну довгу молекулу полімеру.", "en": "The degree of polymerization is how many monomer molecules make up one long polymer molecule."},
+        "why": {"ru": "Полиэтилен из этилена: n молекул C2H4 дают цепь (–CH2–CH2–)n той же суммарной массы.", "uk": "Поліетилен з етилену: n молекул C2H4 дають ланцюг (–CH2–CH2–)n тієї самої сумарної маси.", "en": "Polyethylene from ethylene: n C2H4 molecules give the chain (–CH2–CH2–)n of the same total mass."},
+        "dimension": {"ru": "[mass/amount] / [mass/amount] = [1] — безразмерное число.", "uk": "[mass/amount] / [mass/amount] = [1] — безрозмірне число.", "en": "[mass/amount] / [mass/amount] = [1] — a dimensionless number."},
+        "reverse": {"ru": "Наоборот: M_pol = n * M_mon.", "uk": "Навпаки: M_pol = n * M_mon.", "en": "Inverse: M_pol = n * M_mon."}
+      }
+    },
+    {
+      "key": "chemistry.organic.esterification_mass",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Масса сложного эфира при этерификации", "uk": "Маса складного ефіру під час етерифікації", "en": "Mass of an ester in esterification"},
+      "short": {"ru": "Масса эфира: m_ester = n_acid * M_ester.", "uk": "Маса ефіру: m_ester = n_acid * M_ester.", "en": "Ester mass: m_ester = n_acid * M_ester."},
+      "detailed": {
+        "what": {"ru": "Находим массу сложного эфира m_ester: количество кислоты умножаем на молярную массу эфира.", "uk": "Знаходимо масу складного ефіру m_ester: кількість кислоти множимо на молярну масу ефіру.", "en": "Find the ester mass m_ester: multiply the acid amount by the ester molar mass."},
+        "why": {"ru": "Реакция этерификации идёт 1:1 (кислота + спирт → эфир + вода), поэтому из 1 моль кислоты получается 1 моль эфира: m_ester = n_acid * M_ester.", "uk": "Реакція етерифікації йде 1:1 (кислота + спирт → ефір + вода), тому з 1 моль кислоти утворюється 1 моль ефіру: m_ester = n_acid * M_ester.", "en": "Esterification goes 1:1 (acid + alcohol → ester + water), so 1 mol of acid gives 1 mol of ester: m_ester = n_acid * M_ester."},
+        "formula": "m_ester = n_acid * M_ester",
+        "substitution": "m_ester = {n_acid} * {M_ester}",
+        "result": {"ru": "Масса эфира m_ester = {result_value}.", "uk": "Маса ефіру m_ester = {result_value}.", "en": "The ester mass is m_ester = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Расчёт массы продукта по уравнению.", "uk": "Розрахунок маси продукту за рівнянням.", "en": "Calculating the product mass from the equation."},
+        "micro_steps": [
+          {"ru": "Уравнение: RCOOH + R'OH ⇄ RCOOR' + H2O — по одному молю реагентов и продуктов.", "uk": "Рівняння: RCOOH + R'OH ⇄ RCOOR' + H2O — по одному молю реагентів і продуктів.", "en": "Equation: RCOOH + R'OH ⇄ RCOOR' + H2O — one mole of each reactant and product."},
+          {"ru": "Значит, n_ester = n_acid.", "uk": "Отже, n_ester = n_acid.", "en": "Therefore n_ester = n_acid."},
+          {"ru": "m_ester = n_ester * M_ester = {n_acid} * {M_ester} = {result_value}.", "uk": "m_ester = n_ester * M_ester = {n_acid} * {M_ester} = {result_value}.", "en": "m_ester = n_ester * M_ester = {n_acid} * {M_ester} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Каждая молекула кислоты даёт одну молекулу эфира; масса — это количество вещества, умноженное на молярную массу эфира.", "uk": "Кожна молекула кислоти дає одну молекулу ефіру; маса — це кількість речовини, помножена на молярну масу ефіру.", "en": "Each acid molecule gives one ester molecule; mass is the amount of substance times the ester molar mass."},
+        "why": {"ru": "Реакция обратима, поэтому на практике выход меньше 100 %, но по уравнению расчёт ведут 1:1.", "uk": "Реакція оборотна, тому на практиці вихід менший за 100 %, але за рівнянням розрахунок ведуть 1:1.", "en": "The reaction is reversible, so the real yield is below 100 %, but the equation gives a 1:1 calculation."},
+        "dimension": {"ru": "[amount] · [mass/amount] = [mass] — кг или г.", "uk": "[amount] · [mass/amount] = [mass] — кг або г.", "en": "[amount] · [mass/amount] = [mass] — kg or g."},
+        "reverse": {"ru": "Наоборот: n_acid = m_ester / M_ester.", "uk": "Навпаки: n_acid = m_ester / M_ester.", "en": "Inverse: n_acid = m_ester / M_ester."}
+      }
+    },
+    {
+      "key": "chemistry.organic.fermentation_ethanol",
+      "domain": "chemistry",
+      "topic": "organic",
+      "title": {"ru": "Спиртовое брожение глюкозы", "uk": "Спиртове бродіння глюкози", "en": "Alcoholic fermentation of glucose"},
+      "short": {"ru": "Из глюкозы получается 2 моль этанола: n_ethanol = 2 * n_glucose.", "uk": "З глюкози утворюється 2 моль етанолу: n_ethanol = 2 * n_glucose.", "en": "Glucose yields 2 mol of ethanol: n_ethanol = 2 * n_glucose."},
+      "detailed": {
+        "what": {"ru": "Находим количество этанола n_ethanol, образующегося при брожении глюкозы: n_ethanol = 2 * n_glucose.", "uk": "Знаходимо кількість етанолу n_ethanol, що утворюється під час бродіння глюкози: n_ethanol = 2 * n_glucose.", "en": "Find the amount of ethanol n_ethanol produced by fermentation of glucose: n_ethanol = 2 * n_glucose."},
+        "why": {"ru": "По уравнению C6H12O6 → 2C2H5OH + 2CO2 из одной молекулы глюкозы получаются две молекулы этанола.", "uk": "За рівнянням C6H12O6 → 2C2H5OH + 2CO2 з однієї молекули глюкози утворюються дві молекули етанолу.", "en": "By the equation C6H12O6 → 2C2H5OH + 2CO2, one glucose molecule gives two ethanol molecules."},
+        "formula": "n_ethanol = 2 * n_glucose",
+        "substitution": "n_ethanol = 2 * {n_glucose}",
+        "result": {"ru": "Количество этанола n_ethanol = {result_value}.", "uk": "Кількість етанолу n_ethanol = {result_value}.", "en": "The amount of ethanol is n_ethanol = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём уравнение брожения по атомам.", "uk": "Розберемо рівняння бродіння за атомами.", "en": "Going through the fermentation equation atom by atom."},
+        "micro_steps": [
+          {"ru": "Уравнение брожения: C6H12O6 → 2 C2H5OH + 2 CO2.", "uk": "Рівняння бродіння: C6H12O6 → 2 C2H5OH + 2 CO2.", "en": "Fermentation equation: C6H12O6 → 2 C2H5OH + 2 CO2."},
+          {"ru": "По уравнению на 1 моль глюкозы приходится 2 моль этанола.", "uk": "За рівнянням на 1 моль глюкози припадає 2 моль етанолу.", "en": "The equation gives 2 mol of ethanol per 1 mol of glucose."},
+          {"ru": "n_ethanol = 2 * n_glucose = 2 * {n_glucose} = {result_value}.", "uk": "n_ethanol = 2 * n_glucose = 2 * {n_glucose} = {result_value}.", "en": "n_ethanol = 2 * n_glucose = 2 * {n_glucose} = {result_value}."}
+        ]
+      },
+      "angles": {
+        "plain": {"ru": "Дрожжи превращают глюкозу в спирт: из одной молекулы сахара выходит две молекулы этанола и две молекулы углекислого газа.", "uk": "Дріжджі перетворюють глюкозу на спирт: з однієї молекули цукру виходить дві молекули етанолу й дві молекули вуглекислого газу.", "en": "Yeast turns glucose into alcohol: one sugar molecule gives two ethanol molecules and two carbon dioxide molecules."},
+        "why": {"ru": "Баланс атомов: в глюкозе 6 C, 12 H, 6 O; в 2 C2H5OH + 2 CO2 тоже 6 C, 12 H, 6 O.", "uk": "Баланс атомів: у глюкозі 6 C, 12 H, 6 O; у 2 C2H5OH + 2 CO2 теж 6 C, 12 H, 6 O.", "en": "Atom balance: glucose has 6 C, 12 H, 6 O; 2 C2H5OH + 2 CO2 has the same 6 C, 12 H, 6 O."},
+        "dimension": {"ru": "[amount] = [amount] — моли.", "uk": "[amount] = [amount] — моли.", "en": "[amount] = [amount] — moles."},
+        "reverse": {"ru": "Наоборот: n_glucose = n_ethanol / 2.", "uk": "Навпаки: n_glucose = n_ethanol / 2.", "en": "Inverse: n_glucose = n_ethanol / 2."}
+      }
     }
   ]
 }
