@@ -1,0 +1,315 @@
+{
+  "package_id": "chemistry.chemical_bond.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_bond",
+  "source": "LUMEN chemistry problem corpus, wave 11A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.bond.ox_state_binary.1",
+      "title": {
+        "ru": "Степень окисления кислорода в Fe₂O₃",
+        "uk": "Ступінь окиснення оксигену в Fe₂O₃",
+        "en": "Oxidation state of oxygen in Fe₂O₃"
+      },
+      "statement": {
+        "ru": "В оксиде железа Fe₂O₃ степень окисления железа равна +3. В формуле 2 атома железа и 3 атома кислорода. Найдите степень окисления кислорода.",
+        "uk": "В оксиді заліза Fe₂O₃ ступінь окиснення заліза дорівнює +3. У формулі 2 атоми заліза і 3 атоми оксигену. Знайдіть ступінь окиснення оксигену.",
+        "en": "In iron oxide Fe₂O₃ the oxidation state of iron is +3. The formula has 2 iron atoms and 3 oxygen atoms. Find the oxidation state of oxygen."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-ox-state-binary-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "sY", "value": 3},
+          {"symbol": "nY", "value": 2},
+          {"symbol": "nX", "value": 3}
+        ],
+        "unknowns": [{"symbol": "sX"}],
+        "equations": [],
+        "requested_outputs": ["sX"]
+      },
+      "parameters": [
+        {"symbol": "sY", "label": {"ru": "Степень окисления железа", "uk": "Ступінь окиснення заліза", "en": "Oxidation state of iron"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "nY", "label": {"ru": "Число атомов железа", "uk": "Кількість атомів заліза", "en": "Number of iron atoms"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "nX", "label": {"ru": "Число атомов кислорода", "uk": "Кількість атомів оксигену", "en": "Number of oxygen atoms"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"sX": "-2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.ion_charge.1",
+      "title": {
+        "ru": "Заряд иона аммония NH₄⁺",
+        "uk": "Заряд іона амонію NH₄⁺",
+        "en": "Charge of the ammonium ion NH₄⁺"
+      },
+      "statement": {
+        "ru": "В ионе аммония один атом азота со степенью окисления −3 и 4 атома водорода со степенью окисления +1. Найдите заряд иона.",
+        "uk": "В іоні амонію один атом нітрогену зі ступенем окиснення −3 і 4 атоми гідрогену зі ступенем окиснення +1. Знайдіть заряд іона.",
+        "en": "The ammonium ion has one nitrogen atom with oxidation state −3 and 4 hydrogen atoms with oxidation state +1. Find the charge of the ion."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-ion-charge-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "sX", "value": -3},
+          {"symbol": "nX", "value": 1},
+          {"symbol": "sY", "value": 1},
+          {"symbol": "nY", "value": 4}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "parameters": [
+        {"symbol": "sX", "label": {"ru": "Степень окисления азота", "uk": "Ступінь окиснення нітрогену", "en": "Oxidation state of nitrogen"}, "min": "-3", "max": "-1", "step": "1"},
+        {"symbol": "nX", "label": {"ru": "Число атомов азота", "uk": "Кількість атомів нітрогену", "en": "Number of nitrogen atoms"}, "min": "1", "max": "2", "step": "1"},
+        {"symbol": "sY", "label": {"ru": "Степень окисления водорода", "uk": "Ступінь окиснення гідрогену", "en": "Oxidation state of hydrogen"}, "min": "1", "max": "2", "step": "1"},
+        {"symbol": "nY", "label": {"ru": "Число атомов водорода", "uk": "Кількість атомів гідрогену", "en": "Number of hydrogen atoms"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"q": "1"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.bond_order.1",
+      "title": {
+        "ru": "Кратность связи по числу электронов",
+        "uk": "Кратність зв'язку за кількістю електронів",
+        "en": "Bond order from the number of electrons"
+      },
+      "statement": {
+        "ru": "На образование связи в молекуле азота затрачено 6 общих электронов. Найдите кратность связи.",
+        "uk": "На утворення зв'язку в молекулі нітрогену витрачено 6 спільних електронів. Знайдіть кратність зв'язку.",
+        "en": "6 shared electrons form the bond in a nitrogen molecule. Find the bond order."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-bond-order-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N_e", "value": 6}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "parameters": [
+        {"symbol": "N_e", "label": {"ru": "Число общих электронов", "uk": "Кількість спільних електронів", "en": "Number of shared electrons"}, "min": "2", "max": "10", "step": "2"}
+      ],
+      "expected_answer": {"K": "3"},
+      "difficulty": 1,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.pi_bonds.1",
+      "title": {
+        "ru": "Число π-связей в молекуле N₂",
+        "uk": "Кількість π-зв'язків у молекулі N₂",
+        "en": "Number of π bonds in N₂"
+      },
+      "statement": {
+        "ru": "В молекуле азота одна связь кратностью 3. Найдите число π-связей в молекуле.",
+        "uk": "У молекулі нітрогену один зв'язок кратністю 3. Знайдіть кількість π-зв'язків у молекулі.",
+        "en": "The nitrogen molecule has one bond of order 3. Find the number of π bonds in the molecule."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-pi-bonds-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "B", "value": 1},
+          {"symbol": "K", "value": 3}
+        ],
+        "unknowns": [{"symbol": "n_pi"}],
+        "equations": [],
+        "requested_outputs": ["n_pi"]
+      },
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Число связей", "uk": "Кількість зв'язків", "en": "Number of bonds"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "K", "label": {"ru": "Кратность связи", "uk": "Кратність зв'язку", "en": "Bond order"}, "min": "2", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"n_pi": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.sigma_bonds.1",
+      "title": {
+        "ru": "Число σ-связей в молекуле CO₂",
+        "uk": "Кількість σ-зв'язків у молекулі CO₂",
+        "en": "Number of σ bonds in CO₂"
+      },
+      "statement": {
+        "ru": "В молекуле CO₂ суммарная кратность связей равна 4, из них 2 π-связи. Найдите число σ-связей.",
+        "uk": "У молекулі CO₂ сумарна кратність зв'язків дорівнює 4, з них 2 π-зв'язки. Знайдіть кількість σ-зв'язків.",
+        "en": "In a CO₂ molecule the total bond order is 4, of which 2 are π bonds. Find the number of σ bonds."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-sigma-bonds-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "B_total", "value": 4},
+          {"symbol": "n_pi", "value": 2}
+        ],
+        "unknowns": [{"symbol": "sigma"}],
+        "equations": [],
+        "requested_outputs": ["sigma"]
+      },
+      "parameters": [
+        {"symbol": "B_total", "label": {"ru": "Суммарная кратность связей", "uk": "Сумарна кратність зв'язків", "en": "Total bond order"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "n_pi", "label": {"ru": "Число π-связей", "uk": "Кількість π-зв'язків", "en": "Number of π bonds"}, "min": "0", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"sigma": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.hybrid_pairs.1",
+      "title": {
+        "ru": "Число гибридных орбиталей (sp³)",
+        "uk": "Кількість гібридних орбіталей (sp³)",
+        "en": "Number of hybrid orbitals (sp³)"
+      },
+      "statement": {
+        "ru": "Атом образует 4 σ-связи и не имеет неподелённых электронных пар. Найдите число гибридных орбиталей атома.",
+        "uk": "Атом утворює 4 σ-зв'язки і не має неподілених електронних пар. Знайдіть кількість гібридних орбіталей атома.",
+        "en": "An atom forms 4 σ bonds and has no lone electron pairs. Find the number of hybrid orbitals of the atom."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-hybrid-pairs-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "B", "value": 4},
+          {"symbol": "L", "value": 0}
+        ],
+        "unknowns": [{"symbol": "P"}],
+        "equations": [],
+        "requested_outputs": ["P"]
+      },
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Число σ-связей", "uk": "Кількість σ-зв'язків", "en": "Number of σ bonds"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "L", "label": {"ru": "Число неподелённых пар", "uk": "Кількість неподілених пар", "en": "Number of lone pairs"}, "min": "0", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"P": "4"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.hybrid_orbital_count.1",
+      "title": {
+        "ru": "Число гибридных орбиталей по числу электронных пар",
+        "uk": "Кількість гібридних орбіталей за кількістю електронних пар",
+        "en": "Number of hybrid orbitals from electron pairs"
+      },
+      "statement": {
+        "ru": "У атома 4 гибридные электронные пары (связывающие и неподелённые). Найдите число гибридных орбиталей.",
+        "uk": "У атома 4 гібридні електронні пари (зв'язувальні та неподілені). Знайдіть кількість гібридних орбіталей.",
+        "en": "An atom has 4 hybrid electron pairs (bonding and lone). Find the number of hybrid orbitals."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-hybrid-orbital-count-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P", "value": 4}
+        ],
+        "unknowns": [{"symbol": "H"}],
+        "equations": [],
+        "requested_outputs": ["H"]
+      },
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Число гибридных пар", "uk": "Кількість гібридних пар", "en": "Number of hybrid pairs"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"H": "4"},
+      "difficulty": 1,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.s_character.1",
+      "title": {
+        "ru": "Доля s-орбитали в sp³-гибридизации",
+        "uk": "Частка s-орбіталі в sp³-гібридизації",
+        "en": "s-character in sp³ hybridization"
+      },
+      "statement": {
+        "ru": "При sp³-гибридизации образуются 4 гибридные орбитали. Найдите долю s-орбитали в каждой гибридной орбитали в процентах.",
+        "uk": "При sp³-гібридизації утворюються 4 гібридні орбіталі. Знайдіть частку s-орбіталі в кожній гібридній орбіталі у відсотках.",
+        "en": "sp³ hybridization forms 4 hybrid orbitals. Find the s-character of each hybrid orbital in percent."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-s-character-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P", "value": 4}
+        ],
+        "unknowns": [{"symbol": "s"}],
+        "equations": [],
+        "requested_outputs": ["s"]
+      },
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Число гибридных орбиталей", "uk": "Кількість гібридних орбіталей", "en": "Number of hybrid orbitals"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"s": "25"},
+      "difficulty": 2,
+      "tags": ["chemistry", "chemical_bond"]
+    },
+    {
+      "id": "problem.chem.bond.valence.1",
+      "title": {
+        "ru": "Валентность углерода по числу связей",
+        "uk": "Валентність карбону за кількістю зв'язків",
+        "en": "Valence of carbon from the number of bonds"
+      },
+      "statement": {
+        "ru": "В молекуле метана CH₄ атом углерода образует 4 связи с атомами водорода. Найдите валентность углерода.",
+        "uk": "У молекулі метану CH₄ атом карбону утворює 4 зв'язки з атомами гідрогену. Знайдіть валентність карбону.",
+        "en": "In a methane molecule CH₄ the carbon atom forms 4 bonds with hydrogen atoms. Find the valence of carbon."
+      },
+      "model": {
+        "problem_id": "problem-chem-bond-valence-1",
+        "domain": "chemistry",
+        "topic": "chemical_bond",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "B", "value": 4}
+        ],
+        "unknowns": [{"symbol": "V"}],
+        "equations": [],
+        "requested_outputs": ["V"]
+      },
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Число связей", "uk": "Кількість зв'язків", "en": "Number of bonds"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"V": "4"},
+      "difficulty": 1,
+      "tags": ["chemistry", "chemical_bond"]
+    }
+  ]
+}

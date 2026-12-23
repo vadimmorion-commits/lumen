@@ -1,0 +1,297 @@
+{
+  "package_id": "chemistry.redox.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "redox",
+  "source": "LUMEN chemistry problem corpus, wave 11A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.redox.ox_state.1",
+      "title": {
+        "ru": "Степень окисления марганца в KMnO₄",
+        "uk": "Ступінь окиснення мангану в KMnO₄",
+        "en": "Oxidation state of manganese in KMnO₄"
+      },
+      "statement": {
+        "ru": "В соединении состава X₁Y₄ степень окисления элемента Y равна −2, заряд соединения равен 0. Найдите степень окисления элемента X.",
+        "uk": "У сполуці складу X₁Y₄ ступінь окиснення елемента Y дорівнює −2, заряд сполуки дорівнює 0. Знайдіть ступінь окиснення елемента X.",
+        "en": "In a compound X1Y4 the oxidation state of element Y is −2 and the charge of the compound is 0. Find the oxidation state of element X."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-ox-state-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 0},
+          {"symbol": "sY", "value": -2},
+          {"symbol": "nY", "value": 4},
+          {"symbol": "nX", "value": 1}
+        ],
+        "unknowns": [{"symbol": "sX"}],
+        "equations": [],
+        "requested_outputs": ["sX"]
+      },
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Заряд соединения", "uk": "Заряд сполуки", "en": "Charge of compound"}, "min": "0", "max": "2", "step": "1"},
+        {"symbol": "sY", "label": {"ru": "Степень окисления Y", "uk": "Ступінь окиснення Y", "en": "Oxidation state of Y"}, "min": "-3", "max": "-1", "step": "1"},
+        {"symbol": "nY", "label": {"ru": "Число атомов Y", "uk": "Кількість атомів Y", "en": "Number of Y atoms"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "nX", "label": {"ru": "Число атомов X", "uk": "Кількість атомів X", "en": "Number of X atoms"}, "min": "1", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"sX": "8"},
+      "difficulty": 2,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.ox_state.2",
+      "title": {
+        "ru": "Степень окисления серы в H₂SO₄",
+        "uk": "Ступінь окиснення сульфуру в H₂SO₄",
+        "en": "Oxidation state of sulfur in H₂SO₄"
+      },
+      "statement": {
+        "ru": "В молекуле серной кислоты H₂SO₄ степень окисления водорода равна +1. В молекуле 2 атома водорода и 1 атом серы. Найдите степень окисления серы.",
+        "uk": "У молекулі сульфатної кислоти H₂SO₄ ступінь окиснення гідрогену дорівнює +1. У молекулі 2 атоми гідрогену і 1 атом сульфуру. Знайдіть ступінь окиснення сульфуру.",
+        "en": "In a sulfuric acid molecule H₂SO₄ the oxidation state of hydrogen is +1. The molecule has 2 hydrogen atoms and 1 sulfur atom. Find the oxidation state of sulfur."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-ox-state-2",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Q", "value": 0},
+          {"symbol": "sY", "value": 1},
+          {"symbol": "nY", "value": 2},
+          {"symbol": "nX", "value": 1}
+        ],
+        "unknowns": [{"symbol": "sX"}],
+        "equations": [],
+        "requested_outputs": ["sX"]
+      },
+      "parameters": [
+        {"symbol": "Q", "label": {"ru": "Заряд соединения", "uk": "Заряд сполуки", "en": "Charge of compound"}, "min": "0", "max": "1", "step": "1"},
+        {"symbol": "sY", "label": {"ru": "Степень окисления водорода", "uk": "Ступінь окиснення гідрогену", "en": "Oxidation state of hydrogen"}, "min": "1", "max": "2", "step": "1"},
+        {"symbol": "nY", "label": {"ru": "Число атомов водорода", "uk": "Кількість атомів гідрогену", "en": "Number of hydrogen atoms"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "nX", "label": {"ru": "Число атомов серы", "uk": "Кількість атомів сульфуру", "en": "Number of sulfur atoms"}, "min": "1", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"sX": "-2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.ox_sum.1",
+      "title": {
+        "ru": "Сумма степеней окисления в молекуле воды",
+        "uk": "Сума ступенів окиснення в молекулі води",
+        "en": "Sum of oxidation states in a water molecule"
+      },
+      "statement": {
+        "ru": "В молекуле воды 2 атома водорода со степенью окисления +1 и 1 атом кислорода со степенью окисления −2. Найдите алгебраическую сумму степеней окисления всех атомов.",
+        "uk": "У молекулі води 2 атоми гідрогену зі ступенем окиснення +1 і 1 атом оксигену зі ступенем окиснення −2. Знайдіть алгебраїчну суму ступенів окиснення всіх атомів.",
+        "en": "A water molecule has 2 hydrogen atoms with oxidation state +1 and 1 oxygen atom with oxidation state −2. Find the algebraic sum of the oxidation states of all atoms."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-ox-sum-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "sX", "value": 1},
+          {"symbol": "nX", "value": 2},
+          {"symbol": "sY", "value": -2},
+          {"symbol": "nY", "value": 1}
+        ],
+        "unknowns": [{"symbol": "S"}],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        {"symbol": "sX", "label": {"ru": "Степень окисления водорода", "uk": "Ступінь окиснення гідрогену", "en": "Oxidation state of hydrogen"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "nX", "label": {"ru": "Число атомов водорода", "uk": "Кількість атомів гідрогену", "en": "Number of hydrogen atoms"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "sY", "label": {"ru": "Степень окисления кислорода", "uk": "Ступінь окиснення оксигену", "en": "Oxidation state of oxygen"}, "min": "-3", "max": "-1", "step": "1"},
+        {"symbol": "nY", "label": {"ru": "Число атомов кислорода", "uk": "Кількість атомів оксигену", "en": "Number of oxygen atoms"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"S": "0"},
+      "difficulty": 1,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.electron_transfer.1",
+      "title": {
+        "ru": "Число отданных электронов",
+        "uk": "Кількість відданих електронів",
+        "en": "Number of donated electrons"
+      },
+      "statement": {
+        "ru": "Атом алюмінія отдаёт 3 электрона. В реакции участвуют 2 атома алюминия. Сколько электронов всего отдано?",
+        "uk": "Атом алюмінію віддає 3 електрони. У реакції беруть участь 2 атоми алюмінію. Скільки електронів усього віддано?",
+        "en": "An aluminium atom donates 3 electrons. Two aluminium atoms take part in the reaction. How many electrons are donated in total?"
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-electron-transfer-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "d", "value": 3},
+          {"symbol": "a", "value": 2}
+        ],
+        "unknowns": [{"symbol": "Ne"}],
+        "equations": [],
+        "requested_outputs": ["Ne"]
+      },
+      "parameters": [
+        {"symbol": "d", "label": {"ru": "Электронов на один атом", "uk": "Електронів на один атом", "en": "Electrons per atom"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "a", "label": {"ru": "Число атомов", "uk": "Кількість атомів", "en": "Number of atoms"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"Ne": "6"},
+      "difficulty": 1,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.balance_coefficient.1",
+      "title": {
+        "ru": "Коэффициент при окислителе",
+        "uk": "Коефіцієнт при окиснику",
+        "en": "Coefficient of the oxidizer"
+      },
+      "statement": {
+        "ru": "Для уравнения реакции общее число отданных электронов равно 6, а один атом окислителя принимает 2 электрона. Найдите коэффициент при окислителе.",
+        "uk": "Для рівняння реакції загальна кількість відданих електронів дорівнює 6, а один атом окисника приймає 2 електрони. Знайдіть коефіцієнт при окиснику.",
+        "en": "For a reaction equation the total number of donated electrons is 6, and one oxidizer atom accepts 2 electrons. Find the coefficient of the oxidizer."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-balance-coeff-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N", "value": 6},
+          {"symbol": "n", "value": 2}
+        ],
+        "unknowns": [{"symbol": "k"}],
+        "equations": [],
+        "requested_outputs": ["k"]
+      },
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Всего отдано электронов", "uk": "Усього віддано електронів", "en": "Total donated electrons"}, "min": "1", "max": "12", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Электронов на один атом", "uk": "Електронів на один атом", "en": "Electrons per atom"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"k": "3"},
+      "difficulty": 2,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.equiv_mass.1",
+      "title": {
+        "ru": "Эквивалентная масса окислителя",
+        "uk": "Еквівалентна маса окисника",
+        "en": "Equivalent mass of an oxidizer"
+      },
+      "statement": {
+        "ru": "Молярная масса окислителя равна 158 г/моль, он принимает 5 электронов. Найдите эквивалентную массу окислителя. Ответ дайте в кг/моль.",
+        "uk": "Молярна маса окисника дорівнює 158 г/моль, він приймає 5 електронів. Знайдіть еквівалентну масу окисника. Відповідь дайте у кг/моль.",
+        "en": "The molar mass of an oxidizer is 158 g/mol and it accepts 5 electrons. Find the equivalent mass of the oxidizer in kg/mol."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-equiv-mass-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "M", "value": 158, "unit": "g/mol"},
+          {"symbol": "z", "value": 5}
+        ],
+        "unknowns": [{"symbol": "M_eq"}],
+        "equations": [],
+        "requested_outputs": ["M_eq"]
+      },
+      "parameters": [
+        {"symbol": "M", "label": {"ru": "Молярная масса, г/моль", "uk": "Молярна маса, г/моль", "en": "Molar mass, g/mol"}, "min": "10", "max": "300", "step": "1"},
+        {"symbol": "z", "label": {"ru": "Число принятых электронов", "uk": "Кількість прийнятих електронів", "en": "Number of accepted electrons"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"M_eq": "0.0316"},
+      "difficulty": 2,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.equiv_amount.1",
+      "title": {
+        "ru": "Количество вещества эквивалентов",
+        "uk": "Кількість речовини еквівалентів",
+        "en": "Amount of substance of equivalents"
+      },
+      "statement": {
+        "ru": "В реакции участвует 0,5 моль вещества, принимающего 5 электронов. Найдите количество вещества эквивалентов. Ответ дайте в молях.",
+        "uk": "У реакції бере участь 0,5 моль речовини, що приймає 5 електронів. Знайдіть кількість речовини еквівалентів. Відповідь дайте в молях.",
+        "en": "A reaction involves 0.5 mol of a substance that accepts 5 electrons. Find the amount of substance of equivalents in moles."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-equiv-amount-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": "0.5", "unit": "mol"},
+          {"symbol": "z", "value": 5}
+        ],
+        "unknowns": [{"symbol": "n_eq"}],
+        "equations": [],
+        "requested_outputs": ["n_eq"]
+      },
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Количество вещества, моль", "uk": "Кількість речовини, моль", "en": "Amount of substance, mol"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "z", "label": {"ru": "Число принятых электронов", "uk": "Кількість прийнятих електронів", "en": "Number of accepted electrons"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"n_eq": "2.5"},
+      "difficulty": 2,
+      "tags": ["chemistry", "redox"]
+    },
+    {
+      "id": "problem.chem.redox.balance_amount.1",
+      "title": {
+        "ru": "Количество окислителя по электронному балансу",
+        "uk": "Кількість окисника за електронним балансом",
+        "en": "Amount of oxidizer by electron balance"
+      },
+      "statement": {
+        "ru": "В реакцию вступает 2 моль восстановителя, каждый атом которого отдаёт 3 электрона. Окислитель принимает 2 электрона на одну формульную единицу. Найдите количество вещества окислителя. Ответ дайте в молях.",
+        "uk": "У реакцію вступає 2 моль відновника, кожен атом якого віддає 3 електрони. Окисник приймає 2 електрони на одну формульну одиницю. Знайдіть кількість речовини окисника. Відповідь дайте в молях.",
+        "en": "2 mol of a reducing agent, each atom donating 3 electrons, react with an oxidizer that accepts 2 electrons per formula unit. Find the amount of the oxidizer in moles."
+      },
+      "model": {
+        "problem_id": "problem-chem-redox-balance-amount-1",
+        "domain": "chemistry",
+        "topic": "redox",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n1", "value": 2, "unit": "mol"},
+          {"symbol": "z1", "value": 3},
+          {"symbol": "z2", "value": 2}
+        ],
+        "unknowns": [{"symbol": "n2"}],
+        "equations": [],
+        "requested_outputs": ["n2"]
+      },
+      "parameters": [
+        {"symbol": "n1", "label": {"ru": "Количество восстановителя, моль", "uk": "Кількість відновника, моль", "en": "Amount of reducer, mol"}, "min": "0.1", "max": "5", "step": "0.1"},
+        {"symbol": "z1", "label": {"ru": "Электронов отдаёт восстановитель", "uk": "Електронів віддає відновник", "en": "Electrons donated by reducer"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "z2", "label": {"ru": "Электронов принимает окислитель", "uk": "Електронів приймає окисник", "en": "Electrons accepted by oxidizer"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"n2": "3"},
+      "difficulty": 3,
+      "tags": ["chemistry", "redox"]
+    }
+  ]
+}

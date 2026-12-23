@@ -1,0 +1,406 @@
+{
+  "package_id": "chemistry.concepts.wave7",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "redox",
+  "source": "LUMEN chemistry concepts wave 11A",
+  "concepts": [
+    {
+      "id": "chemistry.redox.oxidation_state",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Степень окисления по формуле", "uk": "Ступінь окиснення за формулою", "en": "Oxidation state from a formula"},
+      "definition": {
+        "ru": "Сумма степеней окисления всех атомов в молекуле равна её заряду. Если известны степень окисления одного элемента и числа атомов, степень окисления второго находят из уравнения: sX = (Q − sY·nY) / nX.",
+        "uk": "Сума ступенів окиснення всіх атомів у молекулі дорівнює її заряду. Якщо відомі ступінь окиснення одного елемента та кількості атомів, ступінь окиснення другого знаходять з рівняння: sX = (Q − sY·nY) / nX.",
+        "en": "The sum of the oxidation states of all atoms in a molecule equals its charge. Knowing one element's oxidation state and the atom counts, the other element's oxidation state follows from: sX = (Q − sY·nY) / nX."
+      },
+      "examples": [
+        {"ru": "KMnO₄: Q = 0, O: −2, nY = 4, nX = 1 → sMn = (0 − (−2)·4) / 1 = +8.", "uk": "KMnO₄: Q = 0, O: −2, nY = 4, nX = 1 → sMn = (0 − (−2)·4) / 1 = +8.", "en": "KMnO₄: Q = 0, O: −2, nY = 4, nX = 1 → sMn = (0 − (−2)·4) / 1 = +8."}
+      ],
+      "prerequisites": ["chemistry.mole.amount"],
+      "related": ["chemistry.redox.oxidation_state_sum", "chemistry.chemical_bond.oxidation_state_binary"],
+      "rule_ids": ["chemistry.redox.oxidation_state_by_formula"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.oxidation_state_sum",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Сумма степеней окисления", "uk": "Сума ступенів окиснення", "en": "Sum of oxidation states"},
+      "definition": {
+        "ru": "Алгебраическая сумма степеней окисления всех атомов равна заряду частицы: S = sX·nX + sY·nY. Для нейтральной молекулы S = 0, для иона S равен его заряду.",
+        "uk": "Алгебраїчна сума ступенів окиснення всіх атомів дорівнює заряду частинки: S = sX·nX + sY·nY. Для нейтральної молекули S = 0, для йона S дорівнює його заряду.",
+        "en": "The algebraic sum of the oxidation states of all atoms equals the charge of the particle: S = sX·nX + sY·nY. For a neutral molecule S = 0; for an ion S equals its charge."
+      },
+      "examples": [
+        {"ru": "H₂O: (+1)·2 + (−2)·1 = 0 — молекула нейтральна.", "uk": "H₂O: (+1)·2 + (−2)·1 = 0 — молекула нейтральна.", "en": "H₂O: (+1)·2 + (−2)·1 = 0 — the molecule is neutral."}
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state"],
+      "related": ["chemistry.chemical_bond.ion_charge"],
+      "rule_ids": ["chemistry.redox.oxidation_state_sum"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.electron_transfer",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Число переданных электронов", "uk": "Кількість переданих електронів", "en": "Number of transferred electrons"},
+      "definition": {
+        "ru": "При окислении или восстановлении атом отдаёт или принимает несколько электронов. Если каждый атом отдаёт d электронов и таких атомов a, всего передано Ne = d·a электронов.",
+        "uk": "Під час окиснення або відновлення атом віддає або приймає кілька електронів. Якщо кожен атом віддає d електронів і таких атомів a, усього передано Ne = d·a електронів.",
+        "en": "During oxidation or reduction an atom donates or accepts several electrons. If each of a atoms donates d electrons, the total number of electrons transferred is Ne = d·a."
+      },
+      "examples": [
+        {"ru": "2 атома Al отдают по 3 электрона → Ne = 3·2 = 6.", "uk": "2 атоми Al віддають по 3 електрони → Ne = 3·2 = 6.", "en": "2 Al atoms donate 3 electrons each → Ne = 3·2 = 6."}
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state"],
+      "related": ["chemistry.redox.balance_coefficient"],
+      "rule_ids": ["chemistry.redox.electron_transfer"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.balance_coefficient",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Коэффициент из электронного баланса", "uk": "Коефіцієнт з електронного балансу", "en": "Coefficient from electron balance"},
+      "definition": {
+        "ru": "В методе электронного баланса число отданных электронов равно числу принятых. Если всего передано N электронов, а один атом принимает n, коэффициент при окислителе k = N / n.",
+        "uk": "У методі електронного балансу кількість відданих електронів дорівнює кількості прийнятих. Якщо всього передано N електронів, а один атом приймає n, коефіцієнт при окиснику k = N / n.",
+        "en": "In the electron-balance method the electrons donated equal the electrons accepted. If N electrons are transferred in total and one atom accepts n, the oxidizer coefficient is k = N / n."
+      },
+      "examples": [
+        {"ru": "N = 6, n = 2 → k = 6 / 2 = 3.", "uk": "N = 6, n = 2 → k = 6 / 2 = 3.", "en": "N = 6, n = 2 → k = 6 / 2 = 3."}
+      ],
+      "prerequisites": ["chemistry.redox.electron_transfer"],
+      "related": ["chemistry.redox.balance_by_equivalents"],
+      "rule_ids": ["chemistry.redox.balance_coefficient"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.equivalent_mass",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Эквивалентная масса", "uk": "Еквівалентна маса", "en": "Equivalent mass"},
+      "definition": {
+        "ru": "Эквивалентная масса окислителя (восстановителя) равна молярной массе, делённой на число принятых (отданных) электронов: M_eq = M / z.",
+        "uk": "Еквівалентна маса окисника (відновника) дорівнює молярній масі, поділеній на кількість прийнятих (відданих) електронів: M_eq = M / z.",
+        "en": "The equivalent mass of an oxidizer (reducer) is the molar mass divided by the number of electrons accepted (donated): M_eq = M / z."
+      },
+      "examples": [
+        {"ru": "M = 158 г/моль, z = 5 → M_eq = 158 / 5 = 31,6 г/моль.", "uk": "M = 158 г/моль, z = 5 → M_eq = 158 / 5 = 31,6 г/моль.", "en": "M = 158 g/mol, z = 5 → M_eq = 158 / 5 = 31.6 g/mol."}
+      ],
+      "prerequisites": ["chemistry.mole.amount", "chemistry.redox.oxidation_state"],
+      "related": ["chemistry.redox.equivalent_amount"],
+      "rule_ids": ["chemistry.redox.equivalent_mass"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.equivalent_amount",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Количество вещества эквивалентов", "uk": "Кількість речовини еквівалентів", "en": "Amount of substance of equivalents"},
+      "definition": {
+        "ru": "Количество вещества эквивалентов равно количеству вещества, умноженному на число электронов на одну частицу: n_eq = n·z.",
+        "uk": "Кількість речовини еквівалентів дорівнює кількості речовини, помноженій на кількість електронів на одну частинку: n_eq = n·z.",
+        "en": "The amount of substance of equivalents equals the amount of substance multiplied by the number of electrons per particle: n_eq = n·z."
+      },
+      "examples": [
+        {"ru": "n = 0,5 моль, z = 5 → n_eq = 0,5·5 = 2,5 моль.", "uk": "n = 0,5 моль, z = 5 → n_eq = 0,5·5 = 2,5 моль.", "en": "n = 0.5 mol, z = 5 → n_eq = 0.5·5 = 2.5 mol."}
+      ],
+      "prerequisites": ["chemistry.redox.equivalent_mass"],
+      "related": ["chemistry.redox.balance_by_equivalents"],
+      "rule_ids": ["chemistry.redox.equivalent_amount"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.redox.balance_by_equivalents",
+      "domain": "chemistry",
+      "topic": "redox",
+      "title": {"ru": "Расчёт по электронному балансу", "uk": "Розрахунок за електронним балансом", "en": "Calculation by electron balance"},
+      "definition": {
+        "ru": "В реакции восстановитель и окислитель расходуются в таких количествах, что число отданных и принятых электронов равно. Отсюда n2 = n1·z1 / z2.",
+        "uk": "У реакції відновник і окисник витрачаються в таких кількостях, що кількість відданих і прийнятих електронів рівна. Звідси n2 = n1·z1 / z2.",
+        "en": "In a reaction the reducing agent and the oxidizer are consumed so that donated and accepted electrons match. Hence n2 = n1·z1 / z2."
+      },
+      "examples": [
+        {"ru": "n1 = 2 моль, z1 = 3, z2 = 6 → n2 = 2·3 / 6 = 1 моль.", "uk": "n1 = 2 моль, z1 = 3, z2 = 6 → n2 = 2·3 / 6 = 1 моль.", "en": "n1 = 2 mol, z1 = 3, z2 = 6 → n2 = 2·3 / 6 = 1 mol."}
+      ],
+      "prerequisites": ["chemistry.redox.equivalent_amount"],
+      "related": ["chemistry.redox.balance_coefficient"],
+      "rule_ids": ["chemistry.redox.oxidizer_amount_by_balance"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.neutrons",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Число нейтронов в ядре", "uk": "Кількість нейтронів у ядрі", "en": "Number of neutrons in a nucleus"},
+      "definition": {
+        "ru": "Массовое число A равно числу нуклонов — протонов и нейтронов. Число нейтронов N = A − Z, где Z — заряд ядра (число протонов).",
+        "uk": "Масове число A дорівнює кількості нуклонів — протонів і нейтронів. Кількість нейтронів N = A − Z, де Z — заряд ядра (кількість протонів).",
+        "en": "The mass number A is the total number of nucleons — protons and neutrons. The number of neutrons N = A − Z, where Z is the nuclear charge (number of protons)."
+      },
+      "examples": [
+        {"ru": "Углерод-12: A = 12, Z = 6 → N = 12 − 6 = 6.", "uk": "Вуглець-12: A = 12, Z = 6 → N = 12 − 6 = 6.", "en": "Carbon-12: A = 12, Z = 6 → N = 12 − 6 = 6."}
+      ],
+      "prerequisites": ["chemistry.atomic_structure.mass_number"],
+      "related": ["chemistry.periodic_law.electrons_atom"],
+      "rule_ids": ["chemistry.periodic_law.neutrons"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.electrons_atom",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Число электронов в нейтральном атоме", "uk": "Кількість електронів у нейтральному атомі", "en": "Number of electrons in a neutral atom"},
+      "definition": {
+        "ru": "В нейтральном атоме число электронов равно заряду ядра, то есть порядковому номеру элемента: e = Z.",
+        "uk": "У нейтральному атомі кількість електронів дорівнює заряду ядра, тобто порядковому номеру елемента: e = Z.",
+        "en": "In a neutral atom the number of electrons equals the nuclear charge, that is the atomic number: e = Z."
+      },
+      "examples": [
+        {"ru": "Хлор: Z = 17 → e = 17.", "uk": "Хлор: Z = 17 → e = 17.", "en": "Chlorine: Z = 17 → e = 17."}
+      ],
+      "prerequisites": ["chemistry.atomic_structure.mass_number"],
+      "related": ["chemistry.periodic_law.ion_electrons"],
+      "rule_ids": ["chemistry.periodic_law.electrons_atom"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.ion_electrons",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Число электронов в ионе", "uk": "Кількість електронів в іоні", "en": "Number of electrons in an ion"},
+      "definition": {
+        "ru": "При образовании положительного иона атом теряет электроны, при образовании отрицательного — приобретает. Число электронов в ионе: e = Z − q, где q — заряд иона.",
+        "uk": "Під час утворення позитивного йона атом втрачає електрони, під час утворення негативного — приєднує. Кількість електронів в йоні: e = Z − q, де q — заряд йона.",
+        "en": "A positive ion forms when an atom loses electrons and a negative ion when it gains them. The number of electrons in an ion is e = Z − q, where q is the ion charge."
+      },
+      "examples": [
+        {"ru": "Mg²⁺: Z = 12, q = +2 → e = 12 − 2 = 10.", "uk": "Mg²⁺: Z = 12, q = +2 → e = 12 − 2 = 10.", "en": "Mg²⁺: Z = 12, q = +2 → e = 12 − 2 = 10."}
+      ],
+      "prerequisites": ["chemistry.periodic_law.electrons_atom"],
+      "related": ["chemistry.chemical_bond.ion_charge"],
+      "rule_ids": ["chemistry.periodic_law.ion_electrons"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.highest_oxidation_state",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Высшая степень окисления", "uk": "Найвищий ступінь окиснення", "en": "Highest oxidation state"},
+      "definition": {
+        "ru": "Высшая положительная степень окисления элемента главной подгруппы равна номеру группы: s_max = G.",
+        "uk": "Найвищий позитивний ступінь окиснення елемента головної підгрупи дорівнює номеру групи: s_max = G.",
+        "en": "The highest positive oxidation state of a main-group element equals its group number: s_max = G."
+      },
+      "examples": [
+        {"ru": "Сера в VI группе → s_max = +6.", "uk": "Сульфур у VI групі → s_max = +6.", "en": "Sulfur in group VI → s_max = +6."}
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state"],
+      "related": ["chemistry.periodic_law.hydrogen_valence"],
+      "rule_ids": ["chemistry.periodic_law.highest_oxidation_state"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.hydrogen_valence",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Валентность по водороду", "uk": "Валентність за гідрогеном", "en": "Hydrogen valence"},
+      "definition": {
+        "ru": "Низшая валентность элемента в летучем водородном соединении равна 8 − G, где G — номер группы: V_H = 8 − G.",
+        "uk": "Найнижча валентність елемента в леткій водневій сполуці дорівнює 8 − G, де G — номер групи: V_H = 8 − G.",
+        "en": "The lowest valence of an element in its volatile hydrogen compound equals 8 − G, where G is the group number: V_H = 8 − G."
+      },
+      "examples": [
+        {"ru": "Сера в VI группе → V_H = 8 − 6 = 2 (H₂S).", "uk": "Сульфур у VI групі → V_H = 8 − 6 = 2 (H₂S).", "en": "Sulfur in group VI → V_H = 8 − 6 = 2 (H₂S)."}
+      ],
+      "prerequisites": ["chemistry.periodic_law.highest_oxidation_state"],
+      "related": ["chemistry.chemical_bond.valence"],
+      "rule_ids": ["chemistry.periodic_law.hydrogen_valence"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.periodic_law.energy_levels",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "title": {"ru": "Число энергетических уровней", "uk": "Кількість енергетичних рівнів", "en": "Number of energy levels"},
+      "definition": {
+        "ru": "Число энергетических уровней в атоме равно номеру периода, в котором стоит элемент: n = P.",
+        "uk": "Кількість енергетичних рівнів в атомі дорівнює номеру періоду, в якому стоїть елемент: n = P.",
+        "en": "The number of energy levels in an atom equals the number of the period the element belongs to: n = P."
+      },
+      "examples": [
+        {"ru": "Элемент 3-го периода → n = 3 энергетических уровня.", "uk": "Елемент 3-го періоду → n = 3 енергетичних рівні.", "en": "An element of period 3 → n = 3 energy levels."}
+      ],
+      "prerequisites": ["chemistry.atomic_structure.mass_number"],
+      "related": ["chemistry.periodic_law.electrons_atom"],
+      "rule_ids": ["chemistry.periodic_law.energy_levels"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.oxidation_state_binary",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Степень окисления в бинарном соединении", "uk": "Ступінь окиснення в бінарній сполуці", "en": "Oxidation state in a binary compound"},
+      "definition": {
+        "ru": "В нейтральном бинарном соединении сумма степеней окисления равна нулю: sX = −sY·nY / nX.",
+        "uk": "У нейтральній бінарній сполуці сума ступенів окиснення дорівнює нулю: sX = −sY·nY / nX.",
+        "en": "In a neutral binary compound the sum of oxidation states is zero: sX = −sY·nY / nX."
+      },
+      "examples": [
+        {"ru": "Fe₂O₃: Fe +3, 2 атома Fe, 3 атома O → sO = −3·2 / 3 = −2.", "uk": "Fe₂O₃: Fe +3, 2 атоми Fe, 3 атоми O → sO = −3·2 / 3 = −2.", "en": "Fe₂O₃: Fe +3, 2 Fe atoms, 3 O atoms → sO = −3·2 / 3 = −2."}
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state"],
+      "related": ["chemistry.redox.oxidation_state_sum"],
+      "rule_ids": ["chemistry.chemical_bond.oxidation_state_binary"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.ion_charge",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Заряд многоатомного иона", "uk": "Заряд багатоатомного йона", "en": "Charge of a polyatomic ion"},
+      "definition": {
+        "ru": "Заряд иона равен алгебраической сумме степеней окисления всех его атомов: q = sX·nX + sY·nY.",
+        "uk": "Заряд йона дорівнює алгебраїчній сумі ступенів окиснення всіх його атомів: q = sX·nX + sY·nY.",
+        "en": "The charge of an ion equals the algebraic sum of the oxidation states of all its atoms: q = sX·nX + sY·nY."
+      },
+      "examples": [
+        {"ru": "NH₄⁺: N −3, 4 атома H(+1) → q = −3·1 + 1·4 = +1.", "uk": "NH₄⁺: N −3, 4 атоми H(+1) → q = −3·1 + 1·4 = +1.", "en": "NH₄⁺: N −3, 4 H(+1) atoms → q = −3·1 + 1·4 = +1."}
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state_sum"],
+      "related": ["chemistry.periodic_law.ion_electrons"],
+      "rule_ids": ["chemistry.chemical_bond.ion_charge"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.bond_order",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Кратность связи", "uk": "Кратність зв'язку", "en": "Bond order"},
+      "definition": {
+        "ru": "Кратность связи равна числу общих электронных пар: K = N_e / 2, где N_e — число электронов, общих для двух атомов.",
+        "uk": "Кратність зв'язку дорівнює кількості спільних електронних пар: K = N_e / 2, де N_e — кількість електронів, спільних для двох атомів.",
+        "en": "The bond order equals the number of shared electron pairs: K = N_e / 2, where N_e is the number of electrons shared by two atoms."
+      },
+      "examples": [
+        {"ru": "N₂: 6 общих электронов → K = 6 / 2 = 3 (тройная связь).", "uk": "N₂: 6 спільних електронів → K = 6 / 2 = 3 (потрійний зв'язок).", "en": "N₂: 6 shared electrons → K = 6 / 2 = 3 (triple bond)."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.valence"],
+      "related": ["chemistry.chemical_bond.pi_bonds", "chemistry.chemical_bond.sigma_bonds"],
+      "rule_ids": ["chemistry.chemical_bond.bond_order"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.pi_bonds",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Число π-связей", "uk": "Кількість π-зв'язків", "en": "Number of π bonds"},
+      "definition": {
+        "ru": "Одинарная связь состоит только из σ-связи, двойная — из одной σ- и одной π-связи, тройная — из одной σ- и двух π-связей. Поэтому n_pi = B·(K − 1).",
+        "uk": "Одинарний зв'язок складається лише зі σ-зв'язку, подвійний — з одного σ- і одного π-зв'язку, потрійний — з одного σ- і двох π-зв'язків. Тому n_pi = B·(K − 1).",
+        "en": "A single bond is only a σ bond, a double bond is one σ plus one π bond, a triple bond is one σ plus two π bonds. Hence n_pi = B·(K − 1)."
+      },
+      "examples": [
+        {"ru": "N₂: B = 1, K = 3 → n_pi = 1·(3 − 1) = 2.", "uk": "N₂: B = 1, K = 3 → n_pi = 1·(3 − 1) = 2.", "en": "N₂: B = 1, K = 3 → n_pi = 1·(3 − 1) = 2."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.bond_order"],
+      "related": ["chemistry.chemical_bond.sigma_bonds"],
+      "rule_ids": ["chemistry.chemical_bond.pi_bonds"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.sigma_bonds",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Число σ-связей", "uk": "Кількість σ-зв'язків", "en": "Number of σ bonds"},
+      "definition": {
+        "ru": "Суммарная кратность всех связей равна числу σ-связей плюс число π-связей: sigma = B_total − n_pi.",
+        "uk": "Сумарна кратність усіх зв'язків дорівнює кількості σ-зв'язків плюс кількість π-зв'язків: sigma = B_total − n_pi.",
+        "en": "The total bond order equals the number of σ bonds plus the number of π bonds: sigma = B_total − n_pi."
+      },
+      "examples": [
+        {"ru": "CO₂: B_total = 4, n_pi = 2 → sigma = 4 − 2 = 2.", "uk": "CO₂: B_total = 4, n_pi = 2 → sigma = 4 − 2 = 2.", "en": "CO₂: B_total = 4, n_pi = 2 → sigma = 4 − 2 = 2."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.pi_bonds"],
+      "related": ["chemistry.chemical_bond.hybrid_pairs"],
+      "rule_ids": ["chemistry.chemical_bond.sigma_bonds"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.hybrid_pairs",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Число гибридных пар (метод Гиллеспи)", "uk": "Кількість гібридних пар (метод Гіллеспі)", "en": "Number of hybrid pairs (Gillespie method)"},
+      "definition": {
+        "ru": "Число гибридных электронных пар равно числу σ-связей B плюс число неподелённых пар L: P = B + L. Оно определяет тип гибридизации (2 — sp, 3 — sp², 4 — sp³).",
+        "uk": "Кількість гібридних електронних пар дорівнює кількості σ-зв'язків B плюс кількість неподілених пар L: P = B + L. Вона визначає тип гібридизації (2 — sp, 3 — sp², 4 — sp³).",
+        "en": "The number of hybrid electron pairs equals the number of σ bonds B plus the number of lone pairs L: P = B + L. It determines the hybridization type (2 — sp, 3 — sp², 4 — sp³)."
+      },
+      "examples": [
+        {"ru": "CH₄: B = 4, L = 0 → P = 4 (sp³).", "uk": "CH₄: B = 4, L = 0 → P = 4 (sp³).", "en": "CH₄: B = 4, L = 0 → P = 4 (sp³)."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.sigma_bonds"],
+      "related": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "rule_ids": ["chemistry.chemical_bond.hybrid_pairs"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.hybrid_orbital_count",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Число гибридных орбиталей", "uk": "Кількість гібридних орбіталей", "en": "Number of hybrid orbitals"},
+      "definition": {
+        "ru": "Каждой гибридной электронной паре соответствует одна гибридная орбиталь: H = P.",
+        "uk": "Кожній гібридній електронній парі відповідає одна гібридна орбіталь: H = P.",
+        "en": "Each hybrid electron pair corresponds to one hybrid orbital: H = P."
+      },
+      "examples": [
+        {"ru": "P = 4 → H = 4 гибридные орбитали (sp³).", "uk": "P = 4 → H = 4 гібридні орбіталі (sp³).", "en": "P = 4 → H = 4 hybrid orbitals (sp³)."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.hybrid_pairs"],
+      "related": ["chemistry.chemical_bond.s_character"],
+      "rule_ids": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.s_character",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Доля s-орбитали", "uk": "Частка s-орбіталі", "en": "s-character"},
+      "definition": {
+        "ru": "В гибридизации участвует одна s-орбиталь, распределённая поровну между P гибридными орбиталями, поэтому доля s-характера равна 100/P процентов.",
+        "uk": "У гібридизації бере участь одна s-орбіталь, розподілена порівну між P гібридними орбіталями, тому частка s-характеру дорівнює 100/P відсотків.",
+        "en": "One s orbital is shared equally among P hybrid orbitals, so the s-character is 100/P percent."
+      },
+      "examples": [
+        {"ru": "sp³: P = 4 → 100 / 4 = 25 %.", "uk": "sp³: P = 4 → 100 / 4 = 25 %.", "en": "sp³: P = 4 → 100 / 4 = 25 %."}
+      ],
+      "prerequisites": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "related": ["chemistry.chemical_bond.hybrid_pairs"],
+      "rule_ids": ["chemistry.chemical_bond.s_character_percent"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    },
+    {
+      "id": "chemistry.chemical_bond.valence",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "title": {"ru": "Валентность по числу связей", "uk": "Валентність за кількістю зв'язків", "en": "Valence from the number of bonds"},
+      "definition": {
+        "ru": "Валентность атома равна числу химических связей, которые он образует с другими атомами: V = B.",
+        "uk": "Валентність атома дорівнює кількості хімічних зв'язків, які він утворює з іншими атомами: V = B.",
+        "en": "The valence of an atom equals the number of chemical bonds it forms with other atoms: V = B."
+      },
+      "examples": [
+        {"ru": "В метане CH₄ углерод образует 4 связи → V = 4.", "uk": "У метані CH₄ карбон утворює 4 зв'язки → V = 4.", "en": "In methane CH₄ carbon forms 4 bonds → V = 4."}
+      ],
+      "prerequisites": ["chemistry.periodic_law.hydrogen_valence"],
+      "related": ["chemistry.chemical_bond.bond_order"],
+      "rule_ids": ["chemistry.chemical_bond.valence"],
+      "source": "LUMEN chemistry concepts wave 11A"
+    }
+  ]
+}

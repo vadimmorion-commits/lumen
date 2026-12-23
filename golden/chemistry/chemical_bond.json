@@ -1,0 +1,243 @@
+{
+  "package_id": "chemistry.golden.chemical_bond",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_bond",
+  "cases": [
+    {
+      "id": "chem.bond.os_binary.1",
+      "description": "H₂O: sH = +1, nH = 2, nO = 1 → sO = −2",
+      "model": {"problem_id": "golden-chem-bond-ob-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sY", "value": 1}, {"symbol": "nY", "value": 2}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "-2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.oxidation_state_binary"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.os_binary.2",
+      "description": "CH₄: sH = +1, nH = 4 → sC = −4",
+      "model": {"problem_id": "golden-chem-bond-ob-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sY", "value": 1}, {"symbol": "nY", "value": 4}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "-4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.oxidation_state_binary"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.os_binary.3",
+      "description": "FeCl₃: sCl = −1, nCl = 3 → sFe = +3",
+      "model": {"problem_id": "golden-chem-bond-ob-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sY", "value": -1}, {"symbol": "nY", "value": 3}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "3"}],
+      "required_rule_ids": ["chemistry.chemical_bond.oxidation_state_binary"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.ion_charge.1",
+      "description": "SO₄²⁻: (+6)·1 + (−2)·4 = −2",
+      "model": {"problem_id": "golden-chem-bond-ic-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": 6}, {"symbol": "nX", "value": 1}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 4}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "expected_status": "verified",
+      "expected_answers": [{"q": "-2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.ion_charge"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.ion_charge.2",
+      "description": "NH₄⁺: (−3)·1 + (+1)·4 = +1",
+      "model": {"problem_id": "golden-chem-bond-ic-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": -3}, {"symbol": "nX", "value": 1}, {"symbol": "sY", "value": 1}, {"symbol": "nY", "value": 4}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "expected_status": "verified",
+      "expected_answers": [{"q": "1"}],
+      "required_rule_ids": ["chemistry.chemical_bond.ion_charge"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.ion_charge.3",
+      "description": "PO₄³⁻: (+5)·1 + (−2)·4 = −3",
+      "model": {"problem_id": "golden-chem-bond-ic-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": 5}, {"symbol": "nX", "value": 1}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 4}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "expected_status": "verified",
+      "expected_answers": [{"q": "-3"}],
+      "required_rule_ids": ["chemistry.chemical_bond.ion_charge"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.bond_order.1",
+      "description": "2 общих электрона → K = 1",
+      "model": {"problem_id": "golden-chem-bond-bo-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "N_e", "value": 2}], "unknowns": [{"symbol": "K"}], "equations": [], "requested_outputs": ["K"]},
+      "expected_status": "verified",
+      "expected_answers": [{"K": "1"}],
+      "required_rule_ids": ["chemistry.chemical_bond.bond_order"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.bond_order.2",
+      "description": "4 общих электрона → K = 2",
+      "model": {"problem_id": "golden-chem-bond-bo-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "N_e", "value": 4}], "unknowns": [{"symbol": "K"}], "equations": [], "requested_outputs": ["K"]},
+      "expected_status": "verified",
+      "expected_answers": [{"K": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.bond_order"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.bond_order.3",
+      "description": "6 общих электронов → K = 3",
+      "model": {"problem_id": "golden-chem-bond-bo-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "N_e", "value": 6}], "unknowns": [{"symbol": "K"}], "equations": [], "requested_outputs": ["K"]},
+      "expected_status": "verified",
+      "expected_answers": [{"K": "3"}],
+      "required_rule_ids": ["chemistry.chemical_bond.bond_order"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.pi.1",
+      "description": "N₂: B = 1, K = 3 → n_pi = 2",
+      "model": {"problem_id": "golden-chem-bond-pi-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 1}, {"symbol": "K", "value": 3}], "unknowns": [{"symbol": "n_pi"}], "equations": [], "requested_outputs": ["n_pi"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n_pi": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.pi_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.pi.2",
+      "description": "CO₂: две двойные связи, B = 2, K = 2 → n_pi = 2",
+      "model": {"problem_id": "golden-chem-bond-pi-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 2}, {"symbol": "K", "value": 2}], "unknowns": [{"symbol": "n_pi"}], "equations": [], "requested_outputs": ["n_pi"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n_pi": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.pi_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.pi.3",
+      "description": "O₂: B = 1, K = 2 → n_pi = 1",
+      "model": {"problem_id": "golden-chem-bond-pi-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 1}, {"symbol": "K", "value": 2}], "unknowns": [{"symbol": "n_pi"}], "equations": [], "requested_outputs": ["n_pi"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n_pi": "1"}],
+      "required_rule_ids": ["chemistry.chemical_bond.pi_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.sigma.1",
+      "description": "CO₂: B_total = 4, n_pi = 2 → sigma = 2",
+      "model": {"problem_id": "golden-chem-bond-sg-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B_total", "value": 4}, {"symbol": "n_pi", "value": 2}], "unknowns": [{"symbol": "sigma"}], "equations": [], "requested_outputs": ["sigma"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sigma": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.sigma_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.sigma.2",
+      "description": "N₂: B_total = 3, n_pi = 2 → sigma = 1",
+      "model": {"problem_id": "golden-chem-bond-sg-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B_total", "value": 3}, {"symbol": "n_pi", "value": 2}], "unknowns": [{"symbol": "sigma"}], "equations": [], "requested_outputs": ["sigma"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sigma": "1"}],
+      "required_rule_ids": ["chemistry.chemical_bond.sigma_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.sigma.3",
+      "description": "C₂H₄: B_total = 6, n_pi = 1 → sigma = 5",
+      "model": {"problem_id": "golden-chem-bond-sg-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B_total", "value": 6}, {"symbol": "n_pi", "value": 1}], "unknowns": [{"symbol": "sigma"}], "equations": [], "requested_outputs": ["sigma"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sigma": "5"}],
+      "required_rule_ids": ["chemistry.chemical_bond.sigma_bonds"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_pairs.1",
+      "description": "CH₄: B = 4, L = 0 → P = 4 (sp³)",
+      "model": {"problem_id": "golden-chem-bond-hp-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 4}, {"symbol": "L", "value": 0}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified",
+      "expected_answers": [{"P": "4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_pairs"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_pairs.2",
+      "description": "NH₃: B = 3, L = 1 → P = 4 (sp³)",
+      "model": {"problem_id": "golden-chem-bond-hp-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 3}, {"symbol": "L", "value": 1}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified",
+      "expected_answers": [{"P": "4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_pairs"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_pairs.3",
+      "description": "H₂O: B = 2, L = 2 → P = 4 (sp³)",
+      "model": {"problem_id": "golden-chem-bond-hp-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 2}, {"symbol": "L", "value": 2}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified",
+      "expected_answers": [{"P": "4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_pairs"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_pairs.4",
+      "description": "BeCl₂: B = 2, L = 0 → P = 2 (sp)",
+      "model": {"problem_id": "golden-chem-bond-hp-4", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 2}, {"symbol": "L", "value": 0}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified",
+      "expected_answers": [{"P": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_pairs"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_orb.1",
+      "description": "BeCl₂: P = 2 → H = 2",
+      "model": {"problem_id": "golden-chem-bond-ho-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 2}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified",
+      "expected_answers": [{"H": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_orb.2",
+      "description": "BF₃: P = 3 → H = 3",
+      "model": {"problem_id": "golden-chem-bond-ho-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 3}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified",
+      "expected_answers": [{"H": "3"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.hybrid_orb.3",
+      "description": "CH₄: P = 4 → H = 4",
+      "model": {"problem_id": "golden-chem-bond-ho-3", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 4}], "unknowns": [{"symbol": "H"}], "equations": [], "requested_outputs": ["H"]},
+      "expected_status": "verified",
+      "expected_answers": [{"H": "4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.hybrid_orbital_count"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.s_char.1",
+      "description": "sp: P = 2 → s = 50 %",
+      "model": {"problem_id": "golden-chem-bond-sc-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 2}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "expected_status": "verified",
+      "expected_answers": [{"s": "50"}],
+      "required_rule_ids": ["chemistry.chemical_bond.s_character_percent"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.s_char.2",
+      "description": "sp³: P = 4 → s = 25 %",
+      "model": {"problem_id": "golden-chem-bond-sc-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 4}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "expected_status": "verified",
+      "expected_answers": [{"s": "25"}],
+      "required_rule_ids": ["chemistry.chemical_bond.s_character_percent"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.valence.1",
+      "description": "Углерод в CH₄: 4 связи → V = 4",
+      "model": {"problem_id": "golden-chem-bond-vl-1", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 4}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "expected_status": "verified",
+      "expected_answers": [{"V": "4"}],
+      "required_rule_ids": ["chemistry.chemical_bond.valence"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.bond.valence.2",
+      "description": "Кислород в H₂O: 2 связи → V = 2",
+      "model": {"problem_id": "golden-chem-bond-vl-2", "domain": "chemistry", "topic": "chemical_bond", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": 2}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "expected_status": "verified",
+      "expected_answers": [{"V": "2"}],
+      "required_rule_ids": ["chemistry.chemical_bond.valence"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

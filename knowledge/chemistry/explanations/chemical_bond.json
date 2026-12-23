@@ -1,0 +1,244 @@
+{
+  "package_id": "chemistry.explanations.chemical_bond",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_bond",
+  "source": "LUMEN chemistry explanations wave 11A",
+  "templates": [
+    {
+      "key": "chemistry.chemical_bond.oxidation_state_binary",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "В бинарном соединении два элемента. Сумма степеней окисления равна нулю: у известного элемента {sY}, атомов {nY}, значит искомый элемент получает противоположный заряд.", "uk": "У бінарній сполуці два елементи. Сума ступенів окиснення дорівнює нулю: у відомого елемента {sY}, атомів {nY}, отже шуканий елемент отримує протилежний заряд.", "en": "A binary compound has two elements. Oxidation states sum to zero: the known element has {sY} with {nY} atoms, so the unknown takes the opposite charge."},
+        "why": {"ru": "sX·nX + sY·nY = 0. Выражаем sX: sX = −sY·nY/nX. Знаки при этом меняются на противоположные.", "uk": "sX·nX + sY·nY = 0. Виражаємо sX: sX = −sY·nY/nX. Знаки при цьому змінюються на протилежні.", "en": "sX·nX + sY·nY = 0 gives sX = −sY·nY/nX; the sign flips."}
+      },
+      "title": {"ru": "Степень окисления в бинарном соединении", "uk": "Ступінь окиснення в бінарній сполуці", "en": "Oxidation state in a binary compound"},
+      "short": {"ru": "sX = −sY·nY/nX: вклад известного элемента делим на число атомов искомого.", "uk": "sX = −sY·nY/nX: внесок відомого елемента ділимо на число атомів шуканого.", "en": "sX = −sY·nY/nX: known contribution divided by unknown atom count."},
+      "detailed": {
+        "what": {"ru": "Находим степень окисления элемента в бинарном соединении: sX = −sY·nY/nX.", "uk": "Знаходимо ступінь окиснення елемента в бінарній сполуці: sX = −sY·nY/nX.", "en": "Find the oxidation state in a binary compound: sX = −sY·nY/nX."},
+        "why": {"ru": "Нейтральная молекула в сумме имеет заряд 0, поэтому на искомый элемент приходится заряд, противоположный вкладу известного.", "uk": "Нейтральна молекула в сумі має заряд 0, тому на шуканий елемент припадає заряд, протилежний внеску відомого.", "en": "A neutral molecule has charge 0, so the unknown element carries the opposite of the known contribution."},
+        "formula": "sX = (0 - sY * nY) / nX",
+        "substitution": "(0 - {sY} * {nY}) / {nX} = {result_value}",
+        "result": {"ru": "Степень окисления равна {result_value}.", "uk": "Ступінь окиснення дорівнює {result_value}.", "en": "The oxidation state is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как определить степень окисления по формуле бинарного соединения.", "uk": "Як визначити ступінь окиснення за формулою бінарної сполуки.", "en": "How to determine oxidation state from a binary formula."},
+        "micro_steps": [
+          {"ru": "Известный элемент даёт вклад sY·nY = {sY}·{nY}.", "uk": "Відомий елемент дає внесок sY·nY = {sY}·{nY}.", "en": "The known element contributes {sY}·{nY}."},
+          {"ru": "Сумма должна быть нулевой, значит вклад искомого элемента противоположен.", "uk": "Сума має бути нульовою, отже внесок шуканого елемента протилежний.", "en": "The sum is zero, so the unknown contribution is opposite."},
+          {"ru": "Делим на число атомов искомого: {substitution}.", "uk": "Ділимо на число атомів шуканого: {substitution}.", "en": "Divide by its atom count: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.ion_charge",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Заряд сложного иона — это сумма степеней окисления всех его атомов с учётом их числа: {sX}·{nX} + {sY}·{nY}.", "uk": "Заряд складного йона — це сума ступенів окиснення всіх його атомів із урахуванням їх числа: {sX}·{nX} + {sY}·{nY}.", "en": "The charge of a polyatomic ion is the sum of all atomic oxidation states weighted by counts: {sX}·{nX} + {sY}·{nY}."},
+        "why": {"ru": "Каждый атом вносит свой условный заряд. Сложив их, получаем заряд всего иона — например, у сульфата −2.", "uk": "Кожен атом вносить свій умовний заряд. Склавши їх, отримуємо заряд усього йона — наприклад, у сульфату −2.", "en": "Each atom contributes its formal charge; summing gives the ion charge, e.g. −2 for sulfate."}
+      },
+      "title": {"ru": "Заряд сложного иона", "uk": "Заряд складного йона", "en": "Charge of a polyatomic ion"},
+      "short": {"ru": "q = sX·nX + sY·nY: складываем вклады всех атомов.", "uk": "q = sX·nX + sY·nY: додаємо внески всіх атомів.", "en": "q = sX·nX + sY·nY: sum the contributions of all atoms."},
+      "detailed": {
+        "what": {"ru": "Находим заряд сложного иона: q = sX·nX + sY·nY.", "uk": "Знаходимо заряд складного йона: q = sX·nX + sY·nY.", "en": "Find the polyatomic ion charge: q = sX·nX + sY·nY."},
+        "why": {"ru": "Заряд иона равен сумме степеней окисления атомов, потому что именно так в ионе перераспределены электроны.", "uk": "Заряд йона дорівнює сумі ступенів окиснення атомів, бо саме так у йоні перерозподілені електрони.", "en": "The ion charge equals the sum of atomic oxidation states, which reflects the electron redistribution."},
+        "formula": "q = sX * nX + sY * nY",
+        "substitution": "{sX} * {nX} + {sY} * {nY} = {result_value}",
+        "result": {"ru": "Заряд иона равен {result_value}.", "uk": "Заряд йона дорівнює {result_value}.", "en": "The ion charge is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как проверить заряд кислотного остатка.", "uk": "Як перевірити заряд кислотного залишку.", "en": "How to check an acid residue charge."},
+        "micro_steps": [
+          {"ru": "Степень окисления первого элемента {sX}, таких атомов {nX}.", "uk": "Ступінь окиснення першого елемента {sX}, таких атомів {nX}.", "en": "First element oxidation state {sX}, atom count {nX}."},
+          {"ru": "Второй элемент: {sY} и {nY} атомов.", "uk": "Другий елемент: {sY} і {nY} атомів.", "en": "Second element: {sY} and {nY} atoms."},
+          {"ru": "Складываем: {substitution}.", "uk": "Додаємо: {substitution}.", "en": "Add: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.bond_order",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Химическую связь образует пара электронов. Если в связи участвуют {N_e} электронов, то пар {N_e}/2 — это и есть кратность связи.", "uk": "Хімічний зв'язок утворює пара електронів. Якщо у зв'язку беруть участь {N_e} електронів, то пар {N_e}/2 — це і є кратність зв'язку.", "en": "A chemical bond is formed by an electron pair. If {N_e} electrons take part, there are {N_e}/2 pairs — the bond order."},
+        "why": {"ru": "Одинарная связь — 2 общих электрона, двойная — 4, тройная — 6. Поэтому кратность K = N_e/2.", "uk": "Одинарний зв'язок — 2 спільні електрони, подвійний — 4, потрійний — 6. Тому кратність K = N_e/2.", "en": "A single bond has 2 shared electrons, double 4, triple 6, so K = N_e/2."}
+      },
+      "title": {"ru": "Кратность связи", "uk": "Кратність зв'язку", "en": "Bond order"},
+      "short": {"ru": "K = N_e/2: число общих электронов делим на два.", "uk": "K = N_e/2: число спільних електронів ділимо на два.", "en": "K = N_e/2: shared electrons divided by two."},
+      "detailed": {
+        "what": {"ru": "Находим кратность связи: K = N_e/2.", "uk": "Знаходимо кратність зв'язку: K = N_e/2.", "en": "Find the bond order: K = N_e/2."},
+        "why": {"ru": "Каждая пара электронов соответствует одной связи; число пар и есть кратность.", "uk": "Кожна пара електронів відповідає одному зв'язку; число пар і є кратність.", "en": "Each electron pair is one bond; the number of pairs is the bond order."},
+        "formula": "K = N_e / 2",
+        "substitution": "{N_e} / 2 = {result_value}",
+        "result": {"ru": "Кратность связи равна {result_value}.", "uk": "Кратність зв'язку дорівнює {result_value}.", "en": "The bond order is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как по числу электронов понять, какая это связь.", "uk": "Як за числом електронів зрозуміти, який це зв'язок.", "en": "How electron count tells the bond type."},
+        "micro_steps": [
+          {"ru": "В связи участвуют N_e = {N_e} электронов.", "uk": "У зв'язку беруть участь N_e = {N_e} електронів.", "en": "The bond involves N_e = {N_e} electrons."},
+          {"ru": "Электроны идут парами: пар N_e/2.", "uk": "Електрони йдуть парами: пар N_e/2.", "en": "Electrons come in pairs: N_e/2 pairs."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.pi_bonds",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "В любой связи есть одна σ-связь, а остальные — π. Если кратность связи {K}, то π-связей в ней K − 1. Для {B} таких связей получаем {B}·({K} − 1).", "uk": "У будь-якому зв'язку є один σ-зв'язок, а решта — π. Якщо кратність зв'язку {K}, то π-зв'язків у ньому K − 1. Для {B} таких зв'язків отримуємо {B}·({K} − 1).", "en": "Every bond has one σ bond, the rest are π. With bond order {K} there are K − 1 π bonds each; for {B} bonds that gives {B}·({K} − 1)."},
+        "why": {"ru": "Первая пара электронов образует σ-связь вдоль линии центров, каждая следующая пара — π-связь. Поэтому π = B·(K − 1).", "uk": "Перша пара електронів утворює σ-зв'язок уздовж лінії центрів, кожна наступна пара — π-зв'язок. Тому π = B·(K − 1).", "en": "The first pair forms the σ bond along the internuclear axis, each further pair adds a π bond: π = B·(K − 1)."}
+      },
+      "title": {"ru": "Число π-связей", "uk": "Число π-зв'язків", "en": "Number of π bonds"},
+      "short": {"ru": "π = B·(K − 1): у каждой связи кратности K одна σ и K − 1 π.", "uk": "π = B·(K − 1): у кожного зв'язку кратності K один σ і K − 1 π.", "en": "π = B·(K − 1): a bond of order K has one σ and K − 1 π."},
+      "detailed": {
+        "what": {"ru": "Находим число π-связей: π = B·(K − 1).", "uk": "Знаходимо число π-зв'язків: π = B·(K − 1).", "en": "Find the number of π bonds: π = B·(K − 1)."},
+        "why": {"ru": "Кратность связи — это число общих пар: одна из них σ, остальные π.", "uk": "Кратність зв'язку — це число спільних пар: одна з них σ, решта π.", "en": "Bond order is the number of shared pairs: one σ and the rest π."},
+        "formula": "pi = B * (K - 1)",
+        "substitution": "{B} * ({K} - 1) = {result_value}",
+        "result": {"ru": "Число π-связей равно {result_value}.", "uk": "Число π-зв'язків дорівнює {result_value}.", "en": "The number of π bonds is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как посчитать π-связи в молекуле с кратными связями.", "uk": "Як порахувати π-зв'язки в молекулі з кратними зв'язками.", "en": "How to count π bonds in a molecule with multiple bonds."},
+        "micro_steps": [
+          {"ru": "Связей кратности K = {K} в молекуле: B = {B}.", "uk": "Зв'язків кратності K = {K} у молекулі: B = {B}.", "en": "There are B = {B} bonds of order K = {K}."},
+          {"ru": "Каждая такая связь содержит K − 1 π-связей.", "uk": "Кожен такий зв'язок містить K − 1 π-зв'язків.", "en": "Each such bond contains K − 1 π bonds."},
+          {"ru": "Умножаем и подставляем: {substitution}.", "uk": "Множимо й підставляємо: {substitution}.", "en": "Multiply and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.sigma_bonds",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Всего связей с учётом кратности {B_total}, из них {n_pi} — π-связи. Остальные — σ-связи, значит σ = {B_total} − {n_pi}.", "uk": "Усього зв'язків із урахуванням кратності {B_total}, з них {n_pi} — π-зв'язки. Решта — σ-зв'язки, отже σ = {B_total} − {n_pi}.", "en": "There are {B_total} bonds counting multiplicity, {n_pi} of them are π. The rest are σ: σ = {B_total} − {n_pi}."},
+        "why": {"ru": "Каждая связь содержит одну σ-связь, поэтому σ-связей столько же, сколько отдельных связей между атомами. Вычитая π-связи из общего числа, получаем σ.", "uk": "Кожен зв'язок містить один σ-зв'язок, тому σ-зв'язків стільки ж, скільки окремих зв'язків між атомами. Віднімаючи π-зв'язки від загального числа, отримуємо σ.", "en": "Each bond has one σ bond, so σ bonds equal the number of atom-to-atom bonds. Subtracting π from the total gives σ."}
+      },
+      "title": {"ru": "Число σ-связей", "uk": "Число σ-зв'язків", "en": "Number of σ bonds"},
+      "short": {"ru": "σ = B_total − π: из всех связей вычитаем π-связи.", "uk": "σ = B_total − π: з усіх зв'язків віднімаємо π-зв'язки.", "en": "σ = B_total − π: total bonds minus π bonds."},
+      "detailed": {
+        "what": {"ru": "Находим число σ-связей: σ = B_total − π.", "uk": "Знаходимо число σ-зв'язків: σ = B_total − π.", "en": "Find the number of σ bonds: σ = B_total − π."},
+        "why": {"ru": "В молекуле каждая связь содержит ровно одну σ-связь, а дополнительные связи кратности — π.", "uk": "У молекулі кожен зв'язок містить рівно один σ-зв'язок, а додаткові зв'язки кратності — π.", "en": "Each bond contains exactly one σ bond; extra multiplicity bonds are π."},
+        "formula": "sigma = B_total - pi",
+        "substitution": "{B_total} - {n_pi} = {result_value}",
+        "result": {"ru": "Число σ-связей равно {result_value}.", "uk": "Число σ-зв'язків дорівнює {result_value}.", "en": "The number of σ bonds is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как посчитать σ-связи в молекуле.", "uk": "Як порахувати σ-зв'язки в молекулі.", "en": "How to count σ bonds in a molecule."},
+        "micro_steps": [
+          {"ru": "Общее число связей с учётом кратности: {B_total}.", "uk": "Загальне число зв'язків із урахуванням кратності: {B_total}.", "en": "Total bonds counting multiplicity: {B_total}."},
+          {"ru": "Из них π-связей: {n_pi}.", "uk": "З них π-зв'язків: {n_pi}.", "en": "Of these π bonds: {n_pi}."},
+          {"ru": "Вычитаем и подставляем: {substitution}.", "uk": "Віднімаємо й підставляємо: {substitution}.", "en": "Subtract and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.hybrid_pairs",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Вокруг атома считают электронные пары: связи {B} и неподелённые пары {L}. Всего пар {B} + {L} — по ним и определяют гибридизацию.", "uk": "Навколо атома рахують електронні пари: зв'язки {B} і неподілені пари {L}. Усього пар {B} + {L} — за ними й визначають гібридизацію.", "en": "Around an atom count electron pairs: {B} bonds and {L} lone pairs. Total pairs {B} + {L} determine the hybridization."},
+        "why": {"ru": "Электронные пары отталкиваются и занимают направления максимально далеко друг от друга. Число пар P задаёт тип гибридизации: 2 — sp, 3 — sp², 4 — sp³.", "uk": "Електронні пари відштовхуються й займають напрямки максимально далеко одна від одної. Число пар P задає тип гібридизації: 2 — sp, 3 — sp², 4 — sp³.", "en": "Electron pairs repel and point as far apart as possible. Pair count P sets hybridization: 2 — sp, 3 — sp², 4 — sp³."}
+      },
+      "title": {"ru": "Число электронных пар и гибридизация", "uk": "Число електронних пар і гібридизація", "en": "Electron pairs and hybridization"},
+      "short": {"ru": "P = B + L: складываем связи и неподелённые пары.", "uk": "P = B + L: додаємо зв'язки й неподілені пари.", "en": "P = B + L: bonds plus lone pairs."},
+      "detailed": {
+        "what": {"ru": "Находим число электронных пар: P = B + L.", "uk": "Знаходимо число електронних пар: P = B + L.", "en": "Find the number of electron pairs: P = B + L."},
+        "why": {"ru": "Гибридизация определяется числом электронных облаков вокруг атома — связей и неподелённых пар.", "uk": "Гібридизація визначається числом електронних хмар навколо атома — зв'язків і неподілених пар.", "en": "Hybridization is set by the number of electron clouds around the atom — bonds and lone pairs."},
+        "formula": "P = B + L",
+        "substitution": "{B} + {L} = {result_value}",
+        "result": {"ru": "Число электронных пар равно {result_value} (2 — sp, 3 — sp², 4 — sp³).", "uk": "Число електронних пар дорівнює {result_value} (2 — sp, 3 — sp², 4 — sp³).", "en": "There are {result_value} electron pairs (2 — sp, 3 — sp², 4 — sp³)."}
+      },
+      "deep": {
+        "intro": {"ru": "Как по числу связей и неподелённых пар определить гибридизацию.", "uk": "Як за числом зв'язків і неподілених пар визначити гібридизацію.", "en": "How bonds and lone pairs determine hybridization."},
+        "micro_steps": [
+          {"ru": "Атом образует B = {B} связей.", "uk": "Атом утворює B = {B} зв'язків.", "en": "The atom forms B = {B} bonds."},
+          {"ru": "У него L = {L} неподелённых пар.", "uk": "У нього L = {L} неподілених пар.", "en": "It has L = {L} lone pairs."},
+          {"ru": "Складываем: {substitution}.", "uk": "Додаємо: {substitution}.", "en": "Add: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.hybrid_orbital_count",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Сколько электронных пар участвует в гибридизации, столько же получается гибридных орбиталей: {P} пар → {P} орбиталей.", "uk": "Скільки електронних пар беруть участь у гібридизації, стільки ж виходить гібридних орбіталей: {P} пар → {P} орбіталей.", "en": "As many hybrid orbitals form as there are hybridizing electron pairs: {P} pairs → {P} orbitals."},
+        "why": {"ru": "Каждая гибридная орбиталь соответствует одному электронному облаку (связи или неподелённой паре). Поэтому H = P.", "uk": "Кожна гібридна орбіталь відповідає одній електронній хмарі (зв'язку або неподіленій парі). Тому H = P.", "en": "Each hybrid orbital corresponds to one electron cloud (a bond or a lone pair), so H = P."}
+      },
+      "title": {"ru": "Число гибридных орбиталей", "uk": "Число гібридних орбіталей", "en": "Number of hybrid orbitals"},
+      "short": {"ru": "H = P: 2 пары — sp, 3 — sp², 4 — sp³.", "uk": "H = P: 2 пари — sp, 3 — sp², 4 — sp³.", "en": "H = P: 2 pairs — sp, 3 — sp², 4 — sp³."},
+      "detailed": {
+        "what": {"ru": "Находим число гибридных орбиталей: H = P.", "uk": "Знаходимо число гібридних орбіталей: H = P.", "en": "Find the number of hybrid orbitals: H = P."},
+        "why": {"ru": "Гибридизация перераспределяет орбитали без изменения их общего числа: сколько пар, столько и орбиталей.", "uk": "Гібридизація перерозподіляє орбіталі без зміни їх загальної кількості: скільки пар, стільки й орбіталей.", "en": "Hybridization rearranges orbitals without changing their total number: pairs equal orbitals."},
+        "formula": "H = P",
+        "substitution": "H = {P} = {result_value}",
+        "result": {"ru": "Число гибридных орбиталей равно {result_value}.", "uk": "Число гібридних орбіталей дорівнює {result_value}.", "en": "The number of hybrid orbitals is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Связь между числом пар и типом гибридизации.", "uk": "Зв'язок між числом пар і типом гібридизації.", "en": "The link between pair count and hybridization type."},
+        "micro_steps": [
+          {"ru": "В гибридизации участвуют P = {P} электронных пар.", "uk": "У гібридизації беруть участь P = {P} електронних пар.", "en": "P = {P} electron pairs take part in hybridization."},
+          {"ru": "Каждая пара занимает одну гибридную орбиталь.", "uk": "Кожна пара займає одну гібридну орбіталь.", "en": "Each pair occupies one hybrid orbital."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.s_character_percent",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "В гибридизации участвуют одна s-орбиталь и несколько p-орбиталей. У sp-гибрида одна s на две орбитали (50 %), у sp² — на три (33,3 %), у sp³ — на четыре (25 %).", "uk": "У гібридизації беруть участь одна s-орбіталь і кілька p-орбіталей. У sp-гібрида одна s на дві орбіталі (50 %), у sp² — на три (33,3 %), у sp³ — на чотири (25 %).", "en": "Hybridization mixes one s orbital with p orbitals. sp gives 1 s per 2 orbitals (50 %), sp² per 3 (33.3 %), sp³ per 4 (25 %)."},
+        "why": {"ru": "s-орбиталь входит в каждую гибридную орбиталь равной долей, поэтому доля s равна 100/P %.", "uk": "s-орбіталь входить у кожну гібридну орбіталь рівною часткою, тому частка s дорівнює 100/P %.", "en": "The s orbital contributes equally to every hybrid orbital, so its share is 100/P %."}
+      },
+      "title": {"ru": "Доля s-орбитали в гибридной", "uk": "Частка s-орбіталі в гібридній", "en": "s character of a hybrid orbital"},
+      "short": {"ru": "s = 100/P %: s-доля обратно пропорциональна числу орбиталей.", "uk": "s = 100/P %: s-частка обернено пропорційна числу орбіталей.", "en": "s = 100/P %: s share is inversely proportional to orbital count."},
+      "detailed": {
+        "what": {"ru": "Находим долю s-орбитали в гибридной, %: s = 100/P.", "uk": "Знаходимо частку s-орбіталі в гібридній, %: s = 100/P.", "en": "Find the s character of a hybrid orbital in %: s = 100/P."},
+        "why": {"ru": "Одна s-орбиталь делится поровну между всеми гибридными орбиталями: из P орбиталей на каждую приходится 1/P часть s-орбитали.", "uk": "Одна s-орбіталь ділиться порівну між усіма гібридними орбіталями: з P орбіталей на кожну припадає 1/P частина s-орбіталі.", "en": "One s orbital is shared equally among all P hybrid orbitals: each gets a 1/P share of it."},
+        "formula": "s = 100 / P",
+        "substitution": "100 / {P} = {result_value}",
+        "result": {"ru": "Доля s-орбитали равна {result_value} %.", "uk": "Частка s-орбіталі дорівнює {result_value} %.", "en": "The s character is {result_value} %."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему у sp, sp² и sp³ разная доля s-орбитали.", "uk": "Чому в sp, sp² і sp³ різна частка s-орбіталі.", "en": "Why sp, sp² and sp³ have different s character."},
+        "micro_steps": [
+          {"ru": "Гибридных орбиталей: P = {P}.", "uk": "Гібридних орбіталей: P = {P}.", "en": "Hybrid orbitals: P = {P}."},
+          {"ru": "s-орбиталей всего одна, она делится на все P.", "uk": "s-орбіталь усього одна, вона ділиться на всі P.", "en": "There is one s orbital shared among all P."},
+          {"ru": "Считаем процент и подставляем: {substitution}.", "uk": "Рахуємо відсоток і підставляємо: {substitution}.", "en": "Compute the percentage and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_bond.valence",
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "angles": {
+        "plain": {"ru": "Валентность атома — это сколько связей он образовал с другими атомами. Если связей {B}, то валентность {B}.", "uk": "Валентність атома — це скільки зв'язків він утворив з іншими атомами. Якщо зв'язків {B}, то валентність {B}.", "en": "An atom's valence is how many bonds it forms. With {B} bonds the valence is {B}."},
+        "why": {"ru": "Каждая связь требует от атома одного электронного облака (или одной валентной возможности). Поэтому валентность равна числу связей: V = B.", "uk": "Кожен зв'язок вимагає від атома однієї електронної хмари (або однієї валентної можливості). Тому валентність дорівнює числу зв'язків: V = B.", "en": "Each bond uses one electron cloud (one valence) of the atom, so V = B."}
+      },
+      "title": {"ru": "Валентность по числу связей", "uk": "Валентність за числом зв'язків", "en": "Valence by bond count"},
+      "short": {"ru": "V = B: валентность равна числу связей.", "uk": "V = B: валентність дорівнює числу зв'язків.", "en": "V = B: valence equals the number of bonds."},
+      "detailed": {
+        "what": {"ru": "Находим валентность атома: V = B.", "uk": "Знаходимо валентність атома: V = B.", "en": "Find the atom's valence: V = B."},
+        "why": {"ru": "Валентность показывает число химических связей, которые атом образует с соседями.", "uk": "Валентність показує число хімічних зв'язків, які атом утворює із сусідами.", "en": "Valence is the number of chemical bonds an atom forms with neighbours."},
+        "formula": "V = B",
+        "substitution": "V = {B} = {result_value}",
+        "result": {"ru": "Валентность равна {result_value}.", "uk": "Валентність дорівнює {result_value}.", "en": "The valence is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как определить валентность по структурной формуле.", "uk": "Як визначити валентність за структурною формулою.", "en": "How to get valence from a structural formula."},
+        "micro_steps": [
+          {"ru": "Считаем черточки-связи, идущие от атома: {B}.", "uk": "Рахуємо риски-зв'язки, що йдуть від атома: {B}.", "en": "Count bond lines from the atom: {B}."},
+          {"ru": "Каждая связь — одна единица валентности.", "uk": "Кожен зв'язок — одна одиниця валентності.", "en": "Each bond is one unit of valence."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

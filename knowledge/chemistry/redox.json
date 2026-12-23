@@ -1,0 +1,266 @@
+{
+  "package_id": "chemistry.redox",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "redox",
+  "source": "LUMEN chemistry wave 11A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.redox.oxidation_state_by_formula",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Степень окисления элемента по формуле",
+      "description": "Сумма степеней окисления атомов в соединении равна заряду частицы: Q = sX·nX + sY·nY, откуда sX = (Q − sY·nY)/nX.",
+      "inputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "1", "description": "Заряд соединения или иона (0 для нейтрального)"},
+        {"symbol": "sY", "type": "scalar", "dimension": "1", "description": "Степень окисления известного элемента"},
+        {"symbol": "nY", "type": "scalar", "dimension": "1", "description": "Число атомов известного элемента в формуле"},
+        {"symbol": "nX", "type": "scalar", "dimension": "1", "description": "Число атомов искомого элемента в формуле"}
+      ],
+      "outputs": [
+        {"symbol": "sX", "type": "scalar", "dimension": "1", "description": "Степень окисления искомого элемента"}
+      ],
+      "expression": "sX = (Q - sY * nY) / nX",
+      "preconditions": ["nY > 0", "nX > 0"],
+      "constraints": ["nX != 0", "nY != 0", "sX != 0", "sY != 0"],
+      "inverse_forms": [
+        "Q = sX * nX + sY * nY",
+        "sY = (Q - sX * nX) / nY",
+        "nY = (Q - sX * nX) / sY",
+        "nX = (Q - sY * nY) / sX"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.oxidation_state_by_formula",
+      "explanation_data": {"formula": "sX = (Q - sY * nY) / nX"},
+      "golden_examples": [
+        {"name": "H₂O: sH = +1, nH = 2, nO = 1 → sO = −2", "inputs": {"Q": 0, "sY": 1, "nY": 2, "nX": 1}, "expected": {"sX": -2}},
+        {"name": "CO₂: sO = −2, nO = 2, nC = 1 → sC = +4", "inputs": {"Q": 0, "sY": -2, "nY": 2, "nX": 1}, "expected": {"sX": 4}},
+        {"name": "Сульфат-ион SO₄²⁻: sO = −2, nO = 4, nS = 1 → sS = +6", "inputs": {"Q": -2, "sY": -2, "nY": 4, "nX": 1}, "expected": {"sX": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.oxidation_state_sum",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сумма степеней окисления в соединении",
+      "description": "Сумма степеней окисления всех атомов равна нулю для нейтрального соединения и заряду иона: S = sX·nX + sY·nY.",
+      "inputs": [
+        {"symbol": "sX", "type": "scalar", "dimension": "1", "description": "Степень окисления первого элемента"},
+        {"symbol": "nX", "type": "scalar", "dimension": "1", "description": "Число атомов первого элемента"},
+        {"symbol": "sY", "type": "scalar", "dimension": "1", "description": "Степень окисления второго элемента"},
+        {"symbol": "nY", "type": "scalar", "dimension": "1", "description": "Число атомов второго элемента"}
+      ],
+      "outputs": [
+        {"symbol": "S", "type": "scalar", "dimension": "1", "description": "Сумма степеней окисления (заряд частицы)"}
+      ],
+      "expression": "S = sX * nX + sY * nY",
+      "preconditions": ["nX > 0", "nY > 0"],
+      "constraints": ["nX != 0", "nY != 0", "sX != 0", "sY != 0"],
+      "inverse_forms": [
+        "sX = (S - sY * nY) / nX",
+        "nX = (S - sY * nY) / sX",
+        "sY = (S - sX * nX) / nY",
+        "nY = (S - sX * nX) / sY"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.oxidation_state_sum",
+      "explanation_data": {"formula": "S = sX * nX + sY * nY"},
+      "golden_examples": [
+        {"name": "H₂O: (+1)·2 + (−2)·1 = 0 (нейтральная молекула)", "inputs": {"sX": 1, "nX": 2, "sY": -2, "nY": 1}, "expected": {"S": 0}},
+        {"name": "Na₂O: (+1)·2 + (−2)·1 = 0", "inputs": {"sX": 1, "nX": 2, "sY": -2, "nY": 1}, "expected": {"S": 0}},
+        {"name": "SO₄²⁻: (+6)·1 + (−2)·4 = −2 (заряд иона)", "inputs": {"sX": 6, "nX": 1, "sY": -2, "nY": 4}, "expected": {"S": -2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.electron_transfer",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число отданных или принятых электронов",
+      "description": "Число электронов, отданных восстановителем или принятых окислителем, равно изменению степени окисления, умноженному на число атомов: Ne = d·a.",
+      "inputs": [
+        {"symbol": "d", "type": "scalar", "dimension": "1", "description": "Изменение степени окисления (Δст.ок.)"},
+        {"symbol": "a", "type": "scalar", "dimension": "1", "description": "Число атомов данного элемента"}
+      ],
+      "outputs": [
+        {"symbol": "Ne", "type": "scalar", "dimension": "1", "description": "Число отданных или принятых электронов"}
+      ],
+      "expression": "Ne = d * a",
+      "preconditions": ["d > 0", "a > 0"],
+      "constraints": ["d != 0", "a != 0"],
+      "inverse_forms": [
+        "d = Ne / a",
+        "a = Ne / d"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.electron_transfer",
+      "explanation_data": {"formula": "Ne = d * a"},
+      "golden_examples": [
+        {"name": "2Al: 0 → +3, d = 3, a = 2 → Ne = 6", "inputs": {"d": 3, "a": 2}, "expected": {"Ne": 6}},
+        {"name": "S: +4 → +6, d = 2, a = 1 → Ne = 2", "inputs": {"d": 2, "a": 1}, "expected": {"Ne": 2}},
+        {"name": "2Mn: +7 → +2, d = 5, a = 2 → Ne = 10", "inputs": {"d": 5, "a": 2}, "expected": {"Ne": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.balance_coefficient",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Коэффициент вещества при электронном балансе",
+      "description": "Коэффициент перед веществом равен общему числу электронов в балансе, делённому на число электронов, приходящихся на одну частицу: k = N / n.",
+      "inputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Общее число электронов в электронном балансе (НОК)"},
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Число электронов на одну частицу"}
+      ],
+      "outputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1", "description": "Коэффициент перед веществом"}
+      ],
+      "expression": "k = N / n",
+      "preconditions": ["N > 0", "n > 0"],
+      "constraints": ["N != 0", "n != 0", "k != 0"],
+      "inverse_forms": [
+        "N = k * n",
+        "n = N / k"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.balance_coefficient",
+      "explanation_data": {"formula": "k = N / n"},
+      "golden_examples": [
+        {"name": "N = 6, n = 3 → k = 2", "inputs": {"N": 6, "n": 3}, "expected": {"k": 2}},
+        {"name": "N = 10, n = 5 → k = 2", "inputs": {"N": 10, "n": 5}, "expected": {"k": 2}},
+        {"name": "N = 12, n = 4 → k = 3", "inputs": {"N": 12, "n": 4}, "expected": {"k": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.equivalent_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Молярная масса эквивалента окислителя или восстановителя",
+      "description": "Молярная масса эквивалента равна молярной массе, делённой на число электронов, принятых или отданных одной формульной единицей: M_eq = M / z.",
+      "inputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса вещества"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число электронов, принятых или отданных одной частицей"}
+      ],
+      "outputs": [
+        {"symbol": "M_eq", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса эквивалента"}
+      ],
+      "expression": "M_eq = M / z",
+      "preconditions": ["M > 0", "z > 0"],
+      "constraints": ["M != 0", "z != 0", "M_eq != 0"],
+      "inverse_forms": [
+        "M = M_eq * z",
+        "z = M / M_eq"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.equivalent_mass",
+      "explanation_data": {"formula": "M_eq = M / z"},
+      "golden_examples": [
+        {"name": "KMnO₄ (Mn: +7 → +2, z = 5): M = 158 → M_eq = 31,6", "inputs": {"M": 158, "z": 5}, "expected": {"M_eq": "31.6"}},
+        {"name": "K₂Cr₂O₇ (z = 6): M = 294 → M_eq = 49", "inputs": {"M": 294, "z": 6}, "expected": {"M_eq": 49}},
+        {"name": "Al (z = 3): M = 27 → M_eq = 9", "inputs": {"M": 27, "z": 3}, "expected": {"M_eq": 9}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.equivalent_amount",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество вещества эквивалентов",
+      "description": "Количество вещества эквивалентов равно количеству вещества, умноженному на число электронов на одну частицу: n_eq = n·z.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "amount", "description": "Количество вещества"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число электронов на одну частицу"}
+      ],
+      "outputs": [
+        {"symbol": "n_eq", "type": "scalar", "dimension": "amount", "description": "Количество вещества эквивалентов"}
+      ],
+      "expression": "n_eq = n * z",
+      "preconditions": ["n > 0", "z > 0"],
+      "constraints": ["n != 0", "z != 0", "n_eq != 0"],
+      "inverse_forms": [
+        "n = n_eq / z",
+        "z = n_eq / n"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.equivalent_amount",
+      "explanation_data": {"formula": "n_eq = n * z"},
+      "golden_examples": [
+        {"name": "n = 0,5 моль, z = 5 → n_eq = 2,5 моль", "inputs": {"n": "0.5", "z": 5}, "expected": {"n_eq": "2.5"}},
+        {"name": "n = 2 моль, z = 3 → n_eq = 6 моль", "inputs": {"n": 2, "z": 3}, "expected": {"n_eq": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.redox.oxidizer_amount_by_balance",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "redox",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Количество окислителя по электронному балансу",
+      "description": "Число отданных электронов равно числу принятых: n1·z1 = n2·z2, откуда n2 = n1·z1/z2.",
+      "inputs": [
+        {"symbol": "n1", "type": "scalar", "dimension": "amount", "description": "Количество вещества восстановителя"},
+        {"symbol": "z1", "type": "scalar", "dimension": "1", "description": "Число отданных электронов на одну частицу восстановителя"},
+        {"symbol": "z2", "type": "scalar", "dimension": "1", "description": "Число принятых электронов на одну частицу окислителя"}
+      ],
+      "outputs": [
+        {"symbol": "n2", "type": "scalar", "dimension": "amount", "description": "Количество вещества окислителя"}
+      ],
+      "expression": "n2 = n1 * z1 / z2",
+      "preconditions": ["n1 > 0", "z1 > 0", "z2 > 0"],
+      "constraints": ["n1 != 0", "z1 != 0", "z2 != 0", "n2 != 0"],
+      "inverse_forms": [
+        "n1 = n2 * z2 / z1",
+        "z1 = n2 * z2 / n1",
+        "z2 = n1 * z1 / n2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.redox.oxidizer_amount_by_balance",
+      "explanation_data": {"formula": "n2 = n1 * z1 / z2"},
+      "golden_examples": [
+        {"name": "2Al (z1 = 3) и Cl₂ (z2 = 2) → n(Cl₂) = 2·3/2 = 3 моль", "inputs": {"n1": 2, "z1": 3, "z2": 2}, "expected": {"n2": 3}},
+        {"name": "2Al (z1 = 3) и K₂Cr₂O₇ (z2 = 6) → n = 1 моль", "inputs": {"n1": 2, "z1": 3, "z2": 6}, "expected": {"n2": 1}},
+        {"name": "0,5 моль SO₂ (z1 = 2) и O₂ (z2 = 4 на молекулу) → n = 0,25 моль", "inputs": {"n1": "0.5", "z1": 2, "z2": 4}, "expected": {"n2": "0.25"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

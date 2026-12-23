@@ -1,0 +1,215 @@
+{
+  "package_id": "chemistry.periodic_law",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "periodic_law",
+  "source": "LUMEN chemistry wave 11A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.periodic_law.neutrons",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число нейтронов по массовому числу и заряду ядра",
+      "description": "Массовое число равно сумме протонов и нейтронов, поэтому число нейтронов N = A − Z.",
+      "inputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "1", "description": "Массовое число (нуклонное число)"},
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Зарядовое число (число протонов)"}
+      ],
+      "outputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число нейтронов"}
+      ],
+      "expression": "N = A - Z",
+      "preconditions": ["A > 0", "Z > 0", "A > Z"],
+      "constraints": [],
+      "inverse_forms": [
+        "A = Z + N",
+        "Z = A - N"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.neutrons",
+      "explanation_data": {"formula": "N = A - Z"},
+      "golden_examples": [
+        {"name": "Натрий-23: A = 23, Z = 11 → N = 12", "inputs": {"A": 23, "Z": 11}, "expected": {"N": 12}},
+        {"name": "Хлор-35: A = 35, Z = 17 → N = 18", "inputs": {"A": 35, "Z": 17}, "expected": {"N": 18}},
+        {"name": "Углерод-12: A = 12, Z = 6 → N = 6", "inputs": {"A": 12, "Z": 6}, "expected": {"N": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.periodic_law.electrons_atom",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число электронов в нейтральном атоме",
+      "description": "Заряд ядра равен числу протонов Z, и в нейтральном атоме число электронов равно числу протонов: e = Z.",
+      "inputs": [
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Зарядовое число (порядковый номер элемента)"}
+      ],
+      "outputs": [
+        {"symbol": "e", "type": "scalar", "dimension": "1", "description": "Число электронов в атоме"}
+      ],
+      "expression": "e = Z",
+      "preconditions": ["Z > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "Z = e"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.electrons_atom",
+      "explanation_data": {"formula": "e = Z"},
+      "golden_examples": [
+        {"name": "Магний: Z = 12 → e = 12", "inputs": {"Z": 12}, "expected": {"e": 12}},
+        {"name": "Хлор: Z = 17 → e = 17", "inputs": {"Z": 17}, "expected": {"e": 17}},
+        {"name": "Водород: Z = 1 → e = 1", "inputs": {"Z": 1}, "expected": {"e": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.periodic_law.ion_electrons",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число электронов в ионе",
+      "description": "Заряд иона q равен числу протонов минус число электронов: q = Z − e, поэтому e = Z − q. Катион (+q) отдал q электронов, анион (−q) принял |q|.",
+      "inputs": [
+        {"symbol": "Z", "type": "scalar", "dimension": "1", "description": "Зарядовое число (число протонов)"},
+        {"symbol": "q", "type": "scalar", "dimension": "1", "description": "Заряд иона (+1, +2, −1, −2 и т. д.)"}
+      ],
+      "outputs": [
+        {"symbol": "e", "type": "scalar", "dimension": "1", "description": "Число электронов в ионе"}
+      ],
+      "expression": "e = Z - q",
+      "preconditions": ["Z > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "Z = e + q",
+        "q = Z - e"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.ion_electrons",
+      "explanation_data": {"formula": "e = Z - q"},
+      "golden_examples": [
+        {"name": "Na⁺: Z = 11, q = +1 → e = 10", "inputs": {"Z": 11, "q": 1}, "expected": {"e": 10}},
+        {"name": "Cl⁻: Z = 17, q = −1 → e = 18", "inputs": {"Z": 17, "q": -1}, "expected": {"e": 18}},
+        {"name": "Ca²⁺: Z = 20, q = +2 → e = 18", "inputs": {"Z": 20, "q": 2}, "expected": {"e": 18}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.periodic_law.highest_oxidation_state",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Высшая степень окисления по номеру группы",
+      "description": "Для элементов главных подгрупп высшая степень окисления равна номеру группы: s_max = G.",
+      "inputs": [
+        {"symbol": "G", "type": "scalar", "dimension": "1", "description": "Номер группы (для элемента главной подгруппы)"}
+      ],
+      "outputs": [
+        {"symbol": "s_max", "type": "scalar", "dimension": "1", "description": "Высшая степень окисления"}
+      ],
+      "expression": "s_max = G",
+      "preconditions": ["G > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "G = s_max"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.highest_oxidation_state",
+      "explanation_data": {"formula": "s_max = G"},
+      "golden_examples": [
+        {"name": "Сера (VI группа) → s_max = +6", "inputs": {"G": 6}, "expected": {"s_max": 6}},
+        {"name": "Хлор (VII группа) → s_max = +7", "inputs": {"G": 7}, "expected": {"s_max": 7}},
+        {"name": "Азот (V группа) → s_max = +5", "inputs": {"G": 5}, "expected": {"s_max": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.periodic_law.hydrogen_valence",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Валентность по водороду",
+      "description": "Для неметаллов главных подгрупп низшая валентность по водороду равна восьми минус номер группы: V_H = 8 − G.",
+      "inputs": [
+        {"symbol": "G", "type": "scalar", "dimension": "1", "description": "Номер группы (неметалл главной подгруппы)"}
+      ],
+      "outputs": [
+        {"symbol": "V_H", "type": "scalar", "dimension": "1", "description": "Валентность по водороду"}
+      ],
+      "expression": "V_H = 8 - G",
+      "preconditions": ["G > 0", "G < 8"],
+      "constraints": [],
+      "inverse_forms": [
+        "G = 8 - V_H"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.hydrogen_valence",
+      "explanation_data": {"formula": "V_H = 8 - G"},
+      "golden_examples": [
+        {"name": "Азот (V группа) → V_H = 3 (NH₃)", "inputs": {"G": 5}, "expected": {"V_H": 3}},
+        {"name": "Кислород (VI группа) → V_H = 2 (H₂O)", "inputs": {"G": 6}, "expected": {"V_H": 2}},
+        {"name": "Углерод (IV группа) → V_H = 4 (CH₄)", "inputs": {"G": 4}, "expected": {"V_H": 4}},
+        {"name": "Хлор (VII группа) → V_H = 1 (HCl)", "inputs": {"G": 7}, "expected": {"V_H": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.periodic_law.energy_levels",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число энергетических уровней по номеру периода",
+      "description": "Число энергетических уровней (электронных слоёв) в атоме равно номеру периода: n = P.",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "1", "description": "Номер периода"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Число энергетических уровней"}
+      ],
+      "expression": "n = P",
+      "preconditions": ["P > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "P = n"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.periodic_law.energy_levels",
+      "explanation_data": {"formula": "n = P"},
+      "golden_examples": [
+        {"name": "Натрий (3-й период) → n = 3", "inputs": {"P": 3}, "expected": {"n": 3}},
+        {"name": "Кальций (4-й период) → n = 4", "inputs": {"P": 4}, "expected": {"n": 4}},
+        {"name": "Гелий (1-й период) → n = 1", "inputs": {"P": 1}, "expected": {"n": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

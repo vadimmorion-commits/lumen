@@ -1,0 +1,189 @@
+{
+  "package_id": "chemistry.golden.redox",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "redox",
+  "cases": [
+    {
+      "id": "chem.redox.oxidation_state.1",
+      "description": "H₂O: sH = +1, nH = 2, nO = 1 → sO = −2",
+      "model": {"problem_id": "golden-chem-redox-os-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 0}, {"symbol": "sY", "value": 1}, {"symbol": "nY", "value": 2}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "-2"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_by_formula"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.oxidation_state.2",
+      "description": "CO₂: sO = −2, nO = 2, nC = 1 → sC = +4",
+      "model": {"problem_id": "golden-chem-redox-os-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 0}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 2}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "4"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_by_formula"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.oxidation_state.3",
+      "description": "SO₄²⁻: Q = −2, sO = −2, nO = 4, nS = 1 → sS = +6",
+      "model": {"problem_id": "golden-chem-redox-os-3", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": -2}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 4}, {"symbol": "nX", "value": 1}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "6"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_by_formula"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.oxidation_state.4",
+      "description": "Al₂O₃: sO = −2, nO = 3, nAl = 2 → sAl = +3",
+      "model": {"problem_id": "golden-chem-redox-os-4", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "Q", "value": 0}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 3}, {"symbol": "nX", "value": 2}], "unknowns": [{"symbol": "sX"}], "equations": [], "requested_outputs": ["sX"]},
+      "expected_status": "verified",
+      "expected_answers": [{"sX": "3"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_by_formula"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.os_sum.1",
+      "description": "H₂O: (+1)·2 + (−2)·1 = 0",
+      "model": {"problem_id": "golden-chem-redox-sum-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": 1}, {"symbol": "nX", "value": 2}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 1}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified",
+      "expected_answers": [{"S": "0"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_sum"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.os_sum.2",
+      "description": "SO₄²⁻: (+6)·1 + (−2)·4 = −2",
+      "model": {"problem_id": "golden-chem-redox-sum-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": 6}, {"symbol": "nX", "value": 1}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 4}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified",
+      "expected_answers": [{"S": "-2"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_sum"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.os_sum.3",
+      "description": "Na₂O: (+1)·2 + (−2)·1 = 0",
+      "model": {"problem_id": "golden-chem-redox-sum-3", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "sX", "value": 1}, {"symbol": "nX", "value": 2}, {"symbol": "sY", "value": -2}, {"symbol": "nY", "value": 1}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified",
+      "expected_answers": [{"S": "0"}],
+      "required_rule_ids": ["chemistry.redox.oxidation_state_sum"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.electrons.1",
+      "description": "2Al: 0 → +3, d = 3, a = 2 → Ne = 6",
+      "model": {"problem_id": "golden-chem-redox-el-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": 3}, {"symbol": "a", "value": 2}], "unknowns": [{"symbol": "Ne"}], "equations": [], "requested_outputs": ["Ne"]},
+      "expected_status": "verified",
+      "expected_answers": [{"Ne": "6"}],
+      "required_rule_ids": ["chemistry.redox.electron_transfer"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.electrons.2",
+      "description": "S: +4 → +6, d = 2, a = 1 → Ne = 2",
+      "model": {"problem_id": "golden-chem-redox-el-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": 2}, {"symbol": "a", "value": 1}], "unknowns": [{"symbol": "Ne"}], "equations": [], "requested_outputs": ["Ne"]},
+      "expected_status": "verified",
+      "expected_answers": [{"Ne": "2"}],
+      "required_rule_ids": ["chemistry.redox.electron_transfer"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.electrons.3",
+      "description": "2Mn: +7 → +2, d = 5, a = 2 → Ne = 10",
+      "model": {"problem_id": "golden-chem-redox-el-3", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "d", "value": 5}, {"symbol": "a", "value": 2}], "unknowns": [{"symbol": "Ne"}], "equations": [], "requested_outputs": ["Ne"]},
+      "expected_status": "verified",
+      "expected_answers": [{"Ne": "10"}],
+      "required_rule_ids": ["chemistry.redox.electron_transfer"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_coeff.1",
+      "description": "N = 6, n = 3 → k = 2",
+      "model": {"problem_id": "golden-chem-redox-bc-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 6}, {"symbol": "n", "value": 3}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "expected_status": "verified",
+      "expected_answers": [{"k": "2"}],
+      "required_rule_ids": ["chemistry.redox.balance_coefficient"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_coeff.2",
+      "description": "N = 10, n = 5 → k = 2",
+      "model": {"problem_id": "golden-chem-redox-bc-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 10}, {"symbol": "n", "value": 5}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "expected_status": "verified",
+      "expected_answers": [{"k": "2"}],
+      "required_rule_ids": ["chemistry.redox.balance_coefficient"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_coeff.3",
+      "description": "N = 12, n = 4 → k = 3",
+      "model": {"problem_id": "golden-chem-redox-bc-3", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 12}, {"symbol": "n", "value": 4}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "expected_status": "verified",
+      "expected_answers": [{"k": "3"}],
+      "required_rule_ids": ["chemistry.redox.balance_coefficient"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.equiv_mass.1",
+      "description": "KMnO₄: M = 158 г/моль, z = 5 → M_eq = 31,6 г/моль",
+      "model": {"problem_id": "golden-chem-redox-em-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 158, "unit": "g/mol"}, {"symbol": "z", "value": 5}], "unknowns": [{"symbol": "M_eq"}], "equations": [], "requested_outputs": ["M_eq"]},
+      "expected_status": "verified",
+      "expected_answers": [{"M_eq": "0.0316"}],
+      "required_rule_ids": ["chemistry.redox.equivalent_mass"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.equiv_mass.2",
+      "description": "K₂Cr₂O₇: M = 294 г/моль, z = 6 → M_eq = 49 г/моль",
+      "model": {"problem_id": "golden-chem-redox-em-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "M", "value": 294, "unit": "g/mol"}, {"symbol": "z", "value": 6}], "unknowns": [{"symbol": "M_eq"}], "equations": [], "requested_outputs": ["M_eq"]},
+      "expected_status": "verified",
+      "expected_answers": [{"M_eq": "0.049"}],
+      "required_rule_ids": ["chemistry.redox.equivalent_mass"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.equiv_amount.1",
+      "description": "n = 0,5 моль, z = 5 → n_eq = 2,5 моль",
+      "model": {"problem_id": "golden-chem-redox-ea-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": "0.5", "unit": "mol"}, {"symbol": "z", "value": 5}], "unknowns": [{"symbol": "n_eq"}], "equations": [], "requested_outputs": ["n_eq"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n_eq": "2.5"}],
+      "required_rule_ids": ["chemistry.redox.equivalent_amount"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.equiv_amount.2",
+      "description": "n = 2 моль, z = 3 → n_eq = 6 моль",
+      "model": {"problem_id": "golden-chem-redox-ea-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 2, "unit": "mol"}, {"symbol": "z", "value": 3}], "unknowns": [{"symbol": "n_eq"}], "equations": [], "requested_outputs": ["n_eq"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n_eq": "6"}],
+      "required_rule_ids": ["chemistry.redox.equivalent_amount"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_amount.1",
+      "description": "2Al (z1 = 3) и Cl₂ (z2 = 2) → n2 = 3 моль",
+      "model": {"problem_id": "golden-chem-redox-ba-1", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 2, "unit": "mol"}, {"symbol": "z1", "value": 3}, {"symbol": "z2", "value": 2}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n2": "3"}],
+      "required_rule_ids": ["chemistry.redox.oxidizer_amount_by_balance"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_amount.2",
+      "description": "2Al (z1 = 3) и K₂Cr₂O₇ (z2 = 6) → n2 = 1 моль",
+      "model": {"problem_id": "golden-chem-redox-ba-2", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": 2, "unit": "mol"}, {"symbol": "z1", "value": 3}, {"symbol": "z2", "value": 6}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n2": "1"}],
+      "required_rule_ids": ["chemistry.redox.oxidizer_amount_by_balance"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.redox.balance_amount.3",
+      "description": "0,5 моль SO₂ (z1 = 2) и O₂ (z2 = 4) → n2 = 0,25 моль",
+      "model": {"problem_id": "golden-chem-redox-ba-3", "domain": "chemistry", "topic": "redox", "level": "school", "language": "ru", "knowns": [{"symbol": "n1", "value": "0.5", "unit": "mol"}, {"symbol": "z1", "value": 2}, {"symbol": "z2", "value": 4}], "unknowns": [{"symbol": "n2"}], "equations": [], "requested_outputs": ["n2"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n2": "0.25"}],
+      "required_rule_ids": ["chemistry.redox.oxidizer_amount_by_balance"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

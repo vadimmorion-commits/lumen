@@ -1,0 +1,166 @@
+{
+  "package_id": "chemistry.explanations.periodic_law",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "periodic_law",
+  "source": "LUMEN chemistry explanations wave 11A",
+  "templates": [
+    {
+      "key": "chemistry.periodic_law.neutrons",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "Ядро состоит из протонов и нейтронов. Массовое число {A} — это сколько всего частиц в ядре, а протонов {Z}. Значит, нейтронов {A} − {Z}.", "uk": "Ядро складається з протонів і нейтронів. Масове число {A} — це скільки всього частинок у ядрі, а протонів {Z}. Отже, нейтронів {A} − {Z}.", "en": "The nucleus contains protons and neutrons. Mass number {A} is the total number of nucleons, protons are {Z}. So neutrons = {A} − {Z}."},
+        "why": {"ru": "A = Z + N — определение массового числа. Чтобы найти нейтроны, из массового числа вычитаем число протонов.", "uk": "A = Z + N — визначення масового числа. Щоб знайти нейтрони, з масового числа віднімаємо число протонів.", "en": "A = Z + N defines the mass number. To get neutrons, subtract protons from the mass number."}
+      },
+      "title": {"ru": "Число нейтронов", "uk": "Число нейтронів", "en": "Number of neutrons"},
+      "short": {"ru": "N = A − Z: из массового числа вычитаем заряд ядра.", "uk": "N = A − Z: з масового числа віднімаємо заряд ядра.", "en": "N = A − Z: subtract the nuclear charge from the mass number."},
+      "detailed": {
+        "what": {"ru": "Находим число нейтронов в ядре: N = A − Z.", "uk": "Знаходимо число нейтронів у ядрі: N = A − Z.", "en": "Find the number of neutrons in the nucleus: N = A − Z."},
+        "why": {"ru": "Массовое число складывается из протонов и нейтронов, поэтому нейтроны — это разность A и Z.", "uk": "Масове число складається з протонів і нейтронів, тому нейтрони — це різниця A і Z.", "en": "Mass number is protons plus neutrons, so neutrons are the difference A − Z."},
+        "formula": "N = A - Z",
+        "substitution": "{A} - {Z} = {result_value}",
+        "result": {"ru": "Число нейтронов равно {result_value}.", "uk": "Число нейтронів дорівнює {result_value}.", "en": "The number of neutrons is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как устроено обозначение нуклида и откуда берётся масса.", "uk": "Як влаштоване позначення нукліда й звідки береться маса.", "en": "How nuclide notation works and where the mass comes from."},
+        "micro_steps": [
+          {"ru": "Зарядовое число Z = {Z} — число протонов и одновременно номер элемента в таблице Менделеева.", "uk": "Зарядове число Z = {Z} — число протонів і водночас номер елемента в таблиці Менделєєва.", "en": "Charge Z = {Z} is the number of protons and the element's periodic-table number."},
+          {"ru": "Массовое число A = {A} — суммарное число протонов и нейтронов.", "uk": "Масове число A = {A} — сумарне число протонів і нейтронів.", "en": "Mass number A = {A} is the total of protons and neutrons."},
+          {"ru": "Вычитаем и подставляем: {substitution}.", "uk": "Віднімаємо й підставляємо: {substitution}.", "en": "Subtract and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.periodic_law.electrons_atom",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "Атом нейтрален: сколько в ядре протонов {Z}, столько же вокруг него электронов.", "uk": "Атом нейтральний: скільки в ядрі протонів {Z}, стільки ж навколо нього електронів.", "en": "A neutral atom has as many electrons as it has protons {Z}."},
+        "why": {"ru": "Заряд ядра равен +Z, заряд электронов −1 каждый. Нейтральность требует равенства: e = Z.", "uk": "Заряд ядра дорівнює +Z, заряд кожного електрона −1. Нейтральність вимагає рівності: e = Z.", "en": "The nucleus has charge +Z, each electron −1. Neutrality requires e = Z."}
+      },
+      "title": {"ru": "Число электронов в атоме", "uk": "Число електронів в атомі", "en": "Electrons in an atom"},
+      "short": {"ru": "e = Z: число электронов в нейтральном атоме равно заряду ядра.", "uk": "e = Z: число електронів у нейтральному атомі дорівнює заряду ядра.", "en": "e = Z: electrons in a neutral atom equal its nuclear charge."},
+      "detailed": {
+        "what": {"ru": "Находим число электронов в нейтральном атоме: e = Z.", "uk": "Знаходимо число електронів у нейтральному атомі: e = Z.", "en": "Find the number of electrons in a neutral atom: e = Z."},
+        "why": {"ru": "Суммарный заряд атома равен нулю, поэтому число протонов и электронов совпадает.", "uk": "Сумарний заряд атома дорівнює нулю, тому число протонів і електронів збігається.", "en": "The atom's total charge is zero, so protons and electrons are equal in number."},
+        "formula": "e = Z",
+        "substitution": "{Z} = {result_value}",
+        "result": {"ru": "Число электронов равно {result_value}.", "uk": "Число електронів дорівнює {result_value}.", "en": "The number of electrons is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему порядковый номер элемента задаёт число электронов.", "uk": "Чому порядковий номер елемента задає число електронів.", "en": "Why the atomic number determines the electron count."},
+        "micro_steps": [
+          {"ru": "Порядковый номер элемента в таблице — это заряд ядра Z = {Z}.", "uk": "Порядковий номер елемента в таблиці — це заряд ядра Z = {Z}.", "en": "The element's number is its nuclear charge Z = {Z}."},
+          {"ru": "В нейтральном атоме положительный заряд ядра полностью скомпенсирован электронами.", "uk": "У нейтральному атомі позитивний заряд ядра повністю скомпенсований електронами.", "en": "In a neutral atom the positive nuclear charge is exactly balanced by electrons."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.periodic_law.ion_electrons",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "У иона заряд {q}: если заряд положительный, атом потерял электроны, если отрицательный — приобрёл. Считаем: e = {Z} − {q}.", "uk": "У йона заряд {q}: якщо заряд додатний, атом втратив електрони, якщо від'ємний — приєднав. Рахуємо: e = {Z} − {q}.", "en": "An ion has charge {q}: positive means the atom lost electrons, negative means it gained them. Count: e = {Z} − {q}."},
+        "why": {"ru": "Заряд иона равен числу протонов минус число электронов: q = Z − e. Отсюда e = Z − q.", "uk": "Заряд йона дорівнює числу протонів мінус число електронів: q = Z − e. Звідси e = Z − q.", "en": "Ion charge is protons minus electrons: q = Z − e, hence e = Z − q."}
+      },
+      "title": {"ru": "Число электронов в ионе", "uk": "Число електронів у йоні", "en": "Electrons in an ion"},
+      "short": {"ru": "e = Z − q: из заряда ядра вычитаем заряд иона.", "uk": "e = Z − q: із заряду ядра віднімаємо заряд йона.", "en": "e = Z − q: subtract the ion charge from the nuclear charge."},
+      "detailed": {
+        "what": {"ru": "Находим число электронов в ионе: e = Z − q.", "uk": "Знаходимо число електронів у йоні: e = Z − q.", "en": "Find the number of electrons in an ion: e = Z − q."},
+        "why": {"ru": "Катион с зарядом +q отдал q электронов, анион с зарядом −q принял q электронов. Формула e = Z − q учитывает оба случая.", "uk": "Катион із зарядом +q віддав q електронів, аніон із зарядом −q прийняв q електронів. Формула e = Z − q враховує обидва випадки.", "en": "A +q cation lost q electrons, a −q anion gained q electrons. The formula e = Z − q covers both."},
+        "formula": "e = Z - q",
+        "substitution": "{Z} - ({q}) = {result_value}",
+        "result": {"ru": "Число электронов в ионе равно {result_value}.", "uk": "Число електронів у йоні дорівнює {result_value}.", "en": "The ion has {result_value} electrons."}
+      },
+      "deep": {
+        "intro": {"ru": "Как определить строение электронной оболочки иона.", "uk": "Як визначити будову електронної оболонки йона.", "en": "How to determine an ion's electron shell."},
+        "micro_steps": [
+          {"ru": "Элемент имеет заряд ядра Z = {Z}, значит в атоме {Z} электронов.", "uk": "Елемент має заряд ядра Z = {Z}, отже в атомі {Z} електронів.", "en": "The element has nuclear charge Z = {Z}, so its atom has {Z} electrons."},
+          {"ru": "Ион заряжен на {q}: катион теряет q электронов, анион с q < 0 приобретает |q|.", "uk": "Йон заряджений на {q}: катіон втрачає q електронів, аніон з q < 0 приєднує |q|.", "en": "The ion charge is {q}: cations lose q electrons, anions with q < 0 gain |q|."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.periodic_law.highest_oxidation_state",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "В главных подгруппах высшая степень окисления элемента равна номеру группы: у элемента {G}-й группы максимум +{G}.", "uk": "У головних підгрупах вищий ступінь окиснення елемента дорівнює номеру групи: в елемента {G}-ї групи максимум +{G}.", "en": "In main groups the highest oxidation state equals the group number: an element of group {G} has maximum +{G}."},
+        "why": {"ru": "На внешнем уровне атома главной подгруппы столько электронов, сколько показывает номер группы. Отдав их все партнёру по связи, атом получает степень окисления +G.", "uk": "На зовнішньому рівні атома головної підгрупи стільки електронів, скільки показує номер групи. Віддавши їх усі партнеру по зв'язку, атом отримує ступінь окиснення +G.", "en": "A main-group atom has as many outer electrons as its group number. Giving them all to the bonding partner yields oxidation state +G."}
+      },
+      "title": {"ru": "Высшая степень окисления", "uk": "Вищий ступінь окиснення", "en": "Highest oxidation state"},
+      "short": {"ru": "s_max = G: высшая степень окисления равна номеру группы.", "uk": "s_max = G: вищий ступінь окиснення дорівнює номеру групи.", "en": "s_max = G: the highest oxidation state equals the group number."},
+      "detailed": {
+        "what": {"ru": "Находим высшую степень окисления по номеру группы: s_max = G.", "uk": "Знаходимо вищий ступінь окиснення за номером групи: s_max = G.", "en": "Find the highest oxidation state from the group number: s_max = G."},
+        "why": {"ru": "Атом главной подгруппы может отдать на связь все внешние электроны, число которых равно номеру группы.", "uk": "Атом головної підгрупи може віддати на зв'язок усі зовнішні електрони, число яких дорівнює номеру групи.", "en": "A main-group atom can give all outer electrons to bonding; their number equals the group number."},
+        "formula": "s_max = G",
+        "substitution": "s_max = {G} = {result_value}",
+        "result": {"ru": "Высшая степень окисления равна +{result_value}.", "uk": "Вищий ступінь окиснення дорівнює +{result_value}.", "en": "The highest oxidation state is +{result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как номер группы предсказывает степени окисления элемента.", "uk": "Як номер групи передбачає ступені окиснення елемента.", "en": "How the group number predicts oxidation states."},
+        "micro_steps": [
+          {"ru": "Элемент находится в {G}-й группе главной подгруппы.", "uk": "Елемент перебуває в {G}-й групі головної підгрупи.", "en": "The element is in main group {G}."},
+          {"ru": "На внешнем уровне у него {G} электронов.", "uk": "На зовнішньому рівні в нього {G} електронів.", "en": "Its outer level holds {G} electrons."},
+          {"ru": "Отдавая их, атом достигает высшей степени окисления: {substitution}.", "uk": "Віддаючи їх, атом досягає вищого ступеня окиснення: {substitution}.", "en": "Giving them away gives the highest oxidation state: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.periodic_law.hydrogen_valence",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "Неметалл {G}-й группы не может набрать больше 8 электронов на внешний уровень. До восьми ему не хватает 8 − {G} электронов — это его валентность по водороду.", "uk": "Неметал {G}-ї групи не може набрати більше 8 електронів на зовнішній рівень. До восьми йому бракує 8 − {G} електронів — це його валентність за воднем.", "en": "A non-metal of group {G} needs 8 − {G} more electrons to complete its outer octet — that is its valence by hydrogen."},
+        "why": {"ru": "По водороду валентность показывает, сколько одновалентных атомов H может присоединить атом: 8 − G. Углерод (IV группа) — 4, азот (V) — 3, кислород (VI) — 2.", "uk": "За воднем валентність показує, скільки одновалентних атомів H може приєднати атом: 8 − G. Вуглець (IV група) — 4, азот (V) — 3, оксиген (VI) — 2.", "en": "Valence by hydrogen shows how many monovalent H atoms an atom can add: 8 − G. Carbon (IV) gives 4, nitrogen (V) gives 3, oxygen (VI) gives 2."}
+      },
+      "title": {"ru": "Валентность по водороду", "uk": "Валентність за воднем", "en": "Valence by hydrogen"},
+      "short": {"ru": "V_H = 8 − G: до октета не хватает 8 − G электронов.", "uk": "V_H = 8 − G: до октету бракує 8 − G електронів.", "en": "V_H = 8 − G: electrons missing from the octet."},
+      "detailed": {
+        "what": {"ru": "Находим валентность по водороду: V_H = 8 − G.", "uk": "Знаходимо валентність за воднем: V_H = 8 − G.", "en": "Find the valence by hydrogen: V_H = 8 − G."},
+        "why": {"ru": "Атом неметалла дополняет внешний уровень до восьми электронов, принимая 8 − G электронов от водородов.", "uk": "Атом неметалу доповнює зовнішній рівень до восьми електронів, приймаючи 8 − G електронів від гідрогенів.", "en": "A non-metal atom completes its outer level to eight by taking 8 − G electrons from hydrogens."},
+        "formula": "V_H = 8 - G",
+        "substitution": "8 - {G} = {result_value}",
+        "result": {"ru": "Валентность по водороду равна {result_value}.", "uk": "Валентність за воднем дорівнює {result_value}.", "en": "The valence by hydrogen is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему валентность по водороду равна 8 минус номер группы.", "uk": "Чому валентність за воднем дорівнює 8 мінус номер групи.", "en": "Why valence by hydrogen is 8 minus the group number."},
+        "micro_steps": [
+          {"ru": "Элемент в {G}-й группе: на внешнем уровне {G} электронов.", "uk": "Елемент у {G}-й групі: на зовнішньому рівні {G} електронів.", "en": "The element is in group {G}: {G} outer electrons."},
+          {"ru": "Для устойчивого октета не хватает 8 − G электронов.", "uk": "Для стійкого октету бракує 8 − G електронів.", "en": "A stable octet is short by 8 − G electrons."},
+          {"ru": "Их дают атомы водорода: подставляем {substitution}.", "uk": "Їх дають атоми гідрогену: підставляємо {substitution}.", "en": "Hydrogen atoms supply them: substitute {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.periodic_law.energy_levels",
+      "domain": "chemistry",
+      "topic": "periodic_law",
+      "angles": {
+        "plain": {"ru": "Номер периода {P} показывает, сколько электронных слоёв (энергетических уровней) в атоме.", "uk": "Номер періоду {P} показує, скільки електронних шарів (енергетичних рівнів) в атомі.", "en": "The period number {P} shows how many electron shells (energy levels) an atom has."},
+        "why": {"ru": "В каждом новом периоде появляется следующий энергетический уровень. Поэтому число уровней равно номеру периода: n = P.", "uk": "У кожному новому періоді з'являється наступний енергетичний рівень. Тому число рівнів дорівнює номеру періоду: n = P.", "en": "Each new period starts a new energy level, so the number of levels equals the period number: n = P."}
+      },
+      "title": {"ru": "Число энергетических уровней", "uk": "Число енергетичних рівнів", "en": "Number of energy levels"},
+      "short": {"ru": "n = P: число уровней равно номеру периода.", "uk": "n = P: число рівнів дорівнює номеру періоду.", "en": "n = P: the number of levels equals the period number."},
+      "detailed": {
+        "what": {"ru": "Находим число энергетических уровней в атоме: n = P.", "uk": "Знаходимо число енергетичних рівнів в атомі: n = P.", "en": "Find the number of energy levels in the atom: n = P."},
+        "why": {"ru": "Период — горизонтальный ряд элементов с одинаковым числом электронных слоёв; их число равно номеру периода.", "uk": "Період — горизонтальний ряд елементів з однаковим числом електронних шарів; їх число дорівнює номеру періоду.", "en": "A period is a horizontal row of elements with the same number of shells; the count equals the period number."},
+        "formula": "n = P",
+        "substitution": "n = {P} = {result_value}",
+        "result": {"ru": "Число энергетических уровней равно {result_value}.", "uk": "Число енергетичних рівнів дорівнює {result_value}.", "en": "The number of energy levels is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как по таблице Менделеева узнать строение электронной оболочки.", "uk": "Як за таблицею Менделєєва дізнатися будову електронної оболонки.", "en": "How the periodic table reveals the electron shell."},
+        "micro_steps": [
+          {"ru": "Элемент находится в {P}-м периоде.", "uk": "Елемент перебуває в {P}-му періоді.", "en": "The element is in period {P}."},
+          {"ru": "Число строк, на которых располагаются электроны, равно номеру периода.", "uk": "Число рядків, на яких розташовуються електрони, дорівнює номеру періоду.", "en": "Electrons occupy as many rows as the period number."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "package_id": "chemistry.chemical_bond",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_bond",
+  "source": "LUMEN chemistry wave 11A",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.chemical_bond.oxidation_state_binary",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Степень окисления элемента в бинарном соединении",
+      "description": "В нейтральном бинарном соединении сумма степеней окисления равна нулю: sX·nX + sY·nY = 0, откуда sX = (−sY·nY)/nX.",
+      "inputs": [
+        {"symbol": "sY", "type": "scalar", "dimension": "1", "description": "Степень окисления известного элемента"},
+        {"symbol": "nY", "type": "scalar", "dimension": "1", "description": "Число атомов известного элемента"},
+        {"symbol": "nX", "type": "scalar", "dimension": "1", "description": "Число атомов искомого элемента"}
+      ],
+      "outputs": [
+        {"symbol": "sX", "type": "scalar", "dimension": "1", "description": "Степень окисления искомого элемента"}
+      ],
+      "expression": "sX = (0 - sY * nY) / nX",
+      "preconditions": ["nY > 0", "nX > 0"],
+      "constraints": ["nX != 0", "nY != 0", "sX != 0", "sY != 0"],
+      "inverse_forms": [
+        "sY = (0 - sX * nX) / nY",
+        "nY = (0 - sX * nX) / sY",
+        "nX = (0 - sY * nY) / sX"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.oxidation_state_binary",
+      "explanation_data": {"formula": "sX = (0 - sY * nY) / nX"},
+      "golden_examples": [
+        {"name": "H₂O: sH = +1, nH = 2 → sO = −2", "inputs": {"sY": 1, "nY": 2, "nX": 1}, "expected": {"sX": -2}},
+        {"name": "CH₄: sH = +1, nH = 4 → sC = −4", "inputs": {"sY": 1, "nY": 4, "nX": 1}, "expected": {"sX": -4}},
+        {"name": "FeCl₃: sCl = −1, nCl = 3 → sFe = +3", "inputs": {"sY": -1, "nY": 3, "nX": 1}, "expected": {"sX": 3}},
+        {"name": "Al₂O₃: sO = −2, nO = 3, nAl = 2 → sAl = +3", "inputs": {"sY": -2, "nY": 3, "nX": 2}, "expected": {"sX": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.ion_charge",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Заряд сложного иона по степеням окисления",
+      "description": "Заряд сложного иона равен алгебраической сумме степеней окисления всех атомов: q = sX·nX + sY·nY.",
+      "inputs": [
+        {"symbol": "sX", "type": "scalar", "dimension": "1", "description": "Степень окисления первого элемента"},
+        {"symbol": "nX", "type": "scalar", "dimension": "1", "description": "Число атомов первого элемента"},
+        {"symbol": "sY", "type": "scalar", "dimension": "1", "description": "Степень окисления второго элемента"},
+        {"symbol": "nY", "type": "scalar", "dimension": "1", "description": "Число атомов второго элемента"}
+      ],
+      "outputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "1", "description": "Заряд иона"}
+      ],
+      "expression": "q = sX * nX + sY * nY",
+      "preconditions": ["nX > 0", "nY > 0"],
+      "constraints": ["nX != 0", "nY != 0", "sX != 0", "sY != 0"],
+      "inverse_forms": [
+        "sX = (q - sY * nY) / nX",
+        "nX = (q - sY * nY) / sX",
+        "sY = (q - sX * nX) / nY",
+        "nY = (q - sX * nX) / sY"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.ion_charge",
+      "explanation_data": {"formula": "q = sX * nX + sY * nY"},
+      "golden_examples": [
+        {"name": "SO₄²⁻: (+6)·1 + (−2)·4 = −2", "inputs": {"sX": 6, "nX": 1, "sY": -2, "nY": 4}, "expected": {"q": -2}},
+        {"name": "NH₄⁺: (−3)·1 + (+1)·4 = +1", "inputs": {"sX": -3, "nX": 1, "sY": 1, "nY": 4}, "expected": {"q": 1}},
+        {"name": "PO₄³⁻: (+5)·1 + (−2)·4 = −3", "inputs": {"sX": 5, "nX": 1, "sY": -2, "nY": 4}, "expected": {"q": -3}},
+        {"name": "CO₃²⁻: (+4)·1 + (−2)·3 = −2", "inputs": {"sX": 4, "nX": 1, "sY": -2, "nY": 3}, "expected": {"q": -2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.bond_order",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Кратность связи по числу общих электронов",
+      "description": "Кратность связи равна числу общих электронных пар: K = N_e / 2, где N_e — число электронов, образующих связь.",
+      "inputs": [
+        {"symbol": "N_e", "type": "scalar", "dimension": "1", "description": "Число электронов, образующих связь"}
+      ],
+      "outputs": [
+        {"symbol": "K", "type": "scalar", "dimension": "1", "description": "Кратность связи (1 — одинарная, 2 — двойная, 3 — тройная)"}
+      ],
+      "expression": "K = N_e / 2",
+      "preconditions": ["N_e > 0"],
+      "constraints": ["N_e != 0"],
+      "inverse_forms": [
+        "N_e = 2 * K"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.bond_order",
+      "explanation_data": {"formula": "K = N_e / 2"},
+      "golden_examples": [
+        {"name": "2 общих электрона → K = 1 (одинарная связь)", "inputs": {"N_e": 2}, "expected": {"K": 1}},
+        {"name": "4 общих электрона → K = 2 (двойная связь)", "inputs": {"N_e": 4}, "expected": {"K": 2}},
+        {"name": "6 общих электронов → K = 3 (тройная связь)", "inputs": {"N_e": 6}, "expected": {"K": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.pi_bonds",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число π-связей по кратности связей",
+      "description": "Каждая связь кратности K содержит одну σ-связь и (K − 1) π-связей, поэтому π = B·(K − 1).",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "1", "description": "Число связей данной кратности"},
+        {"symbol": "K", "type": "scalar", "dimension": "1", "description": "Кратность связи"}
+      ],
+      "outputs": [
+        {"symbol": "n_pi", "type": "scalar", "dimension": "1", "description": "Число π-связей"}
+      ],
+      "expression": "n_pi = B * (K - 1)",
+      "preconditions": ["B > 0", "K > 1"],
+      "constraints": ["B != 0", "K - 1 != 0"],
+      "inverse_forms": [
+        "B = n_pi / (K - 1)",
+        "K = n_pi / B + 1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.pi_bonds",
+      "explanation_data": {"formula": "n_pi = B * (K - 1)"},
+      "golden_examples": [
+        {"name": "N₂ (тройная связь, B = 1, K = 3) → n_pi = 2", "inputs": {"B": 1, "K": 3}, "expected": {"n_pi": 2}},
+        {"name": "CO₂ (две двойные связи, B = 2, K = 2) → n_pi = 2", "inputs": {"B": 2, "K": 2}, "expected": {"n_pi": 2}},
+        {"name": "O₂ (двойная связь, B = 1, K = 2) → n_pi = 1", "inputs": {"B": 1, "K": 2}, "expected": {"n_pi": 1}},
+        {"name": "C₂H₂ (тройная связь C≡C) → n_pi = 2", "inputs": {"B": 1, "K": 3}, "expected": {"n_pi": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.sigma_bonds",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число σ-связей в молекуле",
+      "description": "Общее число связей с учётом кратности равно сумме σ- и π-связей, поэтому σ = B_total − π.",
+      "inputs": [
+        {"symbol": "B_total", "type": "scalar", "dimension": "1", "description": "Общее число связей с учётом кратности"},
+        {"symbol": "n_pi", "type": "scalar", "dimension": "1", "description": "Число π-связей"}
+      ],
+      "outputs": [
+        {"symbol": "sigma", "type": "scalar", "dimension": "1", "description": "Число σ-связей"}
+      ],
+      "expression": "sigma = B_total - n_pi",
+      "preconditions": ["B_total > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "B_total = sigma + n_pi",
+        "n_pi = B_total - sigma"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.sigma_bonds",
+      "explanation_data": {"formula": "sigma = B_total - n_pi"},
+      "golden_examples": [
+        {"name": "CO₂: 2 двойные связи (B_total = 4, n_pi = 2) → sigma = 2", "inputs": {"B_total": 4, "n_pi": 2}, "expected": {"sigma": 2}},
+        {"name": "N₂: тройная связь (B_total = 3, n_pi = 2) → sigma = 1", "inputs": {"B_total": 3, "n_pi": 2}, "expected": {"sigma": 1}},
+        {"name": "H₂O: 2 одинарные связи (B_total = 2, n_pi = 0) → sigma = 2", "inputs": {"B_total": 2, "n_pi": 0}, "expected": {"sigma": 2}},
+        {"name": "C₂H₄: 4 C–H и C=C (B_total = 6, n_pi = 1) → sigma = 5", "inputs": {"B_total": 6, "n_pi": 1}, "expected": {"sigma": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.hybrid_pairs",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число электронных пар, определяющих гибридизацию",
+      "description": "Число электронных пар вокруг атома равно сумме числа связей B и числа неподелённых пар L: P = B + L. По P определяют гибридизацию: 2 — sp, 3 — sp², 4 — sp³.",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "1", "description": "Число связей, образованных атомом"},
+        {"symbol": "L", "type": "scalar", "dimension": "1", "description": "Число неподелённых электронных пар"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "1", "description": "Число электронных пар (2 — sp, 3 — sp², 4 — sp³)"}
+      ],
+      "expression": "P = B + L",
+      "preconditions": ["B > 0", "L >= 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "B = P - L",
+        "L = P - B"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.hybrid_pairs",
+      "explanation_data": {"formula": "P = B + L"},
+      "golden_examples": [
+        {"name": "CH₄: B = 4, L = 0 → P = 4 (sp³)", "inputs": {"B": 4, "L": 0}, "expected": {"P": 4}},
+        {"name": "NH₃: B = 3, L = 1 → P = 4 (sp³)", "inputs": {"B": 3, "L": 1}, "expected": {"P": 4}},
+        {"name": "H₂O: B = 2, L = 2 → P = 4 (sp³)", "inputs": {"B": 2, "L": 2}, "expected": {"P": 4}},
+        {"name": "BeCl₂: B = 2, L = 0 → P = 2 (sp)", "inputs": {"B": 2, "L": 0}, "expected": {"P": 2}},
+        {"name": "BF₃: B = 3, L = 0 → P = 3 (sp²)", "inputs": {"B": 3, "L": 0}, "expected": {"P": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.hybrid_orbital_count",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Число гибридных орбиталей",
+      "description": "Число гибридных орбиталей равно числу электронных пар P: для sp — 2, для sp² — 3, для sp³ — 4. H = P.",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "1", "description": "Число электронных пар, участвующих в гибридизации"}
+      ],
+      "outputs": [
+        {"symbol": "H", "type": "scalar", "dimension": "1", "description": "Число гибридных орбиталей"}
+      ],
+      "expression": "H = P",
+      "preconditions": ["P > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "P = H"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.hybrid_orbital_count",
+      "explanation_data": {"formula": "H = P"},
+      "golden_examples": [
+        {"name": "BeCl₂: P = 2 → H = 2 (sp)", "inputs": {"P": 2}, "expected": {"H": 2}},
+        {"name": "BF₃: P = 3 → H = 3 (sp²)", "inputs": {"P": 3}, "expected": {"H": 3}},
+        {"name": "CH₄: P = 4 → H = 4 (sp³)", "inputs": {"P": 4}, "expected": {"H": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.s_character_percent",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Доля s-орбитали в гибридной орбитали",
+      "description": "Все гибридные орбитали равноценны и делят вклад s-орбитали поровну: s = 100/P % (sp — 50 %, sp² — 33,3 %, sp³ — 25 %).",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "1", "description": "Число гибридных орбиталей (2, 3 или 4)"}
+      ],
+      "outputs": [
+        {"symbol": "s", "type": "scalar", "dimension": "1", "description": "Доля s-орбитали в гибридной, %"}
+      ],
+      "expression": "s = 100 / P",
+      "preconditions": ["P > 0"],
+      "constraints": ["P != 0", "s != 0"],
+      "inverse_forms": [
+        "P = 100 / s"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.s_character_percent",
+      "explanation_data": {"formula": "s = 100 / P"},
+      "golden_examples": [
+        {"name": "sp: P = 2 → s = 50 %", "inputs": {"P": 2}, "expected": {"s": 50}},
+        {"name": "sp³: P = 4 → s = 25 %", "inputs": {"P": 4}, "expected": {"s": 25}},
+        {"name": "sp²: P = 3 → s = 100/3 %", "inputs": {"P": 3}, "expected": {"s": "100/3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_bond.valence",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_bond",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Валентность по числу химических связей",
+      "description": "Валентность атома равна числу химических связей, которые он образовал: V = B.",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "1", "description": "Число химических связей, образованных атомом"}
+      ],
+      "outputs": [
+        {"symbol": "V", "type": "scalar", "dimension": "1", "description": "Валентность атома"}
+      ],
+      "expression": "V = B",
+      "preconditions": ["B > 0"],
+      "constraints": [],
+      "inverse_forms": [
+        "B = V"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_bond.valence",
+      "explanation_data": {"formula": "V = B"},
+      "golden_examples": [
+        {"name": "Углерод в CH₄: 4 связи → V = 4", "inputs": {"B": 4}, "expected": {"V": 4}},
+        {"name": "Кислород в H₂O: 2 связи → V = 2", "inputs": {"B": 2}, "expected": {"V": 2}},
+        {"name": "Азот в NH₃: 3 связи → V = 3", "inputs": {"B": 3}, "expected": {"V": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 11A",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

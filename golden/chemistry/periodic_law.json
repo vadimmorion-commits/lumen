@@ -1,0 +1,135 @@
+{
+  "package_id": "chemistry.golden.periodic_law",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "periodic_law",
+  "cases": [
+    {
+      "id": "chem.periodic.neutrons.1",
+      "description": "Натрий-23: A = 23, Z = 11 → N = 12",
+      "model": {"problem_id": "golden-chem-periodic-n-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 23}, {"symbol": "Z", "value": 11}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified",
+      "expected_answers": [{"N": "12"}],
+      "required_rule_ids": ["chemistry.periodic_law.neutrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.neutrons.2",
+      "description": "Хлор-35: A = 35, Z = 17 → N = 18",
+      "model": {"problem_id": "golden-chem-periodic-n-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 35}, {"symbol": "Z", "value": 17}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified",
+      "expected_answers": [{"N": "18"}],
+      "required_rule_ids": ["chemistry.periodic_law.neutrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.neutrons.3",
+      "description": "Углерод-12: A = 12, Z = 6 → N = 6",
+      "model": {"problem_id": "golden-chem-periodic-n-3", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "A", "value": 12}, {"symbol": "Z", "value": 6}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "expected_status": "verified",
+      "expected_answers": [{"N": "6"}],
+      "required_rule_ids": ["chemistry.periodic_law.neutrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.electrons.1",
+      "description": "Магний: Z = 12 → e = 12",
+      "model": {"problem_id": "golden-chem-periodic-e-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 12}], "unknowns": [{"symbol": "e"}], "equations": [], "requested_outputs": ["e"]},
+      "expected_status": "verified",
+      "expected_answers": [{"e": "12"}],
+      "required_rule_ids": ["chemistry.periodic_law.electrons_atom"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.electrons.2",
+      "description": "Хлор: Z = 17 → e = 17",
+      "model": {"problem_id": "golden-chem-periodic-e-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 17}], "unknowns": [{"symbol": "e"}], "equations": [], "requested_outputs": ["e"]},
+      "expected_status": "verified",
+      "expected_answers": [{"e": "17"}],
+      "required_rule_ids": ["chemistry.periodic_law.electrons_atom"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.ion_electrons.1",
+      "description": "Na⁺: Z = 11, q = +1 → e = 10",
+      "model": {"problem_id": "golden-chem-periodic-ie-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 11}, {"symbol": "q", "value": 1}], "unknowns": [{"symbol": "e"}], "equations": [], "requested_outputs": ["e"]},
+      "expected_status": "verified",
+      "expected_answers": [{"e": "10"}],
+      "required_rule_ids": ["chemistry.periodic_law.ion_electrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.ion_electrons.2",
+      "description": "Cl⁻: Z = 17, q = −1 → e = 18",
+      "model": {"problem_id": "golden-chem-periodic-ie-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 17}, {"symbol": "q", "value": -1}], "unknowns": [{"symbol": "e"}], "equations": [], "requested_outputs": ["e"]},
+      "expected_status": "verified",
+      "expected_answers": [{"e": "18"}],
+      "required_rule_ids": ["chemistry.periodic_law.ion_electrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.ion_electrons.3",
+      "description": "Ca²⁺: Z = 20, q = +2 → e = 18",
+      "model": {"problem_id": "golden-chem-periodic-ie-3", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "Z", "value": 20}, {"symbol": "q", "value": 2}], "unknowns": [{"symbol": "e"}], "equations": [], "requested_outputs": ["e"]},
+      "expected_status": "verified",
+      "expected_answers": [{"e": "18"}],
+      "required_rule_ids": ["chemistry.periodic_law.ion_electrons"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.high_os.1",
+      "description": "Сера, VI группа → s_max = +6",
+      "model": {"problem_id": "golden-chem-periodic-ho-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "G", "value": 6}], "unknowns": [{"symbol": "s_max"}], "equations": [], "requested_outputs": ["s_max"]},
+      "expected_status": "verified",
+      "expected_answers": [{"s_max": "6"}],
+      "required_rule_ids": ["chemistry.periodic_law.highest_oxidation_state"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.high_os.2",
+      "description": "Хлор, VII группа → s_max = +7",
+      "model": {"problem_id": "golden-chem-periodic-ho-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "G", "value": 7}], "unknowns": [{"symbol": "s_max"}], "equations": [], "requested_outputs": ["s_max"]},
+      "expected_status": "verified",
+      "expected_answers": [{"s_max": "7"}],
+      "required_rule_ids": ["chemistry.periodic_law.highest_oxidation_state"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.h_valence.1",
+      "description": "Азот, V группа → V_H = 3 (NH₃)",
+      "model": {"problem_id": "golden-chem-periodic-hv-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "G", "value": 5}], "unknowns": [{"symbol": "V_H"}], "equations": [], "requested_outputs": ["V_H"]},
+      "expected_status": "verified",
+      "expected_answers": [{"V_H": "3"}],
+      "required_rule_ids": ["chemistry.periodic_law.hydrogen_valence"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.h_valence.2",
+      "description": "Кислород, VI группа → V_H = 2 (H₂O)",
+      "model": {"problem_id": "golden-chem-periodic-hv-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "G", "value": 6}], "unknowns": [{"symbol": "V_H"}], "equations": [], "requested_outputs": ["V_H"]},
+      "expected_status": "verified",
+      "expected_answers": [{"V_H": "2"}],
+      "required_rule_ids": ["chemistry.periodic_law.hydrogen_valence"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.levels.1",
+      "description": "Натрий, 3-й период → n = 3",
+      "model": {"problem_id": "golden-chem-periodic-lv-1", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 3}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n": "3"}],
+      "required_rule_ids": ["chemistry.periodic_law.energy_levels"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.periodic.levels.2",
+      "description": "Кальций, 4-й период → n = 4",
+      "model": {"problem_id": "golden-chem-periodic-lv-2", "domain": "chemistry", "topic": "periodic_law", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 4}], "unknowns": [{"symbol": "n"}], "equations": [], "requested_outputs": ["n"]},
+      "expected_status": "verified",
+      "expected_answers": [{"n": "4"}],
+      "required_rule_ids": ["chemistry.periodic_law.energy_levels"],
+      "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

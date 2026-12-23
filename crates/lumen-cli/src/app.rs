@@ -39,7 +39,7 @@ const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 24] = [
+const TOPIC_ORDER: [&str; 27] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
@@ -64,6 +64,9 @@ const TOPIC_ORDER: [&str; 24] = [
     "stoichiometry",
     "gases",
     "classes",
+    "redox",
+    "periodic_law",
+    "chemical_bond",
 ];
 
 #[derive(Debug, Default)]
@@ -241,6 +244,21 @@ fn topic_label(topic: &str) -> JsonValue {
             "ru": "Термохимия",
             "uk": "Термохімія",
             "en": "Thermochemistry"
+        }),
+        "redox" => json!({
+            "ru": "Окислительно-восстановительные реакции",
+            "uk": "Окисно-відновні реакції",
+            "en": "Redox reactions"
+        }),
+        "periodic_law" => json!({
+            "ru": "Периодический закон",
+            "uk": "Періодичний закон",
+            "en": "Periodic law"
+        }),
+        "chemical_bond" => json!({
+            "ru": "Химическая связь",
+            "uk": "Хімічний зв'язок",
+            "en": "Chemical bonding"
         }),
         "equations" => json!({"ru": "Уравнения", "uk": "Рівняння", "en": "Equations"}),
         "systems" => json!({
@@ -1472,14 +1490,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 39);
+        assert_eq!(packages.len(), 42);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 301);
+        assert_eq!(total, 324);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

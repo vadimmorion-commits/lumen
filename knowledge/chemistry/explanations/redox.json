@@ -1,0 +1,192 @@
+{
+  "package_id": "chemistry.explanations.redox",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "redox",
+  "source": "LUMEN chemistry explanations wave 11A",
+  "templates": [
+    {
+      "key": "chemistry.redox.oxidation_state_by_formula",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "В молекуле или ионе сумма степеней окисления всех атомов равна заряду частицы {Q}. Известные степени окисления мы знаем, поэтому неизвестную находим как остаток, делённый на число атомов.", "uk": "У молекулі або йоні сума ступенів окиснення всіх атомів дорівнює заряду частинки {Q}. Відомі ступені окиснення ми знаємо, тому невідому знаходимо як залишок, поділений на число атомів.", "en": "In a molecule or ion the sum of oxidation states of all atoms equals the charge {Q}. Known oxidation states are given, so the unknown one is the remainder divided by the number of its atoms."},
+        "why": {"ru": "Заряд частицы складывается из вкладов всех атомов: Q = sX·nX + sY·nY. Выражаем sX: сначала вычитаем вклад известного элемента, потом делим на число атомов искомого.", "uk": "Заряд частинки складається з внесків усіх атомів: Q = sX·nX + sY·nY. Виражаємо sX: спочатку віднімаємо внесок відомого елемента, потім ділимо на число атомів шуканого.", "en": "The charge is the sum of all atomic contributions: Q = sX·nX + sY·nY. Solving for sX: subtract the known element's contribution, then divide by the number of unknown atoms."}
+      },
+      "title": {"ru": "Степень окисления по формуле", "uk": "Ступінь окиснення за формулою", "en": "Oxidation state from a formula"},
+      "short": {"ru": "sX = (Q − sY·nY)/nX: из заряда вычитаем вклад известного элемента и делим на число атомов искомого.", "uk": "sX = (Q − sY·nY)/nX: від заряду віднімаємо внесок відомого елемента й ділимо на число атомів шуканого.", "en": "sX = (Q − sY·nY)/nX: subtract the known element's contribution from the charge and divide by the number of unknown atoms."},
+      "detailed": {
+        "what": {"ru": "Находим степень окисления искомого элемента в формуле: sX = (Q − sY·nY)/nX.", "uk": "Знаходимо ступінь окиснення шуканого елемента у формулі: sX = (Q − sY·nY)/nX.", "en": "Find the oxidation state of the unknown element: sX = (Q − sY·nY)/nX."},
+        "why": {"ru": "Сумма степеней окисления равна заряду частицы, поэтому неизвестная степень определяется однозначно, если известны остальные.", "uk": "Сума ступенів окиснення дорівнює заряду частинки, тому невідомий ступінь визначається однозначно, якщо відомі інші.", "en": "The sum of oxidation states equals the charge, so the unknown one is uniquely determined by the rest."},
+        "formula": "sX = (Q - sY * nY) / nX",
+        "substitution": "({Q} - {sY} * {nY}) / {nX} = {result_value}",
+        "result": {"ru": "Степень окисления равна {result_value}.", "uk": "Ступінь окиснення дорівнює {result_value}.", "en": "The oxidation state is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему сумма степеней окисления равна заряду.", "uk": "Розберемо, чому сума ступенів окиснення дорівнює заряду.", "en": "Let us see why the sum of oxidation states equals the charge."},
+        "micro_steps": [
+          {"ru": "Степень окисления — условный заряд атома, если все связи считать ионными.", "uk": "Ступінь окиснення — умовний заряд атома, якщо всі зв'язки вважати йонними.", "en": "Oxidation state is the formal charge of an atom if all bonds are treated as ionic."},
+          {"ru": "Вклад известного элемента: {sY}·{nY}. Вклад частицы в целом: {Q}.", "uk": "Внесок відомого елемента: {sY}·{nY}. Внесок частинки загалом: {Q}.", "en": "Known element contribution: {sY}·{nY}. Total charge: {Q}."},
+          {"ru": "Остаток делим на число атомов искомого элемента и подставляем: {substitution}.", "uk": "Залишок ділимо на число атомів шуканого елемента й підставляємо: {substitution}.", "en": "Divide the remainder by the number of unknown atoms and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.oxidation_state_sum",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "Складываем степени окисления, умножая каждую на число атомов: sX·nX + sY·nY. Для нейтрального соединения должно получиться 0, для иона — его заряд.", "uk": "Додаємо ступені окиснення, множачи кожну на число атомів: sX·nX + sY·nY. Для нейтральної сполуки має вийти 0, для йона — його заряд.", "en": "Add oxidation states weighted by atom counts: sX·nX + sY·nY. For a neutral compound the result is 0, for an ion it is the charge."},
+        "why": {"ru": "Каждый атом вносит в общий заряд частицы свою степень окисления; сумма вкладов — это и есть заряд. Так проверяют правильность расстановки степеней.", "uk": "Кожен атом вносить у загальний заряд частинки свій ступінь окиснення; сума внесків — це і є заряд. Так перевіряють правильність розстановки ступенів.", "en": "Each atom contributes its oxidation state to the total charge; their sum is the charge. This checks that oxidation states are assigned correctly."}
+      },
+      "title": {"ru": "Сумма степеней окисления", "uk": "Сума ступенів окиснення", "en": "Sum of oxidation states"},
+      "short": {"ru": "S = sX·nX + sY·nY: сумма вкладов равна 0 у молекулы и заряду у иона.", "uk": "S = sX·nX + sY·nY: сума внесків дорівнює 0 у молекули й заряду в йона.", "en": "S = sX·nX + sY·nY: the sum is 0 for a molecule and the charge for an ion."},
+      "detailed": {
+        "what": {"ru": "Считаем суммарный заряд по степеням окисления: S = sX·nX + sY·nY.", "uk": "Рахуємо сумарний заряд за ступенями окиснення: S = sX·nX + sY·nY.", "en": "Compute the total charge from oxidation states: S = sX·nX + sY·nY."},
+        "why": {"ru": "Это проверка: сумма должна совпадать с зарядом частицы — 0 для нейтральной молекулы или зарядом иона.", "uk": "Це перевірка: сума має збігатися із зарядом частинки — 0 для нейтральної молекули або зарядом йона.", "en": "This is a check: the sum must match the particle's charge — 0 for a neutral molecule or the ion charge."},
+        "formula": "S = sX * nX + sY * nY",
+        "substitution": "{sX} * {nX} + {sY} * {nY} = {result_value}",
+        "result": {"ru": "Сумма степеней окисления равна {result_value}.", "uk": "Сума ступенів окиснення дорівнює {result_value}.", "en": "The sum of oxidation states is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как проверить, что степени окисления расставлены верно.", "uk": "Як перевірити, що ступені окиснення розставлено правильно.", "en": "How to check that oxidation states are correct."},
+        "micro_steps": [
+          {"ru": "Умножаем степень окисления на число атомов каждого элемента.", "uk": "Множимо ступінь окиснення на число атомів кожного елемента.", "en": "Multiply each oxidation state by the number of its atoms."},
+          {"ru": "Складываем вклады: {sX}·{nX} + {sY}·{nY}.", "uk": "Додаємо внески: {sX}·{nX} + {sY}·{nY}.", "en": "Add the contributions: {sX}·{nX} + {sY}·{nY}."},
+          {"ru": "Сверяем результат с зарядом частицы: {substitution}.", "uk": "Звіряємо результат із зарядом частинки: {substitution}.", "en": "Compare the result with the charge: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.electron_transfer",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "Если степень окисления атома меняется на {d}, то один атом отдаёт или принимает {d} электронов. Атомов {a}, значит всего электронов {a}·{d}.", "uk": "Якщо ступінь окиснення атома змінюється на {d}, то один атом віддає або приймає {d} електронів. Атомів {a}, отже всього електронів {a}·{d}.", "en": "If an atom's oxidation state changes by {d}, one atom gives or takes {d} electrons. With {a} atoms the total is {a}·{d}."},
+        "why": {"ru": "Изменение степени окисления на единицу соответствует передаче одного электрона. Поэтому число электронов равно изменению степени окисления, умноженному на число атомов.", "uk": "Зміна ступеня окиснення на одиницю відповідає передачі одного електрона. Тому число електронів дорівнює зміні ступеня окиснення, помноженій на число атомів.", "en": "A change of one in oxidation state means one electron transferred. So electrons equal the oxidation-state change times the number of atoms."}
+      },
+      "title": {"ru": "Число отданных или принятых электронов", "uk": "Число відданих або прийнятих електронів", "en": "Electrons given or accepted"},
+      "short": {"ru": "Ne = d·a: изменение степени окисления умножаем на число атомов.", "uk": "Ne = d·a: зміну ступеня окиснення множимо на число атомів.", "en": "Ne = d·a: multiply the oxidation-state change by the number of atoms."},
+      "detailed": {
+        "what": {"ru": "Находим число отданных или принятых электронов: Ne = d·a.", "uk": "Знаходимо число відданих або прийнятих електронів: Ne = d·a.", "en": "Find the number of electrons given or accepted: Ne = d·a."},
+        "why": {"ru": "Это основа электронного баланса: сколько электронов отдал восстановитель, столько должен принять окислитель.", "uk": "Це основа електронного балансу: скільки електронів віддав відновник, стільки має прийняти окисник.", "en": "This is the basis of electron balance: electrons given by the reducer equal those accepted by the oxidizer."},
+        "formula": "Ne = d * a",
+        "substitution": "{d} * {a} = {result_value}",
+        "result": {"ru": "Число электронов равно {result_value}.", "uk": "Число електронів дорівнює {result_value}.", "en": "The number of electrons is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему в электронном балансе степень окисления умножают на число атомов.", "uk": "Чому в електронному балансі ступінь окиснення множать на число атомів.", "en": "Why electron balance multiplies the oxidation-state change by atom count."},
+        "micro_steps": [
+          {"ru": "Изменение степени окисления Δст.ок. = {d} — столько электронов на один атом.", "uk": "Зміна ступеня окиснення Δст.ок. = {d} — стільки електронів на один атом.", "en": "Oxidation-state change Δ = {d} electrons per atom."},
+          {"ru": "Всего таких атомов {a}.", "uk": "Усього таких атомів {a}.", "en": "There are {a} such atoms."},
+          {"ru": "Умножаем и подставляем: {substitution}.", "uk": "Множимо й підставляємо: {substitution}.", "en": "Multiply and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.balance_coefficient",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "В электронном балансе общее число электронов {N} делим на число электронов одной частицы {n} — получаем коэффициент перед веществом.", "uk": "В електронному балансі загальне число електронів {N} ділимо на число електронів однієї частинки {n} — отримуємо коефіцієнт перед речовиною.", "en": "In the electron balance divide the total electrons {N} by the electrons per particle {n} to get the substance's coefficient."},
+        "why": {"ru": "Баланс требует, чтобы все электроны были поделены поровну между частицами. Если одна частица даёт n электронов, то для N электронов нужно N/n частиц.", "uk": "Баланс вимагає, щоб усі електрони були поділені порівну між частинками. Якщо одна частинка дає n електронів, то для N електронів потрібно N/n частинок.", "en": "The balance splits all electrons among particles: if one particle contributes n electrons, N electrons need N/n particles."}
+      },
+      "title": {"ru": "Коэффициент вещества в электронном балансе", "uk": "Коефіцієнт речовини в електронному балансі", "en": "Coefficient in electron balance"},
+      "short": {"ru": "k = N/n: общее число электронов делим на число электронов одной частицы.", "uk": "k = N/n: загальне число електронів ділимо на число електронів однієї частинки.", "en": "k = N/n: total electrons divided by electrons per particle."},
+      "detailed": {
+        "what": {"ru": "Находим коэффициент перед веществом: k = N/n.", "uk": "Знаходимо коефіцієнт перед речовиною: k = N/n.", "en": "Find the coefficient before the substance: k = N/n."},
+        "why": {"ru": "Это отношение показывает, сколько частиц вещества участвует в переносе N электронов.", "uk": "Це відношення показує, скільки частинок речовини беруть участь у перенесенні N електронів.", "en": "The ratio shows how many particles carry the N electrons."},
+        "formula": "k = N / n",
+        "substitution": "{N} / {n} = {result_value}",
+        "result": {"ru": "Коэффициент равен {result_value}.", "uk": "Коефіцієнт дорівнює {result_value}.", "en": "The coefficient is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Как из электронного баланса получают коэффициенты реакции.", "uk": "Як з електронного балансу отримують коефіцієнти реакції.", "en": "How electron balance yields reaction coefficients."},
+        "micro_steps": [
+          {"ru": "Сначала находят общее число электронов N = {N} (наименьшее общее кратное).", "uk": "Спочатку знаходять загальне число електронів N = {N} (найменше спільне кратне).", "en": "First find the total electrons N = {N} (least common multiple)."},
+          {"ru": "Одна частица переносит n = {n} электронов.", "uk": "Одна частинка переносить n = {n} електронів.", "en": "One particle transfers n = {n} electrons."},
+          {"ru": "Делим и подставляем: {substitution}.", "uk": "Ділимо й підставляємо: {substitution}.", "en": "Divide and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.equivalent_mass",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "Молярная масса эквивалента — это масса такого количества вещества, которое приходится на один моль электронов. Делим молярную массу {M} на число электронов одной частицы {z}.", "uk": "Молярна маса еквівалента — це маса такої кількості речовини, яка припадає на один моль електронів. Ділимо молярну масу {M} на число електронів однієї частинки {z}.", "en": "Equivalent molar mass is the mass of substance per mole of electrons. Divide molar mass {M} by electrons per particle {z}."},
+        "why": {"ru": "Одна формульная единица окислителя или восстановителя переносит z электронов. Значит, один моль электронов переносит 1/z моль вещества, а его масса равна M/z.", "uk": "Одна формульна одиниця окисника або відновника переносить z електронів. Отже, один моль електронів переносить 1/z моль речовини, а його маса дорівнює M/z.", "en": "One formula unit of oxidizer or reducer transfers z electrons. So one mole of electrons carries 1/z mole of substance with mass M/z."}
+      },
+      "title": {"ru": "Молярная масса эквивалента", "uk": "Молярна маса еквівалента", "en": "Equivalent molar mass"},
+      "short": {"ru": "M_eq = M/z: молярную массу делим на число электронов одной частицы.", "uk": "M_eq = M/z: молярну масу ділимо на число електронів однієї частинки.", "en": "M_eq = M/z: molar mass divided by electrons per particle."},
+      "detailed": {
+        "what": {"ru": "Находим молярную массу эквивалента окислителя или восстановителя: M_eq = M/z.", "uk": "Знаходимо молярну масу еквівалента окисника або відновника: M_eq = M/z.", "en": "Find the equivalent molar mass of the oxidizer or reducer: M_eq = M/z."},
+        "why": {"ru": "В реакциях ОВР важна не молярная масса, а масса, приходящаяся на один моль электронов; она в z раз меньше.", "uk": "У реакціях ОВР важлива не молярна маса, а маса, що припадає на один моль електронів; вона в z разів менша.", "en": "In redox reactions what matters is the mass per mole of electrons, z times smaller than the molar mass."},
+        "formula": "M_eq = M / z",
+        "substitution": "{M} / {z} = {result_value}",
+        "result": {"ru": "Молярная масса эквивалента равна {result_value} г/моль.", "uk": "Молярна маса еквівалента дорівнює {result_value} г/моль.", "en": "The equivalent molar mass is {result_value} g/mol."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда берётся деление на число электронов.", "uk": "Звідки береться ділення на число електронів.", "en": "Where the division by electron count comes from."},
+        "micro_steps": [
+          {"ru": "Одна частица принимает или отдаёт z = {z} электронов.", "uk": "Одна частинка приймає або віддає z = {z} електронів.", "en": "One particle accepts or gives z = {z} electrons."},
+          {"ru": "На 1 моль электронов приходится 1/z моль вещества.", "uk": "На 1 моль електронів припадає 1/z моль речовини.", "en": "One mole of electrons corresponds to 1/z mole of substance."},
+          {"ru": "Умножаем на молярную массу и подставляем: {substitution}.", "uk": "Множимо на молярну масу й підставляємо: {substitution}.", "en": "Multiply by molar mass and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.equivalent_amount",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "Количество вещества эквивалентов — это количество электронов, делённое на число Авогадро, если считать его в молях. Оно равно числу молей вещества {n}, умноженному на число электронов одной частицы {z}.", "uk": "Кількість речовини еквівалентів — це кількість електронів, поділена на число Авогадро, якщо рахувати його в молях. Вона дорівнює числу молів речовини {n}, помноженому на число електронів однієї частинки {z}.", "en": "Amount of substance equivalents equals moles of substance {n} times electrons per particle {z}."},
+        "why": {"ru": "Каждый моль вещества переносит z моль электронов, поэтому n моль переносят n·z моль электронов-эквивалентов.", "uk": "Кожен моль речовини переносить z моль електронів, тому n моль переносять n·z моль електронів-еквівалентів.", "en": "Each mole of substance transfers z moles of electrons, so n moles transfer n·z mole-equivalents."}
+      },
+      "title": {"ru": "Количество вещества эквивалентов", "uk": "Кількість речовини еквівалентів", "en": "Amount of equivalents"},
+      "short": {"ru": "n_eq = n·z: моли вещества умножаем на электроны одной частицы.", "uk": "n_eq = n·z: моли речовини множимо на електрони однієї частинки.", "en": "n_eq = n·z: moles times electrons per particle."},
+      "detailed": {
+        "what": {"ru": "Находим количество вещества эквивалентов: n_eq = n·z.", "uk": "Знаходимо кількість речовини еквівалентів: n_eq = n·z.", "en": "Find the amount of equivalents: n_eq = n·z."},
+        "why": {"ru": "Эквиваленты считают, чтобы складывать частицы по числу переносимых электронов, а не по числу молекул.", "uk": "Еквіваленти рахують, щоб додавати частинки за числом переносних електронів, а не за числом молекул.", "en": "Equivalents let us add particles by transferred electrons rather than by molecules."},
+        "formula": "n_eq = n * z",
+        "substitution": "{n} * {z} = {result_value}",
+        "result": {"ru": "Количество вещества эквивалентов равно {result_value} моль.", "uk": "Кількість речовини еквівалентів дорівнює {result_value} моль.", "en": "The amount of equivalents is {result_value} mol."}
+      },
+      "deep": {
+        "intro": {"ru": "Как связаны моли вещества и моли эквивалентов.", "uk": "Як пов'язані моли речовини й моли еквівалентів.", "en": "How moles of substance relate to moles of equivalents."},
+        "micro_steps": [
+          {"ru": "Взято n = {n} моль вещества.", "uk": "Взято n = {n} моль речовини.", "en": "We have n = {n} mol of substance."},
+          {"ru": "Один моль переносит z = {z} моль электронов.", "uk": "Один моль переносить z = {z} моль електронів.", "en": "One mole transfers z = {z} mol of electrons."},
+          {"ru": "Перемножаем и подставляем: {substitution}.", "uk": "Перемножуємо й підставляємо: {substitution}.", "en": "Multiply and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.redox.oxidizer_amount_by_balance",
+      "domain": "chemistry",
+      "topic": "redox",
+      "angles": {
+        "plain": {"ru": "Сколько электронов отдал восстановитель, столько принял окислитель. У нас {n1} моль восстановителя по {z1} электронов на частицу; делим на {z2} электронов окислителя и получаем моли окислителя.", "uk": "Скільки електронів віддав відновник, стільки прийняв окисник. У нас {n1} моль відновника по {z1} електронів на частинку; ділимо на {z2} електронів окисника й отримуємо моли окисника.", "en": "Electrons given by the reducer equal electrons accepted by the oxidizer: {n1} mol of reducer with {z1} electrons per particle, divided by {z2} electrons per oxidizer particle."},
+        "why": {"ru": "Электронный баланс требует равенства отданных и принятых электронов: n1·z1 = n2·z2. Отсюда n2 = n1·z1/z2.", "uk": "Електронний баланс вимагає рівності відданих і прийнятих електронів: n1·z1 = n2·z2. Звідси n2 = n1·z1/z2.", "en": "Electron balance requires n1·z1 = n2·z2, hence n2 = n1·z1/z2."}
+      },
+      "title": {"ru": "Количество окислителя по балансу", "uk": "Кількість окисника за балансом", "en": "Oxidizer amount from balance"},
+      "short": {"ru": "n2 = n1·z1/z2: уравниваем отданные и принятые электроны.", "uk": "n2 = n1·z1/z2: зрівнюємо віддані та прийняті електрони.", "en": "n2 = n1·z1/z2: balance electrons given and accepted."},
+      "detailed": {
+        "what": {"ru": "Находим количество окислителя по электронному балансу: n2 = n1·z1/z2.", "uk": "Знаходимо кількість окисника за електронним балансом: n2 = n1·z1/z2.", "en": "Find the oxidizer amount from electron balance: n2 = n1·z1/z2."},
+        "why": {"ru": "Окислитель принимает ровно столько электронов, сколько отдаёт восстановитель, поэтому их количества обратно пропорциональны числам электронов на частицу.", "uk": "Окисник приймає рівно стільки електронів, скільки віддає відновник, тому їхні кількості обернено пропорційні числам електронів на частинку.", "en": "The oxidizer accepts exactly the electrons the reducer gives, so their amounts are inversely proportional to electrons per particle."},
+        "formula": "n2 = n1 * z1 / z2",
+        "substitution": "{n1} * {z1} / {z2} = {result_value}",
+        "result": {"ru": "Количество окислителя равно {result_value} моль.", "uk": "Кількість окисника дорівнює {result_value} моль.", "en": "The oxidizer amount is {result_value} mol."}
+      },
+      "deep": {
+        "intro": {"ru": "Как по одному участнику реакции найти количество другого.", "uk": "Як за одним учасником реакції знайти кількість іншого.", "en": "How to find one reactant's amount from another."},
+        "micro_steps": [
+          {"ru": "Восстановитель отдаёт n1·z1 = {n1}·{z1} электронов.", "uk": "Відновник віддає n1·z1 = {n1}·{z1} електронів.", "en": "The reducer gives n1·z1 = {n1}·{z1} electrons."},
+          {"ru": "Столько же должен принять окислитель, по z2 = {z2} на частицу.", "uk": "Стільки ж має прийняти окисник, по z2 = {z2} на частинку.", "en": "The oxidizer must accept the same, z2 = {z2} per particle."},
+          {"ru": "Делим и подставляем: {substitution}.", "uk": "Ділимо й підставляємо: {substitution}.", "en": "Divide and substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

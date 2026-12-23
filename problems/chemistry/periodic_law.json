@@ -1,0 +1,207 @@
+{
+  "package_id": "chemistry.periodic_law.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "periodic_law",
+  "source": "LUMEN chemistry problem corpus, wave 11A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.periodic.neutrons.1",
+      "title": {
+        "ru": "Число нейтронов в атоме углерода-12",
+        "uk": "Кількість нейтронів в атомі вуглецю-12",
+        "en": "Number of neutrons in carbon-12"
+      },
+      "statement": {
+        "ru": "Массовое число атома углерода равно 12, число протонов равно 6. Найдите число нейтронов в ядре.",
+        "uk": "Масове число атома вуглецю дорівнює 12, кількість протонів дорівнює 6. Знайдіть кількість нейтронів у ядрі.",
+        "en": "The mass number of a carbon atom is 12 and the number of protons is 6. Find the number of neutrons in the nucleus."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-neutrons-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "A", "value": 12},
+          {"symbol": "Z", "value": 6}
+        ],
+        "unknowns": [{"symbol": "N"}],
+        "equations": [],
+        "requested_outputs": ["N"]
+      },
+      "parameters": [
+        {"symbol": "A", "label": {"ru": "Массовое число", "uk": "Масове число", "en": "Mass number"}, "min": "7", "max": "60", "step": "1"},
+        {"symbol": "Z", "label": {"ru": "Число протонов", "uk": "Кількість протонів", "en": "Number of protons"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"N": "6"},
+      "difficulty": 1,
+      "tags": ["chemistry", "periodic_law"]
+    },
+    {
+      "id": "problem.chem.periodic.electrons.1",
+      "title": {
+        "ru": "Число электронов в атоме хлора",
+        "uk": "Кількість електронів в атомі хлору",
+        "en": "Number of electrons in a chlorine atom"
+      },
+      "statement": {
+        "ru": "Заряд ядра атома хлора равен 17. Найдите число электронов в нейтральном атоме.",
+        "uk": "Заряд ядра атома хлору дорівнює 17. Знайдіть кількість електронів у нейтральному атомі.",
+        "en": "The nuclear charge of a chlorine atom is 17. Find the number of electrons in the neutral atom."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-electrons-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Z", "value": 17}
+        ],
+        "unknowns": [{"symbol": "e"}],
+        "equations": [],
+        "requested_outputs": ["e"]
+      },
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge"}, "min": "1", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"e": "17"},
+      "difficulty": 1,
+      "tags": ["chemistry", "periodic_law"]
+    },
+    {
+      "id": "problem.chem.periodic.ion_electrons.1",
+      "title": {
+        "ru": "Число электронов в ионе магния Mg²⁺",
+        "uk": "Кількість електронів в іоні магнію Mg²⁺",
+        "en": "Number of electrons in the magnesium ion Mg²⁺"
+      },
+      "statement": {
+        "ru": "Заряд ядра магния равен 12. Ион имеет заряд +2. Найдите число электронов в этом ионе.",
+        "uk": "Заряд ядра магнію дорівнює 12. Іон має заряд +2. Знайдіть кількість електронів у цьому іоні.",
+        "en": "The nuclear charge of magnesium is 12. The ion has charge +2. Find the number of electrons in this ion."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-ion-electrons-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Z", "value": 12},
+          {"symbol": "q", "value": 2}
+        ],
+        "unknowns": [{"symbol": "e"}],
+        "equations": [],
+        "requested_outputs": ["e"]
+      },
+      "parameters": [
+        {"symbol": "Z", "label": {"ru": "Заряд ядра", "uk": "Заряд ядра", "en": "Nuclear charge"}, "min": "3", "max": "20", "step": "1"},
+        {"symbol": "q", "label": {"ru": "Заряд иона", "uk": "Заряд іона", "en": "Ion charge"}, "min": "0", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"e": "10"},
+      "difficulty": 2,
+      "tags": ["chemistry", "periodic_law"]
+    },
+    {
+      "id": "problem.chem.periodic.highest_ox.1",
+      "title": {
+        "ru": "Высшая степень окисления серы",
+        "uk": "Найвищий ступінь окиснення сульфуру",
+        "en": "Highest oxidation state of sulfur"
+      },
+      "statement": {
+        "ru": "Сера находится в VI группе периодической системы. Найдите её высшую степень окисления.",
+        "uk": "Сульфур перебуває в VI групі періодичної системи. Знайдіть його найвищий ступінь окиснення.",
+        "en": "Sulfur is in group VI of the periodic table. Find its highest oxidation state."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-highest-ox-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "G", "value": 6}
+        ],
+        "unknowns": [{"symbol": "s_max"}],
+        "equations": [],
+        "requested_outputs": ["s_max"]
+      },
+      "parameters": [
+        {"symbol": "G", "label": {"ru": "Номер группы", "uk": "Номер групи", "en": "Group number"}, "min": "1", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"s_max": "6"},
+      "difficulty": 1,
+      "tags": ["chemistry", "periodic_law"]
+    },
+    {
+      "id": "problem.chem.periodic.hydrogen_valence.1",
+      "title": {
+        "ru": "Валентность по водороду для элемента VI группы",
+        "uk": "Валентність за гідрогеном для елемента VI групи",
+        "en": "Hydrogen valence for a group VI element"
+      },
+      "statement": {
+        "ru": "Элемент находится в VI группе периодической системы. Найдите его валентность в летучем водородном соединении.",
+        "uk": "Елемент перебуває в VI групі періодичної системи. Знайдіть його валентність у леткій водневій сполуці.",
+        "en": "An element is in group VI of the periodic table. Find its valence in the volatile hydrogen compound."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-hydrogen-valence-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "G", "value": 6}
+        ],
+        "unknowns": [{"symbol": "V_H"}],
+        "equations": [],
+        "requested_outputs": ["V_H"]
+      },
+      "parameters": [
+        {"symbol": "G", "label": {"ru": "Номер группы", "uk": "Номер групи", "en": "Group number"}, "min": "4", "max": "7", "step": "1"}
+      ],
+      "expected_answer": {"V_H": "2"},
+      "difficulty": 1,
+      "tags": ["chemistry", "periodic_law"]
+    },
+    {
+      "id": "problem.chem.periodic.energy_levels.1",
+      "title": {
+        "ru": "Число энергетических уровней в атоме",
+        "uk": "Кількість енергетичних рівнів в атомі",
+        "en": "Number of energy levels in an atom"
+      },
+      "statement": {
+        "ru": "Элемент находится в третьем периоде периодической системы. Найдите число энергетических уровней в его атоме.",
+        "uk": "Елемент перебуває у третьому періоді періодичної системи. Знайдіть кількість енергетичних рівнів у його атомі.",
+        "en": "An element is in the third period of the periodic table. Find the number of energy levels in its atom."
+      },
+      "model": {
+        "problem_id": "problem-chem-periodic-energy-levels-1",
+        "domain": "chemistry",
+        "topic": "periodic_law",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "P", "value": 3}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Номер периода", "uk": "Номер періоду", "en": "Period number"}, "min": "1", "max": "7", "step": "1"}
+      ],
+      "expected_answer": {"n": "3"},
+      "difficulty": 1,
+      "tags": ["chemistry", "periodic_law"]
+    }
+  ]
+}
