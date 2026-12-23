@@ -1,0 +1,403 @@
+{
+  "package_id": "mathematics.exponents_logarithms",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "exponents_logarithms",
+  "source": "LUMEN mathematics wave 4",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.exponents_logarithms.power_multiply",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Умножение степеней с одинаковым основанием: a^m · a^n = a^(m+n)",
+      "description": "При умножении степеней с одинаковым основанием показатели складываются.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"},
+        {"symbol": "m", "type": "scalar", "description": "Первый показатель"},
+        {"symbol": "n", "type": "scalar", "description": "Второй показатель"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "description": "Значение произведения"}
+      ],
+      "expression": "p = a ^ m * a ^ n",
+      "preconditions": ["a > 1", "m > 0", "n > 0"],
+      "constraints": ["a != 0", "a - 1 != 0"],
+      "inverse_forms": [
+        "a = p ^ (1 / (m + n))",
+        "m = log(p, a) - n",
+        "n = log(p, a) - m"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.power_multiply",
+      "explanation_data": {"formula": "a^m * a^n = a^(m+n)"},
+      "golden_examples": [
+        {"name": "2³ · 2²", "inputs": {"a": 2, "m": 3, "n": 2}, "expected": {"p": 32}},
+        {"name": "3² · 3¹", "inputs": {"a": 3, "m": 2, "n": 1}, "expected": {"p": 27}},
+        {"name": "5¹ · 5²", "inputs": {"a": 5, "m": 1, "n": 2}, "expected": {"p": 125}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.power_divide",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Деление степеней с одинаковым основанием: a^m / a^n = a^(m−n)",
+      "description": "При делении степеней с одинаковым основанием показатели вычитаются.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"},
+        {"symbol": "m", "type": "scalar", "description": "Показатель делимого"},
+        {"symbol": "n", "type": "scalar", "description": "Показатель делителя"}
+      ],
+      "outputs": [
+        {"symbol": "q", "type": "scalar", "description": "Значение частного"}
+      ],
+      "expression": "q = a ^ m / a ^ n",
+      "preconditions": ["a > 1", "n > 0", "m > n"],
+      "constraints": ["a != 0", "a - 1 != 0"],
+      "inverse_forms": [
+        "a = q ^ (1 / (m - n))",
+        "m = log(q, a) + n",
+        "n = m - log(q, a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.power_divide",
+      "explanation_data": {"formula": "a^m / a^n = a^(m-n)"},
+      "golden_examples": [
+        {"name": "2⁴ / 2²", "inputs": {"a": 2, "m": 4, "n": 2}, "expected": {"q": 4}},
+        {"name": "3³ / 3¹", "inputs": {"a": 3, "m": 3, "n": 1}, "expected": {"q": 9}},
+        {"name": "5⁴ / 5²", "inputs": {"a": 5, "m": 4, "n": 2}, "expected": {"q": 25}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.power_of_power",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Возведение степени в степень: (a^m)^n = a^(m·n)",
+      "description": "При возведении степени в степень показатели перемножаются.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"},
+        {"symbol": "m", "type": "scalar", "description": "Внутренний показатель"},
+        {"symbol": "n", "type": "scalar", "description": "Внешний показатель"}
+      ],
+      "outputs": [
+        {"symbol": "r", "type": "scalar", "description": "Значение степени"}
+      ],
+      "expression": "r = (a ^ m) ^ n",
+      "preconditions": ["a > 1", "m > 0", "n > 0"],
+      "constraints": ["a != 0", "a - 1 != 0", "m != 0", "n != 0"],
+      "inverse_forms": [
+        "a = r ^ (1 / (m * n))",
+        "m = log(r, a) / n",
+        "n = log(r, a) / m"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.power_of_power",
+      "explanation_data": {"formula": "(a^m)^n = a^(m*n)"},
+      "golden_examples": [
+        {"name": "(2³)²", "inputs": {"a": 2, "m": 3, "n": 2}, "expected": {"r": 64}},
+        {"name": "(3²)²", "inputs": {"a": 3, "m": 2, "n": 2}, "expected": {"r": 81}},
+        {"name": "(5¹)³", "inputs": {"a": 5, "m": 1, "n": 3}, "expected": {"r": 125}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.negative_exponent",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Отрицательный показатель: a^(−n) = 1 / a^n",
+      "description": "Степень с отрицательным показателем равна единице, делённой на положительную степень.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"},
+        {"symbol": "n", "type": "scalar", "description": "Модуль показателя"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "description": "Значение степени"}
+      ],
+      "expression": "p = 1 / (a ^ n)",
+      "preconditions": ["a > 1", "n > 0"],
+      "constraints": ["a != 0", "a - 1 != 0", "p != 0"],
+      "inverse_forms": [
+        "a = (1 / p) ^ (1 / n)",
+        "n = -log(p, a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.negative_exponent",
+      "explanation_data": {"formula": "a^(-n) = 1 / a^n"},
+      "golden_examples": [
+        {"name": "2^(−2)", "inputs": {"a": 2, "n": 2}, "expected": {"p": "1/4"}},
+        {"name": "2^(−3)", "inputs": {"a": 2, "n": 3}, "expected": {"p": "1/8"}},
+        {"name": "10^(−2)", "inputs": {"a": 10, "n": 2}, "expected": {"p": "0.01"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.log_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Логарифм числа по основанию: log_a(x)",
+      "description": "Показатель степени, в которую нужно возвести основание a, чтобы получить число x.",
+      "inputs": [
+        {"symbol": "x", "type": "scalar", "description": "Число под знаком логарифма"},
+        {"symbol": "a", "type": "scalar", "description": "Основание логарифма"}
+      ],
+      "outputs": [
+        {"symbol": "l", "type": "scalar", "description": "Значение логарифма"}
+      ],
+      "expression": "l = log(x, a)",
+      "preconditions": ["x > 1", "a > 1"],
+      "constraints": ["x - 1 != 0", "a - 1 != 0", "a != 0", "l != 0"],
+      "inverse_forms": [
+        "x = a ^ l",
+        "a = x ^ (1 / l)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.log_value",
+      "explanation_data": {"formula": "l = log_a(x)"},
+      "golden_examples": [
+        {"name": "log₂ 8", "inputs": {"x": 8, "a": 2}, "expected": {"l": 3}},
+        {"name": "log₃ 81", "inputs": {"x": 81, "a": 3}, "expected": {"l": 4}},
+        {"name": "log₁₀ 1000", "inputs": {"x": 1000, "a": 10}, "expected": {"l": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.solve_exponential",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Показательное уравнение a^x = b",
+      "description": "Решение простейшего показательного уравнения: x = log_a(b).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени"},
+        {"symbol": "b", "type": "scalar", "description": "Правая часть уравнения"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Показатель степени"}
+      ],
+      "expression": "x = log(b, a)",
+      "preconditions": ["a > 1", "b > 1"],
+      "constraints": ["a - 1 != 0", "a != 0", "b - 1 != 0", "x != 0"],
+      "inverse_forms": [
+        "a = b ^ (1 / x)",
+        "b = a ^ x"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.solve_exponential",
+      "explanation_data": {"formula": "a^x = b, x = log_a b"},
+      "golden_examples": [
+        {"name": "2^x = 8", "inputs": {"a": 2, "b": 8}, "expected": {"x": 3}},
+        {"name": "3^x = 81", "inputs": {"a": 3, "b": 81}, "expected": {"x": 4}},
+        {"name": "10^x = 1000", "inputs": {"a": 10, "b": 1000}, "expected": {"x": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.log_product_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Логарифм произведения: log_a(xy) = log_a x + log_a y",
+      "description": "Логарифм произведения равен сумме логарифмов множителей.",
+      "inputs": [
+        {"symbol": "lx", "type": "scalar", "description": "Логарифм первого множителя"},
+        {"symbol": "ly", "type": "scalar", "description": "Логарифм второго множителя"}
+      ],
+      "outputs": [
+        {"symbol": "l", "type": "scalar", "description": "Логарифм произведения"}
+      ],
+      "expression": "l = lx + ly",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "lx = l - ly",
+        "ly = l - lx"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.log_product_rule",
+      "explanation_data": {"formula": "log_a(x*y) = log_a(x) + log_a(y)"},
+      "golden_examples": [
+        {"name": "log₂ 4 + log₂ 8 = log₂ 32", "inputs": {"lx": 2, "ly": 3}, "expected": {"l": 5}},
+        {"name": "log₃ 3 + log₃ 81", "inputs": {"lx": 1, "ly": 4}, "expected": {"l": 5}},
+        {"name": "log₂ 32 + log₂ 1/4", "inputs": {"lx": 5, "ly": -2}, "expected": {"l": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.log_quotient_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Логарифм частного: log_a(x/y) = log_a x − log_a y",
+      "description": "Логарифм частного равен разности логарифмов делимого и делителя.",
+      "inputs": [
+        {"symbol": "lx", "type": "scalar", "description": "Логарифм делимого"},
+        {"symbol": "ly", "type": "scalar", "description": "Логарифм делителя"}
+      ],
+      "outputs": [
+        {"symbol": "lq", "type": "scalar", "description": "Логарифм частного"}
+      ],
+      "expression": "lq = lx - ly",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "lx = lq + ly",
+        "ly = lx - lq"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.log_quotient_rule",
+      "explanation_data": {"formula": "log_a(x/y) = log_a(x) - log_a(y)"},
+      "golden_examples": [
+        {"name": "log₂ 32 − log₂ 4", "inputs": {"lx": 5, "ly": 2}, "expected": {"lq": 3}},
+        {"name": "log₃ 27 − log₃ 27", "inputs": {"lx": 3, "ly": 3}, "expected": {"lq": 0}},
+        {"name": "log₂ 16 − log₂ 1/2", "inputs": {"lx": 4, "ly": -1}, "expected": {"lq": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.log_power_rule",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Логарифм степени: log_a(x^k) = k · log_a x",
+      "description": "Показатель степени выносится множителем перед логарифмом.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "description": "Показатель степени"},
+        {"symbol": "lx", "type": "scalar", "description": "Логарифм основания степени"}
+      ],
+      "outputs": [
+        {"symbol": "l", "type": "scalar", "description": "Логарифм степени"}
+      ],
+      "expression": "l = k * lx",
+      "preconditions": ["k > 0"],
+      "constraints": ["k != 0", "lx != 0"],
+      "inverse_forms": [
+        "k = l / lx",
+        "lx = l / k"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.log_power_rule",
+      "explanation_data": {"formula": "log_a(x^k) = k * log_a(x)"},
+      "golden_examples": [
+        {"name": "log₂ 4³ = 3 · log₂ 4", "inputs": {"k": 3, "lx": 2}, "expected": {"l": 6}},
+        {"name": "log₃ 9² = 2 · log₃ 9", "inputs": {"k": 2, "lx": 2}, "expected": {"l": 4}},
+        {"name": "log₅ 5⁴ = 4 · 1", "inputs": {"k": 4, "lx": 1}, "expected": {"l": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.change_of_base",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Переход к новому основанию: log_b x = log_a x / log_a b",
+      "description": "Логарифм по новому основанию b равен отношению логарифмов по основанию a.",
+      "inputs": [
+        {"symbol": "lx", "type": "scalar", "description": "log_a(x)"},
+        {"symbol": "lb", "type": "scalar", "description": "log_a(b)"}
+      ],
+      "outputs": [
+        {"symbol": "l_b", "type": "scalar", "description": "log_b(x)"}
+      ],
+      "expression": "l_b = lx / lb",
+      "preconditions": [],
+      "constraints": ["lb != 0", "lx != 0", "l_b != 0"],
+      "inverse_forms": [
+        "lx = l_b * lb",
+        "lb = lx / l_b"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.change_of_base",
+      "explanation_data": {"formula": "log_b(x) = log_a(x) / log_a(b)"},
+      "golden_examples": [
+        {"name": "log₄ 16 = log₂ 16 / log₂ 4", "inputs": {"lx": 4, "lb": 2}, "expected": {"l_b": 2}},
+        {"name": "log₈ 64 = log₂ 64 / log₂ 8", "inputs": {"lx": 6, "lb": 3}, "expected": {"l_b": 2}},
+        {"name": "log₇ 49 = log₇ 49 / log₇ 7", "inputs": {"lx": 2, "lb": 1}, "expected": {"l_b": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.exponents_logarithms.log_base_power",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Логарифм по основанию a^n: log_(a^n) x = log_a x / n",
+      "description": "Степень основания выносится в знаменатель.",
+      "inputs": [
+        {"symbol": "lx", "type": "scalar", "description": "log_a(x)"},
+        {"symbol": "n", "type": "scalar", "description": "Показатель основания"}
+      ],
+      "outputs": [
+        {"symbol": "l", "type": "scalar", "description": "log_(a^n)(x)"}
+      ],
+      "expression": "l = lx / n",
+      "preconditions": ["n > 0"],
+      "constraints": ["n != 0", "lx != 0", "l != 0"],
+      "inverse_forms": [
+        "lx = l * n",
+        "n = lx / l"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.exponents_logarithms.log_base_power",
+      "explanation_data": {"formula": "log_(a^n)(x) = log_a(x) / n"},
+      "golden_examples": [
+        {"name": "log₄ 64 = log₂ 64 / 2", "inputs": {"lx": 6, "n": 2}, "expected": {"l": 3}},
+        {"name": "log₉ 81 = log₃ 81 / 2", "inputs": {"lx": 4, "n": 2}, "expected": {"l": 2}},
+        {"name": "log₈ 16 = log₂ 16 / 3", "inputs": {"lx": 4, "n": 3}, "expected": {"l": "4/3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

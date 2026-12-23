@@ -1,0 +1,94 @@
+{
+  "package_id": "mathematics.vectors.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "vectors",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.vec.vector_length.1",
+      "title": {"ru": "Длина вектора", "uk": "Довжина вектора", "en": "Length of a vector"},
+      "statement": {"ru": "Найдите длину вектора a(3; 4).", "uk": "Знайдіть довжину вектора a(3; 4).", "en": "Find the length of the vector a(3; 4)."},
+      "model": {"problem_id": "problem-vec-length-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "x", "value": 3}, {"symbol": "y", "value": 4}], "unknowns": [{"symbol": "L"}], "equations": [], "requested_outputs": ["L"]},
+      "parameters": [
+        {"symbol": "x", "label": {"ru": "Координата x", "uk": "Координата x", "en": "Coordinate x"}, "min": "1", "max": "12", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Координата y", "uk": "Координата y", "en": "Coordinate y"}, "min": "1", "max": "12", "step": "1"}
+      ],
+      "expected_answer": {"L": "5"},
+      "difficulty": 1,
+      "tags": ["vectors", "vector_length"]
+    },
+    {
+      "id": "problem.vec.vector_sum_x.1",
+      "title": {"ru": "x-координата суммы векторов", "uk": "x-координата суми векторів", "en": "x-coordinate of a vector sum"},
+      "statement": {"ru": "Найдите x-координату суммы векторов (3; 4) и (−1; 2).", "uk": "Знайдіть x-координату суми векторів (3; 4) і (−1; 2).", "en": "Find the x-coordinate of the sum of vectors (3; 4) and (−1; 2)."},
+      "model": {"problem_id": "problem-vec-sum-x-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "x1", "value": 3}, {"symbol": "x2", "value": -1}], "unknowns": [{"symbol": "sx"}], "equations": [], "requested_outputs": ["sx"]},
+      "parameters": [
+        {"symbol": "x1", "label": {"ru": "x первого вектора", "uk": "x першого вектора", "en": "x of the first vector"}, "min": "-5", "max": "5", "step": "1"},
+        {"symbol": "x2", "label": {"ru": "x второго вектора", "uk": "x другого вектора", "en": "x of the second vector"}, "min": "-5", "max": "5", "step": "1"}
+      ],
+      "expected_answer": {"sx": "2"},
+      "difficulty": 1,
+      "tags": ["vectors", "vector_sum"]
+    },
+    {
+      "id": "problem.vec.dot_product.1",
+      "title": {"ru": "Скалярное произведение", "uk": "Скалярний добуток", "en": "Dot product"},
+      "statement": {"ru": "Найдите скалярное произведение векторов (3; 4) и (1; 2).", "uk": "Знайдіть скалярний добуток векторів (3; 4) і (1; 2).", "en": "Find the dot product of vectors (3; 4) and (1; 2)."},
+      "model": {"problem_id": "problem-vec-dot-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "x1", "value": 3}, {"symbol": "y1", "value": 4}, {"symbol": "x2", "value": 1}, {"symbol": "y2", "value": 2}], "unknowns": [{"symbol": "dot"}], "equations": [], "requested_outputs": ["dot"]},
+      "parameters": [
+        {"symbol": "x1", "label": {"ru": "x1", "uk": "x1", "en": "x1"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "y1", "label": {"ru": "y1", "uk": "y1", "en": "y1"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "x2", "label": {"ru": "x2", "uk": "x2", "en": "x2"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "y2", "label": {"ru": "y2", "uk": "y2", "en": "y2"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"dot": "11"},
+      "difficulty": 1,
+      "tags": ["vectors", "dot_product"]
+    },
+    {
+      "id": "problem.vec.vector_angle_cos.1",
+      "title": {"ru": "Косинус угла между векторами", "uk": "Косинус кута між векторами", "en": "Cosine of the angle between vectors"},
+      "statement": {"ru": "Найдите косинус угла между векторами, если их скалярное произведение равно 12, а длины равны 5 и 5.", "uk": "Знайдіть косинус кута між векторами, якщо їхній скалярний добуток дорівнює 12, а довжини дорівнюють 5 і 5.", "en": "Find the cosine of the angle between vectors if their dot product is 12 and their lengths are 5 and 5."},
+      "model": {"problem_id": "problem-vec-angle-cos-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "dot", "value": 12}, {"symbol": "L1", "value": 5}, {"symbol": "L2", "value": 5}], "unknowns": [{"symbol": "cos_a"}], "equations": [], "requested_outputs": ["cos_a"]},
+      "parameters": [
+        {"symbol": "dot", "label": {"ru": "Скалярное произведение", "uk": "Скалярний добуток", "en": "Dot product"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "L1", "label": {"ru": "Длина первого вектора", "uk": "Довжина першого вектора", "en": "Length of the first vector"}, "min": "5", "max": "13", "step": "1"},
+        {"symbol": "L2", "label": {"ru": "Длина второго вектора", "uk": "Довжина другого вектора", "en": "Length of the second vector"}, "min": "5", "max": "13", "step": "1"}
+      ],
+      "expected_answer": {"cos_a": "0.48"},
+      "difficulty": 2,
+      "tags": ["vectors", "angle"]
+    },
+    {
+      "id": "problem.vec.projection.1",
+      "title": {"ru": "Проекция вектора", "uk": "Проєкція вектора", "en": "Vector projection"},
+      "statement": {"ru": "Найдите проекцию вектора a на направление вектора b, если a·b = 12 и |b| = 5.", "uk": "Знайдіть проєкцію вектора a на напрям вектора b, якщо a·b = 12 і |b| = 5.", "en": "Find the projection of a onto the direction of b if a·b = 12 and |b| = 5."},
+      "model": {"problem_id": "problem-vec-projection-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "dot", "value": 12}, {"symbol": "L", "value": 5}], "unknowns": [{"symbol": "proj"}], "equations": [], "requested_outputs": ["proj"]},
+      "parameters": [
+        {"symbol": "dot", "label": {"ru": "Скалярное произведение", "uk": "Скалярний добуток", "en": "Dot product"}, "min": "1", "max": "30", "step": "1"},
+        {"symbol": "L", "label": {"ru": "Длина направления", "uk": "Довжина напряму", "en": "Length of the direction"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"proj": "2.4"},
+      "difficulty": 2,
+      "tags": ["vectors", "projection"]
+    },
+    {
+      "id": "problem.vec.vector_sum_length.1",
+      "title": {"ru": "Длина суммы векторов", "uk": "Довжина суми векторів", "en": "Length of a vector sum"},
+      "statement": {"ru": "Найдите длину суммы векторов (3; 4) и (3; 4).", "uk": "Знайдіть довжину суми векторів (3; 4) і (3; 4).", "en": "Find the length of the sum of vectors (3; 4) and (3; 4)."},
+      "model": {"problem_id": "problem-vec-sum-length-1", "domain": "mathematics", "topic": "vectors", "level": "school", "language": "ru", "knowns": [{"symbol": "x1", "value": 3}, {"symbol": "y1", "value": 4}, {"symbol": "x2", "value": 3}, {"symbol": "y2", "value": 4}], "unknowns": [{"symbol": "D"}], "equations": [], "requested_outputs": ["D"]},
+      "parameters": [
+        {"symbol": "x1", "label": {"ru": "x1", "uk": "x1", "en": "x1"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "y1", "label": {"ru": "y1", "uk": "y1", "en": "y1"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "x2", "label": {"ru": "x2", "uk": "x2", "en": "x2"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "y2", "label": {"ru": "y2", "uk": "y2", "en": "y2"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"D": "10"},
+      "difficulty": 2,
+      "tags": ["vectors", "vector_sum"]
+    }
+  ]
+}

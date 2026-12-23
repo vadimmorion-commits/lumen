@@ -1,0 +1,106 @@
+{
+  "package_id": "mathematics.analytic_geometry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "analytic_geometry",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.anageom.line_slope.1",
+      "title": {"ru": "Угловой коэффициент прямой", "uk": "Кутовий коефіцієнт прямої", "en": "Slope of a line"},
+      "statement": {"ru": "Найдите угловой коэффициент прямой, проходящей через точки A(1; 2) и B(6; 12).", "uk": "Знайдіть кутовий коефіцієнт прямої, що проходить через точки A(1; 2) і B(6; 12).", "en": "Find the slope of the line through A(1; 2) and B(6; 12)."},
+      "model": {"problem_id": "problem-anageom-line-slope-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "x1", "value": 1}, {"symbol": "y1", "value": 2}, {"symbol": "x2", "value": 6}, {"symbol": "y2", "value": 12}], "unknowns": [{"symbol": "k"}], "equations": [], "requested_outputs": ["k"]},
+      "parameters": [
+        {"symbol": "x1", "label": {"ru": "x₁", "uk": "x₁", "en": "x₁"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "y1", "label": {"ru": "y₁", "uk": "y₁", "en": "y₁"}, "min": "-5", "max": "5", "step": "1"},
+        {"symbol": "x2", "label": {"ru": "x₂", "uk": "x₂", "en": "x₂"}, "min": "5", "max": "9", "step": "1"},
+        {"symbol": "y2", "label": {"ru": "y₂", "uk": "y₂", "en": "y₂"}, "min": "5", "max": "15", "step": "1"}
+      ],
+      "expected_answer": {"k": "2"},
+      "difficulty": 1,
+      "tags": ["analytic_geometry", "line"]
+    },
+    {
+      "id": "problem.anageom.line_intercept.1",
+      "title": {"ru": "Свободный член уравнения прямой", "uk": "Вільний член рівняння прямої", "en": "Intercept of a line"},
+      "statement": {"ru": "Прямая y = 2x + b проходит через точку (3; 7). Найдите b.", "uk": "Пряма y = 2x + b проходить через точку (3; 7). Знайдіть b.", "en": "The line y = 2x + b passes through the point (3; 7). Find b."},
+      "model": {"problem_id": "problem-anageom-line-intercept-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 2}, {"symbol": "x", "value": 3}, {"symbol": "y", "value": 7}], "unknowns": [{"symbol": "b"}], "equations": [], "requested_outputs": ["b"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Угловой коэффициент k", "uk": "Кутовий коефіцієнт k", "en": "Slope k"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Абсцисса точки x", "uk": "Абсциса точки x", "en": "Point x"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Ордината точки y", "uk": "Ордината точки y", "en": "Point y"}, "min": "-10", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"b": "1"},
+      "difficulty": 1,
+      "tags": ["analytic_geometry", "line"]
+    },
+    {
+      "id": "problem.anageom.point_line_distance.1",
+      "title": {"ru": "Расстояние от точки до прямой", "uk": "Відстань від точки до прямої", "en": "Distance from a point to a line"},
+      "statement": {"ru": "Найдите расстояние от точки до прямой 3x + 4y + C = 0, если модуль левой части уравнения в этой точке равен 10.", "uk": "Знайдіть відстань від точки до прямої 3x + 4y + C = 0, якщо модуль лівої частини рівняння в цій точці дорівнює 10.", "en": "Find the distance from a point to the line 3x + 4y + C = 0 if the absolute value of the equation's left side at the point is 10."},
+      "model": {"problem_id": "problem-anageom-point-line-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "N", "value": 10}, {"symbol": "A", "value": 3}, {"symbol": "B", "value": 4}], "unknowns": [{"symbol": "d"}], "equations": [], "requested_outputs": ["d"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Числитель N", "uk": "Чисельник N", "en": "Numerator N"}, "min": "1", "max": "30", "step": "1"},
+        {"symbol": "A", "label": {"ru": "Коэффициент A", "uk": "Коефіцієнт A", "en": "Coefficient A"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "B", "label": {"ru": "Коэффициент B", "uk": "Коефіцієнт B", "en": "Coefficient B"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"d": "2"},
+      "difficulty": 2,
+      "tags": ["analytic_geometry", "distance"]
+    },
+    {
+      "id": "problem.anageom.angle_between_lines.1",
+      "title": {"ru": "Угол между прямыми", "uk": "Кут між прямими", "en": "Angle between lines"},
+      "statement": {"ru": "Найдите тангенс угла между прямыми y = 2x + 1 и y = 5x − 3.", "uk": "Знайдіть тангенс кута між прямими y = 2x + 1 і y = 5x − 3.", "en": "Find the tangent of the angle between the lines y = 2x + 1 and y = 5x − 3."},
+      "model": {"problem_id": "problem-anageom-angle-lines-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 5}], "unknowns": [{"symbol": "tan_a"}], "equations": [], "requested_outputs": ["tan_a"]},
+      "parameters": [
+        {"symbol": "k1", "label": {"ru": "Угловой коэффициент k1", "uk": "Кутовий коефіцієнт k1", "en": "Slope k1"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Угловой коэффициент k2", "uk": "Кутовий коефіцієнт k2", "en": "Slope k2"}, "min": "4", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"tan_a": "3/11"},
+      "difficulty": 2,
+      "tags": ["analytic_geometry", "angle"]
+    },
+    {
+      "id": "problem.anageom.circle_radius.1",
+      "title": {"ru": "Радиус окружности", "uk": "Радіус кола", "en": "Circle radius"},
+      "statement": {"ru": "Окружность с центром (1; 1) проходит через точку (4; 5). Найдите её радиус.", "uk": "Коло з центром (1; 1) проходить через точку (4; 5). Знайдіть його радіус.", "en": "A circle centred at (1; 1) passes through (4; 5). Find its radius."},
+      "model": {"problem_id": "problem-anageom-circle-radius-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 1}, {"symbol": "b", "value": 1}, {"symbol": "x", "value": 4}, {"symbol": "y", "value": 5}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Абсцисса центра a", "uk": "Абсциса центра a", "en": "Centre x"}, "min": "0", "max": "2", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Ордината центра b", "uk": "Ордината центра b", "en": "Centre y"}, "min": "0", "max": "2", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Абсцисса точки x", "uk": "Абсциса точки x", "en": "Point x"}, "min": "4", "max": "8", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Ордината точки y", "uk": "Ордината точки y", "en": "Point y"}, "min": "4", "max": "8", "step": "1"}
+      ],
+      "expected_answer": {"R": "5"},
+      "difficulty": 1,
+      "tags": ["analytic_geometry", "circle"]
+    },
+    {
+      "id": "problem.anageom.sphere_area.1",
+      "title": {"ru": "Площадь поверхности сферы", "uk": "Площа поверхні сфери", "en": "Surface area of a sphere"},
+      "statement": {"ru": "Найдите площадь поверхности сферы радиуса 2.", "uk": "Знайдіть площу поверхні сфери радіуса 2.", "en": "Find the surface area of a sphere of radius 2."},
+      "model": {"problem_id": "problem-anageom-sphere-area-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": 2}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Радиус R", "uk": "Радіус R", "en": "Radius R"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"S": "16*pi"},
+      "difficulty": 1,
+      "tags": ["analytic_geometry", "sphere"]
+    },
+    {
+      "id": "problem.anageom.sphere_volume.1",
+      "title": {"ru": "Объём шара", "uk": "Об'єм кулі", "en": "Volume of a sphere"},
+      "statement": {"ru": "Найдите объём шара радиуса 3.", "uk": "Знайдіть об'єм кулі радіуса 3.", "en": "Find the volume of a ball of radius 3."},
+      "model": {"problem_id": "problem-anageom-sphere-volume-1", "domain": "mathematics", "topic": "analytic_geometry", "level": "school", "language": "ru", "knowns": [{"symbol": "R", "value": 3}], "unknowns": [{"symbol": "V"}], "equations": [], "requested_outputs": ["V"]},
+      "parameters": [
+        {"symbol": "R", "label": {"ru": "Радиус R", "uk": "Радіус R", "en": "Radius R"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"V": "36*pi"},
+      "difficulty": 1,
+      "tags": ["analytic_geometry", "sphere"]
+    }
+  ]
+}

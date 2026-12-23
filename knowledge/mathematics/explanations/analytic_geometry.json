@@ -1,0 +1,314 @@
+{
+  "package_id": "mathematics.explanations.analytic_geometry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "analytic_geometry",
+  "source": "LUMEN mathematics explanations wave 4",
+  "templates": [
+    {
+      "key": "math.analytic_geometry.line_slope",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Угловой коэффициент прямой через две точки — это отношение приращения y к приращению x: k = (y2 − y1) / (x2 − x1).",
+          "uk": "Кутовий коефіцієнт прямої через дві точки — це відношення приросту y до приросту x: k = (y2 − y1) / (x2 − x1).",
+          "en": "The slope of a line through two points is the rise over the run: k = (y2 − y1) / (x2 − x1)."
+        },
+        "why": {
+          "ru": "При движении вдоль прямой на Δx по горизонтали ордината меняется на k·Δx; отсюда k = Δy / Δx и не зависит от выбора точек.",
+          "uk": "При русі вздовж прямої на Δx по горизонталі ордината змінюється на k·Δx; звідси k = Δy / Δx і не залежить від вибору точок.",
+          "en": "Moving Δx horizontally along the line changes y by k·Δx; hence k = Δy / Δx, the same for any pair of points."
+        }
+      },
+      "title": {"ru": "Угловой коэффициент прямой по двум точкам", "uk": "Кутовий коефіцієнт прямої за двома точками", "en": "Slope of a line through two points"},
+      "short": {
+        "ru": "k = (y2 − y1) / (x2 − x1).",
+        "uk": "k = (y2 − y1) / (x2 − x1).",
+        "en": "k = (y2 − y1) / (x2 − x1)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим угловой коэффициент прямой, проходящей через точки (x1; y1) и (x2; y2).", "uk": "Знаходимо кутовий коефіцієнт прямої, що проходить через точки (x1; y1) і (x2; y2).", "en": "Find the slope of the line through points (x1; y1) and (x2; y2)."},
+        "why": {"ru": "Угловой коэффициент — тангенс угла наклона прямой к оси Ox, он же скорость роста y при росте x.", "uk": "Кутовий коефіцієнт — тангенс кута нахилу прямої до осі Ox, він же швидкість зростання y при зростанні x.", "en": "The slope is the tangent of the line's angle to the x-axis — how fast y grows as x grows."},
+        "formula": "k = (y2 - y1) / (x2 - x1)",
+        "substitution": "k = ({y2} - ({y1})) / ({x2} - ({x1})) = {result_value}",
+        "result": {"ru": "Угловой коэффициент равен {result_value}.", "uk": "Кутовий коефіцієнт дорівнює {result_value}.", "en": "The slope is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Знак k задаёт направление: k > 0 — прямая растёт, k < 0 — убывает, k = 0 — горизонтальна.", "uk": "Знак k задає напрям: k > 0 — пряма зростає, k < 0 — спадає, k = 0 — горизонтальна.", "en": "The sign of k sets the direction: k > 0 rises, k < 0 falls, k = 0 is horizontal."},
+        "micro_steps": [
+          {"ru": "Считаем приращение ординаты: y2 − y1 = {y2} − {y1}.", "uk": "Рахуємо приріст ординати: y2 − y1 = {y2} − {y1}.", "en": "Compute the rise: y2 − y1 = {y2} − {y1}."},
+          {"ru": "Считаем приращение абсциссы: x2 − x1 = {x2} − {x1}.", "uk": "Рахуємо приріст абсциси: x2 − x1 = {x2} − {x1}.", "en": "Compute the run: x2 − x1 = {x2} − {x1}."},
+          {"ru": "Делим: k = {result_value}.", "uk": "Ділимо: k = {result_value}.", "en": "Divide: k = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.line_intercept",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Свободный член прямой y = kx + b находим по точке на ней: b = y − k·x.",
+          "uk": "Вільний член прямої y = kx + b знаходимо за точкою на ній: b = y − k·x.",
+          "en": "The intercept of the line y = kx + b comes from a point on it: b = y − k·x."
+        },
+        "why": {
+          "ru": "Точка лежит на прямой, значит её координаты удовлетворяют уравнению: подставляем x и y и выражаем b.",
+          "uk": "Точка лежить на прямій, отже її координати задовольняють рівняння: підставляємо x і y і виражаємо b.",
+          "en": "The point lies on the line, so its coordinates satisfy the equation: substitute x and y and solve for b."
+        }
+      },
+      "title": {"ru": "Свободный член уравнения прямой", "uk": "Вільний член рівняння прямої", "en": "Intercept of a line"},
+      "short": {
+        "ru": "b = y − k·x.",
+        "uk": "b = y − k·x.",
+        "en": "b = y − k·x."
+      },
+      "detailed": {
+        "what": {"ru": "Находим свободный член b прямой с угловым коэффициентом k, проходящей через точку (x; y).", "uk": "Знаходимо вільний член b прямої з кутовим коефіцієнтом k, що проходить через точку (x; y).", "en": "Find the intercept b of the line with slope k passing through point (x; y)."},
+        "why": {"ru": "b — это ордината точки пересечения прямой с осью Oy: при x = 0 уравнение даёт y = b.", "uk": "b — це ордината точки перетину прямої з віссю Oy: при x = 0 рівняння дає y = b.", "en": "b is the y-coordinate where the line crosses the y-axis: at x = 0 the equation gives y = b."},
+        "formula": "b = y - k * x",
+        "substitution": "b = {y} - ({k}) * ({x}) = {result_value}",
+        "result": {"ru": "Свободный член равен {result_value}.", "uk": "Вільний член дорівнює {result_value}.", "en": "The intercept is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Зная k и b, уравнение прямой записывают сразу: y = kx + b.", "uk": "Знаючи k і b, рівняння прямої записують одразу: y = kx + b.", "en": "Knowing k and b gives the line equation at once: y = kx + b."},
+        "micro_steps": [
+          {"ru": "Подставляем точку в y = kx + b.", "uk": "Підставляємо точку в y = kx + b.", "en": "Substitute the point into y = kx + b."},
+          {"ru": "Вычисляем k·x = {k} · {x}.", "uk": "Обчислюємо k·x = {k} · {x}.", "en": "Compute k·x = {k} · {x}."},
+          {"ru": "Вычитаем из y: b = {result_value}.", "uk": "Віднімаємо від y: b = {result_value}.", "en": "Subtract from y: b = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.point_line_distance",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Расстояние от точки до прямой Ax + By + C = 0 — это |Ax₀ + By₀ + C|, делённое на √(A² + B²).",
+          "uk": "Відстань від точки до прямої Ax + By + C = 0 — це |Ax₀ + By₀ + C|, поділене на √(A² + B²).",
+          "en": "The distance from a point to the line Ax + By + C = 0 is |Ax₀ + By₀ + C| divided by √(A² + B²)."
+        },
+        "why": {
+          "ru": "Вектор нормали к прямой — (A; B), его длина √(A² + B²) переводит значение левой части уравнения в реальное расстояние.",
+          "uk": "Вектор нормалі до прямої — (A; B), його довжина √(A² + B²) переводить значення лівої частини рівняння в реальну відстань.",
+          "en": "The line's normal vector is (A; B), and its length √(A² + B²) turns the left side of the equation into a true distance."
+        }
+      },
+      "title": {"ru": "Расстояние от точки до прямой", "uk": "Відстань від точки до прямої", "en": "Distance from a point to a line"},
+      "short": {
+        "ru": "d = N / √(A² + B²), где N = |Ax₀ + By₀ + C|.",
+        "uk": "d = N / √(A² + B²), де N = |Ax₀ + By₀ + C|.",
+        "en": "d = N / √(A² + B²), where N = |Ax₀ + By₀ + C|."
+      },
+      "detailed": {
+        "what": {"ru": "Находим расстояние от точки до прямой по числителю N = |Ax₀ + By₀ + C| и коэффициентам A, B.", "uk": "Знаходимо відстань від точки до прямої за чисельником N = |Ax₀ + By₀ + C| і коефіцієнтами A, B.", "en": "Find the distance to the line from the numerator N = |Ax₀ + By₀ + C| and coefficients A, B."},
+        "why": {"ru": "Числитель — значение уравнения в точке без знака, знаменатель нормирует его на длину нормали.", "uk": "Чисельник — значення рівняння в точці без знака, знаменник нормує його на довжину нормалі.", "en": "The numerator is the equation's value at the point without sign; the denominator normalises it by the normal's length."},
+        "formula": "d = N / sqrt(A ^ 2 + B ^ 2)",
+        "substitution": "d = {N} / sqrt(({A})^2 + ({B})^2) = {result_value}",
+        "result": {"ru": "Расстояние равно {result_value}.", "uk": "Відстань дорівнює {result_value}.", "en": "The distance is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Если точка лежит на прямой, числитель равен нулю и расстояние равно нулю.", "uk": "Якщо точка лежить на прямій, чисельник дорівнює нулю і відстань дорівнює нулю.", "en": "If the point lies on the line, the numerator is zero and so is the distance."},
+        "micro_steps": [
+          {"ru": "Берём числитель N = {N}.", "uk": "Беремо чисельник N = {N}.", "en": "Take the numerator N = {N}."},
+          {"ru": "Считаем длину нормали √(A² + B²) при A = {A}, B = {B}.", "uk": "Рахуємо довжину нормалі √(A² + B²) при A = {A}, B = {B}.", "en": "Compute the normal length √(A² + B²) with A = {A}, B = {B}."},
+          {"ru": "Делим: d = {result_value}.", "uk": "Ділимо: d = {result_value}.", "en": "Divide: d = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.angle_between_lines",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Тангенс угла между прямыми с угловыми коэффициентами k1 и k2: tg α = (k2 − k1) / (1 + k1·k2).",
+          "uk": "Тангенс кута між прямими з кутовими коефіцієнтами k1 і k2: tg α = (k2 − k1) / (1 + k1·k2).",
+          "en": "The tangent of the angle between lines with slopes k1 and k2: tan α = (k2 − k1) / (1 + k1·k2)."
+        },
+        "why": {
+          "ru": "Это формула тангенса разности углов наклона: tg(α2 − α1) = (tg α2 − tg α1) / (1 + tg α1·tg α2).",
+          "uk": "Це формула тангенса різниці кутів нахилу: tg(α2 − α1) = (tg α2 − tg α1) / (1 + tg α1·tg α2).",
+          "en": "It is the tangent of the difference of the inclination angles: tan(α2 − α1) = (tan α2 − tan α1) / (1 + tan α1·tan α2)."
+        }
+      },
+      "title": {"ru": "Тангенс угла между прямыми", "uk": "Тангенс кута між прямими", "en": "Tangent of the angle between lines"},
+      "short": {
+        "ru": "tg α = (k2 − k1) / (1 + k1·k2).",
+        "uk": "tg α = (k2 − k1) / (1 + k1·k2).",
+        "en": "tan α = (k2 − k1) / (1 + k1·k2)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим тангенс угла между прямыми по их угловым коэффициентам k1 и k2.", "uk": "Знаходимо тангенс кута між прямими за їхніми кутовими коефіцієнтами k1 і k2.", "en": "Find the tangent of the angle between lines from their slopes k1 and k2."},
+        "why": {"ru": "Угол между прямыми — разность углов их наклона к оси Ox, а тангенс разности выражается через k1 и k2.", "uk": "Кут між прямими — різниця кутів їхнього нахилу до осі Ox, а тангенс різниці виражається через k1 і k2.", "en": "The angle between lines is the difference of their inclinations to the x-axis, and the tangent of a difference is expressed through k1 and k2."},
+        "formula": "tan_a = (k2 - k1) / (1 + k1 * k2)",
+        "substitution": "tan_a = ({k2} - ({k1})) / (1 + ({k1}) * ({k2})) = {result_value}",
+        "result": {"ru": "Тангенс угла равен {result_value}.", "uk": "Тангенс кута дорівнює {result_value}.", "en": "The tangent of the angle is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Если 1 + k1·k2 = 0, прямые перпендикулярны и тангенс не определён.", "uk": "Якщо 1 + k1·k2 = 0, прямі перпендикулярні й тангенс не визначений.", "en": "If 1 + k1·k2 = 0 the lines are perpendicular and the tangent is undefined."},
+        "micro_steps": [
+          {"ru": "Берём разность коэффициентов: k2 − k1 = {k2} − {k1}.", "uk": "Беремо різницю коефіцієнтів: k2 − k1 = {k2} − {k1}.", "en": "Take the slope difference: k2 − k1 = {k2} − {k1}."},
+          {"ru": "Считаем знаменатель: 1 + k1·k2 = 1 + {k1}·{k2}.", "uk": "Рахуємо знаменник: 1 + k1·k2 = 1 + {k1}·{k2}.", "en": "Compute the denominator: 1 + k1·k2 = 1 + {k1}·{k2}."},
+          {"ru": "Делим: tan_a = {result_value}.", "uk": "Ділимо: tan_a = {result_value}.", "en": "Divide: tan_a = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.circle_radius",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Радиус окружности с центром (a; b), проходящей через точку (x; y), — это расстояние между центром и точкой: R = √((x − a)² + (y − b)²).",
+          "uk": "Радіус кола з центром (a; b), що проходить через точку (x; y), — це відстань між центром і точкою: R = √((x − a)² + (y − b)²).",
+          "en": "The radius of a circle centred at (a; b) through point (x; y) is the distance between them: R = √((x − a)² + (y − b)²)."
+        },
+        "why": {
+          "ru": "Все точки окружности равноудалены от центра, поэтому радиус — просто расстояние по теореме Пифагора.",
+          "uk": "Усі точки кола рівновіддалені від центра, тому радіус — просто відстань за теоремою Піфагора.",
+          "en": "All points of a circle are equidistant from the centre, so the radius is just the distance by Pythagoras."
+        }
+      },
+      "title": {"ru": "Радиус окружности по центру и точке", "uk": "Радіус кола за центром і точкою", "en": "Circle radius from centre and a point"},
+      "short": {
+        "ru": "R = √((x − a)² + (y − b)²).",
+        "uk": "R = √((x − a)² + (y − b)²).",
+        "en": "R = √((x − a)² + (y − b)²)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим радиус окружности с центром (a; b), проходящей через точку (x; y).", "uk": "Знаходимо радіус кола з центром (a; b), що проходить через точку (x; y).", "en": "Find the radius of the circle centred at (a; b) through point (x; y)."},
+        "why": {"ru": "Это длина вектора от центра к точке, то есть расстояние между двумя точками.", "uk": "Це довжина вектора від центра до точки, тобто відстань між двома точками.", "en": "It is the length of the vector from the centre to the point — the distance between two points."},
+        "formula": "R = sqrt((x - a) ^ 2 + (y - b) ^ 2)",
+        "substitution": "R = sqrt(({x} - ({a}))^2 + ({y} - ({b}))^2) = {result_value}",
+        "result": {"ru": "Радиус равен {result_value}.", "uk": "Радіус дорівнює {result_value}.", "en": "The radius is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Зная центр и радиус, уравнение окружности записывают как (x − a)² + (y − b)² = R².", "uk": "Знаючи центр і радіус, рівняння кола записують як (x − a)² + (y − b)² = R².", "en": "With the centre and radius the circle's equation is (x − a)² + (y − b)² = R²."},
+        "micro_steps": [
+          {"ru": "Считаем разности координат: x − a и y − b.", "uk": "Рахуємо різниці координат: x − a і y − b.", "en": "Compute the coordinate differences: x − a and y − b."},
+          {"ru": "Складываем их квадраты.", "uk": "Додаємо їхні квадрати.", "en": "Add their squares."},
+          {"ru": "Извлекаем корень: R = {result_value}.", "uk": "Видобуваємо корінь: R = {result_value}.", "en": "Take the root: R = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.point_plane_distance",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Расстояние от точки до плоскости Ax + By + Cz + D = 0 — это |Ax₀ + By₀ + Cz₀ + D|, делённое на √(A² + B² + C²).",
+          "uk": "Відстань від точки до площини Ax + By + Cz + D = 0 — це |Ax₀ + By₀ + Cz₀ + D|, поділене на √(A² + B² + C²).",
+          "en": "The distance from a point to the plane Ax + By + Cz + D = 0 is |Ax₀ + By₀ + Cz₀ + D| divided by √(A² + B² + C²)."
+        },
+        "why": {
+          "ru": "Нормаль к плоскости — вектор (A; B; C), и деление на её длину нормирует значение уравнения до расстояния.",
+          "uk": "Нормаль до площини — вектор (A; B; C), і ділення на її довжину нормує значення рівняння до відстані.",
+          "en": "The plane's normal is (A; B; C), and dividing by its length normalises the equation value into a distance."
+        }
+      },
+      "title": {"ru": "Расстояние от точки до плоскости", "uk": "Відстань від точки до площини", "en": "Distance from a point to a plane"},
+      "short": {
+        "ru": "d = N / √(A² + B² + C²), где N = |Ax₀ + By₀ + Cz₀ + D|.",
+        "uk": "d = N / √(A² + B² + C²), де N = |Ax₀ + By₀ + Cz₀ + D|.",
+        "en": "d = N / √(A² + B² + C²), where N = |Ax₀ + By₀ + Cz₀ + D|."
+      },
+      "detailed": {
+        "what": {"ru": "Находим расстояние от точки до плоскости по числителю N и коэффициентам A, B, C.", "uk": "Знаходимо відстань від точки до площини за чисельником N і коефіцієнтами A, B, C.", "en": "Find the distance to the plane from the numerator N and coefficients A, B, C."},
+        "why": {"ru": "Это объёмная версия формулы расстояния до прямой: к корню добавляется квадрат коэффициента C.", "uk": "Це об'ємна версія формули відстані до прямої: до кореня додається квадрат коефіцієнта C.", "en": "This is the 3D version of the point-to-line formula: the square of coefficient C joins the root."},
+        "formula": "d = N / sqrt(A ^ 2 + B ^ 2 + C ^ 2)",
+        "substitution": "d = {N} / sqrt(({A})^2 + ({B})^2 + ({C})^2) = {result_value}",
+        "result": {"ru": "Расстояние равно {result_value}.", "uk": "Відстань дорівнює {result_value}.", "en": "The distance is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Если точка лежит в плоскости, числитель равен нулю.", "uk": "Якщо точка лежить у площині, чисельник дорівнює нулю.", "en": "If the point lies in the plane, the numerator is zero."},
+        "micro_steps": [
+          {"ru": "Берём числитель N = {N}.", "uk": "Беремо чисельник N = {N}.", "en": "Take the numerator N = {N}."},
+          {"ru": "Считаем длину нормали √(A² + B² + C²).", "uk": "Рахуємо довжину нормалі √(A² + B² + C²).", "en": "Compute the normal length √(A² + B² + C²)."},
+          {"ru": "Делим: d = {result_value}.", "uk": "Ділимо: d = {result_value}.", "en": "Divide: d = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.sphere_area",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Площадь поверхности сферы радиуса R: S = 4·π·R².",
+          "uk": "Площа поверхні сфери радіуса R: S = 4·π·R².",
+          "en": "The surface area of a sphere of radius R: S = 4·π·R²."
+        },
+        "why": {
+          "ru": "Площадь сферы в четыре раза больше площади большого круга πR² — её находят интегрированием или предельным переходом от многогранников.",
+          "uk": "Площа сфери в чотири рази більша за площу великого круга πR² — її знаходять інтегруванням або граничним переходом від многогранників.",
+          "en": "A sphere's area is four times the area of its great circle πR², obtained by integration or as a limit of polyhedra."
+        }
+      },
+      "title": {"ru": "Площадь поверхности сферы", "uk": "Площа поверхні сфери", "en": "Surface area of a sphere"},
+      "short": {
+        "ru": "S = 4·π·R².",
+        "uk": "S = 4·π·R².",
+        "en": "S = 4·π·R²."
+      },
+      "detailed": {
+        "what": {"ru": "Находим площадь поверхности сферы радиуса R.", "uk": "Знаходимо площу поверхні сфери радіуса R.", "en": "Find the surface area of a sphere of radius R."},
+        "why": {"ru": "Площадь растёт как квадрат радиуса, а коэффициент 4π отвечает за полный телесный угол 4π стерадиан.", "uk": "Площа зростає як квадрат радіуса, а коефіцієнт 4π відповідає за повний тілесний кут 4π стерадіан.", "en": "Area grows as the square of the radius, and 4π accounts for the full solid angle of 4π steradians."},
+        "formula": "S = 4 * pi * R ^ 2",
+        "substitution": "S = 4 * pi * ({R})^2 = {result_value}",
+        "result": {"ru": "Площадь поверхности равна {result_value}.", "uk": "Площа поверхні дорівнює {result_value}.", "en": "The surface area is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "При увеличении радиуса в 2 раза площадь растёт в 4 раза.", "uk": "При збільшенні радіуса у 2 рази площа зростає в 4 рази.", "en": "Doubling the radius quadruples the area."},
+        "micro_steps": [
+          {"ru": "Считаем R² = ({R})².", "uk": "Рахуємо R² = ({R})².", "en": "Compute R² = ({R})²."},
+          {"ru": "Умножаем на 4π.", "uk": "Множимо на 4π.", "en": "Multiply by 4π."},
+          {"ru": "Получаем S = {result_value}.", "uk": "Отримуємо S = {result_value}.", "en": "We get S = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.analytic_geometry.sphere_volume",
+      "domain": "mathematics",
+      "topic": "analytic_geometry",
+      "angles": {
+        "plain": {
+          "ru": "Объём шара радиуса R: V = (4/3)·π·R³.",
+          "uk": "Об'єм кулі радіуса R: V = (4/3)·π·R³.",
+          "en": "The volume of a ball of radius R: V = (4/3)·π·R³."
+        },
+        "why": {
+          "ru": "Объём растёт как куб радиуса; коэффициент 4π/3 получается интегрированием площадей сечений πr² по высоте.",
+          "uk": "Об'єм зростає як куб радіуса; коефіцієнт 4π/3 отримують інтегруванням площ перерізів πr² за висотою.",
+          "en": "Volume grows as the cube of the radius; the factor 4π/3 comes from integrating cross-section areas πr² along the height."
+        }
+      },
+      "title": {"ru": "Объём шара", "uk": "Об'єм кулі", "en": "Volume of a sphere"},
+      "short": {
+        "ru": "V = (4/3)·π·R³.",
+        "uk": "V = (4/3)·π·R³.",
+        "en": "V = (4/3)·π·R³."
+      },
+      "detailed": {
+        "what": {"ru": "Находим объём шара радиуса R.", "uk": "Знаходимо об'єм кулі радіуса R.", "en": "Find the volume of a ball of radius R."},
+        "why": {"ru": "Шар — предельный случай многогранника; формула объёма получается суммированием тонких слоёв.", "uk": "Куля — граничний випадок многогранника; формула об'єму отримується сумуванням тонких шарів.", "en": "A ball is a limit of polyhedra; the volume formula comes from summing thin layers."},
+        "formula": "V = 4 / 3 * pi * R ^ 3",
+        "substitution": "V = 4 / 3 * pi * ({R})^3 = {result_value}",
+        "result": {"ru": "Объём шара равен {result_value}.", "uk": "Об'єм кулі дорівнює {result_value}.", "en": "The volume of the ball is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "При увеличении радиуса в 2 раза объём растёт в 8 раз.", "uk": "При збільшенні радіуса у 2 рази об'єм зростає у 8 разів.", "en": "Doubling the radius multiplies the volume by 8."},
+        "micro_steps": [
+          {"ru": "Считаем R³ = ({R})³.", "uk": "Рахуємо R³ = ({R})³.", "en": "Compute R³ = ({R})³."},
+          {"ru": "Умножаем на 4π/3.", "uk": "Множимо на 4π/3.", "en": "Multiply by 4π/3."},
+          {"ru": "Получаем V = {result_value}.", "uk": "Отримуємо V = {result_value}.", "en": "We get V = {result_value}."}
+        ]
+      }
+    }
+  ]
+}

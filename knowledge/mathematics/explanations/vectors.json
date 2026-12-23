@@ -1,0 +1,314 @@
+{
+  "package_id": "mathematics.explanations.vectors",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "vectors",
+  "source": "LUMEN mathematics explanations wave 4",
+  "templates": [
+    {
+      "key": "math.vectors.vector_length",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Длина вектора (x; y) — это гипотенуза прямоугольного треугольника с катетами x и y: L = √(x² + y²).",
+          "uk": "Довжина вектора (x; y) — це гіпотенуза прямокутного трикутника з катетами x і y: L = √(x² + y²).",
+          "en": "The length of vector (x; y) is the hypotenuse of a right triangle with legs x and y: L = √(x² + y²)."
+        },
+        "why": {
+          "ru": "Координаты вектора — его проекции на оси, поэтому по теореме Пифагора длина считается как корень из суммы квадратов.",
+          "uk": "Координати вектора — його проєкції на осі, тому за теоремою Піфагора довжина дорівнює кореню із суми квадратів.",
+          "en": "The vector's coordinates are its projections on the axes, so by Pythagoras the length is the square root of the sum of squares."
+        }
+      },
+      "title": {"ru": "Длина вектора по координатам", "uk": "Довжина вектора за координатами", "en": "Length of a vector from coordinates"},
+      "short": {
+        "ru": "|a| = √(x² + y²).",
+        "uk": "|a| = √(x² + y²).",
+        "en": "|a| = √(x² + y²)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим длину вектора с координатами (x; y).", "uk": "Знаходимо довжину вектора з координатами (x; y).", "en": "Find the length of the vector with coordinates (x; y)."},
+        "why": {"ru": "Квадрат длины равен сумме квадратов координат — это теорема Пифагора на плоскости.", "uk": "Квадрат довжини дорівнює сумі квадратів координат — це теорема Піфагора на площині.", "en": "The squared length is the sum of squared coordinates — Pythagoras in the plane."},
+        "formula": "L = sqrt(x ^ 2 + y ^ 2)",
+        "substitution": "L = sqrt(({x})^2 + ({y})^2) = {result_value}",
+        "result": {"ru": "Длина вектора равна {result_value}.", "uk": "Довжина вектора дорівнює {result_value}.", "en": "The length of the vector is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Длина всегда неотрицательна: берём положительный корень.", "uk": "Довжина завжди невід'ємна: беремо додатний корінь.", "en": "Length is never negative: take the positive root."},
+        "micro_steps": [
+          {"ru": "Возводим координаты в квадрат: ({x})² и ({y})².", "uk": "Підносимо координати до квадрата: ({x})² і ({y})².", "en": "Square the coordinates: ({x})² and ({y})²."},
+          {"ru": "Складываем квадраты.", "uk": "Додаємо квадрати.", "en": "Add the squares."},
+          {"ru": "Извлекаем корень: L = {result_value}.", "uk": "Видобуваємо корінь: L = {result_value}.", "en": "Take the root: L = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.vector_sum_x",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "При сложении векторов их x-координаты складываются: sx = x1 + x2.",
+          "uk": "При додаванні векторів їхні x-координати додаються: sx = x1 + x2.",
+          "en": "When adding vectors, their x-coordinates add: sx = x1 + x2."
+        },
+        "why": {
+          "ru": "Сложение векторов по правилу треугольника складывает проекции на каждую ось по отдельности.",
+          "uk": "Додавання векторів за правилом трикутника додає проєкції на кожну вісь окремо.",
+          "en": "Vector addition by the triangle rule adds the projections on each axis separately."
+        }
+      },
+      "title": {"ru": "x-координата суммы векторов", "uk": "x-координата суми векторів", "en": "x-coordinate of a vector sum"},
+      "short": {
+        "ru": "sx = x1 + x2.",
+        "uk": "sx = x1 + x2.",
+        "en": "sx = x1 + x2."
+      },
+      "detailed": {
+        "what": {"ru": "Находим x-координату вектора-суммы.", "uk": "Знаходимо x-координату вектора-суми.", "en": "Find the x-coordinate of the sum vector."},
+        "why": {"ru": "Координаты вектора равны его проекциям, а проекции суммы равны сумме проекций.", "uk": "Координати вектора дорівнюють його проєкціям, а проєкції суми дорівнюють сумі проєкцій.", "en": "Vector coordinates are projections, and the projection of a sum is the sum of projections."},
+        "formula": "sx = x1 + x2",
+        "substitution": "sx = {x1} + {x2} = {result_value}",
+        "result": {"ru": "x-координата суммы равна {result_value}.", "uk": "x-координата суми дорівнює {result_value}.", "en": "The x-coordinate of the sum is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Так же отдельно складываются и y-координаты.", "uk": "Так само окремо додаються й y-координати.", "en": "The y-coordinates add separately in the same way."},
+        "micro_steps": [
+          {"ru": "Берём x1 = {x1} первого вектора.", "uk": "Беремо x1 = {x1} першого вектора.", "en": "Take the first vector's x1 = {x1}."},
+          {"ru": "Прибавляем x2 = {x2} второго вектора.", "uk": "Додаємо x2 = {x2} другого вектора.", "en": "Add the second vector's x2 = {x2}."},
+          {"ru": "Получаем sx = {result_value}.", "uk": "Отримуємо sx = {result_value}.", "en": "We get sx = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.vector_sum_y",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "При сложении векторов их y-координаты складываются: sy = y1 + y2.",
+          "uk": "При додаванні векторів їхні y-координати додаються: sy = y1 + y2.",
+          "en": "When adding vectors, their y-coordinates add: sy = y1 + y2."
+        },
+        "why": {
+          "ru": "Проекция суммы на ось Oy равна сумме проекций слагаемых на ту же ось.",
+          "uk": "Проєкція суми на вісь Oy дорівнює сумі проєкцій доданків на ту саму вісь.",
+          "en": "The projection of the sum on the y-axis equals the sum of the summands' projections on it."
+        }
+      },
+      "title": {"ru": "y-координата суммы векторов", "uk": "y-координата суми векторів", "en": "y-coordinate of a vector sum"},
+      "short": {
+        "ru": "sy = y1 + y2.",
+        "uk": "sy = y1 + y2.",
+        "en": "sy = y1 + y2."
+      },
+      "detailed": {
+        "what": {"ru": "Находим y-координату вектора-суммы.", "uk": "Знаходимо y-координату вектора-суми.", "en": "Find the y-coordinate of the sum vector."},
+        "why": {"ru": "Координаты складываются покоординатно, и для оси Oy действует то же правило.", "uk": "Координати додаються покоординатно, і для осі Oy діє те саме правило.", "en": "Coordinates add componentwise; the same rule holds for the y-axis."},
+        "formula": "sy = y1 + y2",
+        "substitution": "sy = {y1} + {y2} = {result_value}",
+        "result": {"ru": "y-координата суммы равна {result_value}.", "uk": "y-координата суми дорівнює {result_value}.", "en": "The y-coordinate of the sum is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Покоординатное сложение — основа правила параллелограмма.", "uk": "Покоординатне додавання — основа правила паралелограма.", "en": "Componentwise addition is the basis of the parallelogram rule."},
+        "micro_steps": [
+          {"ru": "Берём y1 = {y1} первого вектора.", "uk": "Беремо y1 = {y1} першого вектора.", "en": "Take the first vector's y1 = {y1}."},
+          {"ru": "Прибавляем y2 = {y2} второго вектора.", "uk": "Додаємо y2 = {y2} другого вектора.", "en": "Add the second vector's y2 = {y2}."},
+          {"ru": "Получаем sy = {result_value}.", "uk": "Отримуємо sy = {result_value}.", "en": "We get sy = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.dot_product",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Скалярное произведение векторов по координатам: a·b = x1·x2 + y1·y2.",
+          "uk": "Скалярний добуток векторів за координатами: a·b = x1·x2 + y1·y2.",
+          "en": "The dot product of vectors from coordinates: a·b = x1·x2 + y1·y2."
+        },
+        "why": {
+          "ru": "Скалярное произведение равно |a|·|b|·cos α, и после раскрытия по координатам cos α выражается через компоненты, что даёт сумму попарных произведений.",
+          "uk": "Скалярний добуток дорівнює |a|·|b|·cos α, і після розкриття за координатами cos α виражається через компоненти, що дає суму попарних добутків.",
+          "en": "The dot product equals |a|·|b|·cos α; in coordinates cos α expands into the components, giving the sum of pairwise products."
+        }
+      },
+      "title": {"ru": "Скалярное произведение векторов", "uk": "Скалярний добуток векторів", "en": "Dot product of vectors"},
+      "short": {
+        "ru": "a·b = x1·x2 + y1·y2.",
+        "uk": "a·b = x1·x2 + y1·y2.",
+        "en": "a·b = x1·x2 + y1·y2."
+      },
+      "detailed": {
+        "what": {"ru": "Находим скалярное произведение векторов (x1; y1) и (x2; y2).", "uk": "Знаходимо скалярний добуток векторів (x1; y1) і (x2; y2).", "en": "Find the dot product of vectors (x1; y1) and (x2; y2)."},
+        "why": {"ru": "Скалярное произведение — число, которое показывает, насколько векторы сонаправлены: положительное — угол острый, отрицательное — тупой, ноль — перпендикулярны.", "uk": "Скалярний добуток — число, що показує, наскільки вектори співнапрямлені: додатне — кут гострий, від'ємне — тупий, нуль — перпендикулярні.", "en": "The dot product is a number showing how aligned the vectors are: positive — acute angle, negative — obtuse, zero — perpendicular."},
+        "formula": "dot = x1 * x2 + y1 * y2",
+        "substitution": "dot = ({x1}) * ({x2}) + ({y1}) * ({y2}) = {result_value}",
+        "result": {"ru": "Скалярное произведение равно {result_value}.", "uk": "Скалярний добуток дорівнює {result_value}.", "en": "The dot product is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Скалярное произведение — основа формул угла, проекции и условия перпендикулярности.", "uk": "Скалярний добуток — основа формул кута, проєкції й умови перпендикулярності.", "en": "The dot product underlies formulas for angles, projections and perpendicularity."},
+        "micro_steps": [
+          {"ru": "Умножаем x-координаты: {x1} · {x2}.", "uk": "Множимо x-координати: {x1} · {x2}.", "en": "Multiply the x-coordinates: {x1} · {x2}."},
+          {"ru": "Умножаем y-координаты: {y1} · {y2}.", "uk": "Множимо y-координати: {y1} · {y2}.", "en": "Multiply the y-coordinates: {y1} · {y2}."},
+          {"ru": "Складываем: dot = {result_value}.", "uk": "Додаємо: dot = {result_value}.", "en": "Add: dot = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.vector_angle_cos",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Косинус угла между векторами — это их скалярное произведение, делённое на произведение длин: cos α = (a·b) / (|a|·|b|).",
+          "uk": "Косинус кута між векторами — це їхній скалярний добуток, поділений на добуток довжин: cos α = (a·b) / (|a|·|b|).",
+          "en": "The cosine of the angle between vectors is their dot product divided by the product of lengths: cos α = (a·b) / (|a|·|b|)."
+        },
+        "why": {
+          "ru": "Из определения скалярного произведения a·b = |a|·|b|·cos α косинус выражается делением на длины.",
+          "uk": "З означення скалярного добутку a·b = |a|·|b|·cos α косинус виражається діленням на довжини.",
+          "en": "From a·b = |a|·|b|·cos α the cosine follows by dividing by the lengths."
+        }
+      },
+      "title": {"ru": "Косинус угла между векторами", "uk": "Косинус кута між векторами", "en": "Cosine of the angle between vectors"},
+      "short": {
+        "ru": "cos α = (a·b) / (|a|·|b|).",
+        "uk": "cos α = (a·b) / (|a|·|b|).",
+        "en": "cos α = (a·b) / (|a|·|b|)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим косинус угла между векторами по их скалярному произведению и длинам.", "uk": "Знаходимо косинус кута між векторами за їхнім скалярним добутком і довжинами.", "en": "Find the cosine of the angle from the dot product and the lengths."},
+        "why": {"ru": "Косинус меняется от −1 до 1 и полностью задаёт угол от 0° до 180°.", "uk": "Косинус змінюється від −1 до 1 і повністю задає кут від 0° до 180°.", "en": "The cosine ranges from −1 to 1 and determines the angle from 0° to 180°."},
+        "formula": "cos_a = dot / (L1 * L2)",
+        "substitution": "cos_a = {dot} / ({L1} * {L2}) = {result_value}",
+        "result": {"ru": "Косинус угла равен {result_value}.", "uk": "Косинус кута дорівнює {result_value}.", "en": "The cosine of the angle is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Если cos α = 0, угол прямой; если cos α = 1, векторы сонаправлены.", "uk": "Якщо cos α = 0, кут прямий; якщо cos α = 1, вектори співнапрямлені.", "en": "If cos α = 0 the angle is right; if cos α = 1 the vectors point the same way."},
+        "micro_steps": [
+          {"ru": "Берём скалярное произведение dot = {dot}.", "uk": "Беремо скалярний добуток dot = {dot}.", "en": "Take the dot product dot = {dot}."},
+          {"ru": "Берём длины L1 = {L1} и L2 = {L2}.", "uk": "Беремо довжини L1 = {L1} і L2 = {L2}.", "en": "Take the lengths L1 = {L1} and L2 = {L2}."},
+          {"ru": "Делим: cos_a = {result_value}.", "uk": "Ділимо: cos_a = {result_value}.", "en": "Divide: cos_a = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.projection",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Проекция вектора a на направление вектора b — это скалярное произведение, делённое на длину b: proj = (a·b) / |b|.",
+          "uk": "Проєкція вектора a на напрям вектора b — це скалярний добуток, поділений на довжину b: proj = (a·b) / |b|.",
+          "en": "The projection of a onto the direction of b is the dot product divided by the length of b: proj = (a·b) / |b|."
+        },
+        "why": {
+          "ru": "a·b = |a|·|b|·cos α, а |a|·cos α — как раз длина проекции a на b.",
+          "uk": "a·b = |a|·|b|·cos α, а |a|·cos α — саме довжина проєкції a на b.",
+          "en": "a·b = |a|·|b|·cos α, and |a|·cos α is exactly the length of the projection of a onto b."
+        }
+      },
+      "title": {"ru": "Проекция вектора на направление", "uk": "Проєкція вектора на напрям", "en": "Vector projection onto a direction"},
+      "short": {
+        "ru": "proj = (a·b) / |b|.",
+        "uk": "proj = (a·b) / |b|.",
+        "en": "proj = (a·b) / |b|."
+      },
+      "detailed": {
+        "what": {"ru": "Находим длину проекции вектора на направление.", "uk": "Знаходимо довжину проєкції вектора на напрям.", "en": "Find the length of the projection onto a direction."},
+        "why": {"ru": "Проекция — это «тень» вектора на выбранное направление; она может быть отрицательной, если векторы направлены в разные стороны.", "uk": "Проєкція — це «тінь» вектора на вибраний напрям; вона може бути від'ємною, якщо вектори спрямовані в різні боки.", "en": "A projection is the 'shadow' of the vector on a direction; it is negative when the vectors point opposite ways."},
+        "formula": "proj = dot / L",
+        "substitution": "proj = {dot} / {L} = {result_value}",
+        "result": {"ru": "Проекция равна {result_value}.", "uk": "Проєкція дорівнює {result_value}.", "en": "The projection is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Векторная проекция — это proj · b/|b|: скаляр умножается на единичный вектор направления.", "uk": "Векторна проєкція — це proj · b/|b|: скаляр множиться на одиничний вектор напряму.", "en": "The vector projection is proj · b/|b|: the scalar times the unit vector of the direction."},
+        "micro_steps": [
+          {"ru": "Берём скалярное произведение dot = {dot}.", "uk": "Беремо скалярний добуток dot = {dot}.", "en": "Take the dot product dot = {dot}."},
+          {"ru": "Берём длину направления L = {L}.", "uk": "Беремо довжину напряму L = {L}.", "en": "Take the direction's length L = {L}."},
+          {"ru": "Делим: proj = {result_value}.", "uk": "Ділимо: proj = {result_value}.", "en": "Divide: proj = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.collinearity_det",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Определитель пары векторов det = x1·y2 − y1·x2 равен нулю тогда и только тогда, когда векторы коллинеарны.",
+          "uk": "Визначник пари векторів det = x1·y2 − y1·x2 дорівнює нулю тоді й лише тоді, коли вектори колінеарні.",
+          "en": "The determinant det = x1·y2 − y1·x2 is zero exactly when the vectors are collinear."
+        },
+        "why": {
+          "ru": "Если векторы коллинеарны, их координаты пропорциональны: x1/x2 = y1/y2, что после умножения на крест и даёт x1·y2 − y1·x2 = 0.",
+          "uk": "Якщо вектори колінеарні, їхні координати пропорційні: x1/x2 = y1/y2, що після множення навхрест і дає x1·y2 − y1·x2 = 0.",
+          "en": "Collinear vectors have proportional coordinates: x1/x2 = y1/y2; cross-multiplying gives x1·y2 − y1·x2 = 0."
+        }
+      },
+      "title": {"ru": "Определитель пары векторов (коллинеарность)", "uk": "Визначник пари векторів (колінеарність)", "en": "Determinant of two vectors (collinearity)"},
+      "short": {
+        "ru": "det = x1·y2 − y1·x2; det = 0 — векторы коллинеарны.",
+        "uk": "det = x1·y2 − y1·x2; det = 0 — вектори колінеарні.",
+        "en": "det = x1·y2 − y1·x2; det = 0 means the vectors are collinear."
+      },
+      "detailed": {
+        "what": {"ru": "Вычисляем определитель векторов (x1; y1) и (x2; y2).", "uk": "Обчислюємо визначник векторів (x1; y1) і (x2; y2).", "en": "Compute the determinant of vectors (x1; y1) and (x2; y2)."},
+        "why": {"ru": "Модуль определителя равен площади параллелограмма на этих векторах; нулевая площадь — векторы лежат на одной прямой.", "uk": "Модуль визначника дорівнює площі паралелограма на цих векторах; нульова площа — вектори лежать на одній прямій.", "en": "The determinant's magnitude is the parallelogram area on the vectors; zero area means they lie on one line."},
+        "formula": "det = x1 * y2 - y1 * x2",
+        "substitution": "det = ({x1}) * ({y2}) - ({y1}) * ({x2}) = {result_value}",
+        "result": {"ru": "Определитель равен {result_value}.", "uk": "Визначник дорівнює {result_value}.", "en": "The determinant is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Знак определителя показывает ориентацию пары векторов: плюс — поворот против часовой стрелки, минус — по часовой.", "uk": "Знак визначника показує орієнтацію пари векторів: плюс — поворот проти годинникової стрілки, мінус — за годинниковою.", "en": "The sign of the determinant gives the orientation: positive — counterclockwise, negative — clockwise."},
+        "micro_steps": [
+          {"ru": "Умножаем x1 на y2: {x1} · {y2}.", "uk": "Множимо x1 на y2: {x1} · {y2}.", "en": "Multiply x1 by y2: {x1} · {y2}."},
+          {"ru": "Умножаем y1 на x2: {y1} · {x2}.", "uk": "Множимо y1 на x2: {y1} · {x2}.", "en": "Multiply y1 by x2: {y1} · {x2}."},
+          {"ru": "Вычитаем: det = {result_value}.", "uk": "Віднімаємо: det = {result_value}.", "en": "Subtract: det = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.vectors.vector_sum_length",
+      "domain": "mathematics",
+      "topic": "vectors",
+      "angles": {
+        "plain": {
+          "ru": "Длина суммы векторов: сначала складываем координаты, затем считаем длину: D = √((x1 + x2)² + (y1 + y2)²).",
+          "uk": "Довжина суми векторів: спочатку додаємо координати, потім рахуємо довжину: D = √((x1 + x2)² + (y1 + y2)²).",
+          "en": "Length of a vector sum: add the coordinates first, then take the length: D = √((x1 + x2)² + (y1 + y2)²)."
+        },
+        "why": {
+          "ru": "Сумма векторов имеет координаты (x1 + x2; y1 + y2), а длина любого вектора — корень из суммы квадратов координат.",
+          "uk": "Сума векторів має координати (x1 + x2; y1 + y2), а довжина будь-якого вектора — корінь із суми квадратів координат.",
+          "en": "The sum vector has coordinates (x1 + x2; y1 + y2), and any vector's length is the square root of the sum of squared coordinates."
+        }
+      },
+      "title": {"ru": "Длина суммы векторов", "uk": "Довжина суми векторів", "en": "Length of a vector sum"},
+      "short": {
+        "ru": "D = √((x1 + x2)² + (y1 + y2)²).",
+        "uk": "D = √((x1 + x2)² + (y1 + y2)²).",
+        "en": "D = √((x1 + x2)² + (y1 + y2)²)."
+      },
+      "detailed": {
+        "what": {"ru": "Находим длину вектора, равного сумме двух векторов.", "uk": "Знаходимо довжину вектора, що дорівнює сумі двох векторів.", "en": "Find the length of the vector equal to the sum of two vectors."},
+        "why": {"ru": "Длина суммы не равна сумме длин — она зависит от угла между векторами.", "uk": "Довжина суми не дорівнює сумі довжин — вона залежить від кута між векторами.", "en": "The length of a sum is not the sum of lengths — it depends on the angle between the vectors."},
+        "formula": "D = sqrt((x1 + x2) ^ 2 + (y1 + y2) ^ 2)",
+        "substitution": "D = sqrt(({x1} + {x2})^2 + ({y1} + {y2})^2) = {result_value}",
+        "result": {"ru": "Длина суммы равна {result_value}.", "uk": "Довжина суми дорівнює {result_value}.", "en": "The length of the sum is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Для сонаправленных векторов D = |a| + |b|, для противоположных D = ||a| − |b||.", "uk": "Для співнапрямлених векторів D = |a| + |b|, для протилежних D = ||a| − |b||.", "en": "For same-direction vectors D = |a| + |b|; for opposite ones D = ||a| − |b||."},
+        "micro_steps": [
+          {"ru": "Складываем x-координаты: x1 + x2 = {x1} + {x2}.", "uk": "Додаємо x-координати: x1 + x2 = {x1} + {x2}.", "en": "Add the x-coordinates: x1 + x2 = {x1} + {x2}."},
+          {"ru": "Складываем y-координаты: y1 + y2 = {y1} + {y2}.", "uk": "Додаємо y-координати: y1 + y2 = {y1} + {y2}.", "en": "Add the y-coordinates: y1 + y2 = {y1} + {y2}."},
+          {"ru": "Считаем длину: D = {result_value}.", "uk": "Рахуємо довжину: D = {result_value}.", "en": "Compute the length: D = {result_value}."}
+        ]
+      }
+    }
+  ]
+}

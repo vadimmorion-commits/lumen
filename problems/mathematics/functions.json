@@ -1,0 +1,121 @@
+{
+  "package_id": "mathematics.functions.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "functions",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.func.eval_linear.1",
+      "title": {"ru": "Значение линейной функции", "uk": "Значення лінійної функції", "en": "Value of a linear function"},
+      "statement": {"ru": "Найдите значение функции y = 3x − 4 при x = 5.", "uk": "Знайдіть значення функції y = 3x − 4 при x = 5.", "en": "Find the value of y = 3x − 4 at x = 5."},
+      "model": {"problem_id": "problem-func-eval-linear-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 3}, {"symbol": "x", "value": 5}, {"symbol": "b", "value": -4}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Slope k"}, "min": "1", "max": "9", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Аргумент x", "uk": "Аргумент x", "en": "Argument x"}, "min": "1", "max": "20", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Свободный член b", "uk": "Вільний член b", "en": "Intercept b"}, "min": "-20", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"y": "11"},
+      "difficulty": 1,
+      "tags": ["functions", "linear_function"]
+    },
+    {
+      "id": "problem.func.eval_quadratic.1",
+      "title": {"ru": "Значение квадратичной функции", "uk": "Значення квадратичної функції", "en": "Value of a quadratic function"},
+      "statement": {"ru": "Найдите значение функции y = x² − 5x + 6 при x = 4.", "uk": "Знайдіть значення функції y = x² − 5x + 6 при x = 4.", "en": "Find the value of y = x² − 5x + 6 at x = 4."},
+      "model": {"problem_id": "problem-func-eval-quadratic-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 1}, {"symbol": "b", "value": -5}, {"symbol": "c", "value": 6}, {"symbol": "x", "value": 4}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Коэффициент a", "uk": "Коефіцієнт a", "en": "Leading coefficient a"}, "min": "1", "max": "5", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b"}, "min": "-8", "max": "8", "step": "1"},
+        {"symbol": "c", "label": {"ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c"}, "min": "-10", "max": "10", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Аргумент x", "uk": "Аргумент x", "en": "Argument x"}, "min": "1", "max": "10", "step": "1"}
+      ],
+      "expected_answer": {"y": "2"},
+      "difficulty": 1,
+      "tags": ["functions", "quadratic_function"]
+    },
+    {
+      "id": "problem.func.zero_linear.1",
+      "title": {"ru": "Ноль линейной функции", "uk": "Нуль лінійної функції", "en": "Zero of a linear function"},
+      "statement": {"ru": "При каком x функция y = 4x − 12 обращается в ноль?", "uk": "При якому x функція y = 4x − 12 перетворюється на нуль?", "en": "For which x does the function y = 4x − 12 equal zero?"},
+      "model": {"problem_id": "problem-func-zero-linear-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 4}, {"symbol": "b", "value": -12}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Slope k"}, "min": "1", "max": "10", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Свободный член b", "uk": "Вільний член b", "en": "Intercept b"}, "min": "-40", "max": "-1", "step": "1"}
+      ],
+      "expected_answer": {"x": "3"},
+      "difficulty": 1,
+      "tags": ["functions", "zero_of_function"]
+    },
+    {
+      "id": "problem.func.zero_sqrt.1",
+      "title": {"ru": "Положительный ноль функции", "uk": "Додатний нуль функції", "en": "Positive zero of a function"},
+      "statement": {"ru": "Найдите положительный корень уравнения x² = 49.", "uk": "Знайдіть додатний корінь рівняння x² = 49.", "en": "Find the positive root of x² = 49."},
+      "model": {"problem_id": "problem-func-zero-sqrt-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 49}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "c", "label": {"ru": "Число c", "uk": "Число c", "en": "Number c"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"x": "7"},
+      "difficulty": 1,
+      "tags": ["functions", "zero_of_function"]
+    },
+    {
+      "id": "problem.func.inverse_linear.1",
+      "title": {"ru": "Обратная функция", "uk": "Обернена функція", "en": "Inverse function"},
+      "statement": {"ru": "Для функции y = 3x + 5 найдите x, при котором y = 20.", "uk": "Для функції y = 3x + 5 знайдіть x, при якому y = 20.", "en": "For y = 3x + 5 find x such that y = 20."},
+      "model": {"problem_id": "problem-func-inverse-linear-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 3}, {"symbol": "b", "value": 5}, {"symbol": "y", "value": 20}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Slope k"}, "min": "1", "max": "9", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Свободный член b", "uk": "Вільний член b", "en": "Intercept b"}, "min": "-10", "max": "10", "step": "1"},
+        {"symbol": "y", "label": {"ru": "Значение y", "uk": "Значення y", "en": "Value y"}, "min": "-30", "max": "30", "step": "1"}
+      ],
+      "expected_answer": {"x": "5"},
+      "difficulty": 1,
+      "tags": ["functions", "inverse_function"]
+    },
+    {
+      "id": "problem.func.composition_linear.1",
+      "title": {"ru": "Композиция линейных функций", "uk": "Композиція лінійних функцій", "en": "Composition of linear functions"},
+      "statement": {"ru": "Даны f(x) = 2x + 1 и g(x) = 3x − 1. Найдите f(g(2)).", "uk": "Дано f(x) = 2x + 1 і g(x) = 3x − 1. Знайдіть f(g(2)).", "en": "Given f(x) = 2x + 1 and g(x) = 3x − 1, find f(g(2))."},
+      "model": {"problem_id": "problem-func-composition-linear-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k1", "value": 2}, {"symbol": "k2", "value": 3}, {"symbol": "b1", "value": 1}, {"symbol": "b2", "value": -1}, {"symbol": "x", "value": 2}], "unknowns": [{"symbol": "y"}], "equations": [], "requested_outputs": ["y"]},
+      "parameters": [
+        {"symbol": "k1", "label": {"ru": "Коэффициент k1", "uk": "Коефіцієнт k1", "en": "Slope k1"}, "min": "1", "max": "5", "step": "1"},
+        {"symbol": "k2", "label": {"ru": "Коэффициент k2", "uk": "Коефіцієнт k2", "en": "Slope k2"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "b1", "label": {"ru": "Свободный член b1", "uk": "Вільний член b1", "en": "Intercept b1"}, "min": "-5", "max": "5", "step": "1"},
+        {"symbol": "b2", "label": {"ru": "Свободный член b2", "uk": "Вільний член b2", "en": "Intercept b2"}, "min": "-5", "max": "5", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Аргумент x", "uk": "Аргумент x", "en": "Argument x"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"y": "11"},
+      "difficulty": 2,
+      "tags": ["functions", "composition"]
+    },
+    {
+      "id": "problem.func.domain_denominator.1",
+      "title": {"ru": "Исключённая точка области определения", "uk": "Виключена точка області визначення", "en": "Excluded point of the domain"},
+      "statement": {"ru": "При каком x выражение 1/(2x − 6) не имеет смысла?", "uk": "При якому x вираз 1/(2x − 6) не має змісту?", "en": "For which x is 1/(2x − 6) undefined?"},
+      "model": {"problem_id": "problem-func-domain-denominator-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 2}, {"symbol": "b", "value": -6}], "unknowns": [{"symbol": "x_excl"}], "equations": [], "requested_outputs": ["x_excl"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Coefficient k"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Свободный член b", "uk": "Вільний член b", "en": "Constant term b"}, "min": "-20", "max": "-1", "step": "1"}
+      ],
+      "expected_answer": {"x_excl": "3"},
+      "difficulty": 1,
+      "tags": ["functions", "domain"]
+    },
+    {
+      "id": "problem.func.domain_sqrt.1",
+      "title": {"ru": "Граница области определения корня", "uk": "Межа області визначення кореня", "en": "Boundary of a square-root domain"},
+      "statement": {"ru": "При каких x выражение √(2x − 8) имеет смысл? Найдите границу x₀ области определения.", "uk": "При яких x вираз √(2x − 8) має зміст? Знайдіть межу x₀ області визначення.", "en": "For which x is √(2x − 8) defined? Find the boundary x₀ of its domain."},
+      "model": {"problem_id": "problem-func-domain-sqrt-1", "domain": "mathematics", "topic": "functions", "level": "school", "language": "ru", "knowns": [{"symbol": "k", "value": 2}, {"symbol": "b", "value": -8}], "unknowns": [{"symbol": "x0"}], "equations": [], "requested_outputs": ["x0"]},
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Коэффициент k", "uk": "Коефіцієнт k", "en": "Coefficient k"}, "min": "1", "max": "8", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Свободный член b", "uk": "Вільний член b", "en": "Constant term b"}, "min": "-20", "max": "-1", "step": "1"}
+      ],
+      "expected_answer": {"x0": "4"},
+      "difficulty": 1,
+      "tags": ["functions", "domain"]
+    }
+  ]
+}

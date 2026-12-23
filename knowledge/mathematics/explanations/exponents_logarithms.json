@@ -1,0 +1,428 @@
+{
+  "package_id": "mathematics.explanations.exponents_logarithms",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "exponents_logarithms",
+  "source": "LUMEN mathematics explanations wave 4",
+  "templates": [
+    {
+      "key": "math.exponents_logarithms.power_multiply",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "При умножении степеней с одинаковым основанием показатели складываются: a^m · a^n = a^(m+n).",
+          "uk": "При множенні степенів з однаковою основою показники додаються: a^m · a^n = a^(m+n).",
+          "en": "When multiplying powers with the same base, the exponents add: a^m · a^n = a^(m+n)."
+        },
+        "why": {
+          "ru": "Каждый множитель — это несколько копий основания. В произведении m копий и ещё n копий дают m + n копий, то есть один степень.",
+          "uk": "Кожен множник — це кілька копій основи. У добутку m копій і ще n копій дають m + n копій, тобто один степінь.",
+          "en": "Each factor is a number of copies of the base. Together m copies and n more copies make m + n copies, a single power."
+        }
+      },
+      "title": {"ru": "Умножение степеней с одинаковым основанием", "uk": "Множення степенів з однаковою основою", "en": "Multiplying powers with the same base"},
+      "short": {
+        "ru": "a^m · a^n = a^(m+n): показатели складываем.",
+        "uk": "a^m · a^n = a^(m+n): показники додаємо.",
+        "en": "a^m · a^n = a^(m+n): add the exponents."
+      },
+      "detailed": {
+        "what": {"ru": "Находим произведение a^m · a^n при заданных a, m и n.", "uk": "Знаходимо добуток a^m · a^n при заданих a, m і n.", "en": "Find the product a^m · a^n for given a, m and n."},
+        "why": {"ru": "Одинаковое основание позволяет объединить произведение в одну степень со сложенным показателем.", "uk": "Однакова основа дозволяє об'єднати добуток в один степінь зі складеним показником.", "en": "A common base lets us combine the product into one power with the summed exponent."},
+        "formula": "p = a ^ m * a ^ n = a ^ (m + n)",
+        "substitution": "p = {a}^{m} * {a}^{n} = {a}^({m} + {n}) = {result_value}",
+        "result": {"ru": "Произведение равно {result_value}.", "uk": "Добуток дорівнює {result_value}.", "en": "The product is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Правило работает для любого основания a и любых показателей m и n.", "uk": "Правило працює для будь-якої основи a і будь-яких показників m і n.", "en": "The rule holds for any base a and any exponents m and n."},
+        "micro_steps": [
+          {"ru": "Складываем показатели: m + n = {m} + {n}.", "uk": "Додаємо показники: m + n = {m} + {n}.", "en": "Add the exponents: m + n = {m} + {n}."},
+          {"ru": "Записываем одну степень a^(m+n).", "uk": "Записуємо один степінь a^(m+n).", "en": "Write one power a^(m+n)."},
+          {"ru": "Вычисляем значение: {result_value}.", "uk": "Обчислюємо значення: {result_value}.", "en": "Compute the value: {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.power_divide",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "При делении степеней с одинаковым основанием показатели вычитаются: a^m / a^n = a^(m−n).",
+          "uk": "При діленні степенів з однаковою основою показники віднімаються: a^m / a^n = a^(m−n).",
+          "en": "When dividing powers with the same base, the exponents subtract: a^m / a^n = a^(m−n)."
+        },
+        "why": {
+          "ru": "Деление сокращает n копий основания в числителе, и от m копий остаётся m − n.",
+          "uk": "Ділення скорочує n копій основи в чисельнику, і з m копій залишається m − n.",
+          "en": "Division cancels n copies of the base in the numerator, leaving m − n of them."
+        }
+      },
+      "title": {"ru": "Деление степеней с одинаковым основанием", "uk": "Ділення степенів з однаковою основою", "en": "Dividing powers with the same base"},
+      "short": {
+        "ru": "a^m / a^n = a^(m−n): показатели вычитаем.",
+        "uk": "a^m / a^n = a^(m−n): показники віднімаємо.",
+        "en": "a^m / a^n = a^(m−n): subtract the exponents."
+      },
+      "detailed": {
+        "what": {"ru": "Находим частное a^m / a^n при заданных a, m и n.", "uk": "Знаходимо частку a^m / a^n при заданих a, m і n.", "en": "Find the quotient a^m / a^n for given a, m and n."},
+        "why": {"ru": "Одинаковое основание позволяет записать частное как одну степень с разностью показателей.", "uk": "Однакова основа дозволяє записати частку як один степінь з різницею показників.", "en": "A common base lets us write the quotient as one power with the difference of exponents."},
+        "formula": "q = a ^ m / a ^ n = a ^ (m - n)",
+        "substitution": "q = {a}^{m} / {a}^{n} = {a}^({m} - {n}) = {result_value}",
+        "result": {"ru": "Частное равно {result_value}.", "uk": "Частка дорівнює {result_value}.", "en": "The quotient is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Если m < n, разность показателей отрицательна — и правило автоматически даёт дробь.", "uk": "Якщо m < n, різниця показників від'ємна — і правило автоматично дає дріб.", "en": "If m < n the exponent difference is negative, and the rule automatically gives a fraction."},
+        "micro_steps": [
+          {"ru": "Вычитаем показатели: m − n = {m} − {n}.", "uk": "Віднімаємо показники: m − n = {m} − {n}.", "en": "Subtract the exponents: m − n = {m} − {n}."},
+          {"ru": "Записываем одну степень a^(m−n).", "uk": "Записуємо один степінь a^(m−n).", "en": "Write one power a^(m−n)."},
+          {"ru": "Вычисляем значение: {result_value}.", "uk": "Обчислюємо значення: {result_value}.", "en": "Compute the value: {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.power_of_power",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "При возведении степени в степень показатели перемножаются: (a^m)^n = a^(m·n).",
+          "uk": "При піднесенні степеня до степеня показники перемножуються: (a^m)^n = a^(m·n).",
+          "en": "Raising a power to a power multiplies the exponents: (a^m)^n = a^(m·n)."
+        },
+        "why": {
+          "ru": "Внутренняя степень a^m берётся n раз как множитель: m копий основания повторяются n раз, всего m·n копий.",
+          "uk": "Внутрішній степінь a^m береться n разів як множник: m копій основи повторюються n разів, усього m·n копій.",
+          "en": "The inner power a^m is taken n times as a factor: m copies of the base repeated n times give m·n copies."
+        }
+      },
+      "title": {"ru": "Возведение степени в степень", "uk": "Піднесення степеня до степеня", "en": "Power of a power"},
+      "short": {
+        "ru": "(a^m)^n = a^(m·n): показатели перемножаем.",
+        "uk": "(a^m)^n = a^(m·n): показники перемножуємо.",
+        "en": "(a^m)^n = a^(m·n): multiply the exponents."
+      },
+      "detailed": {
+        "what": {"ru": "Находим значение (a^m)^n при заданных a, m и n.", "uk": "Знаходимо значення (a^m)^n при заданих a, m і n.", "en": "Find (a^m)^n for given a, m and n."},
+        "why": {"ru": "Повторное возведение в степень — это повторение степени как множителя, поэтому показатели перемножаются.", "uk": "Повторне піднесення до степеня — це повторення степеня як множника, тому показники перемножуються.", "en": "Repeated exponentiation repeats the power as a factor, so the exponents multiply."},
+        "formula": "r = (a ^ m) ^ n = a ^ (m * n)",
+        "substitution": "r = ({a}^{m})^{n} = {a}^({m} * {n}) = {result_value}",
+        "result": {"ru": "Степень равна {result_value}.", "uk": "Степінь дорівнює {result_value}.", "en": "The power is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Скобки важны: (a^m)^n и a^(m^n) — разные выражения.", "uk": "Дужки важливі: (a^m)^n і a^(m^n) — різні вирази.", "en": "Brackets matter: (a^m)^n and a^(m^n) are different expressions."},
+        "micro_steps": [
+          {"ru": "Перемножаем показатели: m · n = {m} · {n}.", "uk": "Перемножуємо показники: m · n = {m} · {n}.", "en": "Multiply the exponents: m · n = {m} · {n}."},
+          {"ru": "Записываем степень a^(m·n).", "uk": "Записуємо степінь a^(m·n).", "en": "Write the power a^(m·n)."},
+          {"ru": "Вычисляем значение: {result_value}.", "uk": "Обчислюємо значення: {result_value}.", "en": "Compute the value: {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.negative_exponent",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Степень с отрицательным показателем — это единица, делённая на положительную степень: a^(−n) = 1 / a^n.",
+          "uk": "Степінь з від'ємним показником — це одиниця, поділена на додатний степінь: a^(−n) = 1 / a^n.",
+          "en": "A negative exponent gives one divided by the positive power: a^(−n) = 1 / a^n."
+        },
+        "why": {
+          "ru": "Продолжая правило деления a^0 / a^n = a^(0−n), получаем a^(−n) = 1 / a^n.",
+          "uk": "Продовжуючи правило ділення a^0 / a^n = a^(0−n), отримуємо a^(−n) = 1 / a^n.",
+          "en": "Extending the division rule a^0 / a^n = a^(0−n) gives a^(−n) = 1 / a^n."
+        }
+      },
+      "title": {"ru": "Отрицательный показатель степени", "uk": "Від'ємний показник степеня", "en": "Negative exponent"},
+      "short": {
+        "ru": "a^(−n) = 1 / a^n: знак минус переворачивает дробь.",
+        "uk": "a^(−n) = 1 / a^n: знак мінус перевертає дріб.",
+        "en": "a^(−n) = 1 / a^n: the minus sign flips the fraction."
+      },
+      "detailed": {
+        "what": {"ru": "Находим значение a^(−n) при заданных a и n.", "uk": "Знаходимо значення a^(−n) при заданих a і n.", "en": "Find a^(−n) for given a and n."},
+        "why": {"ru": "Отрицательный показатель не меняет основание, а переносит степень в знаменатель.", "uk": "Від'ємний показник не змінює основу, а переносить степінь у знаменник.", "en": "A negative exponent keeps the base and moves the power to the denominator."},
+        "formula": "p = 1 / a ^ n",
+        "substitution": "p = 1 / {a}^{n} = {result_value}",
+        "result": {"ru": "Значение равно {result_value}.", "uk": "Значення дорівнює {result_value}.", "en": "The value is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Полезно помнить: a^(−1) = 1/a, а при a = 10 отрицательная степень задаёт десятичные доли.", "uk": "Корисно пам'ятати: a^(−1) = 1/a, а при a = 10 від'ємний степінь задає десяткові частки.", "en": "Remember a^(−1) = 1/a; with a = 10 a negative exponent gives decimal fractions."},
+        "micro_steps": [
+          {"ru": "Считаем положительную степень a^n = {a}^{n}.", "uk": "Обчислюємо додатний степінь a^n = {a}^{n}.", "en": "Compute the positive power a^n = {a}^{n}."},
+          {"ru": "Берём обратное число: 1 / a^n.", "uk": "Беремо обернене число: 1 / a^n.", "en": "Take the reciprocal: 1 / a^n."},
+          {"ru": "Получаем {result_value}.", "uk": "Отримуємо {result_value}.", "en": "We get {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.log_value",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Логарифм log_a x — это показатель степени, в которую нужно возвести a, чтобы получить x.",
+          "uk": "Логарифм log_a x — це показник степеня, до якого треба піднести a, щоб отримати x.",
+          "en": "The logarithm log_a x is the exponent you raise a to in order to get x."
+        },
+        "why": {
+          "ru": "Логарифм отвечает на вопрос «в какую степень возвести основание?» и обратен возведению в степень.",
+          "uk": "Логарифм відповідає на питання «до якого степеня піднести основу?» і обернений до піднесення до степеня.",
+          "en": "A logarithm asks 'to what power do we raise the base?'; it is the inverse of exponentiation."
+        }
+      },
+      "title": {"ru": "Логарифм числа по основанию", "uk": "Логарифм числа за основою", "en": "Logarithm of a number"},
+      "short": {
+        "ru": "log_a x = l означает a^l = x.",
+        "uk": "log_a x = l означає a^l = x.",
+        "en": "log_a x = l means a^l = x."
+      },
+      "detailed": {
+        "what": {"ru": "Находим log_a x при заданных x и a (a > 1, x > 1).", "uk": "Знаходимо log_a x при заданих x і a (a > 1, x > 1).", "en": "Find log_a x for given x and a (a > 1, x > 1)."},
+        "why": {"ru": "Логарифм — обратная операция к возведению в степень: подбираем показатель l такой, что a^l = x.", "uk": "Логарифм — обернена операція до піднесення до степеня: підбираємо показник l такий, що a^l = x.", "en": "The logarithm inverts exponentiation: find l such that a^l = x."},
+        "formula": "l = log_a x",
+        "substitution": "l = log_{a}({x}) = {result_value}",
+        "result": {"ru": "Логарифм равен {result_value}.", "uk": "Логарифм дорівнює {result_value}.", "en": "The logarithm is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Например, log₂ 8 = 3, потому что 2³ = 8.", "uk": "Наприклад, log₂ 8 = 3, тому що 2³ = 8.", "en": "For example, log₂ 8 = 3 because 2³ = 8."},
+        "micro_steps": [
+          {"ru": "Задаём вопрос: a = {a} в какой степени даёт x = {x}?", "uk": "Ставимо питання: a = {a} до якого степеня дає x = {x}?", "en": "Ask: to what power must a = {a} be raised to get x = {x}?"},
+          {"ru": "Подбираем показатель l.", "uk": "Підбираємо показник l.", "en": "Find the exponent l."},
+          {"ru": "Получаем l = {result_value}.", "uk": "Отримуємо l = {result_value}.", "en": "We get l = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.solve_exponential",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Простейшее показательное уравнение a^x = b решается логарифмированием: x = log_a b.",
+          "uk": "Найпростіше показникове рівняння a^x = b розв'язується логарифмуванням: x = log_a b.",
+          "en": "The simplest exponential equation a^x = b is solved by taking a logarithm: x = log_a b."
+        },
+        "why": {
+          "ru": "Логарифм по основанию a — обратная к a^x операция, поэтому она «снимает» степень и оставляет x.",
+          "uk": "Логарифм за основою a — обернена до a^x операція, тому вона «знімає» степінь і залишає x.",
+          "en": "The logarithm base a is the inverse of a^x, so it removes the power and leaves x."
+        }
+      },
+      "title": {"ru": "Решение показательного уравнения a^x = b", "uk": "Розв'язання показникового рівняння a^x = b", "en": "Solving the exponential equation a^x = b"},
+      "short": {
+        "ru": "a^x = b ⇒ x = log_a b.",
+        "uk": "a^x = b ⇒ x = log_a b.",
+        "en": "a^x = b ⇒ x = log_a b."
+      },
+      "detailed": {
+        "what": {"ru": "Находим показатель x из уравнения a^x = b.", "uk": "Знаходимо показник x з рівняння a^x = b.", "en": "Find the exponent x from a^x = b."},
+        "why": {"ru": "По определению логарифма x — это и есть показатель степени, в которую возводят a, чтобы получить b.", "uk": "За означенням логарифма x — це і є показник степеня, до якого підносять a, щоб отримати b.", "en": "By definition, x is the exponent to which a is raised to get b."},
+        "formula": "x = log_a b",
+        "substitution": "x = log_{a}({b}) = {result_value}",
+        "result": {"ru": "Показатель равен {result_value}.", "uk": "Показник дорівнює {result_value}.", "en": "The exponent is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Проверка обязательна: подставляем найденный x обратно и убеждаемся, что a^x = b.", "uk": "Перевірка обов'язкова: підставляємо знайдений x назад і переконуємося, що a^x = b.", "en": "Always check: substitute x back and confirm a^x = b."},
+        "micro_steps": [
+          {"ru": "Записываем уравнение a^x = b с a = {a}, b = {b}.", "uk": "Записуємо рівняння a^x = b з a = {a}, b = {b}.", "en": "Write the equation a^x = b with a = {a}, b = {b}."},
+          {"ru": "Берём логарифм по основанию a от обеих частей.", "uk": "Беремо логарифм за основою a від обох частин.", "en": "Take the logarithm base a of both sides."},
+          {"ru": "Получаем x = {result_value}.", "uk": "Отримуємо x = {result_value}.", "en": "We get x = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.log_product_rule",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Логарифм произведения равен сумме логарифмов множителей: log_a(xy) = log_a x + log_a y.",
+          "uk": "Логарифм добутку дорівнює сумі логарифмів множників: log_a(xy) = log_a x + log_a y.",
+          "en": "The logarithm of a product equals the sum of the logarithms of its factors: log_a(xy) = log_a x + log_a y."
+        },
+        "why": {
+          "ru": "При умножении показатели складываются: если x = a^lx и y = a^ly, то xy = a^(lx+ly).",
+          "uk": "При множенні показники додаються: якщо x = a^lx і y = a^ly, то xy = a^(lx+ly).",
+          "en": "Exponents add under multiplication: if x = a^lx and y = a^ly, then xy = a^(lx+ly)."
+        }
+      },
+      "title": {"ru": "Логарифм произведения", "uk": "Логарифм добутку", "en": "Logarithm of a product"},
+      "short": {
+        "ru": "log_a(xy) = log_a x + log_a y: произведение превращается в сумму.",
+        "uk": "log_a(xy) = log_a x + log_a y: добуток перетворюється на суму.",
+        "en": "log_a(xy) = log_a x + log_a y: a product becomes a sum."
+      },
+      "detailed": {
+        "what": {"ru": "Складываем логарифмы двух множителей с одним основанием.", "uk": "Додаємо логарифми двох множників з однією основою.", "en": "Add the logarithms of two factors with the same base."},
+        "why": {"ru": "Сумма логарифмов — это сложение показателей, то есть умножение степеней с одним основанием.", "uk": "Сума логарифмів — це додавання показників, тобто множення степенів з однією основою.", "en": "Adding logarithms adds exponents, which multiplies powers with the same base."},
+        "formula": "l = lx + ly",
+        "substitution": "l = {lx} + {ly} = {result_value}",
+        "result": {"ru": "Логарифм произведения равен {result_value}.", "uk": "Логарифм добутку дорівнює {result_value}.", "en": "The logarithm of the product is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Правило превращает умножение в сложение — на нём основаны логарифмические таблицы и линейка.", "uk": "Правило перетворює множення на додавання — на ньому ґрунтуються логарифмічні таблиці й логарифмічна лінійка.", "en": "The rule turns multiplication into addition — the idea behind logarithm tables and slide rules."},
+        "micro_steps": [
+          {"ru": "Берём логарифм первого множителя lx = {lx}.", "uk": "Беремо логарифм першого множника lx = {lx}.", "en": "Take the first factor's logarithm lx = {lx}."},
+          {"ru": "Берём логарифм второго множителя ly = {ly}.", "uk": "Беремо логарифм другого множника ly = {ly}.", "en": "Take the second factor's logarithm ly = {ly}."},
+          {"ru": "Складываем: l = {result_value}.", "uk": "Додаємо: l = {result_value}.", "en": "Add: l = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.log_quotient_rule",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Логарифм частного равен разности логарифмов: log_a(x/y) = log_a x − log_a y.",
+          "uk": "Логарифм частки дорівнює різниці логарифмів: log_a(x/y) = log_a x − log_a y.",
+          "en": "The logarithm of a quotient equals the difference of logarithms: log_a(x/y) = log_a x − log_a y."
+        },
+        "why": {
+          "ru": "При делении показатели вычитаются: если x = a^lx и y = a^ly, то x/y = a^(lx−ly).",
+          "uk": "При діленні показники віднімаються: якщо x = a^lx і y = a^ly, то x/y = a^(lx−ly).",
+          "en": "Exponents subtract under division: if x = a^lx and y = a^ly, then x/y = a^(lx−ly)."
+        }
+      },
+      "title": {"ru": "Логарифм частного", "uk": "Логарифм частки", "en": "Logarithm of a quotient"},
+      "short": {
+        "ru": "log_a(x/y) = log_a x − log_a y: частное превращается в разность.",
+        "uk": "log_a(x/y) = log_a x − log_a y: частка перетворюється на різницю.",
+        "en": "log_a(x/y) = log_a x − log_a y: a quotient becomes a difference."
+      },
+      "detailed": {
+        "what": {"ru": "Вычитаем логарифмы делителя из логарифма делимого.", "uk": "Віднімаємо логарифм дільника від логарифма діленого.", "en": "Subtract the divisor's logarithm from the dividend's logarithm."},
+        "why": {"ru": "Разность логарифмов — это вычитание показателей, то есть деление степеней с одним основанием.", "uk": "Різниця логарифмів — це віднімання показників, тобто ділення степенів з однією основою.", "en": "Subtracting logarithms subtracts exponents, which divides powers with the same base."},
+        "formula": "lq = lx - ly",
+        "substitution": "lq = {lx} - {ly} = {result_value}",
+        "result": {"ru": "Логарифм частного равен {result_value}.", "uk": "Логарифм частки дорівнює {result_value}.", "en": "The logarithm of the quotient is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Порядок важен: из логарифма делимого вычитают логарифм делителя.", "uk": "Порядок важливий: від логарифма діленого віднімають логарифм дільника.", "en": "Order matters: subtract the divisor's logarithm from the dividend's."},
+        "micro_steps": [
+          {"ru": "Берём логарифм делимого lx = {lx}.", "uk": "Беремо логарифм діленого lx = {lx}.", "en": "Take the dividend's logarithm lx = {lx}."},
+          {"ru": "Берём логарифм делителя ly = {ly}.", "uk": "Беремо логарифм дільника ly = {ly}.", "en": "Take the divisor's logarithm ly = {ly}."},
+          {"ru": "Вычитаем: l = {result_value}.", "uk": "Віднімаємо: l = {result_value}.", "en": "Subtract: l = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.log_power_rule",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Логарифм степени выносит показатель вперёд: log_a(x^k) = k · log_a x.",
+          "uk": "Логарифм степеня виносить показник уперед: log_a(x^k) = k · log_a x.",
+          "en": "The logarithm of a power moves the exponent to the front: log_a(x^k) = k · log_a x."
+        },
+        "why": {
+          "ru": "x^k — это k множителей x, а логарифм произведения складывает логарифмы: k копий log_a x дают k · log_a x.",
+          "uk": "x^k — це k множників x, а логарифм добутку додає логарифми: k копій log_a x дають k · log_a x.",
+          "en": "x^k is k factors of x, and the product rule adds logarithms: k copies of log_a x give k · log_a x."
+        }
+      },
+      "title": {"ru": "Логарифм степени", "uk": "Логарифм степеня", "en": "Logarithm of a power"},
+      "short": {
+        "ru": "log_a(x^k) = k · log_a x: показатель выносим множителем.",
+        "uk": "log_a(x^k) = k · log_a x: показник виносимо множником.",
+        "en": "log_a(x^k) = k · log_a x: bring the exponent out as a factor."
+      },
+      "detailed": {
+        "what": {"ru": "Умножаем логарифм основания степени на показатель k.", "uk": "Множимо логарифм основи степеня на показник k.", "en": "Multiply the logarithm of the power's base by the exponent k."},
+        "why": {"ru": "Показатель считает, сколько раз число взято множителем, поэтому он выходит перед логарифмом.", "uk": "Показник рахує, скільки разів число взято множником, тому він виходить перед логарифмом.", "en": "The exponent counts how many times the number is used as a factor, so it comes out in front."},
+        "formula": "l = k * lx",
+        "substitution": "l = {k} * {lx} = {result_value}",
+        "result": {"ru": "Логарифм степени равен {result_value}.", "uk": "Логарифм степеня дорівнює {result_value}.", "en": "The logarithm of the power is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Правило удобно применять «справа налево»: k · log_a x = log_a(x^k).", "uk": "Правило зручно застосовувати «справа наліво»: k · log_a x = log_a(x^k).", "en": "The rule is handy in reverse: k · log_a x = log_a(x^k)."},
+        "micro_steps": [
+          {"ru": "Берём логарифм основания: lx = {lx}.", "uk": "Беремо логарифм основи: lx = {lx}.", "en": "Take the base's logarithm: lx = {lx}."},
+          {"ru": "Умножаем на показатель k = {k}.", "uk": "Множимо на показник k = {k}.", "en": "Multiply by the exponent k = {k}."},
+          {"ru": "Получаем l = {result_value}.", "uk": "Отримуємо l = {result_value}.", "en": "We get l = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.change_of_base",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Переход к новому основанию: log_b x = log_a x / log_a b.",
+          "uk": "Перехід до нової основи: log_b x = log_a x / log_a b.",
+          "en": "Change of base: log_b x = log_a x / log_a b."
+        },
+        "why": {
+          "ru": "Если log_a x = lx и log_a b = lb, то x = a^lx и b = a^lb, откуда log_b x = lx / lb.",
+          "uk": "Якщо log_a x = lx і log_a b = lb, то x = a^lx і b = a^lb, звідки log_b x = lx / lb.",
+          "en": "If log_a x = lx and log_a b = lb, then x = a^lx and b = a^lb, so log_b x = lx / lb."
+        }
+      },
+      "title": {"ru": "Переход к новому основанию логарифма", "uk": "Перехід до нової основи логарифма", "en": "Change of base of a logarithm"},
+      "short": {
+        "ru": "log_b x = log_a x / log_a b: отношение двух логарифмов.",
+        "uk": "log_b x = log_a x / log_a b: відношення двох логарифмів.",
+        "en": "log_b x = log_a x / log_a b: a ratio of two logarithms."
+      },
+      "detailed": {
+        "what": {"ru": "Выражаем логарифм по основанию b через логарифмы по основанию a.", "uk": "Виражаємо логарифм за основою b через логарифми за основою a.", "en": "Express the logarithm base b in terms of logarithms base a."},
+        "why": {"ru": "Правило позволяет считать логарифм на калькуляторе, где есть только ln или log₁₀.", "uk": "Правило дозволяє обчислити логарифм на калькуляторі, де є лише ln або log₁₀.", "en": "It lets you compute any logarithm on a calculator that only has ln or log₁₀."},
+        "formula": "l_b = lx / lb",
+        "substitution": "l_b = {lx} / {lb} = {result_value}",
+        "result": {"ru": "Логарифм по новому основанию равен {result_value}.", "uk": "Логарифм за новою основою дорівнює {result_value}.", "en": "The logarithm in the new base is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Основание нового логарифма идёт в знаменатель, а число — в числитель.", "uk": "Основа нового логарифма йде в знаменник, а число — у чисельник.", "en": "The new base goes to the denominator and the number to the numerator."},
+        "micro_steps": [
+          {"ru": "Берём log_a x = {lx}.", "uk": "Беремо log_a x = {lx}.", "en": "Take log_a x = {lx}."},
+          {"ru": "Берём log_a b = {lb}.", "uk": "Беремо log_a b = {lb}.", "en": "Take log_a b = {lb}."},
+          {"ru": "Делим: l_b = {result_value}.", "uk": "Ділимо: l_b = {result_value}.", "en": "Divide: l_b = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.exponents_logarithms.log_base_power",
+      "domain": "mathematics",
+      "topic": "exponents_logarithms",
+      "angles": {
+        "plain": {
+          "ru": "Если основание логарифма — степень a^n, то показатель n выносится в знаменатель: log_(a^n) x = log_a x / n.",
+          "uk": "Якщо основа логарифма — степінь a^n, то показник n виноситься в знаменник: log_(a^n) x = log_a x / n.",
+          "en": "If the base is a power a^n, the exponent n goes to the denominator: log_(a^n) x = log_a x / n."
+        },
+        "why": {
+          "ru": "Это следствие перехода к основанию a: log_(a^n) x = log_a x / log_a(a^n) = log_a x / n.",
+          "uk": "Це наслідок переходу до основи a: log_(a^n) x = log_a x / log_a(a^n) = log_a x / n.",
+          "en": "It follows from the change-of-base rule: log_(a^n) x = log_a x / log_a(a^n) = log_a x / n."
+        }
+      },
+      "title": {"ru": "Логарифм по основанию-степени", "uk": "Логарифм за основою-степенем", "en": "Logarithm with a power base"},
+      "short": {
+        "ru": "log_(a^n) x = log_a x / n.",
+        "uk": "log_(a^n) x = log_a x / n.",
+        "en": "log_(a^n) x = log_a x / n."
+      },
+      "detailed": {
+        "what": {"ru": "Делим логарифм числа по основанию a на показатель основания n.", "uk": "Ділимо логарифм числа за основою a на показник основи n.", "en": "Divide the logarithm of the number base a by the base's exponent n."},
+        "why": {"ru": "Основание a^n «сильнее» обычного в n раз, поэтому и логарифм в n раз меньше.", "uk": "Основа a^n «сильніша» за звичайну в n разів, тому й логарифм у n разів менший.", "en": "The base a^n grows n times faster, so the logarithm is n times smaller."},
+        "formula": "l = lx / n",
+        "substitution": "l = {lx} / {n} = {result_value}",
+        "result": {"ru": "Логарифм равен {result_value}.", "uk": "Логарифм дорівнює {result_value}.", "en": "The logarithm is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Следствие: log_(a^k) (a^m) = m / k.", "uk": "Наслідок: log_(a^k) (a^m) = m / k.", "en": "Corollary: log_(a^k) (a^m) = m / k."},
+        "micro_steps": [
+          {"ru": "Берём логарифм по основанию a: lx = {lx}.", "uk": "Беремо логарифм за основою a: lx = {lx}.", "en": "Take the logarithm base a: lx = {lx}."},
+          {"ru": "Делим на показатель основания n = {n}.", "uk": "Ділимо на показник основи n = {n}.", "en": "Divide by the base's exponent n = {n}."},
+          {"ru": "Получаем l = {result_value}.", "uk": "Отримуємо l = {result_value}.", "en": "We get l = {result_value}."}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "package_id": "mathematics.vectors",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "vectors",
+  "source": "LUMEN mathematics wave 4",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.vectors.vector_length",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Длина вектора по координатам: |a| = √(x² + y²)",
+      "description": "Длина вектора на плоскости с координатами (x; y).",
+      "inputs": [
+        {"symbol": "x", "type": "scalar", "description": "Координата x вектора"},
+        {"symbol": "y", "type": "scalar", "description": "Координата y вектора"}
+      ],
+      "outputs": [
+        {"symbol": "L", "type": "scalar", "description": "Длина вектора"}
+      ],
+      "expression": "L = sqrt(x ^ 2 + y ^ 2)",
+      "preconditions": ["x > 0", "y > 0"],
+      "constraints": ["x != 0", "y != 0", "L != 0"],
+      "inverse_forms": [
+        "x = sqrt(L ^ 2 - y ^ 2)",
+        "y = sqrt(L ^ 2 - x ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.vector_length",
+      "explanation_data": {"formula": "L = sqrt(x^2 + y^2)"},
+      "golden_examples": [
+        {"name": "a(3; 4)", "inputs": {"x": 3, "y": 4}, "expected": {"L": 5}},
+        {"name": "a(6; 8)", "inputs": {"x": 6, "y": 8}, "expected": {"L": 10}},
+        {"name": "a(5; 12)", "inputs": {"x": 5, "y": 12}, "expected": {"L": 13}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.vector_sum_x",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Координата x суммы векторов: sx = x1 + x2",
+      "description": "При сложении векторов их x-координаты складываются.",
+      "inputs": [
+        {"symbol": "x1", "type": "scalar", "description": "x-координата первого вектора"},
+        {"symbol": "x2", "type": "scalar", "description": "x-координата второго вектора"}
+      ],
+      "outputs": [
+        {"symbol": "sx", "type": "scalar", "description": "x-координата суммы"}
+      ],
+      "expression": "sx = x1 + x2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "x1 = sx - x2",
+        "x2 = sx - x1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.vector_sum_x",
+      "explanation_data": {"formula": "sx = x1 + x2"},
+      "golden_examples": [
+        {"name": "x1 = 3, x2 = −1", "inputs": {"x1": 3, "x2": -1}, "expected": {"sx": 2}},
+        {"name": "x1 = 5, x2 = 2", "inputs": {"x1": 5, "x2": 2}, "expected": {"sx": 7}},
+        {"name": "x1 = −4, x2 = 1", "inputs": {"x1": -4, "x2": 1}, "expected": {"sx": -3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.vector_sum_y",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Координата y суммы векторов: sy = y1 + y2",
+      "description": "При сложении векторов их y-координаты складываются.",
+      "inputs": [
+        {"symbol": "y1", "type": "scalar", "description": "y-координата первого вектора"},
+        {"symbol": "y2", "type": "scalar", "description": "y-координата второго вектора"}
+      ],
+      "outputs": [
+        {"symbol": "sy", "type": "scalar", "description": "y-координата суммы"}
+      ],
+      "expression": "sy = y1 + y2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "y1 = sy - y2",
+        "y2 = sy - y1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.vector_sum_y",
+      "explanation_data": {"formula": "sy = y1 + y2"},
+      "golden_examples": [
+        {"name": "y1 = 4, y2 = 5", "inputs": {"y1": 4, "y2": 5}, "expected": {"sy": 9}},
+        {"name": "y1 = 7, y2 = −2", "inputs": {"y1": 7, "y2": -2}, "expected": {"sy": 5}},
+        {"name": "y1 = −3, y2 = 1", "inputs": {"y1": -3, "y2": 1}, "expected": {"sy": -2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.dot_product",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Скалярное произведение векторов: a·b = x1·x2 + y1·y2",
+      "description": "Скалярное произведение векторов по их координатам.",
+      "inputs": [
+        {"symbol": "x1", "type": "scalar", "description": "x-координата вектора a"},
+        {"symbol": "y1", "type": "scalar", "description": "y-координата вектора a"},
+        {"symbol": "x2", "type": "scalar", "description": "x-координата вектора b"},
+        {"symbol": "y2", "type": "scalar", "description": "y-координата вектора b"}
+      ],
+      "outputs": [
+        {"symbol": "dot", "type": "scalar", "description": "Скалярное произведение"}
+      ],
+      "expression": "dot = x1 * x2 + y1 * y2",
+      "preconditions": [],
+      "constraints": ["x1 != 0", "x2 != 0", "y1 != 0", "y2 != 0"],
+      "inverse_forms": [
+        "x1 = (dot - y1 * y2) / x2",
+        "y1 = (dot - x1 * x2) / y2",
+        "x2 = (dot - y1 * y2) / x1",
+        "y2 = (dot - x1 * x2) / y1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.dot_product",
+      "explanation_data": {"formula": "dot = x1 * x2 + y1 * y2"},
+      "golden_examples": [
+        {"name": "a(3; 4), b(1; 2)", "inputs": {"x1": 3, "y1": 4, "x2": 1, "y2": 2}, "expected": {"dot": 11}},
+        {"name": "a(2; 5), b(4; 1)", "inputs": {"x1": 2, "y1": 5, "x2": 4, "y2": 1}, "expected": {"dot": 13}},
+        {"name": "a(−1; 2), b(3; 4)", "inputs": {"x1": -1, "y1": 2, "x2": 3, "y2": 4}, "expected": {"dot": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.vector_angle_cos",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Косинус угла между векторами: cos α = (a·b) / (|a|·|b|)",
+      "description": "Косинус угла между векторами через скалярное произведение и длины.",
+      "inputs": [
+        {"symbol": "dot", "type": "scalar", "description": "Скалярное произведение a·b"},
+        {"symbol": "L1", "type": "scalar", "description": "Длина вектора a"},
+        {"symbol": "L2", "type": "scalar", "description": "Длина вектора b"}
+      ],
+      "outputs": [
+        {"symbol": "cos_a", "type": "scalar", "description": "Косинус угла между векторами"}
+      ],
+      "expression": "cos_a = dot / (L1 * L2)",
+      "preconditions": ["L1 > 0", "L2 > 0"],
+      "constraints": ["L1 != 0", "L2 != 0", "cos_a != 0"],
+      "inverse_forms": [
+        "dot = cos_a * L1 * L2",
+        "L1 = dot / (cos_a * L2)",
+        "L2 = dot / (cos_a * L1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.vector_angle_cos",
+      "explanation_data": {"formula": "cos_a = dot / (L1 * L2)"},
+      "golden_examples": [
+        {"name": "a·b = 12, |a| = 5, |b| = 5", "inputs": {"dot": 12, "L1": 5, "L2": 5}, "expected": {"cos_a": "0.48"}},
+        {"name": "a·b = 15, |a| = 5, |b| = 3", "inputs": {"dot": 15, "L1": 5, "L2": 3}, "expected": {"cos_a": 1}},
+        {"name": "a·b = 10, |a| = 5, |b| = 4", "inputs": {"dot": 10, "L1": 5, "L2": 4}, "expected": {"cos_a": "0.5"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.projection",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Проекция вектора на направление: proj = (a·b) / |b|",
+      "description": "Длина проекции вектора a на направление вектора b.",
+      "inputs": [
+        {"symbol": "dot", "type": "scalar", "description": "Скалярное произведение a·b"},
+        {"symbol": "L", "type": "scalar", "description": "Длина вектора b"}
+      ],
+      "outputs": [
+        {"symbol": "proj", "type": "scalar", "description": "Проекция вектора a на b"}
+      ],
+      "expression": "proj = dot / L",
+      "preconditions": ["L > 0"],
+      "constraints": ["L != 0", "proj != 0", "dot != 0"],
+      "inverse_forms": [
+        "dot = proj * L",
+        "L = dot / proj"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.projection",
+      "explanation_data": {"formula": "proj = dot / L"},
+      "golden_examples": [
+        {"name": "a·b = 12, |b| = 5", "inputs": {"dot": 12, "L": 5}, "expected": {"proj": "2.4"}},
+        {"name": "a·b = 15, |b| = 3", "inputs": {"dot": 15, "L": 3}, "expected": {"proj": 5}},
+        {"name": "a·b = 24, |b| = 5", "inputs": {"dot": 24, "L": 5}, "expected": {"proj": "4.8"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.collinearity_det",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определитель пары векторов (условие коллинеарности): det = x1·y2 − y1·x2",
+      "description": "Векторы коллинеарны тогда и только тогда, когда их определитель равен нулю.",
+      "inputs": [
+        {"symbol": "x1", "type": "scalar", "description": "x-координата вектора a"},
+        {"symbol": "y1", "type": "scalar", "description": "y-координата вектора a"},
+        {"symbol": "x2", "type": "scalar", "description": "x-координата вектора b"},
+        {"symbol": "y2", "type": "scalar", "description": "y-координата вектора b"}
+      ],
+      "outputs": [
+        {"symbol": "det", "type": "scalar", "description": "Определитель (x1·y2 − y1·x2)"}
+      ],
+      "expression": "det = x1 * y2 - y1 * x2",
+      "preconditions": [],
+      "constraints": ["x1 != 0", "x2 != 0", "y1 != 0", "y2 != 0"],
+      "inverse_forms": [
+        "x1 = (y1 * x2 + det) / y2",
+        "y1 = (x1 * y2 - det) / x2",
+        "x2 = (x1 * y2 - det) / y1",
+        "y2 = (y1 * x2 + det) / x1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.collinearity_det",
+      "explanation_data": {"formula": "det = x1 * y2 - y1 * x2"},
+      "golden_examples": [
+        {"name": "a(2; 3), b(4; 6) — коллинеарны", "inputs": {"x1": 2, "y1": 3, "x2": 4, "y2": 6}, "expected": {"det": 0}},
+        {"name": "a(1; 2), b(3; 4)", "inputs": {"x1": 1, "y1": 2, "x2": 3, "y2": 4}, "expected": {"det": -2}},
+        {"name": "a(2; 1), b(4; 3)", "inputs": {"x1": 2, "y1": 1, "x2": 4, "y2": 3}, "expected": {"det": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.vectors.vector_sum_length",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "vectors",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Длина суммы векторов: |a + b| = √((x1 + x2)² + (y1 + y2)²)",
+      "description": "Длина вектора, равного сумме двух векторов.",
+      "inputs": [
+        {"symbol": "x1", "type": "scalar", "description": "x-координата вектора a"},
+        {"symbol": "y1", "type": "scalar", "description": "y-координата вектора a"},
+        {"symbol": "x2", "type": "scalar", "description": "x-координата вектора b"},
+        {"symbol": "y2", "type": "scalar", "description": "y-координата вектора b"}
+      ],
+      "outputs": [
+        {"symbol": "D", "type": "scalar", "description": "Длина суммы векторов"}
+      ],
+      "expression": "D = sqrt((x1 + x2) ^ 2 + (y1 + y2) ^ 2)",
+      "preconditions": ["x1 + x2 > 0", "y1 + y2 > 0"],
+      "constraints": ["x1 + x2 != 0", "y1 + y2 != 0", "D != 0"],
+      "inverse_forms": [
+        "x1 = sqrt(D ^ 2 - (y1 + y2) ^ 2) - x2",
+        "y1 = sqrt(D ^ 2 - (x1 + x2) ^ 2) - y2",
+        "x2 = sqrt(D ^ 2 - (y1 + y2) ^ 2) - x1",
+        "y2 = sqrt(D ^ 2 - (x1 + x2) ^ 2) - y1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.vectors.vector_sum_length",
+      "explanation_data": {"formula": "D = sqrt((x1 + x2)^2 + (y1 + y2)^2)"},
+      "golden_examples": [
+        {"name": "a(3; 4), b(3; 4)", "inputs": {"x1": 3, "y1": 4, "x2": 3, "y2": 4}, "expected": {"D": 10}},
+        {"name": "a(6; 8), b(3; 4)", "inputs": {"x1": 6, "y1": 8, "x2": 3, "y2": 4}, "expected": {"D": 15}},
+        {"name": "a(2; 1), b(1; 3)", "inputs": {"x1": 2, "y1": 1, "x2": 1, "y2": 3}, "expected": {"D": 5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

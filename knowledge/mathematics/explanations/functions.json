@@ -1,0 +1,290 @@
+{
+  "package_id": "mathematics.explanations.functions",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "functions",
+  "source": "LUMEN mathematics explanations wave 4",
+  "templates": [
+    {
+      "key": "math.functions.eval_linear",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Чтобы найти значение линейной функции y = k·x + b, подставляем заданное x: умножаем его на k и прибавляем b.",
+          "uk": "Щоб знайти значення лінійної функції y = k·x + b, підставляємо задане x: множимо його на k й додаємо b.",
+          "en": "To find the value of the linear function y = k·x + b, substitute the given x: multiply it by k and add b."
+        },
+        "why": {
+          "ru": "Функция задаёт правило: каждому x соответствует ровно одно значение y. Поэтому достаточно одного арифметического действия — подстановки.",
+          "uk": "Функція задає правило: кожному x відповідає рівно одне значення y. Тому достатньо однієї арифметичної дії — підстановки.",
+          "en": "A function is a rule giving exactly one y for each x, so a single substitution is enough."
+        }
+      },
+      "title": {"ru": "Значение линейной функции", "uk": "Значення лінійної функції", "en": "Value of a linear function"},
+      "short": {
+        "ru": "y = k·x + b: подставляем x, умножаем на k и прибавляем b.",
+        "uk": "y = k·x + b: підставляємо x, множимо на k й додаємо b.",
+        "en": "y = k·x + b: substitute x, multiply by k, add b."
+      },
+      "detailed": {
+        "what": {"ru": "Вычисляем значение функции: y = k·x + b при заданных k, x и b.", "uk": "Обчислюємо значення функції: y = k·x + b при заданих k, x і b.", "en": "Compute the function value y = k·x + b for given k, x and b."},
+        "why": {"ru": "Линейная функция задаётся формулой, поэтому значение находится прямой подстановкой аргумента.", "uk": "Лінійна функція задається формулою, тому значення знаходиться прямою підстановкою аргументу.", "en": "A linear function is defined by a formula, so its value comes from direct substitution."},
+        "formula": "y = k * x + b",
+        "substitution": "y = {k} * {x} + {b} = {result_value}",
+        "result": {"ru": "Значение функции равно {result_value}.", "uk": "Значення функції дорівнює {result_value}.", "en": "The value of the function is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Линейная функция описывает равномерное изменение: при изменении x на 1 значение меняется на k.", "uk": "Лінійна функція описує рівномірну зміну: при зміні x на 1 значення змінюється на k.", "en": "A linear function describes steady change: when x grows by 1, y changes by k."},
+        "micro_steps": [
+          {"ru": "Берём заданное x = {x}.", "uk": "Беремо задане x = {x}.", "en": "Take the given x = {x}."},
+          {"ru": "Умножаем на коэффициент k = {k}: это вклад наклона.", "uk": "Множимо на коефіцієнт k = {k}: це внесок нахилу.", "en": "Multiply by the slope k = {k}: the contribution of the slope."},
+          {"ru": "Прибавляем свободный член b = {b} и получаем {result_value}.", "uk": "Додаємо вільний член b = {b} й отримуємо {result_value}.", "en": "Add the intercept b = {b} to get {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.eval_quadratic",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Чтобы найти значение квадратичной функции y = a·x² + b·x + c, подставляем x, возводим в квадрат и складываем три слагаемых.",
+          "uk": "Щоб знайти значення квадратичної функції y = a·x² + b·x + c, підставляємо x, підносимо до квадрата й додаємо три доданки.",
+          "en": "To find the value of the quadratic function y = a·x² + b·x + c, substitute x, square it and add the three terms."
+        },
+        "why": {
+          "ru": "Порядок действий важен: сначала степень x², потом умножение на a, затем сложение. Каждый член — отдельный вклад в результат.",
+          "uk": "Порядок дій важливий: спочатку степінь x², потім множення на a, потім додавання. Кожен член — окремий внесок у результат.",
+          "en": "Order matters: x² first, then multiplication by a, then addition. Each term contributes separately to the result."
+        }
+      },
+      "title": {"ru": "Значение квадратичной функции", "uk": "Значення квадратичної функції", "en": "Value of a quadratic function"},
+      "short": {
+        "ru": "y = a·x² + b·x + c: подставляем x в три слагаемых и складываем.",
+        "uk": "y = a·x² + b·x + c: підставляємо x у три доданки й додаємо.",
+        "en": "y = a·x² + b·x + c: substitute x into the three terms and add."
+      },
+      "detailed": {
+        "what": {"ru": "Вычисляем значение функции: y = a·x² + b·x + c.", "uk": "Обчислюємо значення функції: y = a·x² + b·x + c.", "en": "Compute the function value y = a·x² + b·x + c."},
+        "why": {"ru": "Квадратичная функция — многочлен, его значение находится прямым вычислением по формуле.", "uk": "Квадратична функція — многочлен, її значення знаходиться прямим обчисленням за формулою.", "en": "A quadratic function is a polynomial; its value is computed directly from the formula."},
+        "formula": "y = a * x ^ 2 + b * x + c",
+        "substitution": "y = {a} * {x}^2 + {b} * {x} + {c} = {result_value}",
+        "result": {"ru": "Значение функции равно {result_value}.", "uk": "Значення функції дорівнює {result_value}.", "en": "The value of the function is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Квадратичная функция устроена из трёх вкладов: квадратичного, линейного и постоянного.", "uk": "Квадратична функція складається з трьох внесків: квадратичного, лінійного й сталого.", "en": "A quadratic function is built from three contributions: quadratic, linear and constant."},
+        "micro_steps": [
+          {"ru": "Считаем x² = {x}².", "uk": "Обчислюємо x² = {x}².", "en": "Compute x² = {x}²."},
+          {"ru": "Находим слагаемые a·x² и b·x по отдельности.", "uk": "Знаходимо доданки a·x² і b·x окремо.", "en": "Find the terms a·x² and b·x separately."},
+          {"ru": "Складываем их с c и получаем {result_value}.", "uk": "Додаємо їх із c й отримуємо {result_value}.", "en": "Add them to c to get {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.zero_linear",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Ноль функции — это такое x, при котором y = 0. Решаем k·x + b = 0 и получаем x = −b / k.",
+          "uk": "Нуль функції — це таке x, при якому y = 0. Розв'язуємо k·x + b = 0 й отримуємо x = −b / k.",
+          "en": "A zero of a function is an x where y = 0. Solve k·x + b = 0 to get x = −b / k."
+        },
+        "why": {
+          "ru": "Это точка, в которой график пересекает ось Ox. Линейная функция имеет ровно один такой ноль, если k ≠ 0.",
+          "uk": "Це точка, у якій графік перетинає вісь Ox. Лінійна функція має рівно один такий нуль, якщо k ≠ 0.",
+          "en": "It is the point where the graph crosses the x-axis. A linear function has exactly one such zero when k ≠ 0."
+        }
+      },
+      "title": {"ru": "Ноль линейной функции", "uk": "Нуль лінійної функції", "en": "Zero of a linear function"},
+      "short": {"ru": "Приравниваем y = 0 и выражаем x = −b / k.", "uk": "Прирівнюємо y = 0 і виражаємо x = −b / k.", "en": "Set y = 0 and solve x = −b / k."},
+      "detailed": {
+        "what": {"ru": "Находим x, при котором k·x + b = 0.", "uk": "Знаходимо x, при якому k·x + b = 0.", "en": "Find x such that k·x + b = 0."},
+        "why": {"ru": "Ноль функции — корень уравнения f(x) = 0, поэтому задача сводится к линейному уравнению.", "uk": "Нуль функції — корінь рівняння f(x) = 0, тому задача зводиться до лінійного рівняння.", "en": "A zero of a function is a root of f(x) = 0, so the task reduces to a linear equation."},
+        "formula": "x = -b / k",
+        "substitution": "x = -({b}) / {k} = {result_value}",
+        "result": {"ru": "Ноль функции равен {result_value}.", "uk": "Нуль функції дорівнює {result_value}.", "en": "The zero of the function is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Ноль функции — место, где график переходит через ось Ox.", "uk": "Нуль функції — місце, де графік перетинає вісь Ox.", "en": "A zero is where the graph crosses the x-axis."},
+        "micro_steps": [
+          {"ru": "Записываем условие y = 0: {k}·x + ({b}) = 0.", "uk": "Записуємо умову y = 0: {k}·x + ({b}) = 0.", "en": "Write y = 0: {k}·x + ({b}) = 0."},
+          {"ru": "Переносим b вправо и делим на k.", "uk": "Переносимо b вправо й ділимо на k.", "en": "Move b to the right and divide by k."},
+          {"ru": "Получаем x = {result_value}.", "uk": "Отримуємо x = {result_value}.", "en": "We get x = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.zero_sqrt",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Чтобы найти положительный ноль функции y = x² − c, решаем x² = c. Положительный корень — x = √c.",
+          "uk": "Щоб знайти додатний нуль функції y = x² − c, розв'язуємо x² = c. Додатний корінь — x = √c.",
+          "en": "To find the positive zero of y = x² − c, solve x² = c. The positive root is x = √c."
+        },
+        "why": {
+          "ru": "Квадрат числа равен c только для двух значений ±√c; положительное из них — это √c.",
+          "uk": "Квадрат числа дорівнює c лише для двох значень ±√c; додатне з них — це √c.",
+          "en": "A square equals c only for ±√c; the positive one is √c."
+        }
+      },
+      "title": {"ru": "Ноль функции y = x² − c", "uk": "Нуль функції y = x² − c", "en": "Zero of y = x² − c"},
+      "short": {"ru": "x² = c → положительный корень x = √c.", "uk": "x² = c → додатний корінь x = √c.", "en": "x² = c → positive root x = √c."},
+      "detailed": {
+        "what": {"ru": "Находим положительный ноль функции y = x² − c.", "uk": "Знаходимо додатний нуль функції y = x² − c.", "en": "Find the positive zero of y = x² − c."},
+        "why": {"ru": "Приравняв y к нулю, получаем уравнение x² = c, корни которого — ±√c.", "uk": "Прирівнявши y до нуля, отримуємо рівняння x² = c, корені якого — ±√c.", "en": "Setting y to zero gives x² = c with roots ±√c."},
+        "formula": "x = sqrt(c)",
+        "substitution": "x = sqrt({c}) = {result_value}",
+        "result": {"ru": "Положительный ноль равен {result_value}.", "uk": "Додатний нуль дорівнює {result_value}.", "en": "The positive zero is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "График функции y = x² − c пересекает ось Ox в точках ±√c.", "uk": "Графік функції y = x² − c перетинає вісь Ox у точках ±√c.", "en": "The graph of y = x² − c crosses the x-axis at ±√c."},
+        "micro_steps": [
+          {"ru": "Условие нуля: x² − {c} = 0, то есть x² = {c}.", "uk": "Умова нуля: x² − {c} = 0, тобто x² = {c}.", "en": "Zero condition: x² − {c} = 0, so x² = {c}."},
+          {"ru": "Извлекаем квадратный корень и берём положительный знак.", "uk": "Витягаємо квадратний корінь і беремо додатний знак.", "en": "Take the square root and choose the positive sign."},
+          {"ru": "Получаем x = {result_value}.", "uk": "Отримуємо x = {result_value}.", "en": "We get x = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.inverse_linear",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Обратная функция отвечает на вопрос: при каком x функция равна заданному y? Решаем y = k·x + b относительно x: x = (y − b) / k.",
+          "uk": "Обернена функція відповідає на питання: при якому x функція дорівнює заданому y? Розв'язуємо y = k·x + b відносно x: x = (y − b) / k.",
+          "en": "The inverse function answers: for which x does f equal the given y? Solving y = k·x + b for x gives x = (y − b) / k."
+        },
+        "why": {
+          "ru": "Сначала вычитаем b, затем делим на k — это обратные действия к умножению и сложению в прямой функции.",
+          "uk": "Спочатку віднімаємо b, потім ділимо на k — це обернені дії до множення й додавання в прямій функції.",
+          "en": "Subtract b first, then divide by k — these undo the multiplication and addition of the direct function."
+        }
+      },
+      "title": {"ru": "Обратная функция", "uk": "Обернена функція", "en": "Inverse function"},
+      "short": {"ru": "x = (y − b) / k: из значения функции вычитаем b и делим на k.", "uk": "x = (y − b) / k: від значення функції віднімаємо b й ділимо на k.", "en": "x = (y − b) / k: subtract b from the function value and divide by k."},
+      "detailed": {
+        "what": {"ru": "Выражаем аргумент x через значение функции y.", "uk": "Виражаємо аргумент x через значення функції y.", "en": "Express the argument x in terms of the function value y."},
+        "why": {"ru": "Линейная функция с k ≠ 0 взаимно однозначна, поэтому обратная функция тоже линейна.", "uk": "Лінійна функція з k ≠ 0 взаємно однозначна, тому обернена функція теж лінійна.", "en": "A linear function with k ≠ 0 is one-to-one, so its inverse is linear too."},
+        "formula": "x = (y - b) / k",
+        "substitution": "x = ({y} - ({b})) / {k} = {result_value}",
+        "result": {"ru": "Значение аргумента равно {result_value}.", "uk": "Значення аргументу дорівнює {result_value}.", "en": "The argument value is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Обратная функция «разворачивает» прямую: подставляет y и возвращает x.", "uk": "Обернена функція «розвертає» пряму: підставляє y й повертає x.", "en": "The inverse function reverses the direct one: it takes y and returns x."},
+        "micro_steps": [
+          {"ru": "Записываем {y} = {k}·x + ({b}).", "uk": "Записуємо {y} = {k}·x + ({b}).", "en": "Write {y} = {k}·x + ({b})."},
+          {"ru": "Вычитаем b с обеих сторон.", "uk": "Віднімаємо b з обох сторін.", "en": "Subtract b from both sides."},
+          {"ru": "Делим на k и получаем x = {result_value}.", "uk": "Ділимо на k й отримуємо x = {result_value}.", "en": "Divide by k to get x = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.composition_linear",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Композиция f(g(x)) означает, что сначала применяем g, а результат подставляем в f. Для линейных функций это k1·(k2·x + b2) + b1.",
+          "uk": "Композиція f(g(x)) означає, що спочатку застосовуємо g, а результат підставляємо в f. Для лінійних функцій це k1·(k2·x + b2) + b1.",
+          "en": "Composition f(g(x)) means applying g first and substituting its result into f: k1·(k2·x + b2) + b1."
+        },
+        "why": {
+          "ru": "Внутренняя функция превращает x в k2·x + b2, затем внешняя умножает это на k1 и прибавляет b1. Порядок задан скобками.",
+          "uk": "Внутрішня функція перетворює x на k2·x + b2, потім зовнішня множить це на k1 і додає b1. Порядок заданий дужками.",
+          "en": "The inner function turns x into k2·x + b2; the outer one multiplies by k1 and adds b1. The brackets fix the order."
+        }
+      },
+      "title": {"ru": "Композиция функций", "uk": "Композиція функцій", "en": "Composition of functions"},
+      "short": {"ru": "y = k1·(k2·x + b2) + b1: сначала g(x), потом f от результата.", "uk": "y = k1·(k2·x + b2) + b1: спочатку g(x), потім f від результату.", "en": "y = k1·(k2·x + b2) + b1: g(x) first, then f of the result."},
+      "detailed": {
+        "what": {"ru": "Находим значение сложной функции f(g(x)) при заданном x.", "uk": "Знаходимо значення складної функції f(g(x)) при заданому x.", "en": "Evaluate the composite function f(g(x)) at the given x."},
+        "why": {"ru": "Композиция линейных функций снова линейна; значение получается двумя последовательными подстановками.", "uk": "Композиція лінійних функцій знову лінійна; значення отримується двома послідовними підстановками.", "en": "The composition of linear functions is again linear; its value follows from two substitutions."},
+        "formula": "y = k1 * (k2 * x + b2) + b1",
+        "substitution": "y = {k1} * ({k2} * {x} + ({b2})) + ({b1}) = {result_value}",
+        "result": {"ru": "Значение композиции равно {result_value}.", "uk": "Значення композиції дорівнює {result_value}.", "en": "The composition value is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Сложная функция — это цепочка действий: внутреннее, затем внешнее.", "uk": "Складна функція — це ланцюжок дій: внутрішнє, потім зовнішнє.", "en": "A composite function is a chain: inner first, then outer."},
+        "micro_steps": [
+          {"ru": "Считаем g(x) = {k2}·{x} + ({b2}).", "uk": "Обчислюємо g(x) = {k2}·{x} + ({b2}).", "en": "Compute g(x) = {k2}·{x} + ({b2})."},
+          {"ru": "Подставляем результат в f: умножаем на {k1} и прибавляем {b1}.", "uk": "Підставляємо результат у f: множимо на {k1} й додаємо {b1}.", "en": "Substitute into f: multiply by {k1} and add {b1}."},
+          {"ru": "Получаем {result_value}.", "uk": "Отримуємо {result_value}.", "en": "We get {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.domain_denominator",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Знаменатель дроби не может быть нулём. Решаем k·x + b = 0 и получаем исключённое значение x = −b / k.",
+          "uk": "Знаменник дробу не може бути нулем. Розв'язуємо k·x + b = 0 й отримуємо виключене значення x = −b / k.",
+          "en": "A denominator cannot be zero. Solving k·x + b = 0 gives the excluded value x = −b / k."
+        },
+        "why": {
+          "ru": "Область определения — все числа, кроме тех, что обнуляют знаменатель. Такая точка одна, потому что знаменатель линеен.",
+          "uk": "Область визначення — усі числа, крім тих, що обнулюють знаменник. Така точка одна, бо знаменник лінійний.",
+          "en": "The domain is all numbers except those making the denominator zero. There is one such point because the denominator is linear."
+        }
+      },
+      "title": {"ru": "Область определения дроби", "uk": "Область визначення дробу", "en": "Domain of a fraction"},
+      "short": {"ru": "k·x + b ≠ 0 → x ≠ −b / k.", "uk": "k·x + b ≠ 0 → x ≠ −b / k.", "en": "k·x + b ≠ 0 → x ≠ −b / k."},
+      "detailed": {
+        "what": {"ru": "Находим значение x, исключённое из области определения функции 1/(k·x + b).", "uk": "Знаходимо значення x, виключене з області визначення функції 1/(k·x + b).", "en": "Find the x excluded from the domain of 1/(k·x + b)."},
+        "why": {"ru": "Деление на ноль не определено, поэтому знаменатель должен быть отличен от нуля.", "uk": "Ділення на нуль не визначене, тому знаменник має бути відмінним від нуля.", "en": "Division by zero is undefined, so the denominator must be non-zero."},
+        "formula": "x_excl = -b / k",
+        "substitution": "x_excl = -({b}) / {k} = {result_value}",
+        "result": {"ru": "Из области определения исключено x = {result_value}.", "uk": "З області визначення виключено x = {result_value}.", "en": "The excluded value is x = {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Область определения дроби — вся числовая прямая без одной точки.", "uk": "Область визначення дробу — уся числова пряма без однієї точки.", "en": "The domain of a fraction is the whole number line minus one point."},
+        "micro_steps": [
+          {"ru": "Приравниваем знаменатель к нулю: {k}·x + ({b}) = 0.", "uk": "Прирівнюємо знаменник до нуля: {k}·x + ({b}) = 0.", "en": "Set the denominator to zero: {k}·x + ({b}) = 0."},
+          {"ru": "Решаем линейное уравнение.", "uk": "Розв'язуємо лінійне рівняння.", "en": "Solve the linear equation."},
+          {"ru": "Исключаем найденное значение x = {result_value}.", "uk": "Виключаємо знайдене значення x = {result_value}.", "en": "Exclude the value x = {result_value}."}
+        ]
+      }
+    },
+    {
+      "key": "math.functions.domain_sqrt",
+      "domain": "mathematics",
+      "topic": "functions",
+      "angles": {
+        "plain": {
+          "ru": "Подкоренное выражение должно быть неотрицательным: k·x + b ≥ 0. Граница области определения — x0 = −b / k, дальше область x ≥ x0.",
+          "uk": "Підкореневий вираз має бути невід'ємним: k·x + b ≥ 0. Межа області визначення — x0 = −b / k, далі область x ≥ x0.",
+          "en": "The radicand must be non-negative: k·x + b ≥ 0. The domain boundary is x0 = −b / k, and the domain is x ≥ x0."
+        },
+        "why": {
+          "ru": "Квадратный корень из отрицательного числа не определён, поэтому область начинается там, где выражение под корнем равно нулю.",
+          "uk": "Квадратний корінь з від'ємного числа не визначений, тому область починається там, де вираз під коренем дорівнює нулю.",
+          "en": "The square root of a negative number is undefined, so the domain starts where the radicand is zero."
+        }
+      },
+      "title": {"ru": "Область определения корня", "uk": "Область визначення кореня", "en": "Domain of a square root"},
+      "short": {"ru": "k·x + b ≥ 0 → x ≥ −b / k.", "uk": "k·x + b ≥ 0 → x ≥ −b / k.", "en": "k·x + b ≥ 0 → x ≥ −b / k."},
+      "detailed": {
+        "what": {"ru": "Находим границу x0 области определения функции √(k·x + b).", "uk": "Знаходимо межу x0 області визначення функції √(k·x + b).", "en": "Find the boundary x0 of the domain of √(k·x + b)."},
+        "why": {"ru": "При k > 0 выражение k·x + b растёт с ростом x, поэтому неотрицательно при x ≥ −b / k.", "uk": "При k > 0 вираз k·x + b зростає зі зростанням x, тому невід'ємний при x ≥ −b / k.", "en": "With k > 0 the radicand grows with x, so it is non-negative for x ≥ −b / k."},
+        "formula": "x0 = -b / k",
+        "substitution": "x0 = -({b}) / {k} = {result_value}",
+        "result": {"ru": "Область определения: x ≥ {result_value}.", "uk": "Область визначення: x ≥ {result_value}.", "en": "The domain is x ≥ {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Под корнем не должно быть отрицательного числа — это и задаёт область.", "uk": "Під коренем не має бути від'ємного числа — це й задає область.", "en": "The radicand cannot be negative — this defines the domain."},
+        "micro_steps": [
+          {"ru": "Записываем неравенство {k}·x + ({b}) ≥ 0.", "uk": "Записуємо нерівність {k}·x + ({b}) ≥ 0.", "en": "Write the inequality {k}·x + ({b}) ≥ 0."},
+          {"ru": "Переносим b и делим на положительное k.", "uk": "Переносимо b й ділимо на додатне k.", "en": "Move b and divide by positive k."},
+          {"ru": "Получаем x ≥ {result_value}.", "uk": "Отримуємо x ≥ {result_value}.", "en": "We get x ≥ {result_value}."}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "package_id": "mathematics.exponents_logarithms.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "exponents_logarithms",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.explog.power_multiply.1",
+      "title": {"ru": "Умножение степеней", "uk": "Множення степенів", "en": "Multiplying powers"},
+      "statement": {"ru": "Вычислите 2³ · 2².", "uk": "Обчисліть 2³ · 2².", "en": "Compute 2³ · 2²."},
+      "model": {"problem_id": "problem-explog-power-multiply-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 2}, {"symbol": "m", "value": 3}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "5", "step": "1"},
+        {"symbol": "m", "label": {"ru": "Показатель m", "uk": "Показник m", "en": "Exponent m"}, "min": "1", "max": "5", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Показатель n", "uk": "Показник n", "en": "Exponent n"}, "min": "1", "max": "5", "step": "1"}
+      ],
+      "expected_answer": {"p": "32"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.power_divide.1",
+      "title": {"ru": "Деление степеней", "uk": "Ділення степенів", "en": "Dividing powers"},
+      "statement": {"ru": "Вычислите 2⁵ / 2².", "uk": "Обчисліть 2⁵ / 2².", "en": "Compute 2⁵ / 2²."},
+      "model": {"problem_id": "problem-explog-power-divide-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 2}, {"symbol": "m", "value": 5}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "q"}], "equations": [], "requested_outputs": ["q"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "5", "step": "1"},
+        {"symbol": "m", "label": {"ru": "Показатель m", "uk": "Показник m", "en": "Exponent m"}, "min": "3", "max": "8", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Показатель n", "uk": "Показник n", "en": "Exponent n"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"q": "8"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.power_of_power.1",
+      "title": {"ru": "Степень в степени", "uk": "Степінь у степені", "en": "Power of a power"},
+      "statement": {"ru": "Вычислите (2³)².", "uk": "Обчисліть (2³)².", "en": "Compute (2³)²."},
+      "model": {"problem_id": "problem-explog-power-of-power-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 2}, {"symbol": "m", "value": 3}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "r"}], "equations": [], "requested_outputs": ["r"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "4", "step": "1"},
+        {"symbol": "m", "label": {"ru": "Внутренний показатель m", "uk": "Внутрішній показник m", "en": "Inner exponent m"}, "min": "1", "max": "4", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Внешний показатель n", "uk": "Зовнішній показник n", "en": "Outer exponent n"}, "min": "1", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"r": "64"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.log_value.1",
+      "title": {"ru": "Логарифм числа", "uk": "Логарифм числа", "en": "Logarithm of a number"},
+      "statement": {"ru": "Вычислите log₂ 16.", "uk": "Обчисліть log₂ 16.", "en": "Compute log₂ 16."},
+      "model": {"problem_id": "problem-explog-log-value-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "x", "value": 16}, {"symbol": "a", "value": 2}], "unknowns": [{"symbol": "l"}], "equations": [], "requested_outputs": ["l"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "4", "step": "1"},
+        {"symbol": "x", "label": {"ru": "Число x", "uk": "Число x", "en": "Number x"}, "min": "4", "max": "64", "step": "1"}
+      ],
+      "expected_answer": {"l": "4"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.solve_exponential.1",
+      "title": {"ru": "Показательное уравнение", "uk": "Показникове рівняння", "en": "Exponential equation"},
+      "statement": {"ru": "Решите уравнение 2^x = 8.", "uk": "Розв'яжіть рівняння 2^x = 8.", "en": "Solve the equation 2^x = 8."},
+      "model": {"problem_id": "problem-explog-solve-exponential-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 2}, {"symbol": "b", "value": 8}], "unknowns": [{"symbol": "x"}], "equations": [], "requested_outputs": ["x"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "4", "step": "1"},
+        {"symbol": "b", "label": {"ru": "Правая часть b", "uk": "Права частина b", "en": "Right side b"}, "min": "4", "max": "64", "step": "1"}
+      ],
+      "expected_answer": {"x": "3"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.negative_exponent.1",
+      "title": {"ru": "Отрицательный показатель", "uk": "Від'ємний показник", "en": "Negative exponent"},
+      "statement": {"ru": "Вычислите 2^(−2).", "uk": "Обчисліть 2^(−2).", "en": "Compute 2^(−2)."},
+      "model": {"problem_id": "problem-explog-negative-exponent-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "a", "value": 2}, {"symbol": "n", "value": 2}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "a", "label": {"ru": "Основание a", "uk": "Основа a", "en": "Base a"}, "min": "2", "max": "5", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Показатель n", "uk": "Показник n", "en": "Exponent n"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"p": "1/4"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.log_product_rule.1",
+      "title": {"ru": "Логарифм произведения", "uk": "Логарифм добутку", "en": "Logarithm of a product"},
+      "statement": {"ru": "Вычислите log₂ 4 + log₂ 8.", "uk": "Обчисліть log₂ 4 + log₂ 8.", "en": "Compute log₂ 4 + log₂ 8."},
+      "model": {"problem_id": "problem-explog-log-product-rule-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "lx", "value": 2}, {"symbol": "ly", "value": 3}], "unknowns": [{"symbol": "l"}], "equations": [], "requested_outputs": ["l"]},
+      "parameters": [
+        {"symbol": "lx", "label": {"ru": "Первый логарифм", "uk": "Перший логарифм", "en": "First logarithm"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "ly", "label": {"ru": "Второй логарифм", "uk": "Другий логарифм", "en": "Second logarithm"}, "min": "1", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"l": "5"},
+      "difficulty": 1,
+      "tags": ["exponents", "logarithms"]
+    },
+    {
+      "id": "problem.explog.change_of_base.1",
+      "title": {"ru": "Переход к новому основанию", "uk": "Перехід до нової основи", "en": "Change of base"},
+      "statement": {"ru": "Вычислите log₄ 16, выразив его через логарифмы по основанию 2.", "uk": "Обчисліть log₄ 16, виразивши його через логарифми за основою 2.", "en": "Compute log₄ 16 by expressing it in terms of base-2 logarithms."},
+      "model": {"problem_id": "problem-explog-change-of-base-1", "domain": "mathematics", "topic": "exponents_logarithms", "level": "school", "language": "ru", "knowns": [{"symbol": "lx", "value": 4}, {"symbol": "lb", "value": 2}], "unknowns": [{"symbol": "l_b"}], "equations": [], "requested_outputs": ["l_b"]},
+      "parameters": [
+        {"symbol": "lx", "label": {"ru": "Логарифм числа", "uk": "Логарифм числа", "en": "Logarithm of the number"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "lb", "label": {"ru": "Логарифм основания", "uk": "Логарифм основи", "en": "Logarithm of the base"}, "min": "1", "max": "4", "step": "1"}
+      ],
+      "expected_answer": {"l_b": "2"},
+      "difficulty": 2,
+      "tags": ["exponents", "logarithms"]
+    }
+  ]
+}
