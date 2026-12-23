@@ -1,0 +1,289 @@
+{
+  "package_id": "chemistry.kinetics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "kinetics",
+  "source": "LUMEN chemistry wave 9 (curriculum: chemical kinetics and equilibrium)",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.kinetics.reaction_rate.1",
+      "title": {
+        "ru": "Средняя скорость реакции",
+        "uk": "Середня швидкість реакції",
+        "en": "Average reaction rate"
+      },
+      "statement": {
+        "ru": "За 20 с концентрация вещества в реакционной смеси уменьшилась на 10 моль/м³. Найдите среднюю скорость реакции v = Δc/Δt. Ответ дайте в моль/(м³·с).",
+        "uk": "За 20 с концентрація речовини в реакційній суміші зменшилася на 10 моль/м³. Знайдіть середню швидкість реакції v = Δc/Δt. Відповідь дайте в моль/(м³·с).",
+        "en": "In 20 s the concentration of a substance in the reaction mixture decreased by 10 mol/m³. Find the average reaction rate v = Δc/Δt in mol/(m³·s)."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-reaction-rate-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dc", "value": 10, "unit": "mol/m^3"},
+          {"symbol": "dt", "value": 20, "unit": "s"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "parameters": [
+        {"symbol": "dc", "label": {"ru": "Изменение концентрации, моль/м³", "uk": "Зміна концентрації, моль/м³", "en": "Concentration change, mol/m³"}, "min": "2", "max": "50", "step": "1"},
+        {"symbol": "dt", "label": {"ru": "Промежуток времени, с", "uk": "Проміжок часу, с", "en": "Time interval, s"}, "min": "5", "max": "120", "step": "5"}
+      ],
+      "expected_answer": {"v": "0.5"},
+      "difficulty": 1,
+      "tags": ["chemistry", "kinetics", "reaction-rate"]
+    },
+    {
+      "id": "problem.chem.kinetics.rate_first_order.1",
+      "title": {
+        "ru": "Скорость реакции первого порядка",
+        "uk": "Швидкість реакції першого порядку",
+        "en": "First-order reaction rate"
+      },
+      "statement": {
+        "ru": "Для реакции первого порядка константа скорости k = 0,05 с⁻¹, текущая концентрация реагента c = 2 моль/м³. Найдите скорость реакции v = k·c. Ответ дайте в моль/(м³·с).",
+        "uk": "Для реакції першого порядку константа швидкості k = 0,05 с⁻¹, поточна концентрація реагенту c = 2 моль/м³. Знайдіть швидкість реакції v = k·c. Відповідь дайте в моль/(м³·с).",
+        "en": "For a first-order reaction the rate constant is k = 0.05 s⁻¹ and the current reactant concentration is c = 2 mol/m³. Find the reaction rate v = k·c in mol/(m³·s)."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-rate-first-order-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.05, "unit": "1/s"},
+          {"symbol": "c", "value": 2, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Константа скорости, с⁻¹", "uk": "Константа швидкості, с⁻¹", "en": "Rate constant, s⁻¹"}, "min": "0.01", "max": "0.2", "step": "0.01"},
+        {"symbol": "c", "label": {"ru": "Концентрация, моль/м³", "uk": "Концентрація, моль/м³", "en": "Concentration, mol/m³"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"v": "0.1"},
+      "difficulty": 2,
+      "tags": ["chemistry", "kinetics", "first-order"]
+    },
+    {
+      "id": "problem.chem.kinetics.rate_second_order.1",
+      "title": {
+        "ru": "Скорость реакции второго порядка",
+        "uk": "Швидкість реакції другого порядку",
+        "en": "Second-order reaction rate"
+      },
+      "statement": {
+        "ru": "Для реакции второго порядка константа скорости k₂ = 0,5 м³/(моль·с), концентрация реагента c = 2 моль/м³. Найдите скорость реакции v = k₂·c². Ответ дайте в моль/(м³·с).",
+        "uk": "Для реакції другого порядку константа швидкості k₂ = 0,5 м³/(моль·с), концентрація реагенту c = 2 моль/м³. Знайдіть швидкість реакції v = k₂·c². Відповідь дайте в моль/(м³·с).",
+        "en": "For a second-order reaction the rate constant is k₂ = 0.5 m³/(mol·s) and the reactant concentration is c = 2 mol/m³. Find the reaction rate v = k₂·c² in mol/(m³·s)."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-rate-second-order-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k2", "value": 0.5, "unit": "m^3/(mol*s)"},
+          {"symbol": "c", "value": 2, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "parameters": [
+        {"symbol": "k2", "label": {"ru": "Константа скорости, м³/(моль·с)", "uk": "Константа швидкості, м³/(моль·с)", "en": "Rate constant, m³/(mol·s)"}, "min": "0.1", "max": "2", "step": "0.1"},
+        {"symbol": "c", "label": {"ru": "Концентрация, моль/м³", "uk": "Концентрація, моль/м³", "en": "Concentration, mol/m³"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"v": "2"},
+      "difficulty": 2,
+      "tags": ["chemistry", "kinetics", "second-order"]
+    },
+    {
+      "id": "problem.chem.kinetics.equilibrium_constant.1",
+      "title": {
+        "ru": "Константа равновесия",
+        "uk": "Константа рівноваги",
+        "en": "Equilibrium constant"
+      },
+      "statement": {
+        "ru": "В состоянии равновесия концентрация продукта равна 20 моль/м³, а реагента — 10 моль/м³. Найдите константу равновесия K = c(продукта)/c(реагента).",
+        "uk": "У стані рівноваги концентрація продукту дорівнює 20 моль/м³, а реагенту — 10 моль/м³. Знайдіть константу рівноваги K = c(продукту)/c(реагенту).",
+        "en": "At equilibrium the product concentration is 20 mol/m³ and the reactant concentration is 10 mol/m³. Find the equilibrium constant K = c(product)/c(reactant)."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-equilibrium-constant-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_prod", "value": 20, "unit": "mol/m^3"},
+          {"symbol": "c_reag", "value": 10, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "parameters": [
+        {"symbol": "c_prod", "label": {"ru": "Концентрация продукта, моль/м³", "uk": "Концентрація продукту, моль/м³", "en": "Product concentration, mol/m³"}, "min": "5", "max": "100", "step": "5"},
+        {"symbol": "c_reag", "label": {"ru": "Концентрация реагента, моль/м³", "uk": "Концентрація реагенту, моль/м³", "en": "Reactant concentration, mol/m³"}, "min": "5", "max": "50", "step": "5"}
+      ],
+      "expected_answer": {"K": "2"},
+      "difficulty": 1,
+      "tags": ["chemistry", "kinetics", "equilibrium"]
+    },
+    {
+      "id": "problem.chem.kinetics.kp_from_kc.1",
+      "title": {
+        "ru": "Связь Kp и Kc",
+        "uk": "Зв'язок Kp і Kc",
+        "en": "Relation between Kp and Kc"
+      },
+      "statement": {
+        "ru": "Константа равновесия, выраженная через концентрации, Kc = 0,5. Найдите константу равновесия через давления Kp = Kc·R·T при температуре 300 К (R = 8,314 Дж/(моль·К)).",
+        "uk": "Константа рівноваги, виражена через концентрації, Kc = 0,5. Знайдіть константу рівноваги через тиски Kp = Kc·R·T за температури 300 К (R = 8,314 Дж/(моль·К)).",
+        "en": "The equilibrium constant expressed in concentrations is Kc = 0.5. Find the pressure-based constant Kp = Kc·R·T at 300 K (R = 8.314 J/(mol·K))."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-kp-from-kc-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Kc", "value": 0.5},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "Kp"}],
+        "equations": [],
+        "requested_outputs": ["Kp"]
+      },
+      "parameters": [
+        {"symbol": "Kc", "label": {"ru": "Константа равновесия Kc", "uk": "Константа рівноваги Kc", "en": "Equilibrium constant Kc"}, "min": "0.1", "max": "2", "step": "0.1"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "250", "max": "600", "step": "25"}
+      ],
+      "expected_answer": {"Kp": "1247.1"},
+      "difficulty": 2,
+      "tags": ["chemistry", "kinetics", "equilibrium"]
+    },
+    {
+      "id": "problem.chem.kinetics.van_t_hoff.1",
+      "title": {
+        "ru": "Уравнение Вант-Гоффа",
+        "uk": "Рівняння Вант-Гоффа",
+        "en": "Van 't Hoff equation"
+      },
+      "statement": {
+        "ru": "При 300 К константа равновесия реакции равна K₁ = 1. Найдите константу равновесия при 350 К, если молярная энтальпия реакции ΔH = −50 кДж/моль (R = 8,314 Дж/(моль·К)).",
+        "uk": "За 300 К константа рівноваги реакції дорівнює K₁ = 1. Знайдіть константу рівноваги за 350 К, якщо молярна ентальпія реакції ΔH = −50 кДж/моль (R = 8,314 Дж/(моль·К)).",
+        "en": "At 300 K the equilibrium constant is K₁ = 1. Find the equilibrium constant at 350 K if the molar enthalpy of the reaction is ΔH = −50 kJ/mol (R = 8.314 J/(mol·K))."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-van-t-hoff-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "K1", "value": 1},
+          {"symbol": "dH", "value": -50000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T1", "value": 300, "unit": "K"},
+          {"symbol": "T2", "value": 350, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "K2"}],
+        "equations": [],
+        "requested_outputs": ["K2"]
+      },
+      "parameters": [
+        {"symbol": "K1", "label": {"ru": "Начальная константа равновесия", "uk": "Початкова константа рівноваги", "en": "Initial equilibrium constant"}, "min": "0.5", "max": "2", "step": "0.5"},
+        {"symbol": "dH", "label": {"ru": "Молярная энтальпия, Дж/моль", "uk": "Молярна ентальпія, Дж/моль", "en": "Molar enthalpy, J/mol"}, "min": "-80000", "max": "-20000", "step": "5000"},
+        {"symbol": "T1", "label": {"ru": "Начальная температура, К", "uk": "Початкова температура, К", "en": "Initial temperature, K"}, "min": "280", "max": "320", "step": "10"},
+        {"symbol": "T2", "label": {"ru": "Конечная температура, К", "uk": "Кінцева температура, К", "en": "Final temperature, K"}, "min": "330", "max": "450", "step": "10"}
+      ],
+      "expected_answer": {"K2": "0.057052302587679092"},
+      "difficulty": 3,
+      "tags": ["chemistry", "kinetics", "equilibrium", "van-t-hoff"]
+    },
+    {
+      "id": "problem.chem.kinetics.arrhenius.1",
+      "title": {
+        "ru": "Уравнение Аррениуса",
+        "uk": "Рівняння Арреніуса",
+        "en": "Arrhenius equation"
+      },
+      "statement": {
+        "ru": "Предэкспоненциальный множитель равен A = 10¹³ с⁻¹, энергия активации Ea = 50 кДж/моль. Найдите константу скорости k при 300 К по уравнению Аррениуса (R = 8,314 Дж/(моль·К)).",
+        "uk": "Передекспоненційний множник дорівнює A = 10¹³ с⁻¹, енергія активації Ea = 50 кДж/моль. Знайдіть константу швидкості k за 300 К за рівнянням Арреніуса (R = 8,314 Дж/(моль·К)).",
+        "en": "The pre-exponential factor is A = 10¹³ s⁻¹ and the activation energy is Ea = 50 kJ/mol. Find the rate constant k at 300 K using the Arrhenius equation (R = 8.314 J/(mol·K))."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-arrhenius-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "A", "value": 10000000000000, "unit": "1/s"},
+          {"symbol": "Ea", "value": 50000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "k"}],
+        "equations": [],
+        "requested_outputs": ["k"]
+      },
+      "parameters": [
+        {"symbol": "Ea", "label": {"ru": "Энергия активации, Дж/моль", "uk": "Енергія активації, Дж/моль", "en": "Activation energy, J/mol"}, "min": "30000", "max": "80000", "step": "5000"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "280", "max": "400", "step": "10"}
+      ],
+      "expected_answer": {"k": "19674.88661945756"},
+      "difficulty": 3,
+      "tags": ["chemistry", "kinetics", "arrhenius"]
+    },
+    {
+      "id": "problem.chem.kinetics.half_life_first_order.1",
+      "title": {
+        "ru": "Период полураспада первого порядка",
+        "uk": "Період напіврозпаду першого порядку",
+        "en": "First-order half-life"
+      },
+      "statement": {
+        "ru": "Константа скорости реакции первого порядка k = 0,01 с⁻¹. Найдите период полураспада t½ = ln 2 / k в секундах.",
+        "uk": "Константа швидкості реакції першого порядку k = 0,01 с⁻¹. Знайдіть період напіврозпаду t½ = ln 2 / k у секундах.",
+        "en": "The rate constant of a first-order reaction is k = 0.01 s⁻¹. Find the half-life t½ = ln 2 / k in seconds."
+      },
+      "model": {
+        "problem_id": "problem-chem-kinetics-half-life-first-order-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.01, "unit": "1/s"}
+        ],
+        "unknowns": [{"symbol": "t_half"}],
+        "equations": [],
+        "requested_outputs": ["t_half"]
+      },
+      "parameters": [
+        {"symbol": "k", "label": {"ru": "Константа скорости, с⁻¹", "uk": "Константа швидкості, с⁻¹", "en": "Rate constant, s⁻¹"}, "min": "0.005", "max": "0.05", "step": "0.005"}
+      ],
+      "expected_answer": {"t_half": "69.31471805599453"},
+      "difficulty": 2,
+      "tags": ["chemistry", "kinetics", "half-life"]
+    }
+  ]
+}

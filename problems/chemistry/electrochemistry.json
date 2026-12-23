@@ -94,6 +94,113 @@
       "expected_answer": {"n": "1"},
       "difficulty": 2,
       "tags": ["chemistry", "electrochemistry", "electrolysis"]
+    },
+    {
+      "id": "problem.chem.electro.emf_cell.1",
+      "title": {
+        "ru": "ЭДС гальванического элемента",
+        "uk": "ЕРС гальванічного елемента",
+        "en": "EMF of a galvanic cell"
+      },
+      "statement": {
+        "ru": "Гальванический элемент составлен из медного (E° = +0,34 В) и цинкового (E° = −0,76 В) электродов. Найдите ЭДС элемента E = E_катода − E_анода.",
+        "uk": "Гальванічний елемент складено з мідного (E° = +0,34 В) і цинкового (E° = −0,76 В) електродів. Знайдіть ЕРС елемента E = E_катода − E_анода.",
+        "en": "A galvanic cell is made of copper (E° = +0.34 V) and zinc (E° = −0.76 V) electrodes. Find the cell EMF E = E_cathode − E_anode."
+      },
+      "model": {
+        "problem_id": "problem-chem-electro-emf-cell-1",
+        "domain": "chemistry",
+        "topic": "electrochemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E_k", "value": 0.34, "unit": "V"},
+          {"symbol": "E_a", "value": -0.76, "unit": "V"}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "parameters": [
+        {"symbol": "E_k", "label": {"ru": "Потенциал катода, В", "uk": "Потенціал катода, В", "en": "Cathode potential, V"}, "min": "0.1", "max": "0.8", "step": "0.05"},
+        {"symbol": "E_a", "label": {"ru": "Потенциал анода, В", "uk": "Потенціал анода, В", "en": "Anode potential, V"}, "min": "-1", "max": "-0.1", "step": "0.05"}
+      ],
+      "expected_answer": {"E": "1.1"},
+      "difficulty": 1,
+      "tags": ["chemistry", "electrochemistry", "galvanic-cell"]
+    },
+    {
+      "id": "problem.chem.electro.nernst_equation.1",
+      "title": {
+        "ru": "Уравнение Нернста",
+        "uk": "Рівняння Нернста",
+        "en": "Nernst equation"
+      },
+      "statement": {
+        "ru": "Для элемента Даниэля–Якоби стандартная ЭДС E° = 1,1 В, z = 2, T = 298 К, Q = 0,01. Найдите ЭДС по уравнению Нернста E = E° − (R·T/(z·F))·ln Q (R = 8,314 Дж/(моль·К), F = 96500 Кл/моль).",
+        "uk": "Для елемента Даніеля–Якобі стандартна ЕРС E° = 1,1 В, z = 2, T = 298 К, Q = 0,01. Знайдіть ЕРС за рівнянням Нернста E = E° − (R·T/(z·F))·ln Q (R = 8,314 Дж/(моль·К), F = 96500 Кл/моль).",
+        "en": "For the Daniell–Jacobi cell the standard EMF is E° = 1.1 V, z = 2, T = 298 K and Q = 0.01. Find the EMF from the Nernst equation E = E° − (R·T/(z·F))·ln Q (R = 8.314 J/(mol·K), F = 96500 C/mol)."
+      },
+      "model": {
+        "problem_id": "problem-chem-electro-nernst-equation-1",
+        "domain": "chemistry",
+        "topic": "electrochemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E0", "value": 1.1, "unit": "V"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 298, "unit": "K"},
+          {"symbol": "z", "value": 2},
+          {"symbol": "F", "value": 96500, "unit": "C/mol"},
+          {"symbol": "Q", "value": 0.01}
+        ],
+        "unknowns": [{"symbol": "E"}],
+        "equations": [],
+        "requested_outputs": ["E"]
+      },
+      "parameters": [
+        {"symbol": "E0", "label": {"ru": "Стандартная ЭДС, В", "uk": "Стандартна ЕРС, В", "en": "Standard EMF, V"}, "min": "0.8", "max": "1.5", "step": "0.05"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "273", "max": "333", "step": "5"},
+        {"symbol": "Q", "label": {"ru": "Реакционная величина Q", "uk": "Реакційна величина Q", "en": "Reaction quotient Q"}, "min": "0.001", "max": "0.1", "step": "0.001"}
+      ],
+      "expected_answer": {"E": "1.159117309368077"},
+      "difficulty": 3,
+      "tags": ["chemistry", "electrochemistry", "nernst-equation"]
+    },
+    {
+      "id": "problem.chem.electro.current_efficiency.1",
+      "title": {
+        "ru": "Выход по току",
+        "uk": "Вихід за струмом",
+        "en": "Current efficiency"
+      },
+      "statement": {
+        "ru": "При электролизе практически получено 0,9 кг металла, а теоретически должно было выделиться 1 кг. Найдите выход по току η = m(практ)/m(теор).",
+        "uk": "Під час електролізу практично одержано 0,9 кг металу, а теоретично мало виділитися 1 кг. Знайдіть вихід за струмом η = m(практ)/m(теор).",
+        "en": "During electrolysis 0.9 kg of metal was obtained in practice, while theoretically 1 kg should have been deposited. Find the current efficiency η = m(pract)/m(theor)."
+      },
+      "model": {
+        "problem_id": "problem-chem-electro-current-efficiency-1",
+        "domain": "chemistry",
+        "topic": "electrochemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "m_pract", "value": 0.9, "unit": "kg"},
+          {"symbol": "m_theor", "value": 1, "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "eta"}],
+        "equations": [],
+        "requested_outputs": ["eta"]
+      },
+      "parameters": [
+        {"symbol": "m_pract", "label": {"ru": "Практическая масса, кг", "uk": "Практична маса, кг", "en": "Practical mass, kg"}, "min": "0.2", "max": "0.9", "step": "0.05"},
+        {"symbol": "m_theor", "label": {"ru": "Теоретическая масса, кг", "uk": "Теоретична маса, кг", "en": "Theoretical mass, kg"}, "min": "1", "max": "3", "step": "0.1"}
+      ],
+      "expected_answer": {"eta": "0.9"},
+      "difficulty": 2,
+      "tags": ["chemistry", "electrochemistry", "electrolysis", "current-efficiency"]
     }
   ]
 }

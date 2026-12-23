@@ -1,0 +1,296 @@
+{
+  "cases": [
+    {
+      "id": "chem.chemical_thermodynamics.reaction_enthalpy.1",
+      "description": "Энтальпия реакции: dH_prod = −393500 Дж, dH_reag = −110500 Дж → dH = −283000 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-reaction-enthalpy-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH_prod", "value": -393500, "unit": "J"},
+          {"symbol": "dH_reag", "value": -110500, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dH": "-283000"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.reaction_enthalpy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.reaction_enthalpy.2",
+      "description": "Энтальпия реакции: dH_prod = −571600 Дж, dH_reag = −393500 Дж → dH = −178100 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-reaction-enthalpy-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH_prod", "value": -571600, "unit": "J"},
+          {"symbol": "dH_reag", "value": -393500, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dH": "-178100"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.reaction_enthalpy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.hess_law.1",
+      "description": "Закон Гесса: dH1 = −393500 Дж, dH2 = −285800 Дж → dH = −679300 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-hess-law-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH1", "value": -393500, "unit": "J"},
+          {"symbol": "dH2", "value": -285800, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dH": "-679300"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.hess_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.hess_law.2",
+      "description": "Закон Гесса: dH1 = −110500 Дж, dH2 = −566000 Дж → dH = −676500 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-hess-law-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH1", "value": -110500, "unit": "J"},
+          {"symbol": "dH2", "value": -566000, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dH": "-676500"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.hess_law"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.entropy_reaction.1",
+      "description": "Энтропия реакции: S_prod = 213800 Дж/К, S_reag = 197700 Дж/К → dS = 16100 Дж/К",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-entropy-reaction-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "S_prod", "value": 213800, "unit": "J/K"},
+          {"symbol": "S_reag", "value": 197700, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dS"}],
+        "equations": [],
+        "requested_outputs": ["dS"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dS": "16100"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.entropy_reaction"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.entropy_reaction.2",
+      "description": "Энтропия реакции: S_prod = 188800 Дж/К, S_reag = 130700 Дж/К → dS = 58100 Дж/К",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-entropy-reaction-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "S_prod", "value": 188800, "unit": "J/K"},
+          {"symbol": "S_reag", "value": 130700, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dS"}],
+        "equations": [],
+        "requested_outputs": ["dS"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dS": "58100"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.entropy_reaction"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.gibbs_energy.1",
+      "description": "Энергия Гиббса: dH = −393500 Дж, T = 300 К, dS = −3 Дж/К → dG = −392600 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-gibbs-energy-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": -393500, "unit": "J"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "dS", "value": -3, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dG": "-392600"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.gibbs_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.gibbs_energy.2",
+      "description": "Энергия Гиббса: dH = 178000 Дж, T = 500 К, dS = 160 Дж/К → dG = 98000 Дж",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-gibbs-energy-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": 178000, "unit": "J"},
+          {"symbol": "T", "value": 500, "unit": "K"},
+          {"symbol": "dS", "value": 160, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dG": "98000"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.gibbs_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.gibbs_equilibrium.1",
+      "description": "Связь dG и K: R = 8,314 Дж/(моль·К), T = 298 К, K = 10 → dG ≈ −5704,82 Дж/моль",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-gibbs-equilibrium-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 298, "unit": "K"},
+          {"symbol": "K", "value": 10}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dG": "-5704.8203540194445"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.gibbs_equilibrium.2",
+      "description": "Связь dG и K: R = 8,314 Дж/(моль·К), T = 500 К, K = 100 → dG ≈ −19143,69 Дж/моль",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-gibbs-equilibrium-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 500, "unit": "K"},
+          {"symbol": "K", "value": 100}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dG": "-19143.692463152496"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.equilibrium_temperature.1",
+      "description": "Температура равновесия: dH = 178000 Дж, dS = 160 Дж/К → T = 1112,5 К",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-equilibrium-temperature-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": 178000, "unit": "J"},
+          {"symbol": "dS", "value": 160, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "1112.5"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.equilibrium_temperature"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.chemical_thermodynamics.equilibrium_temperature.2",
+      "description": "Температура равновесия: dH = 95000 Дж, dS = 250 Дж/К → T = 380 К",
+      "model": {
+        "problem_id": "golden-chem-chem-thermo-equilibrium-temperature-2",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": 95000, "unit": "J"},
+          {"symbol": "dS", "value": 250, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "380"}],
+      "required_rule_ids": ["chemistry.chemical_thermodynamics.equilibrium_temperature"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

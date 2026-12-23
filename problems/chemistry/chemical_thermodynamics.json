@@ -1,0 +1,218 @@
+{
+  "package_id": "chemistry.chemical_thermodynamics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_thermodynamics",
+  "source": "LUMEN chemistry wave 9 (curriculum: chemical thermodynamics)",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.chemical_thermodynamics.reaction_enthalpy.1",
+      "title": {
+        "ru": "Энтальпия реакции горения",
+        "uk": "Ентальпія реакції горіння",
+        "en": "Enthalpy of a combustion reaction"
+      },
+      "statement": {
+        "ru": "Тепловой эффект реакции горения метана: суммарная энтальпия образования продуктов −877,1 кДж, реагентов −74,8 кДж. Найдите энтальпию реакции ΔH = ΣH(продуктов) − ΣH(реагентов) в джоулях.",
+        "uk": "Тепловий ефект реакції горіння метану: сумарна ентальпія утворення продуктів −877,1 кДж, реагентів −74,8 кДж. Знайдіть ентальпію реакції ΔH = ΣH(продуктів) − ΣH(реагентів) у джоулях.",
+        "en": "For the combustion of methane the total enthalpy of formation of the products is −877.1 kJ and of the reactants −74.8 kJ. Find the reaction enthalpy ΔH = ΣH(products) − ΣH(reactants) in joules."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-reaction-enthalpy-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH_prod", "value": -877100, "unit": "J"},
+          {"symbol": "dH_reag", "value": -74800, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "parameters": [
+        {"symbol": "dH_prod", "label": {"ru": "Энтальпия продуктов, Дж", "uk": "Ентальпія продуктів, Дж", "en": "Products enthalpy, J"}, "min": "-1000000", "max": "-500000", "step": "5000"},
+        {"symbol": "dH_reag", "label": {"ru": "Энтальпия реагентов, Дж", "uk": "Ентальпія реагентів, Дж", "en": "Reactants enthalpy, J"}, "min": "-200000", "max": "-20000", "step": "5000"}
+      ],
+      "expected_answer": {"dH": "-802300"},
+      "difficulty": 1,
+      "tags": ["chemistry", "thermodynamics", "enthalpy"]
+    },
+    {
+      "id": "problem.chem.chemical_thermodynamics.hess_law.1",
+      "title": {
+        "ru": "Закон Гесса",
+        "uk": "Закон Гесса",
+        "en": "Hess's law"
+      },
+      "statement": {
+        "ru": "По закону Гесса энтальпия реакции равна сумме энтальпий стадий: ΔH₁ = −393,5 кДж (C + O₂ → CO₂) и ΔH₂ = +283 кДж (CO₂ → CO + ½O₂). Найдите энтальпию реакции C + ½O₂ → CO в джоулях.",
+        "uk": "За законом Гесса ентальпія реакції дорівнює сумі ентальпій стадій: ΔH₁ = −393,5 кДж (C + O₂ → CO₂) і ΔH₂ = +283 кДж (CO₂ → CO + ½O₂). Знайдіть ентальпію реакції C + ½O₂ → CO у джоулях.",
+        "en": "By Hess's law the reaction enthalpy equals the sum of the step enthalpies: ΔH₁ = −393.5 kJ (C + O₂ → CO₂) and ΔH₂ = +283 kJ (CO₂ → CO + ½O₂). Find the enthalpy of C + ½O₂ → CO in joules."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-hess-law-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH1", "value": -393500, "unit": "J"},
+          {"symbol": "dH2", "value": 283000, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dH"}],
+        "equations": [],
+        "requested_outputs": ["dH"]
+      },
+      "parameters": [
+        {"symbol": "dH1", "label": {"ru": "Энтальпия первой стадии, Дж", "uk": "Ентальпія першої стадії, Дж", "en": "First step enthalpy, J"}, "min": "-500000", "max": "-100000", "step": "5000"},
+        {"symbol": "dH2", "label": {"ru": "Энтальпия второй стадии, Дж", "uk": "Ентальпія другої стадії, Дж", "en": "Second step enthalpy, J"}, "min": "100000", "max": "400000", "step": "5000"}
+      ],
+      "expected_answer": {"dH": "-110500"},
+      "difficulty": 2,
+      "tags": ["chemistry", "thermodynamics", "hess-law"]
+    },
+    {
+      "id": "problem.chem.chemical_thermodynamics.entropy_reaction.1",
+      "title": {
+        "ru": "Изменение энтропии реакции",
+        "uk": "Зміна ентропії реакції",
+        "en": "Entropy change of a reaction"
+      },
+      "statement": {
+        "ru": "Суммарная энтропия продуктов реакции 213,8 Дж/К, а реагентов — 197,7 Дж/К. Найдите изменение энтропии реакции ΔS = S(продуктов) − S(реагентов) в Дж/К.",
+        "uk": "Сумарна ентропія продуктів реакції 213,8 Дж/К, а реагентів — 197,7 Дж/К. Знайдіть зміну ентропії реакції ΔS = S(продуктів) − S(реагентів) у Дж/К.",
+        "en": "The total entropy of the products is 213.8 J/K and of the reactants 197.7 J/K. Find the entropy change of the reaction ΔS = S(products) − S(reactants) in J/K."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-entropy-reaction-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "S_prod", "value": 213800, "unit": "J/K"},
+          {"symbol": "S_reag", "value": 197700, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dS"}],
+        "equations": [],
+        "requested_outputs": ["dS"]
+      },
+      "parameters": [
+        {"symbol": "S_prod", "label": {"ru": "Энтропия продуктов, Дж/К", "uk": "Ентропія продуктів, Дж/К", "en": "Products entropy, J/K"}, "min": "150000", "max": "300000", "step": "1000"},
+        {"symbol": "S_reag", "label": {"ru": "Энтропия реагентов, Дж/К", "uk": "Ентропія реагентів, Дж/К", "en": "Reactants entropy, J/K"}, "min": "100000", "max": "250000", "step": "1000"}
+      ],
+      "expected_answer": {"dS": "16100"},
+      "difficulty": 1,
+      "tags": ["chemistry", "thermodynamics", "entropy"]
+    },
+    {
+      "id": "problem.chem.chemical_thermodynamics.gibbs_energy.1",
+      "title": {
+        "ru": "Энергия Гиббса реакции",
+        "uk": "Енергія Гіббса реакції",
+        "en": "Gibbs energy of a reaction"
+      },
+      "statement": {
+        "ru": "Энтальпия реакции ΔH = 178 кДж, изменение энтропии ΔS = 160 Дж/К, температура T = 500 К. Найдите энергию Гиббса ΔG = ΔH − T·ΔS в джоулях.",
+        "uk": "Ентальпія реакції ΔH = 178 кДж, зміна ентропії ΔS = 160 Дж/К, температура T = 500 К. Знайдіть енергію Гіббса ΔG = ΔH − T·ΔS у джоулях.",
+        "en": "The reaction enthalpy is ΔH = 178 kJ, the entropy change is ΔS = 160 J/K and the temperature is T = 500 K. Find the Gibbs energy ΔG = ΔH − T·ΔS in joules."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-gibbs-energy-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": 178000, "unit": "J"},
+          {"symbol": "T", "value": 500, "unit": "K"},
+          {"symbol": "dS", "value": 160, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "parameters": [
+        {"symbol": "dH", "label": {"ru": "Энтальпия реакции, Дж", "uk": "Ентальпія реакції, Дж", "en": "Reaction enthalpy, J"}, "min": "100000", "max": "300000", "step": "5000"},
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "300", "max": "800", "step": "25"},
+        {"symbol": "dS", "label": {"ru": "Изменение энтропии, Дж/К", "uk": "Зміна ентропії, Дж/К", "en": "Entropy change, J/K"}, "min": "50", "max": "300", "step": "5"}
+      ],
+      "expected_answer": {"dG": "98000"},
+      "difficulty": 2,
+      "tags": ["chemistry", "thermodynamics", "gibbs-energy"]
+    },
+    {
+      "id": "problem.chem.chemical_thermodynamics.gibbs_equilibrium.1",
+      "title": {
+        "ru": "Энергия Гиббса и константа равновесия",
+        "uk": "Енергія Гіббса та константа рівноваги",
+        "en": "Gibbs energy and equilibrium constant"
+      },
+      "statement": {
+        "ru": "Энергия Гиббса связана с константой равновесия уравнением ΔG = −R·T·ln K. Найдите ΔG при T = 298 К и K = 10 (R = 8,314 Дж/(моль·К)). Ответ дайте в Дж/моль.",
+        "uk": "Енергія Гіббса пов'язана з константою рівноваги рівнянням ΔG = −R·T·ln K. Знайдіть ΔG за T = 298 К і K = 10 (R = 8,314 Дж/(моль·К)). Відповідь дайте в Дж/моль.",
+        "en": "The Gibbs energy is related to the equilibrium constant by ΔG = −R·T·ln K. Find ΔG at T = 298 K and K = 10 (R = 8.314 J/(mol·K)) in J/mol."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-gibbs-equilibrium-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 298, "unit": "K"},
+          {"symbol": "K", "value": 10}
+        ],
+        "unknowns": [{"symbol": "dG"}],
+        "equations": [],
+        "requested_outputs": ["dG"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, К", "uk": "Температура, К", "en": "Temperature, K"}, "min": "273", "max": "373", "step": "5"},
+        {"symbol": "K", "label": {"ru": "Константа равновесия K", "uk": "Константа рівноваги K", "en": "Equilibrium constant K"}, "min": "2", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"dG": "-5704.8203540194445"},
+      "difficulty": 3,
+      "tags": ["chemistry", "thermodynamics", "gibbs-energy", "equilibrium"]
+    },
+    {
+      "id": "problem.chem.chemical_thermodynamics.equilibrium_temperature.1",
+      "title": {
+        "ru": "Температура равновесия",
+        "uk": "Температура рівноваги",
+        "en": "Equilibrium temperature"
+      },
+      "statement": {
+        "ru": "Реакция становится самопроизвольной при температуре T = ΔH/ΔS. Найдите эту температуру, если ΔH = 178 кДж, а ΔS = 160 Дж/К.",
+        "uk": "Реакція стає мимовільною за температури T = ΔH/ΔS. Знайдіть цю температуру, якщо ΔH = 178 кДж, а ΔS = 160 Дж/К.",
+        "en": "The reaction becomes spontaneous at the temperature T = ΔH/ΔS. Find this temperature if ΔH = 178 kJ and ΔS = 160 J/K."
+      },
+      "model": {
+        "problem_id": "problem-chem-chemical-thermodynamics-equilibrium-temperature-1",
+        "domain": "chemistry",
+        "topic": "chemical_thermodynamics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dH", "value": 178000, "unit": "J"},
+          {"symbol": "dS", "value": 160, "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "parameters": [
+        {"symbol": "dH", "label": {"ru": "Энтальпия реакции, Дж", "uk": "Ентальпія реакції, Дж", "en": "Reaction enthalpy, J"}, "min": "100000", "max": "300000", "step": "5000"},
+        {"symbol": "dS", "label": {"ru": "Изменение энтропии, Дж/К", "uk": "Зміна ентропії, Дж/К", "en": "Entropy change, J/K"}, "min": "50", "max": "300", "step": "5"}
+      ],
+      "expected_answer": {"T": "1112.5"},
+      "difficulty": 2,
+      "tags": ["chemistry", "thermodynamics", "equilibrium"]
+    }
+  ]
+}

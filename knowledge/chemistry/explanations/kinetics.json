@@ -1,0 +1,234 @@
+{
+  "package_id": "chemistry.explanations.kinetics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "kinetics",
+  "source": "LUMEN chemistry explanations wave 13",
+  "templates": [
+    {
+      "key": "chemistry.kinetics.reaction_rate",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "Скорость реакции — это на сколько изменилась концентрация за единицу времени: v = dc / dt. Делим изменение концентрации на промежуток времени.", "uk": "Швидкість реакції — це на скільки змінилася концентрація за одиницю часу: v = dc / dt. Ділимо зміну концентрації на проміжок часу.", "en": "Reaction rate is how much the concentration changed per unit time: v = dc / dt. Divide the concentration change by the time interval."},
+        "why": {"ru": "Если за время dt концентрация изменилась на dc, то в среднем за каждую секунду она менялась на dc/dt — это и есть средняя скорость.", "uk": "Якщо за час dt концентрація змінилася на dc, то в середньому за кожну секунду вона змінювалася на dc/dt — це і є середня швидкість.", "en": "If the concentration changed by dc in time dt, then on average it changed by dc/dt per second — that is the average rate."},
+        "dimension": {"ru": "dc измеряется в моль/м³, dt — в секундах, значит v — в моль/(м³·с): концентрация, делённая на время.", "uk": "dc вимірюється в моль/м³, dt — у секундах, отже v — у моль/(м³·с): концентрація, поділена на час.", "en": "dc is in mol/m³, dt is in seconds, so v is in mol/(m³·s): concentration divided by time."},
+        "reverse": {"ru": "Проверка обратным действием: v·dt = dc — скорость, умноженная на время, возвращает изменение концентрации.", "uk": "Перевірка оберненою дією: v·dt = dc — швидкість, помножена на час, повертає зміну концентрації.", "en": "Check by the inverse operation: v·dt = dc — rate multiplied by time gives back the concentration change."}
+      },
+      "title": {"ru": "Средняя скорость реакции", "uk": "Середня швидкість реакції", "en": "Average reaction rate"},
+      "short": {"ru": "Средняя скорость: v = dc / dt.", "uk": "Середня швидкість: v = dc / dt.", "en": "Average rate: v = dc / dt."},
+      "detailed": {
+        "what": {"ru": "Находим среднюю скорость реакции по изменению концентрации за промежуток времени: {result_symbol} = dc / dt.", "uk": "Знаходимо середню швидкість реакції за зміною концентрації за проміжок часу: {result_symbol} = dc / dt.", "en": "Find the average reaction rate from the concentration change over a time interval: {result_symbol} = dc / dt."},
+        "why": {"ru": "Скорость показывает, на сколько меняется концентрация за 1 с. Поэтому изменение концентрации делим на время, за которое оно произошло.", "uk": "Швидкість показує, на скільки змінюється концентрація за 1 с. Тому зміну концентрації ділимо на час, за який вона відбулася.", "en": "The rate shows how much the concentration changes in 1 s, so the concentration change is divided by the time it took."},
+        "formula": "v = dc / dt",
+        "substitution": "{dc} / {dt} = {result_value}",
+        "result": {"ru": "Средняя скорость реакции равна {result_value} моль/(м³·с) (в единицах СИ).", "uk": "Середня швидкість реакції дорівнює {result_value} моль/(м³·с) (в одиницях СІ).", "en": "The average reaction rate is {result_value} mol/(m³·s) (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Скорость — это изменение концентрации, делённое на время.", "uk": "Швидкість — це зміна концентрації, поділена на час.", "en": "Rate is the concentration change divided by time."},
+        "micro_steps": [
+          {"ru": "Изменение концентрации: dc = {dc}.", "uk": "Зміна концентрації: dc = {dc}.", "en": "Concentration change: dc = {dc}."},
+          {"ru": "Промежуток времени: dt = {dt}.", "uk": "Проміжок часу: dt = {dt}.", "en": "Time interval: dt = {dt}."},
+          {"ru": "Делим: v = dc / dt = {substitution}.", "uk": "Ділимо: v = dc / dt = {substitution}.", "en": "Divide: v = dc / dt = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.rate_first_order",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "В реакции первого порядка скорость пропорциональна концентрации реагента: чем больше вещества, тем быстрее идёт реакция. v = k·c.", "uk": "У реакції першого порядку швидкість пропорційна концентрації реагенту: чим більше речовини, тим швидше йде реакція. v = k·c.", "en": "For a first-order reaction the rate is proportional to the reactant concentration: the more substance, the faster the reaction. v = k·c."},
+        "why": {"ru": "Число молекул, которые превращаются за секунду, пропорционально числу молекул, то есть концентрации c. Коэффициент пропорциональности k — константа скорости.", "uk": "Кількість молекул, що перетворюються за секунду, пропорційна кількості молекул, тобто концентрації c. Коефіцієнт пропорційності k — константа швидкості.", "en": "The number of molecules that react per second is proportional to the number of molecules, that is, to the concentration c. The proportionality factor k is the rate constant."},
+        "dimension": {"ru": "k измеряется в 1/с (с⁻¹), c — в моль/м³; произведение даёт моль/(м³·с) — размерность скорости.", "uk": "k вимірюється в 1/с (с⁻¹), c — у моль/м³; добуток дає моль/(м³·с) — розмірність швидкості.", "en": "k is in 1/s (s⁻¹), c is in mol/m³; the product is mol/(m³·s), the dimension of rate."},
+        "reverse": {"ru": "Чтобы найти k, делим скорость на концентрацию: k = v / c; чтобы найти c — делим скорость на k.", "uk": "Щоб знайти k, ділимо швидкість на концентрацію: k = v / c; щоб знайти c — ділимо швидкість на k.", "en": "To find k, divide the rate by the concentration: k = v / c; to find c, divide the rate by k."}
+      },
+      "title": {"ru": "Скорость реакции первого порядка", "uk": "Швидкість реакції першого порядку", "en": "First-order reaction rate"},
+      "short": {"ru": "Реакция первого порядка: v = k·c.", "uk": "Реакція першого порядку: v = k·c.", "en": "First-order reaction: v = k·c."},
+      "detailed": {
+        "what": {"ru": "Находим скорость реакции первого порядка по константе скорости и концентрации реагента: {result_symbol} = k · c.", "uk": "Знаходимо швидкість реакції першого порядку за константою швидкості та концентрацією реагенту: {result_symbol} = k · c.", "en": "Find the first-order reaction rate from the rate constant and the reactant concentration: {result_symbol} = k · c."},
+        "why": {"ru": "Константа скорости k показывает, какая доля реагента превращается за секунду при единичной концентрации. Умножая её на концентрацию c, получаем скорость в моль/(м³·с).", "uk": "Константа швидкості k показує, яка частка реагенту перетворюється за секунду при одиничній концентрації. Помножуючи її на концентрацію c, отримуємо швидкість у моль/(м³·с).", "en": "The rate constant k shows what fraction of the reactant reacts per second at unit concentration. Multiplying it by the concentration c gives the rate in mol/(m³·s)."},
+        "formula": "v = k * c",
+        "substitution": "{k} · {c} = {result_value}",
+        "result": {"ru": "Скорость реакции равна {result_value} моль/(м³·с) (в единицах СИ).", "uk": "Швидкість реакції дорівнює {result_value} моль/(м³·с) (в одиницях СІ).", "en": "The reaction rate is {result_value} mol/(m³·s) (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Для реакции первого порядка скорость пропорциональна концентрации.", "uk": "Для реакції першого порядку швидкість пропорційна концентрації.", "en": "For a first-order reaction the rate is proportional to the concentration."},
+        "micro_steps": [
+          {"ru": "Константа скорости: k = {k} 1/с.", "uk": "Константа швидкості: k = {k} 1/с.", "en": "Rate constant: k = {k} 1/s."},
+          {"ru": "Концентрация реагента: c = {c}.", "uk": "Концентрація реагенту: c = {c}.", "en": "Reactant concentration: c = {c}."},
+          {"ru": "Перемножаем: v = k · c = {substitution}.", "uk": "Перемножуємо: v = k · c = {substitution}.", "en": "Multiply: v = k · c = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.rate_second_order",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "В реакции второго порядка скорость пропорциональна квадрату концентрации: v = k2·c².", "uk": "У реакції другого порядку швидкість пропорційна квадрату концентрації: v = k2·c².", "en": "For a second-order reaction the rate is proportional to the square of the concentration: v = k2·c²."},
+        "why": {"ru": "Чтобы реакция произошла, должны встретиться две частицы. Вероятность встречи пропорциональна произведению концентраций, а для одного реагента — c·c = c².", "uk": "Щоб реакція відбулася, мають зустрітися дві частинки. Імовірність зустрічі пропорційна добутку концентрацій, а для одного реагенту — c·c = c².", "en": "Two particles must meet for the reaction to occur. The probability of meeting is proportional to the product of concentrations, and for one reactant that is c·c = c²."},
+        "dimension": {"ru": "c² имеет размерность (моль/м³)², скорость — моль/(м³·с); значит k2 = v/c² измеряется в м³/(моль·с).", "uk": "c² має розмірність (моль/м³)², швидкість — моль/(м³·с); отже k2 = v/c² вимірюється в м³/(моль·с).", "en": "c² has dimension (mol/m³)², rate is mol/(m³·s); so k2 = v/c² is in m³/(mol·s)."},
+        "reverse": {"ru": "Обратная задача: зная скорость, находим концентрацию c = √(v/k2) — корень возвращает моль/м³.", "uk": "Обернена задача: знаючи швидкість, знаходимо концентрацію c = √(v/k2) — корінь повертає моль/м³.", "en": "Inverse problem: given the rate, find the concentration c = √(v/k2) — the square root gives back mol/m³."}
+      },
+      "title": {"ru": "Скорость реакции второго порядка", "uk": "Швидкість реакції другого порядку", "en": "Second-order reaction rate"},
+      "short": {"ru": "Реакция второго порядка: v = k2·c².", "uk": "Реакція другого порядку: v = k2·c².", "en": "Second-order reaction: v = k2·c²."},
+      "detailed": {
+        "what": {"ru": "Находим скорость реакции второго порядка: {result_symbol} = k2 · c ^ 2.", "uk": "Знаходимо швидкість реакції другого порядку: {result_symbol} = k2 · c ^ 2.", "en": "Find the second-order reaction rate: {result_symbol} = k2 · c ^ 2."},
+        "why": {"ru": "Сначала возводим концентрацию в квадрат, затем умножаем на константу скорости второго порядка k2.", "uk": "Спочатку підносимо концентрацію до квадрата, потім множимо на константу швидкості другого порядку k2.", "en": "First square the concentration, then multiply by the second-order rate constant k2."},
+        "formula": "v = k2 * c ^ 2",
+        "substitution": "{k2} · {c}² = {result_value}",
+        "result": {"ru": "Скорость реакции равна {result_value} моль/(м³·с) (в единицах СИ).", "uk": "Швидкість реакції дорівнює {result_value} моль/(м³·с) (в одиницях СІ).", "en": "The reaction rate is {result_value} mol/(m³·s) (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Для реакции второго порядка скорость растёт как квадрат концентрации.", "uk": "Для реакції другого порядку швидкість зростає як квадрат концентрації.", "en": "For a second-order reaction the rate grows as the square of the concentration."},
+        "micro_steps": [
+          {"ru": "Константа скорости: k2 = {k2} м³/(моль·с).", "uk": "Константа швидкості: k2 = {k2} м³/(моль·с).", "en": "Rate constant: k2 = {k2} m³/(mol·s)."},
+          {"ru": "Квадрат концентрации: c² = {c}².", "uk": "Квадрат концентрації: c² = {c}².", "en": "Square of the concentration: c² = {c}²."},
+          {"ru": "Умножаем: v = k2 · c² = {substitution}.", "uk": "Множимо: v = k2 · c² = {substitution}.", "en": "Multiply: v = k2 · c² = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.equilibrium_constant",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "Константа равновесия показывает, во сколько раз равновесная концентрация продукта больше или меньше концентрации реагента: K = c_prod / c_reag.", "uk": "Константа рівноваги показує, у скільки разів рівноважна концентрація продукту більша або менша за концентрацію реагенту: K = c_prod / c_reag.", "en": "The equilibrium constant shows how many times the equilibrium concentration of the product is greater or smaller than that of the reactant: K = c_prod / c_reag."},
+        "why": {"ru": "В состоянии равновесия отношение равновесных концентраций продукта и реагента при данной температуре не зависит от того, с каких количеств начали — это и есть константа равновесия.", "uk": "У стані рівноваги відношення рівноважних концентрацій продукту й реагенту за даної температури не залежить від того, з яких кількостей почали — це і є константа рівноваги.", "en": "At equilibrium the ratio of the equilibrium concentrations of product and reactant at a given temperature does not depend on the starting amounts — that is the equilibrium constant."},
+        "dimension": {"ru": "Обе концентрации измеряются в одних единицах, поэтому K безразмерна — размерность «1».", "uk": "Обидві концентрації вимірюються в однакових одиницях, тому K безрозмірна — розмірність «1».", "en": "Both concentrations are in the same units, so K is dimensionless — dimension \"1\"."},
+        "reverse": {"ru": "Зная K и одну из концентраций, вторая находится обратным действием: c_prod = K·c_reag или c_reag = c_prod / K.", "uk": "Знаючи K і одну з концентрацій, друга знаходиться оберненою дією: c_prod = K·c_reag або c_reag = c_prod / K.", "en": "Given K and one concentration, the other is found by the inverse operation: c_prod = K·c_reag or c_reag = c_prod / K."}
+      },
+      "title": {"ru": "Константа равновесия", "uk": "Константа рівноваги", "en": "Equilibrium constant"},
+      "short": {"ru": "Константа равновесия: K = c_prod / c_reag.", "uk": "Константа рівноваги: K = c_prod / c_reag.", "en": "Equilibrium constant: K = c_prod / c_reag."},
+      "detailed": {
+        "what": {"ru": "Находим константу равновесия как отношение равновесной концентрации продукта к равновесной концентрации реагента: {result_symbol} = c_prod / c_reag.", "uk": "Знаходимо константу рівноваги як відношення рівноважної концентрації продукту до рівноважної концентрації реагенту: {result_symbol} = c_prod / c_reag.", "en": "Find the equilibrium constant as the ratio of the equilibrium product concentration to the equilibrium reactant concentration: {result_symbol} = c_prod / c_reag."},
+        "why": {"ru": "Если в равновесии продуктов больше, чем реагентов, K > 1 — равновесие сдвинуто вправо; если меньше — K < 1, оно сдвинуто влево.", "uk": "Якщо в рівновазі продуктів більше, ніж реагентів, K > 1 — рівновага зсунута вправо; якщо менше — K < 1, вона зсунута вліво.", "en": "If there are more products than reactants at equilibrium, K > 1 and the equilibrium lies to the right; if fewer, K < 1 and it lies to the left."},
+        "formula": "K = c_prod / c_reag",
+        "substitution": "{c_prod} / {c_reag} = {result_value}",
+        "result": {"ru": "Константа равновесия равна {result_value}.", "uk": "Константа рівноваги дорівнює {result_value}.", "en": "The equilibrium constant is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Константа равновесия — это отношение концентраций продукта и реагента в равновесии.", "uk": "Константа рівноваги — це відношення концентрацій продукту й реагенту в рівновазі.", "en": "The equilibrium constant is the ratio of product to reactant concentrations at equilibrium."},
+        "micro_steps": [
+          {"ru": "Равновесная концентрация продукта: c_prod = {c_prod}.", "uk": "Рівноважна концентрація продукту: c_prod = {c_prod}.", "en": "Equilibrium product concentration: c_prod = {c_prod}."},
+          {"ru": "Равновесная концентрация реагента: c_reag = {c_reag}.", "uk": "Рівноважна концентрація реагенту: c_reag = {c_reag}.", "en": "Equilibrium reactant concentration: c_reag = {c_reag}."},
+          {"ru": "Делим: K = c_prod / c_reag = {substitution}.", "uk": "Ділимо: K = c_prod / c_reag = {substitution}.", "en": "Divide: K = c_prod / c_reag = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.kp_from_kc",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "При изменении числа молей газов на единицу (Δn = 1) константы равновесия через давления и через концентрации связаны: Kp = Kc·R·T.", "uk": "При зміні числа молей газів на одиницю (Δn = 1) константи рівноваги через тиски й через концентрації пов'язані: Kp = Kc·R·T.", "en": "When the number of moles of gas changes by one (Δn = 1), the equilibrium constants in terms of pressures and concentrations are related: Kp = Kc·R·T."},
+        "why": {"ru": "Парциальное давление газа связано с его концентрацией уравнением состояния идеального газа p = c·R·T. Подстановка даёт множитель R·T на каждую единицу Δn; здесь Δn = 1.", "uk": "Парціальний тиск газу пов'язаний з його концентрацією рівнянням стану ідеального газу p = c·R·T. Підстановка дає множник R·T на кожну одиницю Δn; тут Δn = 1.", "en": "The partial pressure of a gas is related to its concentration by the ideal gas law p = c·R·T. Substitution gives a factor R·T per unit of Δn; here Δn = 1."},
+        "dimension": {"ru": "Kc безразмерна, R·T — энергия на моль (Дж/моль), поэтому Kp в этой записи имеет размерность энергии на моль.", "uk": "Kc безрозмірна, R·T — енергія на моль (Дж/моль), тому Kp у цьому записі має розмірність енергії на моль.", "en": "Kc is dimensionless, R·T is energy per mole (J/mol), so Kp in this form has the dimension of energy per mole."},
+        "reverse": {"ru": "Обратно: Kc = Kp / (R·T), T = Kp / (Kc·R).", "uk": "Обернено: Kc = Kp / (R·T), T = Kp / (Kc·R).", "en": "In reverse: Kc = Kp / (R·T), T = Kp / (Kc·R)."}
+      },
+      "title": {"ru": "Связь Kp и Kc (Δn = 1)", "uk": "Зв'язок Kp і Kc (Δn = 1)", "en": "Relation between Kp and Kc (Δn = 1)"},
+      "short": {"ru": "При Δn = 1: Kp = Kc·R·T.", "uk": "При Δn = 1: Kp = Kc·R·T.", "en": "For Δn = 1: Kp = Kc·R·T."},
+      "detailed": {
+        "what": {"ru": "Находим константу равновесия через давления по константе через концентрации: {result_symbol} = Kc · R · T.", "uk": "Знаходимо константу рівноваги через тиски за константою через концентрації: {result_symbol} = Kc · R · T.", "en": "Find the pressure-based equilibrium constant from the concentration-based one: {result_symbol} = Kc · R · T."},
+        "why": {"ru": "Для реакции с Δn = 1 каждое парциальное давление заменяется по p = c·R·T, поэтому Kp отличается от Kc множителем R·T.", "uk": "Для реакції з Δn = 1 кожен парціальний тиск замінюється за p = c·R·T, тому Kp відрізняється від Kc множником R·T.", "en": "For a reaction with Δn = 1 each partial pressure is replaced using p = c·R·T, so Kp differs from Kc by the factor R·T."},
+        "formula": "Kp = Kc * R * T",
+        "substitution": "{Kc} · {R} · {T} = {result_value}",
+        "result": {"ru": "Kp равна {result_value} Дж/моль (в единицах СИ — энергия на моль).", "uk": "Kp дорівнює {result_value} Дж/моль (в одиницях СІ — енергія на моль).", "en": "Kp is {result_value} J/mol (SI units — energy per mole)."}
+      },
+      "deep": {
+        "intro": {"ru": "Связь Kp и Kc выводится из связи давления и концентрации газа.", "uk": "Зв'язок Kp і Kc виводиться зі зв'язку тиску й концентрації газу.", "en": "The Kp–Kc relation comes from the relation between gas pressure and concentration."},
+        "micro_steps": [
+          {"ru": "Для газа p = c·R·T.", "uk": "Для газу p = c·R·T.", "en": "For a gas, p = c·R·T."},
+          {"ru": "При Δn = 1 отношение давлений отличается от отношения концентраций множителем R·T: Kp = Kc·R·T.", "uk": "При Δn = 1 відношення тисків відрізняється від відношення концентрацій множником R·T: Kp = Kc·R·T.", "en": "For Δn = 1 the pressure ratio differs from the concentration ratio by the factor R·T: Kp = Kc·R·T."},
+          {"ru": "Подставляем: Kp = {substitution}.", "uk": "Підставляємо: Kp = {substitution}.", "en": "Substitute: Kp = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.van_t_hoff",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "Уравнение Вант-Гоффа связывает константы равновесия при двух температурах: ln(K2/K1) = dH/R · (1/T1 − 1/T2), откуда K2 = K1 · exp(dH/R · (1/T1 − 1/T2)).", "uk": "Рівняння Вант-Гоффа пов'язує константи рівноваги за двох температур: ln(K2/K1) = dH/R · (1/T1 − 1/T2), звідки K2 = K1 · exp(dH/R · (1/T1 − 1/T2)).", "en": "The van 't Hoff equation relates equilibrium constants at two temperatures: ln(K2/K1) = dH/R · (1/T1 − 1/T2), hence K2 = K1 · exp(dH/R · (1/T1 − 1/T2))."},
+        "why": {"ru": "Энтальпия реакции dH показывает, сколько тепла поглощает реакция. Для эндотермической реакции (dH > 0) повышение температуры сдвигает равновесие вправо — K растёт.", "uk": "Ентальпія реакції dH показує, скільки тепла поглинає реакція. Для ендотермічної реакції (dH > 0) підвищення температури зсуває рівновагу вправо — K зростає.", "en": "The reaction enthalpy dH shows how much heat the reaction absorbs. For an endothermic reaction (dH > 0) a temperature rise shifts the equilibrium to the right — K increases."},
+        "dimension": {"ru": "dH/R — это температура (Дж/моль ÷ Дж/(моль·К) = К), разность 1/T1 − 1/T2 — 1/К; произведение безразмерно, как и должно быть под экспонентой.", "uk": "dH/R — це температура (Дж/моль ÷ Дж/(моль·К) = К), різниця 1/T1 − 1/T2 — 1/К; добуток безрозмірний, як і має бути під експонентою.", "en": "dH/R is a temperature (J/mol ÷ J/(mol·K) = K), the difference 1/T1 − 1/T2 is 1/K; the product is dimensionless, as the exponent must be."},
+        "reverse": {"ru": "Зная K1, K2 и температуры, находят энтальпию: dH = ln(K2/K1)·R / (1/T1 − 1/T2).", "uk": "Знаючи K1, K2 і температури, знаходять ентальпію: dH = ln(K2/K1)·R / (1/T1 − 1/T2).", "en": "Given K1, K2 and the temperatures, the enthalpy is dH = ln(K2/K1)·R / (1/T1 − 1/T2)."}
+      },
+      "title": {"ru": "Уравнение Вант-Гоффа", "uk": "Рівняння Вант-Гоффа", "en": "van 't Hoff equation"},
+      "short": {"ru": "K2 = K1 · exp(dH/R · (1/T1 − 1/T2)).", "uk": "K2 = K1 · exp(dH/R · (1/T1 − 1/T2)).", "en": "K2 = K1 · exp(dH/R · (1/T1 − 1/T2))."},
+      "detailed": {
+        "what": {"ru": "Находим константу равновесия при температуре T2 по константе при T1: {result_symbol} = K1 · exp(dH / R · (1 / T1 − 1 / T2)).", "uk": "Знаходимо константу рівноваги за температури T2 за константою при T1: {result_symbol} = K1 · exp(dH / R · (1 / T1 − 1 / T2)).", "en": "Find the equilibrium constant at T2 from the one at T1: {result_symbol} = K1 · exp(dH / R · (1 / T1 − 1 / T2))."},
+        "why": {"ru": "Сначала вычисляем показатель экспоненты dH/R·(1/T1 − 1/T2), затем умножаем K1 на exp этого числа.", "uk": "Спочатку обчислюємо показник експоненти dH/R·(1/T1 − 1/T2), потім множимо K1 на exp цього числа.", "en": "First compute the exponent dH/R·(1/T1 − 1/T2), then multiply K1 by exp of that number."},
+        "formula": "K2 = K1 * exp(dH / R * (1 / T1 - 1 / T2))",
+        "substitution": "{K1} · exp({dH} / {R} · (1 / {T1} − 1 / {T2})) = {result_value}",
+        "result": {"ru": "Константа равновесия при второй температуре равна {result_value}.", "uk": "Константа рівноваги за другої температури дорівнює {result_value}.", "en": "The equilibrium constant at the second temperature is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Уравнение Вант-Гоффа — это интегральная форма зависимости ln K от 1/T.", "uk": "Рівняння Вант-Гоффа — це інтегральна форма залежності ln K від 1/T.", "en": "The van 't Hoff equation is the integrated form of the dependence of ln K on 1/T."},
+        "micro_steps": [
+          {"ru": "ln(K2/K1) = dH/R · (1/T1 − 1/T2): чем больше разность обратных температур, тем сильнее меняется K.", "uk": "ln(K2/K1) = dH/R · (1/T1 − 1/T2): чим більша різниця обернених температур, тим сильніше змінюється K.", "en": "ln(K2/K1) = dH/R · (1/T1 − 1/T2): the larger the difference of inverse temperatures, the more K changes."},
+          {"ru": "Потенцируем: K2/K1 = exp(dH/R · (1/T1 − 1/T2)).", "uk": "Потенціюємо: K2/K1 = exp(dH/R · (1/T1 − 1/T2)).", "en": "Exponentiate: K2/K1 = exp(dH/R · (1/T1 − 1/T2))."},
+          {"ru": "Подставляем: K2 = {substitution}.", "uk": "Підставляємо: K2 = {substitution}.", "en": "Substitute: K2 = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.arrhenius",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "Уравнение Аррениуса: k = A·exp(−Ea/(R·T)). Чем выше температура и чем меньше энергия активации, тем больше константа скорости.", "uk": "Рівняння Арреніуса: k = A·exp(−Ea/(R·T)). Чим вища температура й чим менша енергія активації, тим більша константа швидкості.", "en": "The Arrhenius equation: k = A·exp(−Ea/(R·T)). The higher the temperature and the lower the activation energy, the larger the rate constant."},
+        "why": {"ru": "Реакция идёт, только если столкнувшиеся молекулы имеют энергию не меньше Ea. Доля таких молекул по распределению Больцмана равна exp(−Ea/(R·T)), а A — предэкспоненциальный множитель (число попыток).", "uk": "Реакція йде, лише якщо молекули, що зіткнулися, мають енергію не меншу за Ea. Частка таких молекул за розподілом Больцмана дорівнює exp(−Ea/(R·T)), а A — передекспоненційний множник (кількість спроб).", "en": "The reaction proceeds only if the colliding molecules have energy at least Ea. The fraction of such molecules, by the Boltzmann distribution, is exp(−Ea/(R·T)), and A is the pre-exponential factor (number of attempts)."},
+        "dimension": {"ru": "Ea/(R·T) безразмерно: Дж/моль ÷ (Дж/(моль·К)·К). Экспонента безразмерна, поэтому k имеет ту же размерность, что и A, — 1/с.", "uk": "Ea/(R·T) безрозмірне: Дж/моль ÷ (Дж/(моль·К)·К). Експонента безрозмірна, тому k має ту саму розмірність, що й A, — 1/с.", "en": "Ea/(R·T) is dimensionless: J/mol ÷ (J/(mol·K)·K). The exponential is dimensionless, so k has the same dimension as A — 1/s."},
+        "reverse": {"ru": "По измеренной константе k находят энергию активации: Ea = −R·T·ln(k/A).", "uk": "За виміряною константою k знаходять енергію активації: Ea = −R·T·ln(k/A).", "en": "From the measured constant k the activation energy is Ea = −R·T·ln(k/A)."}
+      },
+      "title": {"ru": "Уравнение Аррениуса", "uk": "Рівняння Арреніуса", "en": "Arrhenius equation"},
+      "short": {"ru": "k = A·exp(−Ea/(R·T)).", "uk": "k = A·exp(−Ea/(R·T)).", "en": "k = A·exp(−Ea/(R·T))."},
+      "detailed": {
+        "what": {"ru": "Находим константу скорости по уравнению Аррениуса: {result_symbol} = A · exp(−Ea / (R · T)).", "uk": "Знаходимо константу швидкості за рівнянням Арреніуса: {result_symbol} = A · exp(−Ea / (R · T)).", "en": "Find the rate constant from the Arrhenius equation: {result_symbol} = A · exp(−Ea / (R · T))."},
+        "why": {"ru": "В показатель экспоненты подставляем −Ea/(R·T): это доля активных молекул. Умножаем на предэкспоненциальный множитель A — получаем константу скорости.", "uk": "У показник експоненти підставляємо −Ea/(R·T): це частка активних молекул. Множимо на передекспоненційний множник A — отримуємо константу швидкості.", "en": "Put −Ea/(R·T) in the exponent: this is the fraction of active molecules. Multiply by the pre-exponential factor A to get the rate constant."},
+        "formula": "k = A * exp(-Ea / (R * T))",
+        "substitution": "{A} · exp(−{Ea} / ({R} · {T})) = {result_value}",
+        "result": {"ru": "Константа скорости равна {result_value} (в единицах СИ — 1/с).", "uk": "Константа швидкості дорівнює {result_value} (в одиницях СІ — 1/с).", "en": "The rate constant is {result_value} (SI units — 1/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Экспонента в законе Аррениуса — это доля молекул, энергия которых достаточна для реакции.", "uk": "Експонента в законі Арреніуса — це частка молекул, енергія яких достатня для реакції.", "en": "The exponential in the Arrhenius law is the fraction of molecules whose energy is sufficient for reaction."},
+        "micro_steps": [
+          {"ru": "Энергия активации: Ea = {Ea} Дж/моль.", "uk": "Енергія активації: Ea = {Ea} Дж/моль.", "en": "Activation energy: Ea = {Ea} J/mol."},
+          {"ru": "Показатель: −Ea/(R·T) — безразмерная доля.", "uk": "Показник: −Ea/(R·T) — безрозмірна частка.", "en": "Exponent: −Ea/(R·T) — a dimensionless fraction."},
+          {"ru": "Умножаем A на exp(показатель) = {substitution}.", "uk": "Множимо A на exp(показник) = {substitution}.", "en": "Multiply A by exp(exponent) = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.kinetics.half_life_first_order",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "angles": {
+        "plain": {"ru": "Период полупревращения реакции первого порядка: t_half = ln(2)/k. Он не зависит от начальной концентрации.", "uk": "Період напівперетворення реакції першого порядку: t_half = ln(2)/k. Він не залежить від початкової концентрації.", "en": "The half-life of a first-order reaction: t_half = ln(2)/k. It does not depend on the initial concentration."},
+        "why": {"ru": "Для реакции первого порядка c(t) = c₀·e^(−k·t). Половина вещества останется, когда e^(−k·t) = 1/2, откуда k·t = ln 2.", "uk": "Для реакції першого порядку c(t) = c₀·e^(−k·t). Половина речовини залишиться, коли e^(−k·t) = 1/2, звідки k·t = ln 2.", "en": "For a first-order reaction c(t) = c₀·e^(−k·t). Half of the substance remains when e^(−k·t) = 1/2, hence k·t = ln 2."},
+        "dimension": {"ru": "ln 2 — безразмерное число, k — 1/с, значит t_half — время в секундах.", "uk": "ln 2 — безрозмірне число, k — 1/с, отже t_half — час у секундах.", "en": "ln 2 is a dimensionless number, k is 1/s, so t_half is a time in seconds."},
+        "reverse": {"ru": "Зная период полупревращения, находят константу скорости: k = ln 2 / t_half.", "uk": "Знаючи період напівперетворення, знаходять константу швидкості: k = ln 2 / t_half.", "en": "Given the half-life, the rate constant is k = ln 2 / t_half."}
+      },
+      "title": {"ru": "Период полупревращения (первый порядок)", "uk": "Період напівперетворення (перший порядок)", "en": "Half-life (first order)"},
+      "short": {"ru": "t_half = ln 2 / k.", "uk": "t_half = ln 2 / k.", "en": "t_half = ln 2 / k."},
+      "detailed": {
+        "what": {"ru": "Находим период полупревращения реакции первого порядка по константе скорости: {result_symbol} = ln(2) / k.", "uk": "Знаходимо період напівперетворення реакції першого порядку за константою швидкості: {result_symbol} = ln(2) / k.", "en": "Find the half-life of a first-order reaction from the rate constant: {result_symbol} = ln(2) / k."},
+        "why": {"ru": "Константа скорости k — доля вещества, превращающаяся за 1 с. Натуральный логарифм двойки показывает, сколько «времён жизни» 1/k нужно, чтобы осталась половина.", "uk": "Константа швидкості k — частка речовини, що перетворюється за 1 с. Натуральний логарифм двійки показує, скільки «часів життя» 1/k потрібно, щоб залишилася половина.", "en": "The rate constant k is the fraction reacting per second. The natural logarithm of two shows how many lifetimes 1/k it takes for half to remain."},
+        "formula": "t_half = ln(2) / k",
+        "substitution": "ln(2) / {k} = {result_value}",
+        "result": {"ru": "Период полупревращения равен {result_value} с (в единицах СИ).", "uk": "Період напівперетворення дорівнює {result_value} с (в одиницях СІ).", "en": "The half-life is {result_value} s (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Период полупревращения — время, за которое концентрация уменьшается вдвое.", "uk": "Період напівперетворення — час, за який концентрація зменшується вдвічі.", "en": "The half-life is the time it takes for the concentration to halve."},
+        "micro_steps": [
+          {"ru": "Кинетический закон первого порядка: c(t) = c₀·e^(−k·t).", "uk": "Кінетичний закон першого порядку: c(t) = c₀·e^(−k·t).", "en": "First-order rate law: c(t) = c₀·e^(−k·t)."},
+          {"ru": "Условие c = c₀/2 даёт e^(−k·t) = 1/2, то есть k·t = ln 2.", "uk": "Умова c = c₀/2 дає e^(−k·t) = 1/2, тобто k·t = ln 2.", "en": "The condition c = c₀/2 gives e^(−k·t) = 1/2, that is k·t = ln 2."},
+          {"ru": "Подставляем: t_half = {substitution}.", "uk": "Підставляємо: t_half = {substitution}.", "en": "Substitute: t_half = {substitution}."}
+        ]
+      }
+    }
+  ]
+}

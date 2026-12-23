@@ -1,0 +1,200 @@
+{
+  "package_id": "chemistry.chemical_thermodynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_thermodynamics",
+  "source": "LUMEN chemistry wave 13",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.chemical_thermodynamics.reaction_enthalpy",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энтальпия реакции через энтальпии образования",
+      "description": "Энтальпия реакции равна суммарной энтальпии образования продуктов минус суммарная энтальпия образования реагентов: dH = dH_prod - dH_reag.",
+      "inputs": [
+        {"symbol": "dH_prod", "type": "scalar", "dimension": "energy", "description": "Суммарная энтальпия образования продуктов"},
+        {"symbol": "dH_reag", "type": "scalar", "dimension": "energy", "description": "Суммарная энтальпия образования реагентов"}
+      ],
+      "outputs": [
+        {"symbol": "dH", "type": "scalar", "dimension": "energy", "description": "Энтальпия реакции"}
+      ],
+      "expression": "dH = dH_prod - dH_reag",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["dH_prod = dH + dH_reag", "dH_reag = dH_prod - dH"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.reaction_enthalpy",
+      "explanation_data": {"formula": "dH = dH_prod - dH_reag"},
+      "golden_examples": [
+        {"name": "dH_prod = −393500 Дж, dH_reag = −110500 Дж → dH = −283000 Дж", "inputs": {"dH_prod": -393500, "dH_reag": -110500}, "expected": {"dH": -283000}},
+        {"name": "dH_prod = −571600 Дж, dH_reag = −393500 Дж → dH = −178100 Дж", "inputs": {"dH_prod": -571600, "dH_reag": -393500}, "expected": {"dH": -178100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.hess_law",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Закон Гесса",
+      "description": "Если реакция представлена как сумма двух стадий, её энтальпия равна сумме энтальпий стадий: dH = dH1 + dH2.",
+      "inputs": [
+        {"symbol": "dH1", "type": "scalar", "dimension": "energy", "description": "Энтальпия первой стадии"},
+        {"symbol": "dH2", "type": "scalar", "dimension": "energy", "description": "Энтальпия второй стадии"}
+      ],
+      "outputs": [
+        {"symbol": "dH", "type": "scalar", "dimension": "energy", "description": "Энтальпия суммарной реакции"}
+      ],
+      "expression": "dH = dH1 + dH2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["dH1 = dH - dH2", "dH2 = dH - dH1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.hess_law",
+      "explanation_data": {"formula": "dH = dH1 + dH2"},
+      "golden_examples": [
+        {"name": "dH1 = −393500 Дж, dH2 = −285800 Дж → dH = −679300 Дж", "inputs": {"dH1": -393500, "dH2": -285800}, "expected": {"dH": -679300}},
+        {"name": "dH1 = −110500 Дж, dH2 = −566000 Дж → dH = −676500 Дж", "inputs": {"dH1": -110500, "dH2": -566000}, "expected": {"dH": -676500}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.entropy_reaction",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энтропия реакции через энтропии веществ",
+      "description": "Энтропия реакции равна суммарной энтропии продуктов минус суммарная энтропия реагентов: dS = S_prod - S_reag.",
+      "inputs": [
+        {"symbol": "S_prod", "type": "scalar", "dimension": "energy/temperature", "description": "Суммарная энтропия продуктов"},
+        {"symbol": "S_reag", "type": "scalar", "dimension": "energy/temperature", "description": "Суммарная энтропия реагентов"}
+      ],
+      "outputs": [
+        {"symbol": "dS", "type": "scalar", "dimension": "energy/temperature", "description": "Энтропия реакции"}
+      ],
+      "expression": "dS = S_prod - S_reag",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["S_prod = dS + S_reag", "S_reag = S_prod - dS"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.entropy_reaction",
+      "explanation_data": {"formula": "dS = S_prod - S_reag"},
+      "golden_examples": [
+        {"name": "S_prod = 213800 Дж/К, S_reag = 197700 Дж/К → dS = 16100 Дж/К", "inputs": {"S_prod": 213800, "S_reag": 197700}, "expected": {"dS": 16100}},
+        {"name": "S_prod = 188800 Дж/К, S_reag = 130700 Дж/К → dS = 58100 Дж/К", "inputs": {"S_prod": 188800, "S_reag": 130700}, "expected": {"dS": 58100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.gibbs_energy",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергия Гиббса реакции",
+      "description": "Энергия Гиббса равна энтальпии реакции минус произведение температуры на энтропию реакции: dG = dH - T * dS.",
+      "inputs": [
+        {"symbol": "dH", "type": "scalar", "dimension": "energy", "description": "Энтальпия реакции"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"},
+        {"symbol": "dS", "type": "scalar", "dimension": "energy/temperature", "description": "Энтропия реакции"}
+      ],
+      "outputs": [
+        {"symbol": "dG", "type": "scalar", "dimension": "energy", "description": "Энергия Гиббса реакции"}
+      ],
+      "expression": "dG = dH - T * dS",
+      "preconditions": ["T > 0"],
+      "constraints": ["dS != 0", "T != 0"],
+      "inverse_forms": ["dH = dG + T * dS", "T = (dH - dG) / dS", "dS = (dH - dG) / T"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.gibbs_energy",
+      "explanation_data": {"formula": "dG = dH - T * dS"},
+      "golden_examples": [
+        {"name": "dH = −393500 Дж, T = 300 К, dS = −3 Дж/К → dG = −392600 Дж", "inputs": {"dH": -393500, "T": 300, "dS": -3}, "expected": {"dG": -392600}},
+        {"name": "dH = 178000 Дж, T = 500 К, dS = 160 Дж/К → dG = 98000 Дж", "inputs": {"dH": 178000, "T": 500, "dS": 160}, "expected": {"dG": 98000}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.gibbs_equilibrium",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Связь энергии Гиббса и константы равновесия",
+      "description": "Стандартная энергия Гиббса реакции связана с константой равновесия: dG = -R * T * ln(K).",
+      "inputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"},
+        {"symbol": "K", "type": "scalar", "dimension": "1", "description": "Константа равновесия"}
+      ],
+      "outputs": [
+        {"symbol": "dG", "type": "scalar", "dimension": "energy/amount", "description": "Энергия Гиббса реакции (на 1 моль)"}
+      ],
+      "expression": "dG = -R * T * ln(K)",
+      "preconditions": ["R > 0", "T > 0", "K > 0"],
+      "constraints": ["R != 0", "T != 0", "K != 1"],
+      "inverse_forms": ["R = -dG / (T * ln(K))", "T = -dG / (R * ln(K))", "K = exp(-dG / (R * T))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.gibbs_equilibrium",
+      "explanation_data": {"formula": "dG = -R * T * ln(K)"},
+      "golden_examples": [
+        {"name": "R = 8,314 Дж/(моль·К), T = 298 К, K = 10 → dG ≈ −5704,82 Дж/моль", "inputs": {"R": 8.314, "T": 298, "K": 10}, "expected": {"dG": -5704.8203540194445}},
+        {"name": "R = 8,314 Дж/(моль·К), T = 500 К, K = 100 → dG ≈ −19143,69 Дж/моль", "inputs": {"R": 8.314, "T": 500, "K": 100}, "expected": {"dG": -19143.692463152496}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.equilibrium_temperature",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Температура равновесия",
+      "description": "Температура, при которой энергия Гиббса реакции равна нулю: T = dH / dS.",
+      "inputs": [
+        {"symbol": "dH", "type": "scalar", "dimension": "energy", "description": "Энтальпия реакции"},
+        {"symbol": "dS", "type": "scalar", "dimension": "energy/temperature", "description": "Энтропия реакции"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура равновесия"}
+      ],
+      "expression": "T = dH / dS",
+      "preconditions": ["dH > 0", "dS > 0"],
+      "constraints": ["dS != 0"],
+      "inverse_forms": ["dH = T * dS", "dS = dH / T"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.chemical_thermodynamics.equilibrium_temperature",
+      "explanation_data": {"formula": "T = dH / dS"},
+      "golden_examples": [
+        {"name": "dH = 178000 Дж, dS = 160 Дж/К → T = 1112,5 К", "inputs": {"dH": 178000, "dS": 160}, "expected": {"T": 1112.5}},
+        {"name": "dH = 95000 Дж, dS = 250 Дж/К → T = 380 К", "inputs": {"dH": 95000, "dS": 250}, "expected": {"T": 380}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

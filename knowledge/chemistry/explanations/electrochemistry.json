@@ -53,6 +53,90 @@
           { "ru": "Значит, n = q/(z·F) = I·t/(z·F). Подставляем: {substitution}.", "uk": "Отже, n = q/(z·F) = I·t/(z·F). Підставляємо: {substitution}.", "en": "So n = q/(z·F) = I·t/(z·F). Substitute: {substitution}." }
         ]
       }
+    },
+    {
+      "key": "chemistry.electrochemistry.emf_cell",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "angles": {
+        "plain": {"ru": "ЭДС гальванического элемента равна разности потенциалов катода (восстановление) и анода (окисление): E = E_k − E_a.", "uk": "ЕРС гальванічного елемента дорівнює різниці потенціалів катода (відновлення) й анода (окиснення): E = E_k − E_a.", "en": "The EMF of a galvanic cell is the difference between the cathode (reduction) and anode (oxidation) potentials: E = E_k − E_a."},
+        "why": {"ru": "Электроны идут от электрода с меньшим потенциалом (анод) к электроду с большим (катод). Разность потенциалов — движущая сила, ЭДС; для самопроизвольной работы она положительна.", "uk": "Електрони йдуть від електрода з меншим потенціалом (анод) до електрода з більшим (катод). Різниця потенціалів — рушійна сила, ЕРС; для самовільної роботи вона додатна.", "en": "Electrons flow from the electrode with the lower potential (anode) to the one with the higher potential (cathode). The potential difference is the driving force, the EMF; it is positive for spontaneous operation."},
+        "dimension": {"ru": "Оба потенциала в вольтах (В), разность — тоже вольты.", "uk": "Обидва потенціали у вольтах (В), різниця — теж вольти.", "en": "Both potentials are in volts (V), so the difference is in volts too."},
+        "reverse": {"ru": "Зная ЭДС и потенциал анода, находим потенциал катода: E_k = E + E_a.", "uk": "Знаючи ЕРС і потенціал анода, знаходимо потенціал катода: E_k = E + E_a.", "en": "Given the EMF and the anode potential, find the cathode potential: E_k = E + E_a."}
+      },
+      "title": {"ru": "ЭДС гальванического элемента", "uk": "ЕРС гальванічного елемента", "en": "EMF of a galvanic cell"},
+      "short": {"ru": "E = E_k − E_a.", "uk": "E = E_k − E_a.", "en": "E = E_k − E_a."},
+      "detailed": {
+        "what": {"ru": "Находим ЭДС гальванического элемента как разность потенциалов катода и анода: {result_symbol} = E_k − E_a.", "uk": "Знаходимо ЕРС гальванічного елемента як різницю потенціалів катода й анода: {result_symbol} = E_k − E_a.", "en": "Find the EMF of the galvanic cell as the difference of cathode and anode potentials: {result_symbol} = E_k − E_a."},
+        "why": {"ru": "Катод — электрод с большим потенциалом, анод — с меньшим. Вычитая потенциал анода из потенциала катода, получаем положительную ЭДС.", "uk": "Катод — електрод із більшим потенціалом, анод — із меншим. Віднімаючи потенціал анода від потенціалу катода, отримуємо додатну ЕРС.", "en": "The cathode is the electrode with the higher potential, the anode with the lower one. Subtracting the anode potential from the cathode potential gives a positive EMF."},
+        "formula": "E = E_k - E_a",
+        "substitution": "{E_k} − ({E_a}) = {result_value}",
+        "result": {"ru": "ЭДС элемента равна {result_value} В (в единицах СИ).", "uk": "ЕРС елемента дорівнює {result_value} В (в одиницях СІ).", "en": "The cell EMF is {result_value} V (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "ЭДС — разность электродных потенциалов катода и анода.", "uk": "ЕРС — різниця електродних потенціалів катода й анода.", "en": "EMF is the difference of the cathode and anode electrode potentials."},
+        "micro_steps": [
+          {"ru": "Потенциал катода: E_k = {E_k} В.", "uk": "Потенціал катода: E_k = {E_k} В.", "en": "Cathode potential: E_k = {E_k} V."},
+          {"ru": "Потенциал анода: E_a = {E_a} В.", "uk": "Потенціал анода: E_a = {E_a} В.", "en": "Anode potential: E_a = {E_a} V."},
+          {"ru": "Вычитаем: E = {substitution}.", "uk": "Віднімаємо: E = {substitution}.", "en": "Subtract: E = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.electrochemistry.nernst_equation",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "angles": {
+        "plain": {"ru": "Уравнение Нернста: E = E0 − R·T/(z·F)·ln Q. Оно поправляет стандартный потенциал на реальные концентрации (давления).", "uk": "Рівняння Нернста: E = E0 − R·T/(z·F)·ln Q. Воно виправляє стандартний потенціал на реальні концентрації (тиски).", "en": "The Nernst equation: E = E0 − R·T/(z·F)·ln Q. It corrects the standard potential for the actual concentrations (pressures)."},
+        "why": {"ru": "Если продуктов больше, чем в стандартном состоянии (Q > 1), потенциал уменьшается; если меньше (Q < 1) — растёт. Множитель R·T/(z·F) переводит логарифм отношения в вольты.", "uk": "Якщо продуктів більше, ніж у стандартному стані (Q > 1), потенціал зменшується; якщо менше (Q < 1) — зростає. Множник R·T/(z·F) переводить логарифм відношення у вольти.", "en": "If products exceed the standard state (Q > 1), the potential decreases; if fewer (Q < 1), it increases. The factor R·T/(z·F) converts the logarithm of the ratio into volts."},
+        "dimension": {"ru": "R·T — Дж/моль, z·F — Кл/моль, отношение — В; ln Q безразмерен, значит и поправка, и E — вольты.", "uk": "R·T — Дж/моль, z·F — Кл/моль, відношення — В; ln Q безрозмірний, отже і поправка, і E — вольти.", "en": "R·T is J/mol, z·F is C/mol, the ratio is V; ln Q is dimensionless, so both the correction and E are in volts."},
+        "reverse": {"ru": "По измеренному E находят Q: Q = exp((E0 − E)·z·F/(R·T)).", "uk": "За виміряним E знаходять Q: Q = exp((E0 − E)·z·F/(R·T)).", "en": "From the measured E one finds Q: Q = exp((E0 − E)·z·F/(R·T))."}
+      },
+      "title": {"ru": "Уравнение Нернста", "uk": "Рівняння Нернста", "en": "Nernst equation"},
+      "short": {"ru": "E = E0 − R·T/(z·F)·ln Q.", "uk": "E = E0 − R·T/(z·F)·ln Q.", "en": "E = E0 − R·T/(z·F)·ln Q."},
+      "detailed": {
+        "what": {"ru": "Находим электродный потенциал по уравнению Нернста: {result_symbol} = E0 − R · T / (z · F) · ln(Q).", "uk": "Знаходимо електродний потенціал за рівнянням Нернста: {result_symbol} = E0 − R · T / (z · F) · ln(Q).", "en": "Find the electrode potential from the Nernst equation: {result_symbol} = E0 − R · T / (z · F) · ln(Q)."},
+        "why": {"ru": "Сначала считаем множитель R·T/(z·F), умножаем на ln Q и вычитаем из стандартного потенциала E0.", "uk": "Спочатку рахуємо множник R·T/(z·F), множимо на ln Q і віднімаємо від стандартного потенціалу E0.", "en": "First compute the factor R·T/(z·F), multiply by ln Q, and subtract from the standard potential E0."},
+        "formula": "E = E0 - R * T / (z * F) * ln(Q)",
+        "substitution": "{E0} − {R} · {T} / ({z} · {F}) · ln({Q}) = {result_value}",
+        "result": {"ru": "Электродный потенциал равен {result_value} В (в единицах СИ).", "uk": "Електродний потенціал дорівнює {result_value} В (в одиницях СІ).", "en": "The electrode potential is {result_value} V (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Уравнение Нернста показывает, как концентрации сдвигают электродный потенциал от стандартного значения.", "uk": "Рівняння Нернста показує, як концентрації зсувають електродний потенціал від стандартного значення.", "en": "The Nernst equation shows how concentrations shift the electrode potential away from the standard value."},
+        "micro_steps": [
+          {"ru": "Стандартный потенциал: E0 = {E0} В.", "uk": "Стандартний потенціал: E0 = {E0} В.", "en": "Standard potential: E0 = {E0} V."},
+          {"ru": "Множитель R·T/(z·F) переводит ln Q в вольты.", "uk": "Множник R·T/(z·F) переводить ln Q у вольти.", "en": "The factor R·T/(z·F) converts ln Q into volts."},
+          {"ru": "Вычитаем поправку: E = {substitution}.", "uk": "Віднімаємо поправку: E = {substitution}.", "en": "Subtract the correction: E = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.electrochemistry.current_efficiency",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "angles": {
+        "plain": {"ru": "Выход по току (по массе) — доля практически полученного вещества от теоретически рассчитанного: eta = m_pract / m_theor.", "uk": "Вихід за струмом (за масою) — частка практично отриманої речовини від теоретично розрахованої: eta = m_pract / m_theor.", "en": "Current (mass) efficiency is the fraction of the practically obtained substance relative to the theoretical one: eta = m_pract / m_theor."},
+        "why": {"ru": "Часть электричества расходуется на побочные процессы (разложение воды, другие ионы), поэтому реально выделяется меньше вещества, чем следует из закона Фарадея.", "uk": "Частина електрики витрачається на побічні процеси (розклад води, інші йони), тому реально виділяється менше речовини, ніж випливає із закону Фарадея.", "en": "Part of the electricity goes to side processes (water decomposition, other ions), so less substance is actually deposited than Faraday's law predicts."},
+        "dimension": {"ru": "Обе массы в килограммах, отношение безразмерно; обычно выражают в процентах (eta·100 %).", "uk": "Обидві маси в кілограмах, відношення безрозмірне; зазвичай виражають у відсотках (eta·100 %).", "en": "Both masses are in kilograms, so the ratio is dimensionless; it is usually given as a percentage (eta·100 %)."},
+        "reverse": {"ru": "Зная eta и теоретическую массу, находим практическую: m_pract = eta·m_theor.", "uk": "Знаючи eta й теоретичну масу, знаходимо практичну: m_pract = eta·m_theor.", "en": "Given eta and the theoretical mass, find the practical one: m_pract = eta·m_theor."}
+      },
+      "title": {"ru": "Выход по току", "uk": "Вихід за струмом", "en": "Current efficiency"},
+      "short": {"ru": "eta = m_pract / m_theor.", "uk": "eta = m_pract / m_theor.", "en": "eta = m_pract / m_theor."},
+      "detailed": {
+        "what": {"ru": "Находим выход по току как отношение практической массы к теоретической: {result_symbol} = m_pract / m_theor.", "uk": "Знаходимо вихід за струмом як відношення практичної маси до теоретичної: {result_symbol} = m_pract / m_theor.", "en": "Find the current efficiency as the ratio of practical to theoretical mass: {result_symbol} = m_pract / m_theor."},
+        "why": {"ru": "Теоретическую массу считают по закону Фарадея, практическую — взвешивают. Их отношение показывает долю полезно использованного тока.", "uk": "Теоретичну масу рахують за законом Фарадея, практичну — зважують. Їхнє відношення показує частку корисно використаного струму.", "en": "The theoretical mass comes from Faraday's law, the practical one is weighed. Their ratio shows the fraction of useful current."},
+        "formula": "eta = m_pract / m_theor",
+        "substitution": "{m_pract} / {m_theor} = {result_value}",
+        "result": {"ru": "Выход по току равен {result_value} (доля единицы).", "uk": "Вихід за струмом дорівнює {result_value} (частка одиниці).", "en": "The current efficiency is {result_value} (a fraction of one)."}
+      },
+      "deep": {
+        "intro": {"ru": "Выход по току сравнивает реальный результат электролиза с идеальным.", "uk": "Вихід за струмом порівнює реальний результат електролізу з ідеальним.", "en": "Current efficiency compares the real electrolysis result with the ideal one."},
+        "micro_steps": [
+          {"ru": "Теоретическая масса по закону Фарадея: m_theor = {m_theor}.", "uk": "Теоретична маса за законом Фарадея: m_theor = {m_theor}.", "en": "Theoretical mass by Faraday's law: m_theor = {m_theor}."},
+          {"ru": "Практически полученная масса: m_pract = {m_pract}.", "uk": "Практично отримана маса: m_pract = {m_pract}.", "en": "Practically obtained mass: m_pract = {m_pract}."},
+          {"ru": "Делим: eta = {substitution}.", "uk": "Ділимо: eta = {substitution}.", "en": "Divide: eta = {substitution}."}
+        ]
+      }
     }
   ]
 }

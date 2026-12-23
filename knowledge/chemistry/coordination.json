@@ -1,0 +1,107 @@
+{
+  "package_id": "chemistry.coordination",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "coordination",
+  "source": "LUMEN chemistry wave 13",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.coordination.complex_charge",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "coordination",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Заряд комплексного иона",
+      "description": "Заряд комплексного иона равен степени окисления комплексообразователя плюс суммарный заряд лигандов: q = z + n * q_lig.",
+      "inputs": [
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Степень окисления комплексообразователя"},
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Число лигандов"},
+        {"symbol": "q_lig", "type": "scalar", "dimension": "1", "description": "Заряд одного лиганда"}
+      ],
+      "outputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "1", "description": "Заряд комплексного иона"}
+      ],
+      "expression": "q = z + n * q_lig",
+      "preconditions": ["n > 0"],
+      "constraints": ["q_lig != 0", "n != 0"],
+      "inverse_forms": ["z = q - n * q_lig", "n = (q - z) / q_lig", "q_lig = (q - z) / n"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.coordination.complex_charge",
+      "explanation_data": {"formula": "q = z + n * q_lig"},
+      "golden_examples": [
+        {"name": "z = +3, n = 6, q_lig = −1 → q = −3", "inputs": {"z": 3, "n": 6, "q_lig": -1}, "expected": {"q": -3}},
+        {"name": "z = +2, n = 4, q_lig = −1 → q = −2", "inputs": {"z": 2, "n": 4, "q_lig": -1}, "expected": {"q": -2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.coordination.coordination_number",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "coordination",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Координационное число",
+      "description": "Координационное число равно числу лигандов, умноженному на их дентатность: cn = n_lig * dent.",
+      "inputs": [
+        {"symbol": "n_lig", "type": "scalar", "dimension": "1", "description": "Число лигандов"},
+        {"symbol": "dent", "type": "scalar", "dimension": "1", "description": "Дентатность лиганда (число донорных атомов)"}
+      ],
+      "outputs": [
+        {"symbol": "cn", "type": "scalar", "dimension": "1", "description": "Координационное число"}
+      ],
+      "expression": "cn = n_lig * dent",
+      "preconditions": ["n_lig > 0", "dent > 0"],
+      "constraints": ["n_lig != 0", "dent != 0"],
+      "inverse_forms": ["n_lig = cn / dent", "dent = cn / n_lig"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.coordination.coordination_number",
+      "explanation_data": {"formula": "cn = n_lig * dent"},
+      "golden_examples": [
+        {"name": "n_lig = 4, dent = 1 → cn = 4", "inputs": {"n_lig": 4, "dent": 1}, "expected": {"cn": 4}},
+        {"name": "n_lig = 3, dent = 2 (три бидентатных лиганда) → cn = 6", "inputs": {"n_lig": 3, "dent": 2}, "expected": {"cn": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.coordination.instability_constant",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "coordination",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Константа нестойкости комплекса состава 1:1",
+      "description": "Для распада комплекса состава 1:1 (ML ⇌ M + L) константа нестойкости равна K = c_M * c_L / c_complex и выражается в единицах концентрации.",
+      "inputs": [
+        {"symbol": "c_M", "type": "scalar", "dimension": "amount/length^3", "description": "Равновесная концентрация комплексообразователя"},
+        {"symbol": "c_L", "type": "scalar", "dimension": "amount/length^3", "description": "Равновесная концентрация лиганда"},
+        {"symbol": "c_complex", "type": "scalar", "dimension": "amount/length^3", "description": "Равновесная концентрация комплексного иона"}
+      ],
+      "outputs": [
+        {"symbol": "K", "type": "scalar", "dimension": "amount/length^3", "description": "Константа нестойкости (в единицах концентрации)"}
+      ],
+      "expression": "K = c_M * c_L / c_complex",
+      "preconditions": ["c_M > 0", "c_L > 0", "c_complex > 0"],
+      "constraints": ["c_complex != 0", "c_M != 0", "c_L != 0", "K != 0"],
+      "inverse_forms": ["c_M = K * c_complex / c_L", "c_L = K * c_complex / c_M", "c_complex = c_M * c_L / K"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.coordination.instability_constant",
+      "explanation_data": {"formula": "K = c_M * c_L / c_complex"},
+      "golden_examples": [
+        {"name": "c_M = 10 моль/м³, c_L = 20 моль/м³, c_complex = 200 моль/м³ → K = 1 моль/м³", "inputs": {"c_M": 10, "c_L": 20, "c_complex": 200}, "expected": {"K": 1}},
+        {"name": "c_M = 5 моль/м³, c_L = 10 моль/м³, c_complex = 100 моль/м³ → K = 0,5 моль/м³", "inputs": {"c_M": 5, "c_L": 10, "c_complex": 100}, "expected": {"K": 0.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "package_id": "chemistry.explanations.analytical_chemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "analytical_chemistry",
+  "source": "LUMEN chemistry explanations wave 13",
+  "templates": [
+    {
+      "key": "chemistry.analytical_chemistry.titration_concentration",
+      "domain": "chemistry",
+      "topic": "analytical_chemistry",
+      "angles": {
+        "plain": {"ru": "В точке эквивалентности количество эквивалентов титранта равно количеству эквивалентов определяемого вещества: c_t·V_t·z_t = c_a·V_a·z_a, откуда c_a = c_t·V_t·z_t/(V_a·z_a).", "uk": "У точці еквівалентності кількість еквівалентів титранту дорівнює кількості еквівалентів визначуваної речовини: c_t·V_t·z_t = c_a·V_a·z_a, звідки c_a = c_t·V_t·z_t/(V_a·z_a).", "en": "At the equivalence point the amount of equivalents of titrant equals that of the analyte: c_t·V_t·z_t = c_a·V_a·z_a, hence c_a = c_t·V_t·z_t/(V_a·z_a)."},
+        "why": {"ru": "Вещества реагируют в определённом отношении с учётом числа эквивалентов z. Когда они прореагировали полностью, приравниваем произведения c·V·z.", "uk": "Речовини реагують у певному відношенні з урахуванням числа еквівалентів z. Коли вони прореагували повністю, прирівнюємо добутки c·V·z.", "en": "Substances react in a fixed ratio taking into account the number of equivalents z. When they have reacted completely, the products c·V·z are equal."},
+        "dimension": {"ru": "c·V — количество вещества (моль), z безразмерен; слева и справа моли. После деления на V_a·z_a остаётся концентрация (моль/м³ или моль/л).", "uk": "c·V — кількість речовини (моль), z безрозмірний; ліворуч і праворуч молі. Після ділення на V_a·z_a залишається концентрація (моль/м³ або моль/л).", "en": "c·V is an amount of substance (mol), z is dimensionless; both sides are in moles. After dividing by V_a·z_a the result is a concentration (mol/m³ or mol/L)."},
+        "reverse": {"ru": "Зная c_a, можно найти объём титранта: V_t = c_a·V_a·z_a/(c_t·z_t).", "uk": "Знаючи c_a, можна знайти об'єм титранту: V_t = c_a·V_a·z_a/(c_t·z_t).", "en": "Given c_a, the titrant volume is V_t = c_a·V_a·z_a/(c_t·z_t)."}
+      },
+      "title": {"ru": "Концентрация по данным титрования", "uk": "Концентрація за даними титрування", "en": "Concentration from titration data"},
+      "short": {"ru": "c_a = c_t·V_t·z_t / (V_a·z_a).", "uk": "c_a = c_t·V_t·z_t / (V_a·z_a).", "en": "c_a = c_t·V_t·z_t / (V_a·z_a)."},
+      "detailed": {
+        "what": {"ru": "Находим молярную концентрацию определяемого вещества по закону эквивалентов: {result_symbol} = c_t · V_t · z_t / (V_a · z_a).", "uk": "Знаходимо молярну концентрацію визначуваної речовини за законом еквівалентів: {result_symbol} = c_t · V_t · z_t / (V_a · z_a).", "en": "Find the molar concentration of the analyte using the law of equivalents: {result_symbol} = c_t · V_t · z_t / (V_a · z_a)."},
+        "why": {"ru": "Число эквивалентов титранта c_t·V_t·z_t равно числу эквивалентов аналита c_a·V_a·z_a. Делим на объём аналита и его фактор эквивалентности — получаем c_a.", "uk": "Число еквівалентів титранту c_t·V_t·z_t дорівнює числу еквівалентів аналіту c_a·V_a·z_a. Ділимо на об'єм аналіту та його фактор еквівалентності — отримуємо c_a.", "en": "The equivalents of titrant c_t·V_t·z_t equal the equivalents of analyte c_a·V_a·z_a. Dividing by the analyte volume and its equivalence factor gives c_a."},
+        "formula": "c_a = c_t * V_t * z_t / (V_a * z_a)",
+        "substitution": "{c_t} · {V_t} · {z_t} / ({V_a} · {z_a}) = {result_value}",
+        "result": {"ru": "Концентрация определяемого вещества равна {result_value} моль/м³ (в единицах СИ).", "uk": "Концентрація визначуваної речовини дорівнює {result_value} моль/м³ (в одиницях СІ).", "en": "The analyte concentration is {result_value} mol/m³ (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Титрование сводится к равенству количеств эквивалентов в момент эквивалентности.", "uk": "Титрування зводиться до рівності кількостей еквівалентів у момент еквівалентності.", "en": "Titration reduces to equality of equivalent amounts at the equivalence point."},
+        "micro_steps": [
+          {"ru": "Эквиваленты титранта: c_t·V_t·z_t.", "uk": "Еквіваленти титранту: c_t·V_t·z_t.", "en": "Equivalents of titrant: c_t·V_t·z_t."},
+          {"ru": "Эквиваленты аналита: c_a·V_a·z_a. Приравниваем.", "uk": "Еквіваленти аналіту: c_a·V_a·z_a. Прирівнюємо.", "en": "Equivalents of analyte: c_a·V_a·z_a. Equate them."},
+          {"ru": "Выражаем c_a: {substitution}.", "uk": "Виражаємо c_a: {substitution}.", "en": "Solve for c_a: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.analytical_chemistry.analyte_mass",
+      "domain": "chemistry",
+      "topic": "analytical_chemistry",
+      "angles": {
+        "plain": {"ru": "Масса вещества по нормальности: m = N·V·M/z.", "uk": "Маса речовини за нормальністю: m = N·V·M/z.", "en": "Mass of a substance from normality: m = N·V·M/z."},
+        "why": {"ru": "Нормальность N — число эквивалентов в единице объёма. Умножив на объём V, получаем число эквивалентов; один эквивалент весит M/z, значит m = N·V·M/z.", "uk": "Нормальність N — число еквівалентів в одиниці об'єму. Помноживши на об'єм V, отримуємо число еквівалентів; один еквівалент важить M/z, отже m = N·V·M/z.", "en": "Normality N is the number of equivalents per unit volume. Multiplying by volume V gives the number of equivalents; one equivalent weighs M/z, so m = N·V·M/z."},
+        "dimension": {"ru": "N·V — моль, M — кг/моль, деление на безразмерный z даёт кг.", "uk": "N·V — моль, M — кг/моль, ділення на безрозмірний z дає кг.", "en": "N·V is mol, M is kg/mol, dividing by the dimensionless z gives kg."},
+        "reverse": {"ru": "По известной массе находят нормальность: N = m·z/(V·M).", "uk": "За відомою масою знаходять нормальність: N = m·z/(V·M).", "en": "From the known mass one finds the normality: N = m·z/(V·M)."}
+      },
+      "title": {"ru": "Масса вещества по нормальности", "uk": "Маса речовини за нормальністю", "en": "Mass from normality"},
+      "short": {"ru": "m = N·V·M / z.", "uk": "m = N·V·M / z.", "en": "m = N·V·M / z."},
+      "detailed": {
+        "what": {"ru": "Находим массу определяемого вещества через нормальность, объём и молярную массу: {result_symbol} = N · V · M / z.", "uk": "Знаходимо масу визначуваної речовини через нормальність, об'єм і молярну масу: {result_symbol} = N · V · M / z.", "en": "Find the analyte mass from normality, volume and molar mass: {result_symbol} = N · V · M / z."},
+        "why": {"ru": "Нормальность показывает, сколько эквивалентов в 1 м³. Умножаем на объём — получаем эквиваленты; умножаем на массу одного эквивалента M/z — получаем массу.", "uk": "Нормальність показує, скільки еквівалентів у 1 м³. Множимо на об'єм — отримуємо еквіваленти; множимо на масу одного еквівалента M/z — отримуємо масу.", "en": "Normality shows how many equivalents are in 1 m³. Multiply by the volume to get equivalents; multiply by the mass of one equivalent M/z to get the mass."},
+        "formula": "m = N * V * M / z",
+        "substitution": "{N} · {V} · {M} / {z} = {result_value}",
+        "result": {"ru": "Масса вещества равна {result_value} кг (в единицах СИ).", "uk": "Маса речовини дорівнює {result_value} кг (в одиницях СІ).", "en": "The mass of the substance is {result_value} kg (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Закон эквивалентов позволяет перейти от объёма и нормальности раствора к массе вещества.", "uk": "Закон еквівалентів дозволяє перейти від об'єму й нормальності розчину до маси речовини.", "en": "The law of equivalents lets us go from the volume and normality of a solution to the mass of substance."},
+        "micro_steps": [
+          {"ru": "Число эквивалентов: N·V.", "uk": "Число еквівалентів: N·V.", "en": "Number of equivalents: N·V."},
+          {"ru": "Масса одного эквивалента: M/z.", "uk": "Маса одного еквівалента: M/z.", "en": "Mass of one equivalent: M/z."},
+          {"ru": "Перемножаем: m = {substitution}.", "uk": "Перемножуємо: m = {substitution}.", "en": "Multiply: m = {substitution}."}
+        ]
+      }
+    }
+  ]
+}

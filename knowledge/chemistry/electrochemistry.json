@@ -74,6 +74,110 @@
       "status": "verified",
       "source": "LUMEN chemistry wave 5B",
       "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.electrochemistry.emf_cell",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "ЭДС гальванического элемента",
+      "description": "ЭДС равна разности электродных потенциалов катода и анода: E = E_k - E_a.",
+      "inputs": [
+        {"symbol": "E_k", "type": "scalar", "dimension": "voltage", "description": "Электродный потенциал катода"},
+        {"symbol": "E_a", "type": "scalar", "dimension": "voltage", "description": "Электродный потенциал анода"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "voltage", "description": "ЭДС гальванического элемента"}
+      ],
+      "expression": "E = E_k - E_a",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": ["E_k = E + E_a", "E_a = E_k - E"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.electrochemistry.emf_cell",
+      "explanation_data": {"formula": "E = E_k - E_a"},
+      "golden_examples": [
+        {"name": "E_k = 0,34 В, E_a = −0,76 В → E = 1,1 В", "inputs": {"E_k": 0.34, "E_a": -0.76}, "expected": {"E": 1.1}},
+        {"name": "E_k = 0,8 В, E_a = 0,34 В → E = 0,46 В", "inputs": {"E_k": 0.8, "E_a": 0.34}, "expected": {"E": 0.46}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.electrochemistry.nernst_equation",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Уравнение Нернста",
+      "description": "Электродный потенциал при заданных условиях: E = E0 - R * T / (z * F) * ln(Q), где Q — отношение концентраций (давлений) продуктов к реагентам.",
+      "inputs": [
+        {"symbol": "E0", "type": "scalar", "dimension": "voltage", "description": "Стандартный электродный потенциал"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Число электронов в полуреакции"},
+        {"symbol": "F", "type": "scalar", "dimension": "current*time/amount", "description": "Постоянная Фарадея"},
+        {"symbol": "Q", "type": "scalar", "dimension": "1", "description": "Отношение концентраций (давлений) продуктов к реагентам"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "voltage", "description": "Электродный потенциал"}
+      ],
+      "expression": "E = E0 - R * T / (z * F) * ln(Q)",
+      "preconditions": ["R > 0", "T > 0", "z > 0", "F > 0", "Q > 0"],
+      "constraints": ["R != 0", "T != 0", "z != 0", "F != 0", "Q != 1", "E0 != E"],
+      "inverse_forms": [
+        "E0 = E + R * T / (z * F) * ln(Q)",
+        "R = (E0 - E) * z * F / (T * ln(Q))",
+        "T = (E0 - E) * z * F / (R * ln(Q))",
+        "z = R * T * ln(Q) / ((E0 - E) * F)",
+        "F = R * T * ln(Q) / ((E0 - E) * z)",
+        "Q = exp((E0 - E) * z * F / (R * T))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.electrochemistry.nernst_equation",
+      "explanation_data": {"formula": "E = E0 - R * T / (z * F) * ln(Q)"},
+      "golden_examples": [
+        {"name": "E0 = 1,1 В, R = 8,314, T = 298 К, z = 2, F = 96500 Кл/моль, Q = 0,01 → E ≈ 1,159 В", "inputs": {"E0": 1.1, "R": 8.314, "T": 298, "z": 2, "F": 96500, "Q": 0.01}, "expected": {"E": 1.159117309368077}},
+        {"name": "E0 = 0,8 В, R = 8,314, T = 310 К, z = 1, F = 96500 Кл/моль, Q = 10 → E ≈ 0,7385 В", "inputs": {"E0": 0.8, "R": 8.314, "T": 310, "z": 1, "F": 96500, "Q": 10}, "expected": {"E": 0.7385021278385775}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.electrochemistry.current_efficiency",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Выход по току",
+      "description": "Выход по току равен отношению практически полученной массы к теоретической: eta = m_pract / m_theor.",
+      "inputs": [
+        {"symbol": "m_pract", "type": "scalar", "dimension": "mass", "description": "Практически полученная масса"},
+        {"symbol": "m_theor", "type": "scalar", "dimension": "mass", "description": "Теоретически рассчитанная масса"}
+      ],
+      "outputs": [
+        {"symbol": "eta", "type": "scalar", "dimension": "1", "description": "Выход по току (доля)"}
+      ],
+      "expression": "eta = m_pract / m_theor",
+      "preconditions": ["m_pract > 0", "m_theor > 0"],
+      "constraints": ["m_theor != 0", "m_pract != 0"],
+      "inverse_forms": ["m_pract = eta * m_theor", "m_theor = m_pract / eta"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.electrochemistry.current_efficiency",
+      "explanation_data": {"formula": "eta = m_pract / m_theor"},
+      "golden_examples": [
+        {"name": "m_pract = 0,9 г, m_theor = 1,0 г → eta = 0,9", "inputs": {"m_pract": 0.9, "m_theor": 1.0}, "expected": {"eta": 0.9}},
+        {"name": "m_pract = 0,24 г, m_theor = 0,3 г → eta = 0,8", "inputs": {"m_pract": 0.24, "m_theor": 0.3}, "expected": {"eta": 0.8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
     }
   ]
 }

@@ -39,7 +39,7 @@ const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 34] = [
+const TOPIC_ORDER: [&str; 38] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
@@ -74,6 +74,10 @@ const TOPIC_ORDER: [&str; 34] = [
     "redox",
     "periodic_law",
     "chemical_bond",
+    "kinetics",
+    "chemical_thermodynamics",
+    "analytical_chemistry",
+    "coordination",
 ];
 
 #[derive(Debug, Default)]
@@ -288,6 +292,26 @@ fn topic_label(topic: &str) -> JsonValue {
             "ru": "Химическая связь",
             "uk": "Хімічний зв'язок",
             "en": "Chemical bonding"
+        }),
+        "kinetics" => json!({
+            "ru": "Кинетика и равновесие",
+            "uk": "Кінетика та рівновага",
+            "en": "Kinetics and equilibrium"
+        }),
+        "chemical_thermodynamics" => json!({
+            "ru": "Химическая термодинамика",
+            "uk": "Хімічна термодинаміка",
+            "en": "Chemical thermodynamics"
+        }),
+        "analytical_chemistry" => json!({
+            "ru": "Аналитическая химия",
+            "uk": "Аналітична хімія",
+            "en": "Analytical chemistry"
+        }),
+        "coordination" => json!({
+            "ru": "Комплексные соединения",
+            "uk": "Комплексні сполуки",
+            "en": "Coordination compounds"
         }),
         "equations" => json!({"ru": "Уравнения", "uk": "Рівняння", "en": "Equations"}),
         "systems" => json!({
@@ -1542,14 +1566,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 55);
+        assert_eq!(packages.len(), 59);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 457);
+        assert_eq!(total, 479);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

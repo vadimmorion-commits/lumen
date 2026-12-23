@@ -1,0 +1,90 @@
+{
+  "package_id": "chemistry.analytical_chemistry",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "analytical_chemistry",
+  "source": "LUMEN chemistry wave 13",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.analytical_chemistry.titration_concentration",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "analytical_chemistry",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Концентрация раствора по данным титрования",
+      "description": "Закон эквивалентов при титровании: c_a * V_a * z_a = c_t * V_t * z_t, откуда c_a = c_t * V_t * z_t / (V_a * z_a).",
+      "inputs": [
+        {"symbol": "c_t", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация титранта"},
+        {"symbol": "V_t", "type": "scalar", "dimension": "length^3", "description": "Объём раствора титранта"},
+        {"symbol": "z_t", "type": "scalar", "dimension": "1", "description": "Фактор эквивалентности титранта"},
+        {"symbol": "V_a", "type": "scalar", "dimension": "length^3", "description": "Объём титруемого раствора"},
+        {"symbol": "z_a", "type": "scalar", "dimension": "1", "description": "Фактор эквивалентности определяемого вещества"}
+      ],
+      "outputs": [
+        {"symbol": "c_a", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация определяемого вещества"}
+      ],
+      "expression": "c_a = c_t * V_t * z_t / (V_a * z_a)",
+      "preconditions": ["c_t > 0", "V_t > 0", "z_t > 0", "V_a > 0", "z_a > 0"],
+      "constraints": ["V_a != 0", "z_a != 0", "c_t != 0", "V_t != 0", "z_t != 0", "c_a != 0"],
+      "inverse_forms": [
+        "c_t = c_a * V_a * z_a / (V_t * z_t)",
+        "V_t = c_a * V_a * z_a / (c_t * z_t)",
+        "z_t = c_a * V_a * z_a / (c_t * V_t)",
+        "V_a = c_t * V_t * z_t / (c_a * z_a)",
+        "z_a = c_t * V_t * z_t / (c_a * V_a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.analytical_chemistry.titration_concentration",
+      "explanation_data": {"formula": "c_a = c_t * V_t * z_t / (V_a * z_a)"},
+      "golden_examples": [
+        {"name": "c_t = 100 моль/м³, V_t = 0,02 л, z_t = 1, V_a = 0,025 л, z_a = 1 → c_a = 80 моль/м³", "inputs": {"c_t": 100, "V_t": 0.02, "z_t": 1, "V_a": 0.025, "z_a": 1}, "expected": {"c_a": 80}},
+        {"name": "c_t = 200 моль/м³, V_t = 0,01 л, z_t = 1, V_a = 0,02 л, z_a = 2 → c_a = 50 моль/м³", "inputs": {"c_t": 200, "V_t": 0.01, "z_t": 1, "V_a": 0.02, "z_a": 2}, "expected": {"c_a": 50}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.analytical_chemistry.analyte_mass",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "analytical_chemistry",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Масса определяемого вещества по нормальности и объёму",
+      "description": "Через закон эквивалентов масса вещества равна m = N * V * M / z, где N — молярная концентрация эквивалента (нормальность).",
+      "inputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "amount/length^3", "description": "Молярная концентрация эквивалента (нормальность)"},
+        {"symbol": "V", "type": "scalar", "dimension": "length^3", "description": "Объём раствора"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса определяемого вещества"},
+        {"symbol": "z", "type": "scalar", "dimension": "1", "description": "Фактор эквивалентности (заряд иона, число электронов)"}
+      ],
+      "outputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса определяемого вещества"}
+      ],
+      "expression": "m = N * V * M / z",
+      "preconditions": ["N > 0", "V > 0", "M > 0", "z > 0"],
+      "constraints": ["z != 0", "N != 0", "V != 0", "M != 0", "m != 0"],
+      "inverse_forms": [
+        "N = m * z / (V * M)",
+        "V = m * z / (N * M)",
+        "M = m * z / (N * V)",
+        "z = N * V * M / m"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.analytical_chemistry.analyte_mass",
+      "explanation_data": {"formula": "m = N * V * M / z"},
+      "golden_examples": [
+        {"name": "N = 500 моль/м³, V = 0,002 л, M = 0,04 кг/моль, z = 1 → m = 0,04 кг", "inputs": {"N": 500, "V": 0.002, "M": 0.04, "z": 1}, "expected": {"m": 0.04}},
+        {"name": "N = 200 моль/м³, V = 0,005 л, M = 0,098 кг/моль, z = 2 → m = 0,049 кг", "inputs": {"N": 200, "V": 0.005, "M": 0.098, "z": 2}, "expected": {"m": 0.049}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

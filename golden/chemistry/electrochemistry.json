@@ -41,6 +41,48 @@
       "model": {"problem_id": "golden-chem-electro-faraday-amount-3", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "n", "value": 1, "unit": "mol"}, {"symbol": "t", "value": 96500, "unit": "s"}, {"symbol": "z", "value": 2}, {"symbol": "F", "value": 96500, "unit": "C/mol"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
       "expected_status": "verified", "expected_answers": [{"I": "2"}],
       "required_rule_ids": ["chemistry.electrochemistry.faraday_amount"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.emf_cell.1",
+      "description": "ЭДС гальванического элемента: E_k = 0,34 В, E_a = −0,76 В → E = 1,1 В",
+      "model": {"problem_id": "golden-chem-electro-emf-cell-1", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "E_k", "value": 0.34, "unit": "V"}, {"symbol": "E_a", "value": -0.76, "unit": "V"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "1.1"}],
+      "required_rule_ids": ["chemistry.electrochemistry.emf_cell"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.emf_cell.2",
+      "description": "ЭДС гальванического элемента: E_k = 0,8 В, E_a = 0,34 В → E = 0,46 В",
+      "model": {"problem_id": "golden-chem-electro-emf-cell-2", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "E_k", "value": 0.8, "unit": "V"}, {"symbol": "E_a", "value": 0.34, "unit": "V"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "0.46"}],
+      "required_rule_ids": ["chemistry.electrochemistry.emf_cell"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.nernst_equation.1",
+      "description": "Уравнение Нернста: E0 = 1,1 В, R = 8,314, T = 298 К, z = 2, F = 96500 Кл/моль, Q = 0,01 → E ≈ 1,159 В",
+      "model": {"problem_id": "golden-chem-electro-nernst-1", "domain": "chemistry", "topic": "electrochemistry", "level": "university", "language": "ru", "knowns": [{"symbol": "E0", "value": 1.1, "unit": "V"}, {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 298, "unit": "K"}, {"symbol": "z", "value": 2}, {"symbol": "F", "value": 96500, "unit": "C/mol"}, {"symbol": "Q", "value": 0.01}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "1.159117309368077"}],
+      "required_rule_ids": ["chemistry.electrochemistry.nernst_equation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.nernst_equation.2",
+      "description": "Уравнение Нернста: E0 = 0,8 В, R = 8,314, T = 310 К, z = 1, F = 96500 Кл/моль, Q = 10 → E ≈ 0,7385 В",
+      "model": {"problem_id": "golden-chem-electro-nernst-2", "domain": "chemistry", "topic": "electrochemistry", "level": "university", "language": "ru", "knowns": [{"symbol": "E0", "value": 0.8, "unit": "V"}, {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}, {"symbol": "T", "value": 310, "unit": "K"}, {"symbol": "z", "value": 1}, {"symbol": "F", "value": 96500, "unit": "C/mol"}, {"symbol": "Q", "value": 10}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "0.7385021278385775"}],
+      "required_rule_ids": ["chemistry.electrochemistry.nernst_equation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.current_efficiency.1",
+      "description": "Выход по току: m_pract = 0,9 кг, m_theor = 1,0 кг → eta = 0,9",
+      "model": {"problem_id": "golden-chem-electro-current-efficiency-1", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "m_pract", "value": 0.9, "unit": "kg"}, {"symbol": "m_theor", "value": 1.0, "unit": "kg"}], "unknowns": [{"symbol": "eta"}], "equations": [], "requested_outputs": ["eta"]},
+      "expected_status": "verified", "expected_answers": [{"eta": "0.9"}],
+      "required_rule_ids": ["chemistry.electrochemistry.current_efficiency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.electro.current_efficiency.2",
+      "description": "Выход по току: m_pract = 0,24 кг, m_theor = 0,3 кг → eta = 0,8",
+      "model": {"problem_id": "golden-chem-electro-current-efficiency-2", "domain": "chemistry", "topic": "electrochemistry", "level": "school", "language": "ru", "knowns": [{"symbol": "m_pract", "value": 0.24, "unit": "kg"}, {"symbol": "m_theor", "value": 0.3, "unit": "kg"}], "unknowns": [{"symbol": "eta"}], "equations": [], "requested_outputs": ["eta"]},
+      "expected_status": "verified", "expected_answers": [{"eta": "0.8"}],
+      "required_rule_ids": ["chemistry.electrochemistry.current_efficiency"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
     }
   ]
 }

@@ -1,0 +1,398 @@
+{
+  "cases": [
+    {
+      "id": "chem.kinetics.reaction_rate.1",
+      "description": "Средняя скорость: dc = 10 моль/м³, dt = 20 с → v = 0,5 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-reaction-rate-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dc", "value": 10, "unit": "mol/m^3"},
+          {"symbol": "dt", "value": 20, "unit": "s"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "0.5"}],
+      "required_rule_ids": ["chemistry.kinetics.reaction_rate"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.reaction_rate.2",
+      "description": "Средняя скорость: dc = 40 моль/м³, dt = 50 с → v = 0,8 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-reaction-rate-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dc", "value": 40, "unit": "mol/m^3"},
+          {"symbol": "dt", "value": 50, "unit": "s"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "0.8"}],
+      "required_rule_ids": ["chemistry.kinetics.reaction_rate"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.rate_first_order.1",
+      "description": "Реакция первого порядка: k = 0,02 с⁻¹, c = 0,5 моль/м³ → v = 0,01 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-rate-first-order-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.02, "unit": "1/s"},
+          {"symbol": "c", "value": 0.5, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "0.01"}],
+      "required_rule_ids": ["chemistry.kinetics.rate_first_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.rate_first_order.2",
+      "description": "Реакция первого порядка: k = 0,05 с⁻¹, c = 2 моль/м³ → v = 0,1 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-rate-first-order-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.05, "unit": "1/s"},
+          {"symbol": "c", "value": 2, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "0.1"}],
+      "required_rule_ids": ["chemistry.kinetics.rate_first_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.rate_second_order.1",
+      "description": "Реакция второго порядка: k2 = 0,5 м³/(моль·с), c = 2 моль/м³ → v = 2 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-rate-second-order-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k2", "value": 0.5, "unit": "m^3/(mol*s)"},
+          {"symbol": "c", "value": 2, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "2"}],
+      "required_rule_ids": ["chemistry.kinetics.rate_second_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.rate_second_order.2",
+      "description": "Реакция второго порядка: k2 = 0,1 м³/(моль·с), c = 0,5 моль/м³ → v = 0,025 моль/(м³·с)",
+      "model": {
+        "problem_id": "golden-chem-kinetics-rate-second-order-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k2", "value": 0.1, "unit": "m^3/(mol*s)"},
+          {"symbol": "c", "value": 0.5, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "0.025"}],
+      "required_rule_ids": ["chemistry.kinetics.rate_second_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.equilibrium_constant.1",
+      "description": "Константа равновесия: c_prod = 20 моль/м³, c_reag = 10 моль/м³ → K = 2",
+      "model": {
+        "problem_id": "golden-chem-kinetics-equilibrium-constant-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_prod", "value": 20, "unit": "mol/m^3"},
+          {"symbol": "c_reag", "value": 10, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K": "2"}],
+      "required_rule_ids": ["chemistry.kinetics.equilibrium_constant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.equilibrium_constant.2",
+      "description": "Константа равновесия: c_prod = 5 моль/м³, c_reag = 25 моль/м³ → K = 0,2",
+      "model": {
+        "problem_id": "golden-chem-kinetics-equilibrium-constant-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_prod", "value": 5, "unit": "mol/m^3"},
+          {"symbol": "c_reag", "value": 25, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K": "0.2"}],
+      "required_rule_ids": ["chemistry.kinetics.equilibrium_constant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.kp_from_kc.1",
+      "description": "Связь Kp и Kc (Δn = 1): Kc = 0,5, R = 8,314 Дж/(моль·К), T = 300 К → Kp = 1247,1 Дж/моль",
+      "model": {
+        "problem_id": "golden-chem-kinetics-kp-from-kc-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Kc", "value": 0.5},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "Kp"}],
+        "equations": [],
+        "requested_outputs": ["Kp"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Kp": "1247.1"}],
+      "required_rule_ids": ["chemistry.kinetics.kp_from_kc"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.kp_from_kc.2",
+      "description": "Связь Kp и Kc (Δn = 1): Kc = 0,2, R = 8,314 Дж/(моль·К), T = 298 К → Kp = 495,5144 Дж/моль",
+      "model": {
+        "problem_id": "golden-chem-kinetics-kp-from-kc-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "Kc", "value": 0.2},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 298, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "Kp"}],
+        "equations": [],
+        "requested_outputs": ["Kp"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"Kp": "495.5144"}],
+      "required_rule_ids": ["chemistry.kinetics.kp_from_kc"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.van_t_hoff.1",
+      "description": "Вант-Гофф: K1 = 1, dH = 50000 Дж/моль, R = 8,314, T1 = 300 К, T2 = 310 К → K2 ≈ 1,909",
+      "model": {
+        "problem_id": "golden-chem-kinetics-van-t-hoff-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "K1", "value": 1},
+          {"symbol": "dH", "value": 50000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T1", "value": 300, "unit": "K"},
+          {"symbol": "T2", "value": 310, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "K2"}],
+        "equations": [],
+        "requested_outputs": ["K2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K2": "1.909156545112441"}],
+      "required_rule_ids": ["chemistry.kinetics.van_t_hoff"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.van_t_hoff.2",
+      "description": "Вант-Гофф: K1 = 2, dH = 20000 Дж/моль, R = 8,314, T1 = 400 К, T2 = 350 К → K2 ≈ 0,847",
+      "model": {
+        "problem_id": "golden-chem-kinetics-van-t-hoff-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "K1", "value": 2},
+          {"symbol": "dH", "value": 20000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T1", "value": 400, "unit": "K"},
+          {"symbol": "T2", "value": 350, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "K2"}],
+        "equations": [],
+        "requested_outputs": ["K2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K2": "0.8470556599814358"}],
+      "required_rule_ids": ["chemistry.kinetics.van_t_hoff"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.arrhenius.1",
+      "description": "Аррениус: A = 10¹³ с⁻¹, Ea = 100000 Дж/моль, T = 300 К → k ≈ 3,871·10⁻⁵ с⁻¹",
+      "model": {
+        "problem_id": "golden-chem-kinetics-arrhenius-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "A", "value": 10000000000000, "unit": "1/s"},
+          {"symbol": "Ea", "value": 100000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "k"}],
+        "equations": [],
+        "requested_outputs": ["k"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"k": "0.00003871011634885102"}],
+      "required_rule_ids": ["chemistry.kinetics.arrhenius"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.arrhenius.2",
+      "description": "Аррениус: A = 10¹⁰ с⁻¹, Ea = 50000 Дж/моль, T = 500 К → k ≈ 59751,3 с⁻¹",
+      "model": {
+        "problem_id": "golden-chem-kinetics-arrhenius-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "A", "value": 10000000000, "unit": "1/s"},
+          {"symbol": "Ea", "value": 50000, "unit": "J/mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 500, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "k"}],
+        "equations": [],
+        "requested_outputs": ["k"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"k": "59751.297852941294"}],
+      "required_rule_ids": ["chemistry.kinetics.arrhenius"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.half_life_first_order.1",
+      "description": "Период полупревращения: k = ln 2 с⁻¹ → t_half = 1 с",
+      "model": {
+        "problem_id": "golden-chem-kinetics-half-life-1",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.6931471805599453, "unit": "1/s"}
+        ],
+        "unknowns": [{"symbol": "t_half"}],
+        "equations": [],
+        "requested_outputs": ["t_half"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"t_half": "1"}],
+      "required_rule_ids": ["chemistry.kinetics.half_life_first_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.kinetics.half_life_first_order.2",
+      "description": "Период полупревращения: k = 0,005 с⁻¹ → t_half ≈ 138,63 с",
+      "model": {
+        "problem_id": "golden-chem-kinetics-half-life-2",
+        "domain": "chemistry",
+        "topic": "kinetics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 0.005, "unit": "1/s"}
+        ],
+        "unknowns": [{"symbol": "t_half"}],
+        "equations": [],
+        "requested_outputs": ["t_half"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"t_half": "138.62943611198907"}],
+      "required_rule_ids": ["chemistry.kinetics.half_life_first_order"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

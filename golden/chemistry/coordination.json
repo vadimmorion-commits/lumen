@@ -1,0 +1,152 @@
+{
+  "cases": [
+    {
+      "id": "chem.coordination.complex_charge.1",
+      "description": "Заряд комплекса: z = +3, n = 6, q_lig = −1 → q = −3",
+      "model": {
+        "problem_id": "golden-chem-coordination-complex-charge-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "z", "value": 3},
+          {"symbol": "n", "value": 6},
+          {"symbol": "q_lig", "value": -1}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"q": "-3"}],
+      "required_rule_ids": ["chemistry.coordination.complex_charge"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.coordination.complex_charge.2",
+      "description": "Заряд комплекса: z = +2, n = 4, q_lig = −1 → q = −2",
+      "model": {
+        "problem_id": "golden-chem-coordination-complex-charge-2",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "z", "value": 2},
+          {"symbol": "n", "value": 4},
+          {"symbol": "q_lig", "value": -1}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"q": "-2"}],
+      "required_rule_ids": ["chemistry.coordination.complex_charge"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.coordination.coordination_number.1",
+      "description": "Координационное число: n_lig = 4, dent = 1 → cn = 4",
+      "model": {
+        "problem_id": "golden-chem-coordination-number-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n_lig", "value": 4},
+          {"symbol": "dent", "value": 1}
+        ],
+        "unknowns": [{"symbol": "cn"}],
+        "equations": [],
+        "requested_outputs": ["cn"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"cn": "4"}],
+      "required_rule_ids": ["chemistry.coordination.coordination_number"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.coordination.coordination_number.2",
+      "description": "Координационное число: n_lig = 3 (бидентатные лиганды), dent = 2 → cn = 6",
+      "model": {
+        "problem_id": "golden-chem-coordination-number-2",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n_lig", "value": 3},
+          {"symbol": "dent", "value": 2}
+        ],
+        "unknowns": [{"symbol": "cn"}],
+        "equations": [],
+        "requested_outputs": ["cn"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"cn": "6"}],
+      "required_rule_ids": ["chemistry.coordination.coordination_number"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.coordination.instability_constant.1",
+      "description": "Константа нестойкости: c_M = 10, c_L = 20, c_complex = 200 моль/м³ → K = 1 моль/м³",
+      "model": {
+        "problem_id": "golden-chem-coordination-instability-constant-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_M", "value": 10, "unit": "mol/m^3"},
+          {"symbol": "c_L", "value": 20, "unit": "mol/m^3"},
+          {"symbol": "c_complex", "value": 200, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K": "1"}],
+      "required_rule_ids": ["chemistry.coordination.instability_constant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.coordination.instability_constant.2",
+      "description": "Константа нестойкости: c_M = 5, c_L = 10, c_complex = 100 моль/м³ → K = 0,5 моль/м³",
+      "model": {
+        "problem_id": "golden-chem-coordination-instability-constant-2",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_M", "value": 5, "unit": "mol/m^3"},
+          {"symbol": "c_L", "value": 10, "unit": "mol/m^3"},
+          {"symbol": "c_complex", "value": 100, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"K": "0.5"}],
+      "required_rule_ids": ["chemistry.coordination.instability_constant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

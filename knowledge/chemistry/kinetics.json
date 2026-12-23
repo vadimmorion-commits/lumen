@@ -1,0 +1,276 @@
+{
+  "package_id": "chemistry.kinetics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "kinetics",
+  "source": "LUMEN chemistry wave 13",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "chemistry.kinetics.reaction_rate",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Средняя скорость химической реакции",
+      "description": "Средняя скорость реакции равна изменению концентрации вещества за промежуток времени: v = dc / dt.",
+      "inputs": [
+        {"symbol": "dc", "type": "scalar", "dimension": "amount/length^3", "description": "Изменение концентрации вещества"},
+        {"symbol": "dt", "type": "scalar", "dimension": "time", "description": "Промежуток времени"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "amount/(length^3*time)", "description": "Средняя скорость реакции"}
+      ],
+      "expression": "v = dc / dt",
+      "preconditions": ["dc > 0", "dt > 0"],
+      "constraints": ["dt != 0"],
+      "inverse_forms": ["dc = v * dt", "dt = dc / v"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.reaction_rate",
+      "explanation_data": {"formula": "v = dc / dt"},
+      "golden_examples": [
+        {"name": "dc = 10 моль/м³, dt = 20 с → v = 0,5 моль/(м³·с)", "inputs": {"dc": 10, "dt": 20}, "expected": {"v": 0.5}},
+        {"name": "dc = 40 моль/м³, dt = 50 с → v = 0,8 моль/(м³·с)", "inputs": {"dc": 40, "dt": 50}, "expected": {"v": 0.8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.rate_first_order",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Скорость реакции первого порядка",
+      "description": "Для реакции первого порядка скорость прямо пропорциональна концентрации реагента: v = k * c.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1/time", "description": "Константа скорости реакции первого порядка"},
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация реагента"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "amount/(length^3*time)", "description": "Скорость реакции"}
+      ],
+      "expression": "v = k * c",
+      "preconditions": ["k > 0", "c > 0"],
+      "constraints": ["k != 0", "c != 0"],
+      "inverse_forms": ["k = v / c", "c = v / k"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.rate_first_order",
+      "explanation_data": {"formula": "v = k * c"},
+      "golden_examples": [
+        {"name": "k = 0,02 с⁻¹, c = 0,5 моль/м³ → v = 0,01 моль/(м³·с)", "inputs": {"k": 0.02, "c": 0.5}, "expected": {"v": 0.01}},
+        {"name": "k = 0,05 с⁻¹, c = 2 моль/м³ → v = 0,1 моль/(м³·с)", "inputs": {"k": 0.05, "c": 2}, "expected": {"v": 0.1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.rate_second_order",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Скорость реакции второго порядка",
+      "description": "Для реакции второго порядка скорость пропорциональна квадрату концентрации реагента: v = k2 * c ^ 2.",
+      "inputs": [
+        {"symbol": "k2", "type": "scalar", "dimension": "length^3/(amount*time)", "description": "Константа скорости реакции второго порядка"},
+        {"symbol": "c", "type": "scalar", "dimension": "amount/length^3", "description": "Концентрация реагента"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "amount/(length^3*time)", "description": "Скорость реакции"}
+      ],
+      "expression": "v = k2 * c ^ 2",
+      "preconditions": ["k2 > 0", "c > 0"],
+      "constraints": ["k2 != 0", "c != 0"],
+      "inverse_forms": ["k2 = v / c ^ 2", "c = sqrt(v / k2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.rate_second_order",
+      "explanation_data": {"formula": "v = k2 * c ^ 2"},
+      "golden_examples": [
+        {"name": "k2 = 0,5 м³/(моль·с), c = 2 моль/м³ → v = 2 моль/(м³·с)", "inputs": {"k2": 0.5, "c": 2}, "expected": {"v": 2}},
+        {"name": "k2 = 0,1 м³/(моль·с), c = 0,5 моль/м³ → v = 0,025 моль/(м³·с)", "inputs": {"k2": 0.1, "c": 0.5}, "expected": {"v": 0.025}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.equilibrium_constant",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Константа равновесия через равновесные концентрации",
+      "description": "Константа равновесия равна отношению равновесной концентрации продукта к равновесной концентрации реагента: K = c_prod / c_reag.",
+      "inputs": [
+        {"symbol": "c_prod", "type": "scalar", "dimension": "amount/length^3", "description": "Равновесная концентрация продукта"},
+        {"symbol": "c_reag", "type": "scalar", "dimension": "amount/length^3", "description": "Равновесная концентрация реагента"}
+      ],
+      "outputs": [
+        {"symbol": "K", "type": "scalar", "dimension": "1", "description": "Константа равновесия"}
+      ],
+      "expression": "K = c_prod / c_reag",
+      "preconditions": ["c_prod > 0", "c_reag > 0"],
+      "constraints": ["c_reag != 0", "K != 0"],
+      "inverse_forms": ["c_prod = K * c_reag", "c_reag = c_prod / K"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.equilibrium_constant",
+      "explanation_data": {"formula": "K = c_prod / c_reag"},
+      "golden_examples": [
+        {"name": "c_prod = 20 моль/м³, c_reag = 10 моль/м³ → K = 2", "inputs": {"c_prod": 20, "c_reag": 10}, "expected": {"K": 2}},
+        {"name": "c_prod = 5 моль/м³, c_reag = 25 моль/м³ → K = 0,2", "inputs": {"c_prod": 5, "c_reag": 25}, "expected": {"K": 0.2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.kp_from_kc",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Связь Kp и Kc при Δn = 1",
+      "description": "Если число молей газообразных продуктов на единицу больше числа молей газообразных реагентов (Δn = 1), то Kp = Kc * R * T; Kp выражена в единицах энергии на моль (Дж/моль).",
+      "inputs": [
+        {"symbol": "Kc", "type": "scalar", "dimension": "1", "description": "Константа равновесия через концентрации"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "Kp", "type": "scalar", "dimension": "energy/amount", "description": "Константа равновесия через парциальные давления (в единицах энергии на моль)"}
+      ],
+      "expression": "Kp = Kc * R * T",
+      "preconditions": ["Kc > 0", "R > 0", "T > 0"],
+      "constraints": ["R != 0", "T != 0", "Kc != 0"],
+      "inverse_forms": ["Kc = Kp / (R * T)", "R = Kp / (Kc * T)", "T = Kp / (Kc * R)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.kp_from_kc",
+      "explanation_data": {"formula": "Kp = Kc * R * T"},
+      "golden_examples": [
+        {"name": "Kc = 0,5, R = 8,314 Дж/(моль·К), T = 300 К → Kp = 1247,1 Дж/моль", "inputs": {"Kc": 0.5, "R": 8.314, "T": 300}, "expected": {"Kp": 1247.1}},
+        {"name": "Kc = 0,2, R = 8,314 Дж/(моль·К), T = 298 К → Kp = 495,5144 Дж/моль", "inputs": {"Kc": 0.2, "R": 8.314, "T": 298}, "expected": {"Kp": 495.5144}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.van_t_hoff",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Уравнение Вант-Гоффа",
+      "description": "Температурная зависимость константы равновесия: ln(K2 / K1) = dH / R * (1 / T1 - 1 / T2), отсюда K2 = K1 * exp(dH / R * (1 / T1 - 1 / T2)); dH — молярная энтальпия реакции.",
+      "inputs": [
+        {"symbol": "K1", "type": "scalar", "dimension": "1", "description": "Константа равновесия при температуре T1"},
+        {"symbol": "dH", "type": "scalar", "dimension": "energy/amount", "description": "Молярная энтальпия реакции"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T1", "type": "scalar", "dimension": "temperature", "description": "Начальная температура"},
+        {"symbol": "T2", "type": "scalar", "dimension": "temperature", "description": "Конечная температура"}
+      ],
+      "outputs": [
+        {"symbol": "K2", "type": "scalar", "dimension": "1", "description": "Константа равновесия при температуре T2"}
+      ],
+      "expression": "K2 = K1 * exp(dH / R * (1 / T1 - 1 / T2))",
+      "preconditions": ["K1 > 0", "R > 0", "T1 > 0", "T2 > 0"],
+      "constraints": ["R != 0", "T1 != 0", "T2 != 0", "T1 != T2", "dH != 0", "K1 != K2"],
+      "inverse_forms": [
+        "K1 = K2 / exp(dH / R * (1 / T1 - 1 / T2))",
+        "dH = ln(K2 / K1) * R / (1 / T1 - 1 / T2)",
+        "R = dH * (1 / T1 - 1 / T2) / ln(K2 / K1)",
+        "T1 = 1 / (1 / T2 + R * ln(K2 / K1) / dH)",
+        "T2 = 1 / (1 / T1 - R * ln(K2 / K1) / dH)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.van_t_hoff",
+      "explanation_data": {"formula": "K2 = K1 * exp(dH / R * (1 / T1 - 1 / T2))"},
+      "golden_examples": [
+        {"name": "K1 = 1, dH = 50000 Дж/моль, R = 8,314, T1 = 300 К, T2 = 310 К → K2 ≈ 1,909", "inputs": {"K1": 1, "dH": 50000, "R": 8.314, "T1": 300, "T2": 310}, "expected": {"K2": 1.909156545112441}},
+        {"name": "K1 = 2, dH = 20000 Дж/моль, R = 8,314, T1 = 400 К, T2 = 350 К → K2 ≈ 0,847", "inputs": {"K1": 2, "dH": 20000, "R": 8.314, "T1": 400, "T2": 350}, "expected": {"K2": 0.8470556599814358}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.arrhenius",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Уравнение Аррениуса",
+      "description": "Зависимость константы скорости от температуры: k = A * exp(-Ea / (R * T)); A — предэкспоненциальный множитель, Ea — энергия активации.",
+      "inputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "1/time", "description": "Предэкспоненциальный множитель"},
+        {"symbol": "Ea", "type": "scalar", "dimension": "energy/amount", "description": "Энергия активации"},
+        {"symbol": "R", "type": "scalar", "dimension": "energy/(amount*temperature)", "description": "Универсальная газовая постоянная"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Температура"}
+      ],
+      "outputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1/time", "description": "Константа скорости реакции"}
+      ],
+      "expression": "k = A * exp(-Ea / (R * T))",
+      "preconditions": ["A > 0", "Ea > 0", "R > 0", "T > 0"],
+      "constraints": ["R != 0", "T != 0", "Ea != 0", "k != A"],
+      "inverse_forms": [
+        "A = k * exp(Ea / (R * T))",
+        "Ea = -R * T * ln(k / A)",
+        "R = -Ea / (T * ln(k / A))",
+        "T = -Ea / (R * ln(k / A))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.arrhenius",
+      "explanation_data": {"formula": "k = A * exp(-Ea / (R * T))"},
+      "golden_examples": [
+        {"name": "A = 10¹³ с⁻¹, Ea = 100000 Дж/моль, R = 8,314, T = 300 К → k ≈ 3,871·10⁻⁵ с⁻¹", "inputs": {"A": 10000000000000, "Ea": 100000, "R": 8.314, "T": 300}, "expected": {"k": 0.00003871011634885102}},
+        {"name": "A = 10¹⁰ с⁻¹, Ea = 50000 Дж/моль, R = 8,314, T = 500 К → k ≈ 59751,3 с⁻¹", "inputs": {"A": 10000000000, "Ea": 50000, "R": 8.314, "T": 500}, "expected": {"k": 59751.297852941294}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "chemistry.kinetics.half_life_first_order",
+      "version": 1,
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Период полупревращения реакции первого порядка",
+      "description": "Период полупревращения реакции первого порядка не зависит от начальной концентрации: t_half = ln(2) / k.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "1/time", "description": "Константа скорости реакции первого порядка"}
+      ],
+      "outputs": [
+        {"symbol": "t_half", "type": "scalar", "dimension": "time", "description": "Период полупревращения"}
+      ],
+      "expression": "t_half = ln(2) / k",
+      "preconditions": ["k > 0"],
+      "constraints": ["k != 0"],
+      "inverse_forms": ["k = ln(2) / t_half"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "chemistry.kinetics.half_life_first_order",
+      "explanation_data": {"formula": "t_half = ln(2) / k"},
+      "golden_examples": [
+        {"name": "k = ln(2) с⁻¹ → t_half = 1 с", "inputs": {"k": 0.6931471805599453}, "expected": {"t_half": 1}},
+        {"name": "k = 0,005 с⁻¹ → t_half ≈ 138,63 с", "inputs": {"k": 0.005}, "expected": {"t_half": 138.62943611198907}}
+      ],
+      "status": "verified",
+      "source": "LUMEN chemistry wave 13",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

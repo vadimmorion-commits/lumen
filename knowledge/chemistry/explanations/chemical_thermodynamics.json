@@ -1,0 +1,178 @@
+{
+  "package_id": "chemistry.explanations.chemical_thermodynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "chemical_thermodynamics",
+  "source": "LUMEN chemistry explanations wave 13",
+  "templates": [
+    {
+      "key": "chemistry.chemical_thermodynamics.reaction_enthalpy",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Энтальпия реакции — это теплота, поглощённая (dH > 0) или выделенная (dH < 0) при реакции. Считаем её по энтальпиям образования: dH = dH_prod − dH_reag.", "uk": "Ентальпія реакції — це теплота, поглинута (dH > 0) або виділена (dH < 0) під час реакції. Рахуємо її за ентальпіями утворення: dH = dH_prod − dH_reag.", "en": "The reaction enthalpy is the heat absorbed (dH > 0) or released (dH < 0) by the reaction. It is calculated from the enthalpies of formation: dH = dH_prod − dH_reag."},
+        "why": {"ru": "Энтальпия — функция состояния: важен только переход «реагенты → продукты». Поэтому из суммарной энтальпии образования продуктов вычитаем суммарную энтальпию образования реагентов.", "uk": "Ентальпія — функція стану: важливий лише перехід «реагенти → продукти». Тому з сумарної ентальпії утворення продуктів віднімаємо сумарну ентальпію утворення реагентів.", "en": "Enthalpy is a state function: only the transition reactants → products matters. So we subtract the total enthalpy of formation of the reactants from that of the products."},
+        "dimension": {"ru": "Оба слагаемых — энергия (Дж), разность тоже энергия.", "uk": "Обидва доданки — енергія (Дж), різниця теж енергія.", "en": "Both terms are energy (J), so the difference is energy too."},
+        "reverse": {"ru": "Зная энтальпию реакции и реагенты, находим продукты: dH_prod = dH + dH_reag.", "uk": "Знаючи ентальпію реакції та реагенти, знаходимо продукти: dH_prod = dH + dH_reag.", "en": "Given the reaction enthalpy and the reactants, find the products: dH_prod = dH + dH_reag."}
+      },
+      "title": {"ru": "Энтальпия реакции", "uk": "Ентальпія реакції", "en": "Reaction enthalpy"},
+      "short": {"ru": "dH = dH_prod − dH_reag.", "uk": "dH = dH_prod − dH_reag.", "en": "dH = dH_prod − dH_reag."},
+      "detailed": {
+        "what": {"ru": "Находим энтальпию реакции как разность энтальпий образования продуктов и реагентов: {result_symbol} = dH_prod − dH_reag.", "uk": "Знаходимо ентальпію реакції як різницю ентальпій утворення продуктів і реагентів: {result_symbol} = dH_prod − dH_reag.", "en": "Find the reaction enthalpy as the difference of the enthalpies of formation of products and reactants: {result_symbol} = dH_prod − dH_reag."},
+        "why": {"ru": "Знак результата говорит сам за себя: отрицательная dH — реакция экзотермическая (идёт с выделением тепла), положительная — эндотермическая.", "uk": "Знак результату говорить сам за себе: від'ємна dH — реакція екзотермічна (іде з виділенням тепла), додатна — ендотермічна.", "en": "The sign speaks for itself: negative dH means an exothermic reaction (heat released), positive dH means an endothermic one."},
+        "formula": "dH = dH_prod - dH_reag",
+        "substitution": "{dH_prod} − {dH_reag} = {result_value}",
+        "result": {"ru": "Энтальпия реакции равна {result_value} Дж (в единицах СИ).", "uk": "Ентальпія реакції дорівнює {result_value} Дж (в одиницях СІ).", "en": "The reaction enthalpy is {result_value} J (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Энтальпия реакции — разность «после минус до».", "uk": "Ентальпія реакції — різниця «після мінус до».", "en": "Reaction enthalpy is after minus before."},
+        "micro_steps": [
+          {"ru": "Суммарная энтальпия образования продуктов: {dH_prod} Дж.", "uk": "Сумарна ентальпія утворення продуктів: {dH_prod} Дж.", "en": "Total enthalpy of formation of products: {dH_prod} J."},
+          {"ru": "Суммарная энтальпия образования реагентов: {dH_reag} Дж.", "uk": "Сумарна ентальпія утворення реагентів: {dH_reag} Дж.", "en": "Total enthalpy of formation of reactants: {dH_reag} J."},
+          {"ru": "Вычитаем: dH = {substitution}.", "uk": "Віднімаємо: dH = {substitution}.", "en": "Subtract: dH = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_thermodynamics.hess_law",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Закон Гесса: если реакцию можно разбить на стадии, энтальпия суммарной реакции равна сумме энтальпий стадий: dH = dH1 + dH2.", "uk": "Закон Гесса: якщо реакцію можна розбити на стадії, ентальпія сумарної реакції дорівнює сумі ентальпій стадій: dH = dH1 + dH2.", "en": "Hess's law: if a reaction can be split into stages, the enthalpy of the overall reaction equals the sum of the stage enthalpies: dH = dH1 + dH2."},
+        "why": {"ru": "Тепловой эффект не зависит от пути перехода от реагентов к продуктам, а только от их начального и конечного состояния.", "uk": "Тепловий ефект не залежить від шляху переходу від реагентів до продуктів, а лише від їхнього початкового й кінцевого стану.", "en": "The heat effect does not depend on the path from reactants to products, only on the initial and final states."},
+        "dimension": {"ru": "Все слагаемые — энергия (Дж), складывать можно только одинаковые размерности.", "uk": "Всі доданки — енергія (Дж), додавати можна лише однакові розмірності.", "en": "All terms are energy (J); only matching dimensions can be added."},
+        "reverse": {"ru": "Обратная задача: энтальпия одной стадии равна общей минус известная: dH1 = dH − dH2.", "uk": "Обернена задача: ентальпія однієї стадії дорівнює загальній мінус відома: dH1 = dH − dH2.", "en": "Inverse problem: one stage enthalpy equals the overall one minus the known one: dH1 = dH − dH2."}
+      },
+      "title": {"ru": "Закон Гесса", "uk": "Закон Гесса", "en": "Hess's law"},
+      "short": {"ru": "dH = dH1 + dH2.", "uk": "dH = dH1 + dH2.", "en": "dH = dH1 + dH2."},
+      "detailed": {
+        "what": {"ru": "Находим энтальпию суммарной реакции как сумму энтальпий стадий: {result_symbol} = dH1 + dH2.", "uk": "Знаходимо ентальпію сумарної реакції як суму ентальпій стадій: {result_symbol} = dH1 + dH2.", "en": "Find the overall reaction enthalpy as the sum of the stage enthalpies: {result_symbol} = dH1 + dH2."},
+        "why": {"ru": "По закону Гесса промежуточные стадии можно складывать как алгебраические уравнения: энтальпии складываются так же.", "uk": "За законом Гесса проміжні стадії можна додавати як алгебраїчні рівняння: ентальпії додаються так само.", "en": "By Hess's law intermediate stages can be added like algebraic equations: the enthalpies add the same way."},
+        "formula": "dH = dH1 + dH2",
+        "substitution": "{dH1} + {dH2} = {result_value}",
+        "result": {"ru": "Энтальпия реакции равна {result_value} Дж (в единицах СИ).", "uk": "Ентальпія реакції дорівнює {result_value} Дж (в одиницях СІ).", "en": "The reaction enthalpy is {result_value} J (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Закон Гесса позволяет находить энтальпию реакции, которую нельзя измерить напрямую.", "uk": "Закон Гесса дозволяє знаходити ентальпію реакції, яку не можна виміряти напряму.", "en": "Hess's law lets us find the enthalpy of a reaction that cannot be measured directly."},
+        "micro_steps": [
+          {"ru": "Первая стадия: dH1 = {dH1} Дж.", "uk": "Перша стадія: dH1 = {dH1} Дж.", "en": "First stage: dH1 = {dH1} J."},
+          {"ru": "Вторая стадия: dH2 = {dH2} Дж.", "uk": "Друга стадія: dH2 = {dH2} Дж.", "en": "Second stage: dH2 = {dH2} J."},
+          {"ru": "Складываем: dH = {substitution}.", "uk": "Додаємо: dH = {substitution}.", "en": "Add: dH = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_thermodynamics.entropy_reaction",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Энтропия реакции — разность энтропий продуктов и реагентов: dS = S_prod − S_reag.", "uk": "Ентропія реакції — різниця ентропій продуктів і реагентів: dS = S_prod − S_reag.", "en": "Reaction entropy is the difference of the entropies of products and reactants: dS = S_prod − S_reag."},
+        "why": {"ru": "Энтропия — мера беспорядка. Рост энтропии (dS > 0) значит, что продукты более разупорядочены, например газ образуется из твёрдого вещества.", "uk": "Ентропія — міра безладу. Зростання ентропії (dS > 0) означає, що продукти більш невпорядковані, наприклад газ утворюється з твердої речовини.", "en": "Entropy is a measure of disorder. A positive dS means the products are more disordered, for example a gas formed from a solid."},
+        "dimension": {"ru": "Энтропия измеряется в Дж/К (энергия на кельвин), разность — тоже Дж/К.", "uk": "Ентропія вимірюється в Дж/К (енергія на кельвін), різниця — теж Дж/К.", "en": "Entropy is in J/K (energy per kelvin), and so is the difference."},
+        "reverse": {"ru": "Зная dS и энтропию продуктов, находим энтропию реагентов: S_reag = S_prod − dS.", "uk": "Знаючи dS та ентропію продуктів, знаходимо ентропію реагентів: S_reag = S_prod − dS.", "en": "Given dS and the products' entropy, find the reactants' entropy: S_reag = S_prod − dS."}
+      },
+      "title": {"ru": "Энтропия реакции", "uk": "Ентропія реакції", "en": "Reaction entropy"},
+      "short": {"ru": "dS = S_prod − S_reag.", "uk": "dS = S_prod − S_reag.", "en": "dS = S_prod − S_reag."},
+      "detailed": {
+        "what": {"ru": "Находим энтропию реакции как разность суммарных энтропий продуктов и реагентов: {result_symbol} = S_prod − S_reag.", "uk": "Знаходимо ентропію реакції як різницю сумарних ентропій продуктів і реагентів: {result_symbol} = S_prod − S_reag.", "en": "Find the reaction entropy as the difference of the total entropies of products and reactants: {result_symbol} = S_prod − S_reag."},
+        "why": {"ru": "Как и энтальпия, энтропия — функция состояния, поэтому разность считается так же: «после минус до».", "uk": "Як і ентальпія, ентропія — функція стану, тому різниця рахується так само: «після мінус до».", "en": "Like enthalpy, entropy is a state function, so the difference is computed the same way: after minus before."},
+        "formula": "dS = S_prod - S_reag",
+        "substitution": "{S_prod} − {S_reag} = {result_value}",
+        "result": {"ru": "Энтропия реакции равна {result_value} Дж/К (в единицах СИ).", "uk": "Ентропія реакції дорівнює {result_value} Дж/К (в одиницях СІ).", "en": "The reaction entropy is {result_value} J/K (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Энтропия реакции показывает, растёт ли беспорядок при превращении.", "uk": "Ентропія реакції показує, чи зростає безлад під час перетворення.", "en": "Reaction entropy shows whether disorder grows during the transformation."},
+        "micro_steps": [
+          {"ru": "Суммарная энтропия продуктов: S_prod = {S_prod} Дж/К.", "uk": "Сумарна ентропія продуктів: S_prod = {S_prod} Дж/К.", "en": "Total entropy of products: S_prod = {S_prod} J/K."},
+          {"ru": "Суммарная энтропия реагентов: S_reag = {S_reag} Дж/К.", "uk": "Сумарна ентропія реагентів: S_reag = {S_reag} Дж/К.", "en": "Total entropy of reactants: S_reag = {S_reag} J/K."},
+          {"ru": "Вычитаем: dS = {substitution}.", "uk": "Віднімаємо: dS = {substitution}.", "en": "Subtract: dS = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_thermodynamics.gibbs_energy",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Энергия Гиббса решает, идёт ли реакция сама собой: dG = dH − T·dS. Если dG < 0 — реакция самопроизвольна, если dG > 0 — самопроизвольно идёт обратная.", "uk": "Енергія Гіббса вирішує, чи йде реакція сама собою: dG = dH − T·dS. Якщо dG < 0 — реакція самовільна, якщо dG > 0 — самовільно йде обернена.", "en": "The Gibbs energy decides whether a reaction goes on its own: dG = dH − T·dS. If dG < 0 the reaction is spontaneous; if dG > 0 the reverse reaction is."},
+        "why": {"ru": "Природа стремится одновременно к минимуму энергии (dH) и максимуму беспорядка (T·dS). Знак их разности показывает, какой фактор побеждает при данной температуре.", "uk": "Природа прагне водночас до мінімуму енергії (dH) і максимуму безладу (T·dS). Знак їхньої різниці показує, який чинник перемагає за даної температури.", "en": "Nature tends both to minimum energy (dH) and maximum disorder (T·dS). The sign of their difference shows which factor wins at the given temperature."},
+        "dimension": {"ru": "dH — Дж, T·dS — К·Дж/К = Дж; вычитать можно только одинаковые размерности, значит dG — Дж.", "uk": "dH — Дж, T·dS — К·Дж/К = Дж; віднімати можна лише однакові розмірності, отже dG — Дж.", "en": "dH is J, T·dS is K·J/K = J; only matching dimensions can be subtracted, so dG is in J."},
+        "reverse": {"ru": "Из dG и dH находят температуру или энтропию: T = (dH − dG)/dS, dS = (dH − dG)/T.", "uk": "З dG і dH знаходять температуру або ентропію: T = (dH − dG)/dS, dS = (dH − dG)/T.", "en": "From dG and dH one finds the temperature or entropy: T = (dH − dG)/dS, dS = (dH − dG)/T."}
+      },
+      "title": {"ru": "Энергия Гиббса", "uk": "Енергія Гіббса", "en": "Gibbs energy"},
+      "short": {"ru": "dG = dH − T·dS.", "uk": "dG = dH − T·dS.", "en": "dG = dH − T·dS."},
+      "detailed": {
+        "what": {"ru": "Находим энергию Гиббса реакции: {result_symbol} = dH − T · dS.", "uk": "Знаходимо енергію Гіббса реакції: {result_symbol} = dH − T · dS.", "en": "Find the Gibbs energy of the reaction: {result_symbol} = dH − T · dS."},
+        "why": {"ru": "Считаем энтропийный вклад T·dS и вычитаем его из энтальпии dH. Отрицательный результат — реакция может идти сама, положительный — нет.", "uk": "Рахуємо ентропійний внесок T·dS і віднімаємо його від ентальпії dH. Від'ємний результат — реакція може йти сама, додатний — ні.", "en": "Compute the entropy term T·dS and subtract it from the enthalpy dH. A negative result means the reaction can proceed on its own, a positive one means it cannot."},
+        "formula": "dG = dH - T * dS",
+        "substitution": "{dH} − {T} · {dS} = {result_value}",
+        "result": {"ru": "Энергия Гиббса равна {result_value} Дж (в единицах СИ).", "uk": "Енергія Гіббса дорівнює {result_value} Дж (в одиницях СІ).", "en": "The Gibbs energy is {result_value} J (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Энергия Гиббса объединяет два стремления системы: к порядку (энтальпия) и к беспорядку (энтропия).", "uk": "Енергія Гіббса об'єднує два прагнення системи: до порядку (ентальпія) і до безладу (ентропія).", "en": "Gibbs energy combines two tendencies of a system: toward order (enthalpy) and toward disorder (entropy)."},
+        "micro_steps": [
+          {"ru": "Энтальпийный вклад: dH = {dH} Дж.", "uk": "Ентальпійний внесок: dH = {dH} Дж.", "en": "Enthalpy term: dH = {dH} J."},
+          {"ru": "Энтропийный вклад при температуре {T} К: T·dS = {T}·{dS}.", "uk": "Ентропійний внесок за температури {T} К: T·dS = {T}·{dS}.", "en": "Entropy term at {T} K: T·dS = {T}·{dS}."},
+          {"ru": "Разность: dG = {substitution}.", "uk": "Різниця: dG = {substitution}.", "en": "Difference: dG = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_thermodynamics.gibbs_equilibrium",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Связь энергии Гиббса и константы равновесия: dG = −R·T·ln K.", "uk": "Зв'язок енергії Гіббса й константи рівноваги: dG = −R·T·ln K.", "en": "Relation between Gibbs energy and the equilibrium constant: dG = −R·T·ln K."},
+        "why": {"ru": "Чем больше K (равновесие сдвинуто в сторону продуктов), тем отрицательнее dG: при K > 1 ln K > 0 и dG < 0, реакция идёт вперёд.", "uk": "Чим більша K (рівновага зсунута в бік продуктів), тим від'ємніша dG: при K > 1 ln K > 0 і dG < 0, реакція йде вперед.", "en": "The larger K is (equilibrium shifted toward products), the more negative dG is: for K > 1, ln K > 0 and dG < 0, so the forward reaction is favoured."},
+        "dimension": {"ru": "R·T — Дж/моль, ln K безразмерен, поэтому dG — энергия на моль (Дж/моль).", "uk": "R·T — Дж/моль, ln K безрозмірний, тому dG — енергія на моль (Дж/моль).", "en": "R·T is J/mol, ln K is dimensionless, so dG is energy per mole (J/mol)."},
+        "reverse": {"ru": "По известной dG находят константу: K = exp(−dG/(R·T)).", "uk": "За відомою dG знаходять константу: K = exp(−dG/(R·T)).", "en": "Given dG, find the constant: K = exp(−dG/(R·T))."}
+      },
+      "title": {"ru": "Энергия Гиббса и константа равновесия", "uk": "Енергія Гіббса й константа рівноваги", "en": "Gibbs energy and equilibrium constant"},
+      "short": {"ru": "dG = −R·T·ln K.", "uk": "dG = −R·T·ln K.", "en": "dG = −R·T·ln K."},
+      "detailed": {
+        "what": {"ru": "Находим энергию Гиббса реакции по константе равновесия: {result_symbol} = −R · T · ln(K).", "uk": "Знаходимо енергію Гіббса реакції за константою рівноваги: {result_symbol} = −R · T · ln(K).", "en": "Find the Gibbs energy of the reaction from the equilibrium constant: {result_symbol} = −R · T · ln(K)."},
+        "why": {"ru": "Сначала берём натуральный логарифм константы равновесия, затем умножаем на −R·T.", "uk": "Спочатку беремо натуральний логарифм константи рівноваги, потім множимо на −R·T.", "en": "First take the natural logarithm of the equilibrium constant, then multiply by −R·T."},
+        "formula": "dG = -R * T * ln(K)",
+        "substitution": "−{R} · {T} · ln({K}) = {result_value}",
+        "result": {"ru": "Энергия Гиббса равна {result_value} Дж/моль (в единицах СИ).", "uk": "Енергія Гіббса дорівнює {result_value} Дж/моль (в одиницях СІ).", "en": "The Gibbs energy is {result_value} J/mol (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Константа равновесия и энергия Гиббса — два взгляда на одно и то же: куда смещено равновесие и насколько это выгодно.", "uk": "Константа рівноваги й енергія Гіббса — два погляди на одне й те саме: куди зсунута рівновага й наскільки це вигідно.", "en": "The equilibrium constant and Gibbs energy are two views of one thing: where the equilibrium lies and how favourable that is."},
+        "micro_steps": [
+          {"ru": "Натуральный логарифм константы: ln K = ln({K}).", "uk": "Натуральний логарифм константи: ln K = ln({K}).", "en": "Natural logarithm of the constant: ln K = ln({K})."},
+          {"ru": "Знак минус: чем больше K, тем отрицательнее dG.", "uk": "Знак мінус: чим більша K, тим від'ємніша dG.", "en": "The minus sign: the larger K, the more negative dG."},
+          {"ru": "Умножаем на R·T: dG = {substitution}.", "uk": "Множимо на R·T: dG = {substitution}.", "en": "Multiply by R·T: dG = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.chemical_thermodynamics.equilibrium_temperature",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "angles": {
+        "plain": {"ru": "Температура, при которой энергия Гиббса равна нулю: T = dH / dS. При ней реакция меняет направление.", "uk": "Температура, за якої енергія Гіббса дорівнює нулю: T = dH / dS. За неї реакція змінює напрям.", "en": "The temperature at which Gibbs energy is zero: T = dH / dS. There the reaction changes direction."},
+        "why": {"ru": "dG = dH − T·dS обращается в нуль, когда T·dS = dH, то есть когда энтропийный и энтальпийный вклады уравновешивают друг друга. Это возможно, если dH и dS одного знака.", "uk": "dG = dH − T·dS перетворюється на нуль, коли T·dS = dH, тобто коли ентропійний і ентальпійний внески врівноважують один одного. Це можливо, якщо dH і dS одного знака.", "en": "dG = dH − T·dS becomes zero when T·dS = dH, that is, when the entropy and enthalpy terms balance. This is possible if dH and dS have the same sign."},
+        "dimension": {"ru": "dH — Дж, dS — Дж/К, значит dH/dS — К (кельвин).", "uk": "dH — Дж, dS — Дж/К, отже dH/dS — К (кельвін).", "en": "dH is J, dS is J/K, so dH/dS is in K (kelvin)."},
+        "reverse": {"ru": "Обратно: dH = T·dS, dS = dH/T.", "uk": "Обернено: dH = T·dS, dS = dH/T.", "en": "In reverse: dH = T·dS, dS = dH/T."}
+      },
+      "title": {"ru": "Температура равновесия", "uk": "Температура рівноваги", "en": "Equilibrium temperature"},
+      "short": {"ru": "T = dH / dS.", "uk": "T = dH / dS.", "en": "T = dH / dS."},
+      "detailed": {
+        "what": {"ru": "Находим температуру, при которой dG = 0: {result_symbol} = dH / dS.", "uk": "Знаходимо температуру, за якої dG = 0: {result_symbol} = dH / dS.", "en": "Find the temperature at which dG = 0: {result_symbol} = dH / dS."},
+        "why": {"ru": "Приравниваем dG = dH − T·dS к нулю и выражаем T: T·dS = dH, значит T = dH/dS.", "uk": "Прирівнюємо dG = dH − T·dS до нуля й виражаємо T: T·dS = dH, отже T = dH/dS.", "en": "Set dG = dH − T·dS to zero and solve for T: T·dS = dH, so T = dH/dS."},
+        "formula": "T = dH / dS",
+        "substitution": "{dH} / {dS} = {result_value}",
+        "result": {"ru": "Температура равновесия равна {result_value} К (в единицах СИ).", "uk": "Температура рівноваги дорівнює {result_value} К (в одиницях СІ).", "en": "The equilibrium temperature is {result_value} K (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Точка смены направления реакции — когда dG проходит через нуль.", "uk": "Точка зміни напряму реакції — коли dG проходить через нуль.", "en": "The point where the reaction changes direction is where dG passes through zero."},
+        "micro_steps": [
+          {"ru": "Условие: dG = dH − T·dS = 0.", "uk": "Умова: dG = dH − T·dS = 0.", "en": "Condition: dG = dH − T·dS = 0."},
+          {"ru": "Переносим: T·dS = dH.", "uk": "Переносимо: T·dS = dH.", "en": "Rearrange: T·dS = dH."},
+          {"ru": "Делим на dS: T = {substitution}.", "uk": "Ділимо на dS: T = {substitution}.", "en": "Divide by dS: T = {substitution}."}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "package_id": "chemistry.concepts.wave9",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "kinetics",
+  "source": "LUMEN chemistry concepts wave 9 (kinetics, thermodynamics, analytics, complexes)",
+  "concepts": [
+    {
+      "id": "chemistry.kinetics.reaction_rate",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "title": {
+        "ru": "Средняя скорость реакции",
+        "uk": "Середня швидкість реакції",
+        "en": "Average reaction rate"
+      },
+      "definition": {
+        "ru": "Средняя скорость реакции показывает, как быстро меняется концентрация вещества за промежуток времени: v = Δc/Δt. Концентрацию измеряют в моль/м³, время — в секундах, поэтому скорость имеет размерность моль/(м³·с).",
+        "uk": "Середня швидкість реакції показує, як швидко змінюється концентрація речовини за проміжок часу: v = Δc/Δt. Концентрацію вимірюють у моль/м³, час — у секундах, тому швидкість має розмірність моль/(м³·с).",
+        "en": "The average reaction rate shows how quickly the concentration of a substance changes over a time interval: v = Δc/Δt. Concentration is measured in mol/m³ and time in seconds, so the rate has units of mol/(m³·s)."
+      },
+      "examples": [
+        {
+          "ru": "Если за 20 с концентрация уменьшилась на 10 моль/м³, то v = 10/20 = 0,5 моль/(м³·с).",
+          "uk": "Якщо за 20 с концентрація зменшилася на 10 моль/м³, то v = 10/20 = 0,5 моль/(м³·с).",
+          "en": "If the concentration decreases by 10 mol/m³ in 20 s, then v = 10/20 = 0.5 mol/(m³·s)."
+        }
+      ],
+      "prerequisites": ["chemistry.solutions.concentration"],
+      "related": ["chemistry.kinetics.rate_laws"],
+      "rule_ids": ["chemistry.kinetics.reaction_rate"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.kinetics.rate_laws",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "title": {
+        "ru": "Кинетические уравнения и порядок реакции",
+        "uk": "Кінетичні рівняння та порядок реакції",
+        "en": "Rate laws and reaction order"
+      },
+      "definition": {
+        "ru": "Скорость реакции связывают с концентрацией уравнением скорости. Для реакции первого порядка v = k·c (k в с⁻¹), для реакции второго порядка v = k₂·c² (k₂ в м³/(моль·с)). Показатель степени при концентрации и есть порядок реакции.",
+        "uk": "Швидкість реакції пов'язують з концентрацією рівнянням швидкості. Для реакції першого порядку v = k·c (k у с⁻¹), для реакції другого порядку v = k₂·c² (k₂ у м³/(моль·с)). Показник степеня при концентрації і є порядком реакції.",
+        "en": "The reaction rate is related to concentration by a rate law. For a first-order reaction v = k·c (k in s⁻¹); for a second-order reaction v = k₂·c² (k₂ in m³/(mol·s)). The exponent of the concentration is the reaction order."
+      },
+      "examples": [
+        {
+          "ru": "Первый порядок: k = 0,05 с⁻¹, c = 2 моль/м³ → v = 0,05·2 = 0,1 моль/(м³·с).",
+          "uk": "Перший порядок: k = 0,05 с⁻¹, c = 2 моль/м³ → v = 0,05·2 = 0,1 моль/(м³·с).",
+          "en": "First order: k = 0.05 s⁻¹, c = 2 mol/m³ → v = 0.05·2 = 0.1 mol/(m³·s)."
+        },
+        {
+          "ru": "Второй порядок: k₂ = 0,5 м³/(моль·с), c = 2 моль/м³ → v = 0,5·2² = 2 моль/(м³·с).",
+          "uk": "Другий порядок: k₂ = 0,5 м³/(моль·с), c = 2 моль/м³ → v = 0,5·2² = 2 моль/(м³·с).",
+          "en": "Second order: k₂ = 0.5 m³/(mol·s), c = 2 mol/m³ → v = 0.5·2² = 2 mol/(m³·s)."
+        }
+      ],
+      "prerequisites": ["chemistry.kinetics.reaction_rate"],
+      "related": ["chemistry.kinetics.half_life"],
+      "rule_ids": [
+        "chemistry.kinetics.rate_first_order",
+        "chemistry.kinetics.rate_second_order"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.kinetics.half_life",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "title": {
+        "ru": "Период полураспада первого порядка",
+        "uk": "Період напіврозпаду першого порядку",
+        "en": "First-order half-life"
+      },
+      "definition": {
+        "ru": "Период полураспада — время, за которое концентрация вещества уменьшается вдвое. Для реакции первого порядка он не зависит от начальной концентрации: t½ = ln 2 / k = 0,693/k.",
+        "uk": "Період напіврозпаду — час, за який концентрація речовини зменшується вдвічі. Для реакції першого порядку він не залежить від початкової концентрації: t½ = ln 2 / k = 0,693/k.",
+        "en": "The half-life is the time in which the concentration of a substance decreases by half. For a first-order reaction it does not depend on the initial concentration: t½ = ln 2 / k = 0.693/k."
+      },
+      "examples": [
+        {
+          "ru": "При k = 0,01 с⁻¹ период полураспада t½ = 0,693/0,01 ≈ 69,3 с.",
+          "uk": "За k = 0,01 с⁻¹ період напіврозпаду t½ = 0,693/0,01 ≈ 69,3 с.",
+          "en": "With k = 0.01 s⁻¹ the half-life is t½ = 0.693/0.01 ≈ 69.3 s."
+        }
+      ],
+      "prerequisites": ["chemistry.kinetics.rate_laws"],
+      "related": ["chemistry.kinetics.temperature_dependence"],
+      "rule_ids": ["chemistry.kinetics.half_life_first_order"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.kinetics.equilibrium_constant",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "title": {
+        "ru": "Константа равновесия и связь Kp с Kc",
+        "uk": "Константа рівноваги та зв'язок Kp з Kc",
+        "en": "Equilibrium constant and Kp–Kc relation"
+      },
+      "definition": {
+        "ru": "В состоянии равновесия отношение концентраций продукта и реагента постоянно: K = c(продукта)/c(реагента). Константу, выраженную через давления, находят по концентрационной: Kp = Kc·R·T.",
+        "uk": "У стані рівноваги відношення концентрацій продукту і реагенту стале: K = c(продукту)/c(реагенту). Константу, виражену через тиски, знаходять за концентраційною: Kp = Kc·R·T.",
+        "en": "At equilibrium the ratio of product to reactant concentrations is constant: K = c(product)/c(reactant). The pressure-based constant follows from the concentration-based one: Kp = Kc·R·T."
+      },
+      "examples": [
+        {
+          "ru": "c(продукта) = 20 моль/м³, c(реагента) = 10 моль/м³ → K = 20/10 = 2. При Kc = 0,5 и T = 300 К: Kp = 0,5·8,314·300 = 1247,1.",
+          "uk": "c(продукту) = 20 моль/м³, c(реагенту) = 10 моль/м³ → K = 20/10 = 2. За Kc = 0,5 і T = 300 К: Kp = 0,5·8,314·300 = 1247,1.",
+          "en": "c(product) = 20 mol/m³, c(reactant) = 10 mol/m³ → K = 20/10 = 2. With Kc = 0.5 and T = 300 K: Kp = 0.5·8.314·300 = 1247.1."
+        }
+      ],
+      "prerequisites": ["chemistry.kinetics.reaction_rate"],
+      "related": [
+        "chemistry.kinetics.temperature_dependence",
+        "chemistry.chemical_thermodynamics.gibbs_equilibrium"
+      ],
+      "rule_ids": [
+        "chemistry.kinetics.equilibrium_constant",
+        "chemistry.kinetics.kp_from_kc"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.kinetics.temperature_dependence",
+      "domain": "chemistry",
+      "topic": "kinetics",
+      "title": {
+        "ru": "Зависимость скорости и равновесия от температуры",
+        "uk": "Залежність швидкості та рівноваги від температури",
+        "en": "Temperature dependence of rate and equilibrium"
+      },
+      "definition": {
+        "ru": "При нагревании скорость растёт по уравнению Аррениуса: k = A·exp(−Ea/(R·T)), где Ea — энергия активации. Константа равновесия меняется по уравнению Вант-Гоффа: K₂ = K₁·exp((ΔH/R)·(1/T₁ − 1/T₂)).",
+        "uk": "Під час нагрівання швидкість зростає за рівнянням Арреніуса: k = A·exp(−Ea/(R·T)), де Ea — енергія активації. Константа рівноваги змінюється за рівнянням Вант-Гоффа: K₂ = K₁·exp((ΔH/R)·(1/T₁ − 1/T₂)).",
+        "en": "On heating the rate grows according to the Arrhenius equation: k = A·exp(−Ea/(R·T)), where Ea is the activation energy. The equilibrium constant changes by the Van 't Hoff equation: K₂ = K₁·exp((ΔH/R)·(1/T₁ − 1/T₂))."
+      },
+      "examples": [
+        {
+          "ru": "При T₁ = 300 К, T₂ = 350 К, ΔH = −50 кДж/моль и K₁ = 1: K₂ = exp((−50000/8,314)·(1/300 − 1/350)) ≈ 0,0571.",
+          "uk": "За T₁ = 300 К, T₂ = 350 К, ΔH = −50 кДж/моль і K₁ = 1: K₂ = exp((−50000/8,314)·(1/300 − 1/350)) ≈ 0,0571.",
+          "en": "With T₁ = 300 K, T₂ = 350 K, ΔH = −50 kJ/mol and K₁ = 1: K₂ = exp((−50000/8.314)·(1/300 − 1/350)) ≈ 0.0571."
+        }
+      ],
+      "prerequisites": [
+        "chemistry.kinetics.rate_laws",
+        "chemistry.kinetics.equilibrium_constant"
+      ],
+      "related": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "rule_ids": [
+        "chemistry.kinetics.van_t_hoff",
+        "chemistry.kinetics.arrhenius"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.reaction_enthalpy",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "title": {
+        "ru": "Энтальпия реакции и закон Гесса",
+        "uk": "Ентальпія реакції та закон Гесса",
+        "en": "Reaction enthalpy and Hess's law"
+      },
+      "definition": {
+        "ru": "Энтальпия реакции равна разности суммарных энтальпий продуктов и реагентов: ΔH = ΣH(продуктов) − ΣH(реагентов). По закону Гесса энтальпия реакции равна сумме энтальпий её стадий.",
+        "uk": "Ентальпія реакції дорівнює різниці сумарних ентальпій продуктів і реагентів: ΔH = ΣH(продуктів) − ΣH(реагентів). За законом Гесса ентальпія реакції дорівнює сумі ентальпій її стадій.",
+        "en": "The reaction enthalpy equals the difference between the total enthalpies of the products and the reactants: ΔH = ΣH(products) − ΣH(reactants). By Hess's law the reaction enthalpy equals the sum of the step enthalpies."
+      },
+      "examples": [
+        {
+          "ru": "Горение метана: ΔH = −877,1 − (−74,8) = −802,3 кДж. C + ½O₂ → CO: −393,5 + 283 = −110,5 кДж.",
+          "uk": "Горіння метану: ΔH = −877,1 − (−74,8) = −802,3 кДж. C + ½O₂ → CO: −393,5 + 283 = −110,5 кДж.",
+          "en": "Methane combustion: ΔH = −877.1 − (−74.8) = −802.3 kJ. C + ½O₂ → CO: −393.5 + 283 = −110.5 kJ."
+        }
+      ],
+      "prerequisites": ["chemistry.thermochemistry.reaction_heat"],
+      "related": ["chemistry.chemical_thermodynamics.gibbs_energy"],
+      "rule_ids": [
+        "chemistry.chemical_thermodynamics.reaction_enthalpy",
+        "chemistry.chemical_thermodynamics.hess_law"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.entropy",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "title": {
+        "ru": "Изменение энтропии реакции",
+        "uk": "Зміна ентропії реакції",
+        "en": "Entropy change of a reaction"
+      },
+      "definition": {
+        "ru": "Энтропия S — мера беспорядка; её измеряют в Дж/К. Изменение энтропии реакции находят как разность сумм энтропий продуктов и реагентов: ΔS = S(продуктов) − S(реагентов).",
+        "uk": "Ентропія S — міра безладу; її вимірюють у Дж/К. Зміну ентропії реакції знаходять як різницю сум ентропій продуктів і реагентів: ΔS = S(продуктів) − S(реагентів).",
+        "en": "Entropy S is a measure of disorder, measured in J/K. The entropy change of a reaction is the difference between the total entropies of products and reactants: ΔS = S(products) − S(reactants)."
+      },
+      "examples": [
+        {
+          "ru": "S(продуктов) = 213,8 Дж/К, S(реагентов) = 197,7 Дж/К → ΔS = 16,1 Дж/К.",
+          "uk": "S(продуктів) = 213,8 Дж/К, S(реагентів) = 197,7 Дж/К → ΔS = 16,1 Дж/К.",
+          "en": "S(products) = 213.8 J/K, S(reactants) = 197.7 J/K → ΔS = 16.1 J/K."
+        }
+      ],
+      "prerequisites": ["chemistry.thermochemistry.reaction_heat"],
+      "related": ["chemistry.chemical_thermodynamics.gibbs_energy"],
+      "rule_ids": ["chemistry.chemical_thermodynamics.entropy_reaction"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.gibbs_energy",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "title": {
+        "ru": "Энергия Гиббса и направление реакции",
+        "uk": "Енергія Гіббса та напрям реакції",
+        "en": "Gibbs energy and reaction direction"
+      },
+      "definition": {
+        "ru": "Энергия Гиббса объединяет энтальпию и энтропию: ΔG = ΔH − T·ΔS. Если ΔG < 0, реакция идёт самопроизвольно; граница самопроизвольности наступает при температуре T = ΔH/ΔS.",
+        "uk": "Енергія Гіббса поєднує ентальпію та ентропію: ΔG = ΔH − T·ΔS. Якщо ΔG < 0, реакція перебігає мимовільно; межа мимовільності настає за температури T = ΔH/ΔS.",
+        "en": "Gibbs energy combines enthalpy and entropy: ΔG = ΔH − T·ΔS. If ΔG < 0 the reaction proceeds spontaneously; the boundary of spontaneity occurs at the temperature T = ΔH/ΔS."
+      },
+      "examples": [
+        {
+          "ru": "ΔH = 178 кДж, ΔS = 160 Дж/К, T = 500 К → ΔG = 178000 − 500·160 = 98000 Дж. Граница: T = 178000/160 = 1112,5 К.",
+          "uk": "ΔH = 178 кДж, ΔS = 160 Дж/К, T = 500 К → ΔG = 178000 − 500·160 = 98000 Дж. Межа: T = 178000/160 = 1112,5 К.",
+          "en": "ΔH = 178 kJ, ΔS = 160 J/K, T = 500 K → ΔG = 178000 − 500·160 = 98000 J. Boundary: T = 178000/160 = 1112.5 K."
+        }
+      ],
+      "prerequisites": [
+        "chemistry.chemical_thermodynamics.reaction_enthalpy",
+        "chemistry.chemical_thermodynamics.entropy"
+      ],
+      "related": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "rule_ids": [
+        "chemistry.chemical_thermodynamics.gibbs_energy",
+        "chemistry.chemical_thermodynamics.equilibrium_temperature"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.chemical_thermodynamics.gibbs_equilibrium",
+      "domain": "chemistry",
+      "topic": "chemical_thermodynamics",
+      "title": {
+        "ru": "Связь энергии Гиббса с константой равновесия",
+        "uk": "Зв'язок енергії Гіббса з константою рівноваги",
+        "en": "Gibbs energy and the equilibrium constant"
+      },
+      "definition": {
+        "ru": "Стандартная энергия Гиббса реакции связана с константой равновесия уравнением ΔG = −R·T·ln K. Отрицательная ΔG при K > 1 означает, что равновесие смещено в сторону продуктов.",
+        "uk": "Стандартна енергія Гіббса реакції пов'язана з константою рівноваги рівнянням ΔG = −R·T·ln K. Від'ємна ΔG при K > 1 означає, що рівновага зміщена в бік продуктів.",
+        "en": "The standard Gibbs energy of a reaction is related to the equilibrium constant by ΔG = −R·T·ln K. A negative ΔG with K > 1 means the equilibrium is shifted towards products."
+      },
+      "examples": [
+        {
+          "ru": "T = 298 К, K = 10 → ΔG = −8,314·298·ln 10 ≈ −5704,8 Дж/моль.",
+          "uk": "T = 298 К, K = 10 → ΔG = −8,314·298·ln 10 ≈ −5704,8 Дж/моль.",
+          "en": "T = 298 K, K = 10 → ΔG = −8.314·298·ln 10 ≈ −5704.8 J/mol."
+        }
+      ],
+      "prerequisites": [
+        "chemistry.chemical_thermodynamics.gibbs_energy",
+        "chemistry.kinetics.equilibrium_constant"
+      ],
+      "related": ["chemistry.kinetics.temperature_dependence"],
+      "rule_ids": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.analytical_chemistry.titration",
+      "domain": "chemistry",
+      "topic": "analytical_chemistry",
+      "title": {
+        "ru": "Титрование и закон эквивалентов",
+        "uk": "Титрування та закон еквівалентів",
+        "en": "Titration and the law of equivalents"
+      },
+      "definition": {
+        "ru": "В точке эквивалентности количества эквивалентов титранта и определяемого вещества равны: c_к·V_к·z_к = c_щ·V_щ·z_щ. Отсюда находят неизвестную концентрацию, а массу вещества — по формуле m = N·V·M/z.",
+        "uk": "У точці еквівалентності кількості еквівалентів титранту й визначуваної речовини рівні: c_к·V_к·z_к = c_л·V_л·z_л. Звідси знаходять невідому концентрацію, а масу речовини — за формулою m = N·V·M/z.",
+        "en": "At the equivalence point the amounts of equivalents of the titrant and the analyte are equal: c_a·V_a·z_a = c_t·V_t·z_t. This gives the unknown concentration, and the mass of the analyte follows from m = N·V·M/z."
+      },
+      "examples": [
+        {
+          "ru": "20 мл щёлочи 100 моль/м³ (z = 1) нейтрализуют 25 мл кислоты (z = 1): c_к = 100·0,02/0,025 = 80 моль/м³.",
+          "uk": "20 мл лугу 100 моль/м³ (z = 1) нейтралізують 25 мл кислоти (z = 1): c_к = 100·0,02/0,025 = 80 моль/м³.",
+          "en": "20 mL of 100 mol/m³ alkali (z = 1) neutralises 25 mL of acid (z = 1): c_a = 100·0.02/0.025 = 80 mol/m³."
+        }
+      ],
+      "prerequisites": [
+        "chemistry.solutions.concentration",
+        "chemistry.redox.equivalent_amount"
+      ],
+      "related": ["chemistry.acids_bases.neutralization"],
+      "rule_ids": [
+        "chemistry.analytical_chemistry.titration_concentration",
+        "chemistry.analytical_chemistry.analyte_mass"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.coordination.complex_charge",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "title": {
+        "ru": "Заряд комплексного иона",
+        "uk": "Заряд комплексного йона",
+        "en": "Charge of a complex ion"
+      },
+      "definition": {
+        "ru": "Заряд комплексного иона равен сумме степени окисления комплексообразователя и зарядов всех лигандов: q = z + n·q_лиганда. Например, для [PtCl₄]²⁻: 2 + 4·(−1) = −2.",
+        "uk": "Заряд комплексного йона дорівнює сумі ступеня окиснення комплексоутворювача та зарядів усіх лігандів: q = z + n·q_ліганда. Наприклад, для [PtCl₄]²⁻: 2 + 4·(−1) = −2.",
+        "en": "The charge of a complex ion is the sum of the oxidation state of the central ion and the charges of all ligands: q = z + n·q_ligand. For example, for [PtCl₄]²⁻: 2 + 4·(−1) = −2."
+      },
+      "examples": [
+        {
+          "ru": "[Ag(NH₃)₂]⁺: z = +1, лиганды NH₃ нейтральны → q = +1.",
+          "uk": "[Ag(NH₃)₂]⁺: z = +1, ліганди NH₃ нейтральні → q = +1.",
+          "en": "[Ag(NH₃)₂]⁺: z = +1 and NH₃ ligands are neutral → q = +1."
+        }
+      ],
+      "prerequisites": ["chemistry.redox.oxidation_state"],
+      "related": ["chemistry.coordination.coordination_number"],
+      "rule_ids": ["chemistry.coordination.complex_charge"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.coordination.coordination_number",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "title": {
+        "ru": "Координационное число и дентатность",
+        "uk": "Координаційне число та дентатність",
+        "en": "Coordination number and denticity"
+      },
+      "definition": {
+        "ru": "Координационное число — число связей комплексообразователя с лигандами. Оно равно числу лигандов, умноженному на их дентатность (число связей одного лиганда): cn = n_лигандов·dent.",
+        "uk": "Координаційне число — число зв'язків комплексоутворювача з лігандами. Воно дорівнює числу лігандів, помноженому на їх дентатність (число зв'язків одного ліганда): cn = n_лігандів·dent.",
+        "en": "The coordination number is the number of bonds between the central ion and its ligands. It equals the number of ligands times their denticity (bonds per ligand): cn = n_ligands·dent."
+      },
+      "examples": [
+        {
+          "ru": "Два бидентатных лиганда: cn = 2·2 = 4. Шесть монодентатных: cn = 6·1 = 6.",
+          "uk": "Два бідентатні ліганди: cn = 2·2 = 4. Шість монодентатних: cn = 6·1 = 6.",
+          "en": "Two bidentate ligands: cn = 2·2 = 4. Six monodentate ligands: cn = 6·1 = 6."
+        }
+      ],
+      "prerequisites": ["chemistry.coordination.complex_charge"],
+      "related": ["chemistry.coordination.instability_constant"],
+      "rule_ids": ["chemistry.coordination.coordination_number"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.coordination.instability_constant",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "title": {
+        "ru": "Константа нестойкости комплекса",
+        "uk": "Константа нестійкості комплексу",
+        "en": "Instability constant of a complex"
+      },
+      "definition": {
+        "ru": "Константа нестойкости описывает равновесие распада комплекса ML ⇄ M + L: K = [M]·[L]/[ML]. Чем меньше K, тем прочнее комплекс.",
+        "uk": "Константа нестійкості описує рівновагу розпаду комплексу ML ⇄ M + L: K = [M]·[L]/[ML]. Чим менша K, тим міцніший комплекс.",
+        "en": "The instability constant describes the dissociation equilibrium ML ⇄ M + L: K = [M]·[L]/[ML]. The smaller K, the more stable the complex."
+      },
+      "examples": [
+        {
+          "ru": "[M] = 0,002, [L] = 0,004, [ML] = 0,08 моль/м³ → K = 0,002·0,004/0,08 = 0,0001.",
+          "uk": "[M] = 0,002, [L] = 0,004, [ML] = 0,08 моль/м³ → K = 0,002·0,004/0,08 = 0,0001.",
+          "en": "[M] = 0.002, [L] = 0.004, [ML] = 0.08 mol/m³ → K = 0.002·0.004/0.08 = 0.0001."
+        }
+      ],
+      "prerequisites": [
+        "chemistry.solutions.concentration",
+        "chemistry.kinetics.equilibrium_constant"
+      ],
+      "related": ["chemistry.coordination.coordination_number"],
+      "rule_ids": ["chemistry.coordination.instability_constant"],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.electrochemistry.emf_cell",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "title": {
+        "ru": "ЭДС гальванического элемента и уравнение Нернста",
+        "uk": "ЕРС гальванічного елемента та рівняння Нернста",
+        "en": "Galvanic cell EMF and the Nernst equation"
+      },
+      "definition": {
+        "ru": "Стандартная ЭДС гальванического элемента равна разности потенциалов катода и анода: E = E_катода − E_анода. При концентрациях, отличных от стандартных, ЭДС уточняют по уравнению Нернста: E = E° − (R·T/(z·F))·ln Q.",
+        "uk": "Стандартна ЕРС гальванічного елемента дорівнює різниці потенціалів катода й анода: E = E_катода − E_анода. За концентрацій, відмінних від стандартних, ЕРС уточнюють за рівнянням Нернста: E = E° − (R·T/(z·F))·ln Q.",
+        "en": "The standard EMF of a galvanic cell equals the difference of the cathode and anode potentials: E = E_cathode − E_anode. At non-standard concentrations the EMF is refined by the Nernst equation: E = E° − (R·T/(z·F))·ln Q."
+      },
+      "examples": [
+        {
+          "ru": "Медно-цинковый элемент: E = 0,34 − (−0,76) = 1,1 В. При T = 298 К, z = 2, Q = 0,01: E = 1,1 − (8,314·298/(2·96500))·ln 0,01 ≈ 1,159 В.",
+          "uk": "Мідно-цинковий елемент: E = 0,34 − (−0,76) = 1,1 В. За T = 298 К, z = 2, Q = 0,01: E = 1,1 − (8,314·298/(2·96500))·ln 0,01 ≈ 1,159 В.",
+          "en": "Copper–zinc cell: E = 0.34 − (−0.76) = 1.1 V. With T = 298 K, z = 2, Q = 0.01: E = 1.1 − (8.314·298/(2·96500))·ln 0.01 ≈ 1.159 V."
+        }
+      ],
+      "prerequisites": ["chemistry.electrochemistry.faraday_mass"],
+      "related": ["chemistry.chemical_thermodynamics.gibbs_equilibrium"],
+      "rule_ids": [
+        "chemistry.electrochemistry.emf_cell",
+        "chemistry.electrochemistry.nernst_equation"
+      ],
+      "source": "LUMEN chemistry concepts wave 9"
+    },
+    {
+      "id": "chemistry.electrochemistry.current_efficiency",
+      "domain": "chemistry",
+      "topic": "electrochemistry",
+      "title": {
+        "ru": "Выход по току",
+        "uk": "Вихід за струмом",
+        "en": "Current efficiency"
+      },
+      "definition": {
+        "ru": "Выход по току — доля теоретически возможного количества продукта электролиза, которую получили на практике: η = m(практ)/m(теор). Его выражают безразмерным числом или в процентах.",
+        "uk": "Вихід за струмом — частка теоретично можливої кількості продукту електролізу, яку одержали практично: η = m(практ)/m(теор). Його виражають безрозмірним числом або у відсотках.",
+        "en": "Current efficiency is the fraction of the theoretically possible electrolysis product actually obtained: η = m(pract)/m(theor). It is expressed as a dimensionless number or as a percentage."
+      },
+      "examples": [
+        {
+          "ru": "Практически 0,9 кг, теоретически 1 кг → η = 0,9/1 = 0,9 (90 %).",
+          "uk": "Практично 0,9 кг, теоретично 1 кг → η = 0,9/1 = 0,9 (90 %).",
+          "en": "0.9 kg obtained practically, 1 kg theoretically → η = 0.9/1 = 0.9 (90%)."
+        }
+      ],
+      "prerequisites": ["chemistry.electrochemistry.faraday_mass"],
+      "related": ["chemistry.electrochemistry.emf_cell"],
+      "rule_ids": ["chemistry.electrochemistry.current_efficiency"],
+      "source": "LUMEN chemistry concepts wave 9"
+    }
+  ]
+}

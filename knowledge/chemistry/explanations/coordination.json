@@ -1,0 +1,94 @@
+{
+  "package_id": "chemistry.explanations.coordination",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "coordination",
+  "source": "LUMEN chemistry explanations wave 13",
+  "templates": [
+    {
+      "key": "chemistry.coordination.complex_charge",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "angles": {
+        "plain": {"ru": "Заряд комплексного иона складывается из степени окисления комплексообразователя и зарядов лигандов: q = z + n·q_lig.", "uk": "Заряд комплексного йона складається зі ступеня окиснення комплексоутворювача й зарядів лігандів: q = z + n·q_lig.", "en": "The charge of a complex ion is the oxidation state of the central ion plus the charges of the ligands: q = z + n·q_lig."},
+        "why": {"ru": "Комплекс в целом нейтрален или заряжен. Заряд — это заряд центрального иона плюс сумма зарядов n лигандов, каждый с зарядом q_lig.", "uk": "Комплекс загалом нейтральний або заряджений. Заряд — це заряд центрального йона плюс сума зарядів n лігандів, кожен із зарядом q_lig.", "en": "The complex is either neutral or charged. Its charge is the central ion charge plus the sum of the charges of n ligands, each with charge q_lig."},
+        "dimension": {"ru": "Все величины безразмерны: заряды считаются в единицах элементарного заряда.", "uk": "Всі величини безрозмірні: заряди рахуються в одиницях елементарного заряду.", "en": "All quantities are dimensionless: charges are counted in units of the elementary charge."},
+        "reverse": {"ru": "Зная заряд комплекса, находят степень окисления: z = q − n·q_lig.", "uk": "Знаючи заряд комплексу, знаходять ступінь окиснення: z = q − n·q_lig.", "en": "Given the complex charge, the oxidation state is z = q − n·q_lig."}
+      },
+      "title": {"ru": "Заряд комплексного иона", "uk": "Заряд комплексного йона", "en": "Charge of a complex ion"},
+      "short": {"ru": "q = z + n·q_lig.", "uk": "q = z + n·q_lig.", "en": "q = z + n·q_lig."},
+      "detailed": {
+        "what": {"ru": "Находим заряд комплексного иона: {result_symbol} = z + n · q_lig.", "uk": "Знаходимо заряд комплексного йона: {result_symbol} = z + n · q_lig.", "en": "Find the charge of the complex ion: {result_symbol} = z + n · q_lig."},
+        "why": {"ru": "К степени окисления центрального иона прибавляем суммарный заряд лигандов n·q_lig (лиганды обычно отрицательные — q_lig < 0).", "uk": "До ступеня окиснення центрального йона додаємо сумарний заряд лігандів n·q_lig (ліганди зазвичай від'ємні — q_lig < 0).", "en": "Add the total ligand charge n·q_lig to the oxidation state of the central ion (ligands are usually negative, q_lig < 0)."},
+        "formula": "q = z + n * q_lig",
+        "substitution": "{z} + {n} · ({q_lig}) = {result_value}",
+        "result": {"ru": "Заряд комплексного иона равен {result_value}.", "uk": "Заряд комплексного йона дорівнює {result_value}.", "en": "The charge of the complex ion is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Заряд комплекса — это алгебраическая сумма заряда центрального иона и всех лигандов.", "uk": "Заряд комплексу — це алгебраїчна сума заряду центрального йона та всіх лігандів.", "en": "The charge of a complex is the algebraic sum of the central ion charge and all ligands."},
+        "micro_steps": [
+          {"ru": "Степень окисления комплексообразователя: z = {z}.", "uk": "Ступінь окиснення комплексоутворювача: z = {z}.", "en": "Oxidation state of the central ion: z = {z}."},
+          {"ru": "Суммарный заряд лигандов: n·q_lig = {n}·({q_lig}).", "uk": "Сумарний заряд лігандів: n·q_lig = {n}·({q_lig}).", "en": "Total ligand charge: n·q_lig = {n}·({q_lig})."},
+          {"ru": "Складываем: q = {substitution}.", "uk": "Додаємо: q = {substitution}.", "en": "Add: q = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.coordination.coordination_number",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "angles": {
+        "plain": {"ru": "Координационное число — это число связей комплексообразователя с лигандами: cn = n_lig·dent.", "uk": "Координаційне число — це число зв'язків комплексоутворювача з лігандами: cn = n_lig·dent.", "en": "The coordination number is the number of bonds between the central ion and the ligands: cn = n_lig·dent."},
+        "why": {"ru": "Каждый лиганд образует с центром dent донорных связей (дентатность). Поэтому общее число связей — число лигандов, умноженное на дентатность.", "uk": "Кожен ліганд утворює з центром dent донорних зв'язків (дентатність). Тому загальне число зв'язків — число лігандів, помножене на дентатність.", "en": "Each ligand forms dent donor bonds to the centre (its denticity). So the total number of bonds is the number of ligands times the denticity."},
+        "dimension": {"ru": "Это счётные величины, у них размерность «1».", "uk": "Це лічильні величини, у них розмірність «1».", "en": "These are counting quantities with dimension \"1\"."},
+        "reverse": {"ru": "Обратно: число лигандов n_lig = cn/dent — например, 6 связей при бидентатных лигандах дают 3 лиганда.", "uk": "Обернено: число лігандів n_lig = cn/dent — наприклад, 6 зв'язків при бідентатних лігандах дають 3 ліганди.", "en": "In reverse: the number of ligands n_lig = cn/dent — for example, 6 bonds with bidentate ligands mean 3 ligands."}
+      },
+      "title": {"ru": "Координационное число", "uk": "Координаційне число", "en": "Coordination number"},
+      "short": {"ru": "cn = n_lig·dent.", "uk": "cn = n_lig·dent.", "en": "cn = n_lig·dent."},
+      "detailed": {
+        "what": {"ru": "Находим координационное число по числу лигандов и их дентатности: {result_symbol} = n_lig · dent.", "uk": "Знаходимо координаційне число за кількістю лігандів і їхньою дентатністю: {result_symbol} = n_lig · dent.", "en": "Find the coordination number from the number of ligands and their denticity: {result_symbol} = n_lig · dent."},
+        "why": {"ru": "Монодентатный лиганд (dent = 1) даёт одну связь, бидентатный (dent = 2) — две. Общее число связей равно произведению.", "uk": "Монодентатний ліганд (dent = 1) дає один зв'язок, бідентатний (dent = 2) — два. Загальне число зв'язків дорівнює добутку.", "en": "A monodentate ligand (dent = 1) forms one bond, a bidentate one (dent = 2) forms two. The total is the product."},
+        "formula": "cn = n_lig * dent",
+        "substitution": "{n_lig} · {dent} = {result_value}",
+        "result": {"ru": "Координационное число равно {result_value}.", "uk": "Координаційне число дорівнює {result_value}.", "en": "The coordination number is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Координационное число — сколько донорных атомов окружает комплексообразователь.", "uk": "Координаційне число — скільки донорних атомів оточує комплексоутворювач.", "en": "The coordination number is how many donor atoms surround the central ion."},
+        "micro_steps": [
+          {"ru": "Число лигандов: n_lig = {n_lig}.", "uk": "Число лігандів: n_lig = {n_lig}.", "en": "Number of ligands: n_lig = {n_lig}."},
+          {"ru": "Дентатность: dent = {dent}.", "uk": "Дентатність: dent = {dent}.", "en": "Denticity: dent = {dent}."},
+          {"ru": "Перемножаем: cn = {substitution}.", "uk": "Перемножуємо: cn = {substitution}.", "en": "Multiply: cn = {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "chemistry.coordination.instability_constant",
+      "domain": "chemistry",
+      "topic": "coordination",
+      "angles": {
+        "plain": {"ru": "Комплекс распадается: ML ⇌ M + L. Константа нестойкости — константа равновесия этого распада: K = c_M·c_L/c_complex.", "uk": "Комплекс розпадається: ML ⇌ M + L. Константа нестійкості — константа рівноваги цього розпаду: K = c_M·c_L/c_complex.", "en": "The complex dissociates: ML ⇌ M + L. The instability constant is the equilibrium constant of this dissociation: K = c_M·c_L/c_complex."},
+        "why": {"ru": "Чем больше K, тем больше комплекса распалось и тем менее он устойчив. Чем меньше K — тем прочнее комплекс.", "uk": "Чим більша K, тим більше комплексу розпалося й тим менш він стійкий. Чим менша K — тим міцніший комплекс.", "en": "The larger K, the more complex has dissociated and the less stable it is. The smaller K, the stronger the complex."},
+        "dimension": {"ru": "Для комплекса состава 1:1 K имеет размерность концентрации (моль/м³ или моль/л).", "uk": "Для комплексу складу 1:1 K має розмірність концентрації (моль/м³ або моль/л).", "en": "For a 1:1 complex K has the dimension of concentration (mol/m³ or mol/L)."},
+        "reverse": {"ru": "Зная K, находят равновесную концентрацию комплекса: c_complex = c_M·c_L/K.", "uk": "Знаючи K, знаходять рівноважну концентрацію комплексу: c_complex = c_M·c_L/K.", "en": "Given K, find the equilibrium complex concentration: c_complex = c_M·c_L/K."}
+      },
+      "title": {"ru": "Константа нестойкости комплекса", "uk": "Константа нестійкості комплексу", "en": "Complex instability constant"},
+      "short": {"ru": "K = c_M·c_L / c_complex.", "uk": "K = c_M·c_L / c_complex.", "en": "K = c_M·c_L / c_complex."},
+      "detailed": {
+        "what": {"ru": "Находим константу нестойкости комплекса состава 1:1: {result_symbol} = c_M · c_L / c_complex.", "uk": "Знаходимо константу нестійкості комплексу складу 1:1: {result_symbol} = c_M · c_L / c_complex.", "en": "Find the instability constant of a 1:1 complex: {result_symbol} = c_M · c_L / c_complex."},
+        "why": {"ru": "В выражении константы равновесия в числителе стоят концентрации продуктов распада (ионы M и L), в знаменателе — концентрация целого комплекса.", "uk": "У виразі константи рівноваги в чисельнику стоять концентрації продуктів розпаду (йони M і L), у знаменнику — концентрація цілого комплексу.", "en": "In the equilibrium-constant expression the numerator holds the concentrations of dissociation products (M and L ions), and the denominator holds the intact complex concentration."},
+        "formula": "K = c_M * c_L / c_complex",
+        "substitution": "{c_M} · {c_L} / {c_complex} = {result_value}",
+        "result": {"ru": "Константа нестойкости равна {result_value} моль/м³ (в единицах СИ).", "uk": "Константа нестійкості дорівнює {result_value} моль/м³ (в одиницях СІ).", "en": "The instability constant is {result_value} mol/m³ (SI units)."}
+      },
+      "deep": {
+        "intro": {"ru": "Константа нестойкости оценивает, насколько прочен комплекс в растворе.", "uk": "Константа нестійкості оцінює, наскільки міцний комплекс у розчині.", "en": "The instability constant estimates how stable the complex is in solution."},
+        "micro_steps": [
+          {"ru": "Уравнение распада: [ML] ⇌ M + L.", "uk": "Рівняння розпаду: [ML] ⇌ M + L.", "en": "Dissociation equation: [ML] ⇌ M + L."},
+          {"ru": "Константа равновесия распада: K = [M]·[L]/[ML].", "uk": "Константа рівноваги розпаду: K = [M]·[L]/[ML].", "en": "Equilibrium constant of dissociation: K = [M]·[L]/[ML]."},
+          {"ru": "Подставляем: K = {substitution}.", "uk": "Підставляємо: K = {substitution}.", "en": "Substitute: K = {substitution}."}
+        ]
+      }
+    }
+  ]
+}

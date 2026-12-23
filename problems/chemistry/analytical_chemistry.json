@@ -1,0 +1,85 @@
+{
+  "package_id": "chemistry.analytical_chemistry.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "analytical_chemistry",
+  "source": "LUMEN chemistry wave 9 (curriculum: analytical chemistry, titrimetry)",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.analytical_chemistry.titration_concentration.1",
+      "title": {
+        "ru": "Концентрация по результатам титрования",
+        "uk": "Концентрація за результатами титрування",
+        "en": "Concentration from a titration"
+      },
+      "statement": {
+        "ru": "На титрование 25 мл раствора кислоты (z = 1) пошло 20 мл раствора щёлочи с молярной концентрацией эквивалента 100 моль/м³ (z = 1). Найдите молярную концентрацию эквивалента кислоты c_к = c_щ·V_щ·z_щ/(V_к·z_к). Ответ дайте в моль/м³.",
+        "uk": "На титрування 25 мл розчину кислоти (z = 1) пішло 20 мл розчину лугу з молярною концентрацією еквівалента 100 моль/м³ (z = 1). Знайдіть молярну концентрацію еквівалента кислоти c_к = c_л·V_л·z_л/(V_к·z_к). Відповідь дайте в моль/м³.",
+        "en": "Titrating 25 mL of an acid solution (z = 1) required 20 mL of an alkali solution with equivalent concentration 100 mol/m³ (z = 1). Find the acid equivalent concentration c_a = c_t·V_t·z_t/(V_a·z_a) in mol/m³."
+      },
+      "model": {
+        "problem_id": "problem-chem-analytical-chemistry-titration-concentration-1",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_t", "value": 100, "unit": "mol/m^3"},
+          {"symbol": "V_t", "value": 0.02, "unit": "L"},
+          {"symbol": "z_t", "value": 1},
+          {"symbol": "V_a", "value": 0.025, "unit": "L"},
+          {"symbol": "z_a", "value": 1}
+        ],
+        "unknowns": [{"symbol": "c_a"}],
+        "equations": [],
+        "requested_outputs": ["c_a"]
+      },
+      "parameters": [
+        {"symbol": "c_t", "label": {"ru": "Концентрация титранта, моль/м³", "uk": "Концентрація титранту, моль/м³", "en": "Titrant concentration, mol/m³"}, "min": "20", "max": "200", "step": "10"},
+        {"symbol": "V_t", "label": {"ru": "Объём титранта, л", "uk": "Об'єм титранту, л", "en": "Titrant volume, L"}, "min": "0.01", "max": "0.05", "step": "0.005"},
+        {"symbol": "V_a", "label": {"ru": "Объём пробы, л", "uk": "Об'єм проби, л", "en": "Sample volume, L"}, "min": "0.01", "max": "0.06", "step": "0.005"}
+      ],
+      "expected_answer": {"c_a": "80"},
+      "difficulty": 2,
+      "tags": ["chemistry", "analytical-chemistry", "titration"]
+    },
+    {
+      "id": "problem.chem.analytical_chemistry.analyte_mass.1",
+      "title": {
+        "ru": "Масса вещества по результатам титрования",
+        "uk": "Маса речовини за результатами титрування",
+        "en": "Mass of an analyte from a titration"
+      },
+      "statement": {
+        "ru": "На титрование пробы израсходован раствор с молярной концентрацией эквивалента N = 100 моль/м³ объёмом V = 0,2 л. Найдите массу растворённого вещества (M = 40 г/моль = 0,04 кг/моль, z = 1) по формуле m = N·V·M/z в килограммах.",
+        "uk": "На титрування проби витрачено розчин з молярною концентрацією еквівалента N = 100 моль/м³ об'ємом V = 0,2 л. Знайдіть масу розчиненої речовини (M = 40 г/моль = 0,04 кг/моль, z = 1) за формулою m = N·V·M/z у кілограмах.",
+        "en": "Titrating the sample consumed a solution with equivalent concentration N = 100 mol/m³ and volume V = 0.2 L. Find the mass of the dissolved substance (M = 40 g/mol = 0.04 kg/mol, z = 1) using m = N·V·M/z in kilograms."
+      },
+      "model": {
+        "problem_id": "problem-chem-analytical-chemistry-analyte-mass-1",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N", "value": 100, "unit": "mol/m^3"},
+          {"symbol": "V", "value": 0.2, "unit": "L"},
+          {"symbol": "M", "value": 0.04, "unit": "kg/mol"},
+          {"symbol": "z", "value": 1}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Молярная концентрация эквивалента, моль/м³", "uk": "Молярна концентрація еквівалента, моль/м³", "en": "Equivalent concentration, mol/m³"}, "min": "50", "max": "500", "step": "50"},
+        {"symbol": "V", "label": {"ru": "Объём, л", "uk": "Об'єм, л", "en": "Volume, L"}, "min": "0.05", "max": "1", "step": "0.05"}
+      ],
+      "expected_answer": {"m": "0.0008"},
+      "difficulty": 2,
+      "tags": ["chemistry", "analytical-chemistry", "titration"]
+    }
+  ]
+}

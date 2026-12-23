@@ -1,0 +1,116 @@
+{
+  "package_id": "chemistry.coordination.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "chemistry",
+  "topic": "coordination",
+  "source": "LUMEN chemistry wave 9 (curriculum: coordination chemistry)",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.chem.coordination.complex_charge.1",
+      "title": {
+        "ru": "Заряд комплексного иона",
+        "uk": "Заряд комплексного йона",
+        "en": "Charge of a complex ion"
+      },
+      "statement": {
+        "ru": "В комплексном ионе [PtCl₄] степень окисления платины +2, четыре лиганда Cl⁻ имеют заряд −1 каждый. Найдите заряд комплексного иона q = z + n·q_лиганда.",
+        "uk": "У комплексному йоні [PtCl₄] ступінь окиснення платини +2, чотири ліганди Cl⁻ мають заряд −1 кожен. Знайдіть заряд комплексного йону q = z + n·q_ліганда.",
+        "en": "In the complex ion [PtCl₄] platinum has oxidation state +2 and the four Cl⁻ ligands each have charge −1. Find the charge of the complex ion q = z + n·q_ligand."
+      },
+      "model": {
+        "problem_id": "problem-chem-coordination-complex-charge-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "z", "value": 2},
+          {"symbol": "n", "value": 4},
+          {"symbol": "q_lig", "value": -1}
+        ],
+        "unknowns": [{"symbol": "q"}],
+        "equations": [],
+        "requested_outputs": ["q"]
+      },
+      "parameters": [
+        {"symbol": "z", "label": {"ru": "Степень окисления комплексообразователя", "uk": "Ступінь окиснення комплексоутворювача", "en": "Oxidation state of the central ion"}, "min": "1", "max": "3", "step": "1"},
+        {"symbol": "n", "label": {"ru": "Число лигандов", "uk": "Число лігандів", "en": "Number of ligands"}, "min": "4", "max": "6", "step": "1"}
+      ],
+      "expected_answer": {"q": "-2"},
+      "difficulty": 1,
+      "tags": ["chemistry", "coordination", "complex-charge"]
+    },
+    {
+      "id": "problem.chem.coordination.coordination_number.1",
+      "title": {
+        "ru": "Координационное число",
+        "uk": "Координаційне число",
+        "en": "Coordination number"
+      },
+      "statement": {
+        "ru": "В комплексе два бидентатных лиганда: каждый лиганд образует две связи с комплексообразователем. Найдите координационное число cn = n_лигандов·dent.",
+        "uk": "У комплексі два бідентатні ліганди: кожен ліганд утворює два зв'язки з комплексоутворювачем. Знайдіть координаційне число cn = n_лігандів·dent.",
+        "en": "The complex contains two bidentate ligands: each ligand forms two bonds with the central ion. Find the coordination number cn = n_ligands·dent."
+      },
+      "model": {
+        "problem_id": "problem-chem-coordination-coordination-number-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n_lig", "value": 2},
+          {"symbol": "dent", "value": 2}
+        ],
+        "unknowns": [{"symbol": "cn"}],
+        "equations": [],
+        "requested_outputs": ["cn"]
+      },
+      "parameters": [
+        {"symbol": "n_lig", "label": {"ru": "Число лигандов", "uk": "Число лігандів", "en": "Number of ligands"}, "min": "1", "max": "6", "step": "1"},
+        {"symbol": "dent", "label": {"ru": "Дентатность лиганда", "uk": "Дентатність ліганду", "en": "Ligand denticity"}, "min": "1", "max": "3", "step": "1"}
+      ],
+      "expected_answer": {"cn": "4"},
+      "difficulty": 1,
+      "tags": ["chemistry", "coordination", "coordination-number"]
+    },
+    {
+      "id": "problem.chem.coordination.instability_constant.1",
+      "title": {
+        "ru": "Константа нестойкости комплекса",
+        "uk": "Константа нестійкості комплексу",
+        "en": "Instability constant of a complex"
+      },
+      "statement": {
+        "ru": "В растворе комплекса установилось равновесие. Равновесные концентрации: [M] = 0,002 моль/м³, [L] = 0,004 моль/м³, [ML] = 0,08 моль/м³. Найдите константу нестойкости K = [M]·[L]/[ML].",
+        "uk": "У розчині комплексу встановилася рівновага. Рівноважні концентрації: [M] = 0,002 моль/м³, [L] = 0,004 моль/м³, [ML] = 0,08 моль/м³. Знайдіть константу нестійкості K = [M]·[L]/[ML].",
+        "en": "A complex solution is at equilibrium. The equilibrium concentrations are [M] = 0.002 mol/m³, [L] = 0.004 mol/m³ and [ML] = 0.08 mol/m³. Find the instability constant K = [M]·[L]/[ML]."
+      },
+      "model": {
+        "problem_id": "problem-chem-coordination-instability-constant-1",
+        "domain": "chemistry",
+        "topic": "coordination",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_M", "value": 0.002, "unit": "mol/m^3"},
+          {"symbol": "c_L", "value": 0.004, "unit": "mol/m^3"},
+          {"symbol": "c_complex", "value": 0.08, "unit": "mol/m^3"}
+        ],
+        "unknowns": [{"symbol": "K"}],
+        "equations": [],
+        "requested_outputs": ["K"]
+      },
+      "parameters": [
+        {"symbol": "c_M", "label": {"ru": "[M], моль/м³", "uk": "[M], моль/м³", "en": "[M], mol/m³"}, "min": "0.001", "max": "0.02", "step": "0.001"},
+        {"symbol": "c_L", "label": {"ru": "[L], моль/м³", "uk": "[L], моль/м³", "en": "[L], mol/m³"}, "min": "0.002", "max": "0.02", "step": "0.002"},
+        {"symbol": "c_complex", "label": {"ru": "[ML], моль/м³", "uk": "[ML], моль/м³", "en": "[ML], mol/m³"}, "min": "0.01", "max": "0.1", "step": "0.01"}
+      ],
+      "expected_answer": {"K": "0.0001"},
+      "difficulty": 2,
+      "tags": ["chemistry", "coordination", "instability-constant"]
+    }
+  ]
+}

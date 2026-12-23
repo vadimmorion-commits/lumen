@@ -1,0 +1,110 @@
+{
+  "cases": [
+    {
+      "id": "chem.analytical_chemistry.titration_concentration.1",
+      "description": "Титрование: c_t = 100 моль/м³, V_t = 0,02 л, z_t = 1, V_a = 0,025 л, z_a = 1 → c_a = 80 моль/м³",
+      "model": {
+        "problem_id": "golden-chem-analytical-titration-concentration-1",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_t", "value": 100, "unit": "mol/m^3"},
+          {"symbol": "V_t", "value": 0.02, "unit": "L"},
+          {"symbol": "z_t", "value": 1},
+          {"symbol": "V_a", "value": 0.025, "unit": "L"},
+          {"symbol": "z_a", "value": 1}
+        ],
+        "unknowns": [{"symbol": "c_a"}],
+        "equations": [],
+        "requested_outputs": ["c_a"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"c_a": "80"}],
+      "required_rule_ids": ["chemistry.analytical_chemistry.titration_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.analytical_chemistry.titration_concentration.2",
+      "description": "Титрование: c_t = 200 моль/м³, V_t = 0,01 л, z_t = 1, V_a = 0,02 л, z_a = 2 → c_a = 50 моль/м³",
+      "model": {
+        "problem_id": "golden-chem-analytical-titration-concentration-2",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "c_t", "value": 200, "unit": "mol/m^3"},
+          {"symbol": "V_t", "value": 0.01, "unit": "L"},
+          {"symbol": "z_t", "value": 1},
+          {"symbol": "V_a", "value": 0.02, "unit": "L"},
+          {"symbol": "z_a", "value": 2}
+        ],
+        "unknowns": [{"symbol": "c_a"}],
+        "equations": [],
+        "requested_outputs": ["c_a"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"c_a": "50"}],
+      "required_rule_ids": ["chemistry.analytical_chemistry.titration_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.analytical_chemistry.analyte_mass.1",
+      "description": "Масса по нормальности: N = 500 моль/м³, V = 0,002 л, M = 0,04 кг/моль, z = 1 → m = 4·10⁻⁵ кг (0,04 г)",
+      "model": {
+        "problem_id": "golden-chem-analytical-analyte-mass-1",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N", "value": 500, "unit": "mol/m^3"},
+          {"symbol": "V", "value": 0.002, "unit": "L"},
+          {"symbol": "M", "value": 0.04, "unit": "kg/mol"},
+          {"symbol": "z", "value": 1}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "0.00004"}],
+      "required_rule_ids": ["chemistry.analytical_chemistry.analyte_mass"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "chem.analytical_chemistry.analyte_mass.2",
+      "description": "Масса по нормальности: N = 200 моль/м³, V = 0,005 л, M = 0,098 кг/моль, z = 2 → m = 4,9·10⁻⁵ кг (0,049 г)",
+      "model": {
+        "problem_id": "golden-chem-analytical-analyte-mass-2",
+        "domain": "chemistry",
+        "topic": "analytical_chemistry",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "N", "value": 200, "unit": "mol/m^3"},
+          {"symbol": "V", "value": 0.005, "unit": "L"},
+          {"symbol": "M", "value": 0.098, "unit": "kg/mol"},
+          {"symbol": "z", "value": 2}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "0.000049"}],
+      "required_rule_ids": ["chemistry.analytical_chemistry.analyte_mass"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}
