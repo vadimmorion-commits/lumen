@@ -1,0 +1,361 @@
+{
+  "package_id": "mathematics.explanations.equations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "equations",
+  "source": "LUMEN mathematics explanations wave 4",
+  "license": "CC-BY-4.0",
+  "templates": [
+    {
+      "key": "math.equations.quadratic_root_larger",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Больший корень квадратного уравнения",
+        "uk": "Більший корінь квадратного рівняння",
+        "en": "Larger root of a quadratic equation"
+      },
+      "short": {
+        "ru": "Больший корень: x₁ = (−b + √(b² − 4ac)) / (2a).",
+        "uk": "Більший корінь: x₁ = (−b + √(b² − 4ac)) / (2a).",
+        "en": "Larger root: x₁ = (−b + √(b² − 4ac)) / (2a)."
+      },
+      "angles": {
+        "plain": {
+          "ru": "У квадратного уравнения a·x² + b·x + c = 0 при a > 0 и дискриминанте D = b² − 4ac ≥ 0 два корня. Больший из них — тот, где перед квадратным корнем стоит плюс: x₁ = (−b + √D) / (2a).",
+          "uk": "У квадратного рівняння a·x² + b·x + c = 0 при a > 0 і дискримінанті D = b² − 4ac ≥ 0 два корені. Більший із них — той, де перед квадратним коренем стоїть плюс: x₁ = (−b + √D) / (2a).",
+          "en": "A quadratic equation a·x² + b·x + c = 0 with a > 0 and discriminant D = b² − 4ac ≥ 0 has two roots. The larger one has a plus sign in front of the square root: x₁ = (−b + √D) / (2a)."
+        },
+        "why": {
+          "ru": "Квадратный корень неотрицателен, а знаменатель 2a положителен. Значит, прибавление √D к −b всегда даёт большее число, чем вычитание, поэтому знак «плюс» отвечает именно за больший корень.",
+          "uk": "Квадратний корінь невід'ємний, а знаменник 2a додатний. Отже, додавання √D до −b завжди дає більше число, ніж віднімання, тому знак «плюс» відповідає саме за більший корінь.",
+          "en": "A square root is non-negative and the denominator 2a is positive, so adding √D to −b always gives a larger number than subtracting it. That is why the plus sign selects the larger root."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим больший корень уравнения a·x² + b·x + c = 0 по формуле x₁ = (−b + √(b² − 4ac)) / (2a), где a = {a}, b = {b}, c = {c}.",
+          "uk": "Знаходимо більший корінь рівняння a·x² + b·x + c = 0 за формулою x₁ = (−b + √(b² − 4ac)) / (2a), де a = {a}, b = {b}, c = {c}.",
+          "en": "Find the larger root of a·x² + b·x + c = 0 with the formula x₁ = (−b + √(b² − 4ac)) / (2a), where a = {a}, b = {b}, c = {c}."
+        },
+        "why": {
+          "ru": "Сначала вычисляем дискриминант D = b² − 4ac, затем берём корень из D со знаком «плюс» — при a > 0 это даёт больший из двух корней.",
+          "uk": "Спершу обчислюємо дискримінант D = b² − 4ac, потім беремо корінь із D зі знаком «плюс» — при a > 0 це дає більший із двох коренів.",
+          "en": "First compute the discriminant D = b² − 4ac, then take the square root of D with a plus sign; for a > 0 this gives the larger of the two roots."
+        },
+        "formula": "x₁ = (−b + √(b² − 4ac)) / (2a)",
+        "substitution": "(−({b}) + √(({b})² − 4·{a}·{c})) / (2·{a}) = {result_value}",
+        "result": {
+          "ru": "Больший корень равен {result_value}.",
+          "uk": "Більший корінь дорівнює {result_value}.",
+          "en": "The larger root is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Больший корень — правая точка, в которой парабола y = a·x² + b·x + c пересекает ось x.",
+          "uk": "Більший корінь — права точка, у якій парабола y = a·x² + b·x + c перетинає вісь x.",
+          "en": "The larger root is the right-hand point where the parabola y = a·x² + b·x + c crosses the x-axis."
+        },
+        "micro_steps": [
+          {
+            "ru": "Считаем дискриминант: D = ({b})² − 4·{a}·{c}.",
+            "uk": "Рахуємо дискримінант: D = ({b})² − 4·{a}·{c}.",
+            "en": "Compute the discriminant: D = ({b})² − 4·{a}·{c}."
+          },
+          {
+            "ru": "Извлекаем √D и берём его со знаком «плюс».",
+            "uk": "Добуваємо √D і беремо його зі знаком «плюс».",
+            "en": "Take √D with a plus sign."
+          },
+          {
+            "ru": "Подставляем всё в формулу: {substitution}.",
+            "uk": "Підставляємо все у формулу: {substitution}.",
+            "en": "Substitute into the formula: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.equations.quadratic_root_smaller",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Меньший корень квадратного уравнения",
+        "uk": "Менший корінь квадратного рівняння",
+        "en": "Smaller root of a quadratic equation"
+      },
+      "short": {
+        "ru": "Меньший корень: x₂ = (−b − √(b² − 4ac)) / (2a).",
+        "uk": "Менший корінь: x₂ = (−b − √(b² − 4ac)) / (2a).",
+        "en": "Smaller root: x₂ = (−b − √(b² − 4ac)) / (2a)."
+      },
+      "angles": {
+        "plain": {
+          "ru": "У квадратного уравнения a·x² + b·x + c = 0 при a > 0 и D = b² − 4ac ≥ 0 два корня. Меньший из них получается со знаком «минус» перед корнем из дискриминанта: x₂ = (−b − √D) / (2a).",
+          "uk": "У квадратного рівняння a·x² + b·x + c = 0 при a > 0 і D = b² − 4ac ≥ 0 два корені. Менший із них виходить зі знаком «мінус» перед коренем із дискримінанта: x₂ = (−b − √D) / (2a).",
+          "en": "A quadratic equation a·x² + b·x + c = 0 with a > 0 and D = b² − 4ac ≥ 0 has two roots. The smaller one comes with a minus sign before the square root of the discriminant: x₂ = (−b − √D) / (2a)."
+        },
+        "why": {
+          "ru": "Квадратный корень неотрицателен, а знаменатель 2a > 0, поэтому вычитание √D из −b всегда даёт меньшее число, чем прибавление. Знак «минус» отвечает за меньший корень.",
+          "uk": "Квадратний корінь невід'ємний, а знаменник 2a > 0, тому віднімання √D від −b завжди дає менше число, ніж додавання. Знак «мінус» відповідає за менший корінь.",
+          "en": "The square root is non-negative and 2a > 0, so subtracting √D from −b always yields a smaller number than adding it. The minus sign selects the smaller root."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим меньший корень уравнения a·x² + b·x + c = 0 по формуле x₂ = (−b − √(b² − 4ac)) / (2a), где a = {a}, b = {b}, c = {c}.",
+          "uk": "Знаходимо менший корінь рівняння a·x² + b·x + c = 0 за формулою x₂ = (−b − √(b² − 4ac)) / (2a), де a = {a}, b = {b}, c = {c}.",
+          "en": "Find the smaller root of a·x² + b·x + c = 0 with the formula x₂ = (−b − √(b² − 4ac)) / (2a), where a = {a}, b = {b}, c = {c}."
+        },
+        "why": {
+          "ru": "Сначала вычисляем дискриминант D = b² − 4ac, затем вычитаем корень из D: при a > 0 это даёт меньший из двух корней.",
+          "uk": "Спершу обчислюємо дискримінант D = b² − 4ac, потім віднімаємо корінь із D: при a > 0 це дає менший із двох коренів.",
+          "en": "First compute the discriminant D = b² − 4ac, then subtract the square root of D; for a > 0 this gives the smaller of the two roots."
+        },
+        "formula": "x₂ = (−b − √(b² − 4ac)) / (2a)",
+        "substitution": "(−({b}) − √(({b})² − 4·{a}·{c})) / (2·{a}) = {result_value}",
+        "result": {
+          "ru": "Меньший корень равен {result_value}.",
+          "uk": "Менший корінь дорівнює {result_value}.",
+          "en": "The smaller root is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Меньший корень — левая точка, в которой парабола y = a·x² + b·x + c пересекает ось x.",
+          "uk": "Менший корінь — ліва точка, у якій парабола y = a·x² + b·x + c перетинає вісь x.",
+          "en": "The smaller root is the left-hand point where the parabola y = a·x² + b·x + c crosses the x-axis."
+        },
+        "micro_steps": [
+          {
+            "ru": "Считаем дискриминант: D = ({b})² − 4·{a}·{c}.",
+            "uk": "Рахуємо дискримінант: D = ({b})² − 4·{a}·{c}.",
+            "en": "Compute the discriminant: D = ({b})² − 4·{a}·{c}."
+          },
+          {
+            "ru": "Извлекаем √D и берём его со знаком «минус».",
+            "uk": "Добуваємо √D і беремо його зі знаком «мінус».",
+            "en": "Take √D with a minus sign."
+          },
+          {
+            "ru": "Подставляем всё в формулу: {substitution}.",
+            "uk": "Підставляємо все у формулу: {substitution}.",
+            "en": "Substitute into the formula: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.equations.quadratic_double_root",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Двойной корень квадратного уравнения",
+        "uk": "Подвійний корінь квадратного рівняння",
+        "en": "Double root of a quadratic equation"
+      },
+      "short": {
+        "ru": "При D = 0 корень один: x = −b / (2a).",
+        "uk": "При D = 0 корінь один: x = −b / (2a).",
+        "en": "When D = 0 there is one root: x = −b / (2a)."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если дискриминант квадратного уравнения равен нулю (b² − 4ac = 0), парабола касается оси x в одной точке. Оба корня совпадают: x = −b / (2a).",
+          "uk": "Якщо дискримінант квадратного рівняння дорівнює нулю (b² − 4ac = 0), парабола торкається осі x в одній точці. Обидва корені збігаються: x = −b / (2a).",
+          "en": "When the discriminant of a quadratic equation is zero (b² − 4ac = 0), the parabola touches the x-axis at a single point. Both roots coincide: x = −b / (2a)."
+        },
+        "why": {
+          "ru": "В формуле корней x = (−b ± √D) / (2a) при D = 0 корень из нуля равен нулю, поэтому «плюс» и «минус» дают одно и то же число −b / (2a).",
+          "uk": "У формулі коренів x = (−b ± √D) / (2a) при D = 0 корінь із нуля дорівнює нулю, тому «плюс» і «мінус» дають одне й те саме число −b / (2a).",
+          "en": "In the quadratic formula x = (−b ± √D) / (2a) with D = 0 the square root of zero is zero, so plus and minus give the same number −b / (2a)."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "При дискриминанте, равном нулю, находим двойной корень x = −b / (2a), где a = {a}, b = {b}, c = {c}.",
+          "uk": "При дискримінанті, що дорівнює нулю, знаходимо подвійний корінь x = −b / (2a), де a = {a}, b = {b}, c = {c}.",
+          "en": "With a zero discriminant, find the double root x = −b / (2a), where a = {a}, b = {b}, c = {c}."
+        },
+        "why": {
+          "ru": "Проверяем, что b² − 4ac = 0: тогда вершина параболы лежит на оси x, и корень совпадает с абсциссой вершины −b / (2a).",
+          "uk": "Перевіряємо, що b² − 4ac = 0: тоді вершина параболи лежить на осі x, і корінь збігається з абсцисою вершини −b / (2a).",
+          "en": "Check that b² − 4ac = 0: then the vertex of the parabola lies on the x-axis, and the root equals the vertex abscissa −b / (2a)."
+        },
+        "formula": "x = −b / (2a)",
+        "substitution": "−({b}) / (2·{a}) = {result_value}",
+        "result": {
+          "ru": "Двойной корень равен {result_value}.",
+          "uk": "Подвійний корінь дорівнює {result_value}.",
+          "en": "The double root is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "При D = 0 у уравнения одна точка касания с осью x — она и есть двойной корень.",
+          "uk": "При D = 0 у рівняння одна точка дотику з віссю x — вона й є подвійний корінь.",
+          "en": "When D = 0 the equation has one point of contact with the x-axis — that is the double root."
+        },
+        "micro_steps": [
+          {
+            "ru": "Проверяем дискриминант: ({b})² − 4·{a}·{c} = 0.",
+            "uk": "Перевіряємо дискримінант: ({b})² − 4·{a}·{c} = 0.",
+            "en": "Check the discriminant: ({b})² − 4·{a}·{c} = 0."
+          },
+          {
+            "ru": "Берём абсциссу вершины: x = −b / (2a).",
+            "uk": "Беремо абсцису вершини: x = −b / (2a).",
+            "en": "Take the vertex abscissa: x = −b / (2a)."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.equations.exponential_equation_root",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Корень показательного уравнения aˣ = q",
+        "uk": "Корінь показникового рівняння aˣ = q",
+        "en": "Root of the exponential equation aˣ = q"
+      },
+      "short": {
+        "ru": "Из aˣ = q следует x = logₐ q.",
+        "uk": "З aˣ = q випливає x = logₐ q.",
+        "en": "From aˣ = q it follows that x = logₐ q."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Показательное уравнение aˣ = q (a > 0, a ≠ 1, q > 0) решают логарифмированием: показатель степени x равен логарифму q по основанию a, то есть x = logₐ q.",
+          "uk": "Показникове рівняння aˣ = q (a > 0, a ≠ 1, q > 0) розв'язують логарифмуванням: показник степеня x дорівнює логарифму q за основою a, тобто x = logₐ q.",
+          "en": "The exponential equation aˣ = q (a > 0, a ≠ 1, q > 0) is solved by taking logarithms: the exponent x is the logarithm of q to base a, that is x = logₐ q."
+        },
+        "why": {
+          "ru": "Логарифм — это показатель, в который нужно возвести основание, чтобы получить число. Определение логарифма прямо говорит: если aˣ = q, то x = logₐ q.",
+          "uk": "Логарифм — це показник, у який треба піднести основу, щоб отримати число. Означення логарифма прямо каже: якщо aˣ = q, то x = logₐ q.",
+          "en": "A logarithm is the exponent to which the base must be raised to get a number. By definition, if aˣ = q then x = logₐ q."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Решаем показательное уравнение aˣ = q с основанием a = {a} и правой частью q = {q}: x = log({q}, {a}).",
+          "uk": "Розв'язуємо показникове рівняння aˣ = q з основою a = {a} і правою частиною q = {q}: x = log({q}, {a}).",
+          "en": "Solve the exponential equation aˣ = q with base a = {a} and right-hand side q = {q}: x = log({q}, {a})."
+        },
+        "why": {
+          "ru": "Слева и справа от равенства стоят степени с одним основанием: aˣ = a^(logₐ q), поэтому показатели равны.",
+          "uk": "Ліворуч і праворуч від рівності стоять степені з однією основою: aˣ = a^(logₐ q), тому показники рівні.",
+          "en": "Both sides are powers of the same base: aˣ = a^(logₐ q), so the exponents are equal."
+        },
+        "formula": "x = logₐ q = log(q, a)",
+        "substitution": "log({q}, {a}) = {result_value}",
+        "result": {
+          "ru": "Показатель степени равен {result_value}.",
+          "uk": "Показник степеня дорівнює {result_value}.",
+          "en": "The exponent is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Показательное уравнение aˣ = q переводим в вопрос о логарифме: в какую степень возвести a, чтобы получить q?",
+          "uk": "Показникове рівняння aˣ = q переводимо в питання про логарифм: у який степінь піднести a, щоб отримати q?",
+          "en": "An exponential equation aˣ = q becomes a logarithm question: to what power must a be raised to get q?"
+        },
+        "micro_steps": [
+          {
+            "ru": "Проверяем условия: a = {a} > 0, a ≠ 1, q = {q} > 0.",
+            "uk": "Перевіряємо умови: a = {a} > 0, a ≠ 1, q = {q} > 0.",
+            "en": "Check the conditions: a = {a} > 0, a ≠ 1, q = {q} > 0."
+          },
+          {
+            "ru": "Логарифмируем обе части по основанию a: x = logₐ q.",
+            "uk": "Логарифмуємо обидві частини за основою a: x = logₐ q.",
+            "en": "Take the logarithm to base a of both sides: x = logₐ q."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.equations.logarithmic_equation_root",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Корень логарифмического уравнения logₐ x = y",
+        "uk": "Корінь логарифмічного рівняння logₐ x = y",
+        "en": "Root of the logarithmic equation logₐ x = y"
+      },
+      "short": {
+        "ru": "Из logₐ x = y следует x = aʸ.",
+        "uk": "З logₐ x = y випливає x = aʸ.",
+        "en": "From logₐ x = y it follows that x = aʸ."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Логарифмическое уравнение logₐ x = y (a > 0, a ≠ 1) переписывают по определению логарифма: число под логарифмом равно основанию в степени правой части, x = aʸ.",
+          "uk": "Логарифмічне рівняння logₐ x = y (a > 0, a ≠ 1) переписують за означенням логарифма: число під логарифмом дорівнює основі в степені правої частини, x = aʸ.",
+          "en": "The logarithmic equation logₐ x = y (a > 0, a ≠ 1) is rewritten by the definition of a logarithm: the argument equals the base raised to the right-hand side, x = aʸ."
+        },
+        "why": {
+          "ru": "Определение логарифма: logₐ x = y означает ровно то, что aʸ = x. Поэтому достаточно возвести основание a в степень y.",
+          "uk": "Означення логарифма: logₐ x = y означає рівно те, що aʸ = x. Тому достатньо піднести основу a до степеня y.",
+          "en": "By definition, logₐ x = y means exactly aʸ = x, so we just raise the base a to the power y."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Решаем логарифмическое уравнение logₐ x = y с основанием a = {a} и значением логарифма y = {y}: x = aʸ.",
+          "uk": "Розв'язуємо логарифмічне рівняння logₐ x = y з основою a = {a} і значенням логарифма y = {y}: x = aʸ.",
+          "en": "Solve the logarithmic equation logₐ x = y with base a = {a} and logarithm value y = {y}: x = aʸ."
+        },
+        "why": {
+          "ru": "Переходим от логарифма к степени по определению: logₐ x = y равносильно aʸ = x; при a > 0 правая часть автоматически положительна.",
+          "uk": "Переходимо від логарифма до степеня за означенням: logₐ x = y рівносильне aʸ = x; при a > 0 права частина автоматично додатна.",
+          "en": "Switch from the logarithm to the power by definition: logₐ x = y is equivalent to aʸ = x, and for a > 0 the right-hand side is automatically positive."
+        },
+        "formula": "x = aʸ",
+        "substitution": "{a}^{y} = {result_value}",
+        "result": {
+          "ru": "Число под знаком логарифма равно {result_value}.",
+          "uk": "Число під знаком логарифма дорівнює {result_value}.",
+          "en": "The argument of the logarithm is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Логарифмическое уравнение превращаем в показательное: logₐ x = y — это вопрос «a в какой степени даёт x?».",
+          "uk": "Логарифмічне рівняння перетворюємо на показникове: logₐ x = y — це питання «a у якому степені дає x?».",
+          "en": "Turn the logarithmic equation into an exponential one: logₐ x = y asks which power of a gives x."
+        },
+        "micro_steps": [
+          {
+            "ru": "Проверяем условия: a = {a} > 0, a ≠ 1.",
+            "uk": "Перевіряємо умови: a = {a} > 0, a ≠ 1.",
+            "en": "Check the conditions: a = {a} > 0, a ≠ 1."
+          },
+          {
+            "ru": "Записываем по определению: x = aʸ.",
+            "uk": "Записуємо за означенням: x = aʸ.",
+            "en": "Write by definition: x = aʸ."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

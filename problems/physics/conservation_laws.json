@@ -1,0 +1,136 @@
+{
+  "package_id": "physics.conservation_laws.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "conservation_laws",
+  "source": "LUMEN physics problem corpus, wave 10A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.con.momentum.1",
+      "title": {"ru": "Импульс движущегося тела", "uk": "Імпульс рухомого тіла", "en": "Momentum of a moving body"},
+      "statement": {"ru": "Тело массой 5 кг движется со скоростью 4 м/с. Чему равен импульс тела? Ответ дайте в кг·м/с.", "uk": "Тіло масою 5 кг рухається зі швидкістю 4 м/с. Чому дорівнює імпульс тіла? Відповідь дайте в кг·м/с.", "en": "A body of mass 5 kg moves at 4 m/s. What is its momentum? Give the answer in kg·m/s."},
+      "model": {"problem_id": "problem-phys-con-momentum-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 5, "unit": "kg"}, {"symbol": "v", "value": 4, "unit": "m/s"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "100", "step": "0.5"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "0.5", "max": "50", "step": "0.5"}
+      ],
+      "expected_answer": {"p": "20"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "momentum"]
+    },
+    {
+      "id": "problem.phys.con.total_momentum.1",
+      "title": {"ru": "Суммарный импульс двух тел", "uk": "Сумарний імпульс двох тіл", "en": "Total momentum of two bodies"},
+      "statement": {"ru": "Два тела движутся вдоль одной прямой в одном направлении: первое массой 2 кг со скоростью 3 м/с, второе массой 4 кг со скоростью 1 м/с. Чему равен суммарный импульс системы? Ответ дайте в кг·м/с.", "uk": "Два тіла рухаються вздовж однієї прямої в одному напрямку: перше масою 2 кг зі швидкістю 3 м/с, друге масою 4 кг зі швидкістю 1 м/с. Чому дорівнює сумарний імпульс системи? Відповідь дайте в кг·м/с.", "en": "Two bodies move along the same straight line in the same direction: the first of mass 2 kg at 3 m/s, the second of mass 4 kg at 1 m/s. What is the total momentum of the system? Give the answer in kg·m/s."},
+      "model": {"problem_id": "problem-phys-con-total-momentum-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 2, "unit": "kg"}, {"symbol": "v1", "value": 3, "unit": "m/s"}, {"symbol": "m2", "value": 4, "unit": "kg"}, {"symbol": "v2", "value": 1, "unit": "m/s"}], "unknowns": [{"symbol": "p"}], "equations": [], "requested_outputs": ["p"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса первого тела, кг", "uk": "Маса першого тіла, кг", "en": "First mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v1", "label": {"ru": "Скорость первого тела, м/с", "uk": "Швидкість першого тіла, м/с", "en": "First speed, m/s"}, "min": "0.5", "max": "30", "step": "0.5"},
+        {"symbol": "m2", "label": {"ru": "Масса второго тела, кг", "uk": "Маса другого тіла, кг", "en": "Second mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v2", "label": {"ru": "Скорость второго тела, м/с", "uk": "Швидкість другого тіла, м/с", "en": "Second speed, m/s"}, "min": "0.5", "max": "30", "step": "0.5"}
+      ],
+      "expected_answer": {"p": "10"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "momentum", "collisions"]
+    },
+    {
+      "id": "problem.phys.con.inelastic_velocity.1",
+      "title": {"ru": "Скорость после неупругого удара", "uk": "Швидкість після непружного удару", "en": "Velocity after an inelastic collision"},
+      "statement": {"ru": "Тело массой 2 кг, движущееся со скоростью 4 м/с, догоняет тело массой 3 кг, движущееся со скоростью 1 м/с в том же направлении, и слипается с ним. Найдите скорость тел после удара. Ответ дайте в м/с.", "uk": "Тіло масою 2 кг, що рухається зі швидкістю 4 м/с, наздоганяє тіло масою 3 кг, що рухається зі швидкістю 1 м/с у тому самому напрямку, і злипається з ним. Знайдіть швидкість тіл після удару. Відповідь дайте в м/с.", "en": "A body of mass 2 kg moving at 4 m/s catches up with a body of mass 3 kg moving at 1 m/s in the same direction and sticks to it. Find their common velocity after the collision in m/s."},
+      "model": {"problem_id": "problem-phys-con-inelastic-velocity-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 2, "unit": "kg"}, {"symbol": "v1", "value": 4, "unit": "m/s"}, {"symbol": "m2", "value": 3, "unit": "kg"}, {"symbol": "v2", "value": 1, "unit": "m/s"}], "unknowns": [{"symbol": "u"}], "equations": [], "requested_outputs": ["u"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса первого тела, кг", "uk": "Маса першого тіла, кг", "en": "First mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v1", "label": {"ru": "Скорость первого тела, м/с", "uk": "Швидкість першого тіла, м/с", "en": "First speed, m/s"}, "min": "0.5", "max": "30", "step": "0.5"},
+        {"symbol": "m2", "label": {"ru": "Масса второго тела, кг", "uk": "Маса другого тіла, кг", "en": "Second mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v2", "label": {"ru": "Скорость второго тела, м/с", "uk": "Швидкість другого тіла, м/с", "en": "Second speed, m/s"}, "min": "0", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"u": "2.2"},
+      "difficulty": 2,
+      "tags": ["conservation_laws", "momentum", "inelastic_collision"]
+    },
+    {
+      "id": "problem.phys.con.energy_loss.1",
+      "title": {"ru": "Теплота при неупругом ударе", "uk": "Теплота при непружному ударі", "en": "Heat released in an inelastic collision"},
+      "statement": {"ru": "Тело массой 2 кг, движущееся со скоростью 6 м/с, догоняет тело массой 3 кг, движущееся со скоростью 1 м/с в том же направлении, и слипается с ним. Какое количество теплоты выделится при ударе? Ответ дайте в джоулях.", "uk": "Тіло масою 2 кг, що рухається зі швидкістю 6 м/с, наздоганяє тіло масою 3 кг, що рухається зі швидкістю 1 м/с у тому самому напрямку, і злипається з ним. Яка кількість теплоти виділиться під час удару? Відповідь дайте в джоулях.", "en": "A body of mass 2 kg moving at 6 m/s catches up with a body of mass 3 kg moving at 1 m/s in the same direction and sticks to it. How much heat is released in the collision? Give the answer in joules."},
+      "model": {"problem_id": "problem-phys-con-energy-loss-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "m1", "value": 2, "unit": "kg"}, {"symbol": "m2", "value": 3, "unit": "kg"}, {"symbol": "v1", "value": 6, "unit": "m/s"}, {"symbol": "v2", "value": 1, "unit": "m/s"}], "unknowns": [{"symbol": "Q"}], "equations": [], "requested_outputs": ["Q"]},
+      "parameters": [
+        {"symbol": "m1", "label": {"ru": "Масса первого тела, кг", "uk": "Маса першого тіла, кг", "en": "First mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "m2", "label": {"ru": "Масса второго тела, кг", "uk": "Маса другого тіла, кг", "en": "Second mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v1", "label": {"ru": "Скорость первого тела, м/с", "uk": "Швидкість першого тіла, м/с", "en": "First speed, m/s"}, "min": "3", "max": "20", "step": "1"},
+        {"symbol": "v2", "label": {"ru": "Скорость второго тела, м/с", "uk": "Швидкість другого тіла, м/с", "en": "Second speed, m/s"}, "min": "0", "max": "4", "step": "0.5"}
+      ],
+      "expected_answer": {"Q": "15"},
+      "difficulty": 2,
+      "tags": ["conservation_laws", "momentum", "inelastic_collision", "energy"]
+    },
+    {
+      "id": "problem.phys.con.moment_of_force.1",
+      "title": {"ru": "Момент силы относительно оси", "uk": "Момент сили відносно осі", "en": "Moment of a force about an axis"},
+      "statement": {"ru": "К рычагу на расстоянии 2 м от оси вращения приложена сила 10 Н перпендикулярно рычагу. Чему равен момент этой силы? Ответ дайте в ньютон-метрах.", "uk": "До важеля на відстані 2 м від осі обертання прикладено силу 10 Н перпендикулярно важелю. Чому дорівнює момент цієї сили? Відповідь дайте в ньютон-метрах.", "en": "A force of 10 N is applied perpendicular to a lever at 2 m from the pivot. What is the moment of this force? Give the answer in newton-metres."},
+      "model": {"problem_id": "problem-phys-con-moment-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 10, "unit": "N"}, {"symbol": "d", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "M"}], "equations": [], "requested_outputs": ["M"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "1", "max": "500", "step": "1"},
+        {"symbol": "d", "label": {"ru": "Плечо силы, м", "uk": "Плече сили, м", "en": "Lever arm, m"}, "min": "0.1", "max": "5", "step": "0.1"}
+      ],
+      "expected_answer": {"M": "20"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "statics", "torque"]
+    },
+    {
+      "id": "problem.phys.con.lever_force.1",
+      "title": {"ru": "Сила на втором плече рычага", "uk": "Сила на другому плечі важеля", "en": "Force on the second lever arm"},
+      "statement": {"ru": "Рычаг находится в равновесии. На плечо длиной 3 м действует сила 10 Н. Какую силу надо приложить к плечу длиной 2 м? Ответ дайте в ньютонах.", "uk": "Важіль перебуває в рівновазі. На плече завдовжки 3 м діє сила 10 Н. Яку силу треба прикласти до плеча завдовжки 2 м? Відповідь дайте в ньютонах.", "en": "A lever is in balance. A force of 10 N acts on a 3 m arm. What force must be applied to a 2 m arm? Give the answer in newtons."},
+      "model": {"problem_id": "problem-phys-con-lever-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "F1", "value": 10, "unit": "N"}, {"symbol": "l1", "value": 3, "unit": "m"}, {"symbol": "l2", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "F2"}], "equations": [], "requested_outputs": ["F2"]},
+      "parameters": [
+        {"symbol": "F1", "label": {"ru": "Сила на первом плече, Н", "uk": "Сила на першому плечі, Н", "en": "Force on first arm, N"}, "min": "1", "max": "200", "step": "1"},
+        {"symbol": "l1", "label": {"ru": "Первое плечо, м", "uk": "Перше плече, м", "en": "First arm, m"}, "min": "0.5", "max": "5", "step": "0.5"},
+        {"symbol": "l2", "label": {"ru": "Второе плечо, м", "uk": "Друге плече, м", "en": "Second arm, m"}, "min": "0.5", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"F2": "15"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "statics", "lever"]
+    },
+    {
+      "id": "problem.phys.con.mechanical_energy.1",
+      "title": {"ru": "Полная механическая энергия по частям", "uk": "Повна механічна енергія за частинами", "en": "Total mechanical energy from its parts"},
+      "statement": {"ru": "Кинетическая энергия тела равна 30 Дж, потенциальная — 20 Дж. Чему равна полная механическая энергия тела? Ответ дайте в джоулях.", "uk": "Кінетична енергія тіла дорівнює 30 Дж, потенціальна — 20 Дж. Чому дорівнює повна механічна енергія тіла? Відповідь дайте в джоулях.", "en": "The kinetic energy of a body is 30 J and its potential energy is 20 J. What is the total mechanical energy? Give the answer in joules."},
+      "model": {"problem_id": "problem-phys-con-energy-sum-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "Ek", "value": 30, "unit": "J"}, {"symbol": "Ep", "value": 20, "unit": "J"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "Ek", "label": {"ru": "Кинетическая энергия, Дж", "uk": "Кінетична енергія, Дж", "en": "Kinetic energy, J"}, "min": "0", "max": "1000", "step": "10"},
+        {"symbol": "Ep", "label": {"ru": "Потенциальная энергия, Дж", "uk": "Потенціальна енергія, Дж", "en": "Potential energy, J"}, "min": "0", "max": "1000", "step": "10"}
+      ],
+      "expected_answer": {"E": "50"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "energy"]
+    },
+    {
+      "id": "problem.phys.con.mechanical_energy_full.1",
+      "title": {"ru": "Полная механическая энергия тела", "uk": "Повна механічна енергія тіла", "en": "Total mechanical energy of a body"},
+      "statement": {"ru": "Тело массой 2 кг движется со скоростью 4 м/с на высоте 5 м. Найдите полную механическую энергию тела. Ускорение свободного падения примите равным 10 м/с²; ответ дайте в джоулях.", "uk": "Тіло масою 2 кг рухається зі швидкістю 4 м/с на висоті 5 м. Знайдіть повну механічну енергію тіла. Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в джоулях.", "en": "A body of mass 2 kg moves at 4 m/s at a height of 5 m. Find its total mechanical energy. Take g = 10 m/s²; give the answer in joules."},
+      "model": {"problem_id": "problem-phys-con-energy-full-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "v", "value": 4, "unit": "m/s"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "h", "value": 5, "unit": "m"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "0", "max": "30", "step": "1"},
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Height, m"}, "min": "1", "max": "50", "step": "1"}
+      ],
+      "expected_answer": {"E": "116"},
+      "difficulty": 2,
+      "tags": ["conservation_laws", "energy"]
+    },
+    {
+      "id": "problem.phys.con.work_change.1",
+      "title": {"ru": "Работа по изменению кинетической энергии", "uk": "Робота зі зміни кінетичної енергії", "en": "Work from the change in kinetic energy"},
+      "statement": {"ru": "Кинетическая энергия тела увеличилась с 10 Дж до 15 Дж. Какую работу совершила действующая на тело равнодействующая сила? Ответ дайте в джоулях.", "uk": "Кінетична енергія тіла збільшилася з 10 Дж до 15 Дж. Яку роботу виконала рівнодійна сила, що діє на тіло? Відповідь дайте в джоулях.", "en": "The kinetic energy of a body increased from 10 J to 15 J. What work did the net force do? Give the answer in joules."},
+      "model": {"problem_id": "problem-phys-con-work-change-1", "domain": "physics", "topic": "conservation_laws", "level": "school", "language": "ru", "knowns": [{"symbol": "Ek2", "value": 15, "unit": "J"}, {"symbol": "Ek1", "value": 10, "unit": "J"}], "unknowns": [{"symbol": "A"}], "equations": [], "requested_outputs": ["A"]},
+      "parameters": [
+        {"symbol": "Ek2", "label": {"ru": "Конечная кинетическая энергия, Дж", "uk": "Кінцева кінетична енергія, Дж", "en": "Final kinetic energy, J"}, "min": "0", "max": "500", "step": "5"},
+        {"symbol": "Ek1", "label": {"ru": "Начальная кинетическая энергия, Дж", "uk": "Початкова кінетична енергія, Дж", "en": "Initial kinetic energy, J"}, "min": "0", "max": "500", "step": "5"}
+      ],
+      "expected_answer": {"A": "5"},
+      "difficulty": 1,
+      "tags": ["conservation_laws", "energy", "work"]
+    }
+  ]
+}

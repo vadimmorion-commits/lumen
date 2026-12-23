@@ -1,0 +1,361 @@
+{
+  "package_id": "mathematics.explanations.inequalities",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "inequalities",
+  "source": "LUMEN mathematics explanations wave 4",
+  "license": "CC-BY-4.0",
+  "templates": [
+    {
+      "key": "math.inequalities.linear_inequality_positive_k",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Граница линейного неравенства k·x + b < c (k > 0)",
+        "uk": "Межа лінійної нерівності k·x + b < c (k > 0)",
+        "en": "Boundary of the linear inequality k·x + b < c (k > 0)"
+      },
+      "short": {
+        "ru": "При k > 0: k·x + b < c ⇔ x < (c − b) / k.",
+        "uk": "При k > 0: k·x + b < c ⇔ x < (c − b) / k.",
+        "en": "For k > 0: k·x + b < c ⇔ x < (c − b) / k."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Решаем линейное неравенство k·x + b < c при k > 0: переносим b вправо (c − b) и делим на положительное k. Знак неравенства не меняется: x < (c − b) / k.",
+          "uk": "Розв'язуємо лінійну нерівність k·x + b < c при k > 0: переносимо b вправо (c − b) і ділимо на додатне k. Знак нерівності не змінюється: x < (c − b) / k.",
+          "en": "Solve the linear inequality k·x + b < c for k > 0: move b to the right (c − b) and divide by the positive k. The inequality sign stays the same: x < (c − b) / k."
+        },
+        "why": {
+          "ru": "При делении обеих частей неравенства на положительное число знак неравенства сохраняется. Поэтому правая граница решения — число (c − b) / k, а само решение — все x левее этой границы.",
+          "uk": "При діленні обох частин нерівності на додатне число знак нерівності зберігається. Тому права межа розв'язку — число (c − b) / k, а сам розв'язок — усі x лівіше цієї межі.",
+          "en": "Dividing both sides of an inequality by a positive number keeps its sign unchanged. So the right boundary of the solution is (c − b) / k, and the solution is every x to the left of it."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим границу решения неравенства k·x + b < c при k = {k}, b = {b}, c = {c}: x = (c − b) / k.",
+          "uk": "Знаходимо межу розв'язку нерівності k·x + b < c при k = {k}, b = {b}, c = {c}: x = (c − b) / k.",
+          "en": "Find the boundary of the solution of k·x + b < c with k = {k}, b = {b}, c = {c}: x = (c − b) / k."
+        },
+        "why": {
+          "ru": "k > 0, поэтому деление на k не переворачивает знак: x < (c − b) / k. Число (c − b) / k — правая граница промежутка.",
+          "uk": "k > 0, тому ділення на k не перевертає знак: x < (c − b) / k. Число (c − b) / k — права межа проміжку.",
+          "en": "Since k > 0, dividing by k does not flip the sign: x < (c − b) / k. The number (c − b) / k is the right boundary of the interval."
+        },
+        "formula": "x < (c − b) / k",
+        "substitution": "({c} − ({b})) / {k} = {result_value}",
+        "result": {
+          "ru": "Решение: x < {result_value}.",
+          "uk": "Розв'язок: x < {result_value}.",
+          "en": "The solution is x < {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Линейное неравенство решается как уравнение, только знак неравенства нужно следить за знаком деления.",
+          "uk": "Лінійну нерівність розв'язують як рівняння, лише за знаком нерівності треба стежити за знаком ділення.",
+          "en": "A linear inequality is solved like an equation, only the inequality sign must follow the sign of the divisor."
+        },
+        "micro_steps": [
+          {
+            "ru": "Переносим b = {b} вправо: k·x < c − b = {c} − ({b}).",
+            "uk": "Переносимо b = {b} вправо: k·x < c − b = {c} − ({b}).",
+            "en": "Move b = {b} to the right: k·x < c − b = {c} − ({b})."
+          },
+          {
+            "ru": "Делим на k = {k} > 0, знак сохраняется.",
+            "uk": "Ділимо на k = {k} > 0, знак зберігається.",
+            "en": "Divide by k = {k} > 0, the sign stays."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.inequalities.linear_inequality_negative_k",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Граница линейного неравенства k·x + b < c (k < 0)",
+        "uk": "Межа лінійної нерівності k·x + b < c (k < 0)",
+        "en": "Boundary of the linear inequality k·x + b < c (k < 0)"
+      },
+      "short": {
+        "ru": "При k < 0: k·x + b < c ⇔ x > (c − b) / k.",
+        "uk": "При k < 0: k·x + b < c ⇔ x > (c − b) / k.",
+        "en": "For k < 0: k·x + b < c ⇔ x > (c − b) / k."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если в неравенстве k·x + b < c коэффициент k отрицательный, то после переноса b и деления на k знак неравенства переворачивается: x > (c − b) / k.",
+          "uk": "Якщо в нерівності k·x + b < c коефіцієнт k від'ємний, то після перенесення b і ділення на k знак нерівності перевертається: x > (c − b) / k.",
+          "en": "If the coefficient k in k·x + b < c is negative, then after moving b and dividing by k the inequality sign flips: x > (c − b) / k."
+        },
+        "why": {
+          "ru": "Деление на отрицательное число меняет порядок: большее становится меньшим. Поэтому «<» превращается в «>», и решение — все x правее границы (c − b) / k.",
+          "uk": "Ділення на від'ємне число змінює порядок: більше стає меншим. Тому «<» перетворюється на «>», і розв'язок — усі x правіше межі (c − b) / k.",
+          "en": "Dividing by a negative number reverses the order: greater becomes smaller. So '<' turns into '>', and the solution is every x to the right of the boundary (c − b) / k."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим границу решения неравенства k·x + b < c при k = {k}, b = {b}, c = {c}: x = (c − b) / k.",
+          "uk": "Знаходимо межу розв'язку нерівності k·x + b < c при k = {k}, b = {b}, c = {c}: x = (c − b) / k.",
+          "en": "Find the boundary of the solution of k·x + b < c with k = {k}, b = {b}, c = {c}: x = (c − b) / k."
+        },
+        "why": {
+          "ru": "k < 0, поэтому при делении на k знак неравенства меняется на противоположный: x > (c − b) / k.",
+          "uk": "k < 0, тому при діленні на k знак нерівності змінюється на протилежний: x > (c − b) / k.",
+          "en": "Since k < 0, dividing by k reverses the inequality sign: x > (c − b) / k."
+        },
+        "formula": "x > (c − b) / k",
+        "substitution": "({c} − ({b})) / ({k}) = {result_value}",
+        "result": {
+          "ru": "Решение: x > {result_value}.",
+          "uk": "Розв'язок: x > {result_value}.",
+          "en": "The solution is x > {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Главная ловушка линейных неравенств — отрицательный коэффициент при x: он переворачивает знак.",
+          "uk": "Головна пастка лінійних нерівностей — від'ємний коефіцієнт при x: він перевертає знак.",
+          "en": "The main trap of linear inequalities is a negative coefficient of x: it flips the sign."
+        },
+        "micro_steps": [
+          {
+            "ru": "Переносим b = {b} вправо: k·x < c − b = {c} − ({b}).",
+            "uk": "Переносимо b = {b} вправо: k·x < c − b = {c} − ({b}).",
+            "en": "Move b = {b} to the right: k·x < c − b = {c} − ({b})."
+          },
+          {
+            "ru": "Делим на k = {k} < 0 — знак «<» меняется на «>».",
+            "uk": "Ділимо на k = {k} < 0 — знак «<» змінюється на «>».",
+            "en": "Divide by k = {k} < 0 — the sign '<' becomes '>'."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.inequalities.quadratic_inequality_bound",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Граница решения неравенства x² < n",
+        "uk": "Межа розв'язку нерівності x² < n",
+        "en": "Boundary of the inequality x² < n"
+      },
+      "short": {
+        "ru": "При n > 0: x² < n ⇔ |x| < √n.",
+        "uk": "При n > 0: x² < n ⇔ |x| < √n.",
+        "en": "For n > 0: x² < n ⇔ |x| < √n."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Неравенство x² < n при n > 0 означает, что квадрат числа меньше n, то есть само число по модулю меньше √n: −√n < x < √n.",
+          "uk": "Нерівність x² < n при n > 0 означає, що квадрат числа менший за n, тобто саме число за модулем менше за √n: −√n < x < √n.",
+          "en": "The inequality x² < n with n > 0 means the square of x is less than n, i.e. x itself is less than √n in absolute value: −√n < x < √n."
+        },
+        "why": {
+          "ru": "Квадраты чисел с одинаковым модулем равны, поэтому из x² < n следуют два ограничения: x < √n и −x < √n, вместе это даёт промежуток между −√n и √n.",
+          "uk": "Квадрати чисел з однаковим модулем рівні, тому з x² < n випливають два обмеження: x < √n і −x < √n, разом це дає проміжок між −√n і √n.",
+          "en": "Numbers with the same absolute value have the same square, so x² < n gives two bounds: x < √n and −x < √n, together an interval between −√n and √n."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим положительную границу решения неравенства x² < n при n = {n}: x = √n.",
+          "uk": "Знаходимо додатну межу розв'язку нерівності x² < n при n = {n}: x = √n.",
+          "en": "Find the positive boundary of the solution of x² < n with n = {n}: x = √n."
+        },
+        "why": {
+          "ru": "Из x² < n при n > 0 следует −√n < x < √n; число √n — правая граница, −√n — левая.",
+          "uk": "З x² < n при n > 0 випливає −√n < x < √n; число √n — права межа, −√n — ліва.",
+          "en": "From x² < n with n > 0 it follows that −√n < x < √n; √n is the right boundary and −√n is the left one."
+        },
+        "formula": "x² < n ⇔ −√n < x < √n",
+        "substitution": "√({n}) = {result_value}",
+        "result": {
+          "ru": "Решение: −√n < x < √n, то есть −{result_value} < x < {result_value}.",
+          "uk": "Розв'язок: −√n < x < √n, тобто −{result_value} < x < {result_value}.",
+          "en": "The solution is −√n < x < √n, i.e. −{result_value} < x < {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Неравенство x² < n удобно читать как «расстояние от x до нуля меньше √n».",
+          "uk": "Нерівність x² < n зручно читати як «відстань від x до нуля менша за √n».",
+          "en": "The inequality x² < n reads naturally as 'the distance from x to zero is less than √n'."
+        },
+        "micro_steps": [
+          {
+            "ru": "Проверяем n = {n} > 0.",
+            "uk": "Перевіряємо n = {n} > 0.",
+            "en": "Check n = {n} > 0."
+          },
+          {
+            "ru": "Берём модуль: |x| < √n.",
+            "uk": "Беремо модуль: |x| < √n.",
+            "en": "Take the absolute value: |x| < √n."
+          },
+          {
+            "ru": "Раскрываем модуль: −√n < x < √n; подставляем: {substitution}.",
+            "uk": "Розкриваємо модуль: −√n < x < √n; підставляємо: {substitution}.",
+            "en": "Open the absolute value: −√n < x < √n; substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.inequalities.interval_length",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Длина числового промежутка",
+        "uk": "Довжина числового проміжку",
+        "en": "Length of a numerical interval"
+      },
+      "short": {
+        "ru": "Длина промежутка [a; b] равна b − a.",
+        "uk": "Довжина проміжку [a; b] дорівнює b − a.",
+        "en": "The length of the interval [a; b] is b − a."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Длина числового промежутка от a до b — это расстояние между его границами: L = b − a. Так же считают длину промежутка решений неравенства a < x < b.",
+          "uk": "Довжина числового проміжку від a до b — це відстань між його межами: L = b − a. Так само рахують довжину проміжку розв'язків нерівності a < x < b.",
+          "en": "The length of the numerical interval from a to b is the distance between its endpoints: L = b − a. The same formula gives the length of the solution a < x < b."
+        },
+        "why": {
+          "ru": "На числовой прямой координата растёт слева направо, поэтому расстояние от левой границы a до правой b равно разности их координат b − a.",
+          "uk": "На числовій прямій координата зростає зліва направо, тому відстань від лівої межі a до правої b дорівнює різниці їх координат b − a.",
+          "en": "On the number line the coordinate grows from left to right, so the distance from the left endpoint a to the right endpoint b is b − a."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Считаем длину промежутка от a = {a} до b = {b}: L = b − a.",
+          "uk": "Рахуємо довжину проміжку від a = {a} до b = {b}: L = b − a.",
+          "en": "Compute the length of the interval from a = {a} to b = {b}: L = b − a."
+        },
+        "why": {
+          "ru": "Длина — разность координат правого и левого концов промежутка; условие b > a гарантирует, что длина положительна.",
+          "uk": "Довжина — різниця координат правого і лівого кінців проміжку; умова b > a гарантує, що довжина додатна.",
+          "en": "Length is the difference of the right and left endpoint coordinates; b > a guarantees a positive length."
+        },
+        "formula": "L = b − a",
+        "substitution": "({b}) − ({a}) = {result_value}",
+        "result": {
+          "ru": "Длина промежутка равна {result_value}.",
+          "uk": "Довжина проміжку дорівнює {result_value}.",
+          "en": "The length of the interval is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Длина промежутка показывает, сколько единиц числовой прямой он занимает.",
+          "uk": "Довжина проміжку показує, скільки одиниць числової прямої він займає.",
+          "en": "The length of an interval shows how many units of the number line it covers."
+        },
+        "micro_steps": [
+          {
+            "ru": "Левый конец: a = {a}, правый конец: b = {b}.",
+            "uk": "Лівий кінець: a = {a}, правий кінець: b = {b}.",
+            "en": "Left endpoint: a = {a}, right endpoint: b = {b}."
+          },
+          {
+            "ru": "Вычитаем из правого конца левый: L = b − a.",
+            "uk": "Віднімаємо від правого кінця лівий: L = b − a.",
+            "en": "Subtract the left endpoint from the right one: L = b − a."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.inequalities.interval_midpoint",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Середина числового промежутка",
+        "uk": "Середина числового проміжку",
+        "en": "Midpoint of a numerical interval"
+      },
+      "short": {
+        "ru": "Середина промежутка [a; b] равна (a + b) / 2.",
+        "uk": "Середина проміжку [a; b] дорівнює (a + b) / 2.",
+        "en": "The midpoint of [a; b] is (a + b) / 2."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Середина числового промежутка от a до b — это среднее арифметическое его границ: m = (a + b) / 2. Она равноудалена от обоих концов.",
+          "uk": "Середина числового проміжку від a до b — це середнє арифметичне його меж: m = (a + b) / 2. Вона рівновіддалена від обох кінців.",
+          "en": "The midpoint of the interval from a to b is the arithmetic mean of its endpoints: m = (a + b) / 2. It is equally far from both ends."
+        },
+        "why": {
+          "ru": "Чтобы найти равноудалённую от концов точку, складывают координаты концов и делят сумму пополам — это и есть среднее арифметическое.",
+          "uk": "Щоб знайти точку, рівновіддалену від кінців, додають координати кінців і ділять суму навпіл — це і є середнє арифметичне.",
+          "en": "To find the point equally distant from both ends, add the endpoint coordinates and halve the sum — the arithmetic mean."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим середину промежутка от a = {a} до b = {b}: m = (a + b) / 2.",
+          "uk": "Знаходимо середину проміжку від a = {a} до b = {b}: m = (a + b) / 2.",
+          "en": "Find the midpoint of the interval from a = {a} to b = {b}: m = (a + b) / 2."
+        },
+        "why": {
+          "ru": "Середина — среднее арифметическое границ: расстояние m − a равно b − m.",
+          "uk": "Середина — середнє арифметичне меж: відстань m − a дорівнює b − m.",
+          "en": "The midpoint is the arithmetic mean of the endpoints: the distance m − a equals b − m."
+        },
+        "formula": "m = (a + b) / 2",
+        "substitution": "(({a}) + ({b})) / 2 = {result_value}",
+        "result": {
+          "ru": "Середина промежутка равна {result_value}.",
+          "uk": "Середина проміжку дорівнює {result_value}.",
+          "en": "The midpoint of the interval is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Середина промежутка — точка, которая делит его на две равные части.",
+          "uk": "Середина проміжку — точка, яка ділить його на дві рівні частини.",
+          "en": "The midpoint of an interval is the point that splits it into two equal parts."
+        },
+        "micro_steps": [
+          {
+            "ru": "Складываем концы: a + b = ({a}) + ({b}).",
+            "uk": "Додаємо кінці: a + b = ({a}) + ({b}).",
+            "en": "Add the endpoints: a + b = ({a}) + ({b})."
+          },
+          {
+            "ru": "Делим сумму пополам.",
+            "uk": "Ділимо суму навпіл.",
+            "en": "Halve the sum."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

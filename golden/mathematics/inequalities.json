@@ -1,0 +1,386 @@
+{
+  "cases": [
+    {
+      "id": "ineq.linear.pos.1",
+      "description": "Линейное неравенство 2x + 1 < 7",
+      "model": {
+        "problem_id": "golden-ineq-linear-pos-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 2 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "3" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_positive_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.pos.2",
+      "description": "Линейное неравенство 3x - 2 < 4",
+      "model": {
+        "problem_id": "golden-ineq-linear-pos-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 3 },
+          { "symbol": "b", "value": -2 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_positive_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.pos.3",
+      "description": "Линейное неравенство 4x + 3 < 11",
+      "model": {
+        "problem_id": "golden-ineq-linear-pos-3",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 4 },
+          { "symbol": "b", "value": 3 },
+          { "symbol": "c", "value": 11 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_positive_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.pos.4",
+      "description": "Линейное неравенство 2x - 5 < 3",
+      "model": {
+        "problem_id": "golden-ineq-linear-pos-4",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 2 },
+          { "symbol": "b", "value": -5 },
+          { "symbol": "c", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "4" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_positive_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.neg.1",
+      "description": "Линейное неравенство с отрицательным коэффициентом -2x + 1 < 7",
+      "model": {
+        "problem_id": "golden-ineq-linear-neg-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": -2 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "-3" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_negative_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.neg.2",
+      "description": "Линейное неравенство с отрицательным коэффициентом -3x + 4 < -2",
+      "model": {
+        "problem_id": "golden-ineq-linear-neg-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": -3 },
+          { "symbol": "b", "value": 4 },
+          { "symbol": "c", "value": -2 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_negative_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.linear.neg.3",
+      "description": "Линейное неравенство с отрицательным коэффициентом -5x + 1 < -9",
+      "model": {
+        "problem_id": "golden-ineq-linear-neg-3",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": -5 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": -9 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.inequalities.linear_inequality_negative_k"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.quadratic.bound.1",
+      "description": "Граница решения неравенства x^2 < 9",
+      "model": {
+        "problem_id": "golden-ineq-quadratic-bound-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 9 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "3" }],
+      "required_rule_ids": ["mathematics.inequalities.quadratic_inequality_bound"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.quadratic.bound.2",
+      "description": "Граница решения неравенства x^2 < 16",
+      "model": {
+        "problem_id": "golden-ineq-quadratic-bound-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 16 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "4" }],
+      "required_rule_ids": ["mathematics.inequalities.quadratic_inequality_bound"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.quadratic.bound.3",
+      "description": "Граница решения неравенства x^2 < 2.25",
+      "model": {
+        "problem_id": "golden-ineq-quadratic-bound-3",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 2.25 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "1.5" }],
+      "required_rule_ids": ["mathematics.inequalities.quadratic_inequality_bound"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.length.1",
+      "description": "Длина промежутка [2; 7]",
+      "model": {
+        "problem_id": "golden-ineq-interval-length-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "L" }],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "L": "5" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_length"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.length.2",
+      "description": "Длина промежутка [-3; 5]",
+      "model": {
+        "problem_id": "golden-ineq-interval-length-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": -3 },
+          { "symbol": "b", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "L" }],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "L": "8" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_length"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.length.3",
+      "description": "Длина промежутка [1.5; 4]",
+      "model": {
+        "problem_id": "golden-ineq-interval-length-3",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1.5 },
+          { "symbol": "b", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "L" }],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "L": "2.5" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_length"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.midpoint.1",
+      "description": "Середина промежутка [2; 8]",
+      "model": {
+        "problem_id": "golden-ineq-interval-midpoint-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "m" }],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "m": "5" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_midpoint"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.midpoint.2",
+      "description": "Середина промежутка [-4; 6]",
+      "model": {
+        "problem_id": "golden-ineq-interval-midpoint-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": -4 },
+          { "symbol": "b", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "m" }],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "m": "1" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_midpoint"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ineq.interval.midpoint.3",
+      "description": "Середина промежутка [1; 4]",
+      "model": {
+        "problem_id": "golden-ineq-interval-midpoint-3",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "m" }],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "m": "2.5" }],
+      "required_rule_ids": ["mathematics.inequalities.interval_midpoint"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "package_id": "mathematics.equations.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "equations",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.eq.quadratic_larger.1",
+      "title": {
+        "ru": "Больший корень квадратного уравнения",
+        "uk": "Більший корінь квадратного рівняння",
+        "en": "Larger root of a quadratic equation"
+      },
+      "statement": {
+        "ru": "Найдите больший корень уравнения x² − 5x + 6 = 0.",
+        "uk": "Знайдіть більший корінь рівняння x² − 5x + 6 = 0.",
+        "en": "Find the larger root of the equation x² − 5x + 6 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-larger-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -5 },
+          { "symbol": "c", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "x1" }],
+        "equations": [],
+        "requested_outputs": ["x1"]
+      },
+      "parameters": [
+        {
+          "symbol": "b",
+          "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" },
+          "min": "-7",
+          "max": "-5",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c" },
+          "min": "4",
+          "max": "6",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x1": "3" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "roots"]
+    },
+    {
+      "id": "problem.eq.quadratic_smaller.1",
+      "title": {
+        "ru": "Меньший корень квадратного уравнения",
+        "uk": "Менший корінь квадратного рівняння",
+        "en": "Smaller root of a quadratic equation"
+      },
+      "statement": {
+        "ru": "Найдите меньший корень уравнения x² − 5x + 6 = 0.",
+        "uk": "Знайдіть менший корінь рівняння x² − 5x + 6 = 0.",
+        "en": "Find the smaller root of the equation x² − 5x + 6 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-smaller-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -5 },
+          { "symbol": "c", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x2"]
+      },
+      "parameters": [
+        {
+          "symbol": "b",
+          "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" },
+          "min": "-7",
+          "max": "-5",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c" },
+          "min": "4",
+          "max": "6",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x2": "2" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "roots"]
+    },
+    {
+      "id": "problem.eq.quadratic_larger.2",
+      "title": {
+        "ru": "Больший корень квадратного уравнения",
+        "uk": "Більший корінь квадратного рівняння",
+        "en": "Larger root of a quadratic equation"
+      },
+      "statement": {
+        "ru": "Найдите больший корень уравнения x² − 7x + 12 = 0.",
+        "uk": "Знайдіть більший корінь рівняння x² − 7x + 12 = 0.",
+        "en": "Find the larger root of the equation x² − 7x + 12 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-larger-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -7 },
+          { "symbol": "c", "value": 12 }
+        ],
+        "unknowns": [{ "symbol": "x1" }],
+        "equations": [],
+        "requested_outputs": ["x1"]
+      },
+      "parameters": [
+        {
+          "symbol": "b",
+          "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" },
+          "min": "-8",
+          "max": "-7",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c" },
+          "min": "10",
+          "max": "12",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x1": "4" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "roots"]
+    },
+    {
+      "id": "problem.eq.quadratic_smaller.2",
+      "title": {
+        "ru": "Меньший корень квадратного уравнения",
+        "uk": "Менший корінь квадратного рівняння",
+        "en": "Smaller root of a quadratic equation"
+      },
+      "statement": {
+        "ru": "Найдите меньший корень уравнения x² − 7x + 12 = 0.",
+        "uk": "Знайдіть менший корінь рівняння x² − 7x + 12 = 0.",
+        "en": "Find the smaller root of the equation x² − 7x + 12 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-smaller-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -7 },
+          { "symbol": "c", "value": 12 }
+        ],
+        "unknowns": [{ "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x2"]
+      },
+      "parameters": [
+        {
+          "symbol": "b",
+          "label": { "ru": "Коэффициент b", "uk": "Коефіцієнт b", "en": "Coefficient b" },
+          "min": "-8",
+          "max": "-7",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Свободный член c", "uk": "Вільний член c", "en": "Constant term c" },
+          "min": "10",
+          "max": "12",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x2": "3" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "roots"]
+    },
+    {
+      "id": "problem.eq.quadratic_double.1",
+      "title": {
+        "ru": "Квадратное уравнение с двойным корнем",
+        "uk": "Квадратне рівняння з подвійним коренем",
+        "en": "Quadratic equation with a double root"
+      },
+      "statement": {
+        "ru": "Решите уравнение x² − 4x + 4 = 0.",
+        "uk": "Розв'яжіть рівняння x² − 4x + 4 = 0.",
+        "en": "Solve the equation x² − 4x + 4 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-double-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -4 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "a",
+          "label": { "ru": "Старший коэффициент a", "uk": "Старший коефіцієнт a", "en": "Leading coefficient a" },
+          "min": "1",
+          "max": "1",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "2" },
+      "difficulty": 1,
+      "tags": ["quadratic_equation", "double_root"]
+    },
+    {
+      "id": "problem.eq.quadratic_double.2",
+      "title": {
+        "ru": "Квадратное уравнение с двойным корнем",
+        "uk": "Квадратне рівняння з подвійним коренем",
+        "en": "Quadratic equation with a double root"
+      },
+      "statement": {
+        "ru": "Решите уравнение 9x² + 12x + 4 = 0.",
+        "uk": "Розв'яжіть рівняння 9x² + 12x + 4 = 0.",
+        "en": "Solve the equation 9x² + 12x + 4 = 0."
+      },
+      "model": {
+        "problem_id": "problem-eq-quadratic-double-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 9 },
+          { "symbol": "b", "value": 12 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "a",
+          "label": { "ru": "Старший коэффициент a", "uk": "Старший коефіцієнт a", "en": "Leading coefficient a" },
+          "min": "9",
+          "max": "9",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "-2/3" },
+      "difficulty": 2,
+      "tags": ["quadratic_equation", "double_root"]
+    },
+    {
+      "id": "problem.eq.exponential.1",
+      "title": {
+        "ru": "Показательное уравнение",
+        "uk": "Показникове рівняння",
+        "en": "Exponential equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение 2ˣ = 8.",
+        "uk": "Розв'яжіть рівняння 2ˣ = 8.",
+        "en": "Solve the equation 2ˣ = 8."
+      },
+      "model": {
+        "problem_id": "problem-eq-exponential-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "q", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "q",
+          "label": { "ru": "Правая часть q", "uk": "Права частина q", "en": "Right-hand side q" },
+          "min": "4",
+          "max": "16",
+          "step": "2"
+        }
+      ],
+      "expected_answer": { "x": "3" },
+      "difficulty": 1,
+      "tags": ["exponential_equation", "logarithm"]
+    },
+    {
+      "id": "problem.eq.exponential.2",
+      "title": {
+        "ru": "Показательное уравнение",
+        "uk": "Показникове рівняння",
+        "en": "Exponential equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение 3ˣ = 81.",
+        "uk": "Розв'яжіть рівняння 3ˣ = 81.",
+        "en": "Solve the equation 3ˣ = 81."
+      },
+      "model": {
+        "problem_id": "problem-eq-exponential-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "q", "value": 81 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "q",
+          "label": { "ru": "Правая часть q", "uk": "Права частина q", "en": "Right-hand side q" },
+          "min": "9",
+          "max": "243",
+          "step": "9"
+        }
+      ],
+      "expected_answer": { "x": "4" },
+      "difficulty": 1,
+      "tags": ["exponential_equation", "logarithm"]
+    },
+    {
+      "id": "problem.eq.exponential.3",
+      "title": {
+        "ru": "Показательное уравнение",
+        "uk": "Показникове рівняння",
+        "en": "Exponential equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение 5ˣ = 25.",
+        "uk": "Розв'яжіть рівняння 5ˣ = 25.",
+        "en": "Solve the equation 5ˣ = 25."
+      },
+      "model": {
+        "problem_id": "problem-eq-exponential-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 5 },
+          { "symbol": "q", "value": 25 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "q",
+          "label": { "ru": "Правая часть q", "uk": "Права частина q", "en": "Right-hand side q" },
+          "min": "5",
+          "max": "125",
+          "step": "5"
+        }
+      ],
+      "expected_answer": { "x": "2" },
+      "difficulty": 1,
+      "tags": ["exponential_equation", "logarithm"]
+    },
+    {
+      "id": "problem.eq.logarithmic.1",
+      "title": {
+        "ru": "Логарифмическое уравнение",
+        "uk": "Логарифмічне рівняння",
+        "en": "Logarithmic equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение log₂ x = 3.",
+        "uk": "Розв'яжіть рівняння log₂ x = 3.",
+        "en": "Solve the equation log₂ x = 3."
+      },
+      "model": {
+        "problem_id": "problem-eq-logarithmic-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "y", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "y",
+          "label": { "ru": "Значение логарифма y", "uk": "Значення логарифма y", "en": "Logarithm value y" },
+          "min": "1",
+          "max": "4",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "8" },
+      "difficulty": 1,
+      "tags": ["logarithmic_equation", "logarithm"]
+    },
+    {
+      "id": "problem.eq.logarithmic.2",
+      "title": {
+        "ru": "Логарифмическое уравнение",
+        "uk": "Логарифмічне рівняння",
+        "en": "Logarithmic equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение lg x = 2.",
+        "uk": "Розв'яжіть рівняння lg x = 2.",
+        "en": "Solve the equation lg x = 2."
+      },
+      "model": {
+        "problem_id": "problem-eq-logarithmic-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 10 },
+          { "symbol": "y", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "y",
+          "label": { "ru": "Значение логарифма y", "uk": "Значення логарифма y", "en": "Logarithm value y" },
+          "min": "1",
+          "max": "3",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "100" },
+      "difficulty": 1,
+      "tags": ["logarithmic_equation", "logarithm"]
+    },
+    {
+      "id": "problem.eq.logarithmic.3",
+      "title": {
+        "ru": "Логарифмическое уравнение",
+        "uk": "Логарифмічне рівняння",
+        "en": "Logarithmic equation"
+      },
+      "statement": {
+        "ru": "Решите уравнение log₃ x = 4.",
+        "uk": "Розв'яжіть рівняння log₃ x = 4.",
+        "en": "Solve the equation log₃ x = 4."
+      },
+      "model": {
+        "problem_id": "problem-eq-logarithmic-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "y", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "y",
+          "label": { "ru": "Значение логарифма y", "uk": "Значення логарифма y", "en": "Logarithm value y" },
+          "min": "2",
+          "max": "4",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "81" },
+      "difficulty": 1,
+      "tags": ["logarithmic_equation", "logarithm"]
+    }
+  ]
+}

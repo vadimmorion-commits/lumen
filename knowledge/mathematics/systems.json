@@ -1,0 +1,206 @@
+{
+  "package_id": "mathematics.systems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "systems",
+  "source": "LUMEN mathematics wave 4",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.systems.cramer_determinant",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "systems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Определитель системы двух линейных уравнений",
+      "description": "Определитель системы a1*x + b1*y = c1, a2*x + b2*y = c2 равен D = a1*b2 - a2*b1.",
+      "inputs": [
+        {"symbol": "a1", "type": "scalar", "description": "Коэффициент при x в первом уравнении"},
+        {"symbol": "b1", "type": "scalar", "description": "Коэффициент при y в первом уравнении"},
+        {"symbol": "a2", "type": "scalar", "description": "Коэффициент при x во втором уравнении"},
+        {"symbol": "b2", "type": "scalar", "description": "Коэффициент при y во втором уравнении"}
+      ],
+      "outputs": [
+        {"symbol": "D", "type": "scalar", "description": "Определитель системы"}
+      ],
+      "expression": "D = a1 * b2 - a2 * b1",
+      "preconditions": [],
+      "constraints": ["a1 != 0", "b1 != 0", "a2 != 0", "b2 != 0"],
+      "inverse_forms": [
+        "a1 = (D + a2 * b1) / b2",
+        "b1 = (a1 * b2 - D) / a2",
+        "a2 = (a1 * b2 - D) / b1",
+        "b2 = (D + a2 * b1) / a1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.systems.cramer_determinant",
+      "explanation_data": {"rule": "D = a1 * b2 - a2 * b1"},
+      "golden_examples": [
+        {"name": "a1 = 1, b1 = 1, a2 = 2, b2 = -1", "inputs": {"a1": 1, "b1": 1, "a2": 2, "b2": -1}, "expected": {"D": -3}},
+        {"name": "a1 = 2, b1 = 3, a2 = 1, b2 = -2", "inputs": {"a1": 2, "b1": 3, "a2": 1, "b2": -2}, "expected": {"D": -7}},
+        {"name": "a1 = 1, b1 = 2, a2 = 3, b2 = 1", "inputs": {"a1": 1, "b1": 2, "a2": 3, "b2": 1}, "expected": {"D": -5}},
+        {"name": "a1 = 3, b1 = 2, a2 = 1, b2 = -4", "inputs": {"a1": 3, "b1": 2, "a2": 1, "b2": -4}, "expected": {"D": -14}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.systems.cramer_x",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "systems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Неизвестное x системы линейных уравнений (формулы Крамера)",
+      "description": "В системе a1*x + b1*y = c1, a2*x + b2*y = c2 неизвестное x равно (c1*b2 - c2*b1) / D, где D = a1*b2 - a2*b1.",
+      "inputs": [
+        {"symbol": "c1", "type": "scalar", "description": "Правая часть первого уравнения"},
+        {"symbol": "b2", "type": "scalar", "description": "Коэффициент при y во втором уравнении"},
+        {"symbol": "c2", "type": "scalar", "description": "Правая часть второго уравнения"},
+        {"symbol": "b1", "type": "scalar", "description": "Коэффициент при y в первом уравнении"},
+        {"symbol": "D", "type": "scalar", "description": "Определитель системы"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Первое неизвестное системы"}
+      ],
+      "expression": "x = (c1 * b2 - c2 * b1) / D",
+      "preconditions": ["D != 0"],
+      "constraints": ["D != 0", "b1 != 0", "b2 != 0", "c1 != 0", "c2 != 0", "x != 0"],
+      "inverse_forms": [
+        "c1 = (x * D + c2 * b1) / b2",
+        "b2 = (x * D + c2 * b1) / c1",
+        "c2 = (c1 * b2 - x * D) / b1",
+        "b1 = (c1 * b2 - x * D) / c2",
+        "D = (c1 * b2 - c2 * b1) / x"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.systems.cramer_x",
+      "explanation_data": {"rule": "x = (c1 * b2 - c2 * b1) / D"},
+      "golden_examples": [
+        {"name": "x + y = 5, 2x - y = 1 (D = -3)", "inputs": {"c1": 5, "b2": -1, "c2": 1, "b1": 1, "D": -3}, "expected": {"x": 2}},
+        {"name": "2x + 3y = 13, x - 2y = -4 (D = -7)", "inputs": {"c1": 13, "b2": -2, "c2": -4, "b1": 3, "D": -7}, "expected": {"x": 2}},
+        {"name": "x + 2y = 7, 3x + y = 6 (D = -5)", "inputs": {"c1": 7, "b2": 1, "c2": 6, "b1": 2, "D": -5}, "expected": {"x": 1}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.systems.cramer_y",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "systems",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Неизвестное y системы линейных уравнений (формулы Крамера)",
+      "description": "В системе a1*x + b1*y = c1, a2*x + b2*y = c2 неизвестное y равно (a1*c2 - a2*c1) / D, где D = a1*b2 - a2*b1.",
+      "inputs": [
+        {"symbol": "a1", "type": "scalar", "description": "Коэффициент при x в первом уравнении"},
+        {"symbol": "c2", "type": "scalar", "description": "Правая часть второго уравнения"},
+        {"symbol": "a2", "type": "scalar", "description": "Коэффициент при x во втором уравнении"},
+        {"symbol": "c1", "type": "scalar", "description": "Правая часть первого уравнения"},
+        {"symbol": "D", "type": "scalar", "description": "Определитель системы"}
+      ],
+      "outputs": [
+        {"symbol": "y", "type": "scalar", "description": "Второе неизвестное системы"}
+      ],
+      "expression": "y = (a1 * c2 - a2 * c1) / D",
+      "preconditions": ["D != 0"],
+      "constraints": ["D != 0", "a1 != 0", "a2 != 0", "c1 != 0", "c2 != 0", "y != 0"],
+      "inverse_forms": [
+        "a1 = (y * D + a2 * c1) / c2",
+        "c2 = (y * D + a2 * c1) / a1",
+        "a2 = (a1 * c2 - y * D) / c1",
+        "c1 = (a1 * c2 - y * D) / a2",
+        "D = (a1 * c2 - a2 * c1) / y"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.systems.cramer_y",
+      "explanation_data": {"rule": "y = (a1 * c2 - a2 * c1) / D"},
+      "golden_examples": [
+        {"name": "x + y = 5, 2x - y = 1 (D = -3)", "inputs": {"a1": 1, "c2": 1, "a2": 2, "c1": 5, "D": -3}, "expected": {"y": 3}},
+        {"name": "2x + 3y = 13, x - 2y = -4 (D = -7)", "inputs": {"a1": 2, "c2": -4, "a2": 1, "c1": 13, "D": -7}, "expected": {"y": 3}},
+        {"name": "x + 2y = 7, 3x + y = 6 (D = -5)", "inputs": {"a1": 1, "c2": 6, "a2": 3, "c1": 7, "D": -5}, "expected": {"y": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.systems.second_variable_from_sum",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "systems",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Второе неизвестное по сумме x + y = s",
+      "description": "Если сумма двух чисел равна s и одно из них равно x, то второе равно y = s - x.",
+      "inputs": [
+        {"symbol": "s", "type": "scalar", "description": "Сумма двух чисел"},
+        {"symbol": "x", "type": "scalar", "description": "Первое число"}
+      ],
+      "outputs": [
+        {"symbol": "y", "type": "scalar", "description": "Второе число"}
+      ],
+      "expression": "y = s - x",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "s = x + y",
+        "x = s - y"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.systems.second_variable_from_sum",
+      "explanation_data": {"rule": "y = s - x"},
+      "golden_examples": [
+        {"name": "s = 5, x = 2", "inputs": {"s": 5, "x": 2}, "expected": {"y": 3}},
+        {"name": "s = 10, x = 4", "inputs": {"s": 10, "x": 4}, "expected": {"y": 6}},
+        {"name": "s = 3.5, x = 1.5", "inputs": {"s": 3.5, "x": 1.5}, "expected": {"y": 2}},
+        {"name": "s = -2, x = -5", "inputs": {"s": -2, "x": -5}, "expected": {"y": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.systems.second_variable_from_difference",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "systems",
+      "level": ["basic", "school"],
+      "kind": "derive",
+      "name": "Второе неизвестное по разности x - y = d",
+      "description": "Если разность двух чисел равна d и уменьшаемое равно x, то вычитаемое равно y = x - d.",
+      "inputs": [
+        {"symbol": "x", "type": "scalar", "description": "Уменьшаемое (первое число)"},
+        {"symbol": "d", "type": "scalar", "description": "Разность чисел"}
+      ],
+      "outputs": [
+        {"symbol": "y", "type": "scalar", "description": "Вычитаемое (второе число)"}
+      ],
+      "expression": "y = x - d",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "x = y + d",
+        "d = x - y"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.systems.second_variable_from_difference",
+      "explanation_data": {"rule": "y = x - d"},
+      "golden_examples": [
+        {"name": "x = 10, d = 4", "inputs": {"x": 10, "d": 4}, "expected": {"y": 6}},
+        {"name": "x = 3, d = 7", "inputs": {"x": 3, "d": 7}, "expected": {"y": -4}},
+        {"name": "x = 2.5, d = 0.5", "inputs": {"x": 2.5, "d": 0.5}, "expected": {"y": 2}},
+        {"name": "x = -1, d = -3", "inputs": {"x": -1, "d": -3}, "expected": {"y": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

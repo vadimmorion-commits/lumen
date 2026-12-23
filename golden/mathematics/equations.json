@@ -1,0 +1,411 @@
+{
+  "cases": [
+    {
+      "id": "eq.quadratic.both.1",
+      "description": "Корни квадратного уравнения x^2 - 5x + 6 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-both-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -5 },
+          { "symbol": "c", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "x1" }, { "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x1", "x2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "3", "x2": "2" }],
+      "required_rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller"
+      ],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.both.2",
+      "description": "Корни квадратного уравнения 2x^2 - 7x + 3 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-both-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": -7 },
+          { "symbol": "c", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "x1" }, { "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x1", "x2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "3", "x2": "1/2" }],
+      "required_rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller"
+      ],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.both.3",
+      "description": "Корни квадратного уравнения x^2 + x - 6 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-both-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": -6 }
+        ],
+        "unknowns": [{ "symbol": "x1" }, { "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x1", "x2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "2", "x2": "-3" }],
+      "required_rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller"
+      ],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.both.4",
+      "description": "Корни квадратного уравнения 3x^2 - 10x + 8 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-both-4",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "b", "value": -10 },
+          { "symbol": "c", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "x1" }, { "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x1", "x2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "2", "x2": "4/3" }],
+      "required_rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller"
+      ],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.both.5",
+      "description": "Корни квадратного уравнения x^2 - 7x + 10 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-both-5",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -7 },
+          { "symbol": "c", "value": 10 }
+        ],
+        "unknowns": [{ "symbol": "x1" }, { "symbol": "x2" }],
+        "equations": [],
+        "requested_outputs": ["x1", "x2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "5", "x2": "2" }],
+      "required_rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller"
+      ],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.double.1",
+      "description": "Двойной корень уравнения x^2 - 4x + 4 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-double-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 1 },
+          { "symbol": "b", "value": -4 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.equations.quadratic_double_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.double.2",
+      "description": "Двойной корень уравнения 9x^2 + 12x + 4 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-double-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 9 },
+          { "symbol": "b", "value": 12 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "-2/3" }],
+      "required_rule_ids": ["mathematics.equations.quadratic_double_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.quadratic.double.3",
+      "description": "Двойной корень уравнения 4x^2 + 4x + 1 = 0",
+      "model": {
+        "problem_id": "golden-eq-quadratic-double-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 4 },
+          { "symbol": "b", "value": 4 },
+          { "symbol": "c", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "-1/2" }],
+      "required_rule_ids": ["mathematics.equations.quadratic_double_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.exponential.1",
+      "description": "Показательное уравнение 2^x = 8",
+      "model": {
+        "problem_id": "golden-eq-exponential-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "q", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "3" }],
+      "required_rule_ids": ["mathematics.equations.exponential_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.exponential.2",
+      "description": "Показательное уравнение 3^x = 81",
+      "model": {
+        "problem_id": "golden-eq-exponential-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "q", "value": 81 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "4" }],
+      "required_rule_ids": ["mathematics.equations.exponential_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.exponential.3",
+      "description": "Показательное уравнение 5^x = 25",
+      "model": {
+        "problem_id": "golden-eq-exponential-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 5 },
+          { "symbol": "q", "value": 25 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.equations.exponential_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.exponential.4",
+      "description": "Показательное уравнение 10^x = 100",
+      "model": {
+        "problem_id": "golden-eq-exponential-4",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 10 },
+          { "symbol": "q", "value": 100 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.equations.exponential_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.logarithmic.1",
+      "description": "Логарифмическое уравнение log_2 x = 3",
+      "model": {
+        "problem_id": "golden-eq-logarithmic-1",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "y", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "8" }],
+      "required_rule_ids": ["mathematics.equations.logarithmic_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.logarithmic.2",
+      "description": "Логарифмическое уравнение log_10 x = 2",
+      "model": {
+        "problem_id": "golden-eq-logarithmic-2",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 10 },
+          { "symbol": "y", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "100" }],
+      "required_rule_ids": ["mathematics.equations.logarithmic_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.logarithmic.3",
+      "description": "Логарифмическое уравнение log_3 x = 4",
+      "model": {
+        "problem_id": "golden-eq-logarithmic-3",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 3 },
+          { "symbol": "y", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "81" }],
+      "required_rule_ids": ["mathematics.equations.logarithmic_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "eq.logarithmic.4",
+      "description": "Логарифмическое уравнение log_5 x = 3",
+      "model": {
+        "problem_id": "golden-eq-logarithmic-4",
+        "domain": "mathematics",
+        "topic": "equations",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 5 },
+          { "symbol": "y", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "125" }],
+      "required_rule_ids": ["mathematics.equations.logarithmic_equation_root"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

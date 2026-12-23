@@ -1,0 +1,190 @@
+{
+  "package_id": "mathematics.inequalities",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "inequalities",
+  "source": "LUMEN mathematics wave 4",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.inequalities.linear_inequality_positive_k",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Граница решения неравенства k*x + b < c при k > 0",
+      "description": "При k > 0 неравенство k*x + b < c равносильно x < (c - b) / k; число (c - b) / k — правая граница промежутка решений.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "description": "Коэффициент при x (k > 0)"},
+        {"symbol": "b", "type": "scalar", "description": "Свободный член левой части"},
+        {"symbol": "c", "type": "scalar", "description": "Правая часть неравенства"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Граница решения (x < x_гр)"}
+      ],
+      "expression": "x = (c - b) / k",
+      "preconditions": ["k > 0"],
+      "constraints": ["k > 0", "x != 0"],
+      "inverse_forms": [
+        "k = (c - b) / x",
+        "b = c - k * x",
+        "c = k * x + b"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.inequalities.linear_inequality_positive_k",
+      "explanation_data": {"rule": "x = (c - b) / k"},
+      "golden_examples": [
+        {"name": "k = 2, b = 1, c = 7", "inputs": {"k": 2, "b": 1, "c": 7}, "expected": {"x": 3}},
+        {"name": "k = 3, b = -2, c = 4", "inputs": {"k": 3, "b": -2, "c": 4}, "expected": {"x": 2}},
+        {"name": "k = 4, b = 3, c = 11", "inputs": {"k": 4, "b": 3, "c": 11}, "expected": {"x": 2}},
+        {"name": "k = 2, b = -5, c = 3", "inputs": {"k": 2, "b": -5, "c": 3}, "expected": {"x": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.inequalities.linear_inequality_negative_k",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Граница решения неравенства k*x + b < c при k < 0",
+      "description": "При k < 0 неравенство k*x + b < c равносильно x > (c - b) / k: знак неравенства меняется при делении на отрицательное число, число (c - b) / k — левая граница промежутка решений.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "description": "Коэффициент при x (k < 0)"},
+        {"symbol": "b", "type": "scalar", "description": "Свободный член левой части"},
+        {"symbol": "c", "type": "scalar", "description": "Правая часть неравенства"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Граница решения (x > x_гр)"}
+      ],
+      "expression": "x = (c - b) / k",
+      "preconditions": ["k < 0"],
+      "constraints": ["k < 0", "x != 0"],
+      "inverse_forms": [
+        "k = (c - b) / x",
+        "b = c - k * x",
+        "c = k * x + b"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.inequalities.linear_inequality_negative_k",
+      "explanation_data": {"rule": "x = (c - b) / k"},
+      "golden_examples": [
+        {"name": "k = -2, b = 1, c = 7", "inputs": {"k": -2, "b": 1, "c": 7}, "expected": {"x": -3}},
+        {"name": "k = -3, b = 4, c = -2", "inputs": {"k": -3, "b": 4, "c": -2}, "expected": {"x": 2}},
+        {"name": "k = -5, b = 1, c = -9", "inputs": {"k": -5, "b": 1, "c": -9}, "expected": {"x": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.inequalities.quadratic_inequality_bound",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Граница решения неравенства x^2 < n (n > 0)",
+      "description": "При n > 0 неравенство x^2 < n равносильно |x| < sqrt(n), то есть -sqrt(n) < x < sqrt(n); число sqrt(n) — правая граница промежутка решений. Символ n выбран вместо c, чтобы не пересекаться с коэффициентом линейного неравенства.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "description": "Правая часть неравенства (n > 0)"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Положительная граница решения x < sqrt(n)"}
+      ],
+      "expression": "x = sqrt(n)",
+      "preconditions": ["n > 0"],
+      "constraints": ["n > 0"],
+      "inverse_forms": [
+        "n = x ^ 2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.inequalities.quadratic_inequality_bound",
+      "explanation_data": {"rule": "x = sqrt(n)"},
+      "golden_examples": [
+        {"name": "n = 9", "inputs": {"n": 9}, "expected": {"x": 3}},
+        {"name": "n = 16", "inputs": {"n": 16}, "expected": {"x": 4}},
+        {"name": "n = 2.25", "inputs": {"n": 2.25}, "expected": {"x": 1.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.inequalities.interval_length",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Длина числового промежутка [a; b]",
+      "description": "Длина промежутка от a до b равна L = b - a; так же считается длина решения неравенства a < x < b.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Левая граница промежутка"},
+        {"symbol": "b", "type": "scalar", "description": "Правая граница промежутка"}
+      ],
+      "outputs": [
+        {"symbol": "L", "type": "scalar", "description": "Длина промежутка"}
+      ],
+      "expression": "L = b - a",
+      "preconditions": ["b > a"],
+      "constraints": [],
+      "inverse_forms": [
+        "a = b - L",
+        "b = a + L"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.inequalities.interval_length",
+      "explanation_data": {"rule": "L = b - a"},
+      "golden_examples": [
+        {"name": "a = 2, b = 7", "inputs": {"a": 2, "b": 7}, "expected": {"L": 5}},
+        {"name": "a = -3, b = 5", "inputs": {"a": -3, "b": 5}, "expected": {"L": 8}},
+        {"name": "a = 1.5, b = 4", "inputs": {"a": 1.5, "b": 4}, "expected": {"L": 2.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.inequalities.interval_midpoint",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Середина числового промежутка [a; b]",
+      "description": "Середина промежутка от a до b равна m = (a + b) / 2.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Левая граница промежутка"},
+        {"symbol": "b", "type": "scalar", "description": "Правая граница промежутка"}
+      ],
+      "outputs": [
+        {"symbol": "m", "type": "scalar", "description": "Середина промежутка"}
+      ],
+      "expression": "m = (a + b) / 2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "a = 2 * m - b",
+        "b = 2 * m - a"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.inequalities.interval_midpoint",
+      "explanation_data": {"rule": "m = (a + b) / 2"},
+      "golden_examples": [
+        {"name": "a = 2, b = 8", "inputs": {"a": 2, "b": 8}, "expected": {"m": 5}},
+        {"name": "a = -4, b = 6", "inputs": {"a": -4, "b": 6}, "expected": {"m": 1}},
+        {"name": "a = 1, b = 4", "inputs": {"a": 1, "b": 4}, "expected": {"m": 2.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

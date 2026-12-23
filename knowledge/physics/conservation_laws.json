@@ -1,0 +1,364 @@
+{
+  "package_id": "physics.conservation_laws",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "conservation_laws",
+  "source": "LUMEN physics wave 10",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.conservation_laws.momentum_body",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Импульс тела",
+      "description": "Импульс тела равен произведению массы на скорость: p = m·v.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass*length/time", "description": "Импульс"}
+      ],
+      "expression": "p = m * v",
+      "preconditions": ["m > 0", "v > 0"],
+      "constraints": ["m != 0", "v != 0"],
+      "inverse_forms": ["m = p / v", "v = p / m"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.momentum_body",
+      "explanation_data": {"formula": "p = m * v"},
+      "golden_examples": [
+        {"name": "m = 2 кг, v = 3 м/с", "inputs": {"m": 2, "v": 3}, "expected": {"p": 6}},
+        {"name": "m = 4 кг, v = 1.5 м/с", "inputs": {"m": 4, "v": 1.5}, "expected": {"p": 6}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.total_momentum",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Суммарный импульс двух тел",
+      "description": "Импульс системы двух тел: p = m1·v1 + m2·v2.",
+      "inputs": [
+        {"symbol": "m1", "type": "scalar", "dimension": "mass", "description": "Масса первого тела"},
+        {"symbol": "v1", "type": "scalar", "dimension": "length/time", "description": "Скорость первого тела"},
+        {"symbol": "m2", "type": "scalar", "dimension": "mass", "description": "Масса второго тела"},
+        {"symbol": "v2", "type": "scalar", "dimension": "length/time", "description": "Скорость второго тела"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass*length/time", "description": "Суммарный импульс"}
+      ],
+      "expression": "p = m1 * v1 + m2 * v2",
+      "preconditions": ["m1 > 0", "m2 > 0"],
+      "constraints": ["m1 != 0", "v1 != 0", "m2 != 0", "v2 != 0"],
+      "inverse_forms": ["v1 = (p - m2 * v2) / m1", "m1 = (p - m2 * v2) / v1", "v2 = (p - m1 * v1) / m2", "m2 = (p - m1 * v1) / v2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.total_momentum",
+      "explanation_data": {"formula": "p = m1 * v1 + m2 * v2"},
+      "golden_examples": [
+        {"name": "m1 = 2, v1 = 3, m2 = 4, v2 = 1", "inputs": {"m1": 2, "v1": 3, "m2": 4, "v2": 1}, "expected": {"p": 10}},
+        {"name": "m1 = 1, v1 = 2, m2 = 5, v2 = 4", "inputs": {"m1": 1, "v1": 2, "m2": 5, "v2": 4}, "expected": {"p": 22}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.inelastic_collision_velocity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость после абсолютно неупругого удара",
+      "description": "Общая скорость тел после неупругого удара: u = (m1·v1 + m2·v2)/(m1 + m2).",
+      "inputs": [
+        {"symbol": "m1", "type": "scalar", "dimension": "mass", "description": "Масса первого тела"},
+        {"symbol": "v1", "type": "scalar", "dimension": "length/time", "description": "Скорость первого тела"},
+        {"symbol": "m2", "type": "scalar", "dimension": "mass", "description": "Масса второго тела"},
+        {"symbol": "v2", "type": "scalar", "dimension": "length/time", "description": "Скорость второго тела"}
+      ],
+      "outputs": [
+        {"symbol": "u", "type": "scalar", "dimension": "length/time", "description": "Скорость после удара"}
+      ],
+      "expression": "u = (m1 * v1 + m2 * v2) / (m1 + m2)",
+      "preconditions": ["m1 > 0", "m2 > 0"],
+      "constraints": ["m1 + m2 != 0", "u - v1 != 0", "u - v2 != 0"],
+      "inverse_forms": ["v1 = ((m1 + m2) * u - m2 * v2) / m1", "v2 = ((m1 + m2) * u - m1 * v1) / m2", "m1 = m2 * (v2 - u) / (u - v1)", "m2 = m1 * (v1 - u) / (u - v2)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.inelastic_collision_velocity",
+      "explanation_data": {"formula": "u = (m1 * v1 + m2 * v2) / (m1 + m2)"},
+      "golden_examples": [
+        {"name": "m1 = 2, v1 = 4, m2 = 3, v2 = 1", "inputs": {"m1": 2, "v1": 4, "m2": 3, "v2": 1}, "expected": {"u": 2.2}},
+        {"name": "m1 = 1, v1 = 4, m2 = 1, v2 = 0", "inputs": {"m1": 1, "v1": 4, "m2": 1, "v2": 0}, "expected": {"u": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.inelastic_energy_loss",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Теплота при абсолютно неупругом ударе",
+      "description": "Кинетическая энергия, перешедшая в тепло при неупругом ударе: Q = m1·m2·(v1 − v2)² / (2·(m1 + m2)).",
+      "inputs": [
+        {"symbol": "m1", "type": "scalar", "dimension": "mass", "description": "Масса первого тела"},
+        {"symbol": "m2", "type": "scalar", "dimension": "mass", "description": "Масса второго тела"},
+        {"symbol": "v1", "type": "scalar", "dimension": "length/time", "description": "Скорость первого тела"},
+        {"symbol": "v2", "type": "scalar", "dimension": "length/time", "description": "Скорость второго тела"}
+      ],
+      "outputs": [
+        {"symbol": "Q", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Выделившаяся теплота"}
+      ],
+      "expression": "Q = m1 * m2 * (v1 - v2) ^ 2 / (2 * (m1 + m2))",
+      "preconditions": ["m1 > 0", "m2 > 0", "v1 > v2"],
+      "constraints": ["m1 + m2 != 0", "m1 * m2 != 0"],
+      "inverse_forms": ["v1 = v2 + sqrt(2 * Q * (m1 + m2) / (m1 * m2))", "v2 = v1 - sqrt(2 * Q * (m1 + m2) / (m1 * m2))", "m2 = 2 * Q * m1 / (m1 * (v1 - v2) ^ 2 - 2 * Q)", "m1 = 2 * Q * m2 / (m2 * (v1 - v2) ^ 2 - 2 * Q)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.inelastic_energy_loss",
+      "explanation_data": {"formula": "Q = m1 * m2 * (v1 - v2) ^ 2 / (2 * (m1 + m2))"},
+      "golden_examples": [
+        {"name": "m1 = 2, m2 = 3, v1 = 4, v2 = 1", "inputs": {"m1": 2, "m2": 3, "v1": 4, "v2": 1}, "expected": {"Q": 5.4}},
+        {"name": "m1 = 1, m2 = 1, v1 = 4, v2 = 0", "inputs": {"m1": 1, "m2": 1, "v1": 4, "v2": 0}, "expected": {"Q": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.moment_of_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Момент силы",
+      "description": "Момент силы равен произведению силы на плечо: M = F·d.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила"},
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Плечо силы"}
+      ],
+      "outputs": [
+        {"symbol": "M", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Момент силы"}
+      ],
+      "expression": "M = F * d",
+      "preconditions": ["F > 0", "d > 0"],
+      "constraints": ["d != 0", "F != 0"],
+      "inverse_forms": ["F = M / d", "d = M / F"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.moment_of_force",
+      "explanation_data": {"formula": "M = F * d"},
+      "golden_examples": [
+        {"name": "F = 10 Н, d = 2 м", "inputs": {"F": 10, "d": 2}, "expected": {"M": 20}},
+        {"name": "F = 25 Н, d = 0.4 м", "inputs": {"F": 25, "d": 0.4}, "expected": {"M": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.lever_force_balance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Условие равновесия рычага: сила",
+      "description": "Рычаг в равновесии, когда F1·l1 = F2·l2, откуда F2 = F1·l1/l2.",
+      "inputs": [
+        {"symbol": "F1", "type": "scalar", "dimension": "mass*length/time^2", "description": "Первая сила"},
+        {"symbol": "l1", "type": "scalar", "dimension": "length", "description": "Первое плечо"},
+        {"symbol": "l2", "type": "scalar", "dimension": "length", "description": "Второе плечо"}
+      ],
+      "outputs": [
+        {"symbol": "F2", "type": "scalar", "dimension": "mass*length/time^2", "description": "Вторая сила"}
+      ],
+      "expression": "F2 = F1 * l1 / l2",
+      "preconditions": ["F1 > 0", "l1 > 0", "l2 > 0"],
+      "constraints": ["l2 != 0", "l1 != 0", "F2 != 0"],
+      "inverse_forms": ["F1 = F2 * l2 / l1", "l1 = F2 * l2 / F1", "l2 = F1 * l1 / F2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.lever_force_balance",
+      "explanation_data": {"formula": "F2 = F1 * l1 / l2"},
+      "golden_examples": [
+        {"name": "F1 = 10 Н, l1 = 3 м, l2 = 2 м", "inputs": {"F1": 10, "l1": 3, "l2": 2}, "expected": {"F2": 15}},
+        {"name": "F1 = 20 Н, l1 = 1.5 м, l2 = 3 м", "inputs": {"F1": 20, "l1": 1.5, "l2": 3}, "expected": {"F2": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.lever_arm_balance",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Условие равновесия рычага: плечо",
+      "description": "Плечо второй силы из условия равновесия рычага: l2 = F1·l1/F2.",
+      "inputs": [
+        {"symbol": "F1", "type": "scalar", "dimension": "mass*length/time^2", "description": "Первая сила"},
+        {"symbol": "l1", "type": "scalar", "dimension": "length", "description": "Первое плечо"},
+        {"symbol": "F2", "type": "scalar", "dimension": "mass*length/time^2", "description": "Вторая сила"}
+      ],
+      "outputs": [
+        {"symbol": "l2", "type": "scalar", "dimension": "length", "description": "Второе плечо"}
+      ],
+      "expression": "l2 = F1 * l1 / F2",
+      "preconditions": ["F1 > 0", "l1 > 0", "F2 > 0"],
+      "constraints": ["F2 != 0", "l1 != 0", "l2 != 0"],
+      "inverse_forms": ["F1 = F2 * l2 / l1", "l1 = F2 * l2 / F1", "F2 = F1 * l1 / l2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.lever_arm_balance",
+      "explanation_data": {"formula": "l2 = F1 * l1 / F2"},
+      "golden_examples": [
+        {"name": "F1 = 10 Н, l1 = 3 м, F2 = 15 Н", "inputs": {"F1": 10, "l1": 3, "F2": 15}, "expected": {"l2": 2}},
+        {"name": "F1 = 20 Н, l1 = 1.5 м, F2 = 10 Н", "inputs": {"F1": 20, "l1": 1.5, "F2": 10}, "expected": {"l2": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.mechanical_energy_sum",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Полная механическая энергия",
+      "description": "Полная механическая энергия равна сумме кинетической и потенциальной: E = Ek + Ep.",
+      "inputs": [
+        {"symbol": "Ek", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Кинетическая энергия"},
+        {"symbol": "Ep", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Потенциальная энергия"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Полная механическая энергия"}
+      ],
+      "expression": "E = Ek + Ep",
+      "preconditions": ["Ek >= 0"],
+      "constraints": [],
+      "inverse_forms": ["Ek = E - Ep", "Ep = E - Ek"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.mechanical_energy_sum",
+      "explanation_data": {"formula": "E = Ek + Ep"},
+      "golden_examples": [
+        {"name": "Ek = 30 Дж, Ep = 20 Дж", "inputs": {"Ek": 30, "Ep": 20}, "expected": {"E": 50}},
+        {"name": "Ek = 0 Дж, Ep = 100 Дж", "inputs": {"Ek": 0, "Ep": 100}, "expected": {"E": 100}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.mechanical_energy_full",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Полная механическая энергия тела",
+      "description": "Полная механическая энергия тела: E = m·v²/2 + m·g·h.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Полная механическая энергия"}
+      ],
+      "expression": "E = m * v ^ 2 / 2 + m * g * h",
+      "preconditions": ["m > 0", "g > 0", "v >= 0", "h >= 0"],
+      "constraints": ["m != 0", "g != 0", "h != 0", "v ^ 2 / 2 + g * h != 0"],
+      "inverse_forms": ["v = sqrt(2 * (E - m * g * h) / m)", "h = (E - m * v ^ 2 / 2) / (m * g)", "m = E / (v ^ 2 / 2 + g * h)", "g = (E - m * v ^ 2 / 2) / (m * h)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.mechanical_energy_full",
+      "explanation_data": {"formula": "E = m * v ^ 2 / 2 + m * g * h"},
+      "golden_examples": [
+        {"name": "m = 2, v = 4, g = 10, h = 5", "inputs": {"m": 2, "v": 4, "g": 10, "h": 5}, "expected": {"E": 116}},
+        {"name": "m = 1, v = 2, g = 10, h = 3", "inputs": {"m": 1, "v": 2, "g": 10, "h": 3}, "expected": {"E": 32}},
+        {"name": "m = 0.5, v = 6, g = 10, h = 10", "inputs": {"m": 0.5, "v": 6, "g": 10, "h": 10}, "expected": {"E": 59}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.final_kinetic_energy_from_work",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Конечная кинетическая энергия через работу",
+      "description": "Теорема о кинетической энергии: Ek2 = Ek1 + A.",
+      "inputs": [
+        {"symbol": "Ek1", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Начальная кинетическая энергия"},
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа равнодействующей силы"}
+      ],
+      "outputs": [
+        {"symbol": "Ek2", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Конечная кинетическая энергия"}
+      ],
+      "expression": "Ek2 = Ek1 + A",
+      "preconditions": ["Ek1 >= 0"],
+      "constraints": ["Ek1 + A >= 0"],
+      "inverse_forms": ["Ek1 = Ek2 - A", "A = Ek2 - Ek1"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.final_kinetic_energy_from_work",
+      "explanation_data": {"formula": "Ek2 = Ek1 + A"},
+      "golden_examples": [
+        {"name": "Ek1 = 10 Дж, A = 5 Дж", "inputs": {"Ek1": 10, "A": 5}, "expected": {"Ek2": 15}},
+        {"name": "Ek1 = 20 Дж, A = −8 Дж", "inputs": {"Ek1": 20, "A": -8}, "expected": {"Ek2": 12}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.conservation_laws.work_from_kinetic_energy_change",
+      "version": 1,
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Работа через изменение кинетической энергии",
+      "description": "Работа равнодействующей силы равна изменению кинетической энергии: A = Ek2 − Ek1.",
+      "inputs": [
+        {"symbol": "Ek2", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Конечная кинетическая энергия"},
+        {"symbol": "Ek1", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Начальная кинетическая энергия"}
+      ],
+      "outputs": [
+        {"symbol": "A", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Работа"}
+      ],
+      "expression": "A = Ek2 - Ek1",
+      "preconditions": ["Ek1 >= 0"],
+      "constraints": ["Ek2 >= 0"],
+      "inverse_forms": ["Ek2 = A + Ek1", "Ek1 = Ek2 - A"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.conservation_laws.work_from_kinetic_energy_change",
+      "explanation_data": {"formula": "A = Ek2 - Ek1"},
+      "golden_examples": [
+        {"name": "Ek2 = 15 Дж, Ek1 = 10 Дж", "inputs": {"Ek2": 15, "Ek1": 10}, "expected": {"A": 5}},
+        {"name": "Ek2 = 12 Дж, Ek1 = 20 Дж", "inputs": {"Ek2": 12, "Ek1": 20}, "expected": {"A": -8}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

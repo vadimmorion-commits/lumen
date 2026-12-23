@@ -1,0 +1,115 @@
+{
+  "package_id": "physics.kinematics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "kinematics",
+  "source": "LUMEN physics problem corpus, wave 10A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.kin.velocity.1",
+      "title": {"ru": "Разгон автомобиля", "uk": "Розгін автомобіля", "en": "Car acceleration"},
+      "statement": {"ru": "Автомобиль движется со скоростью 5 м/с и разгоняется с ускорением 2 м/с². Какой станет его скорость через 6 с? Ответ дайте в метрах в секунду.", "uk": "Автомобіль рухається зі швидкістю 5 м/с і розганяється з прискоренням 2 м/с². Якою стане його швидкість через 6 с? Відповідь дайте в метрах за секунду.", "en": "A car moves at 5 m/s and accelerates at 2 m/s². What is its speed after 6 s? Give the answer in metres per second."},
+      "model": {"problem_id": "problem-phys-kin-velocity-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "v0", "value": 5, "unit": "m/s"}, {"symbol": "a", "value": 2, "unit": "m/s^2"}, {"symbol": "t", "value": 6, "unit": "s"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "v0", "label": {"ru": "Начальная скорость, м/с", "uk": "Початкова швидкість, м/с", "en": "Initial speed, m/s"}, "min": "0", "max": "40", "step": "1"},
+        {"symbol": "a", "label": {"ru": "Ускорение, м/с²", "uk": "Прискорення, м/с²", "en": "Acceleration, m/s²"}, "min": "0.5", "max": "10", "step": "0.5"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "30", "step": "1"}
+      ],
+      "expected_answer": {"v": "17"},
+      "difficulty": 1,
+      "tags": ["kinematics", "acceleration", "velocity"]
+    },
+    {
+      "id": "problem.phys.kin.displacement.1",
+      "title": {"ru": "Путь при разгоне", "uk": "Шлях при розгоні", "en": "Displacement under acceleration"},
+      "statement": {"ru": "Тело движется с начальной скоростью 10 м/с и ускорением 2 м/с². Какой путь оно пройдёт за 5 с? Ответ дайте в метрах.", "uk": "Тіло рухається з початковою швидкістю 10 м/с і прискоренням 2 м/с². Який шлях воно пройде за 5 с? Відповідь дайте в метрах.", "en": "A body moves at 10 m/s with acceleration 2 m/s². What distance does it cover in 5 s? Give the answer in metres."},
+      "model": {"problem_id": "problem-phys-kin-displacement-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "v0", "value": 10, "unit": "m/s"}, {"symbol": "a", "value": 2, "unit": "m/s^2"}, {"symbol": "t", "value": 5, "unit": "s"}], "unknowns": [{"symbol": "s"}], "equations": [], "requested_outputs": ["s"]},
+      "parameters": [
+        {"symbol": "v0", "label": {"ru": "Начальная скорость, м/с", "uk": "Початкова швидкість, м/с", "en": "Initial speed, m/s"}, "min": "0", "max": "40", "step": "1"},
+        {"symbol": "a", "label": {"ru": "Ускорение, м/с²", "uk": "Прискорення, м/с²", "en": "Acceleration, m/s²"}, "min": "0.5", "max": "10", "step": "0.5"},
+        {"symbol": "t", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "1", "max": "20", "step": "1"}
+      ],
+      "expected_answer": {"s": "75"},
+      "difficulty": 1,
+      "tags": ["kinematics", "acceleration", "displacement"]
+    },
+    {
+      "id": "problem.phys.kin.free_fall_time.1",
+      "title": {"ru": "Время падения камня", "uk": "Час падіння каменю", "en": "Falling stone time"},
+      "statement": {"ru": "Камень подняли на высоту 45 м и отпустили без начальной скорости. Сколько секунд он будет падать? Ускорение свободного падения примите равным 10 м/с².", "uk": "Камень підняли на висоту 45 м і відпустили без початкової швидкості. Скільки секунд він падатиме? Прискорення вільного падіння візьміть рівним 10 м/с².", "en": "A stone is lifted to 45 m and released from rest. How many seconds will it fall? Take g = 10 m/s²."},
+      "model": {"problem_id": "problem-phys-kin-fft-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "h", "value": 45, "unit": "m"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}], "unknowns": [{"symbol": "t"}], "equations": [], "requested_outputs": ["t"]},
+      "parameters": [
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Height, m"}, "min": "5", "max": "500", "step": "5"}
+      ],
+      "expected_answer": {"t": "3"},
+      "difficulty": 1,
+      "tags": ["kinematics", "free_fall", "time"]
+    },
+    {
+      "id": "problem.phys.kin.free_fall_velocity.1",
+      "title": {"ru": "Скорость падения", "uk": "Швидкість падіння", "en": "Falling speed"},
+      "statement": {"ru": "Тело свободно падает с высоты 80 м без начальной скорости. Какова его скорость у земли? Ускорение свободного падения примите равным 10 м/с²; ответ дайте в метрах в секунду.", "uk": "Тіло вільно падає з висоти 80 м без початкової швидкості. Яка його швидкість біля землі? Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в метрах за секунду.", "en": "A body falls freely from 80 m from rest. What is its speed at the ground? Take g = 10 m/s²; give the answer in metres per second."},
+      "model": {"problem_id": "problem-phys-kin-ffv-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "h", "value": 80, "unit": "m"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Height, m"}, "min": "1", "max": "500", "step": "1"}
+      ],
+      "expected_answer": {"v": "40"},
+      "difficulty": 1,
+      "tags": ["kinematics", "free_fall", "velocity"]
+    },
+    {
+      "id": "problem.phys.kin.centripetal_acceleration.1",
+      "title": {"ru": "Ускорение на повороте", "uk": "Прискорення на повороті", "en": "Acceleration on a turn"},
+      "statement": {"ru": "Автомобиль движется по закруглению радиуса 25 м со скоростью 10 м/с. Найдите его центростремительное ускорение. Ответ дайте в м/с².", "uk": "Автомобіль рухається по заокругленню радіуса 25 м зі швидкістю 10 м/с. Знайдіть його доцентрове прискорення. Відповідь дайте в м/с².", "en": "A car moves along a curve of radius 25 m at 10 m/s. Find its centripetal acceleration in m/s²."},
+      "model": {"problem_id": "problem-phys-kin-ca-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "v", "value": 10, "unit": "m/s"}, {"symbol": "R", "value": 25, "unit": "m"}], "unknowns": [{"symbol": "a"}], "equations": [], "requested_outputs": ["a"]},
+      "parameters": [
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "R", "label": {"ru": "Радиус, м", "uk": "Радіус, м", "en": "Radius, m"}, "min": "5", "max": "100", "step": "5"}
+      ],
+      "expected_answer": {"a": "4"},
+      "difficulty": 1,
+      "tags": ["kinematics", "circular_motion", "acceleration"]
+    },
+    {
+      "id": "problem.phys.kin.angular_velocity.1",
+      "title": {"ru": "Линейная скорость вращения", "uk": "Лінійна швидкість обертання", "en": "Linear speed of rotation"},
+      "statement": {"ru": "Точка вращается по окружности радиуса 0.5 м с угловой скоростью 4 рад/с. Найдите её линейную скорость. Ответ дайте в метрах в секунду.", "uk": "Точка обертається по колу радіуса 0.5 м з кутовою швидкістю 4 рад/с. Знайдіть її лінійну швидкість. Відповідь дайте в метрах за секунду.", "en": "A point revolves on a circle of radius 0.5 m with angular velocity 4 rad/s. Find its linear speed in metres per second."},
+      "model": {"problem_id": "problem-phys-kin-av-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "omega", "value": 4, "unit": "Hz"}, {"symbol": "R", "value": 0.5, "unit": "m"}], "unknowns": [{"symbol": "v"}], "equations": [], "requested_outputs": ["v"]},
+      "parameters": [
+        {"symbol": "omega", "label": {"ru": "Угловая скорость, рад/с", "uk": "Кутова швидкість, рад/с", "en": "Angular velocity, rad/s"}, "min": "0.5", "max": "20", "step": "0.5"},
+        {"symbol": "R", "label": {"ru": "Радиус, м", "uk": "Радіус, м", "en": "Radius, m"}, "min": "0.1", "max": "10", "step": "0.1"}
+      ],
+      "expected_answer": {"v": "2"},
+      "difficulty": 1,
+      "tags": ["kinematics", "circular_motion", "angular_velocity"]
+    },
+    {
+      "id": "problem.phys.kin.ballistic_range.1",
+      "title": {"ru": "Дальность полёта мяча", "uk": "Дальність польоту м'яча", "en": "Ball flight range"},
+      "statement": {"ru": "Мяч бросили со скоростью 20 м/с под углом 30° к горизонту. Найдите дальность его полёта, считая, что бросок и приземление на одной высоте. Ускорение свободного падения примите равным 10 м/с²; ответ дайте в метрах.", "uk": "М'яч кинули зі швидкістю 20 м/с під кутом 30° до горизонту. Знайдіть дальність його польоту, вважаючи, що кидок і приземлення на одній висоті. Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в метрах.", "en": "A ball is thrown at 20 m/s at 30° to the horizontal. Find its flight range assuming the throw and landing are at the same height. Take g = 10 m/s²; give the answer in metres."},
+      "model": {"problem_id": "problem-phys-kin-br-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "v0", "value": 20, "unit": "m/s"}, {"symbol": "alpha", "value": 30}, {"symbol": "g", "value": 10, "unit": "m/s^2"}], "unknowns": [{"symbol": "L"}], "equations": [], "requested_outputs": ["L"]},
+      "parameters": [
+        {"symbol": "v0", "label": {"ru": "Начальная скорость, м/с", "uk": "Початкова швидкість, м/с", "en": "Initial speed, m/s"}, "min": "5", "max": "50", "step": "5"},
+        {"symbol": "alpha", "label": {"ru": "Угол к горизонту, градусы", "uk": "Кут до горизонту, градуси", "en": "Angle to the horizontal, degrees"}, "min": "10", "max": "80", "step": "5"}
+      ],
+      "expected_answer": {"L": "34.64101615137755"},
+      "difficulty": 2,
+      "tags": ["kinematics", "ballistics", "range"]
+    },
+    {
+      "id": "problem.phys.kin.ballistic_max_height.1",
+      "title": {"ru": "Высота подъёма мяча", "uk": "Висота підйому м'яча", "en": "Ball maximum height"},
+      "statement": {"ru": "Мяч бросили со скоростью 20 м/с под углом 30° к горизонту. На какую максимальную высоту он поднимется? Ускорение свободного падения примите равным 10 м/с²; ответ дайте в метрах.", "uk": "М'яч кинули зі швидкістю 20 м/с під кутом 30° до горизонту. На яку максимальну висоту він підніметься? Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в метрах.", "en": "A ball is thrown at 20 m/s at 30° to the horizontal. To what maximum height does it rise? Take g = 10 m/s²; give the answer in metres."},
+      "model": {"problem_id": "problem-phys-kin-bh-1", "domain": "physics", "topic": "kinematics", "level": "school", "language": "ru", "knowns": [{"symbol": "v0", "value": 20, "unit": "m/s"}, {"symbol": "alpha", "value": 30}, {"symbol": "g", "value": 10, "unit": "m/s^2"}], "unknowns": [{"symbol": "h"}], "equations": [], "requested_outputs": ["h"]},
+      "parameters": [
+        {"symbol": "v0", "label": {"ru": "Начальная скорость, м/с", "uk": "Початкова швидкість, м/с", "en": "Initial speed, m/s"}, "min": "5", "max": "50", "step": "5"},
+        {"symbol": "alpha", "label": {"ru": "Угол к горизонту, градусы", "uk": "Кут до горизонту, градуси", "en": "Angle to the horizontal, degrees"}, "min": "10", "max": "80", "step": "5"}
+      ],
+      "expected_answer": {"h": "5"},
+      "difficulty": 2,
+      "tags": ["kinematics", "ballistics", "max_height"]
+    }
+  ]
+}

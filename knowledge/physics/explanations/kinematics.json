@@ -1,0 +1,296 @@
+{
+  "package_id": "physics.kinematics.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "kinematics",
+  "source": "LUMEN physics wave 10 explanations",
+  "templates": [
+    {
+      "key": "physics.kinematics.velocity_from_acceleration",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Скорость растёт (или падает) равномерно: каждую секунду она меняется на {a}. Стартуем со скорости {v0}, за время {t} прибавляем {a}·{t} и получаем конечную скорость.", "uk": "Швидкість зростає (або падає) рівномірно: щосекунди вона змінюється на {a}. Стартуємо зі швидкості {v0}, за час {t} додаємо {a}·{t} й отримуємо кінцеву швидкість.", "en": "Speed changes steadily: every second it changes by {a}. Starting at {v0}, over time {t} we add {a}·{t} and get the final speed."},
+        "why": {"ru": "Ускорение — это изменение скорости за секунду. Значит, за t секунд скорость изменится на a·t. Прибавляем это к начальной скорости — получаем v = v0 + a·t.", "uk": "Прискорення — це зміна швидкості за секунду. Отже, за t секунд швидкість зміниться на a·t. Додаємо це до початкової швидкості — маємо v = v0 + a·t.", "en": "Acceleration is the change of speed per second. So over t seconds the speed changes by a·t. Add it to the initial speed: v = v0 + a·t."}
+      },
+      "title": {"ru": "Скорость равноускоренного движения", "uk": "Швидкість рівноприскореного руху", "en": "Velocity under constant acceleration"},
+      "short": {"ru": "К начальной скорости прибавляем ускорение, умноженное на время: v = v0 + a·t.", "uk": "До початкової швидкості додаємо прискорення, помножене на час: v = v0 + a·t.", "en": "Add acceleration times time to the initial velocity: v = v0 + a·t."},
+      "detailed": {
+        "what": {"ru": "Находим конечную скорость равноускоренного движения: {result_symbol} = {v0} + {a}·{t}.", "uk": "Знаходимо кінцеву швидкість рівноприскореного руху: {result_symbol} = {v0} + {a}·{t}.", "en": "Find the final velocity under constant acceleration: {result_symbol} = {v0} + {a}·{t}."},
+        "why": {"ru": "При постоянном ускорении скорость линейно растёт со временем, поэтому изменение скорости равно произведению ускорения на время.", "uk": "При сталому прискоренні швидкість лінійно зростає з часом, тому зміна швидкості дорівнює добутку прискорення на час.", "en": "With constant acceleration velocity grows linearly with time, so the change in velocity equals acceleration times time."},
+        "formula": "v = v0 + a * t",
+        "substitution": "{v0} + {a} * {t} = {result_value}",
+        "result": {"ru": "Конечная скорость равна {result_value} (в единицах СИ — м/с).", "uk": "Кінцева швидкість дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The final velocity is {result_value} (SI units — m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, откуда берётся v = v0 + a·t.", "uk": "Розберемо, звідки береться v = v0 + a·t.", "en": "Let us see where v = v0 + a·t comes from."},
+        "micro_steps": [
+          {"ru": "Ускорение {a} означает, что каждая секунда прибавляет к скорости {a} м/с.", "uk": "Прискорення {a} означає, що щосекунди швидкість збільшується на {a} м/с.", "en": "Acceleration {a} means each second adds {a} m/s to the velocity."},
+          {"ru": "За {t} с скорость изменится на {a}·{t}.", "uk": "За {t} с швидкість зміниться на {a}·{t}.", "en": "Over {t} s the velocity changes by {a}·{t}."},
+          {"ru": "Прибавляем к начальной скорости {v0} и подставляем: {substitution}.", "uk": "Додаємо до початкової швидкості {v0} й підставляємо: {substitution}.", "en": "Add to the initial velocity {v0} and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.displacement_from_acceleration",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело едет с начальной скоростью {v0} и ещё разгоняется с ускорением {a}. За время {t} оно проходит путь, который складывается из пути от начальной скорости и добавки от разгона.", "uk": "Тіло рухається з початковою швидкістю {v0} і ще розганяється з прискоренням {a}. За час {t} воно проходить шлях, що складається зі шляху від початкової швидкості та добавки від розгону.", "en": "The body starts at {v0} and accelerates at {a}. In time {t} it covers a path made of the initial-speed part plus the acceleration part."},
+        "why": {"ru": "Путь при равноускоренном движении — это средняя скорость, умноженная на время. Средняя скорость здесь (v0 + v)/2, а v = v0 + a·t; после упрощения получается s = v0·t + a·t²/2.", "uk": "Шлях при рівноприскореному русі — це середня швидкість, помножена на час. Середня швидкість тут (v0 + v)/2, а v = v0 + a·t; після спрощення виходить s = v0·t + a·t²/2.", "en": "The path under constant acceleration is average velocity times time. Average velocity is (v0 + v)/2 with v = v0 + a·t, which simplifies to s = v0·t + a·t²/2."}
+      },
+      "title": {"ru": "Перемещение равноускоренного движения", "uk": "Переміщення рівноприскореного руху", "en": "Displacement under constant acceleration"},
+      "short": {"ru": "Путь — это v0·t плюс половина ускорения на квадрат времени: s = v0·t + a·t²/2.", "uk": "Шлях — це v0·t плюс половина прискорення на квадрат часу: s = v0·t + a·t²/2.", "en": "Path is v0·t plus half the acceleration times time squared: s = v0·t + a·t²/2."},
+      "detailed": {
+        "what": {"ru": "Находим перемещение равноускоренного движения: {result_symbol} = {v0}·{t} + {a}·{t}²/2.", "uk": "Знаходимо переміщення рівноприскореного руху: {result_symbol} = {v0}·{t} + {a}·{t}²/2.", "en": "Find the displacement under constant acceleration: {result_symbol} = {v0}·{t} + {a}·{t}²/2."},
+        "why": {"ru": "Путь равен средней скорости, умноженной на время. При равноускоренном движении средняя скорость — полусумма начальной и конечной, отсюда формула.", "uk": "Шлях дорівнює середній швидкості, помноженій на час. При рівноприскореному русі середня швидкість — півсума початкової та кінцевої, звідси формула.", "en": "The path equals average velocity times time. Under constant acceleration the average velocity is half the sum of initial and final, hence the formula."},
+        "formula": "s = v0 * t + a * t ^ 2 / 2",
+        "substitution": "{v0} * {t} + {a} * {t} ^ 2 / 2 = {result_value}",
+        "result": {"ru": "Перемещение равно {result_value} (в единицах СИ — м).", "uk": "Переміщення дорівнює {result_value} (в одиницях СІ — м).", "en": "The displacement is {result_value} (SI units — m)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему путь — это v0·t + a·t²/2.", "uk": "Розберемо, чому шлях — це v0·t + a·t²/2.", "en": "Let us see why the path is v0·t + a·t²/2."},
+        "micro_steps": [
+          {"ru": "Если бы ускорения не было, тело прошло бы v0·t = {v0}·{t}.", "uk": "Якби прискорення не було, тіло пройшло б v0·t = {v0}·{t}.", "en": "Without acceleration the body would cover v0·t = {v0}·{t}."},
+          {"ru": "Разгон добавляет путь, как при падении с высоты: a·t²/2.", "uk": "Розгін додає шлях, як при падінні з висоти: a·t²/2.", "en": "Acceleration adds a path like a free fall: a·t²/2."},
+          {"ru": "Складываем и подставляем: {substitution}.", "uk": "Додаємо й підставляємо: {substitution}.", "en": "Add them and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.final_velocity_squared",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Условие не даёт времени — и оно не нужно. Если известны начальная скорость {v0}, ускорение {a} и путь {s}, конечную скорость можно найти сразу из квадратов скоростей.", "uk": "Умова не дає часу — і він не потрібен. Якщо відомі початкова швидкість {v0}, прискорення {a} і шлях {s}, кінцеву швидкість можна знайти одразу з квадратів швидкостей.", "en": "The problem gives no time — and none is needed. With initial velocity {v0}, acceleration {a} and path {s}, the final velocity comes straight from the squares."},
+        "why": {"ru": "Возводим v = v0 + a·t в квадрат и подставляем t из s = v0·t + a·t²/2 — время сокращается, остаётся v² = v0² + 2·a·s.", "uk": "Підносимо v = v0 + a·t до квадрата й підставляємо t із s = v0·t + a·t²/2 — час скорочується, залишається v² = v0² + 2·a·s.", "en": "Square v = v0 + a·t and substitute t from s = v0·t + a·t²/2 — time cancels and v² = v0² + 2·a·s remains."}
+      },
+      "title": {"ru": "Скорость без времени", "uk": "Швидкість без часу", "en": "Velocity without time"},
+      "short": {"ru": "Квадрат конечной скорости: v = √(v0² + 2·a·s).", "uk": "Квадрат кінцевої швидкості: v = √(v0² + 2·a·s).", "en": "Final velocity: v = √(v0² + 2·a·s)."},
+      "detailed": {
+        "what": {"ru": "Находим конечную скорость по пути и ускорению: {result_symbol} = √({v0}² + 2·{a}·{s}).", "uk": "Знаходимо кінцеву швидкість за шляхом і прискоренням: {result_symbol} = √({v0}² + 2·{a}·{s}).", "en": "Find the final velocity from path and acceleration: {result_symbol} = √({v0}² + 2·{a}·{s})."},
+        "why": {"ru": "Это связь скоростей и пути без времени: квадрат конечной скорости равен квадрату начальной плюс удвоенное произведение ускорения на путь.", "uk": "Це зв'язок швидкостей і шляху без часу: квадрат кінцевої швидкості дорівнює квадрату початкової плюс подвоєний добуток прискорення на шлях.", "en": "It links velocities and path without time: final speed squared equals initial speed squared plus twice acceleration times path."},
+        "formula": "v = sqrt(v0 ^ 2 + 2 * a * s)",
+        "substitution": "sqrt({v0} ^ 2 + 2 * {a} * {s}) = {result_value}",
+        "result": {"ru": "Конечная скорость равна {result_value} (в единицах СИ — м/с).", "uk": "Кінцева швидкість дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The final velocity is {result_value} (SI units — m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, откуда v² = v0² + 2·a·s.", "uk": "Розберемо, звідки v² = v0² + 2·a·s.", "en": "Let us see where v² = v0² + 2·a·s comes from."},
+        "micro_steps": [
+          {"ru": "Скорость и путь связаны с временем: v = v0 + a·t и s = (v0 + v)·t/2.", "uk": "Швидкість і шлях пов'язані з часом: v = v0 + a·t і s = (v0 + v)·t/2.", "en": "Velocity and path are tied through time: v = v0 + a·t and s = (v0 + v)·t/2."},
+          {"ru": "Умножаем первое на второе и убираем t — остаётся v² − v0² = 2·a·s.", "uk": "Множимо перше на друге й прибираємо t — залишається v² − v0² = 2·a·s.", "en": "Combine them and eliminate t — what remains is v² − v0² = 2·a·s."},
+          {"ru": "Подставляем значения: {substitution}.", "uk": "Підставляємо значення: {substitution}.", "en": "Substitute the values: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.free_fall_time",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело падает с высоты {h} без начальной скорости. Ускорение свободного падения {g} разгоняет его, и время падения получается из корня.", "uk": "Тіло падає з висоти {h} без початкової швидкості. Прискорення вільного падіння {g} розганяє його, і час падіння виходить із кореня.", "en": "A body falls from height {h} from rest. Gravity {g} accelerates it, and the fall time comes from a square root."},
+        "why": {"ru": "Путь при свободном падении h = g·t²/2. Выражаем t: t = √(2·h/g). Время не зависит от массы.", "uk": "Шлях при вільному падінні h = g·t²/2. Виражаємо t: t = √(2·h/g). Час не залежить від маси.", "en": "Path in free fall is h = g·t²/2. Solve for t: t = √(2·h/g). Time does not depend on mass."}
+      },
+      "title": {"ru": "Время свободного падения", "uk": "Час вільного падіння", "en": "Free-fall time"},
+      "short": {"ru": "Время падения: t = √(2·h/g).", "uk": "Час падіння: t = √(2·h/g).", "en": "Fall time: t = √(2·h/g)."},
+      "detailed": {
+        "what": {"ru": "Находим время падения с высоты {h}: {result_symbol} = √(2·{h}/{g}).", "uk": "Знаходимо час падіння з висоти {h}: {result_symbol} = √(2·{h}/{g}).", "en": "Find the fall time from height {h}: {result_symbol} = √(2·{h}/{g})."},
+        "why": {"ru": "Высота падения равна g·t²/2; выражая время, получаем корень из 2·h/g.", "uk": "Висота падіння дорівнює g·t²/2; виражаючи час, отримуємо корінь із 2·h/g.", "en": "Fall height equals g·t²/2; solving for time gives the square root of 2·h/g."},
+        "formula": "t = sqrt(2 * h / g)",
+        "substitution": "sqrt(2 * {h} / {g}) = {result_value}",
+        "result": {"ru": "Время падения равно {result_value} (в единицах СИ — с).", "uk": "Час падіння дорівнює {result_value} (в одиницях СІ — с).", "en": "The fall time is {result_value} (SI units — s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему время падения — корень из 2·h/g.", "uk": "Розберемо, чому час падіння — корінь із 2·h/g.", "en": "Let us see why the fall time is the square root of 2·h/g."},
+        "micro_steps": [
+          {"ru": "За каждую секунду скорость растёт на {g} м/с, путь растёт как t².", "uk": "Щосекунди швидкість зростає на {g} м/с, шлях зростає як t².", "en": "Every second the speed grows by {g} m/s and the path grows like t²."},
+          {"ru": "Из h = g·t²/2 выражаем t² = 2·h/g.", "uk": "З h = g·t²/2 виражаємо t² = 2·h/g.", "en": "From h = g·t²/2 we get t² = 2·h/g."},
+          {"ru": "Извлекаем корень и подставляем: {substitution}.", "uk": "Добуваємо корінь і підставляємо: {substitution}.", "en": "Take the square root and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.free_fall_velocity",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело падает с высоты {h}. К моменту удара о землю оно разогналось до скорости, которая зависит только от высоты и {g}.", "uk": "Тіло падає з висоти {h}. На момент удару об землю воно розігналося до швидкості, що залежить лише від висоти й {g}.", "en": "A body falls from height {h}. By the moment it hits the ground its speed depends only on height and {g}."},
+        "why": {"ru": "По закону сохранения энергии m·g·h = m·v²/2; масса сокращается, и v = √(2·g·h). Это тот же результат, что и из v² = 2·g·s.", "uk": "За законом збереження енергії m·g·h = m·v²/2; маса скорочується, і v = √(2·g·h). Це той самий результат, що й із v² = 2·g·s.", "en": "By energy conservation m·g·h = m·v²/2; mass cancels and v = √(2·g·h). It matches v² = 2·g·s."}
+      },
+      "title": {"ru": "Скорость свободного падения", "uk": "Швидкість вільного падіння", "en": "Free-fall velocity"},
+      "short": {"ru": "Скорость у земли: v = √(2·g·h).", "uk": "Швидкість біля землі: v = √(2·g·h).", "en": "Speed at the ground: v = √(2·g·h)."},
+      "detailed": {
+        "what": {"ru": "Находим скорость у земли при падении с высоты {h}: {result_symbol} = √(2·{g}·{h}).", "uk": "Знаходимо швидкість біля землі при падінні з висоти {h}: {result_symbol} = √(2·{g}·{h}).", "en": "Find the speed at the ground after falling from {h}: {result_symbol} = √(2·{g}·{h})."},
+        "why": {"ru": "Потенциальная энергия m·g·h полностью переходит в кинетическую m·v²/2, откуда v = √(2·g·h).", "uk": "Потенціальна енергія m·g·h повністю переходить у кінетичну m·v²/2, звідки v = √(2·g·h).", "en": "Potential energy m·g·h turns fully into kinetic m·v²/2, hence v = √(2·g·h)."},
+        "formula": "v = sqrt(2 * g * h)",
+        "substitution": "sqrt(2 * {g} * {h}) = {result_value}",
+        "result": {"ru": "Скорость у земли равна {result_value} (в единицах СИ — м/с).", "uk": "Швидкість біля землі дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The speed at the ground is {result_value} (SI units — m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему скорость падения не зависит от массы.", "uk": "Розберемо, чому швидкість падіння не залежить від маси.", "en": "Let us see why fall speed does not depend on mass."},
+        "micro_steps": [
+          {"ru": "Тяжёлое и лёгкое тело падают одинаково: g одинаково для всех.", "uk": "Важке й легке тіло падають однаково: g однакове для всіх.", "en": "Heavy and light bodies fall alike: g is the same for all."},
+          {"ru": "Энергия: m·g·h = m·v²/2, масса сокращается.", "uk": "Енергія: m·g·h = m·v²/2, маса скорочується.", "en": "Energy: m·g·h = m·v²/2, mass cancels."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.angular_velocity_linear",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Точка вращается по окружности радиуса {R} с угловой скоростью {omega}. Чем больше радиус и быстрее вращение, тем больше линейная скорость.", "uk": "Точка обертається по колу радіуса {R} з кутовою швидкістю {omega}. Чим більший радіус і швидше обертання, тим більша лінійна швидкість.", "en": "A point revolves on a circle of radius {R} with angular velocity {omega}. Bigger radius and faster rotation mean higher linear speed."},
+        "why": {"ru": "За один оборот точка проходит 2πR за время T = 2π/ω. Делим путь на время: v = 2πR/T = ω·R.", "uk": "За один оберт точка проходить 2πR за час T = 2π/ω. Ділимо шлях на час: v = 2πR/T = ω·R.", "en": "In one revolution the point covers 2πR in time T = 2π/ω. Divide path by time: v = 2πR/T = ω·R."}
+      },
+      "title": {"ru": "Линейная скорость при вращении", "uk": "Лінійна швидкість при обертанні", "en": "Linear velocity of rotation"},
+      "short": {"ru": "Линейная скорость: v = ω·R.", "uk": "Лінійна швидкість: v = ω·R.", "en": "Linear velocity: v = ω·R."},
+      "detailed": {
+        "what": {"ru": "Находим линейную скорость точки: {result_symbol} = {omega}·{R}.", "uk": "Знаходимо лінійну швидкість точки: {result_symbol} = {omega}·{R}.", "en": "Find the linear velocity of the point: {result_symbol} = {omega}·{R}."},
+        "why": {"ru": "Угловая скорость показывает угол за секунду; умножая её на радиус, получаем длину дуги за секунду — линейную скорость.", "uk": "Кутова швидкість показує кут за секунду; множачи її на радіус, отримуємо довжину дуги за секунду — лінійну швидкість.", "en": "Angular velocity is the angle per second; times radius it gives the arc per second — linear velocity."},
+        "formula": "v = omega * R",
+        "substitution": "{omega} * {R} = {result_value}",
+        "result": {"ru": "Линейная скорость равна {result_value} (в единицах СИ — м/с).", "uk": "Лінійна швидкість дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The linear velocity is {result_value} (SI units — m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём связь угловой и линейной скорости.", "uk": "Розберемо зв'язок кутової та лінійної швидкості.", "en": "Let us see how angular and linear velocity relate."},
+        "micro_steps": [
+          {"ru": "Угол за секунду — это {omega} рад/с.", "uk": "Кут за секунду — це {omega} рад/с.", "en": "The angle per second is {omega} rad/s."},
+          {"ru": "Длина дуги равна углу (в радианах), умноженному на радиус.", "uk": "Довжина дуги дорівнює куту (в радіанах), помноженому на радіус.", "en": "Arc length equals the angle in radians times the radius."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.centripetal_acceleration",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Даже при постоянной по модулю скорости {v} тело на окружности радиуса {R} всё время меняет направление — значит, у него есть ускорение, направленное к центру.", "uk": "Навіть при сталій за модулем швидкості {v} тіло на колі радіуса {R} весь час змінює напрям — отже, у нього є прискорення, спрямоване до центра.", "en": "Even at constant speed {v}, a body on a circle of radius {R} keeps changing direction — so it has an acceleration pointing to the centre."},
+        "why": {"ru": "За малый поворот вектор скорости поворачивается на тот же угол; из подобия треугольников получается a = v²/R.", "uk": "За малий поворот вектор швидкості повертається на той самий кут; з подібності трикутників виходить a = v²/R.", "en": "Over a small turn the velocity vector turns by the same angle; similar triangles give a = v²/R."}
+      },
+      "title": {"ru": "Центростремительное ускорение", "uk": "Доцентрове прискорення", "en": "Centripetal acceleration"},
+      "short": {"ru": "Ускорение к центру: a = v²/R.", "uk": "Прискорення до центра: a = v²/R.", "en": "Centre-pointing acceleration: a = v²/R."},
+      "detailed": {
+        "what": {"ru": "Находим центростремительное ускорение: {result_symbol} = {v}²/{R}.", "uk": "Знаходимо доцентрове прискорення: {result_symbol} = {v}²/{R}.", "en": "Find the centripetal acceleration: {result_symbol} = {v}²/{R}."},
+        "why": {"ru": "Чем больше скорость и меньше радиус, тем резче поворачивает тело и тем больше ускорение: a = v²/R.", "uk": "Чим більша швидкість і менший радіус, тим різкіше повертає тіло й тим більше прискорення: a = v²/R.", "en": "Higher speed and smaller radius mean a sharper turn and larger acceleration: a = v²/R."},
+        "formula": "a = v ^ 2 / R",
+        "substitution": "{v} ^ 2 / {R} = {result_value}",
+        "result": {"ru": "Ускорение равно {result_value} (в единицах СИ — м/с²).", "uk": "Прискорення дорівнює {result_value} (в одиницях СІ — м/с²).", "en": "The acceleration is {result_value} (SI units — m/s²)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему ускорение направлено к центру.", "uk": "Розберемо, чому прискорення спрямоване до центра.", "en": "Let us see why the acceleration points to the centre."},
+        "micro_steps": [
+          {"ru": "Скорость меняет направление, хотя её модуль {v} постоянен.", "uk": "Швидкість змінює напрям, хоча її модуль {v} сталий.", "en": "Velocity changes direction although its magnitude {v} is constant."},
+          {"ru": "Изменение скорости за время направлено к центру и равно v²·t/R.", "uk": "Зміна швидкості за час спрямована до центра й дорівнює v²·t/R.", "en": "The change of velocity over time points to the centre and equals v²·t/R."},
+          {"ru": "Делим на время и подставляем: {substitution}.", "uk": "Ділимо на час і підставляємо: {substitution}.", "en": "Divide by time and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.period_of_revolution",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело движется по окружности радиуса {R} со скоростью {v}. Период — это время одного полного оборота: длина окружности, делённая на скорость.", "uk": "Тіло рухається по колу радіуса {R} зі швидкістю {v}. Період — це час одного повного оберту: довжина кола, поділена на швидкість.", "en": "A body moves on a circle of radius {R} at speed {v}. The period is one full revolution: circumference divided by speed."},
+        "why": {"ru": "За один оборот тело проходит путь 2πR. Время = путь / скорость = 2πR/v.", "uk": "За один оберт тіло проходить шлях 2πR. Час = шлях / швидкість = 2πR/v.", "en": "In one revolution the body covers 2πR. Time = path / speed = 2πR/v."}
+      },
+      "title": {"ru": "Период обращения по окружности", "uk": "Період обертання по колу", "en": "Period of revolution"},
+      "short": {"ru": "Период: T = 2πR/v.", "uk": "Період: T = 2πR/v.", "en": "Period: T = 2πR/v."},
+      "detailed": {
+        "what": {"ru": "Находим период обращения: {result_symbol} = 2π·{R}/{v}.", "uk": "Знаходимо період обертання: {result_symbol} = 2π·{R}/{v}.", "en": "Find the period of revolution: {result_symbol} = 2π·{R}/{v}."},
+        "why": {"ru": "Длина окружности 2πR делится на скорость v — получаем время одного оборота.", "uk": "Довжина кола 2πR ділиться на швидкість v — отримуємо час одного оберту.", "en": "The circumference 2πR divided by speed v gives the time of one revolution."},
+        "formula": "T = 2 * pi * R / v",
+        "substitution": "2 * pi * {R} / {v} = {result_value}",
+        "result": {"ru": "Период равен {result_value} (в единицах СИ — с).", "uk": "Період дорівнює {result_value} (в одиницях СІ — с).", "en": "The period is {result_value} (SI units — s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как длина окружности связана с периодом.", "uk": "Розберемо, як довжина кола пов'язана з періодом.", "en": "Let us link circumference and period."},
+        "micro_steps": [
+          {"ru": "Один оборот — это путь 2πR вокруг центра.", "uk": "Один оберт — це шлях 2πR навколо центра.", "en": "One revolution is the path 2πR around the centre."},
+          {"ru": "Время равно пути, делённому на скорость.", "uk": "Час дорівнює шляху, поділеному на швидкість.", "en": "Time is path divided by speed."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.ballistic_time",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело бросили со скоростью {v0} под углом {alpha}° к горизонту. Вверх его гонит вертикальная часть скорости, вниз возвращает {g}. Время полёта — это удвоенное время подъёма.", "uk": "Тіло кинули зі швидкістю {v0} під кутом {alpha}° до горизонту. Вгору його жене вертикальна частина швидкості, вниз повертає {g}. Час польоту — це подвоєний час підйому.", "en": "A body is thrown at {v0} at {alpha}° to the horizontal. The vertical part of velocity lifts it, {g} brings it back. Flight time is twice the rise time."},
+        "why": {"ru": "Вертикальная скорость v0·sin α убывает на g каждую секунду; подъём длится v0·sin α/g, а полёт до той же высоты — вдвое дольше: t = 2·v0·sin α/g.", "uk": "Вертикальна швидкість v0·sin α зменшується на g щосекунди; підйом триває v0·sin α/g, а політ до тієї самої висоти — удвічі довше: t = 2·v0·sin α/g.", "en": "Vertical speed v0·sin α drops by g each second; the rise lasts v0·sin α/g and the flight to the same height twice as long: t = 2·v0·sin α/g."}
+      },
+      "title": {"ru": "Время полёта тела, брошенного под углом", "uk": "Час польоту тіла, кинутого під кутом", "en": "Flight time of a projectile"},
+      "short": {"ru": "Время полёта: t = 2·v0·sin α/g.", "uk": "Час польоту: t = 2·v0·sin α/g.", "en": "Flight time: t = 2·v0·sin α/g."},
+      "detailed": {
+        "what": {"ru": "Находим время полёта: {result_symbol} = 2·{v0}·sin {alpha}°/{g}.", "uk": "Знаходимо час польоту: {result_symbol} = 2·{v0}·sin {alpha}°/{g}.", "en": "Find the flight time: {result_symbol} = 2·{v0}·sin {alpha}°/{g}."},
+        "why": {"ru": "Горизонтальная скорость постоянна, а вертикальная меняется на g: подъём и спуск симметричны, поэтому полное время вдвое больше времени подъёма.", "uk": "Горизонтальна швидкість стала, а вертикальна змінюється на g: підйом і спуск симетричні, тому повний час удвічі більший за час підйому.", "en": "Horizontal speed is constant while vertical speed changes by g: rise and fall are symmetric, so total time is twice the rise time."},
+        "formula": "t = 2 * v0 * sind(alpha) / g",
+        "substitution": "2 * {v0} * sind({alpha}) / {g} = {result_value}",
+        "result": {"ru": "Время полёта равно {result_value} (в единицах СИ — с).", "uk": "Час польоту дорівнює {result_value} (в одиницях СІ — с).", "en": "The flight time is {result_value} (SI units — s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему sin α решает, сколько тело летит.", "uk": "Розберемо, чому sin α вирішує, скільки тіло летить.", "en": "Let us see why sin α decides how long the body flies."},
+        "micro_steps": [
+          {"ru": "Скорость раскладывается на горизонтальную v0·cos α и вертикальную v0·sin α.", "uk": "Швидкість розкладається на горизонтальну v0·cos α та вертикальну v0·sin α.", "en": "Velocity splits into horizontal v0·cos α and vertical v0·sin α."},
+          {"ru": "Вертикальная часть убывает на {g} каждую секунду.", "uk": "Вертикальна частина зменшується на {g} щосекунди.", "en": "The vertical part drops by {g} each second."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.ballistic_max_height",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело летит со скоростью {v0} под углом {alpha}°. В самой верхней точке вертикальная скорость равна нулю — отсюда и высота подъёма.", "uk": "Тіло летить зі швидкістю {v0} під кутом {alpha}°. У найвищій точці вертикальна швидкість дорівнює нулю — звідси й висота підйому.", "en": "The body flies at {v0} at {alpha}°. At the top point vertical speed is zero — that gives the height."},
+        "why": {"ru": "Начальная вертикальная скорость v0·sin α гасится ускорением g на пути h: v0²·sin²α = 2·g·h, откуда h = v0²·sin²α/(2·g).", "uk": "Початкова вертикальна швидкість v0·sin α гаситься прискоренням g на шляху h: v0²·sin²α = 2·g·h, звідки h = v0²·sin²α/(2·g).", "en": "Initial vertical speed v0·sin α is killed by g over height h: v0²·sin²α = 2·g·h, so h = v0²·sin²α/(2·g)."}
+      },
+      "title": {"ru": "Максимальная высота броска под углом", "uk": "Максимальна висота кидка під кутом", "en": "Maximum height of a projectile"},
+      "short": {"ru": "Высота подъёма: h = v0²·sin²α/(2·g).", "uk": "Висота підйому: h = v0²·sin²α/(2·g).", "en": "Rise height: h = v0²·sin²α/(2·g)."},
+      "detailed": {
+        "what": {"ru": "Находим максимальную высоту подъёма: {result_symbol} = {v0}²·sin²{alpha}°/(2·{g}).", "uk": "Знаходимо максимальну висоту підйому: {result_symbol} = {v0}²·sin²{alpha}°/(2·{g}).", "en": "Find the maximum height: {result_symbol} = {v0}²·sin²{alpha}°/(2·{g})."},
+        "why": {"ru": "В верхней точке вертикальная скорость нулевая; из v² − v0² = −2·g·h получаем h = v0²·sin²α/(2·g).", "uk": "У верхній точці вертикальна швидкість нульова; з v² − v0² = −2·g·h отримуємо h = v0²·sin²α/(2·g).", "en": "At the top vertical speed is zero; from v² − v0² = −2·g·h we get h = v0²·sin²α/(2·g)."},
+        "formula": "h = v0 ^ 2 * sind(alpha) ^ 2 / (2 * g)",
+        "substitution": "{v0} ^ 2 * sind({alpha}) ^ 2 / (2 * {g}) = {result_value}",
+        "result": {"ru": "Высота равна {result_value} (в единицах СИ — м).", "uk": "Висота дорівнює {result_value} (в одиницях СІ — м).", "en": "The height is {result_value} (SI units — m)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему высота зависит от sin² α.", "uk": "Розберемо, чому висота залежить від sin² α.", "en": "Let us see why height depends on sin² α."},
+        "micro_steps": [
+          {"ru": "Вверх летит только вертикальная составляющая скорости v0·sin α.", "uk": "Вгору летить лише вертикальна складова швидкості v0·sin α.", "en": "Only the vertical part v0·sin α goes up."},
+          {"ru": "Как и при падении, h = v²/(2g) для этой скорости.", "uk": "Як і при падінні, h = v²/(2g) для цієї швидкості.", "en": "As in a fall, h = v²/(2g) for that speed."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.kinematics.ballistic_range",
+      "domain": "physics",
+      "topic": "kinematics",
+      "angles": {
+        "plain": {"ru": "Тело летит со скоростью {v0} под углом {alpha}°. Горизонтально оно движется равномерно — значит, дальность равна горизонтальной скорости, умноженной на время полёта.", "uk": "Тіло летить зі швидкістю {v0} під кутом {alpha}°. Горизонтально воно рухається рівномірно — отже, дальність дорівнює горизонтальній швидкості, помноженій на час польоту.", "en": "The body flies at {v0} at {alpha}°. Horizontally it moves uniformly, so range is horizontal speed times flight time."},
+        "why": {"ru": "L = v0·cos α · t, а t = 2·v0·sin α/g. По формуле синуса двойного угла 2·sin α·cos α = sin 2α, получаем L = v0²·sin 2α/g.", "uk": "L = v0·cos α · t, а t = 2·v0·sin α/g. За формулою синуса подвійного кута 2·sin α·cos α = sin 2α, отримуємо L = v0²·sin 2α/g.", "en": "L = v0·cos α · t with t = 2·v0·sin α/g. Since 2·sin α·cos α = sin 2α, we get L = v0²·sin 2α/g."}
+      },
+      "title": {"ru": "Дальность полёта тела, брошенного под углом", "uk": "Дальність польоту тіла, кинутого під кутом", "en": "Range of a projectile"},
+      "short": {"ru": "Дальность полёта: L = v0²·sin 2α/g.", "uk": "Дальність польоту: L = v0²·sin 2α/g.", "en": "Range: L = v0²·sin 2α/g."},
+      "detailed": {
+        "what": {"ru": "Находим дальность полёта: {result_symbol} = {v0}²·sin(2·{alpha}°)/{g}.", "uk": "Знаходимо дальність польоту: {result_symbol} = {v0}²·sin(2·{alpha}°)/{g}.", "en": "Find the range: {result_symbol} = {v0}²·sin(2·{alpha}°)/{g}."},
+        "why": {"ru": "Дальность — произведение горизонтальной скорости на время полёта; тригонометрическое тождество сводит формулу к sin 2α.", "uk": "Дальність — добуток горизонтальної швидкості на час польоту; тригонометрична тотожність зводить формулу до sin 2α.", "en": "Range is horizontal speed times flight time; a trig identity reduces it to sin 2α."},
+        "formula": "L = v0 ^ 2 * sind(2 * alpha) / g",
+        "substitution": "{v0} ^ 2 * sind(2 * {alpha}) / {g} = {result_value}",
+        "result": {"ru": "Дальность равна {result_value} (в единицах СИ — м).", "uk": "Дальність дорівнює {result_value} (в одиницях СІ — м).", "en": "The range is {result_value} (SI units — m)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему максимум дальности — при 45°.", "uk": "Розберемо, чому максимум дальності — за 45°.", "en": "Let us see why range peaks at 45°."},
+        "micro_steps": [
+          {"ru": "По горизонтали тело летит с v0·cos α всё время полёта.", "uk": "По горизонталі тіло летить із v0·cos α увесь час польоту.", "en": "Horizontally the body moves at v0·cos α for the whole flight."},
+          {"ru": "Время полёта пропорционально sin α, значит L ~ sin α·cos α = sin 2α/2.", "uk": "Час польоту пропорційний sin α, отже L ~ sin α·cos α = sin 2α/2.", "en": "Flight time is proportional to sin α, so L ~ sin α·cos α = sin 2α/2."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

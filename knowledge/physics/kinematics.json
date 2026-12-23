@@ -1,0 +1,359 @@
+{
+  "package_id": "physics.kinematics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "kinematics",
+  "source": "LUMEN physics wave 10",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.kinematics.velocity_from_acceleration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость равноускоренного движения",
+      "description": "Конечная скорость равна начальной плюс ускорение, умноженное на время: v = v0 + a * t.",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Конечная скорость"}
+      ],
+      "expression": "v = v0 + a * t",
+      "preconditions": ["v0 >= 0", "t > 0"],
+      "constraints": ["t != 0", "a != 0"],
+      "inverse_forms": ["v0 = v - a * t", "a = (v - v0) / t", "t = (v - v0) / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.velocity_from_acceleration",
+      "explanation_data": {"formula": "v = v0 + a * t"},
+      "golden_examples": [
+        {"name": "Разгон с 2 м/с с ускорением 3 м/с² за 4 с", "inputs": {"v0": 2, "a": 3, "t": 4}, "expected": {"v": 14}},
+        {"name": "Торможение с 20 м/с с ускорением −2 м/с² за 5 с", "inputs": {"v0": 20, "a": -2, "t": 5}, "expected": {"v": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.displacement_from_acceleration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Перемещение равноускоренного движения",
+      "description": "Путь при равноускоренном движении: s = v0 * t + a * t^2 / 2.",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение"},
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время"}
+      ],
+      "outputs": [
+        {"symbol": "s", "type": "scalar", "dimension": "length", "description": "Перемещение"}
+      ],
+      "expression": "s = v0 * t + a * t ^ 2 / 2",
+      "preconditions": ["v0 >= 0", "t > 0"],
+      "constraints": ["t != 0", "a != 0", "v0 ^ 2 + 2 * a * s >= 0"],
+      "inverse_forms": ["v0 = (s - a * t ^ 2 / 2) / t", "a = 2 * (s - v0 * t) / t ^ 2", "t = (-v0 + sqrt(v0 ^ 2 + 2 * a * s)) / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.displacement_from_acceleration",
+      "explanation_data": {"formula": "s = v0 * t + a * t ^ 2 / 2"},
+      "golden_examples": [
+        {"name": "v0 = 2, a = 3, t = 4", "inputs": {"v0": 2, "a": 3, "t": 4}, "expected": {"s": 32}},
+        {"name": "v0 = 5, a = 2, t = 3", "inputs": {"v0": 5, "a": 2, "t": 3}, "expected": {"s": 24}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.final_velocity_squared",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость без времени",
+      "description": "Квадрат конечной скорости равен квадрату начальной плюс удвоенное произведение ускорения на путь: v² = v0² + 2·a·s.",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение"},
+        {"symbol": "s", "type": "scalar", "dimension": "length", "description": "Путь"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Конечная скорость"}
+      ],
+      "expression": "v = sqrt(v0 ^ 2 + 2 * a * s)",
+      "preconditions": ["v0 >= 0", "s > 0"],
+      "constraints": ["v0 ^ 2 + 2 * a * s >= 0", "s != 0", "a != 0"],
+      "inverse_forms": ["v0 = sqrt(v ^ 2 - 2 * a * s)", "a = (v ^ 2 - v0 ^ 2) / (2 * s)", "s = (v ^ 2 - v0 ^ 2) / (2 * a)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.final_velocity_squared",
+      "explanation_data": {"formula": "v = sqrt(v0 ^ 2 + 2 * a * s)"},
+      "golden_examples": [
+        {"name": "v0 = 2, a = 3, s = 32", "inputs": {"v0": 2, "a": 3, "s": 32}, "expected": {"v": 14}},
+        {"name": "v0 = 0, a = 2, s = 25", "inputs": {"v0": 0, "a": 2, "s": 25}, "expected": {"v": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.free_fall_time",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Время свободного падения",
+      "description": "Время падения с высоты h без начальной скорости: t = sqrt(2·h/g).",
+      "inputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время падения"}
+      ],
+      "expression": "t = sqrt(2 * h / g)",
+      "preconditions": ["h > 0", "g > 0"],
+      "constraints": ["g != 0"],
+      "inverse_forms": ["h = g * t ^ 2 / 2", "g = 2 * h / t ^ 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.free_fall_time",
+      "explanation_data": {"formula": "t = sqrt(2 * h / g)"},
+      "golden_examples": [
+        {"name": "Высота 20 м, g = 10", "inputs": {"h": 20, "g": 10}, "expected": {"t": 2}},
+        {"name": "Высота 45 м, g = 10", "inputs": {"h": 45, "g": 10}, "expected": {"t": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.free_fall_velocity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Скорость свободного падения",
+      "description": "Скорость тела у земли при падении с высоты h: v = sqrt(2·g·h).",
+      "inputs": [
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость у земли"}
+      ],
+      "expression": "v = sqrt(2 * g * h)",
+      "preconditions": ["g > 0", "h > 0"],
+      "constraints": ["g != 0", "h != 0"],
+      "inverse_forms": ["h = v ^ 2 / (2 * g)", "g = v ^ 2 / (2 * h)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.free_fall_velocity",
+      "explanation_data": {"formula": "v = sqrt(2 * g * h)"},
+      "golden_examples": [
+        {"name": "Высота 20 м, g = 10", "inputs": {"g": 10, "h": 20}, "expected": {"v": 20}},
+        {"name": "Высота 80 м, g = 10", "inputs": {"g": 10, "h": 80}, "expected": {"v": 40}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.angular_velocity_linear",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Линейная скорость при вращении",
+      "description": "Линейная скорость точки на окружности: v = ω·R.",
+      "inputs": [
+        {"symbol": "omega", "type": "scalar", "dimension": "1/time", "description": "Угловая скорость"},
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Линейная скорость"}
+      ],
+      "expression": "v = omega * R",
+      "preconditions": ["omega > 0", "R > 0"],
+      "constraints": ["R != 0", "omega != 0"],
+      "inverse_forms": ["omega = v / R", "R = v / omega"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.angular_velocity_linear",
+      "explanation_data": {"formula": "v = omega * R"},
+      "golden_examples": [
+        {"name": "ω = 2 рад/с, R = 3 м", "inputs": {"omega": 2, "R": 3}, "expected": {"v": 6}},
+        {"name": "ω = 5 рад/с, R = 0.4 м", "inputs": {"omega": 5, "R": 0.4}, "expected": {"v": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.centripetal_acceleration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Центростремительное ускорение",
+      "description": "Ускорение при движении по окружности: a = v²/R.",
+      "inputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"},
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус"}
+      ],
+      "outputs": [
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Центростремительное ускорение"}
+      ],
+      "expression": "a = v ^ 2 / R",
+      "preconditions": ["v > 0", "R > 0"],
+      "constraints": ["R != 0", "a != 0"],
+      "inverse_forms": ["v = sqrt(a * R)", "R = v ^ 2 / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.centripetal_acceleration",
+      "explanation_data": {"formula": "a = v ^ 2 / R"},
+      "golden_examples": [
+        {"name": "v = 10 м/с, R = 5 м", "inputs": {"v": 10, "R": 5}, "expected": {"a": 20}},
+        {"name": "v = 6 м/с, R = 4 м", "inputs": {"v": 6, "R": 4}, "expected": {"a": 9}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.period_of_revolution",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Период обращения по окружности",
+      "description": "Период одного оборота: T = 2·π·R/v.",
+      "inputs": [
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "time", "description": "Период обращения"}
+      ],
+      "expression": "T = 2 * pi * R / v",
+      "preconditions": ["R > 0", "v > 0"],
+      "constraints": ["v != 0"],
+      "inverse_forms": ["R = T * v / (2 * pi)", "v = 2 * pi * R / T"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.period_of_revolution",
+      "explanation_data": {"formula": "T = 2 * pi * R / v"},
+      "golden_examples": [
+        {"name": "R = 10 м, v = 5 м/с", "inputs": {"R": 10, "v": 5}, "expected": {"T": 12.566370614359172}},
+        {"name": "R = 2 м, v = 4 м/с", "inputs": {"R": 2, "v": 4}, "expected": {"T": 3.141592653589793}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.ballistic_time",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Время полёта тела, брошенного под углом",
+      "description": "Время полёта до возвращения на ту же высоту: t = 2·v0·sin α / g.",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Угол к горизонту, градусы"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "t", "type": "scalar", "dimension": "time", "description": "Время полёта"}
+      ],
+      "expression": "t = 2 * v0 * sind(alpha) / g",
+      "preconditions": ["v0 > 0", "g > 0", "alpha > 0", "alpha < 90"],
+      "constraints": ["g != 0", "alpha != 0", "v0 != 0"],
+      "inverse_forms": ["v0 = g * t / (2 * sind(alpha))", "g = 2 * v0 * sind(alpha) / t", "alpha = asind(g * t / (2 * v0))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.ballistic_time",
+      "explanation_data": {"formula": "t = 2 * v0 * sind(alpha) / g"},
+      "golden_examples": [
+        {"name": "v0 = 20 м/с, α = 30°, g = 10", "inputs": {"v0": 20, "alpha": 30, "g": 10}, "expected": {"t": 2}},
+        {"name": "v0 = 10 м/с, α = 45°, g = 10", "inputs": {"v0": 10, "alpha": 45, "g": 10}, "expected": {"t": 1.4142135623730951}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.ballistic_max_height",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Максимальная высота броска под углом",
+      "description": "Максимальная высота подъёма: h = v0²·sin²α / (2·g).",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Угол к горизонту, градусы"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Максимальная высота"}
+      ],
+      "expression": "h = v0 ^ 2 * sind(alpha) ^ 2 / (2 * g)",
+      "preconditions": ["v0 > 0", "g > 0", "alpha > 0", "alpha < 90"],
+      "constraints": ["g != 0", "alpha != 0", "v0 != 0", "h != 0"],
+      "inverse_forms": ["v0 = sqrt(2 * g * h) / sind(alpha)", "g = v0 ^ 2 * sind(alpha) ^ 2 / (2 * h)", "alpha = asind(sqrt(2 * g * h) / v0)"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.ballistic_max_height",
+      "explanation_data": {"formula": "h = v0 ^ 2 * sind(alpha) ^ 2 / (2 * g)"},
+      "golden_examples": [
+        {"name": "v0 = 20 м/с, α = 30°, g = 10", "inputs": {"v0": 20, "alpha": 30, "g": 10}, "expected": {"h": 5}},
+        {"name": "v0 = 10 м/с, α = 45°, g = 10", "inputs": {"v0": 10, "alpha": 45, "g": 10}, "expected": {"h": 2.5}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.kinematics.ballistic_range",
+      "version": 1,
+      "domain": "physics",
+      "topic": "kinematics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Дальность полёта тела, брошенного под углом",
+      "description": "Дальность полёта по горизонтали: L = v0²·sin 2α / g.",
+      "inputs": [
+        {"symbol": "v0", "type": "scalar", "dimension": "length/time", "description": "Начальная скорость"},
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Угол к горизонту, градусы"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"}
+      ],
+      "outputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Дальность полёта"}
+      ],
+      "expression": "L = v0 ^ 2 * sind(2 * alpha) / g",
+      "preconditions": ["v0 > 0", "g > 0", "alpha > 0", "alpha < 90"],
+      "constraints": ["g != 0", "L != 0", "v0 != 0"],
+      "inverse_forms": ["v0 = sqrt(L * g / sind(2 * alpha))", "g = v0 ^ 2 * sind(2 * alpha) / L", "alpha = asind(L * g / v0 ^ 2) / 2"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.kinematics.ballistic_range",
+      "explanation_data": {"formula": "L = v0 ^ 2 * sind(2 * alpha) / g"},
+      "golden_examples": [
+        {"name": "v0 = 20 м/с, α = 30°, g = 10", "inputs": {"v0": 20, "alpha": 30, "g": 10}, "expected": {"L": 34.64101615137755}},
+        {"name": "v0 = 10 м/с, α = 45°, g = 10", "inputs": {"v0": 10, "alpha": 45, "g": 10}, "expected": {"L": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

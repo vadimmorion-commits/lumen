@@ -1,0 +1,296 @@
+{
+  "package_id": "physics.conservation_laws.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "conservation_laws",
+  "source": "LUMEN physics wave 10 explanations",
+  "templates": [
+    {
+      "key": "physics.conservation_laws.momentum_body",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Тело массой {m} движется со скоростью {v}. Его импульс — это «количество движения»: чем тяжелее и быстрее тело, тем труднее его остановить.", "uk": "Тіло масою {m} рухається зі швидкістю {v}. Його імпульс — це «кількість руху»: чим важче й швидше тіло, тим важче його зупинити.", "en": "A body of mass {m} moves at speed {v}. Its momentum is the 'amount of motion': heavier and faster bodies are harder to stop."},
+        "why": {"ru": "Импульс прямо пропорционален массе и скорости: p = m·v. Размерность — кг·м/с.", "uk": "Імпульс прямо пропорційний масі та швидкості: p = m·v. Розмірність — кг·м/с.", "en": "Momentum is proportional to mass and velocity: p = m·v. Its dimension is kg·m/s."}
+      },
+      "title": {"ru": "Импульс тела", "uk": "Імпульс тіла", "en": "Momentum of a body"},
+      "short": {"ru": "Импульс тела: p = m·v.", "uk": "Імпульс тіла: p = m·v.", "en": "Momentum: p = m·v."},
+      "detailed": {
+        "what": {"ru": "Находим импульс тела: {result_symbol} = {m}·{v}.", "uk": "Знаходимо імпульс тіла: {result_symbol} = {m}·{v}.", "en": "Find the momentum: {result_symbol} = {m}·{v}."},
+        "why": {"ru": "Импульс — произведение массы на скорость; он показывает, какой импульс силы нужен, чтобы остановить тело.", "uk": "Імпульс — добуток маси на швидкість; він показує, який імпульс сили потрібен, щоб зупинити тіло.", "en": "Momentum is mass times velocity; it shows what impulse of force is needed to stop the body."},
+        "formula": "p = m * v",
+        "substitution": "{m} * {v} = {result_value}",
+        "result": {"ru": "Импульс равен {result_value} (в единицах СИ — кг·м/с).", "uk": "Імпульс дорівнює {result_value} (в одиницях СІ — кг·м/с).", "en": "The momentum is {result_value} (SI units — kg·m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему импульс называют количеством движения.", "uk": "Розберемо, чому імпульс називають кількістю руху.", "en": "Let us see why momentum is called the quantity of motion."},
+        "micro_steps": [
+          {"ru": "Два тела с одинаковым импульсом можно остановить одинаковой силой за одинаковое время.", "uk": "Два тіла з однаковим імпульсом можна зупинити однаковою силою за однаковий час.", "en": "Two bodies with equal momentum stop under the same force in the same time."},
+          {"ru": "Масса {m} и скорость {v} входят в импульс равноправно.", "uk": "Маса {m} і швидкість {v} входять в імпульс рівноправно.", "en": "Mass {m} and velocity {v} enter momentum on equal terms."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.total_momentum",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Два тела: первое массой {m1} со скоростью {v1}, второе массой {m2} со скоростью {v2}. Их общий импульс — просто сумма импульсов каждого.", "uk": "Два тіла: перше масою {m1} зі швидкістю {v1}, друге масою {m2} зі швидкістю {v2}. Їхній спільний імпульс — просто сума імпульсів кожного.", "en": "Two bodies: mass {m1} at {v1} and mass {m2} at {v2}. Their total momentum is just the sum of the individual momenta."},
+        "why": {"ru": "Импульс — векторная величина, поэтому импульсы системы складываются: p = m1·v1 + m2·v2. Это основа закона сохранения импульса.", "uk": "Імпульс — векторна величина, тому імпульси системи додаються: p = m1·v1 + m2·v2. Це основа закону збереження імпульсу.", "en": "Momentum is a vector, so the system momentum adds up: p = m1·v1 + m2·v2. This underlies conservation of momentum."}
+      },
+      "title": {"ru": "Суммарный импульс двух тел", "uk": "Сумарний імпульс двох тіл", "en": "Total momentum of two bodies"},
+      "short": {"ru": "Общий импульс: p = m1·v1 + m2·v2.", "uk": "Загальний імпульс: p = m1·v1 + m2·v2.", "en": "Total momentum: p = m1·v1 + m2·v2."},
+      "detailed": {
+        "what": {"ru": "Находим суммарный импульс: {result_symbol} = {m1}·{v1} + {m2}·{v2}.", "uk": "Знаходимо сумарний імпульс: {result_symbol} = {m1}·{v1} + {m2}·{v2}.", "en": "Find the total momentum: {result_symbol} = {m1}·{v1} + {m2}·{v2}."},
+        "why": {"ru": "Импульс системы равен сумме импульсов её частей; при отсутствии внешних сил эта сумма сохраняется.", "uk": "Імпульс системи дорівнює сумі імпульсів її частин; за відсутності зовнішніх сил ця сума зберігається.", "en": "System momentum is the sum of its parts' momenta; without external forces this sum is conserved."},
+        "formula": "p = m1 * v1 + m2 * v2",
+        "substitution": "{m1} * {v1} + {m2} * {v2} = {result_value}",
+        "result": {"ru": "Суммарный импульс равен {result_value} (в единицах СИ — кг·м/с).", "uk": "Сумарний імпульс дорівнює {result_value} (в одиницях СІ — кг·м/с).", "en": "The total momentum is {result_value} (SI units — kg·m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как складываются импульсы тел.", "uk": "Розберемо, як додаються імпульси тіл.", "en": "Let us see how momenta add."},
+        "micro_steps": [
+          {"ru": "Импульс первого тела: {m1}·{v1}.", "uk": "Імпульс першого тіла: {m1}·{v1}.", "en": "First body's momentum: {m1}·{v1}."},
+          {"ru": "Импульс второго тела: {m2}·{v2}.", "uk": "Імпульс другого тіла: {m2}·{v2}.", "en": "Second body's momentum: {m2}·{v2}."},
+          {"ru": "Складываем и подставляем: {substitution}.", "uk": "Додаємо й підставляємо: {substitution}.", "en": "Add and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.inelastic_collision_velocity",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Тело {m1} на скорости {v1} догоняет тело {m2} на скорости {v2}, после удара они слипаются и едут вместе. Общая скорость — это их суммарный импульс, делённый на общую массу.", "uk": "Тіло {m1} на швидкості {v1} наздоганяє тіло {m2} на швидкості {v2}, після удару вони злипаються й їдуть разом. Спільна швидкість — це їхній сумарний імпульс, поділений на загальну масу.", "en": "Body {m1} at {v1} catches body {m2} at {v2}; after the impact they stick and move together. The common speed is total momentum divided by total mass."},
+        "why": {"ru": "Внешних сил по горизонтали нет, значит импульс сохраняется: m1·v1 + m2·v2 = (m1 + m2)·u, откуда u = (m1·v1 + m2·v2)/(m1 + m2).", "uk": "Зовнішніх сил по горизонталі немає, отже імпульс зберігається: m1·v1 + m2·v2 = (m1 + m2)·u, звідки u = (m1·v1 + m2·v2)/(m1 + m2).", "en": "With no horizontal external forces momentum is conserved: m1·v1 + m2·v2 = (m1 + m2)·u, so u = (m1·v1 + m2·v2)/(m1 + m2)."}
+      },
+      "title": {"ru": "Скорость после абсолютно неупругого удара", "uk": "Швидкість після абсолютно непружного удару", "en": "Velocity after a perfectly inelastic collision"},
+      "short": {"ru": "Общая скорость: u = (m1·v1 + m2·v2)/(m1 + m2).", "uk": "Спільна швидкість: u = (m1·v1 + m2·v2)/(m1 + m2).", "en": "Common velocity: u = (m1·v1 + m2·v2)/(m1 + m2)."},
+      "detailed": {
+        "what": {"ru": "Находим скорость после неупругого удара: {result_symbol} = ({m1}·{v1} + {m2}·{v2})/({m1} + {m2}).", "uk": "Знаходимо швидкість після непружного удару: {result_symbol} = ({m1}·{v1} + {m2}·{v2})/({m1} + {m2}).", "en": "Find the velocity after the inelastic impact: {result_symbol} = ({m1}·{v1} + {m2}·{v2})/({m1} + {m2})."},
+        "why": {"ru": "Суммарный импульс до удара равен импульсу слипшихся тел после удара.", "uk": "Сумарний імпульс до удару дорівнює імпульсу злиплих тіл після удару.", "en": "Total momentum before the impact equals the momentum of the stuck bodies after it."},
+        "formula": "u = (m1 * v1 + m2 * v2) / (m1 + m2)",
+        "substitution": "({m1} * {v1} + {m2} * {v2}) / ({m1} + {m2}) = {result_value}",
+        "result": {"ru": "Скорость равна {result_value} (в единицах СИ — м/с).", "uk": "Швидкість дорівнює {result_value} (в одиницях СІ — м/с).", "en": "The velocity is {result_value} (SI units — m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему скорость — это средневзвешенное скоростей.", "uk": "Розберемо, чому швидкість — це середньозважене швидкостей.", "en": "Let us see why the velocity is a weighted average."},
+        "micro_steps": [
+          {"ru": "До удара импульс: {m1}·{v1} + {m2}·{v2}.", "uk": "До удару імпульс: {m1}·{v1} + {m2}·{v2}.", "en": "Before the impact momentum is {m1}·{v1} + {m2}·{v2}."},
+          {"ru": "После удара вся масса движется с одной скоростью u.", "uk": "Після удару вся маса рухається з однією швидкістю u.", "en": "After the impact the whole mass moves at one speed u."},
+          {"ru": "Приравниваем и подставляем: {substitution}.", "uk": "Прирівнюємо й підставляємо: {substitution}.", "en": "Equate and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.inelastic_energy_loss",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "При неупругом ударе тела слипаются, и часть кинетической энергии уходит в тепло. Если они летят навстречу, тепла больше — важна относительная скорость.", "uk": "При непружному ударі тіла злипаються, і частина кінетичної енергії йде в тепло. Якщо вони летять назустріч, тепла більше — важлива відносна швидкість.", "en": "In an inelastic impact the bodies stick and part of the kinetic energy turns into heat. Head-on collisions yield more heat — relative speed matters."},
+        "why": {"ru": "Вычитая кинетическую энергию движения вместе (m1+m2)·u²/2 из начальной, получаем Q = m1·m2·(v1 − v2)²/(2·(m1 + m2)).", "uk": "Віднімаючи кінетичну енергію спільного руху (m1+m2)·u²/2 від початкової, отримуємо Q = m1·m2·(v1 − v2)²/(2·(m1 + m2)).", "en": "Subtracting the joint-motion kinetic energy (m1+m2)·u²/2 from the initial one gives Q = m1·m2·(v1 − v2)²/(2·(m1 + m2))."}
+      },
+      "title": {"ru": "Теплота при абсолютно неупругом ударе", "uk": "Теплота при абсолютно непружному ударі", "en": "Heat in a perfectly inelastic collision"},
+      "short": {"ru": "Теплота удара: Q = m1·m2·(v1 − v2)²/(2·(m1 + m2)).", "uk": "Теплота удару: Q = m1·m2·(v1 − v2)²/(2·(m1 + m2)).", "en": "Impact heat: Q = m1·m2·(v1 − v2)²/(2·(m1 + m2))."},
+      "detailed": {
+        "what": {"ru": "Находим теплоту, выделившуюся при ударе: {result_symbol} = {m1}·{m2}·({v1} − {v2})²/(2·({m1} + {m2})).", "uk": "Знаходимо теплоту, що виділилася при ударі: {result_symbol} = {m1}·{m2}·({v1} − {v2})²/(2·({m1} + {m2})).", "en": "Find the heat released in the impact: {result_symbol} = {m1}·{m2}·({v1} − {v2})²/(2·({m1} + {m2}))."},
+        "why": {"ru": "Импульс сохраняется, но кинетическая энергия падает: разность уходит в тепло, и она пропорциональна квадрату относительной скорости.", "uk": "Імпульс зберігається, але кінетична енергія падає: різниця йде в тепло, і вона пропорційна квадрату відносної швидкості.", "en": "Momentum is conserved but kinetic energy drops: the difference becomes heat, proportional to the squared relative speed."},
+        "formula": "Q = m1 * m2 * (v1 - v2) ^ 2 / (2 * (m1 + m2))",
+        "substitution": "{m1} * {m2} * ({v1} - {v2}) ^ 2 / (2 * ({m1} + {m2})) = {result_value}",
+        "result": {"ru": "Теплота равна {result_value} (в единицах СИ — Дж).", "uk": "Теплота дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The heat is {result_value} (SI units — J)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, куда исчезает кинетическая энергия при ударе.", "uk": "Розберемо, куди зникає кінетична енергія при ударі.", "en": "Let us see where kinetic energy goes in an impact."},
+        "micro_steps": [
+          {"ru": "Кинетическая энергия — не сохраняющаяся величина при неупругом ударе.", "uk": "Кінетична енергія — не збережувана величина при непружному ударі.", "en": "Kinetic energy is not conserved in an inelastic collision."},
+          {"ru": "В системе центра масс тела летят навстречу, и после удара эта энергия целиком переходит в тепло.", "uk": "У системі центра мас тіла летять назустріч, і після удару ця енергія цілком переходить у тепло.", "en": "In the centre-of-mass frame the bodies move toward each other and after the impact all that energy becomes heat."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.moment_of_force",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Сила {F} действует на плече {d} от оси. Момент силы показывает, насколько сильно она вращает: чем больше сила и длиннее плечо, тем больше вращение.", "uk": "Сила {F} діє на плечі {d} від осі. Момент сили показує, наскільки сильно вона обертає: чим більша сила й довше плече, тим більше обертання.", "en": "Force {F} acts at arm {d} from the axis. Torque shows how strongly it rotates: more force and longer arm mean more rotation."},
+        "why": {"ru": "Момент силы — произведение силы на плечо (кратчайшее расстояние от оси до линии действия силы): M = F·d. Размерность — Н·м.", "uk": "Момент сили — добуток сили на плече (найкоротша відстань від осі до лінії дії сили): M = F·d. Розмірність — Н·м.", "en": "Torque is force times arm (the shortest distance from the axis to the line of action): M = F·d, measured in N·m."}
+      },
+      "title": {"ru": "Момент силы", "uk": "Момент сили", "en": "Moment of force"},
+      "short": {"ru": "Момент силы: M = F·d.", "uk": "Момент сили: M = F·d.", "en": "Moment of force: M = F·d."},
+      "detailed": {
+        "what": {"ru": "Находим момент силы: {result_symbol} = {F}·{d}.", "uk": "Знаходимо момент сили: {result_symbol} = {F}·{d}.", "en": "Find the moment of force: {result_symbol} = {F}·{d}."},
+        "why": {"ru": "Вращающее действие силы растёт и с силой, и с длиной плеча.", "uk": "Обертальна дія сили зростає і з силою, і з довжиною плеча.", "en": "The turning effect grows with both the force and the arm length."},
+        "formula": "M = F * d",
+        "substitution": "{F} * {d} = {result_value}",
+        "result": {"ru": "Момент силы равен {result_value} (в единицах СИ — Н·м).", "uk": "Момент сили дорівнює {result_value} (в одиницях СІ — Н·м).", "en": "The moment of force is {result_value} (SI units — N·m)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему дверь ручкой открывать легче, чем за петлю.", "uk": "Розберемо, чому двері ручкою відчиняти легше, ніж за петлю.", "en": "Let us see why a door opens easier by the handle than near the hinge."},
+        "micro_steps": [
+          {"ru": "Чем дальше от оси приложена сила, тем больше плечо d.", "uk": "Чим далі від осі прикладена сила, тим більше плече d.", "en": "The farther from the axis the force acts, the longer the arm d."},
+          {"ru": "Тот же момент можно получить меньшей силой на большем плече.", "uk": "Той самий момент можна отримати меншою силою на більшому плечі.", "en": "The same moment can be made by less force on a longer arm."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.lever_force_balance",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Рычаг уравновешен: слева сила {F1} на плече {l1}, справа неизвестная сила на плече {l2}. Во сколько раз второе плечо меньше, во столько раз сила больше.", "uk": "Важіль зрівноважений: ліворуч сила {F1} на плечі {l1}, праворуч невідома сила на плечі {l2}. У скільки разів друге плече менше, у стільки разів сила більша.", "en": "A lever is balanced: force {F1} on arm {l1} on one side, unknown force on arm {l2} on the other. A shorter arm means proportionally more force."},
+        "why": {"ru": "Равновесие рычага: моменты сил равны, F1·l1 = F2·l2. Выражаем F2 = F1·l1/l2.", "uk": "Рівновага важеля: моменти сил рівні, F1·l1 = F2·l2. Виражаємо F2 = F1·l1/l2.", "en": "Lever balance: the moments are equal, F1·l1 = F2·l2. Hence F2 = F1·l1/l2."}
+      },
+      "title": {"ru": "Условие равновесия рычага: сила", "uk": "Умова рівноваги важеля: сила", "en": "Lever balance: force"},
+      "short": {"ru": "Сила на другом плече: F2 = F1·l1/l2.", "uk": "Сила на іншому плечі: F2 = F1·l1/l2.", "en": "Force on the other arm: F2 = F1·l1/l2."},
+      "detailed": {
+        "what": {"ru": "Находим вторую силу из условия равновесия: {result_symbol} = {F1}·{l1}/{l2}.", "uk": "Знаходимо другу силу з умови рівноваги: {result_symbol} = {F1}·{l1}/{l2}.", "en": "Find the second force from the balance condition: {result_symbol} = {F1}·{l1}/{l2}."},
+        "why": {"ru": "Чтобы рычаг не вращался, моменты противоположных сил должны быть равны.", "uk": "Щоб важіль не обертався, моменти протилежних сил мають бути рівні.", "en": "For the lever not to rotate, the moments of opposite forces must be equal."},
+        "formula": "F2 = F1 * l1 / l2",
+        "substitution": "{F1} * {l1} / {l2} = {result_value}",
+        "result": {"ru": "Сила равна {result_value} (в единицах СИ — Н).", "uk": "Сила дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как работает золотое правило механики.", "uk": "Розберемо, як працює золоте правило механіки.", "en": "Let us see the golden rule of mechanics."},
+        "micro_steps": [
+          {"ru": "Момент слева: {F1}·{l1}.", "uk": "Момент ліворуч: {F1}·{l1}.", "en": "Moment on the left: {F1}·{l1}."},
+          {"ru": "Момент справа должен быть таким же: F2·l2.", "uk": "Момент праворуч має бути таким самим: F2·l2.", "en": "Moment on the right must match: F2·l2."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.lever_arm_balance",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Рычаг уравновешен силой {F1} на плече {l1} и силой {F2}. Каким должно быть плечо второй силы, чтобы рычаг стоял?", "uk": "Важіль зрівноважений силою {F1} на плечі {l1} і силою {F2}. Яким має бути плече другої сили, щоб важіль стояв?", "en": "A lever is balanced by force {F1} on arm {l1} and force {F2}. What arm does the second force need for balance?"},
+        "why": {"ru": "Из равенства моментов F1·l1 = F2·l2 выражаем плечо: l2 = F1·l1/F2.", "uk": "З рівності моментів F1·l1 = F2·l2 виражаємо плече: l2 = F1·l1/F2.", "en": "From equal moments F1·l1 = F2·l2 we get the arm: l2 = F1·l1/F2."}
+      },
+      "title": {"ru": "Условие равновесия рычага: плечо", "uk": "Умова рівноваги важеля: плече", "en": "Lever balance: arm"},
+      "short": {"ru": "Второе плечо: l2 = F1·l1/F2.", "uk": "Друге плече: l2 = F1·l1/F2.", "en": "Second arm: l2 = F1·l1/F2."},
+      "detailed": {
+        "what": {"ru": "Находим плечо второй силы: {result_symbol} = {F1}·{l1}/{F2}.", "uk": "Знаходимо плече другої сили: {result_symbol} = {F1}·{l1}/{F2}.", "en": "Find the second arm: {result_symbol} = {F1}·{l1}/{F2}."},
+        "why": {"ru": "Моменты сил должны быть равны; зная силу и момент, делим момент на силу и получаем плечо.", "uk": "Моменти сил мають бути рівні; знаючи силу й момент, ділимо момент на силу й отримуємо плече.", "en": "The moments must be equal; knowing the force and the moment, divide one by the other to get the arm."},
+        "formula": "l2 = F1 * l1 / F2",
+        "substitution": "{F1} * {l1} / {F2} = {result_value}",
+        "result": {"ru": "Плечо равно {result_value} (в единицах СИ — м).", "uk": "Плече дорівнює {result_value} (в одиницях СІ — м).", "en": "The arm is {result_value} (SI units — m)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как подобрать плечо под нужную силу.", "uk": "Розберемо, як підібрати плече під потрібну силу.", "en": "Let us see how to pick the arm for a given force."},
+        "micro_steps": [
+          {"ru": "Чем больше сила {F2}, тем короче нужно плечо l2.", "uk": "Чим більша сила {F2}, тим коротше потрібне плече l2.", "en": "The larger {F2}, the shorter the arm l2."},
+          {"ru": "Момент F1·l1 сохраняется, поэтому l2 = F1·l1/F2.", "uk": "Момент F1·l1 зберігається, тому l2 = F1·l1/F2.", "en": "The moment F1·l1 is fixed, so l2 = F1·l1/F2."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.mechanical_energy_sum",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "У тела есть кинетическая энергия {Ek} (движение) и потенциальная {Ep} (высота, пружина). Полная механическая энергия — их сумма.", "uk": "У тіла є кінетична енергія {Ek} (рух) і потенціальна {Ep} (висота, пружина). Повна механічна енергія — їхня сума.", "en": "A body has kinetic energy {Ek} (motion) and potential energy {Ep} (height, spring). Total mechanical energy is their sum."},
+        "why": {"ru": "Полная механическая энергия — сумма кинетической и потенциальной: E = Ek + Ep.", "uk": "Повна механічна енергія — сума кінетичної та потенціальної: E = Ek + Ep.", "en": "Total mechanical energy is kinetic plus potential: E = Ek + Ep."}
+      },
+      "title": {"ru": "Полная механическая энергия", "uk": "Повна механічна енергія", "en": "Total mechanical energy"},
+      "short": {"ru": "Полная энергия: E = Ek + Ep.", "uk": "Повна енергія: E = Ek + Ep.", "en": "Total energy: E = Ek + Ep."},
+      "detailed": {
+        "what": {"ru": "Находим полную механическую энергию: {result_symbol} = {Ek} + {Ep}.", "uk": "Знаходимо повну механічну енергію: {result_symbol} = {Ek} + {Ep}.", "en": "Find the total mechanical energy: {result_symbol} = {Ek} + {Ep}."},
+        "why": {"ru": "В замкнутой системе без трения полная механическая энергия сохраняется, но складывается из двух частей.", "uk": "У замкнутій системі без тертя повна механічна енергія зберігається, але складається з двох частин.", "en": "In a closed system without friction total mechanical energy is conserved but consists of two parts."},
+        "formula": "E = Ek + Ep",
+        "substitution": "{Ek} + {Ep} = {result_value}",
+        "result": {"ru": "Полная энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Повна енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The total energy is {result_value} (SI units — J)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как кинетическая энергия переходит в потенциальную.", "uk": "Розберемо, як кінетична енергія переходить у потенціальну.", "en": "Let us see how kinetic energy turns into potential energy."},
+        "micro_steps": [
+          {"ru": "При подъёме Ek уменьшается, а Ep растёт.", "uk": "При підйомі Ek зменшується, а Ep зростає.", "en": "Going up, Ek decreases while Ep grows."},
+          {"ru": "При падении — наоборот, а сумма остаётся прежней.", "uk": "При падінні — навпаки, а сума залишається такою самою.", "en": "Falling, it is the reverse, and the sum stays the same."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.mechanical_energy_full",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Тело массой {m} на высоте {h} движется со скоростью {v}. Его полная механическая энергия — это энергия движения плюс энергия высоты.", "uk": "Тіло масою {m} на висоті {h} рухається зі швидкістю {v}. Його повна механічна енергія — це енергія руху плюс енергія висоти.", "en": "A body of mass {m} at height {h} moves at speed {v}. Its total mechanical energy is motion energy plus height energy."},
+        "why": {"ru": "Кинетическая энергия m·v²/2, потенциальная m·g·h; полная равна их сумме: E = m·v²/2 + m·g·h.", "uk": "Кінетична енергія m·v²/2, потенціальна m·g·h; повна дорівнює їхній сумі: E = m·v²/2 + m·g·h.", "en": "Kinetic energy is m·v²/2, potential m·g·h; total is their sum: E = m·v²/2 + m·g·h."}
+      },
+      "title": {"ru": "Полная механическая энергия тела", "uk": "Повна механічна енергія тіла", "en": "Total mechanical energy of a body"},
+      "short": {"ru": "Полная энергия: E = m·v²/2 + m·g·h.", "uk": "Повна енергія: E = m·v²/2 + m·g·h.", "en": "Total energy: E = m·v²/2 + m·g·h."},
+      "detailed": {
+        "what": {"ru": "Находим полную механическую энергию: {result_symbol} = {m}·{v}²/2 + {m}·{g}·{h}.", "uk": "Знаходимо повну механічну енергію: {result_symbol} = {m}·{v}²/2 + {m}·{g}·{h}.", "en": "Find the total mechanical energy: {result_symbol} = {m}·{v}²/2 + {m}·{g}·{h}."},
+        "why": {"ru": "Полная энергия сохраняется, пока нет трения: энергия движения и энергия положения лишь переходят друг в друга.", "uk": "Повна енергія зберігається, поки немає тертя: енергія руху й енергія положення лише переходять одна в одну.", "en": "Total energy is conserved while there is no friction: motion and position energies only trade places."},
+        "formula": "E = m * v ^ 2 / 2 + m * g * h",
+        "substitution": "{m} * {v} ^ 2 / 2 + {m} * {g} * {h} = {result_value}",
+        "result": {"ru": "Полная энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Повна енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The total energy is {result_value} (SI units — J)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём формулу полной энергии по частям.", "uk": "Розберемо формулу повної енергії частинами.", "en": "Let us break the total energy formula into parts."},
+        "micro_steps": [
+          {"ru": "Энергия движения: m·v²/2 = {m}·{v}²/2.", "uk": "Енергія руху: m·v²/2 = {m}·{v}²/2.", "en": "Motion energy: m·v²/2 = {m}·{v}²/2."},
+          {"ru": "Энергия высоты: m·g·h = {m}·{g}·{h}.", "uk": "Енергія висоти: m·g·h = {m}·{g}·{h}.", "en": "Height energy: m·g·h = {m}·{g}·{h}."},
+          {"ru": "Складываем и подставляем: {substitution}.", "uk": "Додаємо й підставляємо: {substitution}.", "en": "Add and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.final_kinetic_energy_from_work",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Тело имело кинетическую энергию {Ek1}, над ним совершили работу {A}. Работа приблизила (или уменьшила) его энергию движения — новая энергия равна сумме.", "uk": "Тіло мало кінетичну енергію {Ek1}, над ним виконали роботу {A}. Робота збільшила (або зменшила) його енергію руху — нова енергія дорівнює сумі.", "en": "A body had kinetic energy {Ek1} and work {A} was done on it. Work raised (or lowered) its motion energy — the new energy is the sum."},
+        "why": {"ru": "Теорема о кинетической энергии: работа равнодействующей силы равна изменению кинетической энергии, A = Ek2 − Ek1, откуда Ek2 = Ek1 + A.", "uk": "Теорема про кінетичну енергію: робота рівнодійної сили дорівнює зміні кінетичної енергії, A = Ek2 − Ek1, звідки Ek2 = Ek1 + A.", "en": "Work–energy theorem: the net force's work equals the change in kinetic energy, A = Ek2 − Ek1, so Ek2 = Ek1 + A."}
+      },
+      "title": {"ru": "Конечная кинетическая энергия через работу", "uk": "Кінцева кінетична енергія через роботу", "en": "Final kinetic energy from work"},
+      "short": {"ru": "Новая энергия: Ek2 = Ek1 + A.", "uk": "Нова енергія: Ek2 = Ek1 + A.", "en": "New energy: Ek2 = Ek1 + A."},
+      "detailed": {
+        "what": {"ru": "Находим конечную кинетическую энергию: {result_symbol} = {Ek1} + {A}.", "uk": "Знаходимо кінцеву кінетичну енергію: {result_symbol} = {Ek1} + {A}.", "en": "Find the final kinetic energy: {result_symbol} = {Ek1} + {A}."},
+        "why": {"ru": "Положительная работа увеличивает кинетическую энергию, отрицательная (сила трения) — уменьшает.", "uk": "Додатна робота збільшує кінетичну енергію, від'ємна (сила тертя) — зменшує.", "en": "Positive work increases kinetic energy, negative work (friction) decreases it."},
+        "formula": "Ek2 = Ek1 + A",
+        "substitution": "{Ek1} + {A} = {result_value}",
+        "result": {"ru": "Кинетическая энергия равна {result_value} (в единицах СИ — Дж).", "uk": "Кінетична енергія дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The kinetic energy is {result_value} (SI units — J)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как работа меняет энергию движения.", "uk": "Розберемо, як робота змінює енергію руху.", "en": "Let us see how work changes motion energy."},
+        "micro_steps": [
+          {"ru": "Работа — это энергия, переданная телу силой.", "uk": "Робота — це енергія, передана тілу силою.", "en": "Work is energy delivered to the body by a force."},
+          {"ru": "Если A > 0, энергия растёт; если A < 0 — падает.", "uk": "Якщо A > 0, енергія зростає; якщо A < 0 — падає.", "en": "If A > 0 energy grows; if A < 0 it drops."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.conservation_laws.work_from_kinetic_energy_change",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "angles": {
+        "plain": {"ru": "Кинетическая энергия изменилась с {Ek1} до {Ek2}. Разница и есть работа сил, действовавших на тело.", "uk": "Кінетична енергія змінилася з {Ek1} до {Ek2}. Різниця й є робота сил, що діяли на тіло.", "en": "Kinetic energy changed from {Ek1} to {Ek2}. The difference is the work of the forces acting on the body."},
+        "why": {"ru": "Теорема о кинетической энергии: A = Ek2 − Ek1. Если энергия выросла, работа положительна; если упала — отрицательна.", "uk": "Теорема про кінетичну енергію: A = Ek2 − Ek1. Якщо енергія зросла, робота додатна; якщо впала — від'ємна.", "en": "Work–energy theorem: A = Ek2 − Ek1. If energy grew, work is positive; if it fell, negative."}
+      },
+      "title": {"ru": "Работа через изменение кинетической энергии", "uk": "Робота через зміну кінетичної енергії", "en": "Work from kinetic energy change"},
+      "short": {"ru": "Работа: A = Ek2 − Ek1.", "uk": "Робота: A = Ek2 − Ek1.", "en": "Work: A = Ek2 − Ek1."},
+      "detailed": {
+        "what": {"ru": "Находим работу: {result_symbol} = {Ek2} − {Ek1}.", "uk": "Знаходимо роботу: {result_symbol} = {Ek2} − {Ek1}.", "en": "Find the work: {result_symbol} = {Ek2} − {Ek1}."},
+        "why": {"ru": "Работа равнодействующей силы равна изменению кинетической энергии тела.", "uk": "Робота рівнодійної сили дорівнює зміні кінетичної енергії тіла.", "en": "The net force's work equals the change in the body's kinetic energy."},
+        "formula": "A = Ek2 - Ek1",
+        "substitution": "{Ek2} - {Ek1} = {result_value}",
+        "result": {"ru": "Работа равна {result_value} (в единицах СИ — Дж).", "uk": "Робота дорівнює {result_value} (в одиницях СІ — Дж).", "en": "The work is {result_value} (SI units — J)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему работа бывает отрицательной.", "uk": "Розберемо, чому робота буває від'ємною.", "en": "Let us see why work can be negative."},
+        "micro_steps": [
+          {"ru": "Тормозящая сила направлена против движения — её работа отрицательна.", "uk": "Гальмівна сила спрямована проти руху — її робота від'ємна.", "en": "A braking force points against motion — its work is negative."},
+          {"ru": "Поэтому Ek2 может быть меньше Ek1.", "uk": "Тому Ek2 може бути меншою за Ek1.", "en": "That is why Ek2 can be less than Ek1."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

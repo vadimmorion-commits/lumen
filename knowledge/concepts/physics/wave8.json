@@ -1,0 +1,182 @@
+{
+  "package_id": "physics.concepts.wave8",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "kinematics",
+  "source": "LUMEN physics concepts wave 10",
+  "concepts": [
+    {
+      "id": "physics.kinematics.uniform_acceleration",
+      "domain": "physics",
+      "topic": "kinematics",
+      "title": {"ru": "Равноускоренное движение: скорость", "uk": "Рівноприскорений рух: швидкість", "en": "Uniformly accelerated motion: velocity"},
+      "definition": {"ru": "При постоянном ускорении скорость тела меняется линейно: v = v₀ + a·t. Ускорение a показывает, на сколько метров в секунду меняется скорость за секунду.", "uk": "При сталому прискоренні швидкість тіла змінюється лінійно: v = v₀ + a·t. Прискорення a показує, на скільки метрів за секунду змінюється швидкість за секунду.", "en": "With constant acceleration velocity changes linearly: v = v₀ + a·t. Acceleration a shows how many metres per second speed changes each second."},
+      "examples": [
+        {"ru": "v₀ = 2 м/с, a = 3 м/с², t = 4 с → v = 2 + 3·4 = 14 м/с.", "uk": "v₀ = 2 м/с, a = 3 м/с², t = 4 с → v = 2 + 3·4 = 14 м/с.", "en": "v₀ = 2 m/s, a = 3 m/s², t = 4 s → v = 2 + 3·4 = 14 m/s."}
+      ],
+      "prerequisites": ["physics.mechanics.uniform_motion"],
+      "related": ["physics.kinematics.free_fall", "physics.dynamics.newton_second_law"],
+      "rule_ids": ["physics.kinematics.velocity_from_acceleration"]
+    },
+    {
+      "id": "physics.kinematics.displacement_with_acceleration",
+      "domain": "physics",
+      "topic": "kinematics",
+      "title": {"ru": "Путь при равноускоренном движении", "uk": "Шлях при рівноприскореному русі", "en": "Displacement under uniform acceleration"},
+      "definition": {"ru": "Путь при постоянном ускорении: s = v₀·t + a·t²/2. Без времени удобна формула v² − v₀² = 2·a·s.", "uk": "Шлях при сталому прискоренні: s = v₀·t + a·t²/2. Без часу зручна формула v² − v₀² = 2·a·s.", "en": "Displacement with constant acceleration: s = v₀·t + a·t²/2. Without time use v² − v₀² = 2·a·s."},
+      "examples": [
+        {"ru": "v₀ = 2 м/с, a = 2 м/с², t = 5 с → s = 2·5 + 2·25/2 = 35 м.", "uk": "v₀ = 2 м/с, a = 2 м/с², t = 5 с → s = 2·5 + 2·25/2 = 35 м.", "en": "v₀ = 2 m/s, a = 2 m/s², t = 5 s → s = 2·5 + 2·25/2 = 35 m."},
+        {"ru": "v₀ = 0, a = 4 м/с², s = 8 м → v = √(2·4·8) = 8 м/с.", "uk": "v₀ = 0, a = 4 м/с², s = 8 м → v = √(2·4·8) = 8 м/с.", "en": "v₀ = 0, a = 4 m/s², s = 8 m → v = √(2·4·8) = 8 m/s."}
+      ],
+      "prerequisites": ["physics.kinematics.uniform_acceleration"],
+      "related": ["physics.kinematics.free_fall"],
+      "rule_ids": ["physics.kinematics.displacement_from_acceleration", "physics.kinematics.final_velocity_squared"]
+    },
+    {
+      "id": "physics.kinematics.free_fall",
+      "domain": "physics",
+      "topic": "kinematics",
+      "title": {"ru": "Свободное падение", "uk": "Вільне падіння", "en": "Free fall"},
+      "definition": {"ru": "При свободном падении тело движется с ускорением g ≈ 10 м/с²: время падения с высоты h равно t = √(2h/g), скорость у земли v = √(2gh).", "uk": "Під час вільного падіння тіло рухається з прискоренням g ≈ 10 м/с²: час падіння з висоти h дорівнює t = √(2h/g), швидкість біля землі v = √(2gh).", "en": "In free fall a body moves with acceleration g ≈ 10 m/s²: time of fall from height h is t = √(2h/g), speed at the ground is v = √(2gh)."},
+      "examples": [
+        {"ru": "h = 45 м, g = 10 м/с² → t = √(2·45/10) = 3 с, v = 30 м/с.", "uk": "h = 45 м, g = 10 м/с² → t = √(2·45/10) = 3 с, v = 30 м/с.", "en": "h = 45 m, g = 10 m/s² → t = √(2·45/10) = 3 s, v = 30 m/s."}
+      ],
+      "prerequisites": ["physics.kinematics.displacement_with_acceleration", "physics.mechanics.gravity"],
+      "related": ["physics.kinematics.ballistic_motion"],
+      "rule_ids": ["physics.kinematics.free_fall_time", "physics.kinematics.free_fall_velocity"]
+    },
+    {
+      "id": "physics.kinematics.circular_motion",
+      "domain": "physics",
+      "topic": "kinematics",
+      "title": {"ru": "Движение по окружности", "uk": "Рух по колу", "en": "Circular motion"},
+      "definition": {"ru": "Линейная скорость связана с угловой: v = ω·R. Центростремительное ускорение a = v²/R, период обращения T = 2πR/v.", "uk": "Лінійна швидкість пов'язана з кутовою: v = ω·R. Доцентрове прискорення a = v²/R, період обертання T = 2πR/v.", "en": "Linear speed relates to angular speed: v = ω·R. Centripetal acceleration is a = v²/R, period of revolution T = 2πR/v."},
+      "examples": [
+        {"ru": "ω = 2 Гц, R = 3 м → v = 2·3 = 6 м/с; a = 36/3 = 12 м/с².", "uk": "ω = 2 Гц, R = 3 м → v = 2·3 = 6 м/с; a = 36/3 = 12 м/с².", "en": "ω = 2 Hz, R = 3 m → v = 2·3 = 6 m/s; a = 36/3 = 12 m/s²."}
+      ],
+      "prerequisites": ["physics.kinematics.uniform_acceleration"],
+      "related": ["physics.dynamics.centripetal_force"],
+      "rule_ids": ["physics.kinematics.angular_velocity_linear", "physics.kinematics.centripetal_acceleration", "physics.kinematics.period_of_revolution"]
+    },
+    {
+      "id": "physics.kinematics.ballistic_motion",
+      "domain": "physics",
+      "topic": "kinematics",
+      "title": {"ru": "Движение тела, брошенного под углом к горизонту", "uk": "Рух тіла, кинутого під кутом до горизонту", "en": "Projectile motion at an angle"},
+      "definition": {"ru": "Тело, брошенное под углом α со скоростью v₀, летит время t = 2v₀·sin α/g, поднимается на h = v₀²·sin²α/(2g) и падает на расстоянии L = v₀²·sin 2α/g.", "uk": "Тіло, кинуте під кутом α зі швидкістю v₀, летить час t = 2v₀·sin α/g, піднімається на h = v₀²·sin²α/(2g) і падає на відстані L = v₀²·sin 2α/g.", "en": "A body thrown at angle α with speed v₀ stays in flight t = 2v₀·sin α/g, reaches h = v₀²·sin²α/(2g) and lands at L = v₀²·sin 2α/g."},
+      "examples": [
+        {"ru": "v₀ = 20 м/с, α = 30°, g = 10 м/с² → h = 5 м, L ≈ 34,64 м.", "uk": "v₀ = 20 м/с, α = 30°, g = 10 м/с² → h = 5 м, L ≈ 34,64 м.", "en": "v₀ = 20 m/s, α = 30°, g = 10 m/s² → h = 5 m, L ≈ 34.64 m."}
+      ],
+      "prerequisites": ["physics.kinematics.free_fall"],
+      "related": ["physics.kinematics.uniform_acceleration"],
+      "rule_ids": ["physics.kinematics.ballistic_time", "physics.kinematics.ballistic_max_height", "physics.kinematics.ballistic_range"]
+    },
+    {
+      "id": "physics.dynamics.newton_second_law",
+      "domain": "physics",
+      "topic": "dynamics",
+      "title": {"ru": "Второй закон Ньютона", "uk": "Другий закон Ньютона", "en": "Newton's second law"},
+      "definition": {"ru": "Равнодействующая сила равна произведению массы на ускорение: F = m·a, откуда a = F/m. Одна и та же сила сильнее ускоряет лёгкое тело.", "uk": "Рівнодійна сила дорівнює добутку маси на прискорення: F = m·a, звідки a = F/m. Та сама сила сильніше прискорює легке тіло.", "en": "Net force equals mass times acceleration: F = m·a, so a = F/m. The same force accelerates a lighter body more."},
+      "examples": [
+        {"ru": "m = 4 кг, a = 2,5 м/с² → F = 10 Н.", "uk": "m = 4 кг, a = 2,5 м/с² → F = 10 Н.", "en": "m = 4 kg, a = 2.5 m/s² → F = 10 N."}
+      ],
+      "prerequisites": ["physics.kinematics.uniform_acceleration"],
+      "related": ["physics.dynamics.friction", "physics.dynamics.impulse_of_force"],
+      "rule_ids": ["physics.dynamics.newton_second_law_force", "physics.dynamics.newton_second_law_acceleration"]
+    },
+    {
+      "id": "physics.dynamics.friction",
+      "domain": "physics",
+      "topic": "dynamics",
+      "title": {"ru": "Сила трения скольжения", "uk": "Сила тертя ковзання", "en": "Sliding friction force"},
+      "definition": {"ru": "Сила трения скольжения пропорциональна силе нормального давления: F_тр = μ·N, где μ — коэффициент трения.", "uk": "Сила тертя ковзання пропорційна силі нормального тиску: F_тр = μ·N, де μ — коефіцієнт тертя.", "en": "Sliding friction is proportional to the normal force: F_fr = μ·N, where μ is the friction coefficient."},
+      "examples": [
+        {"ru": "μ = 0,3, N = 50 Н → F_тр = 15 Н.", "uk": "μ = 0,3, N = 50 Н → F_тр = 15 Н.", "en": "μ = 0.3, N = 50 N → F_fr = 15 N."}
+      ],
+      "prerequisites": ["physics.dynamics.newton_second_law"],
+      "related": ["physics.dynamics.incline_normal"],
+      "rule_ids": ["physics.dynamics.friction_force"]
+    },
+    {
+      "id": "physics.dynamics.incline_normal",
+      "domain": "physics",
+      "topic": "dynamics",
+      "title": {"ru": "Реакция опоры на наклонной плоскости", "uk": "Реакція опори на похилій площині", "en": "Normal force on an inclined plane"},
+      "definition": {"ru": "Тело на наклонной плоскости с углом α давит на неё с силой N = m·g·cos α; при увеличении угла реакция опоры уменьшается.", "uk": "Тіло на похилій площині з кутом α тисне на неї з силою N = m·g·cos α; зі збільшенням кута реакція опори зменшується.", "en": "A body on an inclined plane at angle α presses on it with N = m·g·cos α; the normal force decreases as the angle grows."},
+      "examples": [
+        {"ru": "m = 3 кг, g = 10 м/с², α = 30° → N ≈ 25,98 Н.", "uk": "m = 3 кг, g = 10 м/с², α = 30° → N ≈ 25,98 Н.", "en": "m = 3 kg, g = 10 m/s², α = 30° → N ≈ 25.98 N."}
+      ],
+      "prerequisites": ["physics.dynamics.newton_second_law"],
+      "related": ["physics.dynamics.friction"],
+      "rule_ids": ["physics.dynamics.normal_force_incline"]
+    },
+    {
+      "id": "physics.dynamics.centripetal_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "title": {"ru": "Центростремительная сила", "uk": "Доцентрова сила", "en": "Centripetal force"},
+      "definition": {"ru": "Чтобы тело двигалось по окружности радиуса R со скоростью v, на него должна действовать сила, направленная к центру: F = m·v²/R.", "uk": "Щоб тіло рухалося по колу радіуса R зі швидкістю v, на нього має діяти сила, спрямована до центра: F = m·v²/R.", "en": "For a body to move in a circle of radius R at speed v, a force directed to the centre must act: F = m·v²/R."},
+      "examples": [
+        {"ru": "m = 2 кг, v = 10 м/с, R = 5 м → F = 40 Н.", "uk": "m = 2 кг, v = 10 м/с, R = 5 м → F = 40 Н.", "en": "m = 2 kg, v = 10 m/s, R = 5 m → F = 40 N."}
+      ],
+      "prerequisites": ["physics.kinematics.circular_motion", "physics.dynamics.newton_second_law"],
+      "related": ["physics.dynamics.impulse_of_force"],
+      "rule_ids": ["physics.dynamics.centripetal_force"]
+    },
+    {
+      "id": "physics.dynamics.impulse_of_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "title": {"ru": "Импульс силы и вес тела", "uk": "Імпульс сили та вага тіла", "en": "Impulse of force and weight"},
+      "definition": {"ru": "Импульс силы равен изменению импульса тела: F·Δt = Δp. Вес тела при ускорении a, направленном вверх, равен P = m(g + a), при ускорении вниз — P = m(g − a).", "uk": "Імпульс сили дорівнює зміні імпульсу тіла: F·Δt = Δp. Вага тіла при прискоренні a, спрямованому вгору, дорівнює P = m(g + a), при прискоренні вниз — P = m(g − a).", "en": "Impulse of force equals change of momentum: F·Δt = Δp. Weight under upward acceleration a is P = m(g + a); under downward acceleration P = m(g − a)."},
+      "examples": [
+        {"ru": "F = 10 Н, Δt = 2 с → Δp = 20 кг·м/с.", "uk": "F = 10 Н, Δt = 2 с → Δp = 20 кг·м/с.", "en": "F = 10 N, Δt = 2 s → Δp = 20 kg·m/s."},
+        {"ru": "m = 60 кг, g = 10 м/с², a = 2 м/с² вверх → P = 60·12 = 720 Н.", "uk": "m = 60 кг, g = 10 м/с², a = 2 м/с² вгору → P = 60·12 = 720 Н.", "en": "m = 60 kg, g = 10 m/s², a = 2 m/s² upward → P = 60·12 = 720 N."}
+      ],
+      "prerequisites": ["physics.dynamics.newton_second_law"],
+      "related": ["physics.conservation_laws.momentum"],
+      "rule_ids": ["physics.dynamics.impulse_of_force", "physics.dynamics.weight_with_acceleration"]
+    },
+    {
+      "id": "physics.conservation_laws.momentum",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "title": {"ru": "Закон сохранения импульса", "uk": "Закон збереження імпульсу", "en": "Law of conservation of momentum"},
+      "definition": {"ru": "Импульс тела p = m·v. В замкнутой системе суммарный импульс сохраняется: m₁v₁ + m₂v₂ = (m₁ + m₂)·u при неупругом ударе; часть кинетической энергии переходит в теплоту Q.", "uk": "Імпульс тіла p = m·v. У замкненій системі сумарний імпульс зберігається: m₁v₁ + m₂v₂ = (m₁ + m₂)·u при непружному ударі; частина кінетичної енергії переходить у теплоту Q.", "en": "Momentum of a body is p = m·v. In an isolated system total momentum is conserved: m₁v₁ + m₂v₂ = (m₁ + m₂)·u in an inelastic collision; part of the kinetic energy turns into heat Q."},
+      "examples": [
+        {"ru": "m₁ = 2 кг, v₁ = 4 м/с, m₂ = 3 кг, v₂ = 1 м/с → u = (8 + 3)/5 = 2,2 м/с.", "uk": "m₁ = 2 кг, v₁ = 4 м/с, m₂ = 3 кг, v₂ = 1 м/с → u = (8 + 3)/5 = 2,2 м/с.", "en": "m₁ = 2 kg, v₁ = 4 m/s, m₂ = 3 kg, v₂ = 1 m/s → u = (8 + 3)/5 = 2.2 m/s."}
+      ],
+      "prerequisites": ["physics.dynamics.impulse_of_force"],
+      "related": ["physics.conservation_laws.energy_conservation"],
+      "rule_ids": ["physics.conservation_laws.momentum_body", "physics.conservation_laws.total_momentum", "physics.conservation_laws.inelastic_collision_velocity", "physics.conservation_laws.inelastic_energy_loss"]
+    },
+    {
+      "id": "physics.conservation_laws.energy_conservation",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "title": {"ru": "Закон сохранения механической энергии", "uk": "Закон збереження механічної енергії", "en": "Law of conservation of mechanical energy"},
+      "definition": {"ru": "Полная механическая энергия тела равна сумме кинетической и потенциальной: E = m·v²/2 + m·g·h = Ek + Ep. Работа равнодействующей силы равна изменению кинетической энергии: A = Ek2 − Ek1.", "uk": "Повна механічна енергія тіла дорівнює сумі кінетичної та потенціальної: E = m·v²/2 + m·g·h = Ek + Ep. Робота рівнодійної сили дорівнює зміні кінетичної енергії: A = Ek2 − Ek1.", "en": "Total mechanical energy is the sum of kinetic and potential energy: E = m·v²/2 + m·g·h = Ek + Ep. Work of the net force equals the change in kinetic energy: A = Ek2 − Ek1."},
+      "examples": [
+        {"ru": "m = 2 кг, v = 4 м/с, h = 5 м, g = 10 м/с² → E = 16 + 100 = 116 Дж.", "uk": "m = 2 кг, v = 4 м/с, h = 5 м, g = 10 м/с² → E = 16 + 100 = 116 Дж.", "en": "m = 2 kg, v = 4 m/s, h = 5 m, g = 10 m/s² → E = 16 + 100 = 116 J."}
+      ],
+      "prerequisites": ["physics.work_energy.kinetic_energy", "physics.work_energy.potential_energy"],
+      "related": ["physics.conservation_laws.momentum"],
+      "rule_ids": ["physics.conservation_laws.mechanical_energy_sum", "physics.conservation_laws.mechanical_energy_full", "physics.conservation_laws.final_kinetic_energy_from_work", "physics.conservation_laws.work_from_kinetic_energy_change"]
+    },
+    {
+      "id": "physics.conservation_laws.moment_of_force",
+      "domain": "physics",
+      "topic": "conservation_laws",
+      "title": {"ru": "Момент силы и правило рычага", "uk": "Момент сили та правило важеля", "en": "Moment of force and the lever rule"},
+      "definition": {"ru": "Момент силы равен произведению силы на её плечо: M = F·d. Рычаг находится в равновесии, когда моменты сил равны: F₁·l₁ = F₂·l₂.", "uk": "Момент сили дорівнює добутку сили на її плече: M = F·d. Важіль перебуває в рівновазі, коли моменти сил рівні: F₁·l₁ = F₂·l₂.", "en": "Moment of a force is force times its arm: M = F·d. A lever is balanced when the moments are equal: F₁·l₁ = F₂·l₂."},
+      "examples": [
+        {"ru": "F = 10 Н, d = 2 м → M = 20 Н·м.", "uk": "F = 10 Н, d = 2 м → M = 20 Н·м.", "en": "F = 10 N, d = 2 m → M = 20 N·m."},
+        {"ru": "F₁ = 10 Н, l₁ = 3 м, l₂ = 2 м → F₂ = 15 Н.", "uk": "F₁ = 10 Н, l₁ = 3 м, l₂ = 2 м → F₂ = 15 Н.", "en": "F₁ = 10 N, l₁ = 3 m, l₂ = 2 m → F₂ = 15 N."}
+      ],
+      "prerequisites": ["physics.dynamics.newton_second_law"],
+      "related": ["physics.conservation_laws.energy_conservation"],
+      "rule_ids": ["physics.conservation_laws.moment_of_force", "physics.conservation_laws.lever_force_balance", "physics.conservation_laws.lever_arm_balance"]
+    }
+  ]
+}

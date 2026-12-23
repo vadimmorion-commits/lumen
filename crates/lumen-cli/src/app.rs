@@ -39,7 +39,7 @@ const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
 const FAVICON_SVG: &str = include_str!("../../../ui/favicon.svg");
 
-const TOPIC_ORDER: [&str; 21] = [
+const TOPIC_ORDER: [&str; 24] = [
     "arithmetic",
     "algebra",
     "geometry_planimetry",
@@ -50,6 +50,9 @@ const TOPIC_ORDER: [&str; 21] = [
     "sequences",
     "trigonometry",
     "word_problems",
+    "kinematics",
+    "dynamics",
+    "conservation_laws",
     "mechanics",
     "fluids",
     "work_energy",
@@ -175,6 +178,13 @@ fn topic_label(topic: &str) -> JsonValue {
         "word_problems" => {
             json!({"ru": "Текстовые задачи", "uk": "Текстові задачі", "en": "Word problems"})
         }
+        "kinematics" => json!({"ru": "Кинематика", "uk": "Кінематика", "en": "Kinematics"}),
+        "dynamics" => json!({"ru": "Динамика", "uk": "Динаміка", "en": "Dynamics"}),
+        "conservation_laws" => json!({
+            "ru": "Законы сохранения",
+            "uk": "Закони збереження",
+            "en": "Conservation laws"
+        }),
         "mechanics" => json!({"ru": "Механика", "uk": "Механіка", "en": "Mechanics"}),
         "fluids" => json!({"ru": "Жидкости", "uk": "Рідини", "en": "Fluids"}),
         "work_energy" => {
@@ -231,6 +241,17 @@ fn topic_label(topic: &str) -> JsonValue {
             "ru": "Термохимия",
             "uk": "Термохімія",
             "en": "Thermochemistry"
+        }),
+        "equations" => json!({"ru": "Уравнения", "uk": "Рівняння", "en": "Equations"}),
+        "systems" => json!({
+            "ru": "Системы уравнений",
+            "uk": "Системи рівнянь",
+            "en": "Systems of equations"
+        }),
+        "inequalities" => json!({
+            "ru": "Неравенства",
+            "uk": "Нерівності",
+            "en": "Inequalities"
         }),
         other => json!({"ru": other, "uk": other, "en": other}),
     }
@@ -1451,14 +1472,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 33);
+        assert_eq!(packages.len(), 39);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 250);
+        assert_eq!(total, 301);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

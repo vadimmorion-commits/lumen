@@ -1,0 +1,349 @@
+{
+  "package_id": "mathematics.systems.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "systems",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.sys.cramer_full.1",
+      "title": {
+        "ru": "Система двух линейных уравнений",
+        "uk": "Система двох лінійних рівнянь",
+        "en": "System of two linear equations"
+      },
+      "statement": {
+        "ru": "Решите систему уравнений: x + y = 5, 2x − y = 1.",
+        "uk": "Розв'яжіть систему рівнянь: x + y = 5, 2x − y = 1.",
+        "en": "Solve the system of equations: x + y = 5, 2x − y = 1."
+      },
+      "model": {
+        "problem_id": "problem-sys-cramer-full-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "c1", "value": 5 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b2", "value": -1 },
+          { "symbol": "c2", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["x", "y"]
+      },
+      "parameters": [
+        {
+          "symbol": "c1",
+          "label": { "ru": "Правая часть первого уравнения", "uk": "Права частина першого рівняння", "en": "Right-hand side of the first equation" },
+          "min": "4",
+          "max": "6",
+          "step": "1"
+        },
+        {
+          "symbol": "c2",
+          "label": { "ru": "Правая часть второго уравнения", "uk": "Права частина другого рівняння", "en": "Right-hand side of the second equation" },
+          "min": "1",
+          "max": "2",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "2", "y": "3" },
+      "difficulty": 2,
+      "tags": ["system_of_equations", "cramer"]
+    },
+    {
+      "id": "problem.sys.cramer_full.2",
+      "title": {
+        "ru": "Система двух линейных уравнений",
+        "uk": "Система двох лінійних рівнянь",
+        "en": "System of two linear equations"
+      },
+      "statement": {
+        "ru": "Решите систему уравнений: x + 2y = 7, 3x + y = 6.",
+        "uk": "Розв'яжіть систему рівнянь: x + 2y = 7, 3x + y = 6.",
+        "en": "Solve the system of equations: x + 2y = 7, 3x + y = 6."
+      },
+      "model": {
+        "problem_id": "problem-sys-cramer-full-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 2 },
+          { "symbol": "c1", "value": 7 },
+          { "symbol": "a2", "value": 3 },
+          { "symbol": "b2", "value": 1 },
+          { "symbol": "c2", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["x", "y"]
+      },
+      "parameters": [
+        {
+          "symbol": "c1",
+          "label": { "ru": "Правая часть первого уравнения", "uk": "Права частина першого рівняння", "en": "Right-hand side of the first equation" },
+          "min": "6",
+          "max": "8",
+          "step": "1"
+        },
+        {
+          "symbol": "c2",
+          "label": { "ru": "Правая часть второго уравнения", "uk": "Права частина другого рівняння", "en": "Right-hand side of the second equation" },
+          "min": "5",
+          "max": "7",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "1", "y": "3" },
+      "difficulty": 2,
+      "tags": ["system_of_equations", "cramer"]
+    },
+    {
+      "id": "problem.sys.cramer_full.3",
+      "title": {
+        "ru": "Система двух линейных уравнений",
+        "uk": "Система двох лінійних рівнянь",
+        "en": "System of two linear equations"
+      },
+      "statement": {
+        "ru": "Решите систему уравнений: 2x + y = 8, x − y = 1.",
+        "uk": "Розв'яжіть систему рівнянь: 2x + y = 8, x − y = 1.",
+        "en": "Solve the system of equations: 2x + y = 8, x − y = 1."
+      },
+      "model": {
+        "problem_id": "problem-sys-cramer-full-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 2 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "c1", "value": 8 },
+          { "symbol": "a2", "value": 1 },
+          { "symbol": "b2", "value": -1 },
+          { "symbol": "c2", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["x", "y"]
+      },
+      "parameters": [
+        {
+          "symbol": "c1",
+          "label": { "ru": "Правая часть первого уравнения", "uk": "Права частина першого рівняння", "en": "Right-hand side of the first equation" },
+          "min": "6",
+          "max": "9",
+          "step": "1"
+        },
+        {
+          "symbol": "c2",
+          "label": { "ru": "Правая часть второго уравнения", "uk": "Права частина другого рівняння", "en": "Right-hand side of the second equation" },
+          "min": "1",
+          "max": "3",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "3", "y": "2" },
+      "difficulty": 2,
+      "tags": ["system_of_equations", "cramer"]
+    },
+    {
+      "id": "problem.sys.determinant.1",
+      "title": {
+        "ru": "Определитель системы уравнений",
+        "uk": "Визначник системи рівнянь",
+        "en": "Determinant of a system of equations"
+      },
+      "statement": {
+        "ru": "Вычислите определитель матрицы системы уравнений 2x + 3y = 5, x − 2y = 1.",
+        "uk": "Обчисліть визначник матриці системи рівнянь 2x + 3y = 5, x − 2y = 1.",
+        "en": "Compute the determinant of the coefficient matrix of the system 2x + 3y = 5, x − 2y = 1."
+      },
+      "model": {
+        "problem_id": "problem-sys-determinant-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 2 },
+          { "symbol": "b1", "value": 3 },
+          { "symbol": "a2", "value": 1 },
+          { "symbol": "b2", "value": -2 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "parameters": [
+        {
+          "symbol": "a1",
+          "label": { "ru": "Коэффициент a₁", "uk": "Коефіцієнт a₁", "en": "Coefficient a₁" },
+          "min": "1",
+          "max": "4",
+          "step": "1"
+        },
+        {
+          "symbol": "b1",
+          "label": { "ru": "Коэффициент b₁", "uk": "Коефіцієнт b₁", "en": "Coefficient b₁" },
+          "min": "2",
+          "max": "4",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "D": "-7" },
+      "difficulty": 1,
+      "tags": ["system_of_equations", "determinant"]
+    },
+    {
+      "id": "problem.sys.determinant.2",
+      "title": {
+        "ru": "Определитель системы уравнений",
+        "uk": "Визначник системи рівнянь",
+        "en": "Determinant of a system of equations"
+      },
+      "statement": {
+        "ru": "Вычислите определитель матрицы системы уравнений x + y = 5, 2x − y = 1.",
+        "uk": "Обчисліть визначник матриці системи рівнянь x + y = 5, 2x − y = 1.",
+        "en": "Compute the determinant of the coefficient matrix of the system x + y = 5, 2x − y = 1."
+      },
+      "model": {
+        "problem_id": "problem-sys-determinant-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b2", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "parameters": [
+        {
+          "symbol": "a1",
+          "label": { "ru": "Коэффициент a₁", "uk": "Коефіцієнт a₁", "en": "Coefficient a₁" },
+          "min": "1",
+          "max": "3",
+          "step": "1"
+        },
+        {
+          "symbol": "b1",
+          "label": { "ru": "Коэффициент b₁", "uk": "Коефіцієнт b₁", "en": "Coefficient b₁" },
+          "min": "1",
+          "max": "3",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "D": "-3" },
+      "difficulty": 1,
+      "tags": ["system_of_equations", "determinant"]
+    },
+    {
+      "id": "problem.sys.sum_diff.1",
+      "title": {
+        "ru": "Второе число по сумме",
+        "uk": "Друге число за сумою",
+        "en": "Second number from the sum"
+      },
+      "statement": {
+        "ru": "Сумма двух чисел равна 5, первое число равно 2. Найдите второе число.",
+        "uk": "Сума двох чисел дорівнює 5, перше число дорівнює 2. Знайдіть друге число.",
+        "en": "The sum of two numbers is 5 and the first number is 2. Find the second number."
+      },
+      "model": {
+        "problem_id": "problem-sys-sum-diff-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "s", "value": 5 },
+          { "symbol": "x", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "parameters": [
+        {
+          "symbol": "s",
+          "label": { "ru": "Сумма чисел", "uk": "Сума чисел", "en": "Sum of the numbers" },
+          "min": "3",
+          "max": "10",
+          "step": "1"
+        },
+        {
+          "symbol": "x",
+          "label": { "ru": "Первое число", "uk": "Перше число", "en": "First number" },
+          "min": "1",
+          "max": "4",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "y": "3" },
+      "difficulty": 1,
+      "tags": ["system_of_equations", "sum_and_difference"]
+    },
+    {
+      "id": "problem.sys.diff.1",
+      "title": {
+        "ru": "Вычитаемое по разности",
+        "uk": "Від'ємник за різницею",
+        "en": "Subtrahend from the difference"
+      },
+      "statement": {
+        "ru": "Разность двух чисел равна 4, уменьшаемое равно 10. Найдите вычитаемое.",
+        "uk": "Різниця двох чисел дорівнює 4, зменшуване дорівнює 10. Знайдіть від'ємник.",
+        "en": "The difference of two numbers is 4 and the minuend is 10. Find the subtrahend."
+      },
+      "model": {
+        "problem_id": "problem-sys-diff-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x", "value": 10 },
+          { "symbol": "d", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "parameters": [
+        {
+          "symbol": "x",
+          "label": { "ru": "Уменьшаемое", "uk": "Зменшуване", "en": "Minuend" },
+          "min": "6",
+          "max": "12",
+          "step": "1"
+        },
+        {
+          "symbol": "d",
+          "label": { "ru": "Разность", "uk": "Різниця", "en": "Difference" },
+          "min": "1",
+          "max": "4",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "y": "6" },
+      "difficulty": 1,
+      "tags": ["system_of_equations", "sum_and_difference"]
+    }
+  ]
+}

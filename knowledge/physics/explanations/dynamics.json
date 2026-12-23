@@ -1,0 +1,192 @@
+{
+  "package_id": "physics.dynamics.explanations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "dynamics",
+  "source": "LUMEN physics wave 10 explanations",
+  "templates": [
+    {
+      "key": "physics.dynamics.newton_second_law_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Тело массой {m} разгоняется с ускорением {a}. Чтобы так ускорить массу, нужна сила — чем тяжелее тело и резче разгон, тем сила больше.", "uk": "Тіло масою {m} розганяється з прискоренням {a}. Щоб так прискорити масу, потрібна сила — чим важче тіло й різкіше розгін, тим сила більша.", "en": "A body of mass {m} accelerates at {a}. Making it accelerate that way needs a force — heavier and sharper means more force."},
+        "why": {"ru": "Второй закон Ньютона: ускорение прямо пропорционально силе и обратно пропорционально массе. Отсюда F = m·a.", "uk": "Другий закон Ньютона: прискорення прямо пропорційне силі й обернено пропорційне масі. Звідси F = m·a.", "en": "Newton's second law: acceleration is proportional to force and inversely proportional to mass. Hence F = m·a."}
+      },
+      "title": {"ru": "Второй закон Ньютона: сила", "uk": "Другий закон Ньютона: сила", "en": "Newton's second law: force"},
+      "short": {"ru": "Сила равна массе, умноженной на ускорение: F = m·a.", "uk": "Сила дорівнює масі, помноженій на прискорення: F = m·a.", "en": "Force is mass times acceleration: F = m·a."},
+      "detailed": {
+        "what": {"ru": "Находим силу по массе и ускорению: {result_symbol} = {m}·{a}.", "uk": "Знаходимо силу за масою й прискоренням: {result_symbol} = {m}·{a}.", "en": "Find the force from mass and acceleration: {result_symbol} = {m}·{a}."},
+        "why": {"ru": "По второму закону Ньютона равнодействующая сила равна произведению массы тела на его ускорение.", "uk": "За другим законом Ньютона рівнодійна сила дорівнює добутку маси тіла на його прискорення.", "en": "By Newton's second law the net force equals mass times acceleration."},
+        "formula": "F = m * a",
+        "substitution": "{m} * {a} = {result_value}",
+        "result": {"ru": "Сила равна {result_value} (в единицах СИ — Н).", "uk": "Сила дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, что говорит второй закон Ньютона.", "uk": "Розберемо, що каже другий закон Ньютона.", "en": "Let us see what Newton's second law says."},
+        "micro_steps": [
+          {"ru": "Без силы тело движется равномерно: ускорение нулевое.", "uk": "Без сили тіло рухається рівномірно: прискорення нульове.", "en": "Without force the body moves uniformly: acceleration is zero."},
+          {"ru": "Чем больше масса {m}, тем труднее её ускорить.", "uk": "Чим більша маса {m}, тим важче її прискорити.", "en": "The larger the mass {m}, the harder it is to accelerate."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.newton_second_law_acceleration",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "На тело массой {m} действует сила {F}. Оно разгоняется тем сильнее, чем больше сила и чем меньше масса.", "uk": "На тіло масою {m} діє сила {F}. Воно розганяється тим сильніше, чим більша сила й чим менша маса.", "en": "A force {F} acts on mass {m}. It accelerates more the larger the force and the smaller the mass."},
+        "why": {"ru": "Из F = m·a выражаем ускорение: a = F/m. Это тот же второй закон Ньютона, записанный относительно ускорения.", "uk": "З F = m·a виражаємо прискорення: a = F/m. Це той самий другий закон Ньютона, записаний щодо прискорення.", "en": "From F = m·a we get a = F/m. It is the same second law written for acceleration."}
+      },
+      "title": {"ru": "Второй закон Ньютона: ускорение", "uk": "Другий закон Ньютона: прискорення", "en": "Newton's second law: acceleration"},
+      "short": {"ru": "Ускорение равно силе, делённой на массу: a = F/m.", "uk": "Прискорення дорівнює силі, поділеній на масу: a = F/m.", "en": "Acceleration is force divided by mass: a = F/m."},
+      "detailed": {
+        "what": {"ru": "Находим ускорение по силе и массе: {result_symbol} = {F}/{m}.", "uk": "Знаходимо прискорення за силою й масою: {result_symbol} = {F}/{m}.", "en": "Find the acceleration from force and mass: {result_symbol} = {F}/{m}."},
+        "why": {"ru": "Одна и та же сила сильнее разгоняет лёгкое тело и слабее — тяжёлое: ускорение обратно пропорционально массе.", "uk": "Одна й та сама сила сильніше розганяє легке тіло й слабше — важке: прискорення обернено пропорційне масі.", "en": "The same force accelerates a light body more and a heavy one less: acceleration is inversely proportional to mass."},
+        "formula": "a = F / m",
+        "substitution": "{F} / {m} = {result_value}",
+        "result": {"ru": "Ускорение равно {result_value} (в единицах СИ — м/с²).", "uk": "Прискорення дорівнює {result_value} (в одиницях СІ — м/с²).", "en": "The acceleration is {result_value} (SI units — m/s²)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, как сила и масса определяют ускорение.", "uk": "Розберемо, як сила й маса визначають прискорення.", "en": "Let us see how force and mass set the acceleration."},
+        "micro_steps": [
+          {"ru": "Сила {F} — это причина изменения скорости.", "uk": "Сила {F} — це причина зміни швидкості.", "en": "Force {F} is the cause of velocity change."},
+          {"ru": "Масса {m} — мера инертности: она сопротивляется разгону.", "uk": "Маса {m} — міра інертності: вона опирається розгону.", "en": "Mass {m} is inertia: it resists acceleration."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.friction_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Тело прижато к поверхности с силой {N}, а коэффициент трения между ними {mu}. Трение тормозит тем сильнее, чем сильнее прижатие и шероховатее поверхности.", "uk": "Тіло притиснуте до поверхні з силою {N}, а коефіцієнт тертя між ними {mu}. Тертя гальмує тим сильніше, чим сильніше притискання й шорсткіші поверхні.", "en": "A body is pressed to a surface with force {N}, friction coefficient {mu}. Friction grows with pressure and roughness."},
+        "why": {"ru": "Закон Амонтона — Кулона: сила трения скольжения прямо пропорциональна силе нормальной реакции: F = μ·N.", "uk": "Закон Амонтона — Кулона: сила тертя ковзання прямо пропорційна силі нормальної реакції: F = μ·N.", "en": "Amontons–Coulomb law: sliding friction is proportional to the normal force: F = μ·N."}
+      },
+      "title": {"ru": "Сила трения скольжения", "uk": "Сила тертя ковзання", "en": "Sliding friction force"},
+      "short": {"ru": "Сила трения: F = μ·N.", "uk": "Сила тертя: F = μ·N.", "en": "Friction force: F = μ·N."},
+      "detailed": {
+        "what": {"ru": "Находим силу трения: {result_symbol} = {mu}·{N}.", "uk": "Знаходимо силу тертя: {result_symbol} = {mu}·{N}.", "en": "Find the friction force: {result_symbol} = {mu}·{N}."},
+        "why": {"ru": "Коэффициент трения μ показывает, какую долю от прижимающей силы составляет трение.", "uk": "Коефіцієнт тертя μ показує, яку частку від притискної сили становить тертя.", "en": "The friction coefficient μ shows what share of the normal force becomes friction."},
+        "formula": "F = mu * N",
+        "substitution": "{mu} * {N} = {result_value}",
+        "result": {"ru": "Сила трения равна {result_value} (в единицах СИ — Н).", "uk": "Сила тертя дорівнює {result_value} (в одиницях СІ — Н).", "en": "The friction force is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему трение зависит от N, а не от площади.", "uk": "Розберемо, чому тертя залежить від N, а не від площі.", "en": "Let us see why friction depends on N, not on area."},
+        "micro_steps": [
+          {"ru": "N — сила, с которой поверхность давит на тело.", "uk": "N — сила, з якою поверхня тисне на тіло.", "en": "N is the force with which the surface presses the body."},
+          {"ru": "μ — безразмерная характеристика пары поверхностей.", "uk": "μ — безрозмірна характеристика пари поверхонь.", "en": "μ is a dimensionless property of the pair of surfaces."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.normal_force_incline",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Тело лежит на наклонной плоскости под углом {alpha}°. Оно давит на плоскость не всем весом: часть веса уходит на скольжение вдоль склона.", "uk": "Тіло лежить на похилій площині під кутом {alpha}°. Воно тисне на площину не всією вагою: частина ваги йде на ковзання вздовж схилу.", "en": "A body rests on an incline at {alpha}°. It presses the plane with less than its full weight: part goes along the slope."},
+        "why": {"ru": "Вес m·g раскладывается на две перпендикулярные составляющие: вдоль склона m·g·sin α и поперёк m·g·cos α. Реакция опоры уравновешивает вторую: N = m·g·cos α.", "uk": "Вага m·g розкладається на дві перпендикулярні складові: вздовж схилу m·g·sin α і поперек m·g·cos α. Реакція опори зрівноважує другу: N = m·g·cos α.", "en": "Weight m·g splits into two perpendicular parts: along the slope m·g·sin α and across it m·g·cos α. The normal reaction balances the second: N = m·g·cos α."}
+      },
+      "title": {"ru": "Сила нормальной реакции на наклонной плоскости", "uk": "Сила нормальної реакції на похилій площині", "en": "Normal force on an incline"},
+      "short": {"ru": "Реакция опоры: N = m·g·cos α.", "uk": "Реакція опори: N = m·g·cos α.", "en": "Normal force: N = m·g·cos α."},
+      "detailed": {
+        "what": {"ru": "Находим силу нормальной реакции: {result_symbol} = {m}·{g}·cos {alpha}°.", "uk": "Знаходимо силу нормальної реакції: {result_symbol} = {m}·{g}·cos {alpha}°.", "en": "Find the normal force: {result_symbol} = {m}·{g}·cos {alpha}°."},
+        "why": {"ru": "Поперёк наклонной плоскости тело не движется, поэтому реакция N уравновешивает составляющую веса m·g·cos α.", "uk": "Поперек похилої площини тіло не рухається, тому реакція N зрівноважує складову ваги m·g·cos α.", "en": "Across the incline the body does not move, so N balances the weight component m·g·cos α."},
+        "formula": "N = m * g * cosd(alpha)",
+        "substitution": "{m} * {g} * cosd({alpha}) = {result_value}",
+        "result": {"ru": "Сила реакции равна {result_value} (в единицах СИ — Н).", "uk": "Сила реакції дорівнює {result_value} (в одиницях СІ — Н).", "en": "The normal force is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему на склоне реакция опоры меньше веса.", "uk": "Розберемо, чому на схилі реакція опори менша за вагу.", "en": "Let us see why the normal force on a slope is less than the weight."},
+        "micro_steps": [
+          {"ru": "Вес направлен вертикально вниз и равен m·g.", "uk": "Вага спрямована вертикально вниз і дорівнює m·g.", "en": "Weight points straight down and equals m·g."},
+          {"ru": "На склоне под углом α перпендикулярная составляющая равна m·g·cos α.", "uk": "На схилі під кутом α перпендикулярна складова дорівнює m·g·cos α.", "en": "On a slope of angle α the perpendicular part is m·g·cos α."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.centripetal_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Тело массой {m} движется по окружности радиуса {R} со скоростью {v}. Чтобы его не унесло по касательной, нужна сила, направленная к центру.", "uk": "Тіло масою {m} рухається по колу радіуса {R} зі швидкістю {v}. Щоб його не понесло по дотичній, потрібна сила, спрямована до центра.", "en": "A body of mass {m} moves on a circle of radius {R} at speed {v}. To keep it from flying off tangentially, a centre-pointing force is needed."},
+        "why": {"ru": "По второму закону Ньютона F = m·a, а центростремительное ускорение a = v²/R. Значит, F = m·v²/R.", "uk": "За другим законом Ньютона F = m·a, а доцентрове прискорення a = v²/R. Отже, F = m·v²/R.", "en": "By Newton's second law F = m·a, and centripetal acceleration a = v²/R. So F = m·v²/R."}
+      },
+      "title": {"ru": "Центростремительная сила", "uk": "Доцентрова сила", "en": "Centripetal force"},
+      "short": {"ru": "Сила к центру: F = m·v²/R.", "uk": "Сила до центра: F = m·v²/R.", "en": "Centre-pointing force: F = m·v²/R."},
+      "detailed": {
+        "what": {"ru": "Находим центростремительную силу: {result_symbol} = {m}·{v}²/{R}.", "uk": "Знаходимо доцентрову силу: {result_symbol} = {m}·{v}²/{R}.", "en": "Find the centripetal force: {result_symbol} = {m}·{v}²/{R}."},
+        "why": {"ru": "Сила равна массе на центростремительное ускорение v²/R.", "uk": "Сила дорівнює масі на доцентрове прискорення v²/R.", "en": "Force is mass times centripetal acceleration v²/R."},
+        "formula": "F = m * v ^ 2 / R",
+        "substitution": "{m} * {v} ^ 2 / {R} = {result_value}",
+        "result": {"ru": "Сила равна {result_value} (в единицах СИ — Н).", "uk": "Сила дорівнює {result_value} (в одиницях СІ — Н).", "en": "The force is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, откуда берётся центростремительная сила.", "uk": "Розберемо, звідки береться доцентрова сила.", "en": "Let us see where the centripetal force comes from."},
+        "micro_steps": [
+          {"ru": "Тело поворачивает, значит его ускорение направлено к центру.", "uk": "Тіло повертає, отже його прискорення спрямоване до центра.", "en": "The body turns, so its acceleration points to the centre."},
+          {"ru": "Ускорение равно v²/R, массу умножаем по второму закону Ньютона.", "uk": "Прискорення дорівнює v²/R, масу множимо за другим законом Ньютона.", "en": "Acceleration is v²/R, multiply by mass per Newton's second law."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.impulse_of_force",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Сила {F} действует на тело в течение времени {dt}. Чем дольше действует сила, тем больше она меняет импульс тела.", "uk": "Сила {F} діє на тіло протягом часу {dt}. Чим довше діє сила, тим більше вона змінює імпульс тіла.", "en": "A force {F} acts on a body for time {dt}. The longer it acts, the more it changes the body's momentum."},
+        "why": {"ru": "По второму закону Ньютона F = m·a = m·Δv/Δt, значит F·Δt = m·Δv = Δp. Импульс силы равен изменению импульса тела.", "uk": "За другим законом Ньютона F = m·a = m·Δv/Δt, отже F·Δt = m·Δv = Δp. Імпульс сили дорівнює зміні імпульсу тіла.", "en": "By Newton's second law F = m·a = m·Δv/Δt, so F·Δt = m·Δv = Δp. Impulse of force equals change of momentum."}
+      },
+      "title": {"ru": "Импульс силы", "uk": "Імпульс сили", "en": "Impulse of force"},
+      "short": {"ru": "Импульс силы: Δp = F·Δt.", "uk": "Імпульс сили: Δp = F·Δt.", "en": "Impulse of force: Δp = F·Δt."},
+      "detailed": {
+        "what": {"ru": "Находим импульс силы: {result_symbol} = {F}·{dt}.", "uk": "Знаходимо імпульс сили: {result_symbol} = {F}·{dt}.", "en": "Find the impulse of force: {result_symbol} = {F}·{dt}."},
+        "why": {"ru": "Импульс силы — произведение силы на время её действия; он равен изменению импульса тела.", "uk": "Імпульс сили — добуток сили на час її дії; він дорівнює зміні імпульсу тіла.", "en": "Impulse of force is force times its duration; it equals the change in momentum."},
+        "formula": "dp = F * dt",
+        "substitution": "{F} * {dt} = {result_value}",
+        "result": {"ru": "Импульс силы равен {result_value} (в единицах СИ — кг·м/с).", "uk": "Імпульс сили дорівнює {result_value} (в одиницях СІ — кг·м/с).", "en": "The impulse of force is {result_value} (SI units — kg·m/s)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, зачем нужен импульс силы.", "uk": "Розберемо, навіщо потрібен імпульс сили.", "en": "Let us see why impulse of force matters."},
+        "micro_steps": [
+          {"ru": "Одна и та же сила за разное время даёт разный импульс.", "uk": "Одна й та сама сила за різний час дає різний імпульс.", "en": "The same force over different time gives different impulse."},
+          {"ru": "Длинный тормозной путь мягче: время действия силы больше.", "uk": "Довгий гальмівний шлях м'якший: час дії сили більший.", "en": "A longer stopping time feels gentler: the force acts longer."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.dynamics.weight_with_acceleration",
+      "domain": "physics",
+      "topic": "dynamics",
+      "angles": {
+        "plain": {"ru": "Тело массой {m} находится в лифте, который движется с проекцией ускорения {ay} вверх. Вес — это сила, с которой тело давит на опору: при разгоне вверх он больше, при разгоне вниз — меньше.", "uk": "Тіло масою {m} перебуває в ліфті, який рухається з проєкцією прискорення {ay} вгору. Вага — це сила, з якою тіло тисне на опору: при розгоні вгору вона більша, при розгоні вниз — менша.", "en": "A body of mass {m} rides a lift whose upward acceleration projection is {ay}. Weight is the force on the support: bigger when accelerating up, smaller when accelerating down."},
+        "why": {"ru": "По второму закону Ньютона N − m·g = m·ay, значит вес P = N = m·(g + ay). При ay > 0 вес растёт (перегрузка), при ay < 0 — падает.", "uk": "За другим законом Ньютона N − m·g = m·ay, отже вага P = N = m·(g + ay). При ay > 0 вага зростає (перевантаження), при ay < 0 — падає.", "en": "By Newton's second law N − m·g = m·ay, so weight P = N = m·(g + ay). For ay > 0 weight grows, for ay < 0 it drops."}
+      },
+      "title": {"ru": "Вес тела с вертикальным ускорением", "uk": "Вага тіла з вертикальним прискоренням", "en": "Weight with vertical acceleration"},
+      "short": {"ru": "Вес в лифте: P = m·(g + ay).", "uk": "Вага в ліфті: P = m·(g + ay).", "en": "Weight in a lift: P = m·(g + ay)."},
+      "detailed": {
+        "what": {"ru": "Находим вес тела: {result_symbol} = {m}·({g} + {ay}).", "uk": "Знаходимо вагу тіла: {result_symbol} = {m}·({g} + {ay}).", "en": "Find the body's weight: {result_symbol} = {m}·({g} + {ay})."},
+        "why": {"ru": "Опори надо сообщить телу ускорение ay, поэтому к силе тяжести добавляется m·ay; вес равен реакции опоры.", "uk": "Опорі треба надати тілу прискорення ay, тому до сили тяжіння додається m·ay; вага дорівнює реакції опори.", "en": "The support must give the body acceleration ay, so m·ay adds to gravity; weight equals the normal reaction."},
+        "formula": "P = m * (g + ay)",
+        "substitution": "{m} * ({g} + {ay}) = {result_value}",
+        "result": {"ru": "Вес тела равен {result_value} (в единицах СИ — Н).", "uk": "Вага тіла дорівнює {result_value} (в одиницях СІ — Н).", "en": "The weight is {result_value} (SI units — N)."}
+      },
+      "deep": {
+        "intro": {"ru": "Разберём, почему в лифте вес меняется.", "uk": "Розберемо, чому в ліфті вага змінюється.", "en": "Let us see why weight changes in a lift."},
+        "micro_steps": [
+          {"ru": "В покое вес равен m·g — это ay = 0.", "uk": "У спокої вага дорівнює m·g — це ay = 0.", "en": "At rest weight is m·g — that is ay = 0."},
+          {"ru": "Лифт разгоняется вверх (ay > 0) — пол давит сильнее; вниз (ay < 0) — слабее.", "uk": "Ліфт розганяється вгору (ay > 0) — підлога тисне сильніше; вниз (ay < 0) — слабше.", "en": "Lift accelerates up (ay > 0) — floor pushes harder; down (ay < 0) — weaker."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "package_id": "mathematics.equations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "equations",
+  "source": "LUMEN mathematics wave 4",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.equations.quadratic_root_larger",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "equations",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Больший корень квадратного уравнения",
+      "description": "При a > 0 больший корень квадратного уравнения a*x^2 + b*x + c = 0 равен (-b + sqrt(b^2 - 4*a*c)) / (2*a).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Старший коэффициент уравнения (a > 0)"},
+        {"symbol": "b", "type": "scalar", "description": "Второй коэффициент уравнения"},
+        {"symbol": "c", "type": "scalar", "description": "Свободный член уравнения"}
+      ],
+      "outputs": [
+        {"symbol": "x1", "type": "scalar", "description": "Больший корень квадратного уравнения"}
+      ],
+      "expression": "x1 = (-b + sqrt(b ^ 2 - 4 * a * c)) / (2 * a)",
+      "preconditions": ["a > 0", "b ^ 2 - 4 * a * c >= 0"],
+      "constraints": ["a > 0", "x1 != 0"],
+      "inverse_forms": [
+        "a = -(b * x1 + c) / x1 ^ 2",
+        "b = -(a * x1 ^ 2 + c) / x1",
+        "c = -(a * x1 ^ 2 + b * x1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.equations.quadratic_root_larger",
+      "explanation_data": {"rule": "x1 = (-b + sqrt(b ^ 2 - 4 * a * c)) / (2 * a)"},
+      "golden_examples": [
+        {"name": "a = 1, b = -5, c = 6", "inputs": {"a": 1, "b": -5, "c": 6}, "expected": {"x1": 3}},
+        {"name": "a = 2, b = -7, c = 3", "inputs": {"a": 2, "b": -7, "c": 3}, "expected": {"x1": 3}},
+        {"name": "a = 1, b = 1, c = -6", "inputs": {"a": 1, "b": 1, "c": -6}, "expected": {"x1": 2}},
+        {"name": "a = 3, b = -10, c = 8", "inputs": {"a": 3, "b": -10, "c": 8}, "expected": {"x1": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.equations.quadratic_root_smaller",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "equations",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Меньший корень квадратного уравнения",
+      "description": "При a > 0 меньший корень квадратного уравнения a*x^2 + b*x + c = 0 равен (-b - sqrt(b^2 - 4*a*c)) / (2*a).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Старший коэффициент уравнения (a > 0)"},
+        {"symbol": "b", "type": "scalar", "description": "Второй коэффициент уравнения"},
+        {"symbol": "c", "type": "scalar", "description": "Свободный член уравнения"}
+      ],
+      "outputs": [
+        {"symbol": "x2", "type": "scalar", "description": "Меньший корень квадратного уравнения"}
+      ],
+      "expression": "x2 = (-b - sqrt(b ^ 2 - 4 * a * c)) / (2 * a)",
+      "preconditions": ["a > 0", "b ^ 2 - 4 * a * c >= 0"],
+      "constraints": ["a > 0", "x2 != 0"],
+      "inverse_forms": [
+        "a = -(b * x2 + c) / x2 ^ 2",
+        "b = -(a * x2 ^ 2 + c) / x2",
+        "c = -(a * x2 ^ 2 + b * x2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.equations.quadratic_root_smaller",
+      "explanation_data": {"rule": "x2 = (-b - sqrt(b ^ 2 - 4 * a * c)) / (2 * a)"},
+      "golden_examples": [
+        {"name": "a = 1, b = -5, c = 6", "inputs": {"a": 1, "b": -5, "c": 6}, "expected": {"x2": 2}},
+        {"name": "a = 2, b = -7, c = 3", "inputs": {"a": 2, "b": -7, "c": 3}, "expected": {"x2": "1/2"}},
+        {"name": "a = 1, b = 1, c = -6", "inputs": {"a": 1, "b": 1, "c": -6}, "expected": {"x2": -3}},
+        {"name": "a = 1, b = 13, c = 42", "inputs": {"a": 1, "b": 13, "c": 42}, "expected": {"x2": -7}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.equations.quadratic_double_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "equations",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Двойной корень квадратного уравнения",
+      "description": "Если дискриминант равен нулю (b^2 - 4*a*c = 0), уравнение имеет единственный двойной корень x = -b / (2*a).",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Старший коэффициент уравнения (a > 0)"},
+        {"symbol": "b", "type": "scalar", "description": "Второй коэффициент уравнения"},
+        {"symbol": "c", "type": "scalar", "description": "Свободный член уравнения"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Двойной корень уравнения"}
+      ],
+      "expression": "x = -b / (2 * a)",
+      "preconditions": ["a > 0", "b ^ 2 - 4 * a * c >= 0", "b ^ 2 - 4 * a * c <= 0"],
+      "constraints": ["a > 0", "x != 0"],
+      "inverse_forms": [
+        "a = -b / (2 * x)",
+        "b = -2 * a * x",
+        "c = a * x ^ 2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.equations.quadratic_double_root",
+      "explanation_data": {"rule": "x = -b / (2 * a)"},
+      "golden_examples": [
+        {"name": "a = 1, b = -4, c = 4", "inputs": {"a": 1, "b": -4, "c": 4}, "expected": {"x": 2}},
+        {"name": "a = 4, b = -8, c = 4", "inputs": {"a": 4, "b": -8, "c": 4}, "expected": {"x": 1}},
+        {"name": "a = 9, b = 12, c = 4", "inputs": {"a": 9, "b": 12, "c": 4}, "expected": {"x": "-2/3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.equations.exponential_equation_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "equations",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Корень показательного уравнения a^x = q",
+      "description": "Корень уравнения a^x = q при a > 0, a != 1, q > 0 равен x = log_a(q) = log(q, a). Символ q выбран вместо b, чтобы не пересекаться с коэффициентами квадратного уравнения.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание степени (a > 0, a != 1)"},
+        {"symbol": "q", "type": "scalar", "description": "Правая часть уравнения (q > 0)"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Показатель степени"}
+      ],
+      "expression": "x = log(q, a)",
+      "preconditions": ["a > 0", "a != 1", "q > 0"],
+      "constraints": ["a > 0", "a != 1", "x != 0"],
+      "inverse_forms": [
+        "a = q ^ (1 / x)",
+        "q = a ^ x"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.equations.exponential_equation_root",
+      "explanation_data": {"rule": "x = log(q, a)"},
+      "golden_examples": [
+        {"name": "a = 2, q = 8", "inputs": {"a": 2, "q": 8}, "expected": {"x": 3}},
+        {"name": "a = 3, q = 81", "inputs": {"a": 3, "q": 81}, "expected": {"x": 4}},
+        {"name": "a = 5, q = 25", "inputs": {"a": 5, "q": 25}, "expected": {"x": 2}},
+        {"name": "a = 2, q = 16", "inputs": {"a": 2, "q": 16}, "expected": {"x": 4}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.equations.logarithmic_equation_root",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "equations",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Корень логарифмического уравнения log_a(x) = y",
+      "description": "Корень уравнения log_a(x) = y при a > 0, a != 1 равен x = a^y.",
+      "inputs": [
+        {"symbol": "a", "type": "scalar", "description": "Основание логарифма (a > 0, a != 1)"},
+        {"symbol": "y", "type": "scalar", "description": "Значение логарифма"}
+      ],
+      "outputs": [
+        {"symbol": "x", "type": "scalar", "description": "Число под знаком логарифма"}
+      ],
+      "expression": "x = a ^ y",
+      "preconditions": ["a > 0", "a != 1"],
+      "constraints": ["a > 0", "a != 1", "y != 0", "x > 0"],
+      "inverse_forms": [
+        "a = x ^ (1 / y)",
+        "y = log(x, a)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.equations.logarithmic_equation_root",
+      "explanation_data": {"rule": "x = a ^ y"},
+      "golden_examples": [
+        {"name": "a = 2, y = 3", "inputs": {"a": 2, "y": 3}, "expected": {"x": 8}},
+        {"name": "a = 10, y = 2", "inputs": {"a": 10, "y": 2}, "expected": {"x": 100}},
+        {"name": "a = 3, y = 2", "inputs": {"a": 3, "y": 2}, "expected": {"x": 9}},
+        {"name": "a = 2, y = -1", "inputs": {"a": 2, "y": -1}, "expected": {"x": "1/2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 4",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "package_id": "physics.dynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "dynamics",
+  "source": "LUMEN physics wave 10",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.dynamics.newton_second_law_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Второй закон Ньютона: сила",
+      "description": "Равнодействующая сила равна произведению массы на ускорение: F = m·a.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила"}
+      ],
+      "expression": "F = m * a",
+      "preconditions": ["m > 0", "a > 0"],
+      "constraints": ["m != 0", "a != 0"],
+      "inverse_forms": ["m = F / a", "a = F / m"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.newton_second_law_force",
+      "explanation_data": {"formula": "F = m * a"},
+      "golden_examples": [
+        {"name": "m = 2 кг, a = 3 м/с²", "inputs": {"m": 2, "a": 3}, "expected": {"F": 6}},
+        {"name": "m = 5 кг, a = 2 м/с²", "inputs": {"m": 5, "a": 2}, "expected": {"F": 10}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.newton_second_law_acceleration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Второй закон Ньютона: ускорение",
+      "description": "Ускорение равно силе, делённой на массу: a = F/m.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"}
+      ],
+      "outputs": [
+        {"symbol": "a", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение"}
+      ],
+      "expression": "a = F / m",
+      "preconditions": ["F > 0", "m > 0"],
+      "constraints": ["m != 0", "a != 0"],
+      "inverse_forms": ["F = m * a", "m = F / a"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.newton_second_law_acceleration",
+      "explanation_data": {"formula": "a = F / m"},
+      "golden_examples": [
+        {"name": "F = 10 Н, m = 2 кг", "inputs": {"F": 10, "m": 2}, "expected": {"a": 5}},
+        {"name": "F = 6 Н, m = 3 кг", "inputs": {"F": 6, "m": 3}, "expected": {"a": 2}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.friction_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила трения скольжения",
+      "description": "Сила трения скольжения: F = μ·N.",
+      "inputs": [
+        {"symbol": "mu", "type": "scalar", "dimension": "1", "description": "Коэффициент трения"},
+        {"symbol": "N", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила нормальной реакции"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила трения"}
+      ],
+      "expression": "F = mu * N",
+      "preconditions": ["mu > 0", "N > 0"],
+      "constraints": ["N != 0", "mu != 0"],
+      "inverse_forms": ["mu = F / N", "N = F / mu"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.friction_force",
+      "explanation_data": {"formula": "F = mu * N"},
+      "golden_examples": [
+        {"name": "μ = 0.2, N = 50 Н", "inputs": {"mu": 0.2, "N": 50}, "expected": {"F": 10}},
+        {"name": "μ = 0.5, N = 40 Н", "inputs": {"mu": 0.5, "N": 40}, "expected": {"F": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.normal_force_incline",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Сила нормальной реакции на наклонной плоскости",
+      "description": "На наклонной плоскости под углом α сила реакции опоры: N = m·g·cos α.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "alpha", "type": "scalar", "dimension": "1", "description": "Угол наклона, градусы"}
+      ],
+      "outputs": [
+        {"symbol": "N", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила нормальной реакции"}
+      ],
+      "expression": "N = m * g * cosd(alpha)",
+      "preconditions": ["m > 0", "g > 0", "alpha > 0", "alpha < 90"],
+      "constraints": ["g != 0", "m != 0", "alpha != 90"],
+      "inverse_forms": ["m = N / (g * cosd(alpha))", "g = N / (m * cosd(alpha))", "alpha = acosd(N / (m * g))"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.normal_force_incline",
+      "explanation_data": {"formula": "N = m * g * cosd(alpha)"},
+      "golden_examples": [
+        {"name": "m = 2 кг, g = 10, α = 60°", "inputs": {"m": 2, "g": 10, "alpha": 60}, "expected": {"N": 10}},
+        {"name": "m = 4 кг, g = 10, α = 60°", "inputs": {"m": 4, "g": 10, "alpha": 60}, "expected": {"N": 20}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.centripetal_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Центростремительная сила",
+      "description": "Сила, удерживающая тело на окружности: F = m·v²/R.",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Скорость"},
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Центростремительная сила"}
+      ],
+      "expression": "F = m * v ^ 2 / R",
+      "preconditions": ["m > 0", "v > 0", "R > 0"],
+      "constraints": ["R != 0", "v != 0", "F != 0"],
+      "inverse_forms": ["m = F * R / v ^ 2", "v = sqrt(F * R / m)", "R = m * v ^ 2 / F"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.centripetal_force",
+      "explanation_data": {"formula": "F = m * v ^ 2 / R"},
+      "golden_examples": [
+        {"name": "m = 2 кг, v = 10 м/с, R = 5 м", "inputs": {"m": 2, "v": 10, "R": 5}, "expected": {"F": 40}},
+        {"name": "m = 1 кг, v = 6 м/с, R = 4 м", "inputs": {"m": 1, "v": 6, "R": 4}, "expected": {"F": 9}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.impulse_of_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Импульс силы",
+      "description": "Изменение импульса тела равно импульсу силы: Δp = F·Δt.",
+      "inputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила"},
+        {"symbol": "dt", "type": "scalar", "dimension": "time", "description": "Время действия"}
+      ],
+      "outputs": [
+        {"symbol": "dp", "type": "scalar", "dimension": "mass*length/time", "description": "Импульс силы"}
+      ],
+      "expression": "dp = F * dt",
+      "preconditions": ["F > 0", "dt > 0"],
+      "constraints": ["dt != 0", "F != 0"],
+      "inverse_forms": ["F = dp / dt", "dt = dp / F"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.impulse_of_force",
+      "explanation_data": {"formula": "dp = F * dt"},
+      "golden_examples": [
+        {"name": "F = 10 Н, Δt = 2 с", "inputs": {"F": 10, "dt": 2}, "expected": {"dp": 20}},
+        {"name": "F = 6 Н, Δt = 0.5 с", "inputs": {"F": 6, "dt": 0.5}, "expected": {"dp": 3}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.dynamics.weight_with_acceleration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "dynamics",
+      "level": ["school"],
+      "kind": "derive",
+      "name": "Вес тела с вертикальным ускорением",
+      "description": "Вес тела в лифте: P = m·(g + ay), где ay — проекция ускорения вверх (ay > 0 — разгон вверх, ay < 0 — вниз).",
+      "inputs": [
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "ay", "type": "scalar", "dimension": "length/time^2", "description": "Проекция ускорения вверх"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length/time^2", "description": "Вес тела"}
+      ],
+      "expression": "P = m * (g + ay)",
+      "preconditions": ["m > 0", "g > 0", "g + ay > 0"],
+      "constraints": ["m != 0", "g + ay != 0"],
+      "inverse_forms": ["m = P / (g + ay)", "g = P / m - ay", "ay = P / m - g"],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.dynamics.weight_with_acceleration",
+      "explanation_data": {"formula": "P = m * (g + ay)"},
+      "golden_examples": [
+        {"name": "m = 60 кг, g = 10, ay = 2 (лифт разгоняется вверх)", "inputs": {"m": 60, "g": 10, "ay": 2}, "expected": {"P": 720}},
+        {"name": "m = 60 кг, g = 10, ay = −2 (лифт разгоняется вниз)", "inputs": {"m": 60, "g": 10, "ay": -2}, "expected": {"P": 480}},
+        {"name": "m = 70 кг, g = 9.8, ay = 0", "inputs": {"m": 70, "g": 9.8, "ay": 0}, "expected": {"P": 686}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 10",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

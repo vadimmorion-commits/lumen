@@ -1,0 +1,338 @@
+{
+  "package_id": "mathematics.concepts.wave4",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 4",
+  "concepts": [
+    {
+      "id": "mathematics.concept.quadratic_formula_roots",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Корни квадратного уравнения по формуле",
+        "uk": "Корені квадратного рівняння за формулою",
+        "en": "Roots of a quadratic equation by formula"
+      },
+      "definition": {
+        "ru": "Корни уравнения ax² + bx + c = 0 находят по формуле x = (−b ± √D) / (2a), где D = b² − 4ac. Если D > 0, корней два; если D = 0, корень один (двойной) x = −b / (2a); если D < 0, действительных корней нет.",
+        "uk": "Корені рівняння ax² + bx + c = 0 знаходять за формулою x = (−b ± √D) / (2a), де D = b² − 4ac. Якщо D > 0, коренів два; якщо D = 0, корінь один (подвійний) x = −b / (2a); якщо D < 0, дійсних коренів немає.",
+        "en": "The roots of ax² + bx + c = 0 are x = (−b ± √D) / (2a), where D = b² − 4ac. If D > 0 there are two roots; if D = 0 there is one double root x = −b / (2a); if D < 0 there are no real roots."
+      },
+      "examples": [
+        {
+          "ru": "x² − 5x + 6 = 0: D = 1, x₁ = 3, x₂ = 2. Уравнение x² − 4x + 4 = 0: D = 0, x = 2.",
+          "uk": "x² − 5x + 6 = 0: D = 1, x₁ = 3, x₂ = 2. Рівняння x² − 4x + 4 = 0: D = 0, x = 2.",
+          "en": "x² − 5x + 6 = 0: D = 1, x₁ = 3, x₂ = 2. Equation x² − 4x + 4 = 0: D = 0, x = 2."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.quadratic_equation",
+        "mathematics.concept.roots",
+        "mathematics.concept.powers"
+      ],
+      "related": [
+        "mathematics.concept.quadratic_function",
+        "mathematics.concept.linear_system"
+      ],
+      "rule_ids": [
+        "mathematics.equations.quadratic_root_larger",
+        "mathematics.equations.quadratic_root_smaller",
+        "mathematics.equations.quadratic_double_root"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Дискриминант показывает, сколько корней: больше нуля — два, равен нулю — один, меньше нуля — ни одного.",
+          "uk": "Дискримінант показує, скільки коренів: більше нуля — два, дорівнює нулю — один, менше нуля — жодного.",
+          "en": "The discriminant tells how many roots there are: positive — two, zero — one, negative — none."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.exponential_equation",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Показательное уравнение",
+        "uk": "Показникове рівняння",
+        "en": "Exponential equation"
+      },
+      "definition": {
+        "ru": "Уравнение aˣ = q с основанием a > 0, a ≠ 1 и правой частью q > 0 решают логарифмированием: x = logₐ q. Буква q используется вместо b, чтобы не путать правую часть с коэффициентом квадратного уравнения.",
+        "uk": "Рівняння aˣ = q з основою a > 0, a ≠ 1 і правою частиною q > 0 розв'язують логарифмуванням: x = logₐ q. Літера q використовується замість b, щоб не плутати праву частину з коефіцієнтом квадратного рівняння.",
+        "en": "The equation aˣ = q with base a > 0, a ≠ 1 and right-hand side q > 0 is solved by taking logarithms: x = logₐ q. The letter q is used instead of b to avoid confusion with the quadratic coefficient."
+      },
+      "examples": [
+        {
+          "ru": "2ˣ = 8 ⇒ x = log₂ 8 = 3; 3ˣ = 81 ⇒ x = 4.",
+          "uk": "2ˣ = 8 ⇒ x = log₂ 8 = 3; 3ˣ = 81 ⇒ x = 4.",
+          "en": "2ˣ = 8 ⇒ x = log₂ 8 = 3; 3ˣ = 81 ⇒ x = 4."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.powers",
+        "mathematics.concept.powers_and_roots"
+      ],
+      "related": [
+        "mathematics.concept.logarithmic_equation"
+      ],
+      "rule_ids": [
+        "mathematics.equations.exponential_equation_root"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Вопрос «в какую степень возвести a, чтобы получить q?» — это и есть логарифм x = logₐ q.",
+          "uk": "Питання «у який степінь піднести a, щоб отримати q?» — це і є логарифм x = logₐ q.",
+          "en": "The question 'to what power must a be raised to get q?' is exactly the logarithm x = logₐ q."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.logarithmic_equation",
+      "domain": "mathematics",
+      "topic": "equations",
+      "title": {
+        "ru": "Логарифмическое уравнение",
+        "uk": "Логарифмічне рівняння",
+        "en": "Logarithmic equation"
+      },
+      "definition": {
+        "ru": "Уравнение logₐ x = y при a > 0, a ≠ 1 равносильно показательному x = aʸ: логарифм — это показатель степени, поэтому неизвестное находится возведением основания в степень.",
+        "uk": "Рівняння logₐ x = y при a > 0, a ≠ 1 рівносильне показниковому x = aʸ: логарифм — це показник степеня, тому невідоме знаходиться піднесенням основи до степеня.",
+        "en": "The equation logₐ x = y with a > 0, a ≠ 1 is equivalent to the exponential x = aʸ: a logarithm is an exponent, so the unknown is found by raising the base to that power."
+      },
+      "examples": [
+        {
+          "ru": "log₂ x = 3 ⇒ x = 2³ = 8; lg x = 2 ⇒ x = 10² = 100.",
+          "uk": "log₂ x = 3 ⇒ x = 2³ = 8; lg x = 2 ⇒ x = 10² = 100.",
+          "en": "log₂ x = 3 ⇒ x = 2³ = 8; lg x = 2 ⇒ x = 10² = 100."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.exponential_equation",
+        "mathematics.concept.powers"
+      ],
+      "related": [
+        "mathematics.concept.exponential_equation"
+      ],
+      "rule_ids": [
+        "mathematics.equations.logarithmic_equation_root"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Определение логарифма сразу даёт ответ: если logₐ x = y, то x = aʸ.",
+          "uk": "Означення логарифма одразу дає відповідь: якщо logₐ x = y, то x = aʸ.",
+          "en": "The definition of a logarithm gives the answer at once: if logₐ x = y then x = aʸ."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.cramer_rule",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Правило Крамера",
+        "uk": "Правило Крамера",
+        "en": "Cramer's rule"
+      },
+      "definition": {
+        "ru": "Систему a₁x + b₁y = c₁, a₂x + b₂y = c₂ решают через определитель D = a₁b₂ − a₂b₁: если D ≠ 0, то x = (c₁b₂ − c₂b₁) / D, y = (a₁c₂ − a₂c₁) / D. Те же символы a₁, b₁, c₁ работают в моделях и правилах LUMEN.",
+        "uk": "Систему a₁x + b₁y = c₁, a₂x + b₂y = c₂ розв'язують через визначник D = a₁b₂ − a₂b₁: якщо D ≠ 0, то x = (c₁b₂ − c₂b₁) / D, y = (a₁c₂ − a₂c₁) / D. Ті самі символи a₁, b₁, c₁ працюють у моделях і правилах LUMEN.",
+        "en": "The system a₁x + b₁y = c₁, a₂x + b₂y = c₂ is solved via the determinant D = a₁b₂ − a₂b₁: if D ≠ 0, then x = (c₁b₂ − c₂b₁) / D, y = (a₁c₂ − a₂c₁) / D. The same symbols a₁, b₁, c₁ are used in LUMEN models and rules."
+      },
+      "examples": [
+        {
+          "ru": "x + y = 5, 2x − y = 1: D = −3, x = (−5 − 1)/(−3) = 2, y = (1 − 10)/(−3) = 3.",
+          "uk": "x + y = 5, 2x − y = 1: D = −3, x = (−5 − 1)/(−3) = 2, y = (1 − 10)/(−3) = 3.",
+          "en": "x + y = 5, 2x − y = 1: D = −3, x = (−5 − 1)/(−3) = 2, y = (1 − 10)/(−3) = 3."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.linear_system",
+        "mathematics.concept.linear_equation"
+      ],
+      "related": [
+        "mathematics.concept.system_sum_and_difference",
+        "mathematics.concept.quadratic_formula_roots"
+      ],
+      "rule_ids": [
+        "mathematics.systems.cramer_determinant",
+        "mathematics.systems.cramer_x",
+        "mathematics.systems.cramer_y"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Сначала считаем определитель D, затем подставляем столбец свободных членов вместо столбца x или y и делим на D.",
+          "uk": "Спочатку рахуємо визначник D, потім підставляємо стовпець вільних членів замість стовпця x або y і ділимо на D.",
+          "en": "First compute the determinant D, then replace the x or y column by the constants column and divide by D."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.system_sum_and_difference",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Второе число по сумме и разности",
+        "uk": "Друге число за сумою та різницею",
+        "en": "Second number from sum and difference"
+      },
+      "definition": {
+        "ru": "Если известна сумма s = x + y и одно число x, то второе y = s − x; если известна разность d = x − y (x — уменьшаемое) и x, то y = x − d. Это простейшие системы, которые решаются в одно действие.",
+        "uk": "Якщо відома сума s = x + y і одне число x, то друге y = s − x; якщо відома різниця d = x − y (x — зменшуване) і x, то y = x − d. Це найпростіші системи, що розв'язуються в одну дію.",
+        "en": "If the sum s = x + y and one number x are known, the other is y = s − x; if the difference d = x − y (x is the minuend) and x are known, then y = x − d. These are the simplest systems, solved in one step."
+      },
+      "examples": [
+        {
+          "ru": "s = 5, x = 2 ⇒ y = 3; d = 4, x = 10 ⇒ y = 6.",
+          "uk": "s = 5, x = 2 ⇒ y = 3; d = 4, x = 10 ⇒ y = 6.",
+          "en": "s = 5, x = 2 ⇒ y = 3; d = 4, x = 10 ⇒ y = 6."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.linear_system",
+        "mathematics.concept.subtraction"
+      ],
+      "related": [
+        "mathematics.concept.cramer_rule",
+        "mathematics.concept.addition"
+      ],
+      "rule_ids": [
+        "mathematics.systems.second_variable_from_sum",
+        "mathematics.systems.second_variable_from_difference"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Сумма — вычитаем известное число, разность — вычитаем разность из уменьшаемого. Знак не теряется: s − x и x − d.",
+          "uk": "Сума — віднімаємо відоме число; різниця — віднімаємо різницю від зменшуваного. Знак не губиться: s − x і x − d.",
+          "en": "Sum — subtract the known number; difference — subtract the difference from the minuend. Signs matter: s − x and x − d."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.linear_inequality_solution",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Решение линейного неравенства",
+        "uk": "Розв'язання лінійної нерівності",
+        "en": "Solving a linear inequality"
+      },
+      "definition": {
+        "ru": "Неравенство kx + b < c переносят к границе x₀ = (c − b) / k. При k > 0 решение x < x₀, при k < 0 знак неравенства меняется на противоположный и решение x > x₀. Деление на отрицательное число переворачивает знак.",
+        "uk": "Нерівність kx + b < c зводять до межі x₀ = (c − b) / k. При k > 0 розв'язок x < x₀, при k < 0 знак нерівності змінюється на протилежний і розв'язок x > x₀. Ділення на від'ємне число перевертає знак.",
+        "en": "The inequality kx + b < c is reduced to the boundary x₀ = (c − b) / k. For k > 0 the solution is x < x₀; for k < 0 the inequality sign flips and the solution is x > x₀. Dividing by a negative number reverses the sign."
+      },
+      "examples": [
+        {
+          "ru": "2x + 1 < 7 ⇒ x < 3; −2x + 1 < 7 ⇒ x > −3.",
+          "uk": "2x + 1 < 7 ⇒ x < 3; −2x + 1 < 7 ⇒ x > −3.",
+          "en": "2x + 1 < 7 ⇒ x < 3; −2x + 1 < 7 ⇒ x > −3."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.inequality",
+        "mathematics.concept.linear_equation"
+      ],
+      "related": [
+        "mathematics.concept.quadratic_inequality",
+        "mathematics.concept.number_interval"
+      ],
+      "rule_ids": [
+        "mathematics.inequalities.linear_inequality_positive_k",
+        "mathematics.inequalities.linear_inequality_negative_k"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Находим границу x₀, как в уравнении, а потом смотрим на знак k: положительный — сохраняем знак неравенства, отрицательный — меняем.",
+          "uk": "Знаходимо межу x₀, як у рівнянні, а потім дивимося на знак k: додатний — зберігаємо знак нерівності, від'ємний — змінюємо.",
+          "en": "Find the boundary x₀ as in an equation, then look at the sign of k: positive keeps the inequality sign, negative flips it."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.quadratic_inequality",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Квадратное неравенство",
+        "uk": "Квадратна нерівність",
+        "en": "Quadratic inequality"
+      },
+      "definition": {
+        "ru": "При n > 0 неравенство x² < n равносильно |x| < √n, то есть −√n < x < √n; граница промежутка x = √n находится правилом x = sqrt(n). В LUMEN правая часть обозначается n, чтобы не путать её с коэффициентом c линейного неравенства.",
+        "uk": "При n > 0 нерівність x² < n рівносильна |x| < √n, тобто −√n < x < √n; межа проміжку x = √n знаходиться правилом x = sqrt(n). У LUMEN права частина позначається n, щоб не плутати її з коефіцієнтом c лінійної нерівності.",
+        "en": "For n > 0 the inequality x² < n is equivalent to |x| < √n, i.e. −√n < x < √n; the boundary x = √n is found by the rule x = sqrt(n). In LUMEN the right-hand side is denoted n to avoid confusion with the coefficient c of a linear inequality."
+      },
+      "examples": [
+        {
+          "ru": "x² < 9 ⇒ −3 < x < 3; x² < 16 ⇒ −4 < x < 4.",
+          "uk": "x² < 9 ⇒ −3 < x < 3; x² < 16 ⇒ −4 < x < 4.",
+          "en": "x² < 9 ⇒ −3 < x < 3; x² < 16 ⇒ −4 < x < 4."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.inequality",
+        "mathematics.concept.quadratic_equation",
+        "mathematics.concept.roots"
+      ],
+      "related": [
+        "mathematics.concept.linear_inequality_solution",
+        "mathematics.concept.number_interval"
+      ],
+      "rule_ids": [
+        "mathematics.inequalities.quadratic_inequality_bound"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Квадрат меньше n — значит, расстояние от x до нуля меньше √n: промежуток симметричен относительно нуля.",
+          "uk": "Квадрат менший за n — отже, відстань від x до нуля менша за √n: проміжок симетричний відносно нуля.",
+          "en": "x squared is less than n means the distance from x to zero is less than √n: the interval is symmetric around zero."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.number_interval",
+      "domain": "mathematics",
+      "topic": "inequalities",
+      "title": {
+        "ru": "Числовой промежуток: длина и середина",
+        "uk": "Числовий проміжок: довжина та середина",
+        "en": "Number interval: length and midpoint"
+      },
+      "definition": {
+        "ru": "Для промежутка с концами a и b (b > a) длина равна L = b − a, а середина m = (a + b) / 2. Длина всегда неотрицательна, середина лежит ровно посередине между концами.",
+        "uk": "Для проміжку з кінцями a і b (b > a) довжина дорівнює L = b − a, а середина m = (a + b) / 2. Довжина завжди невід'ємна, середина лежить рівно посередині між кінцями.",
+        "en": "For an interval with endpoints a and b (b > a), the length is L = b − a and the midpoint is m = (a + b) / 2. The length is never negative, and the midpoint lies exactly halfway between the endpoints."
+      },
+      "examples": [
+        {
+          "ru": "[2; 7]: длина 5, середина 4.5; [−4; 6]: длина 10, середина 1.",
+          "uk": "[2; 7]: довжина 5, середина 4.5; [−4; 6]: довжина 10, середина 1.",
+          "en": "[2; 7]: length 5, midpoint 4.5; [−4; 6]: length 10, midpoint 1."
+        }
+      ],
+      "prerequisites": [
+        "mathematics.concept.inequality",
+        "mathematics.concept.subtraction",
+        "mathematics.concept.addition"
+      ],
+      "related": [
+        "mathematics.concept.linear_inequality_solution",
+        "mathematics.concept.coordinates"
+      ],
+      "rule_ids": [
+        "mathematics.inequalities.interval_length",
+        "mathematics.inequalities.interval_midpoint"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Длина — «сколько отнять», середина — «среднее двух концов».",
+          "uk": "Довжина — «на скільки відняти», середина — «середнє двох кінців».",
+          "en": "Length is 'how much to subtract', midpoint is 'the average of the two endpoints'."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "package_id": "mathematics.explanations.systems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "systems",
+  "source": "LUMEN mathematics explanations wave 4",
+  "license": "CC-BY-4.0",
+  "templates": [
+    {
+      "key": "math.systems.cramer_determinant",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Определитель системы двух линейных уравнений",
+        "uk": "Визначник системи двох лінійних рівнянь",
+        "en": "Determinant of a system of two linear equations"
+      },
+      "short": {
+        "ru": "D = a₁b₂ − a₂b₁ — главный определитель системы.",
+        "uk": "D = a₁b₂ − a₂b₁ — головний визначник системи.",
+        "en": "D = a₁b₂ − a₂b₁ is the main determinant of the system."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Для системы a₁x + b₁y = c₁, a₂x + b₂y = c₂ составляют определитель D = a₁b₂ − a₂b₁: крест-накрест перемножают коэффициенты при неизвестных и вычитают второе произведение из первого.",
+          "uk": "Для системи a₁x + b₁y = c₁, a₂x + b₂y = c₂ складають визначник D = a₁b₂ − a₂b₁: хрест-навхрест перемножують коефіцієнти при невідомих і віднімають другий добуток від першого.",
+          "en": "For the system a₁x + b₁y = c₁, a₂x + b₂y = c₂ form the determinant D = a₁b₂ − a₂b₁: multiply the coefficients of the unknowns crosswise and subtract the second product from the first."
+        },
+        "why": {
+          "ru": "Определитель D собирает коэффициенты системы в одно число. Если D ≠ 0, система имеет единственное решение, и его можно записать через D по формулам Крамера. Если D = 0, прямые параллельны или совпадают.",
+          "uk": "Визначник D збирає коефіцієнти системи в одне число. Якщо D ≠ 0, система має єдиний розв'язок, і його можна записати через D за формулами Крамера. Якщо D = 0, прямі паралельні або збігаються.",
+          "en": "The determinant D packs the coefficients of the system into a single number. If D ≠ 0 the system has a unique solution that can be written through D by Cramer's formulas. If D = 0 the lines are parallel or coincident."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Считаем определитель системы: D = a₁b₂ − a₂b₁ при a₁ = {a1}, b₁ = {b1}, a₂ = {a2}, b₂ = {b2}.",
+          "uk": "Рахуємо визначник системи: D = a₁b₂ − a₂b₁ при a₁ = {a1}, b₁ = {b1}, a₂ = {a2}, b₂ = {b2}.",
+          "en": "Compute the system determinant D = a₁b₂ − a₂b₁ with a₁ = {a1}, b₁ = {b1}, a₂ = {a2}, b₂ = {b2}."
+        },
+        "why": {
+          "ru": "Определитель нужен, чтобы затем найти x и y по формулам Крамера; его ненулевое значение гарантирует единственность решения.",
+          "uk": "Визначник потрібен, щоб потім знайти x і y за формулами Крамера; його ненульове значення гарантує єдиність розв'язку.",
+          "en": "The determinant is needed to find x and y with Cramer's formulas; being nonzero it guarantees a unique solution."
+        },
+        "formula": "D = a₁b₂ − a₂b₁",
+        "substitution": "{a1}·({b2}) − {a2}·({b1}) = {result_value}",
+        "result": {
+          "ru": "Определитель системы равен {result_value}.",
+          "uk": "Визначник системи дорівнює {result_value}.",
+          "en": "The determinant of the system is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "«Крест-накрест»: главная диагональ a₁b₂ со знаком плюс, побочная a₂b₁ — со знаком минус.",
+          "uk": "«Хрест-навхрест»: головна діагональ a₁b₂ зі знаком плюс, побічна a₂b₁ — зі знаком мінус.",
+          "en": "Crosswise: the main diagonal a₁b₂ has a plus sign, the secondary diagonal a₂b₁ has a minus sign."
+        },
+        "micro_steps": [
+          {
+            "ru": "Умножаем a₁ на b₂: {a1}·({b2}).",
+            "uk": "Множимо a₁ на b₂: {a1}·({b2}).",
+            "en": "Multiply a₁ by b₂: {a1}·({b2})."
+          },
+          {
+            "ru": "Умножаем a₂ на b₁: {a2}·({b1}).",
+            "uk": "Множимо a₂ на b₁: {a2}·({b1}).",
+            "en": "Multiply a₂ by b₁: {a2}·({b1})."
+          },
+          {
+            "ru": "Вычитаем: {substitution}.",
+            "uk": "Віднімаємо: {substitution}.",
+            "en": "Subtract: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.systems.cramer_x",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Первое неизвестное по формулам Крамера",
+        "uk": "Перше невідоме за формулами Крамера",
+        "en": "First unknown by Cramer's formulas"
+      },
+      "short": {
+        "ru": "x = (c₁b₂ − c₂b₁) / D — частное двух определителей.",
+        "uk": "x = (c₁b₂ − c₂b₁) / D — частка двох визначників.",
+        "en": "x = (c₁b₂ − c₂b₁) / D is a ratio of two determinants."
+      },
+      "angles": {
+        "plain": {
+          "ru": "По формулам Крамера первое неизвестное равно x = Dₓ / D, где Dₓ = c₁b₂ − c₂b₁ получается, если заменить первый столбец коэффициентов на правые части уравнений.",
+          "uk": "За формулами Крамера перше невідоме дорівнює x = Dₓ / D, де Dₓ = c₁b₂ − c₂b₁ одержують, якщо замінити перший стовпець коефіцієнтів на праві частини рівнянь.",
+          "en": "By Cramer's formulas the first unknown is x = Dₓ / D, where Dₓ = c₁b₂ − c₂b₁ is obtained by replacing the first column of coefficients with the right-hand sides."
+        },
+        "why": {
+          "ru": "Если подставить x и y по Крамеру в оба уравнения, всё сокращается до тождеств — так строят решение системы без её исключения. Нужно только D ≠ 0.",
+          "uk": "Якщо підставити x і y за Крамером в обидва рівняння, усе скорочується до тотожностей — так будують розв'язок системи без виключення невідомих. Потрібно лише D ≠ 0.",
+          "en": "Substituting x and y from Cramer's formulas into both equations reduces everything to identities — that is how the system is solved without elimination. Only D ≠ 0 is required."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим x = (c₁b₂ − c₂b₁) / D при c₁ = {c1}, b₂ = {b2}, c₂ = {c2}, b₁ = {b1}, D = {D}.",
+          "uk": "Знаходимо x = (c₁b₂ − c₂b₁) / D при c₁ = {c1}, b₂ = {b2}, c₂ = {c2}, b₁ = {b1}, D = {D}.",
+          "en": "Find x = (c₁b₂ − c₂b₁) / D with c₁ = {c1}, b₂ = {b2}, c₂ = {c2}, b₁ = {b1}, D = {D}."
+        },
+        "why": {
+          "ru": "Числитель — определитель с правыми частями в первом столбце, знаменатель — главный определитель D. При D ≠ 0 дробь даёт единственное значение x.",
+          "uk": "Чисельник — визначник із правими частинами в першому стовпці, знаменник — головний визначник D. При D ≠ 0 дріб дає єдине значення x.",
+          "en": "The numerator is the determinant with the right-hand sides in the first column, the denominator is the main determinant D. With D ≠ 0 the fraction gives a unique x."
+        },
+        "formula": "x = (c₁b₂ − c₂b₁) / D",
+        "substitution": "({c1}·({b2}) − ({c2})·{b1}) / ({D}) = {result_value}",
+        "result": {
+          "ru": "Первое неизвестное равно x = {result_value}.",
+          "uk": "Перше невідоме дорівнює x = {result_value}.",
+          "en": "The first unknown is x = {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Формула Крамера для x — это деление «заменённого» определителя на главный.",
+          "uk": "Формула Крамера для x — це ділення «заміненого» визначника на головний.",
+          "en": "Cramer's formula for x divides the replaced determinant by the main one."
+        },
+        "micro_steps": [
+          {
+            "ru": "Заменяем первый столбец на правые части: Dₓ = c₁b₂ − c₂b₁.",
+            "uk": "Замінюємо перший стовпець на праві частини: Dₓ = c₁b₂ − c₂b₁.",
+            "en": "Replace the first column with the right-hand sides: Dₓ = c₁b₂ − c₂b₁."
+          },
+          {
+            "ru": "Делим на главный определитель D = {D}.",
+            "uk": "Ділимо на головний визначник D = {D}.",
+            "en": "Divide by the main determinant D = {D}."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.systems.cramer_y",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Второе неизвестное по формулам Крамера",
+        "uk": "Друге невідоме за формулами Крамера",
+        "en": "Second unknown by Cramer's formulas"
+      },
+      "short": {
+        "ru": "y = (a₁c₂ − a₂c₁) / D — частное двух определителей.",
+        "uk": "y = (a₁c₂ − a₂c₁) / D — частка двох визначників.",
+        "en": "y = (a₁c₂ − a₂c₁) / D is a ratio of two determinants."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Второе неизвестное по Крамеру — это y = D_y / D, где числитель D_y = a₁c₂ − a₂c₁ получается заменой второго столбца коэффициентов на правые части системы.",
+          "uk": "Друге невідоме за Крамером — це y = D_y / D, де чисельник D_y = a₁c₂ − a₂c₁ одержують заміною другого стовпця коефіцієнтів на праві частини системи.",
+          "en": "The second unknown by Cramer is y = D_y / D, where the numerator D_y = a₁c₂ − a₂c₁ comes from replacing the second column of coefficients with the right-hand sides."
+        },
+        "why": {
+          "ru": "В определителе для y заменяем именно столбец коэффициентов при y — правыми частями. Главный определитель D тот же, что и для x, поэтому оба неизвестных получаются из одного набора чисел.",
+          "uk": "У визначнику для y замінюємо саме стовпець коефіцієнтів при y — правими частинами. Головний визначник D той самий, що й для x, тому обидва невідомі виходять з одного набору чисел.",
+          "en": "In the determinant for y we replace the column of coefficients of y with the right-hand sides. The main determinant D is the same as for x, so both unknowns come from one set of numbers."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим y = (a₁c₂ − a₂c₁) / D при a₁ = {a1}, c₂ = {c2}, a₂ = {a2}, c₁ = {c1}, D = {D}.",
+          "uk": "Знаходимо y = (a₁c₂ − a₂c₁) / D при a₁ = {a1}, c₂ = {c2}, a₂ = {a2}, c₁ = {c1}, D = {D}.",
+          "en": "Find y = (a₁c₂ − a₂c₁) / D with a₁ = {a1}, c₂ = {c2}, a₂ = {a2}, c₁ = {c1}, D = {D}."
+        },
+        "why": {
+          "ru": "Числитель — определитель со вторым столбцом из правых частей, знаменатель — главный определитель D; при D ≠ 0 получаем единственное значение y.",
+          "uk": "Чисельник — визначник із другим стовпцем із правих частин, знаменник — головний визначник D; при D ≠ 0 отримуємо єдине значення y.",
+          "en": "The numerator is the determinant whose second column holds the right-hand sides, the denominator is the main determinant D; with D ≠ 0 we get a unique y."
+        },
+        "formula": "y = (a₁c₂ − a₂c₁) / D",
+        "substitution": "({a1}·({c2}) − {a2}·({c1})) / ({D}) = {result_value}",
+        "result": {
+          "ru": "Второе неизвестное равно y = {result_value}.",
+          "uk": "Друге невідоме дорівнює y = {result_value}.",
+          "en": "The second unknown is y = {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Определитель для y собирают заменой столбца коэффициентов при y на правые части.",
+          "uk": "Визначник для y складають заміною стовпця коефіцієнтів при y на праві частини.",
+          "en": "The determinant for y is built by replacing the column of y-coefficients with the right-hand sides."
+        },
+        "micro_steps": [
+          {
+            "ru": "Заменяем второй столбец на правые части: D_y = a₁c₂ − a₂c₁.",
+            "uk": "Замінюємо другий стовпець на праві частини: D_y = a₁c₂ − a₂c₁.",
+            "en": "Replace the second column with the right-hand sides: D_y = a₁c₂ − a₂c₁."
+          },
+          {
+            "ru": "Делим на главный определитель D = {D}.",
+            "uk": "Ділимо на головний визначник D = {D}.",
+            "en": "Divide by the main determinant D = {D}."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.systems.second_variable_from_sum",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Второе неизвестное по сумме",
+        "uk": "Друге невідоме за сумою",
+        "en": "Second unknown from the sum"
+      },
+      "short": {
+        "ru": "Если x + y = s, то y = s − x.",
+        "uk": "Якщо x + y = s, то y = s − x.",
+        "en": "If x + y = s then y = s − x."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Когда известно одно из двух слагаемых и их сумма, второе слагаемое находят вычитанием: из суммы s вычитают известное число x и получают y = s − x.",
+          "uk": "Коли відомо один із двох доданків і їхню суму, другий доданок знаходять відніманням: від суми s віднімають відоме число x і отримують y = s − x.",
+          "en": "When one of two addends and their sum are known, the other addend is found by subtraction: subtract the known number x from the sum s to get y = s − x."
+        },
+        "why": {
+          "ru": "Это правило решения уравнения x + y = s относительно y: обе части равенства уменьшаем на x, и справа остаётся s − x.",
+          "uk": "Це правило розв'язання рівняння x + y = s відносно y: обидві частини рівності зменшуємо на x, і праворуч залишається s − x.",
+          "en": "This is the rule for solving x + y = s for y: subtract x from both sides, leaving s − x on the right."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "По сумме s = {s} и первому числу x = {x} находим второе число: y = s − x.",
+          "uk": "За сумою s = {s} і першим числом x = {x} знаходимо друге число: y = s − x.",
+          "en": "From the sum s = {s} and the first number x = {x} find the second number: y = s − x."
+        },
+        "why": {
+          "ru": "Уравнение x + y = s решаем относительно y: переносим x в правую часть с противоположным знаком.",
+          "uk": "Рівняння x + y = s розв'язуємо відносно y: переносимо x у праву частину з протилежним знаком.",
+          "en": "Solve x + y = s for y: move x to the right-hand side with the opposite sign."
+        },
+        "formula": "y = s − x",
+        "substitution": "({s}) − ({x}) = {result_value}",
+        "result": {
+          "ru": "Второе число равно {result_value}.",
+          "uk": "Друге число дорівнює {result_value}.",
+          "en": "The second number is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сумма равна двум слагаемым вместе; чтобы найти одно из них, из суммы вычитают другое.",
+          "uk": "Сума дорівнює двом доданкам разом; щоб знайти один із них, із суми віднімають інший.",
+          "en": "A sum is two addends together; to find one of them, subtract the other from the sum."
+        },
+        "micro_steps": [
+          {
+            "ru": "Записываем уравнение x + y = s: x = {x}, s = {s}.",
+            "uk": "Записуємо рівняння x + y = s: x = {x}, s = {s}.",
+            "en": "Write the equation x + y = s: x = {x}, s = {s}."
+          },
+          {
+            "ru": "Переносим x вправо: y = s − x.",
+            "uk": "Переносимо x вправо: y = s − x.",
+            "en": "Move x to the right: y = s − x."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    },
+    {
+      "key": "math.systems.second_variable_from_difference",
+      "domain": "mathematics",
+      "topic": "systems",
+      "title": {
+        "ru": "Второе неизвестное по разности",
+        "uk": "Друге невідоме за різницею",
+        "en": "Second unknown from the difference"
+      },
+      "short": {
+        "ru": "Если x − y = d, то y = x − d.",
+        "uk": "Якщо x − y = d, то y = x − d.",
+        "en": "If x − y = d then y = x − d."
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если разность двух чисел равна d и известно уменьшаемое x, то вычитаемое находят так: y = x − d.",
+          "uk": "Якщо різниця двох чисел дорівнює d і відоме зменшуване x, то від'ємник знаходять так: y = x − d.",
+          "en": "If the difference of two numbers is d and the minuend x is known, the subtrahend is y = x − d."
+        },
+        "why": {
+          "ru": "Уравнение x − y = d решаем относительно y: переносим y вправо, d влево, получаем x − d = y.",
+          "uk": "Рівняння x − y = d розв'язуємо відносно y: переносимо y вправо, d вліво, отримуємо x − d = y.",
+          "en": "Solve x − y = d for y: move y to the right and d to the left to get x − d = y."
+        }
+      },
+      "detailed": {
+        "what": {
+          "ru": "По уменьшаемому x = {x} и разности d = {d} находим вычитаемое: y = x − d.",
+          "uk": "За зменшуваним x = {x} і різницею d = {d} знаходимо від'ємник: y = x − d.",
+          "en": "From the minuend x = {x} and the difference d = {d} find the subtrahend: y = x − d."
+        },
+        "why": {
+          "ru": "Из уравнения x − y = d выражаем y: y = x − d; знак d при переносе меняется.",
+          "uk": "З рівняння x − y = d виражаємо y: y = x − d; знак d при перенесенні змінюється.",
+          "en": "From x − y = d express y: y = x − d; the sign of d flips when it moves across."
+        },
+        "formula": "y = x − d",
+        "substitution": "({x}) − ({d}) = {result_value}",
+        "result": {
+          "ru": "Второе число равно {result_value}.",
+          "uk": "Друге число дорівнює {result_value}.",
+          "en": "The second number is {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Чтобы вернуться от разности к вычитаемому, прибавляем разность к вычитаемому: x = y + d, поэтому y = x − d.",
+          "uk": "Щоб повернутися від різниці до від'ємника, додаємо різницю до від'ємника: x = y + d, тому y = x − d.",
+          "en": "To go from the difference back to the subtrahend, add the difference to it: x = y + d, hence y = x − d."
+        },
+        "micro_steps": [
+          {
+            "ru": "Записываем уравнение x − y = d: x = {x}, d = {d}.",
+            "uk": "Записуємо рівняння x − y = d: x = {x}, d = {d}.",
+            "en": "Write the equation x − y = d: x = {x}, d = {d}."
+          },
+          {
+            "ru": "Выражаем y: y = x − d.",
+            "uk": "Виражаємо y: y = x − d.",
+            "en": "Express y: y = x − d."
+          },
+          {
+            "ru": "Подставляем: {substitution}.",
+            "uk": "Підставляємо: {substitution}.",
+            "en": "Substitute: {substitution}."
+          }
+        ]
+      }
+    }
+  ]
+}

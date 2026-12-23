@@ -1,0 +1,363 @@
+{
+  "package_id": "mathematics.inequalities.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "inequalities",
+  "source": "LUMEN problem corpus, mathematics",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.ineq.linear_pos.1",
+      "title": {
+        "ru": "Линейное неравенство",
+        "uk": "Лінійна нерівність",
+        "en": "Linear inequality"
+      },
+      "statement": {
+        "ru": "Решите неравенство 2x + 1 < 7. В ответ запишите правую границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність 2x + 1 < 7. У відповідь запишіть праву межу проміжку розв'язків.",
+        "en": "Solve the inequality 2x + 1 < 7. Give the right boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-linear-pos-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 2 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "k",
+          "label": { "ru": "Коэффициент k (k > 0)", "uk": "Коефіцієнт k (k > 0)", "en": "Coefficient k (k > 0)" },
+          "min": "2",
+          "max": "4",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Правая часть c", "uk": "Права частина c", "en": "Right-hand side c" },
+          "min": "5",
+          "max": "9",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "3" },
+      "difficulty": 1,
+      "tags": ["linear_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.linear_pos.2",
+      "title": {
+        "ru": "Линейное неравенство",
+        "uk": "Лінійна нерівність",
+        "en": "Linear inequality"
+      },
+      "statement": {
+        "ru": "Решите неравенство 3x − 2 < 4. В ответ запишите правую границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність 3x − 2 < 4. У відповідь запишіть праву межу проміжку розв'язків.",
+        "en": "Solve the inequality 3x − 2 < 4. Give the right boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-linear-pos-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": 3 },
+          { "symbol": "b", "value": -2 },
+          { "symbol": "c", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "k",
+          "label": { "ru": "Коэффициент k (k > 0)", "uk": "Коефіцієнт k (k > 0)", "en": "Coefficient k (k > 0)" },
+          "min": "2",
+          "max": "5",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Правая часть c", "uk": "Права частина c", "en": "Right-hand side c" },
+          "min": "3",
+          "max": "7",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "2" },
+      "difficulty": 1,
+      "tags": ["linear_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.linear_neg.1",
+      "title": {
+        "ru": "Линейное неравенство с отрицательным коэффициентом",
+        "uk": "Лінійна нерівність з від'ємним коефіцієнтом",
+        "en": "Linear inequality with a negative coefficient"
+      },
+      "statement": {
+        "ru": "Решите неравенство −2x + 1 < 7. В ответ запишите границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність −2x + 1 < 7. У відповідь запишіть межу проміжку розв'язків.",
+        "en": "Solve the inequality −2x + 1 < 7. Give the boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-linear-neg-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": -2 },
+          { "symbol": "b", "value": 1 },
+          { "symbol": "c", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "k",
+          "label": { "ru": "Коэффициент k (k < 0)", "uk": "Коефіцієнт k (k < 0)", "en": "Coefficient k (k < 0)" },
+          "min": "-4",
+          "max": "-2",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Правая часть c", "uk": "Права частина c", "en": "Right-hand side c" },
+          "min": "5",
+          "max": "9",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "-3" },
+      "difficulty": 2,
+      "tags": ["linear_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.linear_neg.2",
+      "title": {
+        "ru": "Линейное неравенство с отрицательным коэффициентом",
+        "uk": "Лінійна нерівність з від'ємним коефіцієнтом",
+        "en": "Linear inequality with a negative coefficient"
+      },
+      "statement": {
+        "ru": "Решите неравенство −3x + 4 < −2. В ответ запишите границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність −3x + 4 < −2. У відповідь запишіть межу проміжку розв'язків.",
+        "en": "Solve the inequality −3x + 4 < −2. Give the boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-linear-neg-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "k", "value": -3 },
+          { "symbol": "b", "value": 4 },
+          { "symbol": "c", "value": -2 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "k",
+          "label": { "ru": "Коэффициент k (k < 0)", "uk": "Коефіцієнт k (k < 0)", "en": "Coefficient k (k < 0)" },
+          "min": "-5",
+          "max": "-2",
+          "step": "1"
+        },
+        {
+          "symbol": "c",
+          "label": { "ru": "Правая часть c", "uk": "Права частина c", "en": "Right-hand side c" },
+          "min": "-4",
+          "max": "0",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "2" },
+      "difficulty": 2,
+      "tags": ["linear_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.quadratic_bound.1",
+      "title": {
+        "ru": "Квадратное неравенство",
+        "uk": "Квадратна нерівність",
+        "en": "Quadratic inequality"
+      },
+      "statement": {
+        "ru": "Решите неравенство x² < 9. В ответ запишите положительную границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність x² < 9. У відповідь запишіть додатну межу проміжку розв'язків.",
+        "en": "Solve the inequality x² < 9. Give the positive boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-quadratic-bound-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 9 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "n",
+          "label": { "ru": "Правая часть n (n > 0)", "uk": "Права частина n (n > 0)", "en": "Right-hand side n (n > 0)" },
+          "min": "4",
+          "max": "16",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "3" },
+      "difficulty": 1,
+      "tags": ["quadratic_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.quadratic_bound.2",
+      "title": {
+        "ru": "Квадратное неравенство",
+        "uk": "Квадратна нерівність",
+        "en": "Quadratic inequality"
+      },
+      "statement": {
+        "ru": "Решите неравенство x² < 16. В ответ запишите положительную границу промежутка решений.",
+        "uk": "Розв'яжіть нерівність x² < 16. У відповідь запишіть додатну межу проміжку розв'язків.",
+        "en": "Solve the inequality x² < 16. Give the positive boundary of the solution interval."
+      },
+      "model": {
+        "problem_id": "problem-ineq-quadratic-bound-2",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 16 }],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        {
+          "symbol": "n",
+          "label": { "ru": "Правая часть n (n > 0)", "uk": "Права частина n (n > 0)", "en": "Right-hand side n (n > 0)" },
+          "min": "9",
+          "max": "25",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "x": "4" },
+      "difficulty": 1,
+      "tags": ["quadratic_inequality", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.interval_length.1",
+      "title": {
+        "ru": "Длина промежутка",
+        "uk": "Довжина проміжку",
+        "en": "Length of an interval"
+      },
+      "statement": {
+        "ru": "Найдите длину промежутка [2; 7].",
+        "uk": "Знайдіть довжину проміжку [2; 7].",
+        "en": "Find the length of the interval [2; 7]."
+      },
+      "model": {
+        "problem_id": "problem-ineq-interval-length-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "L" }],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "parameters": [
+        {
+          "symbol": "a",
+          "label": { "ru": "Левая граница a", "uk": "Ліва межа a", "en": "Left endpoint a" },
+          "min": "-3",
+          "max": "4",
+          "step": "1"
+        },
+        {
+          "symbol": "b",
+          "label": { "ru": "Правая граница b", "uk": "Права межа b", "en": "Right endpoint b" },
+          "min": "5",
+          "max": "10",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "L": "5" },
+      "difficulty": 1,
+      "tags": ["interval", "inequalities"]
+    },
+    {
+      "id": "problem.ineq.interval_midpoint.1",
+      "title": {
+        "ru": "Середина промежутка",
+        "uk": "Середина проміжку",
+        "en": "Midpoint of an interval"
+      },
+      "statement": {
+        "ru": "Найдите середину промежутка [2; 8].",
+        "uk": "Знайдіть середину проміжку [2; 8].",
+        "en": "Find the midpoint of the interval [2; 8]."
+      },
+      "model": {
+        "problem_id": "problem-ineq-interval-midpoint-1",
+        "domain": "mathematics",
+        "topic": "inequalities",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a", "value": 2 },
+          { "symbol": "b", "value": 8 }
+        ],
+        "unknowns": [{ "symbol": "m" }],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "parameters": [
+        {
+          "symbol": "a",
+          "label": { "ru": "Левая граница a", "uk": "Ліва межа a", "en": "Left endpoint a" },
+          "min": "-4",
+          "max": "4",
+          "step": "1"
+        },
+        {
+          "symbol": "b",
+          "label": { "ru": "Правая граница b", "uk": "Права межа b", "en": "Right endpoint b" },
+          "min": "6",
+          "max": "12",
+          "step": "1"
+        }
+      ],
+      "expected_answer": { "m": "5" },
+      "difficulty": 1,
+      "tags": ["interval", "inequalities"]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "cases": [
+    {
+      "id": "sys.cramer.det.1",
+      "description": "Определитель системы: 2x + 3y, x - 2y",
+      "model": {
+        "problem_id": "golden-sys-cramer-det-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 2 },
+          { "symbol": "b1", "value": 3 },
+          { "symbol": "a2", "value": 1 },
+          { "symbol": "b2", "value": -2 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "D": "-7" }],
+      "required_rule_ids": ["mathematics.systems.cramer_determinant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.det.2",
+      "description": "Определитель системы: x + y, 2x - y",
+      "model": {
+        "problem_id": "golden-sys-cramer-det-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b2", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "D": "-3" }],
+      "required_rule_ids": ["mathematics.systems.cramer_determinant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.det.3",
+      "description": "Определитель системы: 3x + 2y, x + 5y",
+      "model": {
+        "problem_id": "golden-sys-cramer-det-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 3 },
+          { "symbol": "b1", "value": 2 },
+          { "symbol": "a2", "value": 1 },
+          { "symbol": "b2", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "D" }],
+        "equations": [],
+        "requested_outputs": ["D"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "D": "13" }],
+      "required_rule_ids": ["mathematics.systems.cramer_determinant"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.x.1",
+      "description": "Решение системы по Крамеру: x",
+      "model": {
+        "problem_id": "golden-sys-cramer-x-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "c1", "value": 5 },
+          { "symbol": "b2", "value": -1 },
+          { "symbol": "c2", "value": 1 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "D", "value": -3 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.systems.cramer_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.x.2",
+      "description": "Решение системы по Крамеру: x (второй пример)",
+      "model": {
+        "problem_id": "golden-sys-cramer-x-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "c1", "value": 13 },
+          { "symbol": "b2", "value": -2 },
+          { "symbol": "c2", "value": -4 },
+          { "symbol": "b1", "value": 3 },
+          { "symbol": "D", "value": -7 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.systems.cramer_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.x.3",
+      "description": "Решение системы по Крамеру: x (третий пример)",
+      "model": {
+        "problem_id": "golden-sys-cramer-x-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "c1", "value": 7 },
+          { "symbol": "b2", "value": 1 },
+          { "symbol": "c2", "value": 6 },
+          { "symbol": "b1", "value": 2 },
+          { "symbol": "D", "value": -5 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "1" }],
+      "required_rule_ids": ["mathematics.systems.cramer_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.y.1",
+      "description": "Решение системы по Крамеру: y",
+      "model": {
+        "problem_id": "golden-sys-cramer-y-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "c2", "value": 1 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "c1", "value": 5 },
+          { "symbol": "D", "value": -3 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "3" }],
+      "required_rule_ids": ["mathematics.systems.cramer_y"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.y.2",
+      "description": "Решение системы по Крамеру: y (второй пример)",
+      "model": {
+        "problem_id": "golden-sys-cramer-y-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 2 },
+          { "symbol": "c2", "value": -4 },
+          { "symbol": "a2", "value": 1 },
+          { "symbol": "c1", "value": 13 },
+          { "symbol": "D", "value": -7 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "3" }],
+      "required_rule_ids": ["mathematics.systems.cramer_y"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.cramer.y.3",
+      "description": "Решение системы по Крамеру: y (третий пример)",
+      "model": {
+        "problem_id": "golden-sys-cramer-y-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "c2", "value": 6 },
+          { "symbol": "a2", "value": 3 },
+          { "symbol": "c1", "value": 7 },
+          { "symbol": "D", "value": -5 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "3" }],
+      "required_rule_ids": ["mathematics.systems.cramer_y"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.full.1",
+      "description": "Система x + y = 5, 2x - y = 1 полностью по Крамеру",
+      "model": {
+        "problem_id": "golden-sys-full-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 1 },
+          { "symbol": "c1", "value": 5 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b2", "value": -1 },
+          { "symbol": "c2", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["x", "y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2", "y": "3" }],
+      "required_rule_ids": [
+        "mathematics.systems.cramer_determinant",
+        "mathematics.systems.cramer_x",
+        "mathematics.systems.cramer_y"
+      ],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.full.2",
+      "description": "Система x + 2y = 7, 3x + y = 6 полностью по Крамеру",
+      "model": {
+        "problem_id": "golden-sys-full-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "b1", "value": 2 },
+          { "symbol": "c1", "value": 7 },
+          { "symbol": "a2", "value": 3 },
+          { "symbol": "b2", "value": 1 },
+          { "symbol": "c2", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["x", "y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "1", "y": "3" }],
+      "required_rule_ids": [
+        "mathematics.systems.cramer_determinant",
+        "mathematics.systems.cramer_x",
+        "mathematics.systems.cramer_y"
+      ],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.sum.1",
+      "description": "Второе число по сумме: s = 5, x = 2",
+      "model": {
+        "problem_id": "golden-sys-sum-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "s", "value": 5 },
+          { "symbol": "x", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "3" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_sum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.sum.2",
+      "description": "Второе число по сумме: s = 10, x = 4",
+      "model": {
+        "problem_id": "golden-sys-sum-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "s", "value": 10 },
+          { "symbol": "x", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "6" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_sum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.sum.3",
+      "description": "Второе число по сумме: s = 3.5, x = 1.5",
+      "model": {
+        "problem_id": "golden-sys-sum-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "s", "value": 3.5 },
+          { "symbol": "x", "value": 1.5 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "2" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_sum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.difference.1",
+      "description": "Второе число по разности: x = 10, d = 4",
+      "model": {
+        "problem_id": "golden-sys-difference-1",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x", "value": 10 },
+          { "symbol": "d", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "6" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_difference"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.difference.2",
+      "description": "Второе число по разности: x = 3, d = 7",
+      "model": {
+        "problem_id": "golden-sys-difference-2",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x", "value": 3 },
+          { "symbol": "d", "value": 7 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "-4" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_difference"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "sys.difference.3",
+      "description": "Второе число по разности: x = 2.5, d = 0.5",
+      "model": {
+        "problem_id": "golden-sys-difference-3",
+        "domain": "mathematics",
+        "topic": "systems",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "x", "value": 2.5 },
+          { "symbol": "d", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "2" }],
+      "required_rule_ids": ["mathematics.systems.second_variable_from_difference"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

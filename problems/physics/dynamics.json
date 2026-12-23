@@ -1,0 +1,103 @@
+{
+  "package_id": "physics.dynamics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "dynamics",
+  "source": "LUMEN physics problem corpus, wave 10A",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.dyn.newton_force.1",
+      "title": {"ru": "Сила для разгона тележки", "uk": "Сила для розгону візка", "en": "Force to accelerate a cart"},
+      "statement": {"ru": "Тележке массой 4 кг нужно сообщить ускорение 2.5 м/с². Какую силу для этого надо приложить? Ответ дайте в ньютонах.", "uk": "Візку масою 4 кг потрібно надати прискорення 2.5 м/с². Яку силу для цього треба прикласти? Відповідь дайте в ньютонах.", "en": "A cart of mass 4 kg is to be given an acceleration of 2.5 m/s². What force is needed? Give the answer in newtons."},
+      "model": {"problem_id": "problem-phys-dyn-force-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 4, "unit": "kg"}, {"symbol": "a", "value": 2.5, "unit": "m/s^2"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "100", "step": "0.5"},
+        {"symbol": "a", "label": {"ru": "Ускорение, м/с²", "uk": "Прискорення, м/с²", "en": "Acceleration, m/s²"}, "min": "0.5", "max": "20", "step": "0.5"}
+      ],
+      "expected_answer": {"F": "10"},
+      "difficulty": 1,
+      "tags": ["dynamics", "newton_laws", "force"]
+    },
+    {
+      "id": "problem.phys.dyn.newton_acceleration.1",
+      "title": {"ru": "Ускорение под действием силы", "uk": "Прискорення під дією сили", "en": "Acceleration under a force"},
+      "statement": {"ru": "На тело массой 4 кг действует сила 20 Н. Найдите ускорение тела. Ответ дайте в м/с².", "uk": "На тіло масою 4 кг діє сила 20 Н. Знайдіть прискорення тіла. Відповідь дайте в м/с².", "en": "A force of 20 N acts on a body of mass 4 kg. Find its acceleration in m/s²."},
+      "model": {"problem_id": "problem-phys-dyn-accel-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 20, "unit": "N"}, {"symbol": "m", "value": 4, "unit": "kg"}], "unknowns": [{"symbol": "a"}], "equations": [], "requested_outputs": ["a"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "1", "max": "1000", "step": "1"},
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "200", "step": "0.5"}
+      ],
+      "expected_answer": {"a": "5"},
+      "difficulty": 1,
+      "tags": ["dynamics", "newton_laws", "acceleration"]
+    },
+    {
+      "id": "problem.phys.dyn.friction.1",
+      "title": {"ru": "Сила трения ящика", "uk": "Сила тертя ящика", "en": "Friction force on a box"},
+      "statement": {"ru": "Ящик прижат к полу с силой 50 Н. Коэффициент трения между ящиком и полом равен 0.3. Найдите силу трения скольжения. Ответ дайте в ньютонах.", "uk": "Ящик притиснутий до підлоги із силою 50 Н. Коефіцієнт тертя між ящиком і підлогою дорівнює 0.3. Знайдіть силу тертя ковзання. Відповідь дайте в ньютонах.", "en": "A box is pressed against the floor with 50 N. The friction coefficient is 0.3. Find the sliding friction force in newtons."},
+      "model": {"problem_id": "problem-phys-dyn-friction-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "mu", "value": 0.3}, {"symbol": "N", "value": 50, "unit": "N"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "mu", "label": {"ru": "Коэффициент трения", "uk": "Коефіцієнт тертя", "en": "Friction coefficient"}, "min": "0.05", "max": "1", "step": "0.05"},
+        {"symbol": "N", "label": {"ru": "Сила реакции, Н", "uk": "Сила реакції, Н", "en": "Normal force, N"}, "min": "1", "max": "1000", "step": "1"}
+      ],
+      "expected_answer": {"F": "15"},
+      "difficulty": 1,
+      "tags": ["dynamics", "friction"]
+    },
+    {
+      "id": "problem.phys.dyn.normal_incline.1",
+      "title": {"ru": "Реакция опоры на склоне", "uk": "Реакція опори на схилі", "en": "Normal force on a slope"},
+      "statement": {"ru": "Брусок массой 3 кг лежит на наклонной плоскости с углом наклона 30°. Найдите силу нормальной реакции опоры. Ускорение свободного падения примите равным 10 м/с²; ответ дайте в ньютонах.", "uk": "Брусок масою 3 кг лежить на похилій площині з кутом нахилу 30°. Знайдіть силу нормальної реакції опори. Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в ньютонах.", "en": "A block of mass 3 kg rests on an incline of 30°. Find the normal force. Take g = 10 m/s²; give the answer in newtons."},
+      "model": {"problem_id": "problem-phys-dyn-normal-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 3, "unit": "kg"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "alpha", "value": 30}], "unknowns": [{"symbol": "N"}], "equations": [], "requested_outputs": ["N"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "100", "step": "0.5"},
+        {"symbol": "alpha", "label": {"ru": "Угол наклона, градусы", "uk": "Кут нахилу, градуси", "en": "Incline angle, degrees"}, "min": "10", "max": "70", "step": "5"}
+      ],
+      "expected_answer": {"N": "25.980762113533157"},
+      "difficulty": 1,
+      "tags": ["dynamics", "incline", "normal_force"]
+    },
+    {
+      "id": "problem.phys.dyn.centripetal_force.1",
+      "title": {"ru": "Сила на карусели", "uk": "Сила на каруселі", "en": "Force on a merry-go-round"},
+      "statement": {"ru": "Тело массой 2 кг движется по окружности радиуса 5 м со скоростью 10 м/с. Какая центростремительная сила действует на него? Ответ дайте в ньютонах.", "uk": "Тіло масою 2 кг рухається по колу радіуса 5 м зі швидкістю 10 м/с. Яка доцентрова сила діє на нього? Відповідь дайте в ньютонах.", "en": "A body of mass 2 kg moves on a circle of radius 5 m at 10 m/s. What centripetal force acts on it? Give the answer in newtons."},
+      "model": {"problem_id": "problem-phys-dyn-cf-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 2, "unit": "kg"}, {"symbol": "v", "value": 10, "unit": "m/s"}, {"symbol": "R", "value": 5, "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "0.5", "max": "50", "step": "0.5"},
+        {"symbol": "v", "label": {"ru": "Скорость, м/с", "uk": "Швидкість, м/с", "en": "Speed, m/s"}, "min": "1", "max": "50", "step": "1"},
+        {"symbol": "R", "label": {"ru": "Радиус, м", "uk": "Радіус, м", "en": "Radius, m"}, "min": "1", "max": "100", "step": "1"}
+      ],
+      "expected_answer": {"F": "40"},
+      "difficulty": 2,
+      "tags": ["dynamics", "circular_motion", "centripetal_force"]
+    },
+    {
+      "id": "problem.phys.dyn.impulse.1",
+      "title": {"ru": "Импульс силы", "uk": "Імпульс сили", "en": "Impulse of force"},
+      "statement": {"ru": "Сила 10 Н действует на тело в течение 2 с. Какое изменение импульса она сообщает телу? Ответ дайте в кг·м/с.", "uk": "Сила 10 Н діє на тіло протягом 2 с. Яку зміну імпульсу вона надає тілу? Відповідь дайте в кг·м/с.", "en": "A force of 10 N acts on a body for 2 s. What change of momentum does it give? Give the answer in kg·m/s."},
+      "model": {"problem_id": "problem-phys-dyn-impulse-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "F", "value": 10, "unit": "N"}, {"symbol": "dt", "value": 2, "unit": "s"}], "unknowns": [{"symbol": "dp"}], "equations": [], "requested_outputs": ["dp"]},
+      "parameters": [
+        {"symbol": "F", "label": {"ru": "Сила, Н", "uk": "Сила, Н", "en": "Force, N"}, "min": "1", "max": "500", "step": "1"},
+        {"symbol": "dt", "label": {"ru": "Время, с", "uk": "Час, с", "en": "Time, s"}, "min": "0.5", "max": "10", "step": "0.5"}
+      ],
+      "expected_answer": {"dp": "20"},
+      "difficulty": 1,
+      "tags": ["dynamics", "impulse", "momentum"]
+    },
+    {
+      "id": "problem.phys.dyn.weight.1",
+      "title": {"ru": "Вес человека в лифте", "uk": "Вага людини в ліфті", "en": "Weight of a person in a lift"},
+      "statement": {"ru": "Человек массой 60 кг стоит в лифте, который разгоняется вверх с ускорением 2 м/с². Каков вес человека? Ускорение свободного падения примите равным 10 м/с²; ответ дайте в ньютонах.", "uk": "Людина масою 60 кг стоїть у ліфті, який розганяється вгору з прискоренням 2 м/с². Яка вага людини? Прискорення вільного падіння візьміть рівним 10 м/с²; відповідь дайте в ньютонах.", "en": "A person of mass 60 kg stands in a lift accelerating upward at 2 m/s². What is the person's weight? Take g = 10 m/s²; give the answer in newtons."},
+      "model": {"problem_id": "problem-phys-dyn-weight-1", "domain": "physics", "topic": "dynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "m", "value": 60, "unit": "kg"}, {"symbol": "g", "value": 10, "unit": "m/s^2"}, {"symbol": "ay", "value": 2, "unit": "m/s^2"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса, кг", "uk": "Маса, кг", "en": "Mass, kg"}, "min": "10", "max": "200", "step": "5"},
+        {"symbol": "ay", "label": {"ru": "Ускорение лифта вверх, м/с²", "uk": "Прискорення ліфта вгору, м/с²", "en": "Upward lift acceleration, m/s²"}, "min": "0", "max": "5", "step": "0.5"}
+      ],
+      "expected_answer": {"P": "720"},
+      "difficulty": 1,
+      "tags": ["dynamics", "weight", "lifts"]
+    }
+  ]
+}

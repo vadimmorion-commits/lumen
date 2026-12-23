@@ -13,15 +13,30 @@
       nav_help: 'Справка',
       help_button: 'Справка по этому разделу',
       help_title: 'Справка',
-      help_lead: 'Короткие инструкции к каждому разделу LUMEN: как разобрать задачу, потренироваться, ввести свою задачу и работать с чертежами.',
-      help_toc_label: 'Разделы справки',
-      help_crumb: 'Справка',
-      help_prev: 'Предыдущий раздел',
-      help_next: 'Следующий раздел',
-      help_see_title: 'См. также',
-      help_open_block: 'Открыть блок',
-      help_how: 'Как это работает?',
-      help_not_found: 'Такого раздела справки нет — открыта общая справка.',
+      help_lead: 'Короткие и понятные инструкции по всем разделам LUMEN: как вводить формулы, читать чертежи, тренироваться и проверять решения.',
+      help_eyebrow: 'Руководство пользователя · офлайн',
+      help_context_hint: 'Справка по текущему разделу всегда под рукой — кнопка «?» в шапке экрана.',
+      help_section_tooltip: 'Справка по этому разделу',
+      help_section_short: 'Справка',
+      help_how_link: 'Как это работает?',
+      help_toc_title: 'Оглавление',
+      help_breadcrumbs_aria: 'Хлебные крошки справки',
+      help_pager_aria: 'Навигация по разделам справки',
+      help_back_to_hub: 'Вернуться в справку',
+      help_see_also: 'См. также',
+      help_prev_section: 'Предыдущий раздел',
+      help_next_section: 'Следующий раздел',
+      help_section_badge: 'Основной раздел',
+      help_nested_subjects: 'Вложенные руководства по предметам',
+      help_search_label: 'Поиск по справке',
+      help_search_placeholder: 'Например: дробь, физика, закрыть приложение',
+      help_search_empty: 'По этому запросу ничего не найдено.',
+      help_error_title: 'Не удалось загрузить справку',
+      help_error_desc: 'Проверьте локальные файлы приложения и попробуйте открыть раздел снова.',
+      help_retry: 'Повторить',
+      help_not_found_title: 'Раздел справки не найден',
+      help_not_found_desc: 'Похоже, эта ссылка устарела. Откройте оглавление справки, чтобы выбрать нужную статью.',
+      home_mode_open: 'Открыть',
       lang_label: 'Язык',
       theme_to_dark: 'Включить тёмную тему',
       theme_to_light: 'Включить светлую тему',
@@ -204,15 +219,30 @@
       nav_help: 'Довідка',
       help_button: 'Довідка про цей розділ',
       help_title: 'Довідка',
-      help_lead: 'Короткі інструкції до кожного розділу LUMEN: як розібрати задачу, потренуватися, ввести власну задачу та працювати з кресленнями.',
-      help_toc_label: 'Розділи довідки',
-      help_crumb: 'Довідка',
-      help_prev: 'Попередній розділ',
-      help_next: 'Наступний розділ',
-      help_see_title: 'Див. також',
-      help_open_block: 'Відкрити блок',
-      help_how: 'Як це працює?',
-      help_not_found: 'Такого розділу довідки немає — відкрито загальну довідку.',
+      help_lead: 'Короткі й зрозумілі інструкції для всіх розділів LUMEN: як вводити формули, читати креслення, тренуватися та перевіряти розв’язки.',
+      help_eyebrow: 'Посібник користувача · офлайн',
+      help_context_hint: 'Довідка для поточного розділу завжди під рукою — кнопка «?» у шапці екрана.',
+      help_section_tooltip: 'Довідка для цього розділу',
+      help_section_short: 'Довідка',
+      help_how_link: 'Як це працює?',
+      help_toc_title: 'Зміст',
+      help_breadcrumbs_aria: 'Навігаційний ланцюжок довідки',
+      help_pager_aria: 'Навігація розділами довідки',
+      help_back_to_hub: 'Повернутися до довідки',
+      help_see_also: 'Див. також',
+      help_prev_section: 'Попередній розділ',
+      help_next_section: 'Наступний розділ',
+      help_section_badge: 'Основний розділ',
+      help_nested_subjects: 'Вкладені посібники за предметами',
+      help_search_label: 'Пошук у довідці',
+      help_search_placeholder: 'Наприклад: дріб, фізика, закрити застосунок',
+      help_search_empty: 'За цим запитом нічого не знайдено.',
+      help_error_title: 'Не вдалося завантажити довідку',
+      help_error_desc: 'Перевірте локальні файли застосунку та спробуйте відкрити розділ знову.',
+      help_retry: 'Повторити',
+      help_not_found_title: 'Розділ довідки не знайдено',
+      help_not_found_desc: 'Схоже, це посилання застаріло. Відкрийте зміст довідки, щоб обрати потрібну статтю.',
+      home_mode_open: 'Відкрити',
       lang_label: 'Мова',
       theme_to_dark: 'Увімкнути темну тему',
       theme_to_light: 'Увімкнути світлу тему',
@@ -395,15 +425,30 @@
       nav_help: 'Help',
       help_button: 'Help for this section',
       help_title: 'Help',
-      help_lead: 'Short guides for every LUMEN section: how to read a solution, practise, enter your own problem and work with drawings.',
-      help_toc_label: 'Help sections',
-      help_crumb: 'Help',
-      help_prev: 'Previous section',
-      help_next: 'Next section',
-      help_see_title: 'See also',
-      help_open_block: 'Open section',
-      help_how: 'How does this work?',
-      help_not_found: 'There is no such help section — the general help is opened instead.',
+      help_lead: 'Clear guides for every section of LUMEN: entering formulas, reading diagrams, practicing steps, and verifying solutions.',
+      help_eyebrow: 'User guide · offline',
+      help_context_hint: 'Help for the current section is always one click away — the ? button in the header.',
+      help_section_tooltip: 'Help for this section',
+      help_section_short: 'Help',
+      help_how_link: 'How does this work?',
+      help_toc_title: 'Contents',
+      help_breadcrumbs_aria: 'Help breadcrumbs',
+      help_pager_aria: 'Help section pager',
+      help_back_to_hub: 'Back to Help',
+      help_see_also: 'See also',
+      help_prev_section: 'Previous section',
+      help_next_section: 'Next section',
+      help_section_badge: 'Core section',
+      help_nested_subjects: 'Nested subject guides',
+      help_search_label: 'Search help',
+      help_search_placeholder: 'Try: fraction, physics, close app',
+      help_search_empty: 'Nothing matched your search.',
+      help_error_title: 'Could not load help',
+      help_error_desc: 'Check the local app files and try loading this section again.',
+      help_retry: 'Retry',
+      help_not_found_title: 'Help section not found',
+      help_not_found_desc: 'That link may be outdated. Return to the help index to choose an article.',
+      home_mode_open: 'Open',
       lang_label: 'Language',
       theme_to_dark: 'Switch to dark theme',
       theme_to_light: 'Switch to light theme',
@@ -1025,6 +1070,19 @@
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     power: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8"/><path d="M6.8 6.6a7.5 7.5 0 1 0 10.4 0"/></svg>',
+    listChecks: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8M13 12h8M13 18h8"/></svg>',
+    penLine: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7.4 18.6a2 2 0 0 1-.9.5l-2.9.9a.5.5 0 0 1-.6-.6l.9-2.9a2 2 0 0 1 .5-.9z"/></svg>',
+    compass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg>',
+    squarePen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.4 2.6a2.1 2.1 0 0 1 3 3l-9 9a2 2 0 0 1-.9.5l-2.9.9a.5.5 0 0 1-.6-.6l.9-2.9a2 2 0 0 1 .5-.9z"/></svg>',
+    sigma: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2"/></svg>',
+    atom: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2-2 .1-7.4-4.5-11.9-4.5-4.5-9.9-6.5-11.9-4.5-2 2 0 7.4 4.5 11.9 4.5 4.5 9.9 6.5 11.9 4.5z"/><path d="M15.7 15.7c4.5-4.5 6.5-9.9 4.5-11.9-2-2-7.4-.1-11.9 4.5-4.5 4.5-6.5 9.9-4.5 11.9 2 2 7.4.1 11.9-4.5z"/></svg>',
+    flask: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5a2 2 0 0 1-.2.9l-5.1 10.2a1 1 0 0 0 .9 1.4h12.8a1 1 0 0 0 .9-1.4l-5.1-10.2a2 2 0 0 1-.2-.9V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg>',
+    chevronRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
+    chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+    chevronUp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>',
+    externalLink: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
+    listTree: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12h-8M21 6H8M21 18h-8"/><path d="M3 6v4c0 1.1.9 2 2 2h3"/><path d="M3 10v6c0 1.1.9 2 2 2h3"/></svg>',
   };
 
   let activeLamp = null;
@@ -2554,10 +2612,12 @@
     });
     document.querySelectorAll('.js-help').forEach((link) => {
       link.replaceChildren(icon('help'));
-      const label = t('help_button');
+      const label = t('help_section_tooltip');
       link.setAttribute('aria-label', label);
       link.title = label;
       link.setAttribute('href', helpHrefForRoute(state.route));
+      if (state.route && (state.route.name === 'help' || state.route.name === 'helpSection')) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
     });
     updateThemeStudio();
     const skip = document.getElementById('skip-link');
@@ -5779,45 +5839,197 @@
     return data && Array.isArray(data.sections) ? data.sections : [];
   }
 
+  const HELP_SECTION_ICONS = {
+    basics: 'home',
+    tasks: 'listChecks',
+    train: 'penLine',
+    concepts: 'book',
+    scenes: 'compass',
+    custom: 'squarePen',
+    'custom-math': 'sigma',
+    'custom-physics': 'atom',
+    'custom-chemistry': 'flask',
+  };
+
+  function helpIcon(id) {
+    return h('span', { class: 'help-icon' }, icon(HELP_SECTION_ICONS[id] || 'help'));
+  }
+
   function helpHowLink(sectionId, label) {
     return h('a', { class: 'help-how', href: '#/help/' + encodeURIComponent(sectionId) },
-      icon('help'), h('span', null, label || t('help_how')));
+      icon('help'), h('span', null, label || t('help_how_link')));
   }
 
   function helpBlockNode(block) {
     const parts = [];
-    if (block.heading) parts.push(h('h3', { class: 'help-block__heading' }, localized(block.heading)));
-    (block.paragraphs || []).forEach((text) => parts.push(h('p', { class: 'help-text' }, localized(text))));
+    if (block.heading) parts.push(h('h3', { class: 'help-block__heading' }, mathText(localized(block.heading))));
+    (block.paragraphs || []).forEach((text) => parts.push(h('p', { class: 'help-text' }, mathText(localized(text)))));
     if (block.steps && block.steps.length) {
-      parts.push(h('ol', { class: 'help-steps' }, block.steps.map((step) => h('li', null, localized(step)))));
+      parts.push(h('ol', { class: 'help-steps' }, block.steps.map((step, index) => h('li', null,
+        h('span', { class: 'help-steps__num', 'aria-hidden': 'true' }, String(index + 1)),
+        h('span', { class: 'help-steps__text' }, mathText(localized(step)))))));
     }
     if (block.bullets && block.bullets.length) {
-      parts.push(h('ul', { class: 'help-list' }, block.bullets.map((item) => h('li', null, localized(item)))));
+      parts.push(h('ul', { class: 'help-list' }, block.bullets.map((item) => h('li', null,
+        h('span', { class: 'help-list__dot', 'aria-hidden': 'true' }),
+        h('span', { class: 'help-list__text' }, mathText(localized(item)))))));
     }
-    if (block.note) parts.push(h('aside', { class: 'help-note' }, localized(block.note)));
+    if (block.note) parts.push(h('aside', { class: 'help-note' }, icon('info'),
+      h('div', { class: 'help-note__text' }, mathText(localized(block.note)))));
     return h('section', { class: 'help-block' }, ...parts);
   }
 
-  function helpTocNode(sections, activeId) {
-    return h('nav', { class: 'help-toc', 'aria-label': t('help_toc_label') },
-      h('p', { class: 'help-toc__title' }, t('help_toc_label')),
-      h('ul', { class: 'help-toc__list' }, sections.map((section) => h('li', null,
-        h('a', {
-          class: 'help-toc__link' + (section.parent ? ' help-toc__link--sub' : ''),
-          href: '#/help/' + encodeURIComponent(section.id),
-          'aria-current': section.id === activeId ? 'page' : null,
-        }, localized(section.title))))));
+  function helpMatches(section, query) {
+    if (!query) return true;
+    const hay = [localized(section.title), localized(section.summary), localized(section.lead)];
+    (section.blocks || []).forEach((block) => {
+      if (block.heading) hay.push(localized(block.heading));
+      (block.paragraphs || []).forEach((item) => hay.push(localized(item)));
+      (block.steps || []).forEach((item) => hay.push(localized(item)));
+      (block.bullets || []).forEach((item) => hay.push(localized(item)));
+      if (block.note) hay.push(localized(block.note));
+    });
+    (section.see || []).forEach((item) => { if (item && item.label) hay.push(localized(item.label)); });
+    return hay.join(' ').toLowerCase().includes(query);
+  }
+
+  function helpTocList(sections, activeId) {
+    return h('ul', { class: 'help-toc__list' }, sections.map((section) => h('li', null,
+      h('a', {
+        class: 'help-toc__link' + (section.parent ? ' help-toc__link--sub' : ''),
+        href: '#/help/' + encodeURIComponent(section.id),
+        'aria-current': section.id === activeId ? 'page' : null,
+      },
+        h('span', { class: 'help-toc__icon' }, icon(HELP_SECTION_ICONS[section.id] || 'help')),
+        h('span', { class: 'help-toc__label' }, localized(section.title))))));
+  }
+
+  function helpTocNode(sections, activeSection) {
+    return h('nav', { class: 'help-toc', 'aria-label': t('help_toc_title') },
+      h('div', { class: 'help-toc__head' },
+        h('a', { class: 'help-toc__back', href: '#/help' }, icon('arrowLeft'), h('span', null, t('help_title'))),
+        h('span', { class: 'help-toc__count' }, String(sections.length))),
+      helpTocList(sections, activeSection.id));
+  }
+
+  function helpAccordionNode(sections, activeSection) {
+    const panelId = 'help-toc-panel';
+    const chevron = h('span', { class: 'help-accordion__chevron' }, icon('chevronDown'));
+    const panel = h('nav', { class: 'help-accordion__panel', id: panelId, 'aria-label': t('help_toc_title'), hidden: true },
+      h('a', { class: 'help-accordion__back', href: '#/help' }, icon('arrowLeft'), h('span', null, t('help_back_to_hub'))),
+      helpTocList(sections, activeSection.id));
+    const toggle = h('button', {
+      class: 'help-accordion__toggle',
+      type: 'button',
+      'aria-expanded': 'false',
+      'aria-controls': panelId,
+      onClick: () => {
+        const open = panel.hidden;
+        panel.hidden = !open;
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        chevron.replaceChildren(icon(open ? 'chevronUp' : 'chevronDown'));
+      },
+    },
+      h('span', { class: 'help-accordion__label' }, icon('listTree'),
+        h('span', null, t('help_toc_title') + ' · ' + localized(activeSection.title))),
+      chevron);
+    return h('div', { class: 'help-accordion' }, toggle, panel);
+  }
+
+  function helpCardNode(root, children, number) {
+    if (children.length) {
+      return h('div', { class: 'card help-card help-card--wide', 'data-help-root': root.id },
+        h('a', { class: 'help-card__head', href: '#/help/' + encodeURIComponent(root.id) },
+          h('span', { class: 'help-card__icon' }, icon(HELP_SECTION_ICONS[root.id] || 'help')),
+          h('span', { class: 'help-card__text' },
+            h('span', { class: 'help-card__eyebrow' }, number + ' · ' + t('help_section_badge')),
+            h('h2', { class: 'help-card__title' }, localized(root.title)),
+            h('p', { class: 'help-card__summary' }, localized(root.summary))),
+          h('span', { class: 'help-card__arrow' }, icon('arrowRight'))),
+        h('div', { class: 'help-nested' },
+          h('p', { class: 'help-nested__title' }, t('help_nested_subjects')),
+          h('div', { class: 'help-nested__grid' }, children.map((child) => h('a', {
+            class: 'help-nested__card',
+            href: '#/help/' + encodeURIComponent(child.id),
+          },
+            h('span', { class: 'help-nested__icon' }, icon(HELP_SECTION_ICONS[child.id] || 'help')),
+            h('span', { class: 'help-nested__label' }, localized(child.title).replace(/^[^:]+:\s*/, '')),
+            h('span', { class: 'help-nested__arrow' }, icon('chevronRight')))))));
+    }
+    return h('a', {
+      class: 'card help-card',
+      href: '#/help/' + encodeURIComponent(root.id),
+      'data-help-root': root.id,
+    },
+      h('span', { class: 'help-card__top' },
+        h('span', { class: 'help-card__icon' }, icon(HELP_SECTION_ICONS[root.id] || 'help')),
+        h('span', { class: 'help-card__num' }, number)),
+      h('span', { class: 'help-card__body' },
+        h('h2', { class: 'help-card__title' }, localized(root.title)),
+        h('p', { class: 'help-card__summary' }, localized(root.summary))),
+      h('span', { class: 'help-card__open' }, h('span', null, t('home_mode_open')), icon('arrowRight')));
   }
 
   function helpHubNode(sections) {
-    return h('div', { class: 'screen' },
-      h('header', { class: 'page-head' },
-        h('h2', { class: 'page-title' }, t('help_title')),
-        h('p', { class: 'page-lead' }, t('help_lead'))),
-      h('div', { class: 'help-grid' }, sections.map((section) =>
-        h('a', { class: 'card help-card', href: '#/help/' + encodeURIComponent(section.id) },
-          h('h3', { class: 'help-card__title' }, localized(section.title)),
-          h('p', { class: 'help-card__summary' }, localized(section.summary))))));
+    const roots = sections.filter((section) => !section.parent);
+    const childrenOf = (id) => sections.filter((section) => section.parent === id);
+    const grid = h('div', { class: 'help-grid' });
+    const empty = h('div', { class: 'card help-empty', hidden: true },
+      h('p', null, t('help_search_empty')),
+      h('button', { class: 'button button--ghost', type: 'button', onClick: () => { input.value = ''; applyQuery(''); input.focus(); } }, t('tasks_reset')));
+    const input = h('input', {
+      class: 'help-search__input',
+      id: 'help-search',
+      type: 'search',
+      placeholder: t('help_search_placeholder'),
+      autocomplete: 'off',
+    });
+    const clear = h('button', {
+      class: 'help-search__clear',
+      type: 'button',
+      'aria-label': t('tasks_reset'),
+      hidden: true,
+      onClick: () => {
+        input.value = '';
+        applyQuery('');
+        input.focus();
+      },
+    }, icon('close'));
+
+    function applyQuery(value) {
+      const query = String(value || '').trim().toLowerCase();
+      let visible = 0;
+      roots.forEach((root) => {
+        const children = childrenOf(root.id);
+        const matches = !query || helpMatches(root, query) || children.some((child) => helpMatches(child, query));
+        const card = grid.querySelector('[data-help-root="' + root.id + '"]');
+        if (card) card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+      empty.hidden = visible > 0;
+      clear.hidden = !query;
+    }
+
+    input.addEventListener('input', () => applyQuery(input.value));
+
+    const search = h('div', { class: 'help-search' },
+      h('label', { class: 'help-search__label', for: 'help-search' }, t('help_search_label')),
+      h('span', { class: 'help-search__field' },
+        h('span', { class: 'help-search__icon' }, icon('search')),
+        input,
+        clear));
+
+    grid.append(...roots.map((root, index) => helpCardNode(root, childrenOf(root.id), String(index + 1).padStart(2, '0'))));
+
+    return h('div', { class: 'screen help-hub' },
+      h('header', { class: 'help-hub__head' },
+        h('p', { class: 'help-eyebrow' }, t('help_eyebrow')),
+        h('h1', { class: 'page-title' }, t('help_title')),
+        h('p', { class: 'page-lead' }, t('help_lead')),
+        h('div', { class: 'help-hint' }, icon('help'), h('span', null, t('help_context_hint')))),
+      search,
+      grid,
+      empty);
   }
 
   function helpSectionNode(sections, section) {
@@ -5829,52 +6041,111 @@
       const target = sections.find((candidate) => candidate.id === item.section);
       if (!target) return null;
       return h('li', null, h('a', { class: 'help-see__link', href: '#/help/' + encodeURIComponent(target.id) },
-        localized(item.label) || localized(target.title)));
+        h('span', { class: 'help-see__icon' }, icon(HELP_SECTION_ICONS[target.id] || 'help')),
+        h('span', null, localized(item.label) || localized(target.title))));
     }).filter(Boolean);
-    const actions = section.open && section.open.href
-      ? h('div', { class: 'help-actions' }, h('a', { class: 'button button--ghost', href: section.open.href },
-        localized(section.open.label) || t('help_open_block')))
+    const open = section.open && section.open.href
+      ? h('div', { class: 'help-actions' }, h('a', { class: 'button button--primary help-open', href: section.open.href },
+        h('span', null, localized(section.open.label) || t('home_mode_open')), icon('externalLink')))
       : null;
     const pager = (prev || next)
-      ? h('nav', { class: 'help-pager', 'aria-label': t('help_toc_label') },
-          prev ? h('a', { class: 'help-pager__link', href: '#/help/' + encodeURIComponent(prev.id), rel: 'prev', title: t('help_prev') },
-            icon('arrowLeft'), h('span', null, localized(prev.title))) : null,
-          next ? h('a', { class: 'help-pager__link help-pager__link--next', href: '#/help/' + encodeURIComponent(next.id), rel: 'next', title: t('help_next') },
-            h('span', null, localized(next.title)), icon('arrowRight')) : null)
+      ? h('nav', { class: 'help-pager', 'aria-label': t('help_pager_aria') },
+          prev ? h('a', { class: 'help-pager__link', href: '#/help/' + encodeURIComponent(prev.id), rel: 'prev' },
+            icon('arrowLeft'),
+            h('span', { class: 'help-pager__text' },
+              h('span', { class: 'help-pager__label' }, t('help_prev_section')),
+              h('span', { class: 'help-pager__title' }, localized(prev.title)))) : null,
+          next ? h('a', { class: 'help-pager__link help-pager__link--next', href: '#/help/' + encodeURIComponent(next.id), rel: 'next' },
+            h('span', { class: 'help-pager__text' },
+              h('span', { class: 'help-pager__label' }, t('help_next_section')),
+              h('span', { class: 'help-pager__title' }, localized(next.title))),
+            icon('arrowRight')) : null)
       : null;
 
-    return h('div', { class: 'screen' },
+    return h('div', { class: 'screen help-article' },
       h('div', { class: 'help-layout' },
-        helpTocNode(sections, section.id),
+        helpTocNode(sections, section),
+        helpAccordionNode(sections, section),
         h('article', { class: 'card help-body' },
-          h('ol', { class: 'help-crumbs' },
-            h('li', null, h('a', { href: '#/help' }, t('help_crumb'))),
-            parent ? h('li', null, h('a', { href: '#/help/' + encodeURIComponent(parent.id) }, localized(parent.title))) : null,
-            h('li', { 'aria-current': 'page' }, localized(section.title))),
-          h('h2', { class: 'page-title' }, localized(section.title)),
-          localized(section.lead) ? h('p', { class: 'page-lead' }, localized(section.lead)) : null,
-          (section.blocks || []).map(helpBlockNode),
-          see.length ? h('section', { class: 'help-see' },
-            h('p', { class: 'help-see__title' }, t('help_see_title')),
-            h('ul', { class: 'help-see__list' }, see)) : null,
-          actions,
+          h('nav', { class: 'help-crumbs-wrap', 'aria-label': t('help_breadcrumbs_aria') },
+            h('ol', { class: 'help-crumbs' },
+              h('li', null, h('a', { href: '#/help' }, t('help_title'))),
+              parent ? h('li', { class: 'help-crumbs__sep', 'aria-hidden': 'true' }, icon('chevronRight')) : null,
+              parent ? h('li', null, h('a', { href: '#/help/' + encodeURIComponent(parent.id) }, localized(parent.title))) : null,
+              h('li', { class: 'help-crumbs__sep', 'aria-hidden': 'true' }, icon('chevronRight')),
+              h('li', { 'aria-current': 'page' }, localized(section.title)))),
+          h('header', { class: 'help-article__head' },
+            h('p', { class: 'help-article__eyebrow' }, helpIcon(section.id),
+              h('span', null, parent ? localized(parent.title) : t('help_title'))),
+            h('h1', { class: 'help-article__title' }, localized(section.title)),
+            localized(section.lead) ? h('p', { class: 'help-article__lead' }, mathText(localized(section.lead))) : null),
+          h('div', { class: 'help-article__blocks' }, (section.blocks || []).map(helpBlockNode)),
+          see.length || open
+            ? h('div', { class: 'help-article__foot' },
+                see.length ? h('section', { class: 'help-see' },
+                  h('h2', { class: 'help-see__title' }, t('help_see_also')),
+                  h('ul', { class: 'help-see__list' }, see)) : null,
+                open)
+            : null,
           pager)));
+  }
+
+  function helpSkeletonNode(isArticle) {
+    if (isArticle) {
+      return h('div', { class: 'screen help-skeleton', 'aria-busy': 'true' },
+        h('div', { class: 'help-layout' },
+          h('div', { class: 'help-toc help-toc--skeleton' }, skeletonLines(6)),
+          h('div', { class: 'card help-body' }, skeletonLines(7))));
+    }
+    return h('div', { class: 'screen help-skeleton', 'aria-busy': 'true' },
+      h('div', { class: 'skeleton-stack', 'aria-hidden': 'true' },
+        h('div', { class: 'skeleton skeleton-line', style: 'width: 18%' }),
+        h('div', { class: 'skeleton skeleton-line skeleton-line--xl', style: 'width: 34%; margin-top: 12px' }),
+        h('div', { class: 'skeleton skeleton-line', style: 'width: 62%; margin-top: 12px' })),
+      h('div', { class: 'help-grid', 'aria-hidden': 'true' }, Array.from({ length: 6 }, () =>
+        h('div', { class: 'card help-card help-card--skeleton' }, skeletonLines(3)))));
+  }
+
+  function helpErrorNode(onRetry) {
+    return h('div', { class: 'screen' },
+      h('section', { class: 'card help-state help-state--error', role: 'alert' },
+        h('span', { class: 'help-state__icon' }, icon('alert')),
+        h('div', { class: 'help-state__body' },
+          h('h1', { class: 'help-state__title' }, t('help_error_title')),
+          h('p', { class: 'help-state__desc' }, t('help_error_desc'))),
+        h('button', { class: 'button button--primary', type: 'button', onClick: onRetry },
+          icon('refresh'), h('span', null, t('help_retry')))));
+  }
+
+  function helpNotFoundNode() {
+    return h('div', { class: 'screen' },
+      h('section', { class: 'card help-state' },
+        h('span', { class: 'help-state__icon' }, icon('help')),
+        h('div', { class: 'help-state__body' },
+          h('h1', { class: 'help-state__title' }, t('help_not_found_title')),
+          h('p', { class: 'help-state__desc' }, t('help_not_found_desc'))),
+        h('a', { class: 'button button--primary', href: '#/help' },
+          icon('arrowLeft'), h('span', null, t('help_back_to_hub')))));
   }
 
   function renderHelp({ view, alive }, sectionId) {
     document.title = 'LUMEN — ' + t('help_title');
-    view.replaceChildren(h('div', { class: 'screen' }, skeletonCard(4)));
+    view.replaceChildren(helpSkeletonNode(Boolean(sectionId)));
     loadHelp()
       .then((data) => {
         if (!alive()) return;
         const sections = helpSections(data);
-        const section = sectionId ? sections.find((item) => item.id === sectionId) : null;
-        view.replaceChildren(section ? helpSectionNode(sections, section) : helpHubNode(sections));
+        if (sectionId) {
+          const section = sections.find((item) => item.id === sectionId);
+          view.replaceChildren(section ? helpSectionNode(sections, section) : helpNotFoundNode());
+        } else {
+          view.replaceChildren(helpHubNode(sections));
+        }
         window.scrollTo(0, 0);
       })
-      .catch((error) => {
+      .catch(() => {
         if (!alive()) return;
-        view.replaceChildren(errorCard(error, () => renderRoute()));
+        view.replaceChildren(helpErrorNode(() => renderRoute()));
       });
   }
 
