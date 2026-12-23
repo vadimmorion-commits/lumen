@@ -1,0 +1,451 @@
+{
+  "cases": [
+    {
+      "id": "complex.sum_real.1",
+      "description": "Действительная часть суммы: re1 = 2, re2 = 3",
+      "model": {
+        "problem_id": "golden-complex-sum-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re1", "value": 2 }, { "symbol": "re2", "value": 3 }],
+        "unknowns": [{ "symbol": "re_sum" }], "equations": [], "requested_outputs": ["re_sum"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_sum": "5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.sum_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.sum_real.2",
+      "description": "Действительная часть суммы: re1 = −4, re2 = 7",
+      "model": {
+        "problem_id": "golden-complex-sum-real-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re1", "value": -4 }, { "symbol": "re2", "value": 7 }],
+        "unknowns": [{ "symbol": "re_sum" }], "equations": [], "requested_outputs": ["re_sum"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_sum": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.sum_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.sum_real.inverse.1",
+      "description": "Обратная форма: re2 по re_sum = 5 и re1 = 2",
+      "model": {
+        "problem_id": "golden-complex-sum-real-inv-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re_sum", "value": 5 }, { "symbol": "re1", "value": 2 }],
+        "unknowns": [{ "symbol": "re2" }], "equations": [], "requested_outputs": ["re2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re2": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.sum_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.sum_imag.1",
+      "description": "Мнимая часть суммы: im1 = 1, im2 = 4",
+      "model": {
+        "problem_id": "golden-complex-sum-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "im1", "value": 1 }, { "symbol": "im2", "value": 4 }],
+        "unknowns": [{ "symbol": "im_sum" }], "equations": [], "requested_outputs": ["im_sum"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_sum": "5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.sum_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.modulus.1",
+      "description": "Модуль z = 3 + 4i",
+      "model": {
+        "problem_id": "golden-complex-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 3 }, { "symbol": "im", "value": 4 }],
+        "unknowns": [{ "symbol": "mod_z" }], "equations": [], "requested_outputs": ["mod_z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mod_z": "5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.modulus.2",
+      "description": "Модуль z = 6 + 8i",
+      "model": {
+        "problem_id": "golden-complex-modulus-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 6 }, { "symbol": "im", "value": 8 }],
+        "unknowns": [{ "symbol": "mod_z" }], "equations": [], "requested_outputs": ["mod_z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mod_z": "10" }],
+      "required_rule_ids": ["mathematics.complex_numbers.modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.modulus.inverse.1",
+      "description": "Обратная форма модуля: re по |z| = 5 и im = 4",
+      "model": {
+        "problem_id": "golden-complex-modulus-inv-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_z", "value": 5 }, { "symbol": "im", "value": 4 }],
+        "unknowns": [{ "symbol": "re" }], "equations": [], "requested_outputs": ["re"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.argument.1",
+      "description": "Аргумент z = 1 + i",
+      "model": {
+        "problem_id": "golden-complex-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 1 }, { "symbol": "im", "value": 1 }],
+        "unknowns": [{ "symbol": "arg_z" }], "equations": [], "requested_outputs": ["arg_z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arg_z": "0.7853981633974483" }],
+      "required_rule_ids": ["mathematics.complex_numbers.argument"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.argument.2",
+      "description": "Аргумент z = 1 − i",
+      "model": {
+        "problem_id": "golden-complex-argument-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 1 }, { "symbol": "im", "value": -1 }],
+        "unknowns": [{ "symbol": "arg_z" }], "equations": [], "requested_outputs": ["arg_z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arg_z": "-0.7853981633974483" }],
+      "required_rule_ids": ["mathematics.complex_numbers.argument"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.multiply_real.1",
+      "description": "(1 + i)(2 + 3i): действительная часть",
+      "model": {
+        "problem_id": "golden-complex-multiply-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 1 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 2 }, { "symbol": "im2", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "re_prod" }], "equations": [], "requested_outputs": ["re_prod"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_prod": "-1" }],
+      "required_rule_ids": ["mathematics.complex_numbers.multiply_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.multiply_real.2",
+      "description": "(2 + i)(1 − i): действительная часть",
+      "model": {
+        "problem_id": "golden-complex-multiply-real-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "re_prod" }], "equations": [], "requested_outputs": ["re_prod"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_prod": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.multiply_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.multiply_imag.1",
+      "description": "(1 + i)(2 + 3i): мнимая часть",
+      "model": {
+        "problem_id": "golden-complex-multiply-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 1 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 2 }, { "symbol": "im2", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "im_prod" }], "equations": [], "requested_outputs": ["im_prod"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_prod": "5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.multiply_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.multiply_imag.2",
+      "description": "(2 + i)(1 − i): мнимая часть",
+      "model": {
+        "problem_id": "golden-complex-multiply-imag-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "im_prod" }], "equations": [], "requested_outputs": ["im_prod"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_prod": "-1" }],
+      "required_rule_ids": ["mathematics.complex_numbers.multiply_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.divide_denominator.1",
+      "description": "Квадрат модуля делителя z₂ = 3 + 4i",
+      "model": {
+        "problem_id": "golden-complex-divide-denom-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re2", "value": 3 }, { "symbol": "im2", "value": 4 }],
+        "unknowns": [{ "symbol": "norm_sq" }], "equations": [], "requested_outputs": ["norm_sq"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "norm_sq": "25" }],
+      "required_rule_ids": ["mathematics.complex_numbers.divide_denominator"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.divide_real.1",
+      "description": "Действительная часть (2 + i)/(1 + 2i) = 4/5",
+      "model": {
+        "problem_id": "golden-complex-divide-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": 2 },
+          { "symbol": "norm_sq", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "re_div" }], "equations": [], "requested_outputs": ["re_div"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_div": "4/5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.divide_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.divide_real.chain.1",
+      "description": "Цепочка из двух правил: norm_sq, затем re_div для (2 + i)/(1 + 2i)",
+      "model": {
+        "problem_id": "golden-complex-divide-real-chain-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": 2 }
+        ],
+        "unknowns": [{ "symbol": "re_div" }], "equations": [], "requested_outputs": ["re_div"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_div": "4/5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.divide_denominator", "mathematics.complex_numbers.divide_real"],
+      "expected_min_steps": 2, "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.divide_imag.1",
+      "description": "Мнимая часть (2 + i)/(1 + 2i) = −3/5",
+      "model": {
+        "problem_id": "golden-complex-divide-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": 2 },
+          { "symbol": "norm_sq", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "im_div" }], "equations": [], "requested_outputs": ["im_div"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_div": "-3/5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.divide_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.divide_imag.2",
+      "description": "Мнимая часть (3 + 4i)/(2 − i) = 11/5",
+      "model": {
+        "problem_id": "golden-complex-divide-imag-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 3 }, { "symbol": "im1", "value": 4 },
+          { "symbol": "re2", "value": 2 }, { "symbol": "im2", "value": -1 },
+          { "symbol": "norm_sq", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "im_div" }], "equations": [], "requested_outputs": ["im_div"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_div": "11/5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.divide_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.power_modulus.1",
+      "description": "Модуль степени: |z| = 2, n = 3 → 8",
+      "model": {
+        "problem_id": "golden-complex-power-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_z", "value": 2 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "mod_pow" }], "equations": [], "requested_outputs": ["mod_pow"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mod_pow": "8" }],
+      "required_rule_ids": ["mathematics.complex_numbers.power_modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.power_modulus.inverse.1",
+      "description": "Обратная форма: n по |zⁿ| = 8 и |z| = 2",
+      "model": {
+        "problem_id": "golden-complex-power-modulus-inv-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_pow", "value": 8 }, { "symbol": "mod_z", "value": 2 }],
+        "unknowns": [{ "symbol": "n" }], "equations": [], "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "n": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.power_modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.power_argument.1",
+      "description": "Аргумент степени: φ = 1, n = 3 → 3",
+      "model": {
+        "problem_id": "golden-complex-power-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "arg_pow" }], "equations": [], "requested_outputs": ["arg_pow"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arg_pow": "3" }],
+      "required_rule_ids": ["mathematics.complex_numbers.power_argument"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.power_real.1",
+      "description": "Действительная часть степени: |zⁿ| = 2, nφ = 0 → 2",
+      "model": {
+        "problem_id": "golden-complex-power-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_pow", "value": 2 }, { "symbol": "arg_pow", "value": 0 }],
+        "unknowns": [{ "symbol": "re_pow" }], "equations": [], "requested_outputs": ["re_pow"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_pow": "2" }],
+      "required_rule_ids": ["mathematics.complex_numbers.power_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.power_imag.1",
+      "description": "Мнимая часть степени: |zⁿ| = 2, nφ = 1 → 2·sin(1)",
+      "model": {
+        "problem_id": "golden-complex-power-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_pow", "value": 2 }, { "symbol": "arg_pow", "value": 1 }],
+        "unknowns": [{ "symbol": "im_pow" }], "equations": [], "requested_outputs": ["im_pow"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_pow": "1.682941969615793" }],
+      "required_rule_ids": ["mathematics.complex_numbers.power_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.root_modulus.1",
+      "description": "Модуль корня: |z| = 16, n = 4 → 2",
+      "model": {
+        "problem_id": "golden-complex-root-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_z", "value": 16 }, { "symbol": "n", "value": 4 }],
+        "unknowns": [{ "symbol": "mod_root" }], "equations": [], "requested_outputs": ["mod_root"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mod_root": "2" }],
+      "required_rule_ids": ["mathematics.complex_numbers.root_modulus"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.root_argument.1",
+      "description": "Аргумент корня: φ = 0, n = 3, k = 1 → 2π/3",
+      "model": {
+        "problem_id": "golden-complex-root-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 0 }, { "symbol": "n", "value": 3 }, { "symbol": "k", "value": 1 }],
+        "unknowns": [{ "symbol": "arg_root" }], "equations": [], "requested_outputs": ["arg_root"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arg_root": "2.0943951023931953" }],
+      "required_rule_ids": ["mathematics.complex_numbers.root_argument"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.root_argument.2",
+      "description": "Аргумент корня: φ = 1, n = 2, k = 0 → 0.5",
+      "model": {
+        "problem_id": "golden-complex-root-argument-2",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }, { "symbol": "n", "value": 2 }, { "symbol": "k", "value": 0 }],
+        "unknowns": [{ "symbol": "arg_root" }], "equations": [], "requested_outputs": ["arg_root"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arg_root": "0.5" }],
+      "required_rule_ids": ["mathematics.complex_numbers.root_argument"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.euler_real.1",
+      "description": "Действительная часть e^{i}: cos(1)",
+      "model": {
+        "problem_id": "golden-complex-euler-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }],
+        "unknowns": [{ "symbol": "re_e" }], "equations": [], "requested_outputs": ["re_e"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "re_e": "0.5403023058681398" }],
+      "required_rule_ids": ["mathematics.complex_numbers.euler_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "complex.euler_imag.1",
+      "description": "Мнимая часть e^{i}: sin(1)",
+      "model": {
+        "problem_id": "golden-complex-euler-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }],
+        "unknowns": [{ "symbol": "im_e" }], "equations": [], "requested_outputs": ["im_e"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "im_e": "0.8414709848078965" }],
+      "required_rule_ids": ["mathematics.complex_numbers.euler_imag"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

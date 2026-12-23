@@ -1,0 +1,608 @@
+{
+  "package_id": "mathematics.complex_numbers",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "complex_numbers",
+  "source": "LUMEN mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.complex_numbers.sum_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Действительная часть суммы комплексных чисел",
+      "description": "При сложении комплексных чисел действительные части складываются: Re(z₁ + z₂) = Re(z₁) + Re(z₂).",
+      "inputs": [
+        { "symbol": "re1", "type": "scalar", "description": "Действительная часть z₁" },
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть z₂" }
+      ],
+      "outputs": [
+        { "symbol": "re_sum", "type": "scalar", "description": "Действительная часть суммы z₁ + z₂" }
+      ],
+      "expression": "re_sum = re1 + re2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "re1 = re_sum - re2",
+        "re2 = re_sum - re1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.sum_real",
+      "explanation_data": { "rule": "re_sum = re1 + re2" },
+      "golden_examples": [
+        { "name": "re1 = 2, re2 = 3", "inputs": { "re1": 2, "re2": 3 }, "expected": { "re_sum": 5 } },
+        { "name": "re1 = −4, re2 = 7", "inputs": { "re1": -4, "re2": 7 }, "expected": { "re_sum": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.sum_imag",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Мнимая часть суммы комплексных чисел",
+      "description": "При сложении комплексных чисел мнимые части складываются: Im(z₁ + z₂) = Im(z₁) + Im(z₂).",
+      "inputs": [
+        { "symbol": "im1", "type": "scalar", "description": "Мнимая часть z₁" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть z₂" }
+      ],
+      "outputs": [
+        { "symbol": "im_sum", "type": "scalar", "description": "Мнимая часть суммы z₁ + z₂" }
+      ],
+      "expression": "im_sum = im1 + im2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "im1 = im_sum - im2",
+        "im2 = im_sum - im1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.sum_imag",
+      "explanation_data": { "rule": "im_sum = im1 + im2" },
+      "golden_examples": [
+        { "name": "im1 = 1, im2 = 4", "inputs": { "im1": 1, "im2": 4 }, "expected": { "im_sum": 5 } },
+        { "name": "im1 = −2, im2 = 7", "inputs": { "im1": -2, "im2": 7 }, "expected": { "im_sum": 5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.modulus",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Модуль комплексного числа",
+      "description": "Модуль комплексного числа z = re + i·im равен расстоянию от начала координат: |z| = √(re² + im²).",
+      "inputs": [
+        { "symbol": "re", "type": "scalar", "description": "Действительная часть z" },
+        { "symbol": "im", "type": "scalar", "description": "Мнимая часть z" }
+      ],
+      "outputs": [
+        { "symbol": "mod_z", "type": "scalar", "description": "Модуль |z|" }
+      ],
+      "expression": "mod_z = sqrt(re^2 + im^2)",
+      "preconditions": [],
+      "constraints": ["mod_z > 0"],
+      "inverse_forms": [
+        "re = sqrt(mod_z^2 - im^2)",
+        "im = sqrt(mod_z^2 - re^2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.modulus",
+      "explanation_data": { "rule": "mod_z = sqrt(re^2 + im^2)" },
+      "golden_examples": [
+        { "name": "z = 3 + 4i", "inputs": { "re": 3, "im": 4 }, "expected": { "mod_z": 5 } },
+        { "name": "z = 6 + 8i", "inputs": { "re": 6, "im": 8 }, "expected": { "mod_z": 10 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.argument",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Аргумент комплексного числа",
+      "description": "Для точки в правой полуплоскости (re > 0) аргумент равен φ = arctg(im / re).",
+      "inputs": [
+        { "symbol": "re", "type": "scalar", "description": "Действительная часть z" },
+        { "symbol": "im", "type": "scalar", "description": "Мнимая часть z" }
+      ],
+      "outputs": [
+        { "symbol": "arg_z", "type": "scalar", "description": "Аргумент φ в радианах" }
+      ],
+      "expression": "arg_z = atand(im / re) * pi / 180",
+      "preconditions": [],
+      "constraints": ["re > 0"],
+      "inverse_forms": [
+        "re = im / tan(arg_z)",
+        "im = re * tan(arg_z)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.argument",
+      "explanation_data": { "rule": "arg_z = atand(im / re) * pi / 180" },
+      "golden_examples": [
+        { "name": "z = 1 + i", "inputs": { "re": 1, "im": 1 }, "expected": { "arg_z": 0.7853981633974483 } },
+        { "name": "z = 1 − i", "inputs": { "re": 1, "im": -1 }, "expected": { "arg_z": -0.7853981633974483 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.multiply_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Действительная часть произведения комплексных чисел",
+      "description": "При умножении (re1 + i·im1)(re2 + i·im2) действительная часть равна re1·re2 − im1·im2.",
+      "inputs": [
+        { "symbol": "re1", "type": "scalar", "description": "Действительная часть z₁" },
+        { "symbol": "im1", "type": "scalar", "description": "Мнимая часть z₁" },
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть z₂" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть z₂" }
+      ],
+      "outputs": [
+        { "symbol": "re_prod", "type": "scalar", "description": "Действительная часть произведения z₁·z₂" }
+      ],
+      "expression": "re_prod = re1 * re2 - im1 * im2",
+      "preconditions": [],
+      "constraints": ["re1 != 0", "im1 != 0", "re2 != 0", "im2 != 0"],
+      "inverse_forms": [
+        "re1 = (re_prod + im1 * im2) / re2",
+        "im1 = (re1 * re2 - re_prod) / im2",
+        "re2 = (re_prod + im1 * im2) / re1",
+        "im2 = (re1 * re2 - re_prod) / im1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.multiply_real",
+      "explanation_data": { "rule": "re_prod = re1 * re2 - im1 * im2" },
+      "golden_examples": [
+        { "name": "(1 + i)(2 + 3i)", "inputs": { "re1": 1, "im1": 1, "re2": 2, "im2": 3 }, "expected": { "re_prod": -1 } },
+        { "name": "(2 + i)(1 − i)", "inputs": { "re1": 2, "im1": 1, "re2": 1, "im2": -1 }, "expected": { "re_prod": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.multiply_imag",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Мнимая часть произведения комплексных чисел",
+      "description": "При умножении (re1 + i·im1)(re2 + i·im2) мнимая часть равна re1·im2 + im1·re2.",
+      "inputs": [
+        { "symbol": "re1", "type": "scalar", "description": "Действительная часть z₁" },
+        { "symbol": "im1", "type": "scalar", "description": "Мнимая часть z₁" },
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть z₂" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть z₂" }
+      ],
+      "outputs": [
+        { "symbol": "im_prod", "type": "scalar", "description": "Мнимая часть произведения z₁·z₂" }
+      ],
+      "expression": "im_prod = re1 * im2 + im1 * re2",
+      "preconditions": [],
+      "constraints": ["re1 != 0", "im1 != 0", "re2 != 0", "im2 != 0"],
+      "inverse_forms": [
+        "re1 = (im_prod - im1 * re2) / im2",
+        "im1 = (im_prod - re1 * im2) / re2",
+        "re2 = (im_prod - re1 * im2) / im1",
+        "im2 = (im_prod - im1 * re2) / re1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.multiply_imag",
+      "explanation_data": { "rule": "im_prod = re1 * im2 + im1 * re2" },
+      "golden_examples": [
+        { "name": "(1 + i)(2 + 3i)", "inputs": { "re1": 1, "im1": 1, "re2": 2, "im2": 3 }, "expected": { "im_prod": 5 } },
+        { "name": "(2 + i)(1 − i)", "inputs": { "re1": 2, "im1": 1, "re2": 1, "im2": -1 }, "expected": { "im_prod": -1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.divide_denominator",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Квадрат модуля делителя",
+      "description": "При делении комплексных чисел знаменатель умножается на сопряжённое: norm_sq = re2² + im2².",
+      "inputs": [
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть делителя z₂" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть делителя z₂" }
+      ],
+      "outputs": [
+        { "symbol": "norm_sq", "type": "scalar", "description": "Квадрат модуля делителя re2² + im2²" }
+      ],
+      "expression": "norm_sq = re2^2 + im2^2",
+      "preconditions": [],
+      "constraints": ["norm_sq > 0"],
+      "inverse_forms": [
+        "re2 = sqrt(norm_sq - im2^2)",
+        "im2 = sqrt(norm_sq - re2^2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.divide_denominator",
+      "explanation_data": { "rule": "norm_sq = re2^2 + im2^2" },
+      "golden_examples": [
+        { "name": "z₂ = 3 + 4i", "inputs": { "re2": 3, "im2": 4 }, "expected": { "norm_sq": 25 } },
+        { "name": "z₂ = 1 + 2i", "inputs": { "re2": 1, "im2": 2 }, "expected": { "norm_sq": 5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.divide_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Действительная часть частного комплексных чисел",
+      "description": "z₁ / z₂ = (re1·re2 + im1·im2) / (re2² + im2²) по действительной части.",
+      "inputs": [
+        { "symbol": "re1", "type": "scalar", "description": "Действительная часть делимого z₁" },
+        { "symbol": "im1", "type": "scalar", "description": "Мнимая часть делимого z₁" },
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть делителя z₂" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть делителя z₂" },
+        { "symbol": "norm_sq", "type": "scalar", "description": "Квадрат модуля делителя re2² + im2²" }
+      ],
+      "outputs": [
+        { "symbol": "re_div", "type": "scalar", "description": "Действительная часть частного z₁ / z₂" }
+      ],
+      "expression": "re_div = (re1 * re2 + im1 * im2) / norm_sq",
+      "preconditions": [],
+      "constraints": ["norm_sq > 0", "re1 != 0", "im1 != 0", "re2 != 0", "im2 != 0", "re_div != 0"],
+      "inverse_forms": [
+        "re1 = (re_div * norm_sq - im1 * im2) / re2",
+        "im1 = (re_div * norm_sq - re1 * re2) / im2",
+        "re2 = (re_div * norm_sq - im1 * im2) / re1",
+        "im2 = (re_div * norm_sq - re1 * re2) / im1",
+        "norm_sq = (re1 * re2 + im1 * im2) / re_div"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.divide_real",
+      "explanation_data": { "rule": "re_div = (re1 * re2 + im1 * im2) / norm_sq" },
+      "golden_examples": [
+        { "name": "(2 + i) / (1 + 2i)", "inputs": { "re1": 2, "im1": 1, "re2": 1, "im2": 2, "norm_sq": 5 }, "expected": { "re_div": "4/5" } },
+        { "name": "(3 + 4i) / (2 − i)", "inputs": { "re1": 3, "im1": 4, "re2": 2, "im2": -1, "norm_sq": 5 }, "expected": { "re_div": "2/5" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.divide_imag",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Мнимая часть частного комплексных чисел",
+      "description": "z₁ / z₂ = (im1·re2 − re1·im2) / (re2² + im2²) по мнимой части.",
+      "inputs": [
+        { "symbol": "re1", "type": "scalar", "description": "Действительная часть делимого z₁" },
+        { "symbol": "im1", "type": "scalar", "description": "Мнимая часть делимого z₁" },
+        { "symbol": "re2", "type": "scalar", "description": "Действительная часть делителя z₂" },
+        { "symbol": "im2", "type": "scalar", "description": "Мнимая часть делителя z₂" },
+        { "symbol": "norm_sq", "type": "scalar", "description": "Квадрат модуля делителя re2² + im2²" }
+      ],
+      "outputs": [
+        { "symbol": "im_div", "type": "scalar", "description": "Мнимая часть частного z₁ / z₂" }
+      ],
+      "expression": "im_div = (im1 * re2 - re1 * im2) / norm_sq",
+      "preconditions": [],
+      "constraints": ["norm_sq > 0", "re1 != 0", "im1 != 0", "re2 != 0", "im2 != 0", "im_div != 0"],
+      "inverse_forms": [
+        "im1 = (im_div * norm_sq + re1 * im2) / re2",
+        "re1 = (im1 * re2 - im_div * norm_sq) / im2",
+        "re2 = (im_div * norm_sq + re1 * im2) / im1",
+        "im2 = (im1 * re2 - im_div * norm_sq) / re1",
+        "norm_sq = (im1 * re2 - re1 * im2) / im_div"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.divide_imag",
+      "explanation_data": { "rule": "im_div = (im1 * re2 - re1 * im2) / norm_sq" },
+      "golden_examples": [
+        { "name": "(2 + i) / (1 + 2i)", "inputs": { "re1": 2, "im1": 1, "re2": 1, "im2": 2, "norm_sq": 5 }, "expected": { "im_div": "-3/5" } },
+        { "name": "(3 + 4i) / (2 − i)", "inputs": { "re1": 3, "im1": 4, "re2": 2, "im2": -1, "norm_sq": 5 }, "expected": { "im_div": "11/5" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.power_modulus",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Модуль степени комплексного числа (формула Муавра)",
+      "description": "При возведении в степень n модуль возводится в эту степень: |zⁿ| = |z|ⁿ.",
+      "inputs": [
+        { "symbol": "mod_z", "type": "scalar", "description": "Модуль |z|" },
+        { "symbol": "n", "type": "scalar", "description": "Натуральная степень n" }
+      ],
+      "outputs": [
+        { "symbol": "mod_pow", "type": "scalar", "description": "Модуль степени |zⁿ|" }
+      ],
+      "expression": "mod_pow = pow(mod_z, n)",
+      "preconditions": [],
+      "constraints": ["mod_z > 0", "n != 0"],
+      "inverse_forms": [
+        "mod_z = pow(mod_pow, 1 / n)",
+        "n = ln(mod_pow) / ln(mod_z)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.power_modulus",
+      "explanation_data": { "rule": "mod_pow = pow(mod_z, n)" },
+      "golden_examples": [
+        { "name": "|z| = 2, n = 3", "inputs": { "mod_z": 2, "n": 3 }, "expected": { "mod_pow": 8 } },
+        { "name": "|z| = 3, n = 2", "inputs": { "mod_z": 3, "n": 2 }, "expected": { "mod_pow": 9 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.power_argument",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Аргумент степени комплексного числа (формула Муавра)",
+      "description": "При возведении в степень n аргумент умножается на n: arg(zⁿ) = n·φ.",
+      "inputs": [
+        { "symbol": "phi", "type": "scalar", "description": "Аргумент φ в радианах" },
+        { "symbol": "n", "type": "scalar", "description": "Натуральная степень n" }
+      ],
+      "outputs": [
+        { "symbol": "arg_pow", "type": "scalar", "description": "Аргумент степени arg(zⁿ)" }
+      ],
+      "expression": "arg_pow = n * phi",
+      "preconditions": [],
+      "constraints": ["n != 0", "phi != 0"],
+      "inverse_forms": [
+        "phi = arg_pow / n",
+        "n = arg_pow / phi"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.power_argument",
+      "explanation_data": { "rule": "arg_pow = n * phi" },
+      "golden_examples": [
+        { "name": "φ = 1, n = 3", "inputs": { "phi": 1, "n": 3 }, "expected": { "arg_pow": 3 } },
+        { "name": "φ = 2, n = 3", "inputs": { "phi": 2, "n": 3 }, "expected": { "arg_pow": 6 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.power_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Действительная часть степени по формуле Муавра",
+      "description": "zⁿ = |z|ⁿ·(cos(nφ) + i·sin(nφ)): действительная часть равна |z|ⁿ·cos(nφ).",
+      "inputs": [
+        { "symbol": "mod_pow", "type": "scalar", "description": "Модуль степени |zⁿ|" },
+        { "symbol": "arg_pow", "type": "scalar", "description": "Аргумент степени nφ в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "re_pow", "type": "scalar", "description": "Действительная часть zⁿ" }
+      ],
+      "expression": "re_pow = mod_pow * cos(arg_pow)",
+      "preconditions": [],
+      "constraints": ["mod_pow > 0"],
+      "inverse_forms": [
+        "mod_pow = re_pow / cos(arg_pow)",
+        "arg_pow = acosd(re_pow / mod_pow) * pi / 180"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.power_real",
+      "explanation_data": { "rule": "re_pow = mod_pow * cos(arg_pow)" },
+      "golden_examples": [
+        { "name": "|zⁿ| = 2, nφ = 0", "inputs": { "mod_pow": 2, "arg_pow": 0 }, "expected": { "re_pow": 2 } },
+        { "name": "|zⁿ| = 1, nφ = 0", "inputs": { "mod_pow": 1, "arg_pow": 0 }, "expected": { "re_pow": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.power_imag",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Мнимая часть степени по формуле Муавра",
+      "description": "zⁿ = |z|ⁿ·(cos(nφ) + i·sin(nφ)): мнимая часть равна |z|ⁿ·sin(nφ).",
+      "inputs": [
+        { "symbol": "mod_pow", "type": "scalar", "description": "Модуль степени |zⁿ|" },
+        { "symbol": "arg_pow", "type": "scalar", "description": "Аргумент степени nφ в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "im_pow", "type": "scalar", "description": "Мнимая часть zⁿ" }
+      ],
+      "expression": "im_pow = mod_pow * sin(arg_pow)",
+      "preconditions": [],
+      "constraints": ["mod_pow > 0"],
+      "inverse_forms": [
+        "mod_pow = im_pow / sin(arg_pow)",
+        "arg_pow = asind(im_pow / mod_pow) * pi / 180"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.power_imag",
+      "explanation_data": { "rule": "im_pow = mod_pow * sin(arg_pow)" },
+      "golden_examples": [
+        { "name": "|zⁿ| = 2, nφ = 1", "inputs": { "mod_pow": 2, "arg_pow": 1 }, "expected": { "im_pow": 1.682941969615793 } },
+        { "name": "|zⁿ| = 1, nφ = 1", "inputs": { "mod_pow": 1, "arg_pow": 1 }, "expected": { "im_pow": 0.8414709848078965 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.root_modulus",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Модуль корня n-й степени из комплексного числа",
+      "description": "Все корни n-й степени имеют один модуль: |z|^(1/n).",
+      "inputs": [
+        { "symbol": "mod_z", "type": "scalar", "description": "Модуль |z|" },
+        { "symbol": "n", "type": "scalar", "description": "Степень корня n" }
+      ],
+      "outputs": [
+        { "symbol": "mod_root", "type": "scalar", "description": "Модуль корня |z|^(1/n)" }
+      ],
+      "expression": "mod_root = pow(mod_z, 1 / n)",
+      "preconditions": [],
+      "constraints": ["mod_z > 0", "n != 0"],
+      "inverse_forms": [
+        "mod_z = pow(mod_root, n)",
+        "n = ln(mod_z) / ln(mod_root)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.root_modulus",
+      "explanation_data": { "rule": "mod_root = pow(mod_z, 1 / n)" },
+      "golden_examples": [
+        { "name": "|z| = 16, n = 4", "inputs": { "mod_z": 16, "n": 4 }, "expected": { "mod_root": 2 } },
+        { "name": "|z| = 81, n = 4", "inputs": { "mod_z": 81, "n": 4 }, "expected": { "mod_root": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.root_argument",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Аргумент корня n-й степени из комплексного числа",
+      "description": "Аргументы корней n-й степени: (φ + 2πk) / n, k = 0, 1, …, n − 1.",
+      "inputs": [
+        { "symbol": "phi", "type": "scalar", "description": "Аргумент φ в радианах" },
+        { "symbol": "n", "type": "scalar", "description": "Степень корня n" },
+        { "symbol": "k", "type": "scalar", "description": "Номер ветви k" }
+      ],
+      "outputs": [
+        { "symbol": "arg_root", "type": "scalar", "description": "Аргумент корня (φ + 2πk) / n" }
+      ],
+      "expression": "arg_root = (phi + 2 * pi * k) / n",
+      "preconditions": [],
+      "constraints": ["n != 0", "arg_root != 0"],
+      "inverse_forms": [
+        "phi = arg_root * n - 2 * pi * k",
+        "n = (phi + 2 * pi * k) / arg_root",
+        "k = (arg_root * n - phi) / (2 * pi)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.root_argument",
+      "explanation_data": { "rule": "arg_root = (phi + 2 * pi * k) / n" },
+      "golden_examples": [
+        { "name": "φ = 0, n = 3, k = 1", "inputs": { "phi": 0, "n": 3, "k": 1 }, "expected": { "arg_root": 2.0943951023931953 } },
+        { "name": "φ = 1, n = 2, k = 0", "inputs": { "phi": 1, "n": 2, "k": 0 }, "expected": { "arg_root": 0.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.euler_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Действительная часть e^{iφ}",
+      "description": "По формуле Эйлера e^{iφ} = cos φ + i·sin φ, поэтому действительная часть равна cos φ.",
+      "inputs": [
+        { "symbol": "phi", "type": "scalar", "description": "Угол φ в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "re_e", "type": "scalar", "description": "Действительная часть e^{iφ}" }
+      ],
+      "expression": "re_e = cos(phi)",
+      "preconditions": [],
+      "constraints": ["re_e >= -1", "re_e <= 1"],
+      "inverse_forms": [
+        "phi = acosd(re_e) * pi / 180"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.euler_real",
+      "explanation_data": { "rule": "re_e = cos(phi)" },
+      "golden_examples": [
+        { "name": "φ = 1", "inputs": { "phi": 1 }, "expected": { "re_e": 0.5403023058681398 } },
+        { "name": "φ = 2", "inputs": { "phi": 2 }, "expected": { "re_e": -0.4161468365471424 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.complex_numbers.euler_imag",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Мнимая часть e^{iφ}",
+      "description": "По формуле Эйлера e^{iφ} = cos φ + i·sin φ, поэтому мнимая часть равна sin φ.",
+      "inputs": [
+        { "symbol": "phi", "type": "scalar", "description": "Угол φ в радианах" }
+      ],
+      "outputs": [
+        { "symbol": "im_e", "type": "scalar", "description": "Мнимая часть e^{iφ}" }
+      ],
+      "expression": "im_e = sin(phi)",
+      "preconditions": [],
+      "constraints": ["im_e >= -1", "im_e <= 1"],
+      "inverse_forms": [
+        "phi = asind(im_e) * pi / 180"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.complex_numbers.euler_imag",
+      "explanation_data": { "rule": "im_e = sin(phi)" },
+      "golden_examples": [
+        { "name": "φ = 1", "inputs": { "phi": 1 }, "expected": { "im_e": 0.8414709848078965 } },
+        { "name": "φ = 0.5", "inputs": { "phi": 0.5 }, "expected": { "im_e": 0.479425538604203 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

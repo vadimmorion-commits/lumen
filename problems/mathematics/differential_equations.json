@@ -1,0 +1,263 @@
+{
+  "package_id": "mathematics.differential_equations.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "differential_equations",
+  "source": "LUMEN problem corpus, mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.ode.direct.1",
+      "title": { "ru": "Простейшее уравнение y′ = 3", "uk": "Найпростіше рівняння y′ = 3", "en": "Simplest equation y′ = 3" },
+      "statement": {
+        "ru": "Решите задачу Коши y′ = 3, y(0) = 2. Найдите y(4).",
+        "uk": "Розв'яжіть задачу Коші y′ = 3, y(0) = 2. Знайдіть y(4).",
+        "en": "Solve the Cauchy problem y′ = 3, y(0) = 2. Find y(4)."
+      },
+      "model": {
+        "problem_id": "problem-ode-direct-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 2 }, { "symbol": "slope", "value": 3 }, { "symbol": "x_val", "value": 4 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "parameters": [
+        { "symbol": "x_val", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "2", "max": "6", "step": "2" }
+      ],
+      "expected_answer": { "y_x": "14" },
+      "difficulty": 1,
+      "tags": ["differential_equations", "direct"]
+    },
+    {
+      "id": "problem.ode.separable.1",
+      "title": { "ru": "Уравнение с разделяющимися переменными", "uk": "Рівняння з відокремлюваними змінними", "en": "Separable equation" },
+      "statement": {
+        "ru": "Решите задачу Коши y′ = 0.5·y, y(0) = 2. Найдите y(2).",
+        "uk": "Розв'яжіть задачу Коші y′ = 0.5·y, y(0) = 2. Знайдіть y(2).",
+        "en": "Solve the Cauchy problem y′ = 0.5·y, y(0) = 2. Find y(2)."
+      },
+      "model": {
+        "problem_id": "problem-ode-separable-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 2 }, { "symbol": "k_rate", "value": 0.5 }, { "symbol": "x_val", "value": 2 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "parameters": [
+        { "symbol": "x_val", "label": { "ru": "Точка x", "uk": "Точка x", "en": "Point x" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "y_x": "5.436563656918" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "separable"]
+    },
+    {
+      "id": "problem.ode.homogeneous.1",
+      "title": { "ru": "Однородное уравнение y′ = 2·y/x", "uk": "Однорідне рівняння y′ = 2·y/x", "en": "Homogeneous equation y′ = 2·y/x" },
+      "statement": {
+        "ru": "Решите уравнение y′ = 2·y/x с условием y(1) = 3. Найдите y(2).",
+        "uk": "Розв'яжіть рівняння y′ = 2·y/x з умовою y(1) = 3. Знайдіть y(2).",
+        "en": "Solve y′ = 2·y/x with y(1) = 3. Find y(2)."
+      },
+      "model": {
+        "problem_id": "problem-ode-homogeneous-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "x0", "value": 1 }, { "symbol": "y0", "value": 3 }, { "symbol": "x_val", "value": 2 }, { "symbol": "k_power", "value": 2 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "parameters": [
+        { "symbol": "y0", "label": { "ru": "Начальное значение y(1)", "uk": "Початкове значення y(1)", "en": "Initial value y(1)" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "y_x": "12" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "homogeneous"]
+    },
+    {
+      "id": "problem.ode.steady.1",
+      "title": { "ru": "Стационарное решение", "uk": "Стаціонарний розв'язок", "en": "Steady state" },
+      "statement": {
+        "ru": "Найдите стационарное решение уравнения y′ + 3·y = 12.",
+        "uk": "Знайдіть стаціонарний розв'язок рівняння y′ + 3·y = 12.",
+        "en": "Find the steady-state solution of y′ + 3·y = 12."
+      },
+      "model": {
+        "problem_id": "problem-ode-steady-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 3 }, { "symbol": "q_rhs", "value": 12 }],
+        "unknowns": [{ "symbol": "y_st" }], "equations": [], "requested_outputs": ["y_st"]
+      },
+      "parameters": [
+        { "symbol": "p_coef", "label": { "ru": "Коэффициент p", "uk": "Коефіцієнт p", "en": "Coefficient p" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "y_st": "4" },
+      "difficulty": 1,
+      "tags": ["differential_equations", "linear"]
+    },
+    {
+      "id": "problem.ode.linear.1",
+      "title": { "ru": "Линейное уравнение y′ + 2·y = 4", "uk": "Лінійне рівняння y′ + 2·y = 4", "en": "Linear equation y′ + 2·y = 4" },
+      "statement": {
+        "ru": "Решите задачу Коши y′ + 2·y = 4, y(0) = 1. Найдите y(0.5).",
+        "uk": "Розв'яжіть задачу Коші y′ + 2·y = 4, y(0) = 1. Знайдіть y(0.5).",
+        "en": "Solve the Cauchy problem y′ + 2·y = 4, y(0) = 1. Find y(0.5)."
+      },
+      "model": {
+        "problem_id": "problem-ode-linear-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "q_rhs", "value": 4 }, { "symbol": "y0", "value": 1 }, { "symbol": "x_val", "value": 0.5 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "parameters": [
+        { "symbol": "q_rhs", "label": { "ru": "Правая часть q", "uk": "Права частина q", "en": "Right-hand side q" }, "min": "4", "max": "10", "step": "2" }
+      ],
+      "expected_answer": { "y_x": "1.632120558829" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "linear"]
+    },
+    {
+      "id": "problem.ode.disc.1",
+      "title": { "ru": "Дискриминант характеристического уравнения", "uk": "Дискримінант характеристичного рівняння", "en": "Discriminant of the characteristic equation" },
+      "statement": {
+        "ru": "Составьте характеристическое уравнение для y″ + 5·y′ + 6·y = 0 и найдите его дискриминант.",
+        "uk": "Складіть характеристичне рівняння для y″ + 5·y′ + 6·y = 0 і знайдіть його дискримінант.",
+        "en": "Write the characteristic equation for y″ + 5·y′ + 6·y = 0 and find its discriminant."
+      },
+      "model": {
+        "problem_id": "problem-ode-disc-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "disc" }], "equations": [], "requested_outputs": ["disc"]
+      },
+      "parameters": [
+        { "symbol": "q_coef", "label": { "ru": "Коэффициент q", "uk": "Коефіцієнт q", "en": "Coefficient q" }, "min": "4", "max": "8", "step": "2" }
+      ],
+      "expected_answer": { "disc": "1" },
+      "difficulty": 1,
+      "tags": ["differential_equations", "second_order"]
+    },
+    {
+      "id": "problem.ode.root_large.1",
+      "title": { "ru": "Больший корень характеристического уравнения", "uk": "Більший корінь характеристичного рівняння", "en": "Larger characteristic root" },
+      "statement": {
+        "ru": "Решите характеристическое уравнение r² − 5·r + 6 = 0. Найдите больший корень.",
+        "uk": "Розв'яжіть характеристичне рівняння r² − 5·r + 6 = 0. Знайдіть більший корінь.",
+        "en": "Solve the characteristic equation r² − 5·r + 6 = 0. Find the larger root."
+      },
+      "model": {
+        "problem_id": "problem-ode-root-large-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": -5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "r_large" }], "equations": [], "requested_outputs": ["r_large"]
+      },
+      "parameters": [
+        { "symbol": "q_coef", "label": { "ru": "Коэффициент q", "uk": "Коефіцієнт q", "en": "Coefficient q" }, "min": "4", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "r_large": "3" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "second_order"]
+    },
+    {
+      "id": "problem.ode.root_small.1",
+      "title": { "ru": "Меньший корень характеристического уравнения", "uk": "Менший корінь характеристичного рівняння", "en": "Smaller characteristic root" },
+      "statement": {
+        "ru": "Решите характеристическое уравнение r² − 5·r + 6 = 0. Найдите меньший корень.",
+        "uk": "Розв'яжіть характеристичне рівняння r² − 5·r + 6 = 0. Знайдіть менший корінь.",
+        "en": "Solve the characteristic equation r² − 5·r + 6 = 0. Find the smaller root."
+      },
+      "model": {
+        "problem_id": "problem-ode-root-small-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": -5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "r_small" }], "equations": [], "requested_outputs": ["r_small"]
+      },
+      "parameters": [
+        { "symbol": "q_coef", "label": { "ru": "Коэффициент q", "uk": "Коефіцієнт q", "en": "Coefficient q" }, "min": "4", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "r_small": "2" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "second_order"]
+    },
+    {
+      "id": "problem.ode.real_value.1",
+      "title": { "ru": "Значение решения при двух действительных корнях", "uk": "Значення розв'язку при двох дійсних коренях", "en": "Solution value for two real roots" },
+      "statement": {
+        "ru": "Дано решение y = 2·e^x + e^(−2·x). Найдите y(1).",
+        "uk": "Дано розв'язок y = 2·e^x + e^(−2·x). Знайдіть y(1).",
+        "en": "Given the solution y = 2·e^x + e^(−2·x), find y(1)."
+      },
+      "model": {
+        "problem_id": "problem-ode-real-value-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c1", "value": 2 }, { "symbol": "c2", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -2 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "parameters": [
+        { "symbol": "c1", "label": { "ru": "Коэффициент c₁", "uk": "Коефіцієнт c₁", "en": "Coefficient c₁" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "y_x": "5.571898940155" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "second_order"]
+    },
+    {
+      "id": "problem.ode.omega.1",
+      "title": { "ru": "Частота колебаний", "uk": "Частота коливань", "en": "Oscillation frequency" },
+      "statement": {
+        "ru": "Для уравнения y″ + 4·y′ + 13·y = 0 найдите частоту колебаний ω.",
+        "uk": "Для рівняння y″ + 4·y′ + 13·y = 0 знайдіть частоту коливань ω.",
+        "en": "For the equation y″ + 4·y′ + 13·y = 0 find the oscillation frequency ω."
+      },
+      "model": {
+        "problem_id": "problem-ode-omega-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 4 }, { "symbol": "q_coef", "value": 13 }],
+        "unknowns": [{ "symbol": "omega" }], "equations": [], "requested_outputs": ["omega"]
+      },
+      "parameters": [
+        { "symbol": "q_coef", "label": { "ru": "Коэффициент q", "uk": "Коефіцієнт q", "en": "Coefficient q" }, "min": "10", "max": "14", "step": "1" }
+      ],
+      "expected_answer": { "omega": "3" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "oscillations"]
+    },
+    {
+      "id": "problem.ode.c1_real.1",
+      "title": { "ru": "Задача Коши: коэффициент c₁", "uk": "Задача Коші: коефіцієнт c₁", "en": "Cauchy problem: coefficient c₁" },
+      "statement": {
+        "ru": "Для уравнения с корнями r₁ = 1, r₂ = −1 найдите коэффициент c₁ в решении, удовлетворяющем y(0) = 1, y′(0) = 3.",
+        "uk": "Для рівняння з коренями r₁ = 1, r₂ = −1 знайдіть коефіцієнт c₁ у розв'язку, що задовольняє y(0) = 1, y′(0) = 3.",
+        "en": "For the equation with roots r₁ = 1, r₂ = −1 find the coefficient c₁ of the solution with y(0) = 1, y′(0) = 3."
+      },
+      "model": {
+        "problem_id": "problem-ode-c1-real-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 3 }, { "symbol": "y0", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "c1" }], "equations": [], "requested_outputs": ["c1"]
+      },
+      "parameters": [
+        { "symbol": "v0", "label": { "ru": "Начальная производная y′(0)", "uk": "Початкова похідна y′(0)", "en": "Initial derivative y′(0)" }, "min": "3", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "c1": "2" },
+      "difficulty": 2,
+      "tags": ["differential_equations", "cauchy"]
+    },
+    {
+      "id": "problem.ode.c2_complex.1",
+      "title": { "ru": "Задача Коши при комплексных корнях: c₂", "uk": "Задача Коші при комплексних коренях: c₂", "en": "Cauchy problem with complex roots: c₂" },
+      "statement": {
+        "ru": "Для уравнения с комплексными корнями (частота ω = 2) найдите коэффициент c₂, если y′(0) = 6.",
+        "uk": "Для рівняння з комплексними коренями (частота ω = 2) знайдіть коефіцієнт c₂, якщо y′(0) = 6.",
+        "en": "For the equation with complex roots (frequency ω = 2) find the coefficient c₂ if y′(0) = 6."
+      },
+      "model": {
+        "problem_id": "problem-ode-c2-complex-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 6 }, { "symbol": "omega", "value": 2 }],
+        "unknowns": [{ "symbol": "c2" }], "equations": [], "requested_outputs": ["c2"]
+      },
+      "parameters": [
+        { "symbol": "v0", "label": { "ru": "Начальная производная y′(0)", "uk": "Початкова похідна y′(0)", "en": "Initial derivative y′(0)" }, "min": "2", "max": "8", "step": "2" }
+      ],
+      "expected_answer": { "c2": "3" },
+      "difficulty": 1,
+      "tags": ["differential_equations", "cauchy"]
+    }
+  ]
+}

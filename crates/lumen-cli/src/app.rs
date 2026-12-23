@@ -347,6 +347,26 @@ fn topic_label(topic: &str) -> JsonValue {
             "uk": "Початки аналізу",
             "en": "Introduction to analysis"
         }),
+        "linear_algebra" => json!({
+            "ru": "Линейная алгебра",
+            "uk": "Лінійна алгебра",
+            "en": "Linear algebra"
+        }),
+        "complex_numbers" => json!({
+            "ru": "Комплексные числа",
+            "uk": "Комплексні числа",
+            "en": "Complex numbers"
+        }),
+        "differential_equations" => json!({
+            "ru": "Дифференциальные уравнения",
+            "uk": "Диференціальні рівняння",
+            "en": "Differential equations"
+        }),
+        "probability_combinatorics" => json!({
+            "ru": "Вероятность и комбинаторика",
+            "uk": "Ймовірність і комбінаторика",
+            "en": "Probability and combinatorics"
+        }),
         other => json!({"ru": other, "uk": other, "en": other}),
     }
 }
@@ -1566,14 +1586,14 @@ mod tests {
         assert_eq!(response.status, 200);
         let body: JsonValue = serde_json::from_slice(&response.body).unwrap();
         let packages = body["packages"].as_array().expect("packages array");
-        assert_eq!(packages.len(), 59);
+        assert_eq!(packages.len(), 63);
         let mut total = 0usize;
         for package in packages {
             let problems = package["problems"].as_array().unwrap();
             assert!(!problems.is_empty());
             total += problems.len();
         }
-        assert_eq!(total, 479);
+        assert_eq!(total, 529);
         let arithmetic = packages
             .iter()
             .find(|package| package["topic"] == "arithmetic")

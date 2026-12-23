@@ -127,7 +127,12 @@
           "type": ["string", "null"],
           "description": "Dimension expression such as 'length', 'length/time' or 'length^2'."
         },
-        "description": { "type": "string" }
+        "description": { "type": "string" },
+        "invertible": {
+          "type": "boolean",
+          "default": true,
+          "description": "False when the input has no closed-form inverse (for example n in n!), so no inverse form is required."
+        }
       },
       "additionalProperties": false
     }

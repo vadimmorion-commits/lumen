@@ -33,6 +33,12 @@ pub struct DimensionedSymbol {
     pub dimension: Option<String>,
     #[serde(default)]
     pub description: String,
+    #[serde(default = "default_invertible")]
+    pub invertible: bool,
+}
+
+pub fn default_invertible() -> bool {
+    true
 }
 
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]

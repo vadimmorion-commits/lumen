@@ -1,0 +1,843 @@
+{
+  "package_id": "mathematics.explanations.complex_numbers",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "complex_numbers",
+  "source": "LUMEN mathematics explanations wave 14",
+  "templates": [
+    {
+      "key": "math.complex_numbers.sum_real",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Действительная часть суммы комплексных чисел", "uk": "Дійсна частина суми комплексних чисел", "en": "Real part of a sum of complex numbers" },
+      "short": {
+        "ru": "При сложении комплексных чисел действительные части складываются: Re(z₁ + z₂) = Re(z₁) + Re(z₂).",
+        "uk": "При додаванні комплексних чисел дійсні частини додаються: Re(z₁ + z₂) = Re(z₁) + Re(z₂).",
+        "en": "When adding complex numbers the real parts add: Re(z₁ + z₂) = Re(z₁) + Re(z₂)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим действительную часть суммы двух комплексных чисел: {result_symbol} = {result_value} при re1 = {re1} и re2 = {re2}.",
+          "uk": "Знаходимо дійсну частину суми двох комплексних чисел: {result_symbol} = {result_value} при re1 = {re1} і re2 = {re2}.",
+          "en": "Find the real part of the sum of two complex numbers: {result_symbol} = {result_value} with re1 = {re1} and re2 = {re2}."
+        },
+        "why": {
+          "ru": "Сложение комплексных чисел покоординатное: отдельно складываются действительные части, отдельно мнимые.",
+          "uk": "Додавання комплексних чисел покоординатне: окремо додаються дійсні частини, окремо уявні.",
+          "en": "Complex addition is coordinate-wise: real parts add separately and imaginary parts add separately."
+        },
+        "formula": "re_sum = re1 + re2",
+        "substitution": "{re1} + {re2} = {result_value}",
+        "result": {
+          "ru": "Действительная часть суммы равна {result_value}.",
+          "uk": "Дійсна частина суми дорівнює {result_value}.",
+          "en": "The real part of the sum equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Комплексное число — точка на плоскости, а сумма строится по правилу параллелограмма.",
+          "uk": "Комплексне число — точка на площині, а сума будується за правилом паралелограма.",
+          "en": "A complex number is a point on the plane, and the sum follows the parallelogram rule."
+        },
+        "micro_steps": [
+          { "ru": "z₁ = re1 + i·im1, z₂ = re2 + i·im2.", "uk": "z₁ = re1 + i·im1, z₂ = re2 + i·im2.", "en": "z₁ = re1 + i·im1, z₂ = re2 + i·im2." },
+          { "ru": "Группируем слагаемые без i: z₁ + z₂ = (re1 + re2) + i·(im1 + im2).", "uk": "Групуємо доданки без i: z₁ + z₂ = (re1 + re2) + i·(im1 + im2).", "en": "Group terms without i: z₁ + z₂ = (re1 + re2) + i·(im1 + im2)." },
+          { "ru": "Подставляем числа: {re1} + {re2} = {result_value}.", "uk": "Підставляємо числа: {re1} + {re2} = {result_value}.", "en": "Plug in the numbers: {re1} + {re2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Действительные части просто складываются.", "uk": "Дійсні частини просто додаються.", "en": "The real parts simply add." },
+        "why": { "ru": "Покоординатность следует из сложения векторов на комплексной плоскости.", "uk": "Покоординатність випливає з додавання векторів на комплексній площині.", "en": "Coordinate-wise addition follows from adding vectors in the complex plane." },
+        "visual": { "ru": "Схема: комплексная плоскость, точки z₁ и z₂, достроен параллелограмм, диагональ z₁ + z₂; проекция диагонали на действительную ось подписана re_sum.", "uk": "Схема: комплексна площина, точки z₁ і z₂, побудовано паралелограм, діагональ z₁ + z₂; проєкція діагоналі на дійсну вісь підписана re_sum.", "en": "Diagram: complex plane with points z₁ and z₂, a completed parallelogram and its diagonal z₁ + z₂; the diagonal’s projection on the real axis is labelled re_sum." },
+        "dimension": { "ru": "Размерность та же, что у исходных частей.", "uk": "Розмірність та сама, що у початкових частин.", "en": "Same dimension as the inputs." },
+        "reverse": { "ru": "Обратно: re1 = re_sum − re2, re2 = re_sum − re1.", "uk": "Обернено: re1 = re_sum − re2, re2 = re_sum − re1.", "en": "Reverse: re1 = re_sum − re2, re2 = re_sum − re1." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.sum_imag",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Мнимая часть суммы комплексных чисел", "uk": "Уявна частина суми комплексних чисел", "en": "Imaginary part of a sum of complex numbers" },
+      "short": {
+        "ru": "При сложении комплексных чисел мнимые части складываются: Im(z₁ + z₂) = Im(z₁) + Im(z₂).",
+        "uk": "При додаванні комплексних чисел уявні частини додаються: Im(z₁ + z₂) = Im(z₁) + Im(z₂).",
+        "en": "When adding complex numbers the imaginary parts add: Im(z₁ + z₂) = Im(z₁) + Im(z₂)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим мнимую часть суммы двух комплексных чисел: {result_symbol} = {result_value} при im1 = {im1} и im2 = {im2}.",
+          "uk": "Знаходимо уявну частину суми двох комплексних чисел: {result_symbol} = {result_value} при im1 = {im1} і im2 = {im2}.",
+          "en": "Find the imaginary part of the sum of two complex numbers: {result_symbol} = {result_value} with im1 = {im1} and im2 = {im2}."
+        },
+        "why": {
+          "ru": "Сложение комплексных чисел покоординатное: мнимые части складываются отдельно от действительных.",
+          "uk": "Додавання комплексних чисел покоординатне: уявні частини додаються окремо від дійсних.",
+          "en": "Complex addition is coordinate-wise: imaginary parts add separately from real ones."
+        },
+        "formula": "im_sum = im1 + im2",
+        "substitution": "{im1} + {im2} = {result_value}",
+        "result": {
+          "ru": "Мнимая часть суммы равна {result_value}.",
+          "uk": "Уявна частина суми дорівнює {result_value}.",
+          "en": "The imaginary part of the sum equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Действие с мнимыми частями всегда идёт параллельно действию с действительными.",
+          "uk": "Дія з уявними частинами завжди йде паралельно дії з дійсними.",
+          "en": "Operations on imaginary parts mirror those on real parts."
+        },
+        "micro_steps": [
+          { "ru": "z₁ = re1 + i·im1, z₂ = re2 + i·im2.", "uk": "z₁ = re1 + i·im1, z₂ = re2 + i·im2.", "en": "z₁ = re1 + i·im1, z₂ = re2 + i·im2." },
+          { "ru": "z₁ + z₂ = (re1 + re2) + i·(im1 + im2): мнимая часть суммы — сумма мнимых частей.", "uk": "z₁ + z₂ = (re1 + re2) + i·(im1 + im2): уявна частина суми — сума уявних частин.", "en": "z₁ + z₂ = (re1 + re2) + i·(im1 + im2): the imaginary part of the sum is the sum of imaginary parts." },
+          { "ru": "Подставляем числа: {im1} + {im2} = {result_value}.", "uk": "Підставляємо числа: {im1} + {im2} = {result_value}.", "en": "Plug in the numbers: {im1} + {im2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Мнимые части просто складываются.", "uk": "Уявні частини просто додаються.", "en": "The imaginary parts simply add." },
+        "why": { "ru": "Это вертикальная координата диагонали параллелограмма на комплексной плоскости.", "uk": "Це вертикальна координата діагоналі паралелограма на комплексній площині.", "en": "It is the vertical coordinate of the parallelogram diagonal in the complex plane." },
+        "visual": { "ru": "Схема: комплексная плоскость, параллелограмм на z₁ и z₂, диагональ z₁ + z₂; проекция диагонали на мнимую ось подписана im_sum.", "uk": "Схема: комплексна площина, паралелограм на z₁ і z₂, діагональ z₁ + z₂; проєкція діагоналі на уявну вісь підписана im_sum.", "en": "Diagram: complex plane with the parallelogram on z₁ and z₂ and the diagonal z₁ + z₂; the projection on the imaginary axis is labelled im_sum." },
+        "dimension": { "ru": "Размерность та же, что у исходных частей.", "uk": "Розмірність та сама, що у початкових частин.", "en": "Same dimension as the inputs." },
+        "reverse": { "ru": "Обратно: im1 = im_sum − im2, im2 = im_sum − im1.", "uk": "Обернено: im1 = im_sum − im2, im2 = im_sum − im1.", "en": "Reverse: im1 = im_sum − im2, im2 = im_sum − im1." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.modulus",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Модуль комплексного числа", "uk": "Модуль комплексного числа", "en": "Modulus of a complex number" },
+      "short": {
+        "ru": "Модуль комплексного числа — расстояние от начала координат: |z| = √(re² + im²).",
+        "uk": "Модуль комплексного числа — відстань від початку координат: |z| = √(re² + im²).",
+        "en": "The modulus of a complex number is its distance from the origin: |z| = √(re² + im²)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим модуль комплексного числа z = {re} + {im}·i: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо модуль комплексного числа z = {re} + {im}·i: {result_symbol} = {result_value}.",
+          "en": "Find the modulus of the complex number z = {re} + {im}·i: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Комплексное число изображается точкой (re, im), а расстояние от неё до начала координат по теореме Пифагора равно √(re² + im²).",
+          "uk": "Комплексне число зображається точкою (re, im), а відстань від неї до початку координат за теоремою Піфагора дорівнює √(re² + im²).",
+          "en": "A complex number is the point (re, im), and its distance from the origin by Pythagoras is √(re² + im²)."
+        },
+        "formula": "mod_z = sqrt(re^2 + im^2)",
+        "substitution": "√({re}² + {im}²) = {result_value}",
+        "result": {
+          "ru": "Модуль равен {result_value}.",
+          "uk": "Модуль дорівнює {result_value}.",
+          "en": "The modulus equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Модуль — гипотенуза прямоугольного треугольника с катетами re и im.",
+          "uk": "Модуль — гіпотенуза прямокутного трикутника з катетами re і im.",
+          "en": "The modulus is the hypotenuse of a right triangle with legs re and im."
+        },
+        "micro_steps": [
+          { "ru": "Откладываем по оси x число re, по оси y число im.", "uk": "Відкладаємо по осі x число re, по осі y число im.", "en": "Lay re along the x-axis and im along the y-axis." },
+          { "ru": "Отрезок от начала координат до точки (re, im) — гипотенуза: |z|² = re² + im².", "uk": "Відрізок від початку координат до точки (re, im) — гіпотенуза: |z|² = re² + im².", "en": "The segment from the origin to (re, im) is the hypotenuse: |z|² = re² + im²." },
+          { "ru": "Извлекаем корень: √({re}² + {im}²) = {result_value}.", "uk": "Добуваємо корінь: √({re}² + {im}²) = {result_value}.", "en": "Take the square root: √({re}² + {im}²) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Модуль — это длина вектора комплексного числа.", "uk": "Модуль — це довжина вектора комплексного числа.", "en": "The modulus is the length of the complex number’s vector." },
+        "why": { "ru": "При умножении модули перемножаются, при делении делятся — поэтому это главная «размерная» характеристика z.", "uk": "При множенні модулі перемножуються, при діленні діляться — тому це головна «розмірна» характеристика z.", "en": "Moduli multiply under multiplication and divide under division — it is the main size characteristic of z." },
+        "visual": { "ru": "Схема: комплексная плоскость, точка (re, im), пунктирные катеты re и im, гипотенуза-стрелка mod_z от начала координат к точке.", "uk": "Схема: комплексна площина, точка (re, im), пунктирні катети re і im, гіпотенуза-стрілка mod_z від початку координат до точки.", "en": "Diagram: complex plane with the point (re, im), dashed legs re and im, and a hypotenuse arrow mod_z from the origin to the point." },
+        "dimension": { "ru": "Размерность как у re и im (модуль — это длина).", "uk": "Розмірність як у re і im (модуль — це довжина).", "en": "Same dimension as re and im (a length)." },
+        "reverse": { "ru": "Обратно: re = √(mod_z² − im²), im = √(mod_z² − re²).", "uk": "Обернено: re = √(mod_z² − im²), im = √(mod_z² − re²).", "en": "Reverse: re = √(mod_z² − im²), im = √(mod_z² − re²)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.argument",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Аргумент комплексного числа", "uk": "Аргумент комплексного числа", "en": "Argument of a complex number" },
+      "short": {
+        "ru": "Для правой полуплоскости аргумент равен углу наклона вектора: φ = arctg(im / re).",
+        "uk": "Для правої півплощини аргумент дорівнює куту нахилу вектора: φ = arctg(im / re).",
+        "en": "In the right half-plane the argument is the vector’s angle: φ = arctg(im / re)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим аргумент комплексного числа z = {re} + {im}·i: {result_symbol} = {result_value} рад.",
+          "uk": "Знаходимо аргумент комплексного числа z = {re} + {im}·i: {result_symbol} = {result_value} рад.",
+          "en": "Find the argument of the complex number z = {re} + {im}·i: {result_symbol} = {result_value} rad."
+        },
+        "why": {
+          "ru": "Аргумент — угол между положительным направлением действительной оси и вектором z; при re > 0 тангенс этого угла равен im/re.",
+          "uk": "Аргумент — кут між додатним напрямком дійсної осі і вектором z; при re > 0 тангенс цього кута дорівнює im/re.",
+          "en": "The argument is the angle between the positive real axis and the vector z; for re > 0 its tangent is im/re."
+        },
+        "formula": "arg_z = atan(im / re)",
+        "substitution": "arctg({im} / {re}) = {result_value}",
+        "result": {
+          "ru": "Аргумент равен {result_value} радиан.",
+          "uk": "Аргумент дорівнює {result_value} радіан.",
+          "en": "The argument equals {result_value} radians."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Аргумент вместе с модулем задаёт число в тригонометрической форме: z = |z|·(cos φ + i·sin φ).",
+          "uk": "Аргумент разом з модулем задає число в тригонометричній формі: z = |z|·(cos φ + i·sin φ).",
+          "en": "The argument with the modulus gives the trigonometric form: z = |z|·(cos φ + i·sin φ)."
+        },
+        "micro_steps": [
+          { "ru": "В прямоугольном треугольнике противолежащий катет — im, прилежащий — re.", "uk": "У прямокутному трикутнику протилежний катет — im, прилеглий — re.", "en": "In the right triangle the opposite leg is im and the adjacent leg is re." },
+          { "ru": "tg φ = im / re, значит φ = arctg(im / re).", "uk": "tg φ = im / re, отже φ = arctg(im / re).", "en": "tan φ = im / re, hence φ = arctg(im / re)." },
+          { "ru": "Подставляем числа: arctg({im} / {re}) = {result_value}.", "uk": "Підставляємо числа: arctg({im} / {re}) = {result_value}.", "en": "Plug in the numbers: arctg({im} / {re}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Аргумент — это угол, под которым виден вектор z из начала координат.", "uk": "Аргумент — це кут, під яким видно вектор z з початку координат.", "en": "The argument is the angle at which the vector z is seen from the origin." },
+        "why": { "ru": "В тригонометрической форме возведение в степень превращается в умножение угла.", "uk": "У тригонометричній формі піднесення до степеня перетворюється на множення кута.", "en": "In trigonometric form, raising to a power becomes multiplying the angle." },
+        "visual": { "ru": "Схема: комплексная плоскость, вектор z, дуга-угол от положительной действительной оси до вектора с подписью arg_z, пунктирные катеты re и im.", "uk": "Схема: комплексна площина, вектор z, дуга-кут від додатної дійсної осі до вектора з підписом arg_z, пунктирні катети re і im.", "en": "Diagram: complex plane, vector z, an angle arc from the positive real axis to the vector labelled arg_z, dashed legs re and im." },
+        "dimension": { "ru": "Угол безразмерен (радианы).", "uk": "Кут безрозмірний (радіани).", "en": "The angle is dimensionless (radians)." },
+        "reverse": { "ru": "Обратно: re = im / tg φ, im = re·tg φ.", "uk": "Обернено: re = im / tg φ, im = re·tg φ.", "en": "Reverse: re = im / tan φ, im = re·tan φ." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.multiply_real",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Действительная часть произведения комплексных чисел", "uk": "Дійсна частина добутку комплексних чисел", "en": "Real part of a product of complex numbers" },
+      "short": {
+        "ru": "re_prod = re1·re2 − im1·im2 — потому что i² = −1.",
+        "uk": "re_prod = re1·re2 − im1·im2 — бо i² = −1.",
+        "en": "re_prod = re1·re2 − im1·im2 because i² = −1."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим действительную часть произведения (z₁·z₂): {result_symbol} = {result_value} при z₁ = ({re1}; {im1}) и z₂ = ({re2}; {im2}).",
+          "uk": "Знаходимо дійсну частину добутку (z₁·z₂): {result_symbol} = {result_value} при z₁ = ({re1}; {im1}) і z₂ = ({re2}; {im2}).",
+          "en": "Find the real part of the product (z₁·z₂): {result_symbol} = {result_value} for z₁ = ({re1}; {im1}) and z₂ = ({re2}; {im2})."
+        },
+        "why": {
+          "ru": "Раскрываем скобки (re1 + i·im1)(re2 + i·im2) = re1·re2 + i(re1·im2 + im1·re2) + i²·im1·im2; с i² = −1 действительная часть равна re1·re2 − im1·im2.",
+          "uk": "Розкриваємо дужки (re1 + i·im1)(re2 + i·im2) = re1·re2 + i(re1·im2 + im1·re2) + i²·im1·im2; з i² = −1 дійсна частина дорівнює re1·re2 − im1·im2.",
+          "en": "Expand (re1 + i·im1)(re2 + i·im2) = re1·re2 + i(re1·im2 + im1·re2) + i²·im1·im2; since i² = −1 the real part is re1·re2 − im1·im2."
+        },
+        "formula": "re_prod = re1 * re2 - im1 * im2",
+        "substitution": "{re1}·{re2} − {im1}·{im2} = {result_value}",
+        "result": {
+          "ru": "Действительная часть произведения равна {result_value}.",
+          "uk": "Дійсна частина добутку дорівнює {result_value}.",
+          "en": "The real part of the product equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Произведение комплексных чисел — это растяжение и поворот, а не просто «раскрытие скобок».",
+          "uk": "Добуток комплексних чисел — це розтяг і поворот, а не просто «розкриття дужок».",
+          "en": "A product of complex numbers is a stretch plus a rotation, not just expanding brackets."
+        },
+        "micro_steps": [
+          { "ru": "Раскрываем скобки и помним, что i·i = i² = −1.", "uk": "Розкриваємо дужки і пам'ятаємо, що i·i = i² = −1.", "en": "Expand the brackets and remember that i·i = i² = −1." },
+          { "ru": "Группируем: (re1·re2 − im1·im2) + i(re1·im2 + im1·re2).", "uk": "Групуємо: (re1·re2 − im1·im2) + i(re1·im2 + im1·re2).", "en": "Group: (re1·re2 − im1·im2) + i(re1·im2 + im1·re2)." },
+          { "ru": "Подставляем числа: {re1}·{re2} − {im1}·{im2} = {result_value}.", "uk": "Підставляємо числа: {re1}·{re2} − {im1}·{im2} = {result_value}.", "en": "Plug in the numbers: {re1}·{re2} − {im1}·{im2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Действительная часть произведения — разность двух произведений.", "uk": "Дійсна частина добутку — різниця двох добутків.", "en": "The real part of the product is a difference of two products." },
+        "why": { "ru": "Знак минус появляется из-за i² = −1 — поворот на 90° дважды даёт поворот на 180°.", "uk": "Знак мінус з'являється через i² = −1 — поворот на 90° двічі дає поворот на 180°.", "en": "The minus sign comes from i² = −1: two 90° turns make a 180° turn." },
+        "visual": { "ru": "Схема: таблица умножения 2×2: сверху строка (re2, im2), слева столбец (re1, im1); стрелки re1·re2 (вклад в re_prod со знаком «+») и im1·im2 (со знаком «−»); рядом векторный поворот z₂ на угол z₁.", "uk": "Схема: таблиця множення 2×2: зверху рядок (re2, im2), ліворуч стовпець (re1, im1); стрілки re1·re2 (внесок у re_prod зі знаком «+») і im1·im2 (зі знаком «−»); поруч векторний поворот z₂ на кут z₁.", "en": "Diagram: a 2×2 multiplication table — row (re2, im2) on top, column (re1, im1) on the left; arrows re1·re2 (a plus contribution to re_prod) and im1·im2 (a minus one); beside it the rotation of z₂ by the angle of z₁." },
+        "dimension": { "ru": "Размерность — произведение размерностей сомножителей.", "uk": "Розмірність — добуток розмірностей множників.", "en": "Dimension is the product of the factor dimensions." },
+        "reverse": { "ru": "Обратно: re1 = (re_prod + im1·im2)/re2 и аналогично для остальных.", "uk": "Обернено: re1 = (re_prod + im1·im2)/re2 і аналогічно для решти.", "en": "Reverse: re1 = (re_prod + im1·im2)/re2, and similarly for the others." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.multiply_imag",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Мнимая часть произведения комплексных чисел", "uk": "Уявна частина добутку комплексних чисел", "en": "Imaginary part of a product of complex numbers" },
+      "short": {
+        "ru": "im_prod = re1·im2 + im1·re2 — перекрёстные произведения.",
+        "uk": "im_prod = re1·im2 + im1·re2 — перехресні добутки.",
+        "en": "im_prod = re1·im2 + im1·re2 — the cross terms."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим мнимую часть произведения (z₁·z₂): {result_symbol} = {result_value} при z₁ = ({re1}; {im1}) и z₂ = ({re2}; {im2}).",
+          "uk": "Знаходимо уявну частину добутку (z₁·z₂): {result_symbol} = {result_value} при z₁ = ({re1}; {im1}) і z₂ = ({re2}; {im2}).",
+          "en": "Find the imaginary part of the product (z₁·z₂): {result_symbol} = {result_value} for z₁ = ({re1}; {im1}) and z₂ = ({re2}; {im2})."
+        },
+        "why": {
+          "ru": "В разложении (re1 + i·im1)(re2 + i·im2) множитель i стоит при членах re1·im2 + im1·re2 — это и есть мнимая часть.",
+          "uk": "У розкладі (re1 + i·im1)(re2 + i·im2) множник i стоїть при членах re1·im2 + im1·re2 — це і є уявна частина.",
+          "en": "In (re1 + i·im1)(re2 + i·im2) the factor i multiplies re1·im2 + im1·re2 — that is the imaginary part."
+        },
+        "formula": "im_prod = re1 * im2 + im1 * re2",
+        "substitution": "{re1}·{im2} + {im1}·{re2} = {result_value}",
+        "result": {
+          "ru": "Мнимая часть произведения равна {result_value}.",
+          "uk": "Уявна частина добутку дорівнює {result_value}.",
+          "en": "The imaginary part of the product equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Образно: мнимая часть произведения — сумма перекрёстных произведений.",
+          "uk": "Образно: уявна частина добутку — сума перехресних добутків.",
+          "en": "In short: the imaginary part of the product is the sum of cross products."
+        },
+        "micro_steps": [
+          { "ru": "Раскрываем скобки и берём слагаемые с множителем i.", "uk": "Розкриваємо дужки і беремо доданки з множником i.", "en": "Expand brackets and keep terms carrying the factor i." },
+          { "ru": "Это re1·im2 + im1·re2; слагаемое im1·im2 уходит в действительную часть со знаком минус.", "uk": "Це re1·im2 + im1·re2; доданок im1·im2 переходить у дійсну частину зі знаком мінус.", "en": "They are re1·im2 + im1·re2; the term im1·im2 moves to the real part with a minus." },
+          { "ru": "Подставляем числа: {re1}·{im2} + {im1}·{re2} = {result_value}.", "uk": "Підставляємо числа: {re1}·{im2} + {im1}·{re2} = {result_value}.", "en": "Plug in the numbers: {re1}·{im2} + {im1}·{re2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Мнимая часть произведения — сумма двух перекрёстных произведений.", "uk": "Уявна частина добутку — сума двох перехресних добутків.", "en": "The imaginary part of the product is the sum of two cross products." },
+        "why": { "ru": "Модули перемножаются, а аргументы складываются — это видно из sin(φ₁ + φ₂) = sin φ₁ cos φ₂ + cos φ₁ sin φ₂.", "uk": "Модулі перемножуються, а аргументи додаються — це видно з sin(φ₁ + φ₂) = sin φ₁ cos φ₂ + cos φ₁ sin φ₂.", "en": "Moduli multiply and arguments add, as seen from sin(φ₁ + φ₂) = sin φ₁ cos φ₂ + cos φ₁ sin φ₂." },
+        "visual": { "ru": "Схема: перекрёстная рамка: элементы z₁ = (re1, im1) и z₂ = (re2, im2), диагонали рамки подписаны re1·im2 и im1·re2 со знаком «+», сходятся в общую точку im_prod.", "uk": "Схема: перехресна рамка: елементи z₁ = (re1, im1) і z₂ = (re2, im2), діагоналі рамки підписані re1·im2 і im1·re2 зі знаком «+», сходяться до спільної точки im_prod.", "en": "Diagram: a crossed frame on z₁ = (re1, im1) and z₂ = (re2, im2), its diagonals labelled re1·im2 and im1·re2 with plus signs meeting at im_prod." },
+        "dimension": { "ru": "Размерность — произведение размерностей сомножителей.", "uk": "Розмірність — добуток розмірностей множників.", "en": "Dimension is the product of the factor dimensions." },
+        "reverse": { "ru": "Обратно: re1 = (im_prod − im1·re2)/im2 и аналогично для остальных.", "uk": "Обернено: re1 = (im_prod − im1·re2)/im2 і аналогічно для решти.", "en": "Reverse: re1 = (im_prod − im1·re2)/im2, and similarly for the others." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.divide_denominator",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Квадрат модуля делителя", "uk": "Квадрат модуля дільника", "en": "Squared modulus of the divisor" },
+      "short": {
+        "ru": "При делении умножают на сопряжённое и получают действительный знаменатель norm_sq = re2² + im2².",
+        "uk": "При діленні множать на спряжене і отримують дійсний знаменник norm_sq = re2² + im2².",
+        "en": "Division multiplies by the conjugate to get a real denominator norm_sq = re2² + im2²."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим квадрат модуля делителя z₂ = {re2} + {im2}·i: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо квадрат модуля дільника z₂ = {re2} + {im2}·i: {result_symbol} = {result_value}.",
+          "en": "Find the squared modulus of the divisor z₂ = {re2} + {im2}·i: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Произведение z₂ на сопряжённое (re2 − i·im2) равно re2² + im2² — действительному числу, на которое удобно делить.",
+          "uk": "Добуток z₂ на спряжене (re2 − i·im2) дорівнює re2² + im2² — дійсному числу, на яке зручно ділити.",
+          "en": "The product of z₂ with its conjugate (re2 − i·im2) is re2² + im2² — a real number to divide by."
+        },
+        "formula": "norm_sq = re2^2 + im2^2",
+        "substitution": "{re2}² + {im2}² = {result_value}",
+        "result": {
+          "ru": "Квадрат модуля делителя равен {result_value}.",
+          "uk": "Квадрат модуля дільника дорівнює {result_value}.",
+          "en": "The squared modulus of the divisor equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Это ключевой шаг деления комплексных чисел.",
+          "uk": "Це ключовий крок ділення комплексних чисел.",
+          "en": "This is the key step of dividing complex numbers."
+        },
+        "micro_steps": [
+          { "ru": "(re2 + i·im2)(re2 − i·im2) = re2² − (i·im2)² = re2² + im2².", "uk": "(re2 + i·im2)(re2 − i·im2) = re2² − (i·im2)² = re2² + im2².", "en": "(re2 + i·im2)(re2 − i·im2) = re2² − (i·im2)² = re2² + im2²." },
+          { "ru": "Получилось действительное число — модуль в квадрате.", "uk": "Вийшло дійсне число — модуль у квадраті.", "en": "The result is a real number — the modulus squared." },
+          { "ru": "Подставляем числа: {re2}² + {im2}² = {result_value}.", "uk": "Підставляємо числа: {re2}² + {im2}² = {result_value}.", "en": "Plug in the numbers: {re2}² + {im2}² = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Умножили делитель на сопряжённое — получили действительное число.", "uk": "Помножили дільник на спряжене — отримали дійсне число.", "en": "Multiplying the divisor by its conjugate gives a real number." },
+        "why": { "ru": "Так избавляются от i в знаменателе: дробь становится делением на действительное число.", "uk": "Так позбавляються від i у знаменнику: дріб стає діленням на дійсне число.", "en": "This clears i from the denominator: the fraction becomes division by a real number." },
+        "visual": { "ru": "Схема: вектор z₂ и сопряжённый вектор z̄₂ (зеркально внизу), дуги-стрелки к произведению z₂·z̄₂ на действительной оси с подписью norm_sq = |z₂|².", "uk": "Схема: вектор z₂ і спряжений вектор z̄₂ (дзеркально внизу), дуги-стрілки до добутку z₂·z̄₂ на дійсній осі з підписом norm_sq = |z₂|².", "en": "Diagram: vector z₂ and its mirror conjugate z̄₂ below, arrows to the product z₂·z̄₂ on the real axis labelled norm_sq = |z₂|²." },
+        "dimension": { "ru": "Размерность — квадрат размерности z₂.", "uk": "Розмірність — квадрат розмірності z₂.", "en": "Dimension is the square of z₂’s dimension." },
+        "reverse": { "ru": "Обратно: re2 = √(norm_sq − im2²), im2 = √(norm_sq − re2²).", "uk": "Обернено: re2 = √(norm_sq − im2²), im2 = √(norm_sq − re2²).", "en": "Reverse: re2 = √(norm_sq − im2²), im2 = √(norm_sq − re2²)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.divide_real",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Действительная часть частного комплексных чисел", "uk": "Дійсна частина частки комплексних чисел", "en": "Real part of a quotient of complex numbers" },
+      "short": {
+        "ru": "re_div = (re1·re2 + im1·im2) / norm_sq — деление через умножение на сопряжённое.",
+        "uk": "re_div = (re1·re2 + im1·im2) / norm_sq — ділення через множення на спряжене.",
+        "en": "re_div = (re1·re2 + im1·im2) / norm_sq — division via the conjugate."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим действительную часть частного z₁ / z₂: {result_symbol} = {result_value} при z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}.",
+          "uk": "Знаходимо дійсну частину частки z₁ / z₂: {result_symbol} = {result_value} при z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}.",
+          "en": "Find the real part of z₁ / z₂: {result_symbol} = {result_value} for z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}."
+        },
+        "why": {
+          "ru": "Умножаем числитель и знаменатель на сопряжённое делителя (re2 − i·im2): в числителе действительная часть re1·re2 + im1·im2, в знаменателе re2² + im2².",
+          "uk": "Множимо чисельник і знаменник на спряжене дільника (re2 − i·im2): у чисельнику дійсна частина re1·re2 + im1·im2, у знаменнику re2² + im2².",
+          "en": "Multiply numerator and denominator by the conjugate (re2 − i·im2): the real numerator is re1·re2 + im1·im2, the denominator re2² + im2²."
+        },
+        "formula": "re_div = (re1 * re2 + im1 * im2) / norm_sq",
+        "substitution": "({re1}·{re2} + {im1}·{im2}) / {norm_sq} = {result_value}",
+        "result": {
+          "ru": "Действительная часть частного равна {result_value}.",
+          "uk": "Дійсна частина частки дорівнює {result_value}.",
+          "en": "The real part of the quotient equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Деление — это умножение на сопряжённое делителя, делённое на его квадрат модуля.",
+          "uk": "Ділення — це множення на спряжене дільника, поділене на його квадрат модуля.",
+          "en": "Division is multiplication by the conjugate of the divisor divided by its squared modulus."
+        },
+        "micro_steps": [
+          { "ru": "(re1 + i·im1)/(re2 + i·im2) = (re1 + i·im1)(re2 − i·im2) / (re2² + im2²).", "uk": "(re1 + i·im1)/(re2 + i·im2) = (re1 + i·im1)(re2 − i·im2) / (re2² + im2²).", "en": "(re1 + i·im1)/(re2 + i·im2) = (re1 + i·im1)(re2 − i·im2) / (re2² + im2²)." },
+          { "ru": "В числителе действительная часть: re1·re2 − i²·im1·im2 = re1·re2 + im1·im2.", "uk": "У чисельнику дійсна частина: re1·re2 − i²·im1·im2 = re1·re2 + im1·im2.", "en": "The real numerator is re1·re2 − i²·im1·im2 = re1·re2 + im1·im2." },
+          { "ru": "Подставляем числа: ({re1}·{re2} + {im1}·{im2}) / {norm_sq} = {result_value}.", "uk": "Підставляємо числа: ({re1}·{re2} + {im1}·{im2}) / {norm_sq} = {result_value}.", "en": "Plug in the numbers: ({re1}·{re2} + {im1}·{im2}) / {norm_sq} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Умножаем всё на сопряжённое делителя, затем делим на norm_sq.", "uk": "Множимо все на спряжене дільника, потім ділимо на norm_sq.", "en": "Multiply everything by the divisor’s conjugate, then divide by norm_sq." },
+        "why": { "ru": "Так i исчезает из знаменателя, и частное снова имеет вид re + i·im.", "uk": "Так i зникає зі знаменника, і частка знову має вигляд re + i·im.", "en": "That removes i from the denominator and the quotient again looks like re + i·im." },
+        "visual": { "ru": "Схема: дробь (re1 + i·im1)/(re2 + i·im2); рядом знаменатель умножается на (re2 − i·im2), стрелка показывает умножение числителя на то же сопряжённое; затем подпись (re1·re2 + im1·im2)/norm_sq.", "uk": "Схема: дріб (re1 + i·im1)/(re2 + i·im2); поруч знаменник множиться на (re2 − i·im2), стрілка показує множення чисельника на те саме спряжене; далі підпис (re1·re2 + im1·im2)/norm_sq.", "en": "Diagram: the fraction (re1 + i·im1)/(re2 + i·im2); the denominator is multiplied by (re2 − i·im2) and an arrow applies the same conjugate to the numerator; then the label (re1·re2 + im1·im2)/norm_sq." },
+        "dimension": { "ru": "Размерность — отношение размерностей z₁ к z₂.", "uk": "Розмірність — відношення розмірностей z₁ до z₂.", "en": "Dimension is the ratio of z₁’s dimension to z₂’s." },
+        "reverse": { "ru": "Обратно: re1 = (re_div·norm_sq − im1·im2)/re2, norm_sq = (re1·re2 + im1·im2)/re_div.", "uk": "Обернено: re1 = (re_div·norm_sq − im1·im2)/re2, norm_sq = (re1·re2 + im1·im2)/re_div.", "en": "Reverse: re1 = (re_div·norm_sq − im1·im2)/re2, norm_sq = (re1·re2 + im1·im2)/re_div." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.divide_imag",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Мнимая часть частного комплексных чисел", "uk": "Уявна частина частки комплексних чисел", "en": "Imaginary part of a quotient of complex numbers" },
+      "short": {
+        "ru": "im_div = (im1·re2 − re1·im2) / norm_sq — мнимая часть после умножения на сопряжённое.",
+        "uk": "im_div = (im1·re2 − re1·im2) / norm_sq — уявна частина після множення на спряжене.",
+        "en": "im_div = (im1·re2 − re1·im2) / norm_sq — the imaginary part after multiplying by the conjugate."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим мнимую часть частного z₁ / z₂: {result_symbol} = {result_value} при z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}.",
+          "uk": "Знаходимо уявну частину частки z₁ / z₂: {result_symbol} = {result_value} при z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}.",
+          "en": "Find the imaginary part of z₁ / z₂: {result_symbol} = {result_value} for z₁ = ({re1}; {im1}), z₂ = ({re2}; {im2}), norm_sq = {norm_sq}."
+        },
+        "why": {
+          "ru": "После умножения на сопряжённое (re2 − i·im2) в числителе при i стоит im1·re2 − re1·im2; делим на re2² + im2².",
+          "uk": "Після множення на спряжене (re2 − i·im2) у чисельнику при i стоїть im1·re2 − re1·im2; ділимо на re2² + im2².",
+          "en": "After multiplying by the conjugate (re2 − i·im2) the coefficient of i is im1·re2 − re1·im2; divide by re2² + im2²."
+        },
+        "formula": "im_div = (im1 * re2 - re1 * im2) / norm_sq",
+        "substitution": "({im1}·{re2} − {re1}·{im2}) / {norm_sq} = {result_value}",
+        "result": {
+          "ru": "Мнимая часть частного равна {result_value}.",
+          "uk": "Уявна частина частки дорівнює {result_value}.",
+          "en": "The imaginary part of the quotient equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Мнимая часть частного получается из тех же перекрёстных произведений, но с минусом.",
+          "uk": "Уявна частина частки виходить із тих самих перехресних добутків, але з мінусом.",
+          "en": "The imaginary part of the quotient uses the same cross products with a minus sign."
+        },
+        "micro_steps": [
+          { "ru": "(re1 + i·im1)(re2 − i·im2) = (re1·re2 + im1·im2) + i(im1·re2 − re1·im2).", "uk": "(re1 + i·im1)(re2 − i·im2) = (re1·re2 + im1·im2) + i(im1·re2 − re1·im2).", "en": "(re1 + i·im1)(re2 − i·im2) = (re1·re2 + im1·im2) + i(im1·re2 − re1·im2)." },
+          { "ru": "Делим коэффициент при i на norm_sq = re2² + im2².", "uk": "Ділимо коефіцієнт при i на norm_sq = re2² + im2².", "en": "Divide the coefficient of i by norm_sq = re2² + im2²." },
+          { "ru": "Подставляем числа: ({im1}·{re2} − {re1}·{im2}) / {norm_sq} = {result_value}.", "uk": "Підставляємо числа: ({im1}·{re2} − {re1}·{im2}) / {norm_sq} = {result_value}.", "en": "Plug in the numbers: ({im1}·{re2} − {re1}·{im2}) / {norm_sq} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Мнимая часть частного — перекрёстная разность, делённая на norm_sq.", "uk": "Уявна частина частки — перехресна різниця, поділена на norm_sq.", "en": "The imaginary part of a quotient is the cross difference over norm_sq." },
+        "why": { "ru": "Аргумент частного равен разности аргументов — отсюда sin(φ₁ − φ₂) = sin φ₁ cos φ₂ − cos φ₁ sin φ₂.", "uk": "Аргумент частки дорівнює різниці аргументів — звідси sin(φ₁ − φ₂) = sin φ₁ cos φ₂ − cos φ₁ sin φ₂.", "en": "The quotient’s argument is the difference of arguments — hence sin(φ₁ − φ₂) = sin φ₁ cos φ₂ − cos φ₁ sin φ₂." },
+        "visual": { "ru": "Схема: дробь z₁/z₂, стрелка «× (re2 − i·im2)» к числителю и знаменателю; выделена мнимая часть числителя im1·re2 − re1·im2; итог — стрелка на мнимую ось с подписью im_div.", "uk": "Схема: дріб z₁/z₂, стрілка «× (re2 − i·im2)» до чисельника і знаменника; виділено уявну частину чисельника im1·re2 − re1·im2; підсумок — стрілка на уявну вісь з підписом im_div.", "en": "Diagram: the fraction z₁/z₂ with an arrow “× (re2 − i·im2)” to numerator and denominator; the imaginary numerator part im1·re2 − re1·im2 highlighted; the result arrow onto the imaginary axis labelled im_div." },
+        "dimension": { "ru": "Размерность — отношение размерностей z₁ к z₂.", "uk": "Розмірність — відношення розмірностей z₁ до z₂.", "en": "Dimension is the ratio of z₁’s dimension to z₂’s." },
+        "reverse": { "ru": "Обратно: im1 = (im_div·norm_sq + re1·im2)/re2, norm_sq = (im1·re2 − re1·im2)/im_div.", "uk": "Обернено: im1 = (im_div·norm_sq + re1·im2)/re2, norm_sq = (im1·re2 − re1·im2)/im_div.", "en": "Reverse: im1 = (im_div·norm_sq + re1·im2)/re2, norm_sq = (im1·re2 − re1·im2)/im_div." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.power_modulus",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Модуль степени комплексного числа", "uk": "Модуль степеня комплексного числа", "en": "Modulus of a power of a complex number" },
+      "short": {
+        "ru": "По формуле Муавра |zⁿ| = |z|ⁿ: модуль возводится в степень.",
+        "uk": "За формулою Муавра |zⁿ| = |z|ⁿ: модуль підноситься до степеня.",
+        "en": "By De Moivre, |zⁿ| = |z|ⁿ: the modulus is raised to the power."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим модуль степени: {result_symbol} = {result_value} при |z| = {mod_z} и n = {n}.",
+          "uk": "Знаходимо модуль степеня: {result_symbol} = {result_value} при |z| = {mod_z} і n = {n}.",
+          "en": "Find the modulus of the power: {result_symbol} = {result_value} for |z| = {mod_z} and n = {n}."
+        },
+        "why": {
+          "ru": "При умножении комплексных чисел модули перемножаются, поэтому n множителей z дают |z|ⁿ.",
+          "uk": "При множенні комплексних чисел модулі перемножуються, тому n множників z дають |z|ⁿ.",
+          "en": "Moduli multiply under complex multiplication, so n copies of z give |z|ⁿ."
+        },
+        "formula": "mod_pow = pow(mod_z, n)",
+        "substitution": "{mod_z}^{n} = {result_value}",
+        "result": {
+          "ru": "Модуль степени равен {result_value}.",
+          "uk": "Модуль степеня дорівнює {result_value}.",
+          "en": "The modulus of the power equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Формула Муавра: zⁿ = |z|ⁿ(cos nφ + i·sin nφ) — модуль и аргумент обрабатываются отдельно.",
+          "uk": "Формула Муавра: zⁿ = |z|ⁿ(cos nφ + i·sin nφ) — модуль і аргумент обробляються окремо.",
+          "en": "De Moivre: zⁿ = |z|ⁿ(cos nφ + i·sin nφ) — modulus and argument are handled separately."
+        },
+        "micro_steps": [
+          { "ru": "Записываем z в показательной форме: z = |z|·e^{iφ}.", "uk": "Записуємо z у показниковій формі: z = |z|·e^{iφ}.", "en": "Write z in exponential form: z = |z|·e^{iφ}." },
+          { "ru": "zⁿ = |z|ⁿ·e^{inφ}: модуль степени — |z|ⁿ.", "uk": "zⁿ = |z|ⁿ·e^{inφ}: модуль степеня — |z|ⁿ.", "en": "zⁿ = |z|ⁿ·e^{inφ}: the modulus is |z|ⁿ." },
+          { "ru": "Подставляем числа: {mod_z}^{n} = {result_value}.", "uk": "Підставляємо числа: {mod_z}^{n} = {result_value}.", "en": "Plug in the numbers: {mod_z}^{n} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Модуль степени — модуль в степени n.", "uk": "Модуль степеня — модуль у степені n.", "en": "The modulus of a power is the modulus raised to n." },
+        "why": { "ru": "При возведении в степень расстояние до начала координат возводится в степень, а угол умножается на n.", "uk": "При піднесенні до степеня відстань до початку координат підноситься до степеня, а кут множиться на n.", "en": "Raising to a power raises the distance from the origin and multiplies the angle by n." },
+        "visual": { "ru": "Схема: спираль из векторов z, z², z³ вокруг начала координат; рядом подпись |zⁿ| = |z|ⁿ и стрелка от длины |z| к длине |z|ⁿ.", "uk": "Схема: спіраль із векторів z, z², z³ навколо початку координат; поруч підпис |zⁿ| = |z|ⁿ і стрілка від довжини |z| до довжини |z|ⁿ.", "en": "Diagram: a spiral of vectors z, z², z³ around the origin; label |zⁿ| = |z|ⁿ and an arrow from length |z| to length |z|ⁿ." },
+        "dimension": { "ru": "Размерность — размерность |z| в степени n.", "uk": "Розмірність — розмірність |z| у степені n.", "en": "Dimension is that of |z| raised to n." },
+        "reverse": { "ru": "Обратно: |z| = |zⁿ|^(1/n), n = ln|zⁿ| / ln|z|.", "uk": "Обернено: |z| = |zⁿ|^(1/n), n = ln|zⁿ| / ln|z|.", "en": "Reverse: |z| = |zⁿ|^(1/n), n = ln|zⁿ| / ln|z|." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.power_argument",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Аргумент степени комплексного числа", "uk": "Аргумент степеня комплексного числа", "en": "Argument of a power of a complex number" },
+      "short": {
+        "ru": "По формуле Муавра arg(zⁿ) = n·φ: аргумент умножается на степень.",
+        "uk": "За формулою Муавра arg(zⁿ) = n·φ: аргумент множиться на степінь.",
+        "en": "By De Moivre, arg(zⁿ) = n·φ: the argument is multiplied by the power."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим аргумент степени: {result_symbol} = {result_value} при φ = {phi} и n = {n}.",
+          "uk": "Знаходимо аргумент степеня: {result_symbol} = {result_value} при φ = {phi} і n = {n}.",
+          "en": "Find the argument of the power: {result_symbol} = {result_value} for φ = {phi} and n = {n}."
+        },
+        "why": {
+          "ru": "При умножении комплексных чисел аргументы складываются, поэтому n множителей z дают n·φ.",
+          "uk": "При множенні комплексних чисел аргументи додаються, тому n множників z дають n·φ.",
+          "en": "Arguments add under complex multiplication, so n copies of z give n·φ."
+        },
+        "formula": "arg_pow = n * phi",
+        "substitution": "{n} · {phi} = {result_value}",
+        "result": {
+          "ru": "Аргумент степени равен {result_value}.",
+          "uk": "Аргумент степеня дорівнює {result_value}.",
+          "en": "The argument of the power equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Угол при возведении в степень просто умножается на n.",
+          "uk": "Кут при піднесенні до степеня просто множиться на n.",
+          "en": "Raising to a power simply multiplies the angle by n."
+        },
+        "micro_steps": [
+          { "ru": "z = |z|·e^{iφ}.", "uk": "z = |z|·e^{iφ}.", "en": "z = |z|·e^{iφ}." },
+          { "ru": "zⁿ = |z|ⁿ·e^{i·nφ} — аргумент равен n·φ (с точностью до 2π).", "uk": "zⁿ = |z|ⁿ·e^{i·nφ} — аргумент дорівнює n·φ (з точністю до 2π).", "en": "zⁿ = |z|ⁿ·e^{i·nφ} — the argument is n·φ up to 2π." },
+          { "ru": "Подставляем числа: {n} · {phi} = {result_value}.", "uk": "Підставляємо числа: {n} · {phi} = {result_value}.", "en": "Plug in the numbers: {n} · {phi} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Угол степени — это n углов исходного числа.", "uk": "Кут степеня — це n кутів початкового числа.", "en": "The angle of a power is n times the original angle." },
+        "why": { "ru": "Накручиваем угол φ вокруг начала координат n раз.", "uk": "Накручуємо кут φ навколо початку координат n разів.", "en": "Wind the angle φ around the origin n times." },
+        "visual": { "ru": "Схема: окружность с дугами по φ: первая дуга φ, вторая дуга от точки z до z², третья до z³; подпись arg(zⁿ) = n·φ.", "uk": "Схема: коло з дугами по φ: перша дуга φ, друга дуга від точки z до z², третя до z³; підпис arg(zⁿ) = n·φ.", "en": "Diagram: a circle with arcs of size φ: the first from the axis to z, the second from z to z², the third to z³; label arg(zⁿ) = n·φ." },
+        "dimension": { "ru": "Угол безразмерен; n — счётное число.", "uk": "Кут безрозмірний; n — лічильне число.", "en": "Angle is dimensionless; n is a count." },
+        "reverse": { "ru": "Обратно: φ = arg(zⁿ)/n, n = arg(zⁿ)/φ.", "uk": "Обернено: φ = arg(zⁿ)/n, n = arg(zⁿ)/φ.", "en": "Reverse: φ = arg(zⁿ)/n, n = arg(zⁿ)/φ." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.power_real",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Действительная часть степени по формуле Муавра", "uk": "Дійсна частина степеня за формулою Муавра", "en": "Real part of a power by De Moivre" },
+      "short": {
+        "ru": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), поэтому Re(zⁿ) = |z|ⁿ·cos(nφ).",
+        "uk": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), тому Re(zⁿ) = |z|ⁿ·cos(nφ).",
+        "en": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), so Re(zⁿ) = |z|ⁿ·cos(nφ)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим действительную часть степени: {result_symbol} = {result_value} при |zⁿ| = {mod_pow} и nφ = {arg_pow}.",
+          "uk": "Знаходимо дійсну частину степеня: {result_symbol} = {result_value} при |zⁿ| = {mod_pow} і nφ = {arg_pow}.",
+          "en": "Find the real part of the power: {result_symbol} = {result_value} for |zⁿ| = {mod_pow} and nφ = {arg_pow}."
+        },
+        "why": {
+          "ru": "По формуле Муавра угол степени равен n·φ, а длина — |z|ⁿ; действительная часть проекции вектора на ось x равна |z|ⁿ·cos(nφ).",
+          "uk": "За формулою Муавра кут степеня дорівнює n·φ, а довжина — |z|ⁿ; дійсна частина проєкції вектора на вісь x дорівнює |z|ⁿ·cos(nφ).",
+          "en": "By De Moivre the angle is n·φ and the length is |z|ⁿ; the real projection onto the x-axis is |z|ⁿ·cos(nφ)."
+        },
+        "formula": "re_pow = mod_pow * cos(arg_pow)",
+        "substitution": "{mod_pow} · cos({arg_pow}) = {result_value}",
+        "result": {
+          "ru": "Действительная часть степени равна {result_value}.",
+          "uk": "Дійсна частина степеня дорівнює {result_value}.",
+          "en": "The real part of the power equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Формула Муавра превращает возведение в степень в умножение угла.",
+          "uk": "Формула Муавра перетворює піднесення до степеня на множення кута.",
+          "en": "De Moivre turns raising to a power into multiplying the angle."
+        },
+        "micro_steps": [
+          { "ru": "z = |z|(cos φ + i·sin φ).", "uk": "z = |z|(cos φ + i·sin φ).", "en": "z = |z|(cos φ + i·sin φ)." },
+          { "ru": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ).", "uk": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ).", "en": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ)." },
+          { "ru": "Подставляем числа: {mod_pow} · cos({arg_pow}) = {result_value}.", "uk": "Підставляємо числа: {mod_pow} · cos({arg_pow}) = {result_value}.", "en": "Plug in the numbers: {mod_pow} · cos({arg_pow}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Действительная часть степени — это |z|ⁿ, умноженное на косинус угла nφ.", "uk": "Дійсна частина степеня — це |z|ⁿ, помножене на косинус кута nφ.", "en": "The real part of the power is |z|ⁿ times the cosine of nφ." },
+        "why": { "ru": "Вектор длины |z|ⁿ повёрнут на угол nφ — его координата x равна |z|ⁿ·cos(nφ).", "uk": "Вектор довжини |z|ⁿ повернутий на кут nφ — його координата x дорівнює |z|ⁿ·cos(nφ).", "en": "The vector of length |z|ⁿ is rotated by nφ — its x-coordinate is |z|ⁿ·cos(nφ)." },
+        "visual": { "ru": "Схема: комплексная плоскость, вектор длины mod_pow под углом arg_pow; пунктир на ось x с подписью re_pow, дуга угла arg_pow от оси x.", "uk": "Схема: комплексна площина, вектор довжини mod_pow під кутом arg_pow; пунктир на вісь x з підписом re_pow, дуга кута arg_pow від осі x.", "en": "Diagram: complex plane, a vector of length mod_pow at angle arg_pow; a dashed projection on the x-axis labelled re_pow and an angle arc arg_pow from the x-axis." },
+        "dimension": { "ru": "Размерность — размерность |z| в степени n.", "uk": "Розмірність — розмірність |z| у степені n.", "en": "Dimension is that of |z| raised to n." },
+        "reverse": { "ru": "Обратно: |zⁿ| = re_pow / cos(nφ), nφ = arccos(re_pow / |zⁿ|).", "uk": "Обернено: |zⁿ| = re_pow / cos(nφ), nφ = arccos(re_pow / |zⁿ|).", "en": "Reverse: |zⁿ| = re_pow / cos(nφ), nφ = arccos(re_pow / |zⁿ|)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.power_imag",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Мнимая часть степени по формуле Муавра", "uk": "Уявна частина степеня за формулою Муавра", "en": "Imaginary part of a power by De Moivre" },
+      "short": {
+        "ru": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), поэтому Im(zⁿ) = |z|ⁿ·sin(nφ).",
+        "uk": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), тому Im(zⁿ) = |z|ⁿ·sin(nφ).",
+        "en": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ), so Im(zⁿ) = |z|ⁿ·sin(nφ)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим мнимую часть степени: {result_symbol} = {result_value} при |zⁿ| = {mod_pow} и nφ = {arg_pow}.",
+          "uk": "Знаходимо уявну частину степеня: {result_symbol} = {result_value} при |zⁿ| = {mod_pow} і nφ = {arg_pow}.",
+          "en": "Find the imaginary part of the power: {result_symbol} = {result_value} for |zⁿ| = {mod_pow} and nφ = {arg_pow}."
+        },
+        "why": {
+          "ru": "Мнимая часть — проекция вектора |z|ⁿ на ось y: |z|ⁿ·sin(nφ).",
+          "uk": "Уявна частина — проєкція вектора |z|ⁿ на вісь y: |z|ⁿ·sin(nφ).",
+          "en": "The imaginary part is the projection of the vector |z|ⁿ onto the y-axis: |z|ⁿ·sin(nφ)."
+        },
+        "formula": "im_pow = mod_pow * sin(arg_pow)",
+        "substitution": "{mod_pow} · sin({arg_pow}) = {result_value}",
+        "result": {
+          "ru": "Мнимая часть степени равна {result_value}.",
+          "uk": "Уявна частина степеня дорівнює {result_value}.",
+          "en": "The imaginary part of the power equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Синус угла nφ даёт вертикальную координату точки zⁿ.",
+          "uk": "Синус кута nφ дає вертикальну координату точки zⁿ.",
+          "en": "The sine of nφ gives the vertical coordinate of the point zⁿ."
+        },
+        "micro_steps": [
+          { "ru": "z = |z|(cos φ + i·sin φ).", "uk": "z = |z|(cos φ + i·sin φ).", "en": "z = |z|(cos φ + i·sin φ)." },
+          { "ru": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ).", "uk": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ).", "en": "zⁿ = |z|ⁿ(cos nφ + i·sin nφ)." },
+          { "ru": "Подставляем числа: {mod_pow} · sin({arg_pow}) = {result_value}.", "uk": "Підставляємо числа: {mod_pow} · sin({arg_pow}) = {result_value}.", "en": "Plug in the numbers: {mod_pow} · sin({arg_pow}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Мнимая часть степени — это |z|ⁿ, умноженное на синус угла nφ.", "uk": "Уявна частина степеня — це |z|ⁿ, помножене на синус кута nφ.", "en": "The imaginary part of the power is |z|ⁿ times the sine of nφ." },
+        "why": { "ru": "Поворот на угол nφ переводит вектор длины |z|ⁿ в точку с координатой y = |z|ⁿ·sin(nφ).", "uk": "Поворот на кут nφ переводить вектор довжини |z|ⁿ у точку з координатою y = |z|ⁿ·sin(nφ).", "en": "Rotating by nφ moves the vector of length |z|ⁿ to the point with y = |z|ⁿ·sin(nφ)." },
+        "visual": { "ru": "Схема: комплексная плоскость, вектор длины mod_pow под углом arg_pow; пунктир на ось y с подписью im_pow, дуга угла arg_pow от оси x.", "uk": "Схема: комплексна площина, вектор довжини mod_pow під кутом arg_pow; пунктир на вісь y з підписом im_pow, дуга кута arg_pow від осі x.", "en": "Diagram: complex plane, a vector of length mod_pow at angle arg_pow; a dashed projection on the y-axis labelled im_pow and an angle arc arg_pow from the x-axis." },
+        "dimension": { "ru": "Размерность — размерность |z| в степени n.", "uk": "Розмірність — розмірність |z| у степені n.", "en": "Dimension is that of |z| raised to n." },
+        "reverse": { "ru": "Обратно: |zⁿ| = im_pow / sin(nφ), nφ = arcsin(im_pow / |zⁿ|).", "uk": "Обернено: |zⁿ| = im_pow / sin(nφ), nφ = arcsin(im_pow / |zⁿ|).", "en": "Reverse: |zⁿ| = im_pow / sin(nφ), nφ = arcsin(im_pow / |zⁿ|)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.root_modulus",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Модуль корня n-й степени", "uk": "Модуль кореня n-го степеня", "en": "Modulus of an n-th root" },
+      "short": {
+        "ru": "Все корни n-й степени имеют модуль |z|^(1/n).",
+        "uk": "Усі корені n-го степеня мають модуль |z|^(1/n).",
+        "en": "All n-th roots share the modulus |z|^(1/n)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим модуль корня n-й степени: {result_symbol} = {result_value} при |z| = {mod_z} и n = {n}.",
+          "uk": "Знаходимо модуль кореня n-го степеня: {result_symbol} = {result_value} при |z| = {mod_z} і n = {n}.",
+          "en": "Find the modulus of the n-th root: {result_symbol} = {result_value} for |z| = {mod_z} and n = {n}."
+        },
+        "why": {
+          "ru": "Если wⁿ = z, то |w|ⁿ = |z|, откуда |w| = |z|^(1/n).",
+          "uk": "Якщо wⁿ = z, то |w|ⁿ = |z|, звідки |w| = |z|^(1/n).",
+          "en": "If wⁿ = z then |w|ⁿ = |z|, so |w| = |z|^(1/n)."
+        },
+        "formula": "mod_root = pow(mod_z, 1 / n)",
+        "substitution": "{mod_z}^(1/{n}) = {result_value}",
+        "result": {
+          "ru": "Модуль корня равен {result_value}.",
+          "uk": "Модуль кореня дорівнює {result_value}.",
+          "en": "The modulus of the root equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Извлечение корня — обратная операция к возведению в степень.",
+          "uk": "Добування кореня — обернена операція до піднесення до степеня.",
+          "en": "Taking a root is the inverse of raising to a power."
+        },
+        "micro_steps": [
+          { "ru": "Ищем w = r·e^{iθ}, для которого wⁿ = z.", "uk": "Шукаємо w = r·e^{iθ}, для якого wⁿ = z.", "en": "Seek w = r·e^{iθ} with wⁿ = z." },
+          { "ru": "По модулю: rⁿ = |z|, значит r = |z|^(1/n).", "uk": "За модулем: rⁿ = |z|, отже r = |z|^(1/n).", "en": "In modulus: rⁿ = |z|, so r = |z|^(1/n)." },
+          { "ru": "Подставляем числа: {mod_z}^(1/{n}) = {result_value}.", "uk": "Підставляємо числа: {mod_z}^(1/{n}) = {result_value}.", "en": "Plug in the numbers: {mod_z}^(1/{n}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Все корни лежат на одной окружности радиуса |z|^(1/n).", "uk": "Усі корені лежать на одному колі радіуса |z|^(1/n).", "en": "All roots lie on one circle of radius |z|^(1/n)." },
+        "why": { "ru": "Корень n-й степени «сжимает» расстояние до начала координат в n раз в смысле степени.", "uk": "Корінь n-го степеня «стискає» відстань до початку координат у сенсі степеня.", "en": "An n-th root scales the distance down by the n-th power relation." },
+        "visual": { "ru": "Схема: окружность радиуса mod_root с n точками-корнями равномерно по кругу; штриховая окружность-исходный |z| и подпись mod_root = |z|^(1/n).", "uk": "Схема: коло радіуса mod_root з n точками-коренями рівномірно по колу; штрихове коло-вихідний |z| і підпис mod_root = |z|^(1/n).", "en": "Diagram: a circle of radius mod_root with n root points spread evenly; a dashed circle for |z| and the label mod_root = |z|^(1/n)." },
+        "dimension": { "ru": "Размерность — корень n-й степени из размерности |z|.", "uk": "Розмірність — корінь n-го степеня з розмірності |z|.", "en": "Dimension is the n-th root of |z|’s dimension." },
+        "reverse": { "ru": "Обратно: |z| = mod_rootⁿ, n = ln|z| / ln(mod_root).", "uk": "Обернено: |z| = mod_rootⁿ, n = ln|z| / ln(mod_root).", "en": "Reverse: |z| = mod_rootⁿ, n = ln|z| / ln(mod_root)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.root_argument",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Аргумент корня n-й степени", "uk": "Аргумент кореня n-го степеня", "en": "Argument of an n-th root" },
+      "short": {
+        "ru": "Аргументы корней n-й степени: (φ + 2πk)/n при k = 0, 1, …, n − 1.",
+        "uk": "Аргументи коренів n-го степеня: (φ + 2πk)/n при k = 0, 1, …, n − 1.",
+        "en": "The arguments of the n-th roots are (φ + 2πk)/n for k = 0, 1, …, n − 1."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим аргумент одной ветви корня: {result_symbol} = {result_value} при φ = {phi}, n = {n}, k = {k}.",
+          "uk": "Знаходимо аргумент однієї гілки кореня: {result_symbol} = {result_value} при φ = {phi}, n = {n}, k = {k}.",
+          "en": "Find the argument of one root branch: {result_symbol} = {result_value} for φ = {phi}, n = {n}, k = {k}."
+        },
+        "why": {
+          "ru": "Угол n-й степени равен n·arg, поэтому для корня (n·arg) = φ + 2πk: добавляем полный оборот k раз и делим на n.",
+          "uk": "Кут n-го степеня дорівнює n·arg, тому для кореня (n·arg) = φ + 2πk: додаємо повний оберт k разів і ділимо на n.",
+          "en": "The n-th power multiplies the argument by n, so for a root n·arg = φ + 2πk: add k full turns and divide by n."
+        },
+        "formula": "arg_root = (phi + 2 * pi * k) / n",
+        "substitution": "({phi} + 2π·{k}) / {n} = {result_value}",
+        "result": {
+          "ru": "Аргумент корня равен {result_value} радиан.",
+          "uk": "Аргумент кореня дорівнює {result_value} радіан.",
+          "en": "The root’s argument equals {result_value} radians."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Разные k дают разные корни на одной окружности.",
+          "uk": "Різні k дають різні корені на одному колі.",
+          "en": "Different k give different roots on the same circle."
+        },
+        "micro_steps": [
+          { "ru": "Исходный угол φ, а полный оборот — 2π.", "uk": "Початковий кут φ, а повний оберт — 2π.", "en": "The base angle is φ and a full turn is 2π." },
+          { "ru": "Корень w имеет аргумент (φ + 2πk)/n — делим оборот на n частей.", "uk": "Корінь w має аргумент (φ + 2πk)/n — ділимо оберт на n частин.", "en": "A root w has argument (φ + 2πk)/n — the turn is split into n parts." },
+          { "ru": "Подставляем числа: ({phi} + 2π·{k}) / {n} = {result_value}.", "uk": "Підставляємо числа: ({phi} + 2π·{k}) / {n} = {result_value}.", "en": "Plug in the numbers: ({phi} + 2π·{k}) / {n} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "Добавляем k полных оборотов и делим угол на n.", "uk": "Додаємо k повних обертів і ділимо кут на n.", "en": "Add k full turns and divide the angle by n." },
+        "why": { "ru": "Поворот на 2π возвращает точку на место, но pow(φ + 2π, n) не меняет z — отсюда n разных корней.", "uk": "Поворот на 2π повертає точку на місце, але pow(φ + 2π, n) не змінює z — звідси n різних коренів.", "en": "A 2π turn returns the point, yet φ + 2π does not change z — hence n different roots." },
+        "visual": { "ru": "Схема: окружность, n точек-корней через равные дуги 2π/n; выделена одна точка с дугой arg_root от оси x; подпись (φ + 2πk)/n.", "uk": "Схема: коло, n точок-коренів через рівні дуги 2π/n; виділено одну точку з дугою arg_root від осі x; підпис (φ + 2πk)/n.", "en": "Diagram: a circle with n root points spaced by 2π/n; one point with an arc arg_root from the x-axis; label (φ + 2πk)/n." },
+        "dimension": { "ru": "Угол безразмерен; k и n — счётные.", "uk": "Кут безрозмірний; k і n — лічильні.", "en": "Angle is dimensionless; k and n are counts." },
+        "reverse": { "ru": "Обратно: φ = n·arg − 2πk, n = (φ + 2πk)/arg, k = (n·arg − φ)/(2π).", "uk": "Обернено: φ = n·arg − 2πk, n = (φ + 2πk)/arg, k = (n·arg − φ)/(2π).", "en": "Reverse: φ = n·arg − 2πk, n = (φ + 2πk)/arg, k = (n·arg − φ)/(2π)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.euler_real",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Действительная часть e^{iφ}", "uk": "Дійсна частина e^{iφ}", "en": "Real part of e^{iφ}" },
+      "short": {
+        "ru": "По формуле Эйлера e^{iφ} = cos φ + i·sin φ, поэтому действительная часть равна cos φ.",
+        "uk": "За формулою Ейлера e^{iφ} = cos φ + i·sin φ, тому дійсна частина дорівнює cos φ.",
+        "en": "By Euler’s formula e^{iφ} = cos φ + i·sin φ, so the real part is cos φ."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим действительную часть e^{iφ}: {result_symbol} = {result_value} при φ = {phi}.",
+          "uk": "Знаходимо дійсну частину e^{iφ}: {result_symbol} = {result_value} при φ = {phi}.",
+          "en": "Find the real part of e^{iφ}: {result_symbol} = {result_value} for φ = {phi}."
+        },
+        "why": {
+          "ru": "Точка e^{iφ} лежит на единичной окружности под углом φ к оси x, поэтому её действительная координата равна cos φ.",
+          "uk": "Точка e^{iφ} лежить на одиничному колі під кутом φ до осі x, тому її дійсна координата дорівнює cos φ.",
+          "en": "The point e^{iφ} lies on the unit circle at angle φ to the x-axis, so its real coordinate is cos φ."
+        },
+        "formula": "re_e = cos(phi)",
+        "substitution": "cos({phi}) = {result_value}",
+        "result": {
+          "ru": "Действительная часть e^{iφ} равна {result_value}.",
+          "uk": "Дійсна частина e^{iφ} дорівнює {result_value}.",
+          "en": "The real part of e^{iφ} equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Формула Эйлера связывает показательную и тригонометрическую формы.",
+          "uk": "Формула Ейлера пов'язує показникову і тригонометричну форми.",
+          "en": "Euler’s formula connects exponential and trigonometric forms."
+        },
+        "micro_steps": [
+          { "ru": "e^{iφ} = cos φ + i·sin φ.", "uk": "e^{iφ} = cos φ + i·sin φ.", "en": "e^{iφ} = cos φ + i·sin φ." },
+          { "ru": "Действительная часть — слагаемое без i, то есть cos φ.", "uk": "Дійсна частина — доданок без i, тобто cos φ.", "en": "The real part is the term without i, namely cos φ." },
+          { "ru": "Подставляем число: cos({phi}) = {result_value}.", "uk": "Підставляємо число: cos({phi}) = {result_value}.", "en": "Plug in the number: cos({phi}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "e^{iφ} — точка на единичной окружности, её x-координата равна cos φ.", "uk": "e^{iφ} — точка на одиничному колі, її x-координата дорівнює cos φ.", "en": "e^{iφ} is a point on the unit circle; its x-coordinate is cos φ." },
+        "why": { "ru": "При φ = π получается знаменитое e^{iπ} + 1 = 0.", "uk": "При φ = π виходить знамените e^{iπ} + 1 = 0.", "en": "At φ = π we get the famous e^{iπ} + 1 = 0." },
+        "visual": { "ru": "Схема: единичная окружность, радиус под углом φ, его проекция на ось x сплошным отрезком с подписью re_e = cos φ.", "uk": "Схема: одиничне коло, радіус під кутом φ, його проєкція на вісь x суцільним відрізком з підписом re_e = cos φ.", "en": "Diagram: unit circle, a radius at angle φ, its projection on the x-axis shown as a solid segment labelled re_e = cos φ." },
+        "dimension": { "ru": "Безразмерно.", "uk": "Безрозмірно.", "en": "Dimensionless." },
+        "reverse": { "ru": "Обратно: φ = arccos(re_e).", "uk": "Обернено: φ = arccos(re_e).", "en": "Reverse: φ = arccos(re_e)." }
+      }
+    },
+    {
+      "key": "math.complex_numbers.euler_imag",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Мнимая часть e^{iφ}", "uk": "Уявна частина e^{iφ}", "en": "Imaginary part of e^{iφ}" },
+      "short": {
+        "ru": "По формуле Эйлера e^{iφ} = cos φ + i·sin φ, поэтому мнимая часть равна sin φ.",
+        "uk": "За формулою Ейлера e^{iφ} = cos φ + i·sin φ, тому уявна частина дорівнює sin φ.",
+        "en": "By Euler’s formula e^{iφ} = cos φ + i·sin φ, so the imaginary part is sin φ."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим мнимую часть e^{iφ}: {result_symbol} = {result_value} при φ = {phi}.",
+          "uk": "Знаходимо уявну частину e^{iφ}: {result_symbol} = {result_value} при φ = {phi}.",
+          "en": "Find the imaginary part of e^{iφ}: {result_symbol} = {result_value} for φ = {phi}."
+        },
+        "why": {
+          "ru": "Точка e^{iφ} лежит на единичной окружности под углом φ, поэтому её мнимая координата равна sin φ.",
+          "uk": "Точка e^{iφ} лежить на одиничному колі під кутом φ, тому її уявна координата дорівнює sin φ.",
+          "en": "The point e^{iφ} lies on the unit circle at angle φ, so its imaginary coordinate is sin φ."
+        },
+        "formula": "im_e = sin(phi)",
+        "substitution": "sin({phi}) = {result_value}",
+        "result": {
+          "ru": "Мнимая часть e^{iφ} равна {result_value}.",
+          "uk": "Уявна частина e^{iφ} дорівнює {result_value}.",
+          "en": "The imaginary part of e^{iφ} equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Мнимая часть — это высота точки на единичной окружности.",
+          "uk": "Уявна частина — це висота точки на одиничному колі.",
+          "en": "The imaginary part is the height of the point on the unit circle."
+        },
+        "micro_steps": [
+          { "ru": "e^{iφ} = cos φ + i·sin φ.", "uk": "e^{iφ} = cos φ + i·sin φ.", "en": "e^{iφ} = cos φ + i·sin φ." },
+          { "ru": "Мнимая часть — коэффициент при i, то есть sin φ.", "uk": "Уявна частина — коефіцієнт при i, тобто sin φ.", "en": "The imaginary part is the coefficient of i, namely sin φ." },
+          { "ru": "Подставляем число: sin({phi}) = {result_value}.", "uk": "Підставляємо число: sin({phi}) = {result_value}.", "en": "Plug in the number: sin({phi}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": { "ru": "e^{iφ} — точка на единичной окружности, её y-координата равна sin φ.", "uk": "e^{iφ} — точка на одиничному колі, її y-координата дорівнює sin φ.", "en": "e^{iφ} is a point on the unit circle; its y-coordinate is sin φ." },
+        "why": { "ru": "Пара (cos φ, sin φ) — координаты точки поворота на угол φ.", "uk": "Пара (cos φ, sin φ) — координати точки повороту на кут φ.", "en": "The pair (cos φ, sin φ) gives the coordinates of a rotation by φ." },
+        "visual": { "ru": "Схема: единичная окружность, радиус под углом φ, его проекция на ось y сплошным отрезком с подписью im_e = sin φ.", "uk": "Схема: одиничне коло, радіус під кутом φ, його проєкція на вісь y суцільним відрізком з підписом im_e = sin φ.", "en": "Diagram: unit circle, a radius at angle φ, its projection on the y-axis shown as a solid segment labelled im_e = sin φ." },
+        "dimension": { "ru": "Безразмерно.", "uk": "Безрозмірно.", "en": "Dimensionless." },
+        "reverse": { "ru": "Обратно: φ = arcsin(im_e).", "uk": "Обернено: φ = arcsin(im_e).", "en": "Reverse: φ = arcsin(im_e)." }
+      }
+    }
+  ]
+}

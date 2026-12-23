@@ -1,0 +1,197 @@
+{
+  "package_id": "mathematics.concepts.wave8",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 14",
+  "concepts": [
+    {
+      "id": "mathematics.concept.complex_number",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Комплексное число", "uk": "Комплексне число", "en": "Complex number" },
+      "definition": {
+        "ru": "Комплексное число записывается как z = a + b·i, где a — действительная часть, b — мнимая часть, а i² = −1. Сложение идёт покомпонентно: (a + b·i) + (c + d·i) = (a + c) + (b + d)·i. Умножение: (a + b·i)(c + d·i) = (a·c − b·d) + (a·d + b·c)·i.",
+        "uk": "Комплексне число записується як z = a + b·i, де a — дійсна частина, b — уявна частина, а i² = −1. Додавання покомпонентне: (a + b·i) + (c + d·i) = (a + c) + (b + d)·i. Множення: (a + b·i)(c + d·i) = (a·c − b·d) + (a·d + b·c)·i.",
+        "en": "A complex number is written z = a + b·i, where a is the real part, b is the imaginary part and i² = −1. Addition is componentwise: (a + b·i) + (c + d·i) = (a + c) + (b + d)·i. Multiplication: (a + b·i)(c + d·i) = (a·c − b·d) + (a·d + b·c)·i."
+      },
+      "examples": [
+        {
+          "ru": "(2 + 3i) + (4 + i) = 6 + 4i; (2 + 3i)(4 + i) = (8 − 3) + (2 + 12)i = 5 + 14i.",
+          "uk": "(2 + 3i) + (4 + i) = 6 + 4i; (2 + 3i)(4 + i) = (8 − 3) + (2 + 12)i = 5 + 14i.",
+          "en": "(2 + 3i) + (4 + i) = 6 + 4i; (2 + 3i)(4 + i) = (8 − 3) + (2 + 12)i = 5 + 14i."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.quadratic_equation"],
+      "related": ["mathematics.concept.complex_modulus", "mathematics.concept.complex_division"],
+      "rule_ids": [
+        "mathematics.complex_numbers.sum_real",
+        "mathematics.complex_numbers.sum_imag",
+        "mathematics.complex_numbers.multiply_real",
+        "mathematics.complex_numbers.multiply_imag"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Комплексное число — это точка на плоскости: a шагов вправо и b шагов вверх, а i поворачивает на четверть оборота.",
+          "uk": "Комплексне число — це точка на площині: a кроків праворуч і b кроків угору, а i повертає на чверть оберту.",
+          "en": "A complex number is a point on a plane: a steps right and b steps up, and i turns by a quarter of a full turn."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.complex_modulus",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Модуль комплексного числа", "uk": "Модуль комплексного числа", "en": "Modulus of a complex number" },
+      "definition": {
+        "ru": "Модуль |z| числа z = a + b·i — это расстояние от начала координат до точки (a, b): |z| = √(a² + b²). Модуль неотрицателен и равен нулю только для z = 0.",
+        "uk": "Модуль |z| числа z = a + b·i — це відстань від початку координат до точки (a, b): |z| = √(a² + b²). Модуль невід'ємний і дорівнює нулю лише для z = 0.",
+        "en": "The modulus |z| of z = a + b·i is the distance from the origin to the point (a, b): |z| = √(a² + b²). It is non-negative and zero only for z = 0."
+      },
+      "examples": [
+        {
+          "ru": "Для z = 3 + 4i: |z| = √(9 + 16) = 5.",
+          "uk": "Для z = 3 + 4i: |z| = √(9 + 16) = 5.",
+          "en": "For z = 3 + 4i: |z| = √(9 + 16) = 5."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.complex_number", "mathematics.concept.pythagoras"],
+      "related": ["mathematics.concept.complex_argument", "mathematics.concept.complex_euler_form"],
+      "rule_ids": ["mathematics.complex_numbers.modulus"],
+      "angles": {
+        "plain": {
+          "ru": "Модуль — это длина стрелки от нуля до комплексного числа на плоскости.",
+          "uk": "Модуль — це довжина стрілки від нуля до комплексного числа на площині.",
+          "en": "The modulus is the length of the arrow from zero to the complex number on the plane."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.complex_argument",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Аргумент комплексного числа", "uk": "Аргумент комплексного числа", "en": "Argument of a complex number" },
+      "definition": {
+        "ru": "Аргумент φ — это угол между положительным направлением действительной оси и стрелкой к z. Для точки в правой полуплоскости (a > 0) φ = arctg(b / a).",
+        "uk": "Аргумент φ — це кут між додатним напрямом дійсної осі та стрілкою до z. Для точки в правій півплощині (a > 0) φ = arctg(b / a).",
+        "en": "The argument φ is the angle from the positive real axis to the arrow pointing at z. For a point in the right half-plane (a > 0), φ = arctan(b / a)."
+      },
+      "examples": [
+        {
+          "ru": "Для z = 1 + i: φ = arctg(1 / 1) = π/4; для z = 1 − i: φ = −π/4.",
+          "uk": "Для z = 1 + i: φ = arctg(1 / 1) = π/4; для z = 1 − i: φ = −π/4.",
+          "en": "For z = 1 + i: φ = arctan(1 / 1) = π/4; for z = 1 − i: φ = −π/4."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.complex_number", "mathematics.concept.trigonometric_ratios"],
+      "related": ["mathematics.concept.complex_modulus", "mathematics.concept.complex_euler_form"],
+      "rule_ids": ["mathematics.complex_numbers.argument"],
+      "angles": {
+        "plain": {
+          "ru": "Аргумент отвечает на вопрос «под каким углом повернуть», а модуль — «насколько далеко».",
+          "uk": "Аргумент відповідає на питання «під яким кутом повернути», а модуль — «наскільки далеко».",
+          "en": "The argument answers “by what angle to turn”, while the modulus answers “how far”."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.complex_division",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Деление комплексных чисел", "uk": "Ділення комплексних чисел", "en": "Division of complex numbers" },
+      "definition": {
+        "ru": "Чтобы разделить z₁ = a + b·i на z₂ = c + d·i, числитель и знаменатель умножают на сопряжённое знаменателю c − d·i. Знаменатель становится действительным числом c² + d²: (a + b·i)/(c + d·i) = ((a·c + b·d) + (b·c − a·d)·i)/(c² + d²). Деление возможно при c² + d² ≠ 0.",
+        "uk": "Щоб поділити z₁ = a + b·i на z₂ = c + d·i, чисельник і знаменник множать на спряжене до знаменника c − d·i. Знаменник стає дійсним числом c² + d²: (a + b·i)/(c + d·i) = ((a·c + b·d) + (b·c − a·d)·i)/(c² + d²). Ділення можливе при c² + d² ≠ 0.",
+        "en": "To divide z₁ = a + b·i by z₂ = c + d·i, multiply numerator and denominator by the conjugate c − d·i. The denominator becomes the real number c² + d²: (a + b·i)/(c + d·i) = ((a·c + b·d) + (b·c − a·d)·i)/(c² + d²). Division requires c² + d² ≠ 0."
+      },
+      "examples": [
+        {
+          "ru": "(2 + i)/(1 + 2i) = (2 + i)(1 − 2i)/(1 + 4) = (4 − 3i)/5 = 4/5 − 3/5·i.",
+          "uk": "(2 + i)/(1 + 2i) = (2 + i)(1 − 2i)/(1 + 4) = (4 − 3i)/5 = 4/5 − 3/5·i.",
+          "en": "(2 + i)/(1 + 2i) = (2 + i)(1 − 2i)/(1 + 4) = (4 − 3i)/5 = 4/5 − 3/5·i."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.complex_number", "mathematics.concept.complex_modulus"],
+      "related": ["mathematics.concept.complex_euler_form"],
+      "rule_ids": [
+        "mathematics.complex_numbers.divide_denominator",
+        "mathematics.complex_numbers.divide_real",
+        "mathematics.complex_numbers.divide_imag"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Умножение на сопряжённое убирает i из знаменателя — тот же приём, что избавление от корня в знаменателе.",
+          "uk": "Множення на спряжене прибирає i зі знаменника — той самий прийом, що й позбавлення від кореня в знаменнику.",
+          "en": "Multiplying by the conjugate removes i from the denominator — the same trick as clearing a square root from a denominator."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.complex_euler_form",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Показательная форма и формула Муавра", "uk": "Показникова форма і формула Муавра", "en": "Exponential form and de Moivre's formula" },
+      "definition": {
+        "ru": "Комплексное число с модулем r и аргументом φ записывается в тригонометрической форме z = r·(cos φ + i·sin φ) и в показательной z = r·e^{iφ}. При возведении в степень n модуль возводится в степень, а аргумент умножается на n (формула Муавра): zⁿ = rⁿ·(cos(nφ) + i·sin(nφ)).",
+        "uk": "Комплексне число з модулем r і аргументом φ записується в тригонометричній формі z = r·(cos φ + i·sin φ) і в показниковій z = r·e^{iφ}. При піднесенні до степеня n модуль підноситься до степеня, а аргумент множиться на n (формула Муавра): zⁿ = rⁿ·(cos(nφ) + i·sin(nφ)).",
+        "en": "A complex number with modulus r and argument φ is written in trigonometric form z = r·(cos φ + i·sin φ) and exponential form z = r·e^{iφ}. Raising to power n raises the modulus and multiplies the argument (de Moivre's formula): zⁿ = rⁿ·(cos(nφ) + i·sin(nφ))."
+      },
+      "examples": [
+        {
+          "ru": "z = 1 + i имеет r = √2, φ = π/4; z² = 2·(cos(π/2) + i·sin(π/2)) = 2i.",
+          "uk": "z = 1 + i має r = √2, φ = π/4; z² = 2·(cos(π/2) + i·sin(π/2)) = 2i.",
+          "en": "z = 1 + i has r = √2, φ = π/4; z² = 2·(cos(π/2) + i·sin(π/2)) = 2i."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.complex_modulus", "mathematics.concept.complex_argument"],
+      "related": ["mathematics.concept.complex_roots"],
+      "rule_ids": [
+        "mathematics.complex_numbers.euler_real",
+        "mathematics.complex_numbers.euler_imag",
+        "mathematics.complex_numbers.power_modulus",
+        "mathematics.complex_numbers.power_argument",
+        "mathematics.complex_numbers.power_real",
+        "mathematics.complex_numbers.power_imag"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "В показательной форме возведение в степень — это «растянуть в rⁿ раз и повернуть на n углов».",
+          "uk": "У показниковій формі піднесення до степеня — це «розтягнути в rⁿ разів і повернути на n кутів».",
+          "en": "In exponential form, raising to a power means “stretch by rⁿ and turn by n angles”."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.complex_roots",
+      "domain": "mathematics",
+      "topic": "complex_numbers",
+      "title": { "ru": "Корень n-й степени из комплексного числа", "uk": "Корінь n-го степеня з комплексного числа", "en": "n-th root of a complex number" },
+      "definition": {
+        "ru": "Корень n-й степени из z = r·e^{iφ} имеет модуль r^(1/n) и аргумент (φ + 2πk)/n, k = 0, 1, …, n − 1. Все n корней лежат на окружности радиуса r^(1/n) и отличаются поворотом на 2π/n.",
+        "uk": "Корінь n-го степеня з z = r·e^{iφ} має модуль r^(1/n) і аргумент (φ + 2πk)/n, k = 0, 1, …, n − 1. Усі n коренів лежать на колі радіуса r^(1/n) і відрізняються поворотом на 2π/n.",
+        "en": "The n-th root of z = r·e^{iφ} has modulus r^(1/n) and argument (φ + 2πk)/n, k = 0, 1, …, n − 1. All n roots lie on a circle of radius r^(1/n) and differ by a turn of 2π/n."
+      },
+      "examples": [
+        {
+          "ru": "Для z = 16 с r = 16, φ = 0: квадратные корни имеют модуль 4 и аргументы 0 и π, то есть 4 и −4.",
+          "uk": "Для z = 16 з r = 16, φ = 0: квадратні корені мають модуль 4 і аргументи 0 та π, тобто 4 і −4.",
+          "en": "For z = 16 with r = 16, φ = 0: the square roots have modulus 4 and arguments 0 and π, that is 4 and −4."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.complex_euler_form"],
+      "related": ["mathematics.concept.complex_number"],
+      "rule_ids": [
+        "mathematics.complex_numbers.root_modulus",
+        "mathematics.complex_numbers.root_argument"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Корень из комплексного числа — не одно число, а n точек, равномерно расставленных по окружности.",
+          "uk": "Корінь з комплексного числа — не одне число, а n точок, рівномірно розставлених по колу.",
+          "en": "A root of a complex number is not one number but n points evenly spaced on a circle."
+        }
+      }
+    }
+  ]
+}

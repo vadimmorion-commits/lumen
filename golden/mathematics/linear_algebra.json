@@ -1,0 +1,457 @@
+{
+  "cases": [
+    {
+      "id": "linalg.det2.1",
+      "description": "Определитель матрицы 2×2: a11 = 3, a12 = 1, a21 = 2, a22 = 5",
+      "model": {
+        "problem_id": "golden-linalg-det2-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 3 },
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "a21", "value": 2 },
+          { "symbol": "a22", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "det": "13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.det2"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.det2.2",
+      "description": "Определитель матрицы 2×2: a11 = 4, a12 = 2, a21 = 7, a22 = 6",
+      "model": {
+        "problem_id": "golden-linalg-det2-2",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 4 },
+          { "symbol": "a12", "value": 2 },
+          { "symbol": "a21", "value": 7 },
+          { "symbol": "a22", "value": 6 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "det": "10" }],
+      "required_rule_ids": ["mathematics.linear_algebra.det2"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.det3.1",
+      "description": "Определитель матрицы 3×3: [[1,2,3],[4,5,6],[7,8,10]]",
+      "model": {
+        "problem_id": "golden-linalg-det3-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 1 },
+          { "symbol": "a12", "value": 2 },
+          { "symbol": "a13", "value": 3 },
+          { "symbol": "a21", "value": 4 },
+          { "symbol": "a22", "value": 5 },
+          { "symbol": "a23", "value": 6 },
+          { "symbol": "a31", "value": 7 },
+          { "symbol": "a32", "value": 8 },
+          { "symbol": "a33", "value": 10 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "det": "-3" }],
+      "required_rule_ids": ["mathematics.linear_algebra.det3"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.det3.2",
+      "description": "Определитель матрицы 3×3: [[3,1,2],[1,4,1],[2,1,5]]",
+      "model": {
+        "problem_id": "golden-linalg-det3-2",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 3 },
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "a13", "value": 2 },
+          { "symbol": "a21", "value": 1 },
+          { "symbol": "a22", "value": 4 },
+          { "symbol": "a23", "value": 1 },
+          { "symbol": "a31", "value": 2 },
+          { "symbol": "a32", "value": 1 },
+          { "symbol": "a33", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "det": "40" }],
+      "required_rule_ids": ["mathematics.linear_algebra.det3"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.inverse2_11.1",
+      "description": "Элемент (1,1) обратной матрицы 2×2: a22 = 5, det = 13",
+      "model": {
+        "problem_id": "golden-linalg-inverse2-11-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a22", "value": 5 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv11" }],
+        "equations": [],
+        "requested_outputs": ["inv11"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "inv11": "5/13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.inverse2_11"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.inverse2_12.1",
+      "description": "Элемент (1,2) обратной матрицы 2×2: a12 = 1, det = 13",
+      "model": {
+        "problem_id": "golden-linalg-inverse2-12-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv12" }],
+        "equations": [],
+        "requested_outputs": ["inv12"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "inv12": "-1/13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.inverse2_12"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.inverse2_21.1",
+      "description": "Элемент (2,1) обратной матрицы 2×2: a21 = 2, det = 13",
+      "model": {
+        "problem_id": "golden-linalg-inverse2-21-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a21", "value": 2 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv21" }],
+        "equations": [],
+        "requested_outputs": ["inv21"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "inv21": "-2/13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.inverse2_21"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.inverse2_22.1",
+      "description": "Элемент (2,2) обратной матрицы 2×2: a11 = 3, det = 13",
+      "model": {
+        "problem_id": "golden-linalg-inverse2-22-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 3 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv22" }],
+        "equations": [],
+        "requested_outputs": ["inv22"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "inv22": "3/13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.inverse2_22"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.inverse2_11.inverse.1",
+      "description": "Обратная форма: a22 по inv11 = 1/2 и det = 26",
+      "model": {
+        "problem_id": "golden-linalg-inverse2-11-inv-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "inv11", "value": "1/2" },
+          { "symbol": "det", "value": 26 }
+        ],
+        "unknowns": [{ "symbol": "a22" }],
+        "equations": [],
+        "requested_outputs": ["a22"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "a22": "13" }],
+      "required_rule_ids": ["mathematics.linear_algebra.inverse2_11"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.eigenvalue_2x2.1",
+      "description": "Собственное значение 2×2: trace = 7, det = 10, branch = 1",
+      "model": {
+        "problem_id": "golden-linalg-eigen-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "trace", "value": 7 },
+          { "symbol": "det", "value": 10 },
+          { "symbol": "branch", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "lambda" }],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "lambda": "5" }],
+      "required_rule_ids": ["mathematics.linear_algebra.eigenvalue_2x2"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.eigenvalue_2x2.2",
+      "description": "Собственное значение 2×2: trace = 7, det = 10, branch = -1",
+      "model": {
+        "problem_id": "golden-linalg-eigen-2",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "trace", "value": 7 },
+          { "symbol": "det", "value": 10 },
+          { "symbol": "branch", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "lambda" }],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "lambda": "2" }],
+      "required_rule_ids": ["mathematics.linear_algebra.eigenvalue_2x2"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.matmul_entry.1",
+      "description": "Элемент произведения матриц: (1, 2) на (3, 4)",
+      "model": {
+        "problem_id": "golden-linalg-matmul-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b1", "value": 3 },
+          { "symbol": "b2", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "c_entry" }],
+        "equations": [],
+        "requested_outputs": ["c_entry"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c_entry": "11" }],
+      "required_rule_ids": ["mathematics.linear_algebra.matmul_entry"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.matmul_entry.2",
+      "description": "Элемент произведения матриц: (2, -1) на (5, 3)",
+      "model": {
+        "problem_id": "golden-linalg-matmul-2",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 2 },
+          { "symbol": "a2", "value": -1 },
+          { "symbol": "b1", "value": 5 },
+          { "symbol": "b2", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "c_entry" }],
+        "equations": [],
+        "requested_outputs": ["c_entry"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c_entry": "7" }],
+      "required_rule_ids": ["mathematics.linear_algebra.matmul_entry"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.cramer_x.1",
+      "description": "Метод Крамера, x: Δ = 10, Δx = 20",
+      "model": {
+        "problem_id": "golden-linalg-cramer-x-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_x", "value": 20 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "2" }],
+      "required_rule_ids": ["mathematics.linear_algebra.cramer_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.cramer_x.2",
+      "description": "Метод Крамера, x: Δ = -6, Δx = 12",
+      "model": {
+        "problem_id": "golden-linalg-cramer-x-2",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": -6 },
+          { "symbol": "delta_x", "value": 12 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "-2" }],
+      "required_rule_ids": ["mathematics.linear_algebra.cramer_x"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.cramer_y.1",
+      "description": "Метод Крамера, y: Δ = 10, Δy = 30",
+      "model": {
+        "problem_id": "golden-linalg-cramer-y-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_y", "value": 30 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y": "3" }],
+      "required_rule_ids": ["mathematics.linear_algebra.cramer_y"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.cramer_z.1",
+      "description": "Метод Крамера, z: Δ = 10, Δz = 40",
+      "model": {
+        "problem_id": "golden-linalg-cramer-z-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_z", "value": 40 }
+        ],
+        "unknowns": [{ "symbol": "z" }],
+        "equations": [],
+        "requested_outputs": ["z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "z": "4" }],
+      "required_rule_ids": ["mathematics.linear_algebra.cramer_z"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "linalg.system_3x3.1",
+      "description": "СЛАУ 3×3: x + y + z = 6, 2x - y + z = 3, x + 2y - z = 2",
+      "model": {
+        "problem_id": "golden-linalg-system-3x3-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }, { "symbol": "z" }],
+        "equations": ["x + y + z = 6", "2*x - y + z = 3", "x + 2*y - z = 2"],
+        "requested_outputs": ["x", "y", "z"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x": "1", "y": "2", "z": "3" }],
+      "required_step_operations": ["build_linear_system", "gaussian_elimination"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

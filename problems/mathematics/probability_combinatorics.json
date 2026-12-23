@@ -1,0 +1,227 @@
+{
+  "package_id": "mathematics.probability_combinatorics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "probability_combinatorics",
+  "source": "LUMEN problem corpus, mathematics wave 15",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.prob.classical.1",
+      "title": { "ru": "Классическая вероятность: бракованная деталь", "uk": "Класична ймовірність: бракована деталь", "en": "Classical probability: a defective part" },
+      "statement": {
+        "ru": "В ящике 12 одинаковых деталей, из них 3 бракованные. Найдите вероятность того, что наугад вынутая деталь окажется бракованной.",
+        "uk": "У ящику 12 однакових деталей, з них 3 браковані. Знайдіть ймовірність того, що навмання вийнята деталь виявиться бракованою.",
+        "en": "A box holds 12 identical parts, 3 of them defective. Find the probability that a randomly chosen part is defective."
+      },
+      "model": {
+        "problem_id": "problem-prob-classical-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "favorable", "value": 3 }, { "symbol": "total", "value": 12 }],
+        "unknowns": [{ "symbol": "prob" }], "equations": [], "requested_outputs": ["prob"]
+      },
+      "parameters": [
+        { "symbol": "total", "label": { "ru": "Всего деталей", "uk": "Усього деталей", "en": "Total parts" }, "min": "10", "max": "14", "step": "2" }
+      ],
+      "expected_answer": { "prob": "0.25" },
+      "difficulty": 1,
+      "tags": ["probability_combinatorics", "classical_probability"]
+    },
+    {
+      "id": "problem.prob.complement.1",
+      "title": { "ru": "Вероятность промаха", "uk": "Ймовірність промаху", "en": "Probability of a miss" },
+      "statement": {
+        "ru": "Вероятность попадания в мишень при одном выстреле равна 0.3. Найдите вероятность промаха.",
+        "uk": "Ймовірність влучання в мішень при одному пострілі дорівнює 0.3. Знайдіть ймовірність промаху.",
+        "en": "The probability of hitting a target with one shot is 0.3. Find the probability of a miss."
+      },
+      "model": {
+        "problem_id": "problem-prob-complement-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "p_not" }], "equations": [], "requested_outputs": ["p_not"]
+      },
+      "parameters": [
+        { "symbol": "p", "label": { "ru": "Вероятность попадания", "uk": "Ймовірність влучання", "en": "Hit probability" }, "min": "0.2", "max": "0.4", "step": "0.1" }
+      ],
+      "expected_answer": { "p_not": "0.7" },
+      "difficulty": 1,
+      "tags": ["probability_combinatorics", "complement"]
+    },
+    {
+      "id": "problem.prob.both.1",
+      "title": { "ru": "Оба стрелка попали", "uk": "Обидва стрільці влучили", "en": "Both shooters hit" },
+      "statement": {
+        "ru": "Два стрелка независимо друг от друга стреляют по мишени. Вероятность попадания первого равна 0.5, второго — 0.4. Найдите вероятность того, что оба стрелка попадут в мишень.",
+        "uk": "Два стрільці незалежно один від одного стріляють по мішені. Ймовірність влучання першого дорівнює 0.5, другого — 0.4. Знайдіть ймовірність того, що обидва стрільці влучать у мішень.",
+        "en": "Two shooters fire independently at a target. The first hits with probability 0.5, the second with 0.4. Find the probability that both hit the target."
+      },
+      "model": {
+        "problem_id": "problem-prob-both-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p1", "value": 0.5 }, { "symbol": "p2", "value": 0.4 }],
+        "unknowns": [{ "symbol": "p_both" }], "equations": [], "requested_outputs": ["p_both"]
+      },
+      "parameters": [
+        { "symbol": "p2", "label": { "ru": "Вероятность второго", "uk": "Ймовірність другого", "en": "Second shooter's probability" }, "min": "0.3", "max": "0.5", "step": "0.1" }
+      ],
+      "expected_answer": { "p_both": "0.2" },
+      "difficulty": 1,
+      "tags": ["probability_combinatorics", "independent"]
+    },
+    {
+      "id": "problem.prob.either.1",
+      "title": { "ru": "Хотя бы одно попадание из двух", "uk": "Хоча б одне влучання з двох", "en": "At least one of two hits" },
+      "statement": {
+        "ru": "Первый стрелок попадает с вероятностью 0.2, второй — с вероятностью 0.3, выстрелы независимы. Найдите вероятность того, что мишень будет поражена хотя бы один раз.",
+        "uk": "Перший стрілець влучає з ймовірністю 0.2, другий — з ймовірністю 0.3, постріли незалежні. Знайдіть ймовірність того, що мішень буде уражена хоча б один раз.",
+        "en": "The first shooter hits with probability 0.2, the second with 0.3, independently. Find the probability that the target is hit at least once."
+      },
+      "model": {
+        "problem_id": "problem-prob-either-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p1", "value": 0.2 }, { "symbol": "p2", "value": 0.3 }],
+        "unknowns": [{ "symbol": "p_either" }], "equations": [], "requested_outputs": ["p_either"]
+      },
+      "parameters": [
+        { "symbol": "p1", "label": { "ru": "Вероятность первого", "uk": "Ймовірність першого", "en": "First shooter's probability" }, "min": "0.1", "max": "0.3", "step": "0.1" }
+      ],
+      "expected_answer": { "p_either": "0.44" },
+      "difficulty": 2,
+      "tags": ["probability_combinatorics", "independent"]
+    },
+    {
+      "id": "problem.prob.atleast.1",
+      "title": { "ru": "Хотя бы один успех за три испытания", "uk": "Хоча б один успіх за три випробування", "en": "At least one success in three trials" },
+      "statement": {
+        "ru": "Вероятность попасть в цель при одном выстреле равна 0.2. Стрелок делает 3 независимых выстрела. Найдите вероятность хотя бы одного попадания.",
+        "uk": "Ймовірність влучити в ціль при одному пострілі дорівнює 0.2. Стрілець робить 3 незалежні постріли. Знайдіть ймовірність хоча б одного влучання.",
+        "en": "The probability of hitting a target with one shot is 0.2. A shooter fires 3 independent shots. Find the probability of at least one hit."
+      },
+      "model": {
+        "problem_id": "problem-prob-atleast-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p", "value": 0.2 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "p_one" }], "equations": [], "requested_outputs": ["p_one"]
+      },
+      "parameters": [
+        { "symbol": "n", "label": { "ru": "Число выстрелов", "uk": "Число пострілів", "en": "Number of shots" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "p_one": "0.488" },
+      "difficulty": 2,
+      "tags": ["probability_combinatorics", "at_least_one"]
+    },
+    {
+      "id": "problem.prob.combinations.1",
+      "title": { "ru": "Выбор книг: сочетания", "uk": "Вибір книжок: сполучення", "en": "Choosing books: combinations" },
+      "statement": {
+        "ru": "На полке стоит 10 разных книг. Сколькими способами можно выбрать 3 из них для чтения?",
+        "uk": "На полиці стоїть 10 різних книжок. Скількома способами можна вибрати 3 з них для читання?",
+        "en": "A shelf holds 10 different books. In how many ways can you choose 3 of them to read?"
+      },
+      "model": {
+        "problem_id": "problem-prob-comb-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 10 }, { "symbol": "k", "value": 3 }],
+        "unknowns": [{ "symbol": "comb" }], "equations": [], "requested_outputs": ["comb"]
+      },
+      "parameters": [
+        { "symbol": "k", "label": { "ru": "Число выбираемых книг", "uk": "Число вибраних книжок", "en": "Number chosen" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "comb": "120" },
+      "difficulty": 1,
+      "tags": ["probability_combinatorics", "combinations"]
+    },
+    {
+      "id": "problem.prob.arrangements.1",
+      "title": { "ru": "Призовые места: размещения", "uk": "Призові місця: розміщення", "en": "Prize places: arrangements" },
+      "statement": {
+        "ru": "В финале олимпиады участвуют 6 школьников. Сколькими способами могут распределиться первые три места?",
+        "uk": "У фіналі олімпіади беруть участь 6 школярів. Скількома способами можуть розподілитися перші три місця?",
+        "en": "Six students take part in an olympiad final. In how many ways can the first three places be awarded?"
+      },
+      "model": {
+        "problem_id": "problem-prob-arr-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 6 }, { "symbol": "k", "value": 3 }],
+        "unknowns": [{ "symbol": "arr" }], "equations": [], "requested_outputs": ["arr"]
+      },
+      "parameters": [
+        { "symbol": "k", "label": { "ru": "Число призовых мест", "uk": "Число призових місць", "en": "Number of prize places" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "arr": "120" },
+      "difficulty": 1,
+      "tags": ["probability_combinatorics", "arrangements"]
+    },
+    {
+      "id": "problem.prob.binomial.1",
+      "title": { "ru": "Ровно два орла при трёх бросках", "uk": "Рівно два орли при трьох кидках", "en": "Exactly two heads in three flips" },
+      "statement": {
+        "ru": "Монету бросают 3 раза. Найдите вероятность того, что орёл выпадет ровно 2 раза.",
+        "uk": "Монету підкидають 3 рази. Знайдіть ймовірність того, що орел випаде рівно 2 рази.",
+        "en": "A coin is flipped 3 times. Find the probability of exactly 2 heads."
+      },
+      "model": {
+        "problem_id": "problem-prob-binomial-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 3 }, { "symbol": "k", "value": 2 }, { "symbol": "p", "value": 0.5 }],
+        "unknowns": [{ "symbol": "prob" }], "equations": [], "requested_outputs": ["prob"]
+      },
+      "parameters": [
+        { "symbol": "k", "label": { "ru": "Число орлов", "uk": "Число орлів", "en": "Number of heads" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "prob": "0.375" },
+      "difficulty": 2,
+      "tags": ["probability_combinatorics", "binomial"]
+    },
+    {
+      "id": "problem.prob.expectation.1",
+      "title": { "ru": "Математическое ожидание выигрыша", "uk": "Математичне сподівання виграшу", "en": "Expected payoff" },
+      "statement": {
+        "ru": "В лотерее выигрыш 10 рублей выпадает с вероятностью 0.1, а утешительный приз 2 рубля — с вероятностью 0.9. Найдите математическое ожидание выигрыша.",
+        "uk": "У лотереї виграш 10 рублів випадає з ймовірністю 0.1, а втішний приз 2 рублі — з ймовірністю 0.9. Знайдіть математичне сподівання виграшу.",
+        "en": "In a lottery, a prize of 10 rubles is won with probability 0.1 and a consolation prize of 2 rubles with probability 0.9. Find the expected payoff."
+      },
+      "model": {
+        "problem_id": "problem-prob-mean-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "x1", "value": 10 }, { "symbol": "p1", "value": 0.1 },
+          { "symbol": "x2", "value": 2 }, { "symbol": "p2", "value": 0.9 }
+        ],
+        "unknowns": [{ "symbol": "mean" }], "equations": [], "requested_outputs": ["mean"]
+      },
+      "parameters": [
+        { "symbol": "x1", "label": { "ru": "Главный приз", "uk": "Головний приз", "en": "Main prize" }, "min": "8", "max": "12", "step": "2" }
+      ],
+      "expected_answer": { "mean": "2.8" },
+      "difficulty": 2,
+      "tags": ["probability_combinatorics", "expectation"]
+    },
+    {
+      "id": "problem.prob.variance.1",
+      "title": { "ru": "Дисперсия двузначной случайной величины", "uk": "Дисперсія двозначної випадкової величини", "en": "Variance of a two-point random variable" },
+      "statement": {
+        "ru": "Случайная величина принимает значение 1 с вероятностью 0.5 и значение 3 с вероятностью 0.5. Найдите её дисперсию.",
+        "uk": "Випадкова величина набуває значення 1 з ймовірністю 0.5 і значення 3 з ймовірністю 0.5. Знайдіть її дисперсію.",
+        "en": "A random variable takes value 1 with probability 0.5 and value 3 with probability 0.5. Find its variance."
+      },
+      "model": {
+        "problem_id": "problem-prob-var-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "x1", "value": 1 }, { "symbol": "p1", "value": 0.5 },
+          { "symbol": "x2", "value": 3 }, { "symbol": "p2", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "var" }], "equations": [], "requested_outputs": ["var"]
+      },
+      "parameters": [
+        { "symbol": "p1", "label": { "ru": "Вероятность первого значения", "uk": "Ймовірність першого значення", "en": "First value probability" }, "min": "0.4", "max": "0.6", "step": "0.1" }
+      ],
+      "expected_answer": { "var": "1" },
+      "difficulty": 2,
+      "tags": ["probability_combinatorics", "variance"]
+    }
+  ]
+}

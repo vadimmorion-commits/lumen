@@ -312,6 +312,12 @@ fn infer_function(name: &str, args: &[Expr], env: &DimEnv) -> Result<Dimension, 
             let _ = infer(&args[0], env)?;
             Ok(Dimension::dimensionless())
         }
+        "fact" => {
+            require_arity(name, args, 1, 1)?;
+            let arg_dim = infer(&args[0], env)?;
+            ensure_same(&Dimension::dimensionless(), &arg_dim, name)?;
+            Ok(Dimension::dimensionless())
+        }
         _ => Err(DimError::InvalidFunction(name.to_string())),
     }
 }

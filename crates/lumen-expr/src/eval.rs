@@ -1125,6 +1125,41 @@ fn eval_function(
                 limits,
             )?))
         }
+        "fact" => {
+            require_arg_count(name, args, 1, 1)?;
+            let value = eval_node(&args[0], env, limits, exact)?;
+            let result = if exact {
+                let rational = require_rational(&value.value, exact)?;
+                if !rational.is_integer() || rational.is_negative() {
+                    return Err(ExprError::Domain(
+                        "fact requires a non-negative integer".into(),
+                    ));
+                }
+                let n = rational.to_integer().to_u64().filter(|n| *n <= 5000).ok_or_else(|| {
+                    ExprError::Domain("fact argument is too large".into())
+                })?;
+                let mut product = BigInt::one();
+                for factor in 2..=n {
+                    product *= factor;
+                }
+                Value::Rational(BigRational::from_integer(product))
+            } else {
+                let number = dimensionless_to_f64(&value, limits)?;
+                if !is_integral_f64(number) || number < 0.0 || number > 170.0 {
+                    return Err(ExprError::Domain(
+                        "fact requires a non-negative integer up to 170".into(),
+                    ));
+                }
+                let mut product = 1.0_f64;
+                let mut factor = 2_u32;
+                while factor <= number as u32 {
+                    product *= factor as f64;
+                    factor += 1;
+                }
+                make_float(product, &value.value, &value.value, limits)?
+            };
+            Ok(EvalValue::scalar(result))
+        }
         "ln" | "log10" | "log" | "exp" => {
             if name == "log" {
                 require_arg_count(name, args, 1, 2)?;

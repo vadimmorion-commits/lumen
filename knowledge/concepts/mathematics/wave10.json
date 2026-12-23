@@ -1,0 +1,171 @@
+{
+  "package_id": "mathematics.concepts.wave10",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 15",
+  "concepts": [
+    {
+      "id": "mathematics.concept.permutation",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Перестановки и факториал", "uk": "Перестановки і факторіал", "en": "Permutations and factorial" },
+      "definition": {
+        "ru": "Перестановка — это упорядоченный набор всех n различных элементов. Число перестановок равно n! = 1·2·…·n. Для неупорядоченных выборок k элементов используются сочетания C(n, k), а для упорядоченных — размещения A(n, k) = n! / (n − k)!.",
+        "uk": "Перестановка — це впорядкований набір усіх n різних елементів. Число перестановок дорівнює n! = 1·2·…·n. Для невпорядкованих вибірок k елементів використовують сполучення C(n, k), а для впорядкованих — розміщення A(n, k) = n! / (n − k)!.",
+        "en": "A permutation is an ordered arrangement of all n distinct items. The number of permutations is n! = 1·2·…·n. Unordered selections of k items are combinations C(n, k); ordered ones are arrangements A(n, k) = n! / (n − k)!."
+      },
+      "examples": [
+        {
+          "ru": "Из 5 книг можно составить 5! = 120 разных порядков на полке.",
+          "uk": "З 5 книжок можна скласти 5! = 120 різних порядків на полиці.",
+          "en": "Five books can be arranged on a shelf in 5! = 120 different orders."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.combination"],
+      "rule_ids": [
+        "mathematics.probability_combinatorics.permutations",
+        "mathematics.probability_combinatorics.arrangements"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Перестановки отвечают на вопрос «сколько разных порядков можно получить из всех элементов».",
+          "uk": "Перестановки відповідають на питання «скільки різних порядків можна отримати з усіх елементів».",
+          "en": "Permutations answer “how many different orders can all the items make”."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.combination",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Сочетания", "uk": "Сполучення", "en": "Combinations" },
+      "definition": {
+        "ru": "Сочетание C(n, k) — число способов выбрать k элементов из n, когда порядок не важен. Формула: C(n, k) = n! / (k! · (n − k)!). Размещения A(n, k) отличаются тем, что порядок учитывается: A(n, k) = C(n, k) · k!.",
+        "uk": "Сполучення C(n, k) — число способів вибрати k елементів із n, коли порядок не важливий. Формула: C(n, k) = n! / (k! · (n − k)!). Розміщення A(n, k) відрізняються тим, що порядок враховується: A(n, k) = C(n, k) · k!.",
+        "en": "A combination C(n, k) is the number of ways to choose k items from n when order does not matter. The formula is C(n, k) = n! / (k! · (n − k)!). Arrangements A(n, k) count order: A(n, k) = C(n, k) · k!."
+      },
+      "examples": [
+        {
+          "ru": "Выбрать 3 книги из 10 можно C(10, 3) = 120 способами; если порядок важен, то A(10, 3) = 720 способами.",
+          "uk": "Вибрати 3 книжки з 10 можна C(10, 3) = 120 способами; якщо порядок важливий, то A(10, 3) = 720 способами.",
+          "en": "Choosing 3 books out of 10 can be done in C(10, 3) = 120 ways; when order matters, in A(10, 3) = 720 ways."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.permutation"],
+      "related": ["mathematics.concept.probability", "mathematics.concept.binomial_distribution"],
+      "rule_ids": [
+        "mathematics.probability_combinatorics.combinations",
+        "mathematics.probability_combinatorics.arrangements"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Сочетания — это выбор «без порядка»: важно, какие элементы попали в набор, а не в каком они стоят.",
+          "uk": "Сполучення — це вибір «без порядку»: важливо, які елементи потрапили в набір, а не в якому вони стоять.",
+          "en": "Combinations are a choice “without order”: what matters is which items are in the set, not their position."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Вероятность события", "uk": "Ймовірність події", "en": "Probability of an event" },
+      "definition": {
+        "ru": "Классическая вероятность события A равна отношению числа благоприятных исходов m к общему числу равновозможных исходов n: P(A) = m / n. Вероятность всегда лежит от 0 до 1, а P(не A) = 1 − P(A). Для независимых событий P(A и B) = P(A)·P(B), а P(A или B) = P(A) + P(B) − P(A)·P(B).",
+        "uk": "Класична ймовірність події A дорівнює відношенню числа сприятливих наслідків m до загального числа рівноможливих наслідків n: P(A) = m / n. Ймовірність завжди лежить від 0 до 1, а P(не A) = 1 − P(A). Для незалежних подій P(A і B) = P(A)·P(B), а P(A або B) = P(A) + P(B) − P(A)·P(B).",
+        "en": "The classical probability of an event A is the ratio of favourable outcomes m to all equally likely outcomes n: P(A) = m / n. A probability always lies between 0 and 1, and P(not A) = 1 − P(A). For independent events P(A and B) = P(A)·P(B) and P(A or B) = P(A) + P(B) − P(A)·P(B)."
+      },
+      "examples": [
+        {
+          "ru": "В ящике 10 деталей, 3 из них бракованные: вероятность вынуть бракованную равна 3 / 10 = 0.3, а годную — 0.7.",
+          "uk": "У ящику 10 деталей, 3 з них браковані: ймовірність вийняти браковану дорівнює 3 / 10 = 0.3, а придатну — 0.7.",
+          "en": "A box has 10 parts, 3 defective: the chance to draw a defective one is 3 / 10 = 0.3 and a good one 0.7."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.fractions"],
+      "related": ["mathematics.concept.combination", "mathematics.concept.binomial_distribution"],
+      "rule_ids": [
+        "mathematics.probability_combinatorics.classical_probability",
+        "mathematics.probability_combinatorics.complement_probability",
+        "mathematics.probability_combinatorics.independent_both",
+        "mathematics.probability_combinatorics.independent_either",
+        "mathematics.probability_combinatorics.conditional_probability",
+        "mathematics.probability_combinatorics.total_probability"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Вероятность — это доля случаев, когда событие наступает, среди всех равновозможных случаев.",
+          "uk": "Ймовірність — це частка випадків, коли подія настає, серед усіх рівноможливих випадків.",
+          "en": "Probability is the share of cases where the event happens among all equally likely cases."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.random_variable",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Случайная величина, ожидание и дисперсия", "uk": "Випадкова величина, сподівання і дисперсія", "en": "Random variable, expectation and variance" },
+      "definition": {
+        "ru": "Случайная величина X принимает значения x_i с вероятностями p_i. Математическое ожидание E(X) = сумма x_i·p_i — среднее значение. Дисперсия D(X) = E(X²) − (E(X))² — мера разброса; для двух значений она равна (x1 − x2)²·p1·p2.",
+        "uk": "Випадкова величина X набуває значень x_i з ймовірностями p_i. Математичне сподівання E(X) = сума x_i·p_i — середнє значення. Дисперсія D(X) = E(X²) − (E(X))² — міра розкиду; для двох значень вона дорівнює (x1 − x2)²·p1·p2.",
+        "en": "A random variable X takes values x_i with probabilities p_i. The expectation E(X) = sum x_i·p_i is the mean. The variance D(X) = E(X²) − (E(X))² measures the spread; for two values it equals (x1 − x2)²·p1·p2."
+      },
+      "examples": [
+        {
+          "ru": "Величина принимает 1 и 3 с вероятностями 0.5 и 0.5: E(X) = 2, D(X) = (1 − 3)²·0.5·0.5 = 1.",
+          "uk": "Величина набуває 1 і 3 з ймовірностями 0.5 і 0.5: E(X) = 2, D(X) = (1 − 3)²·0.5·0.5 = 1.",
+          "en": "A variable takes 1 and 3 with probabilities 0.5 and 0.5: E(X) = 2, D(X) = (1 − 3)²·0.5·0.5 = 1."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.probability"],
+      "related": ["mathematics.concept.binomial_distribution"],
+      "rule_ids": [
+        "mathematics.probability_combinatorics.expectation_two",
+        "mathematics.probability_combinatorics.variance_two_point"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Ожидание — центр тяжести распределения, дисперсия — то, насколько широко значения разбросаны вокруг него.",
+          "uk": "Сподівання — центр ваги розподілу, дисперсія — те, наскільки широко значення розкидані навколо нього.",
+          "en": "Expectation is the centre of mass of the distribution; variance says how widely the values are spread around it."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.binomial_distribution",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Биномиальное распределение и формула Бернулли", "uk": "Біноміальний розподіл і формула Бернуллі", "en": "Binomial distribution and Bernoulli formula" },
+      "definition": {
+        "ru": "Если проводится n независимых испытаний и в каждом успех случается с вероятностью p, то вероятность ровно k успехов равна P = C(n, k)·p^k·(1 − p)^(n − k) (формула Бернулли). Среднее число успехов E(X) = n·p, дисперсия D(X) = n·p·(1 − p).",
+        "uk": "Якщо проводиться n незалежних випробувань і в кожному успіх трапляється з ймовірністю p, то ймовірність рівно k успіхів дорівнює P = C(n, k)·p^k·(1 − p)^(n − k) (формула Бернуллі). Середнє число успіхів E(X) = n·p, дисперсія D(X) = n·p·(1 − p).",
+        "en": "With n independent trials and success probability p in each, the probability of exactly k successes is P = C(n, k)·p^k·(1 − p)^(n − k) (Bernoulli formula). The mean number of successes is E(X) = n·p and the variance D(X) = n·p·(1 − p)."
+      },
+      "examples": [
+        {
+          "ru": "Три броска монеты, p = 0.5: ровно 2 орла выпадают с вероятностью C(3, 2)·0.5²·0.5 = 3/8 = 0.375.",
+          "uk": "Три кидки монети, p = 0.5: рівно 2 орли випадають з ймовірністю C(3, 2)·0.5²·0.5 = 3/8 = 0.375.",
+          "en": "Three coin flips, p = 0.5: exactly 2 heads occur with probability C(3, 2)·0.5²·0.5 = 3/8 = 0.375."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.combination", "mathematics.concept.probability"],
+      "related": ["mathematics.concept.random_variable"],
+      "rule_ids": [
+        "mathematics.probability_combinatorics.binomial_probability",
+        "mathematics.probability_combinatorics.binomial_mean",
+        "mathematics.probability_combinatorics.binomial_variance",
+        "mathematics.probability_combinatorics.at_least_one"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Биномиальное распределение — это число успехов в серии одинаковых независимых испытаний с двумя исходами.",
+          "uk": "Біноміальний розподіл — це число успіхів у серії однакових незалежних випробувань із двома наслідками.",
+          "en": "The binomial distribution is the number of successes in a series of identical independent two-outcome trials."
+        }
+      }
+    }
+  ]
+}

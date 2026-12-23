@@ -1,0 +1,420 @@
+{
+  "package_id": "mathematics.linear_algebra",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "linear_algebra",
+  "source": "LUMEN mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.linear_algebra.det2",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Определитель матрицы 2×2",
+      "description": "det = a11·a22 − a12·a21 — определитель матрицы [[a11, a12], [a21, a22]].",
+      "inputs": [
+        { "symbol": "a11", "type": "scalar", "description": "Элемент (1,1)" },
+        { "symbol": "a12", "type": "scalar", "description": "Элемент (1,2)" },
+        { "symbol": "a21", "type": "scalar", "description": "Элемент (2,1)" },
+        { "symbol": "a22", "type": "scalar", "description": "Элемент (2,2)" }
+      ],
+      "outputs": [
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы 2×2" }
+      ],
+      "expression": "det = a11 * a22 - a12 * a21",
+      "preconditions": [],
+      "constraints": ["a11 != 0", "a12 != 0", "a21 != 0", "a22 != 0"],
+      "inverse_forms": [
+        "a11 = (det + a12 * a21) / a22",
+        "a12 = (a11 * a22 - det) / a21",
+        "a21 = (a11 * a22 - det) / a12",
+        "a22 = (det + a12 * a21) / a11"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.det2",
+      "explanation_data": { "rule": "det = a11 * a22 - a12 * a21", "formula": "det = a11·a22 − a12·a21" },
+      "golden_examples": [
+        { "name": "a11 = 3, a12 = 1, a21 = 2, a22 = 5", "inputs": { "a11": 3, "a12": 1, "a21": 2, "a22": 5 }, "expected": { "det": 13 } },
+        { "name": "a11 = 4, a12 = 2, a21 = 7, a22 = 6", "inputs": { "a11": 4, "a12": 2, "a21": 7, "a22": 6 }, "expected": { "det": 10 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.det3",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Определитель матрицы 3×3",
+      "description": "det = a11·(a22·a33 − a23·a32) − a12·(a21·a33 − a23·a31) + a13·(a21·a32 − a22·a31) — разложение по первой строке (правило треугольника).",
+      "inputs": [
+        { "symbol": "a11", "type": "scalar", "description": "Элемент (1,1)" },
+        { "symbol": "a12", "type": "scalar", "description": "Элемент (1,2)" },
+        { "symbol": "a13", "type": "scalar", "description": "Элемент (1,3)" },
+        { "symbol": "a21", "type": "scalar", "description": "Элемент (2,1)" },
+        { "symbol": "a22", "type": "scalar", "description": "Элемент (2,2)" },
+        { "symbol": "a23", "type": "scalar", "description": "Элемент (2,3)" },
+        { "symbol": "a31", "type": "scalar", "description": "Элемент (3,1)" },
+        { "symbol": "a32", "type": "scalar", "description": "Элемент (3,2)" },
+        { "symbol": "a33", "type": "scalar", "description": "Элемент (3,3)" }
+      ],
+      "outputs": [
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы 3×3" }
+      ],
+      "expression": "det = a11 * (a22 * a33 - a23 * a32) - a12 * (a21 * a33 - a23 * a31) + a13 * (a21 * a32 - a22 * a31)",
+      "preconditions": [],
+      "constraints": [
+        "a22 * a33 - a23 * a32 != 0",
+        "a21 * a33 - a23 * a31 != 0",
+        "a21 * a32 - a22 * a31 != 0",
+        "a13 * a32 - a12 * a33 != 0",
+        "a11 * a33 - a13 * a31 != 0",
+        "a12 * a31 - a11 * a32 != 0",
+        "a12 * a23 - a13 * a22 != 0",
+        "a13 * a21 - a11 * a23 != 0",
+        "a11 * a22 - a12 * a21 != 0"
+      ],
+      "inverse_forms": [
+        "a11 = (det + a12 * (a21 * a33 - a23 * a31) - a13 * (a21 * a32 - a22 * a31)) / (a22 * a33 - a23 * a32)",
+        "a12 = (a11 * (a22 * a33 - a23 * a32) + a13 * (a21 * a32 - a22 * a31) - det) / (a21 * a33 - a23 * a31)",
+        "a13 = (det - a11 * (a22 * a33 - a23 * a32) + a12 * (a21 * a33 - a23 * a31)) / (a21 * a32 - a22 * a31)",
+        "a21 = (det - a11 * (a22 * a33 - a23 * a32) - a12 * a23 * a31 + a13 * a22 * a31) / (a13 * a32 - a12 * a33)",
+        "a22 = (det + a11 * a23 * a32 + a12 * a21 * a33 - a12 * a23 * a31 - a13 * a21 * a32) / (a11 * a33 - a13 * a31)",
+        "a23 = (det - a11 * a22 * a33 + a12 * a21 * a33 - a13 * a21 * a32 + a13 * a22 * a31) / (a12 * a31 - a11 * a32)",
+        "a31 = (det - a11 * a22 * a33 + a11 * a23 * a32 + a12 * a21 * a33 - a13 * a21 * a32) / (a12 * a23 - a13 * a22)",
+        "a32 = (det - a11 * a22 * a33 + a12 * a21 * a33 - a12 * a23 * a31 + a13 * a22 * a31) / (a13 * a21 - a11 * a23)",
+        "a33 = (det + a11 * a23 * a32 - a12 * a23 * a31 - a13 * a21 * a32 + a13 * a22 * a31) / (a11 * a22 - a12 * a21)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.det3",
+      "explanation_data": { "rule": "det = a11 * (a22 * a33 - a23 * a32) - a12 * (a21 * a33 - a23 * a31) + a13 * (a21 * a32 - a22 * a31)" },
+      "golden_examples": [
+        { "name": "[[1, 2, 3], [4, 5, 6], [7, 8, 10]]", "inputs": { "a11": 1, "a12": 2, "a13": 3, "a21": 4, "a22": 5, "a23": 6, "a31": 7, "a32": 8, "a33": 10 }, "expected": { "det": -3 } },
+        { "name": "[[3, 1, 2], [1, 4, 1], [2, 1, 5]]", "inputs": { "a11": 3, "a12": 1, "a13": 2, "a21": 1, "a22": 4, "a23": 1, "a31": 2, "a32": 1, "a33": 5 }, "expected": { "det": 40 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.inverse2_11",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Элемент (1,1) обратной матрицы 2×2",
+      "description": "Для A = [[a11, a12], [a21, a22]] с определителем det элемент (1,1) обратной матрицы A⁻¹ равен a22 / det.",
+      "inputs": [
+        { "symbol": "a22", "type": "scalar", "description": "Элемент (2,2) исходной матрицы (под диагональю)" },
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы A" }
+      ],
+      "outputs": [
+        { "symbol": "inv11", "type": "scalar", "description": "Элемент (1,1) обратной матрицы" }
+      ],
+      "expression": "inv11 = a22 / det",
+      "preconditions": [],
+      "constraints": ["det != 0", "inv11 != 0"],
+      "inverse_forms": [
+        "a22 = inv11 * det",
+        "det = a22 / inv11"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.inverse2_11",
+      "explanation_data": { "rule": "inv11 = a22 / det" },
+      "golden_examples": [
+        { "name": "a22 = 5, det = 13", "inputs": { "a22": 5, "det": 13 }, "expected": { "inv11": "5/13" } },
+        { "name": "a22 = 8, det = 10", "inputs": { "a22": 8, "det": 10 }, "expected": { "inv11": "4/5" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.inverse2_12",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Элемент (1,2) обратной матрицы 2×2",
+      "description": "Для A = [[a11, a12], [a21, a22]] с определителем det элемент (1,2) обратной матрицы A⁻¹ равен −a12 / det.",
+      "inputs": [
+        { "symbol": "a12", "type": "scalar", "description": "Элемент (1,2) исходной матрицы" },
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы A" }
+      ],
+      "outputs": [
+        { "symbol": "inv12", "type": "scalar", "description": "Элемент (1,2) обратной матрицы" }
+      ],
+      "expression": "inv12 = -a12 / det",
+      "preconditions": [],
+      "constraints": ["det != 0", "inv12 != 0"],
+      "inverse_forms": [
+        "a12 = -inv12 * det",
+        "det = -a12 / inv12"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.inverse2_12",
+      "explanation_data": { "rule": "inv12 = -a12 / det" },
+      "golden_examples": [
+        { "name": "a12 = 1, det = 13", "inputs": { "a12": 1, "det": 13 }, "expected": { "inv12": "-1/13" } },
+        { "name": "a12 = 2, det = 10", "inputs": { "a12": 2, "det": 10 }, "expected": { "inv12": "-1/5" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.inverse2_21",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Элемент (2,1) обратной матрицы 2×2",
+      "description": "Для A = [[a11, a12], [a21, a22]] с определителем det элемент (2,1) обратной матрицы A⁻¹ равен −a21 / det.",
+      "inputs": [
+        { "symbol": "a21", "type": "scalar", "description": "Элемент (2,1) исходной матрицы" },
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы A" }
+      ],
+      "outputs": [
+        { "symbol": "inv21", "type": "scalar", "description": "Элемент (2,1) обратной матрицы" }
+      ],
+      "expression": "inv21 = -a21 / det",
+      "preconditions": [],
+      "constraints": ["det != 0", "inv21 != 0"],
+      "inverse_forms": [
+        "a21 = -inv21 * det",
+        "det = -a21 / inv21"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.inverse2_21",
+      "explanation_data": { "rule": "inv21 = -a21 / det" },
+      "golden_examples": [
+        { "name": "a21 = 2, det = 13", "inputs": { "a21": 2, "det": 13 }, "expected": { "inv21": "-2/13" } },
+        { "name": "a21 = 3, det = 10", "inputs": { "a21": 3, "det": 10 }, "expected": { "inv21": "-3/10" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.inverse2_22",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Элемент (2,2) обратной матрицы 2×2",
+      "description": "Для A = [[a11, a12], [a21, a22]] с определителем det элемент (2,2) обратной матрицы A⁻¹ равен a11 / det.",
+      "inputs": [
+        { "symbol": "a11", "type": "scalar", "description": "Элемент (1,1) исходной матрицы" },
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы A" }
+      ],
+      "outputs": [
+        { "symbol": "inv22", "type": "scalar", "description": "Элемент (2,2) обратной матрицы" }
+      ],
+      "expression": "inv22 = a11 / det",
+      "preconditions": [],
+      "constraints": ["det != 0", "inv22 != 0"],
+      "inverse_forms": [
+        "a11 = inv22 * det",
+        "det = a11 / inv22"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.inverse2_22",
+      "explanation_data": { "rule": "inv22 = a11 / det" },
+      "golden_examples": [
+        { "name": "a11 = 3, det = 13", "inputs": { "a11": 3, "det": 13 }, "expected": { "inv22": "3/13" } },
+        { "name": "a11 = 6, det = 10", "inputs": { "a11": 6, "det": 10 }, "expected": { "inv22": "3/5" } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.eigenvalue_2x2",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Собственное значение матрицы 2×2",
+      "description": "λ = (tr ± √(tr² − 4·det)) / 2, где tr = a11 + a22 — след, det = a11·a22 − a12·a21 — определитель; branch = +1 даёт больший корень, branch = −1 — меньший.",
+      "inputs": [
+        { "symbol": "trace", "type": "scalar", "description": "След матрицы tr = a11 + a22" },
+        { "symbol": "det", "type": "scalar", "description": "Определитель матрицы det = a11·a22 − a12·a21" },
+        { "symbol": "branch", "type": "scalar", "description": "Выбор корня: +1 (больший) или −1 (меньший)" }
+      ],
+      "outputs": [
+        { "symbol": "lambda", "type": "scalar", "description": "Собственное значение λ" }
+      ],
+      "expression": "lambda = (trace + branch * sqrt(trace * trace - 4 * det)) / 2",
+      "preconditions": ["trace * trace - 4 * det > 0"],
+      "constraints": ["trace * trace - 4 * det > 0", "lambda != 0"],
+      "inverse_forms": [
+        "trace = lambda + det / lambda",
+        "det = lambda * trace - lambda * lambda",
+        "branch = (2 * lambda - trace) / sqrt(trace * trace - 4 * det)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.eigenvalue_2x2",
+      "explanation_data": { "rule": "lambda = (trace + branch * sqrt(trace * trace - 4 * det)) / 2" },
+      "golden_examples": [
+        { "name": "trace = 7, det = 10, branch = 1", "inputs": { "trace": 7, "det": 10, "branch": 1 }, "expected": { "lambda": 5 } },
+        { "name": "trace = 7, det = 10, branch = -1", "inputs": { "trace": 7, "det": 10, "branch": -1 }, "expected": { "lambda": 2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.matmul_entry",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Элемент произведения матриц (строка на столбец)",
+      "description": "c = a1·b1 + a2·b2 — элемент произведения матриц: строка (a1, a2) первой матрицы умножается на столбец (b1, b2) второй.",
+      "inputs": [
+        { "symbol": "a1", "type": "scalar", "description": "Первый элемент строки" },
+        { "symbol": "a2", "type": "scalar", "description": "Второй элемент строки" },
+        { "symbol": "b1", "type": "scalar", "description": "Первый элемент столбца" },
+        { "symbol": "b2", "type": "scalar", "description": "Второй элемент столбца" }
+      ],
+      "outputs": [
+        { "symbol": "c_entry", "type": "scalar", "description": "Элемент произведения матриц" }
+      ],
+      "expression": "c_entry = a1 * b1 + a2 * b2",
+      "preconditions": [],
+      "constraints": ["a1 != 0", "a2 != 0", "b1 != 0", "b2 != 0"],
+      "inverse_forms": [
+        "a1 = (c_entry - a2 * b2) / b1",
+        "a2 = (c_entry - a1 * b1) / b2",
+        "b1 = (c_entry - a2 * b2) / a1",
+        "b2 = (c_entry - a1 * b1) / a2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.matmul_entry",
+      "explanation_data": { "rule": "c_entry = a1 * b1 + a2 * b2" },
+      "golden_examples": [
+        { "name": "a = (1, 2), b = (3, 4)", "inputs": { "a1": 1, "a2": 2, "b1": 3, "b2": 4 }, "expected": { "c_entry": 11 } },
+        { "name": "a = (2, −1), b = (5, 3)", "inputs": { "a1": 2, "a2": -1, "b1": 5, "b2": 3 }, "expected": { "c_entry": 7 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.cramer_x",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Правило Крамера: неизвестная x",
+      "description": "x = Δx / Δ — отношение определителя матрицы, где столбец коэффициентов при x заменён столбцом свободных членов, к главному определителю системы.",
+      "inputs": [
+        { "symbol": "delta", "type": "scalar", "description": "Главный определитель системы Δ" },
+        { "symbol": "delta_x", "type": "scalar", "description": "Определитель Δx с заменённым столбцом x" }
+      ],
+      "outputs": [
+        { "symbol": "x", "type": "scalar", "description": "Неизвестная x" }
+      ],
+      "expression": "x = delta_x / delta",
+      "preconditions": [],
+      "constraints": ["delta != 0", "x != 0"],
+      "inverse_forms": [
+        "delta = delta_x / x",
+        "delta_x = x * delta"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.cramer_x",
+      "explanation_data": { "rule": "x = delta_x / delta" },
+      "golden_examples": [
+        { "name": "Δ = 10, Δx = 20", "inputs": { "delta": 10, "delta_x": 20 }, "expected": { "x": 2 } },
+        { "name": "Δ = −6, Δx = 12", "inputs": { "delta": -6, "delta_x": 12 }, "expected": { "x": -2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.cramer_y",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Правило Крамера: неизвестная y",
+      "description": "y = Δy / Δ — отношение определителя матрицы, где столбец коэффициентов при y заменён столбцом свободных членов, к главному определителю системы.",
+      "inputs": [
+        { "symbol": "delta", "type": "scalar", "description": "Главный определитель системы Δ" },
+        { "symbol": "delta_y", "type": "scalar", "description": "Определитель Δy с заменённым столбцом y" }
+      ],
+      "outputs": [
+        { "symbol": "y", "type": "scalar", "description": "Неизвестная y" }
+      ],
+      "expression": "y = delta_y / delta",
+      "preconditions": [],
+      "constraints": ["delta != 0", "y != 0"],
+      "inverse_forms": [
+        "delta = delta_y / y",
+        "delta_y = y * delta"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.cramer_y",
+      "explanation_data": { "rule": "y = delta_y / delta" },
+      "golden_examples": [
+        { "name": "Δ = 10, Δy = 30", "inputs": { "delta": 10, "delta_y": 30 }, "expected": { "y": 3 } },
+        { "name": "Δ = −6, Δy = −18", "inputs": { "delta": -6, "delta_y": -18 }, "expected": { "y": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.linear_algebra.cramer_z",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Правило Крамера: неизвестная z",
+      "description": "z = Δz / Δ — отношение определителя матрицы, где столбец коэффициентов при z заменён столбцом свободных членов, к главному определителю системы.",
+      "inputs": [
+        { "symbol": "delta", "type": "scalar", "description": "Главный определитель системы Δ" },
+        { "symbol": "delta_z", "type": "scalar", "description": "Определитель Δz с заменённым столбцом z" }
+      ],
+      "outputs": [
+        { "symbol": "z", "type": "scalar", "description": "Неизвестная z" }
+      ],
+      "expression": "z = delta_z / delta",
+      "preconditions": [],
+      "constraints": ["delta != 0", "z != 0"],
+      "inverse_forms": [
+        "delta = delta_z / z",
+        "delta_z = z * delta"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.linear_algebra.cramer_z",
+      "explanation_data": { "rule": "z = delta_z / delta" },
+      "golden_examples": [
+        { "name": "Δ = 10, Δz = 40", "inputs": { "delta": 10, "delta_z": 40 }, "expected": { "z": 4 } },
+        { "name": "Δ = −6, Δz = 6", "inputs": { "delta": -6, "delta_z": 6 }, "expected": { "z": -1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

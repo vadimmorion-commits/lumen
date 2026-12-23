@@ -1,0 +1,476 @@
+{
+  "cases": [
+    {
+      "id": "prob.perm.1",
+      "description": "Перестановки: n = 5, P = 5! = 120",
+      "model": {
+        "problem_id": "golden-prob-perm-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 5 }],
+        "unknowns": [{ "symbol": "perm" }], "equations": [], "requested_outputs": ["perm"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "perm": "120" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.permutations"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.perm.2",
+      "description": "Перестановки: n = 0, P = 0! = 1",
+      "model": {
+        "problem_id": "golden-prob-perm-2",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 0 }],
+        "unknowns": [{ "symbol": "perm" }], "equations": [], "requested_outputs": ["perm"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "perm": "1" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.permutations"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.arr.1",
+      "description": "Размещения: A(5, 2) = 5! / 3! = 20",
+      "model": {
+        "problem_id": "golden-prob-arr-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 5 }, { "symbol": "k", "value": 2 }],
+        "unknowns": [{ "symbol": "arr" }], "equations": [], "requested_outputs": ["arr"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arr": "20" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.arrangements"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.arr.2",
+      "description": "Размещения: A(6, 3) = 6! / 3! = 120",
+      "model": {
+        "problem_id": "golden-prob-arr-2",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 6 }, { "symbol": "k", "value": 3 }],
+        "unknowns": [{ "symbol": "arr" }], "equations": [], "requested_outputs": ["arr"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "arr": "120" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.arrangements"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.comb.1",
+      "description": "Сочетания: C(10, 3) = 120",
+      "model": {
+        "problem_id": "golden-prob-comb-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 10 }, { "symbol": "k", "value": 3 }],
+        "unknowns": [{ "symbol": "comb" }], "equations": [], "requested_outputs": ["comb"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "comb": "120" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.combinations"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.comb.2",
+      "description": "Сочетания: C(5, 2) = 10",
+      "model": {
+        "problem_id": "golden-prob-comb-2",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 5 }, { "symbol": "k", "value": 2 }],
+        "unknowns": [{ "symbol": "comb" }], "equations": [], "requested_outputs": ["comb"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "comb": "10" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.combinations"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.classical.1",
+      "description": "Классическая вероятность: 3 благоприятных из 10, P = 0.3",
+      "model": {
+        "problem_id": "golden-prob-classical-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "favorable", "value": 3 }, { "symbol": "total", "value": 10 }],
+        "unknowns": [{ "symbol": "prob" }], "equations": [], "requested_outputs": ["prob"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "prob": "0.3" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.classical_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.classical.inverse.1",
+      "description": "Обратно: P = 0.3 при total = 10, благоприятных — 3",
+      "model": {
+        "problem_id": "golden-prob-classical-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "prob", "value": 0.3 }, { "symbol": "total", "value": 10 }],
+        "unknowns": [{ "symbol": "favorable" }], "equations": [], "requested_outputs": ["favorable"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "favorable": "3" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.classical_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.complement.1",
+      "description": "Противоположное событие: p = 0.3, P(не A) = 0.7",
+      "model": {
+        "problem_id": "golden-prob-complement-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "p_not" }], "equations": [], "requested_outputs": ["p_not"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_not": "0.7" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.complement_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.complement.inverse.1",
+      "description": "Обратно: P(не A) = 0.7, p = 0.3",
+      "model": {
+        "problem_id": "golden-prob-complement-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p_not", "value": 0.7 }],
+        "unknowns": [{ "symbol": "p" }], "equations": [], "requested_outputs": ["p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p": "0.3" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.complement_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.both.1",
+      "description": "Независимые события вместе: 0.5 · 0.4 = 0.2",
+      "model": {
+        "problem_id": "golden-prob-both-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p1", "value": 0.5 }, { "symbol": "p2", "value": 0.4 }],
+        "unknowns": [{ "symbol": "p_both" }], "equations": [], "requested_outputs": ["p_both"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_both": "0.2" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.independent_both"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.both.inverse.1",
+      "description": "Обратно: p_both = 0.2, p2 = 0.4, p1 = 0.5",
+      "model": {
+        "problem_id": "golden-prob-both-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p_both", "value": 0.2 }, { "symbol": "p2", "value": 0.4 }],
+        "unknowns": [{ "symbol": "p1" }], "equations": [], "requested_outputs": ["p1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p1": "0.5" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.independent_both"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.either.1",
+      "description": "Хотя бы одно из двух: 0.2 + 0.3 − 0.06 = 0.44",
+      "model": {
+        "problem_id": "golden-prob-either-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p1", "value": 0.2 }, { "symbol": "p2", "value": 0.3 }],
+        "unknowns": [{ "symbol": "p_either" }], "equations": [], "requested_outputs": ["p_either"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_either": "0.44" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.independent_either"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.either.inverse.1",
+      "description": "Обратно: p_either = 0.44, p2 = 0.3, p1 = 0.2",
+      "model": {
+        "problem_id": "golden-prob-either-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p_either", "value": 0.44 }, { "symbol": "p2", "value": 0.3 }],
+        "unknowns": [{ "symbol": "p1" }], "equations": [], "requested_outputs": ["p1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p1": "0.2" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.independent_either"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.atleast.1",
+      "description": "Хотя бы один успех: p = 0.2, n = 3, P = 1 − 0.8^3 = 0.488",
+      "model": {
+        "problem_id": "golden-prob-atleast-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p", "value": 0.2 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "p_one" }], "equations": [], "requested_outputs": ["p_one"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_one": "0.488" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.at_least_one"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.atleast.inverse.1",
+      "description": "Обратно: p_one = 0.488, n = 3, p = 0.2",
+      "model": {
+        "problem_id": "golden-prob-atleast-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "school", "language": "ru",
+        "knowns": [{ "symbol": "p_one", "value": 0.488 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "p" }], "equations": [], "requested_outputs": ["p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p": "0.2" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.at_least_one"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.conditional.1",
+      "description": "Условная вероятность: 0.2 / 0.5 = 0.4",
+      "model": {
+        "problem_id": "golden-prob-cond-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_ab", "value": 0.2 }, { "symbol": "p_b", "value": 0.5 }],
+        "unknowns": [{ "symbol": "p_a_given_b" }], "equations": [], "requested_outputs": ["p_a_given_b"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_a_given_b": "0.4" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.conditional_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.conditional.inverse.1",
+      "description": "Обратно: P(A|B) = 0.4, P(B) = 0.5, P(A и B) = 0.2",
+      "model": {
+        "problem_id": "golden-prob-cond-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_a_given_b", "value": 0.4 }, { "symbol": "p_b", "value": 0.5 }],
+        "unknowns": [{ "symbol": "p_ab" }], "equations": [], "requested_outputs": ["p_ab"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_ab": "0.2" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.conditional_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.total.1",
+      "description": "Полная вероятность: 0.4·0.5 + 0.6·0.2 = 0.32",
+      "model": {
+        "problem_id": "golden-prob-total-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "p1", "value": 0.4 }, { "symbol": "q1", "value": 0.5 },
+          { "symbol": "p2", "value": 0.6 }, { "symbol": "q2", "value": 0.2 }
+        ],
+        "unknowns": [{ "symbol": "p_total" }], "equations": [], "requested_outputs": ["p_total"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_total": "0.32" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.total_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.total.inverse.1",
+      "description": "Обратно: p_total = 0.32, q1 = 0.5, p2 = 0.6, q2 = 0.2, p1 = 0.4",
+      "model": {
+        "problem_id": "golden-prob-total-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "p_total", "value": 0.32 }, { "symbol": "q1", "value": 0.5 },
+          { "symbol": "p2", "value": 0.6 }, { "symbol": "q2", "value": 0.2 }
+        ],
+        "unknowns": [{ "symbol": "p1" }], "equations": [], "requested_outputs": ["p1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p1": "0.4" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.total_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.expectation.1",
+      "description": "Математическое ожидание: 1·0.5 + 3·0.5 = 2",
+      "model": {
+        "problem_id": "golden-prob-mean-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "x1", "value": 1 }, { "symbol": "p1", "value": 0.5 },
+          { "symbol": "x2", "value": 3 }, { "symbol": "p2", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "mean" }], "equations": [], "requested_outputs": ["mean"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mean": "2" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.expectation_two"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.expectation.inverse.1",
+      "description": "Обратно: mean = 2, x2 = 3, p1 = 0.5, p2 = 0.5, x1 = 1",
+      "model": {
+        "problem_id": "golden-prob-mean-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "mean", "value": 2 }, { "symbol": "x2", "value": 3 },
+          { "symbol": "p1", "value": 0.5 }, { "symbol": "p2", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "x1" }], "equations": [], "requested_outputs": ["x1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "x1": "1" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.expectation_two"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.variance.1",
+      "description": "Дисперсия двузначной величины: (1 − 3)^2·0.5·0.5 = 1",
+      "model": {
+        "problem_id": "golden-prob-var-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "x1", "value": 1 }, { "symbol": "p1", "value": 0.5 },
+          { "symbol": "x2", "value": 3 }, { "symbol": "p2", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "var" }], "equations": [], "requested_outputs": ["var"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "var": "1" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.variance_two_point"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.variance.inverse.1",
+      "description": "Обратно: var = 1, x1 = 1, x2 = 3, p2 = 0.5, p1 = 1 / (4·0.5) = 0.5",
+      "model": {
+        "problem_id": "golden-prob-var-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "var", "value": 1 }, { "symbol": "x1", "value": 1 },
+          { "symbol": "x2", "value": 3 }, { "symbol": "p2", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "p1" }], "equations": [], "requested_outputs": ["p1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p1": "0.5" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.variance_two_point"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial.1",
+      "description": "Формула Бернулли: n = 3, k = 2, p = 0.5, P = 0.375",
+      "model": {
+        "problem_id": "golden-prob-binomial-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "n", "value": 3 }, { "symbol": "k", "value": 2 }, { "symbol": "p", "value": 0.5 }
+        ],
+        "unknowns": [{ "symbol": "prob" }], "equations": [], "requested_outputs": ["prob"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "prob": "0.375" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial.2",
+      "description": "Формула Бернулли: n = 5, k = 1, p = 0.2, P = 0.4096",
+      "model": {
+        "problem_id": "golden-prob-binomial-2",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "n", "value": 5 }, { "symbol": "k", "value": 1 }, { "symbol": "p", "value": 0.2 }
+        ],
+        "unknowns": [{ "symbol": "prob" }], "equations": [], "requested_outputs": ["prob"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "prob": "0.4096" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_probability"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial_mean.1",
+      "description": "Ожидание биномиального: n = 10, p = 0.3, E = 3",
+      "model": {
+        "problem_id": "golden-prob-bmean-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 10 }, { "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "mean" }], "equations": [], "requested_outputs": ["mean"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "mean": "3" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_mean"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial_mean.inverse.1",
+      "description": "Обратно: mean = 3, p = 0.3, n = 10",
+      "model": {
+        "problem_id": "golden-prob-bmean-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mean", "value": 3 }, { "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "n" }], "equations": [], "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "n": "10" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_mean"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial_variance.1",
+      "description": "Дисперсия биномиального: n = 10, p = 0.3, D = 2.1",
+      "model": {
+        "problem_id": "golden-prob-bvar-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "n", "value": 10 }, { "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "var" }], "equations": [], "requested_outputs": ["var"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "var": "2.1" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_variance"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "prob.binomial_variance.inverse.1",
+      "description": "Обратно: var = 2.1, p = 0.3, n = 10",
+      "model": {
+        "problem_id": "golden-prob-bvar-inv-1",
+        "domain": "mathematics", "topic": "probability_combinatorics", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "var", "value": 2.1 }, { "symbol": "p", "value": 0.3 }],
+        "unknowns": [{ "symbol": "n" }], "equations": [], "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "n": "10" }],
+      "required_rule_ids": ["mathematics.probability_combinatorics.binomial_variance"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

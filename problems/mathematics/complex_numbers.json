@@ -1,0 +1,385 @@
+{
+  "package_id": "mathematics.complex_numbers.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "complex_numbers",
+  "source": "LUMEN problem corpus, mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.complex.sum_real.1",
+      "title": { "ru": "Сумма комплексных чисел: действительная часть", "uk": "Сума комплексних чисел: дійсна частина", "en": "Sum of complex numbers: real part" },
+      "statement": {
+        "ru": "Найдите действительную часть суммы (2 + 3i) + (3 + 4i).",
+        "uk": "Знайдіть дійсну частину суми (2 + 3i) + (3 + 4i).",
+        "en": "Find the real part of the sum (2 + 3i) + (3 + 4i)."
+      },
+      "model": {
+        "problem_id": "problem-complex-sum-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re1", "value": 2 }, { "symbol": "re2", "value": 3 }],
+        "unknowns": [{ "symbol": "re_sum" }], "equations": [], "requested_outputs": ["re_sum"]
+      },
+      "parameters": [
+        { "symbol": "re1", "label": { "ru": "Действительная часть z₁", "uk": "Дійсна частина z₁", "en": "Real part of z₁" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "re_sum": "5" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "sum"]
+    },
+    {
+      "id": "problem.complex.sum_imag.1",
+      "title": { "ru": "Сумма комплексных чисел: мнимая часть", "uk": "Сума комплексних чисел: уявна частина", "en": "Sum of complex numbers: imaginary part" },
+      "statement": {
+        "ru": "Найдите мнимую часть суммы (2 + i) + (3 + 4i).",
+        "uk": "Знайдіть уявну частину суми (2 + i) + (3 + 4i).",
+        "en": "Find the imaginary part of the sum (2 + i) + (3 + 4i)."
+      },
+      "model": {
+        "problem_id": "problem-complex-sum-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "im1", "value": 1 }, { "symbol": "im2", "value": 4 }],
+        "unknowns": [{ "symbol": "im_sum" }], "equations": [], "requested_outputs": ["im_sum"]
+      },
+      "parameters": [
+        { "symbol": "im2", "label": { "ru": "Мнимая часть z₂", "uk": "Уявна частина z₂", "en": "Imaginary part of z₂" }, "min": "2", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "im_sum": "5" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "sum"]
+    },
+    {
+      "id": "problem.complex.modulus.1",
+      "title": { "ru": "Модуль комплексного числа", "uk": "Модуль комплексного числа", "en": "Modulus of a complex number" },
+      "statement": {
+        "ru": "Найдите модуль комплексного числа z = 3 + 4i.",
+        "uk": "Знайдіть модуль комплексного числа z = 3 + 4i.",
+        "en": "Find the modulus of the complex number z = 3 + 4i."
+      },
+      "model": {
+        "problem_id": "problem-complex-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 3 }, { "symbol": "im", "value": 4 }],
+        "unknowns": [{ "symbol": "mod_z" }], "equations": [], "requested_outputs": ["mod_z"]
+      },
+      "parameters": [
+        { "symbol": "re", "label": { "ru": "Действительная часть re", "uk": "Дійсна частина re", "en": "Real part re" }, "min": "3", "max": "5", "step": "1" },
+        { "symbol": "im", "label": { "ru": "Мнимая часть im", "uk": "Уявна частина im", "en": "Imaginary part im" }, "min": "4", "max": "8", "step": "2" }
+      ],
+      "expected_answer": { "mod_z": "5" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "modulus"]
+    },
+    {
+      "id": "problem.complex.argument.1",
+      "title": { "ru": "Аргумент комплексного числа", "uk": "Аргумент комплексного числа", "en": "Argument of a complex number" },
+      "statement": {
+        "ru": "Найдите аргумент комплексного числа z = 1 + i в радианах.",
+        "uk": "Знайдіть аргумент комплексного числа z = 1 + i у радіанах.",
+        "en": "Find the argument of z = 1 + i in radians."
+      },
+      "model": {
+        "problem_id": "problem-complex-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re", "value": 1 }, { "symbol": "im", "value": 1 }],
+        "unknowns": [{ "symbol": "arg_z" }], "equations": [], "requested_outputs": ["arg_z"]
+      },
+      "parameters": [
+        { "symbol": "re", "label": { "ru": "Действительная часть re", "uk": "Дійсна частина re", "en": "Real part re" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "arg_z": "0.7853981633974483" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "argument"]
+    },
+    {
+      "id": "problem.complex.multiply_real.1",
+      "title": { "ru": "Произведение комплексных чисел: действительная часть", "uk": "Добуток комплексних чисел: дійсна частина", "en": "Product of complex numbers: real part" },
+      "statement": {
+        "ru": "Найдите действительную часть произведения (1 + i)(2 + 3i).",
+        "uk": "Знайдіть дійсну частину добутку (1 + i)(2 + 3i).",
+        "en": "Find the real part of the product (1 + i)(2 + 3i)."
+      },
+      "model": {
+        "problem_id": "problem-complex-multiply-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 1 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 2 }, { "symbol": "im2", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "re_prod" }], "equations": [], "requested_outputs": ["re_prod"]
+      },
+      "parameters": [
+        { "symbol": "re2", "label": { "ru": "Действительная часть z₂", "uk": "Дійсна частина z₂", "en": "Real part of z₂" }, "min": "2", "max": "4", "step": "1" },
+        { "symbol": "im2", "label": { "ru": "Мнимая часть z₂", "uk": "Уявна частина z₂", "en": "Imaginary part of z₂" }, "min": "3", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "re_prod": "-1" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "multiplication"]
+    },
+    {
+      "id": "problem.complex.multiply_imag.1",
+      "title": { "ru": "Произведение комплексных чисел: мнимая часть", "uk": "Добуток комплексних чисел: уявна частина", "en": "Product of complex numbers: imaginary part" },
+      "statement": {
+        "ru": "Найдите мнимую часть произведения (1 + i)(2 + 3i).",
+        "uk": "Знайдіть уявну частину добутку (1 + i)(2 + 3i).",
+        "en": "Find the imaginary part of the product (1 + i)(2 + 3i)."
+      },
+      "model": {
+        "problem_id": "problem-complex-multiply-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 1 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 2 }, { "symbol": "im2", "value": 3 }
+        ],
+        "unknowns": [{ "symbol": "im_prod" }], "equations": [], "requested_outputs": ["im_prod"]
+      },
+      "parameters": [
+        { "symbol": "re2", "label": { "ru": "Действительная часть z₂", "uk": "Дійсна частина z₂", "en": "Real part of z₂" }, "min": "2", "max": "4", "step": "1" },
+        { "symbol": "im2", "label": { "ru": "Мнимая часть z₂", "uk": "Уявна частина z₂", "en": "Imaginary part of z₂" }, "min": "3", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "im_prod": "5" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "multiplication"]
+    },
+    {
+      "id": "problem.complex.divide_denominator.1",
+      "title": { "ru": "Квадрат модуля делителя", "uk": "Квадрат модуля дільника", "en": "Squared modulus of the divisor" },
+      "statement": {
+        "ru": "При делении на z₂ = 3 + 4i найдите квадрат модуля делителя norm_sq = re2² + im2².",
+        "uk": "При діленні на z₂ = 3 + 4i знайдіть квадрат модуля дільника norm_sq = re2² + im2².",
+        "en": "When dividing by z₂ = 3 + 4i find the squared modulus norm_sq = re2² + im2²."
+      },
+      "model": {
+        "problem_id": "problem-complex-divide-denom-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "re2", "value": 3 }, { "symbol": "im2", "value": 4 }],
+        "unknowns": [{ "symbol": "norm_sq" }], "equations": [], "requested_outputs": ["norm_sq"]
+      },
+      "parameters": [
+        { "symbol": "re2", "label": { "ru": "Действительная часть z₂", "uk": "Дійсна частина z₂", "en": "Real part of z₂" }, "min": "3", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "norm_sq": "25" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "division"]
+    },
+    {
+      "id": "problem.complex.divide_real.1",
+      "title": { "ru": "Деление комплексных чисел: действительная часть", "uk": "Ділення комплексних чисел: дійсна частина", "en": "Division of complex numbers: real part" },
+      "statement": {
+        "ru": "Найдите действительную часть частного (2 + i) / (1 + 2i), где norm_sq = 5.",
+        "uk": "Знайдіть дійсну частину частки (2 + i) / (1 + 2i), де norm_sq = 5.",
+        "en": "Find the real part of the quotient (2 + i) / (1 + 2i), where norm_sq = 5."
+      },
+      "model": {
+        "problem_id": "problem-complex-divide-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": 2 },
+          { "symbol": "norm_sq", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "re_div" }], "equations": [], "requested_outputs": ["re_div"]
+      },
+      "parameters": [
+        { "symbol": "re1", "label": { "ru": "Действительная часть z₁", "uk": "Дійсна частина z₁", "en": "Real part of z₁" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "re_div": "4/5" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "division"]
+    },
+    {
+      "id": "problem.complex.divide_imag.1",
+      "title": { "ru": "Деление комплексных чисел: мнимая часть", "uk": "Ділення комплексних чисел: уявна частина", "en": "Division of complex numbers: imaginary part" },
+      "statement": {
+        "ru": "Найдите мнимую часть частного (2 + i) / (1 + 2i), где norm_sq = 5.",
+        "uk": "Знайдіть уявну частину частки (2 + i) / (1 + 2i), де norm_sq = 5.",
+        "en": "Find the imaginary part of the quotient (2 + i) / (1 + 2i), where norm_sq = 5."
+      },
+      "model": {
+        "problem_id": "problem-complex-divide-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [
+          { "symbol": "re1", "value": 2 }, { "symbol": "im1", "value": 1 },
+          { "symbol": "re2", "value": 1 }, { "symbol": "im2", "value": 2 },
+          { "symbol": "norm_sq", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "im_div" }], "equations": [], "requested_outputs": ["im_div"]
+      },
+      "parameters": [
+        { "symbol": "re1", "label": { "ru": "Действительная часть z₁", "uk": "Дійсна частина z₁", "en": "Real part of z₁" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "im_div": "-3/5" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "division"]
+    },
+    {
+      "id": "problem.complex.power_modulus.1",
+      "title": { "ru": "Модуль степени по формуле Муавра", "uk": "Модуль степеня за формулою Муавра", "en": "Modulus of a power by De Moivre" },
+      "statement": {
+        "ru": "Найдите модуль степени z³, если |z| = 2.",
+        "uk": "Знайдіть модуль степеня z³, якщо |z| = 2.",
+        "en": "Find the modulus of z³ if |z| = 2."
+      },
+      "model": {
+        "problem_id": "problem-complex-power-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_z", "value": 2 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "mod_pow" }], "equations": [], "requested_outputs": ["mod_pow"]
+      },
+      "parameters": [
+        { "symbol": "n", "label": { "ru": "Степень n", "uk": "Степінь n", "en": "Power n" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "mod_pow": "8" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "de_moivre"]
+    },
+    {
+      "id": "problem.complex.power_argument.1",
+      "title": { "ru": "Аргумент степени по формуле Муавра", "uk": "Аргумент степеня за формулою Муавра", "en": "Argument of a power by De Moivre" },
+      "statement": {
+        "ru": "Найдите аргумент степени, если φ = 1 рад и n = 3.",
+        "uk": "Знайдіть аргумент степеня, якщо φ = 1 рад і n = 3.",
+        "en": "Find the argument of the power if φ = 1 rad and n = 3."
+      },
+      "model": {
+        "problem_id": "problem-complex-power-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }, { "symbol": "n", "value": 3 }],
+        "unknowns": [{ "symbol": "arg_pow" }], "equations": [], "requested_outputs": ["arg_pow"]
+      },
+      "parameters": [
+        { "symbol": "n", "label": { "ru": "Степень n", "uk": "Степінь n", "en": "Power n" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "arg_pow": "3" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "de_moivre"]
+    },
+    {
+      "id": "problem.complex.power_real.1",
+      "title": { "ru": "Действительная часть степени по Муавру", "uk": "Дійсна частина степеня за Муавром", "en": "Real part of a power by De Moivre" },
+      "statement": {
+        "ru": "Найдите действительную часть степени, если |zⁿ| = 2 и nφ = 0.",
+        "uk": "Знайдіть дійсну частину степеня, якщо |zⁿ| = 2 і nφ = 0.",
+        "en": "Find the real part of the power if |zⁿ| = 2 and nφ = 0."
+      },
+      "model": {
+        "problem_id": "problem-complex-power-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_pow", "value": 2 }, { "symbol": "arg_pow", "value": 0 }],
+        "unknowns": [{ "symbol": "re_pow" }], "equations": [], "requested_outputs": ["re_pow"]
+      },
+      "parameters": [
+        { "symbol": "mod_pow", "label": { "ru": "Модуль степени |zⁿ|", "uk": "Модуль степеня |zⁿ|", "en": "Modulus |zⁿ|" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "re_pow": "2" },
+      "difficulty": 1,
+      "tags": ["complex_numbers", "de_moivre"]
+    },
+    {
+      "id": "problem.complex.power_imag.1",
+      "title": { "ru": "Мнимая часть степени по Муавру", "uk": "Уявна частина степеня за Муавром", "en": "Imaginary part of a power by De Moivre" },
+      "statement": {
+        "ru": "Найдите мнимую часть степени, если |zⁿ| = 2 и nφ = 1 рад.",
+        "uk": "Знайдіть уявну частину степеня, якщо |zⁿ| = 2 і nφ = 1 рад.",
+        "en": "Find the imaginary part of the power if |zⁿ| = 2 and nφ = 1 rad."
+      },
+      "model": {
+        "problem_id": "problem-complex-power-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_pow", "value": 2 }, { "symbol": "arg_pow", "value": 1 }],
+        "unknowns": [{ "symbol": "im_pow" }], "equations": [], "requested_outputs": ["im_pow"]
+      },
+      "parameters": [
+        { "symbol": "mod_pow", "label": { "ru": "Модуль степени |zⁿ|", "uk": "Модуль степеня |zⁿ|", "en": "Modulus |zⁿ|" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "im_pow": "1.682941969615793" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "de_moivre"]
+    },
+    {
+      "id": "problem.complex.root_modulus.1",
+      "title": { "ru": "Модуль корня n-й степени", "uk": "Модуль кореня n-го степеня", "en": "Modulus of an n-th root" },
+      "statement": {
+        "ru": "Найдите модуль корня 4-й степени из комплексного числа с |z| = 16.",
+        "uk": "Знайдіть модуль кореня 4-го степеня з комплексного числа з |z| = 16.",
+        "en": "Find the modulus of the 4th root of a complex number with |z| = 16."
+      },
+      "model": {
+        "problem_id": "problem-complex-root-modulus-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "mod_z", "value": 16 }, { "symbol": "n", "value": 4 }],
+        "unknowns": [{ "symbol": "mod_root" }], "equations": [], "requested_outputs": ["mod_root"]
+      },
+      "parameters": [
+        { "symbol": "n", "label": { "ru": "Степень корня n", "uk": "Степінь кореня n", "en": "Root degree n" }, "min": "2", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "mod_root": "2" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "roots"]
+    },
+    {
+      "id": "problem.complex.root_argument.1",
+      "title": { "ru": "Аргумент корня n-й степени", "uk": "Аргумент кореня n-го степеня", "en": "Argument of an n-th root" },
+      "statement": {
+        "ru": "Найдите аргумент корня 3-й степени из числа с φ = 0 при k = 1.",
+        "uk": "Знайдіть аргумент кореня 3-го степеня з числа з φ = 0 при k = 1.",
+        "en": "Find the argument of the 3rd root of a number with φ = 0 at k = 1."
+      },
+      "model": {
+        "problem_id": "problem-complex-root-argument-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 0 }, { "symbol": "n", "value": 3 }, { "symbol": "k", "value": 1 }],
+        "unknowns": [{ "symbol": "arg_root" }], "equations": [], "requested_outputs": ["arg_root"]
+      },
+      "parameters": [
+        { "symbol": "k", "label": { "ru": "Номер ветви k", "uk": "Номер гілки k", "en": "Branch number k" }, "min": "1", "max": "2", "step": "1" }
+      ],
+      "expected_answer": { "arg_root": "2.0943951023931953" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "roots"]
+    },
+    {
+      "id": "problem.complex.euler_real.1",
+      "title": { "ru": "Формула Эйлера: действительная часть", "uk": "Формула Ейлера: дійсна частина", "en": "Euler's formula: real part" },
+      "statement": {
+        "ru": "Найдите действительную часть e^{iφ} при φ = 1 рад.",
+        "uk": "Знайдіть дійсну частину e^{iφ} при φ = 1 рад.",
+        "en": "Find the real part of e^{iφ} at φ = 1 rad."
+      },
+      "model": {
+        "problem_id": "problem-complex-euler-real-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }],
+        "unknowns": [{ "symbol": "re_e" }], "equations": [], "requested_outputs": ["re_e"]
+      },
+      "parameters": [
+        { "symbol": "phi", "label": { "ru": "Угол φ, рад", "uk": "Кут φ, рад", "en": "Angle φ, rad" }, "min": "1", "max": "2", "step": "1" }
+      ],
+      "expected_answer": { "re_e": "0.5403023058681398" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "euler"]
+    },
+    {
+      "id": "problem.complex.euler_imag.1",
+      "title": { "ru": "Формула Эйлера: мнимая часть", "uk": "Формула Ейлера: уявна частина", "en": "Euler's formula: imaginary part" },
+      "statement": {
+        "ru": "Найдите мнимую часть e^{iφ} при φ = 1 рад.",
+        "uk": "Знайдіть уявну частину e^{iφ} при φ = 1 рад.",
+        "en": "Find the imaginary part of e^{iφ} at φ = 1 rad."
+      },
+      "model": {
+        "problem_id": "problem-complex-euler-imag-1",
+        "domain": "mathematics", "topic": "complex_numbers", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "phi", "value": 1 }],
+        "unknowns": [{ "symbol": "im_e" }], "equations": [], "requested_outputs": ["im_e"]
+      },
+      "parameters": [
+        { "symbol": "phi", "label": { "ru": "Угол φ, рад", "uk": "Кут φ, рад", "en": "Angle φ, rad" }, "min": "0.5", "max": "1", "step": "0.5" }
+      ],
+      "expected_answer": { "im_e": "0.8414709848078965" },
+      "difficulty": 2,
+      "tags": ["complex_numbers", "euler"]
+    }
+  ]
+}

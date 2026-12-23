@@ -1,0 +1,1046 @@
+{
+  "package_id": "mathematics.explanations.probability_combinatorics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "probability_combinatorics",
+  "source": "LUMEN explanation templates, mathematics wave 15",
+  "license": "CC-BY-4.0",
+  "templates": [
+    {
+      "key": "math.probability_combinatorics.permutations",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Перестановки: P(n) = n!", "uk": "Перестановки: P(n) = n!", "en": "Permutations: P(n) = n!" },
+      "short": {
+        "ru": "Число способов упорядочить n различных элементов равно n! — произведению всех натуральных чисел от 1 до n.",
+        "uk": "Число способів упорядкувати n різних елементів дорівнює n! — добутку всіх натуральних чисел від 1 до n.",
+        "en": "The number of ways to order n distinct items is n! — the product of all integers from 1 to n."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n} в формулу P(n) = n!: P({n}) = {n}! = {result_value}.",
+          "uk": "Підставляємо n = {n} у формулу P(n) = n!: P({n}) = {n}! = {result_value}.",
+          "en": "Substitute n = {n} into P(n) = n!: P({n}) = {n}! = {result_value}."
+        },
+        "why": {
+          "ru": "На первое место можно поставить любой из n элементов, на второе — любой из оставшихся n − 1, и так далее до последнего места. По правилу произведения получаем n·(n − 1)·…·2·1 = n!.",
+          "uk": "На перше місце можна поставити будь-який з n елементів, на друге — будь-який з решти n − 1, і так до останнього місця. За правилом добутку одержуємо n·(n − 1)·…·2·1 = n!.",
+          "en": "The first position can hold any of the n items, the second any of the remaining n − 1, and so on to the last position. The product rule gives n·(n − 1)·…·2·1 = n!."
+        },
+        "result": {
+          "ru": "P({n}) = {result_value}.",
+          "uk": "P({n}) = {result_value}.",
+          "en": "P({n}) = {result_value}."
+        },
+        "formula": "P(n) = n!",
+        "substitution": "P({n}) = {n}!"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Перестановки считают, сколькими способами можно расставить в ряд все элементы множества — книги на полке, учеников в строю, цифры в коде.",
+          "uk": "Перестановки рахують, скількома способами можна розставити в ряд усі елементи множини — книжки на полиці, учнів у строю, цифри в коді.",
+          "en": "Permutations count in how many ways all items of a set can be arranged — books on a shelf, students in a row, digits in a code."
+        },
+        "micro_steps": [
+          { "ru": "На первое место — n вариантов.", "uk": "На перше місце — n варіантів.", "en": "First position — n choices." },
+          { "ru": "На второе — n − 1 вариант, и так далее.", "uk": "На друге — n − 1 варіант, і так далі.", "en": "Second — n − 1 choices, and so on." },
+          { "ru": "Перемножаем все варианты: {n}! = {result_value}.", "uk": "Перемножуємо всі варіанти: {n}! = {result_value}.", "en": "Multiply all choices: {n}! = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Каждый новый элемент на своём месте умножает число способов на число оставшихся мест. Поэтому ответ — факториал.",
+          "uk": "Кожен новий елемент на своєму місці множить число способів на кількість місць, що залишилися. Тому відповідь — факторіал.",
+          "en": "Each next item multiplies the number of ways by the number of positions left. So the answer is a factorial."
+        },
+        "why": {
+          "ru": "Порядок важен, и используются все n элементов, поэтому размещение без повторений с k = n: A(n, n) = n! / 0! = n!.",
+          "uk": "Порядок важливий, і використовуються всі n елементів, тому розміщення без повторень з k = n: A(n, n) = n! / 0! = n!.",
+          "en": "Order matters and all n items are used, so this is an arrangement without repetition with k = n: A(n, n) = n! / 0! = n!."
+        },
+        "visual": {
+          "ru": "Дерево выбора: из корня n ветвей, из каждой n − 1, и так до одной ветви в конце. Число листьев дерева и есть n!.",
+          "uk": "Дерево вибору: з кореня n гілок, з кожної n − 1, і так до однієї гілки в кінці. Число листків дерева і є n!.",
+          "en": "A choice tree: n branches from the root, n − 1 from each, down to one branch at the end. The number of leaves is n!."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны: n — просто счётчик, а результат — целое число способов.",
+          "uk": "Усі величини безрозмірні: n — просто лічильник, а результат — ціле число способів.",
+          "en": "Everything is dimensionless: n is a plain count and the result is an integer number of ways."
+        },
+        "reverse": {
+          "ru": "Обратно: по числу перестановок {result_value} подбираем n, для которого n! = {result_value}; при n = {n} равенство выполняется.",
+          "uk": "Обернено: за числом перестановок {result_value} підбираємо n, для якого n! = {result_value}; при n = {n} рівність виконується.",
+          "en": "Reverse: from the number of permutations {result_value} we look for n with n! = {result_value}; at n = {n} the equality holds."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.arrangements",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Размещения: A(n, k) = n! / (n − k)!", "uk": "Розміщення: A(n, k) = n! / (n − k)!", "en": "Arrangements: A(n, k) = n! / (n − k)!" },
+      "short": {
+        "ru": "Число упорядоченных выборок k разных элементов из n: A(n, k) = n·(n − 1)·…·(n − k + 1) = n! / (n − k)!.",
+        "uk": "Число впорядкованих вибірок k різних елементів із n: A(n, k) = n·(n − 1)·…·(n − k + 1) = n! / (n − k)!.",
+        "en": "The number of ordered selections of k distinct items out of n: A(n, k) = n·(n − 1)·…·(n − k + 1) = n! / (n − k)!."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n}, k = {k}: A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}.",
+          "uk": "Підставляємо n = {n}, k = {k}: A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}.",
+          "en": "Substitute n = {n}, k = {k}: A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}."
+        },
+        "why": {
+          "ru": "Выбираем k мест по очереди: на первое — n вариантов, на второе — n − 1, …, на k-е — n − k + 1. Произведение оставшихся множителей n! / (n − k)! — это и есть число размещений.",
+          "uk": "Вибираємо k місць по черзі: на перше — n варіантів, на друге — n − 1, …, на k-те — n − k + 1. Добуток множників, що залишилися, n! / (n − k)! — це і є число розміщень.",
+          "en": "Fill k positions one by one: n choices for the first, n − 1 for the second, …, n − k + 1 for the k-th. The product n! / (n − k)! is the number of arrangements."
+        },
+        "result": {
+          "ru": "A({n}, {k}) = {result_value}.",
+          "uk": "A({n}, {k}) = {result_value}.",
+          "en": "A({n}, {k}) = {result_value}."
+        },
+        "formula": "A(n, k) = n! / (n − k)!",
+        "substitution": "A({n}, {k}) = {n}! / ({n} − {k})!"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Размещения — это призовые места в соревновании: важно, кто занял первое место, а кто второе, но не все участники получают награду.",
+          "uk": "Розміщення — це призові місця у змаганні: важливо, хто посів перше місце, а хто друге, але не всі учасники отримують нагороду.",
+          "en": "Arrangements are prize places in a contest: who came first and who came second matters, but not everyone gets a prize."
+        },
+        "micro_steps": [
+          { "ru": "Первое место: n вариантов, второе: n − 1, …", "uk": "Перше місце: n варіантів, друге: n − 1, …", "en": "First place: n choices, second: n − 1, …" },
+          { "ru": "Всего k мест, значит перемножаем k множителей.", "uk": "Усього k місць, отже перемножуємо k множників.", "en": "There are k places, so multiply k factors." },
+          { "ru": "A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}.", "uk": "A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}.", "en": "A({n}, {k}) = {n}! / ({n} − {k})! = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Важен порядок и важно, кто именно выбран: из n элементов берём k и расставляем их по местам.",
+          "uk": "Важливий порядок і важливо, хто саме вибраний: з n елементів беремо k і розставляємо їх по місцях.",
+          "en": "Both order and identity matter: pick k of the n items and arrange them in positions."
+        },
+        "why": {
+          "ru": "Размещение отличается от сочетания тем, что порядок выбранных элементов учитывается: каждую неупорядоченную выборку можно упорядочить k! способами, поэтому A = C·k!.",
+          "uk": "Розміщення відрізняється від сполучення тим, що порядок вибраних елементів враховується: кожну невпорядковану вибірку можна впорядкувати k! способами, тому A = C·k!.",
+          "en": "Arrangements differ from combinations in that the order of the chosen items counts: each unordered selection can be ordered in k! ways, so A = C·k!."
+        },
+        "visual": {
+          "ru": "k пустых ячеек в ряд: в первую — n вариантов, во вторую — n − 1, …, в k-ю — n − k + 1. Каждая цепочка выборов — отдельное размещение.",
+          "uk": "k порожніх комірок у ряд: у першу — n варіантів, у другу — n − 1, …, у k-ту — n − k + 1. Кожен ланцюжок виборів — окреме розміщення.",
+          "en": "k empty slots in a row: n choices for the first, n − 1 for the second, …, n − k + 1 for the k-th. Each chain of choices is one arrangement."
+        },
+        "dimension": {
+          "ru": "Величины безразмерны: n и k — счётчики, ответ — целое число.",
+          "uk": "Величини безрозмірні: n і k — лічильники, відповідь — ціле число.",
+          "en": "All quantities are dimensionless: n and k are counts, the answer is an integer."
+        },
+        "reverse": {
+          "ru": "Проверка: A({n}, {k}) = C({n}, {k})·{k}! — сочетания, умноженные на число перестановок, дают {result_value}.",
+          "uk": "Перевірка: A({n}, {k}) = C({n}, {k})·{k}! — сполучення, помножені на число перестановок, дають {result_value}.",
+          "en": "Check: A({n}, {k}) = C({n}, {k})·{k}! — combinations times permutations give {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.combinations",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Сочетания: C(n, k) = n! / (k! · (n − k)!)", "uk": "Сполучення: C(n, k) = n! / (k! · (n − k)!)", "en": "Combinations: C(n, k) = n! / (k! · (n − k)!)" },
+      "short": {
+        "ru": "Число неупорядоченных выборок k элементов из n — это сочетания C(n, k). Порядок выбранных элементов не важен.",
+        "uk": "Число невпорядкованих вибірок k елементів із n — це сполучення C(n, k). Порядок вибраних елементів не важливий.",
+        "en": "The number of unordered selections of k items out of n — combinations C(n, k). The order of chosen items does not matter."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n}, k = {k}: C({n}, {k}) = {n}! / ({k}! · ({n} − {k})!) = {result_value}.",
+          "uk": "Підставляємо n = {n}, k = {k}: C({n}, {k}) = {n}! / ({k}! · ({n} − {k})!) = {result_value}.",
+          "en": "Substitute n = {n}, k = {k}: C({n}, {k}) = {n}! / ({k}! · ({n} − {k})!) = {result_value}."
+        },
+        "why": {
+          "ru": "Размещения A(n, k) учитывают порядок, а в сочетании порядок не важен: каждую неупорядоченную выборку из k элементов можно расположить k! способами. Поэтому C(n, k) = A(n, k) / k! = n! / (k! · (n − k)!).",
+          "uk": "Розміщення A(n, k) враховують порядок, а в сполученні порядок не важливий: кожну невпорядковану вибірку з k елементів можна розставити k! способами. Тому C(n, k) = A(n, k) / k! = n! / (k! · (n − k)!).",
+          "en": "Arrangements A(n, k) respect order, while combinations do not: each unordered selection of k items can be ordered in k! ways. Hence C(n, k) = A(n, k) / k! = n! / (k! · (n − k)!)."
+        },
+        "result": {
+          "ru": "C({n}, {k}) = {result_value}.",
+          "uk": "C({n}, {k}) = {result_value}.",
+          "en": "C({n}, {k}) = {result_value}."
+        },
+        "formula": "C(n, k) = n! / (k! · (n − k)!)",
+        "substitution": "C({n}, {k}) = {n}! / ({k}! · ({n} − {k})!)"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Сочетания отвечают на вопрос «сколько способов выбрать k предметов из n, если порядок не важен»: выбрать 3 книги из 10, 2 дежурных из 25, 6 выигрышных номеров из 45.",
+          "uk": "Сполучення відповідають на питання «скільки способів вибрати k предметів із n, якщо порядок не важливий»: вибрати 3 книжки з 10, 2 чергових із 25, 6 виграшних номерів із 45.",
+          "en": "Combinations answer “in how many ways can k items be chosen from n when order does not matter”: 3 books out of 10, 2 prefects out of 25, 6 winning numbers out of 45."
+        },
+        "micro_steps": [
+          { "ru": "Сначала считаем упорядоченные выборки: A(n, k).", "uk": "Спочатку рахуємо впорядковані вибірки: A(n, k).", "en": "First count ordered selections: A(n, k)." },
+          { "ru": "Каждую выборку из k элементов переставили k! раз лишний раз.", "uk": "Кожну вибірку з k елементів переставили k! разів зайвий раз.", "en": "Each selection of k items was over-counted k! times." },
+          { "ru": "Делим: C({n}, {k}) = {result_value}.", "uk": "Ділимо: C({n}, {k}) = {result_value}.", "en": "Divide: C({n}, {k}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Выбор «мешка» без порядка: какие именно элементы оказались внутри, неважно, в каком они порядке.",
+          "uk": "Вибір «мішка» без порядку: які саме елементи опинилися всередині, неважливо, в якому вони порядку.",
+          "en": "Choosing a “bag” without order: which items are inside matters, their order does not."
+        },
+        "why": {
+          "ru": "Симметрия формулы C(n, k) = C(n, n − k): выбрать k элементов — то же, что выбрать n − k элементов, которые останутся.",
+          "uk": "Симетрія формули C(n, k) = C(n, n − k): вибрати k елементів — те саме, що вибрати n − k елементів, які залишаться.",
+          "en": "The symmetry C(n, k) = C(n, n − k): choosing k items is the same as choosing the n − k items left behind."
+        },
+        "visual": {
+          "ru": "Биномиальный треугольник: каждая строка начинается и заканчивается единицей, а число внутри — сумма двух чисел над ним. C(n, k) стоит на k-м месте строки n.",
+          "uk": "Біноміальний трикутник: кожен рядок починається й закінчується одиницею, а число всередині — сума двох чисел над ним. C(n, k) стоїть на k-му місці рядка n.",
+          "en": "Pascal's triangle: every row starts and ends with 1, and each inner number is the sum of the two above it. C(n, k) sits at position k of row n."
+        },
+        "dimension": {
+          "ru": "Величины безразмерны: ответ — целое число способов выбрать k из n.",
+          "uk": "Величини безрозмірні: відповідь — ціле число способів вибрати k із n.",
+          "en": "All quantities are dimensionless: the answer is an integer number of ways to choose k out of n."
+        },
+        "reverse": {
+          "ru": "Проверка: C({n}, {k}) = C({n}, {n} − {k}) — выбор k элементов и выбор остальных дают одно и то же число {result_value}.",
+          "uk": "Перевірка: C({n}, {k}) = C({n}, {n} − {k}) — вибір k елементів і вибір решти дають те саме число {result_value}.",
+          "en": "Check: C({n}, {k}) = C({n}, {n} − {k}) — choosing k items or the rest gives the same number {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.classical_probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Классическая вероятность: P = m / n", "uk": "Класична ймовірність: P = m / n", "en": "Classical probability: P = m / n" },
+      "short": {
+        "ru": "Если все исходы равновозможны, вероятность события равна отношению числа благоприятных исходов к общему числу исходов.",
+        "uk": "Якщо всі наслідки рівноможливі, ймовірність події дорівнює відношенню числа сприятливих наслідків до загального числа наслідків.",
+        "en": "When all outcomes are equally likely, the probability of an event is the ratio of favourable outcomes to all outcomes."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем favorable = {favorable}, total = {total}: P = {favorable} / {total} = {result_value}.",
+          "uk": "Підставляємо favorable = {favorable}, total = {total}: P = {favorable} / {total} = {result_value}.",
+          "en": "Substitute favorable = {favorable}, total = {total}: P = {favorable} / {total} = {result_value}."
+        },
+        "why": {
+          "ru": "В классической модели все total исходов равновозможны. Благоприятные favorable исходы составляют долю favorable / total от общего числа, и эта доля и есть вероятность.",
+          "uk": "У класичній моделі всі total наслідків рівноможливі. Сприятливі favorable наслідки становлять частку favorable / total від загального числа, і ця частка і є ймовірність.",
+          "en": "In the classical model all total outcomes are equally likely. The favourable favorable outcomes make up the fraction favorable / total of the total, and that fraction is the probability."
+        },
+        "result": {
+          "ru": "P = {result_value}.",
+          "uk": "P = {result_value}.",
+          "en": "P = {result_value}."
+        },
+        "formula": "P = m / n",
+        "substitution": "P = {favorable} / {total}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Классическая вероятность работает там, где исходы равновозможны: кубик, монета, урна с шарами, карты, лотерейные билеты.",
+          "uk": "Класична ймовірність працює там, де наслідки рівноможливі: кубик, монета, урна з кулями, карти, лотерейні білети.",
+          "en": "Classical probability applies where outcomes are equally likely: a die, a coin, an urn with balls, cards, lottery tickets."
+        },
+        "micro_steps": [
+          { "ru": "Считаем все равновозможные исходы: total = {total}.", "uk": "Рахуємо всі рівноможливі наслідки: total = {total}.", "en": "Count all equally likely outcomes: total = {total}." },
+          { "ru": "Считаем благоприятные: favorable = {favorable}.", "uk": "Рахуємо сприятливі: favorable = {favorable}.", "en": "Count the favourable ones: favorable = {favorable}." },
+          { "ru": "Делим: P = {favorable} / {total} = {result_value}.", "uk": "Ділимо: P = {favorable} / {total} = {result_value}.", "en": "Divide: P = {favorable} / {total} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Вероятность — это доля благоприятных исходов среди всех равновозможных: сколько процентов случаев нам подходит.",
+          "uk": "Ймовірність — це частка сприятливих наслідків серед усіх рівноможливих: скільки відсотків випадків нам підходить.",
+          "en": "Probability is the share of favourable outcomes among all equally likely ones: what fraction of cases works for us."
+        },
+        "why": {
+          "ru": "Доля должна быть между 0 и 1: событие невозможно при favorable = 0, достоверно при favorable = total. Формула даёт именно этот диапазон.",
+          "uk": "Частка має бути між 0 і 1: подія неможлива при favorable = 0, достовірна при favorable = total. Формула дає саме цей діапазон.",
+          "en": "A share lies between 0 and 1: the event is impossible at favorable = 0 and certain at favorable = total. The formula gives exactly this range."
+        },
+        "visual": {
+          "ru": "Прямоугольник из total равных клеток, из них favorable закрашены. Закрашенная доля площади и есть вероятность {result_value}.",
+          "uk": "Прямокутник із total рівних клітинок, з них favorable зафарбовані. Зафарбована частка площі і є ймовірність {result_value}.",
+          "en": "A rectangle of total equal cells, favorable of them shaded. The shaded share of the area is the probability {result_value}."
+        },
+        "dimension": {
+          "ru": "Вероятность безразмерна и не превышает 1: числитель и знаменатель — счётчики исходов в одних и тех же единицах.",
+          "uk": "Ймовірність безрозмірна й не перевищує 1: чисельник і знаменник — лічильники наслідків в одних і тих самих одиницях.",
+          "en": "Probability is dimensionless and never exceeds 1: numerator and denominator are outcome counts in the same units."
+        },
+        "reverse": {
+          "ru": "Обратно: зная вероятность {result_value} и total = {total}, число благоприятных исходов равно P·total = {favorable}.",
+          "uk": "Обернено: знаючи ймовірність {result_value} і total = {total}, число сприятливих наслідків дорівнює P·total = {favorable}.",
+          "en": "Reverse: given the probability {result_value} and total = {total}, the number of favourable outcomes is P·total = {favorable}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.complement_probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Противоположное событие: P(не A) = 1 − p", "uk": "Протилежна подія: P(не A) = 1 − p", "en": "Complementary event: P(not A) = 1 − p" },
+      "short": {
+        "ru": "Событие и противоположное ему в сумме дают достоверное событие с вероятностью 1, поэтому P(не A) = 1 − p.",
+        "uk": "Подія й протилежна їй у сумі дають достовірну подію з ймовірністю 1, тому P(не A) = 1 − p.",
+        "en": "An event and its opposite add up to the certain event with probability 1, so P(not A) = 1 − p."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p = {p}: P(не A) = 1 − {p} = {result_value}.",
+          "uk": "Підставляємо p = {p}: P(не A) = 1 − {p} = {result_value}.",
+          "en": "Substitute p = {p}: P(not A) = 1 − {p} = {result_value}."
+        },
+        "why": {
+          "ru": "События A и «не A» несовместны и вместе исчерпывают все исходы. По аксиоме сложения вероятностей P(A) + P(не A) = 1, откуда P(не A) = 1 − p.",
+          "uk": "Події A і «не A» несумісні й разом вичерпують усі наслідки. За аксіомою додавання ймовірностей P(A) + P(не A) = 1, звідки P(не A) = 1 − p.",
+          "en": "Events A and “not A” are disjoint and together exhaust all outcomes. By the addition axiom P(A) + P(not A) = 1, hence P(not A) = 1 − p."
+        },
+        "result": {
+          "ru": "P(не A) = {result_value}.",
+          "uk": "P(не A) = {result_value}.",
+          "en": "P(not A) = {result_value}."
+        },
+        "formula": "P(не A) = 1 − P(A)",
+        "substitution": "P(не A) = 1 − {p}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Переход к противоположному событию часто упрощает задачу: «хотя бы один» проще считать как «не ни одного».",
+          "uk": "Перехід до протилежної події часто спрощує задачу: «хоча б один» простіше рахувати як «не жодного».",
+          "en": "Passing to the complementary event often simplifies a problem: “at least one” is easier as “not a single one”."
+        },
+        "micro_steps": [
+          { "ru": "Событие и его дополнение вместе дают 1.", "uk": "Подія та її доповнення разом дають 1.", "en": "The event and its complement add up to 1." },
+          { "ru": "Поэтому P(дополнения) = 1 − P(A).", "uk": "Тому P(доповнення) = 1 − P(A).", "en": "Therefore P(complement) = 1 − P(A)." },
+          { "ru": "Подставляем: 1 − {p} = {result_value}.", "uk": "Підставляємо: 1 − {p} = {result_value}.", "en": "Substitute: 1 − {p} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если шанс события — {p}, то шанс, что оно не случится, — всё «оставшееся» от единицы, то есть {result_value}.",
+          "uk": "Якщо шанс події — {p}, то шанс, що вона не станеться, — усе «залишене» від одиниці, тобто {result_value}.",
+          "en": "If the chance of an event is {p}, the chance it does not happen is whatever is left of one: {result_value}."
+        },
+        "why": {
+          "ru": "Это правило — «мост» между прямым подсчётом и подсчётом через отрицание; вместе с независимостью оно даёт формулу вероятности хотя бы одного успеха.",
+          "uk": "Це правило — «міст» між прямим підрахунком і підрахунком через заперечення; разом із незалежністю воно дає формулу ймовірності хоча б одного успіху.",
+          "en": "This rule bridges direct counting and counting by negation; together with independence it yields the at-least-one formula."
+        },
+        "visual": {
+          "ru": "Полоса всей вероятности длиной 1 разделена на два отрезка: от 0 до {p} — событие A, от {p} до 1 — его дополнение длиной {result_value}.",
+          "uk": "Смуга всієї ймовірності довжиною 1 поділена на два відрізки: від 0 до {p} — подія A, від {p} до 1 — її доповнення довжиною {result_value}.",
+          "en": "A probability bar of length 1 split into two: 0 to {p} is event A, and {p} to 1 is its complement of length {result_value}."
+        },
+        "dimension": {
+          "ru": "Вероятность безразмерна: 1 — это достоверное событие, вычитание корректно только для вероятностей в пределах от 0 до 1.",
+          "uk": "Ймовірність безрозмірна: 1 — це достовірна подія, віднімання коректне лише для ймовірностей у межах від 0 до 1.",
+          "en": "Probability is dimensionless: 1 is the certain event, and the subtraction is valid only for probabilities from 0 to 1."
+        },
+        "reverse": {
+          "ru": "Обратно: p = 1 − {result_value} = {p} — вероятность события восстанавливается из вероятности дополнения.",
+          "uk": "Обернено: p = 1 − {result_value} = {p} — ймовірність події відновлюється з ймовірності доповнення.",
+          "en": "Reverse: p = 1 − {result_value} = {p} — the event probability is recovered from the complement."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.independent_both",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Два независимых события вместе: p1 · p2", "uk": "Дві незалежні події разом: p1 · p2", "en": "Two independent events together: p1 · p2" },
+      "short": {
+        "ru": "Вероятность того, что два независимых события наступят одновременно, равна произведению их вероятностей.",
+        "uk": "Ймовірність того, що дві незалежні події настануть одночасно, дорівнює добутку їхніх ймовірностей.",
+        "en": "The probability that two independent events occur together is the product of their probabilities."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p1 = {p1}, p2 = {p2}: P(A и B) = {p1} · {p2} = {result_value}.",
+          "uk": "Підставляємо p1 = {p1}, p2 = {p2}: P(A і B) = {p1} · {p2} = {result_value}.",
+          "en": "Substitute p1 = {p1}, p2 = {p2}: P(A and B) = {p1} · {p2} = {result_value}."
+        },
+        "why": {
+          "ru": "Для независимых событий исход одного не меняет вероятность другого. По теореме умножения P(A и B) = P(A)·P(B|A) = P(A)·P(B) = p1·p2.",
+          "uk": "Для незалежних подій наслідок однієї не змінює ймовірність іншої. За теоремою множення P(A і B) = P(A)·P(B|A) = P(A)·P(B) = p1·p2.",
+          "en": "For independent events the outcome of one does not change the probability of the other. By the multiplication rule P(A and B) = P(A)·P(B|A) = P(A)·P(B) = p1·p2."
+        },
+        "result": {
+          "ru": "P(A и B) = {result_value}.",
+          "uk": "P(A і B) = {result_value}.",
+          "en": "P(A and B) = {result_value}."
+        },
+        "formula": "P(A и B) = p1 · p2",
+        "substitution": "P(A и B) = {p1} · {p2}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Примеры: два броска кубика, два выстрела по мишени, работа двух независимых станков, выпадение двух «решек» подряд.",
+          "uk": "Приклади: два кидки кубика, два постріли по мішені, робота двох незалежних верстатів, випадіння двох «решек» підряд.",
+          "en": "Examples: two dice rolls, two shots at a target, two independent machines running, two tails in a row."
+        },
+        "micro_steps": [
+          { "ru": "Вероятность события A равна p1 = {p1}.", "uk": "Ймовірність події A дорівнює p1 = {p1}.", "en": "The probability of event A is p1 = {p1}." },
+          { "ru": "Вероятность события B равна p2 = {p2}, и оно не зависит от A.", "uk": "Ймовірність події B дорівнює p2 = {p2}, і воно не залежить від A.", "en": "The probability of event B is p2 = {p2}, and it is independent of A." },
+          { "ru": "Перемножаем: {p1} · {p2} = {result_value}.", "uk": "Перемножуємо: {p1} · {p2} = {result_value}.", "en": "Multiply: {p1} · {p2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Совпадение двух независимых шансов «встречается реже каждого по отдельности»: вероятности перемножаются, результат меньше меньшей из них.",
+          "uk": "Збіг двох незалежних шансів «трапляється рідше кожного окремо»: ймовірності перемножуються, результат менший за меншу з них.",
+          "en": "Two independent chances meeting is rarer than each alone: the probabilities multiply, and the result is smaller than the smaller one."
+        },
+        "why": {
+          "ru": "Если события зависимы, произведение даёт лишь P(A и B) при условии независимости; в общем случае нужно P(A и B) = P(A)·P(B|A).",
+          "uk": "Якщо події залежні, добуток дає лише P(A і B) за умови незалежності; у загальному випадку потрібно P(A і B) = P(A)·P(B|A).",
+          "en": "For dependent events the product is valid only under independence; in general one needs P(A and B) = P(A)·P(B|A)."
+        },
+        "visual": {
+          "ru": "Таблица 2×2: доли событий по вертикали и горизонтали; площадь пересечения равна p1·p2 = {result_value}.",
+          "uk": "Таблиця 2×2: частки подій по вертикалі та горизонталі; площа перетину дорівнює p1·p2 = {result_value}.",
+          "en": "A 2×2 table: event shares along rows and columns; the intersection area equals p1·p2 = {result_value}."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны; результат — тоже вероятность, поэтому лежит от 0 до 1.",
+          "uk": "Усі величини безрозмірні; результат — теж ймовірність, тому лежить від 0 до 1.",
+          "en": "All quantities are dimensionless; the result is also a probability, so it lies between 0 and 1."
+        },
+        "reverse": {
+          "ru": "Обратно: p1 = {result_value} / {p2} = {p1} — по произведению и одному множителю находим второй.",
+          "uk": "Обернено: p1 = {result_value} / {p2} = {p1} — за добутком і одним множником знаходимо другий.",
+          "en": "Reverse: p1 = {result_value} / {p2} = {p1} — from the product and one factor we recover the other."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.independent_either",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Хотя бы одно из двух независимых событий: p1 + p2 − p1·p2", "uk": "Хоча б одна з двох незалежних подій: p1 + p2 − p1·p2", "en": "At least one of two independent events: p1 + p2 − p1·p2" },
+      "short": {
+        "ru": "Вероятность наступления хотя бы одного из двух независимых событий: P(A или B) = p1 + p2 − p1·p2.",
+        "uk": "Ймовірність настання хоча б однієї з двох незалежних подій: P(A або B) = p1 + p2 − p1·p2.",
+        "en": "The probability that at least one of two independent events happens: P(A or B) = p1 + p2 − p1·p2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p1 = {p1}, p2 = {p2}: P(A или B) = {p1} + {p2} − {p1}·{p2} = {result_value}.",
+          "uk": "Підставляємо p1 = {p1}, p2 = {p2}: P(A або B) = {p1} + {p2} − {p1}·{p2} = {result_value}.",
+          "en": "Substitute p1 = {p1}, p2 = {p2}: P(A or B) = {p1} + {p2} − {p1}·{p2} = {result_value}."
+        },
+        "why": {
+          "ru": "Формула сложения вероятностей: P(A или B) = P(A) + P(B) − P(A и B). Пересечение для независимых событий равно p1·p2, отсюда p1 + p2 − p1·p2.",
+          "uk": "Формула додавання ймовірностей: P(A або B) = P(A) + P(B) − P(A і B). Перетин для незалежних подій дорівнює p1·p2, звідси p1 + p2 − p1·p2.",
+          "en": "The addition rule: P(A or B) = P(A) + P(B) − P(A and B). For independent events the intersection is p1·p2, hence p1 + p2 − p1·p2."
+        },
+        "result": {
+          "ru": "P(A или B) = {result_value}.",
+          "uk": "P(A або B) = {result_value}.",
+          "en": "P(A or B) = {result_value}."
+        },
+        "formula": "P(A или B) = p1 + p2 − p1 · p2",
+        "substitution": "P(A или B) = {p1} + {p2} − {p1}·{p2}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Такую формулу применяют к «хотя бы одно из двух»: попадание хотя бы при одном из двух выстрелов, отказ хотя бы одного из двух приборов, выпадение хотя бы одной шестёрки за два броска.",
+          "uk": "Таку формулу застосовують до «хоча б одного з двох»: влучання хоча б при одному з двох пострілів, відмова хоча б одного з двох приладів, випадіння хоча б однієї шістки за два кидки.",
+          "en": "This formula serves “at least one of two”: a hit in at least one of two shots, failure of at least one of two devices, at least one six in two rolls."
+        },
+        "micro_steps": [
+          { "ru": "Считаем «A или B» через сложение: p1 + p2 = {p1} + {p2}.", "uk": "Рахуємо «A або B» через додавання: p1 + p2 = {p1} + {p2}.", "en": "Add the probabilities: p1 + p2 = {p1} + {p2}." },
+          { "ru": "Пересечение A и B посчитано дважды — вычитаем p1·p2.", "uk": "Перетин A і B порахований двічі — віднімаємо p1·p2.", "en": "The intersection was counted twice — subtract p1·p2." },
+          { "ru": "Получаем {result_value}.", "uk": "Одержуємо {result_value}.", "en": "We get {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Либо сработало первое, либо второе, либо оба — «хотя бы одно» наступает в большинстве случаев.",
+          "uk": "Або спрацювало перше, або друге, або обидва — «хоча б одне» настає в більшості випадків.",
+          "en": "Either the first, the second, or both — “at least one” happens in most cases."
+        },
+        "why": {
+          "ru": "Через дополнение формула выглядит так: 1 − (1 − p1)(1 − p2) — «не наступило ни одно». Это то же число: p1 + p2 − p1·p2.",
+          "uk": "Через доповнення формула виглядає так: 1 − (1 − p1)(1 − p2) — «не настало жодне». Це те саме число: p1 + p2 − p1·p2.",
+          "en": "Via the complement the formula reads 1 − (1 − p1)(1 − p2) — “neither happened”. It is the same number: p1 + p2 − p1·p2."
+        },
+        "visual": {
+          "ru": "Две окружности A и B с площадями p1 и p2; их общая часть — пересечение площадью p1·p2. Площадь объединения — {result_value}.",
+          "uk": "Два кола A і B з площами p1 і p2; їх спільна частина — перетин площею p1·p2. Площа об'єднання — {result_value}.",
+          "en": "Two circles A and B with areas p1 and p2; their overlap has area p1·p2. The union area is {result_value}."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны: p1, p2 и результат — вероятности в пределах от 0 до 1.",
+          "uk": "Усі величини безрозмірні: p1, p2 і результат — ймовірності в межах від 0 до 1.",
+          "en": "All quantities are dimensionless: p1, p2 and the result are probabilities between 0 and 1."
+        },
+        "reverse": {
+          "ru": "Обратно: p1 = ({result_value} − {p2}) / (1 − {p2}) = {p1} — по объединению и второму событию находим первое.",
+          "uk": "Обернено: p1 = ({result_value} − {p2}) / (1 − {p2}) = {p1} — за об'єднанням і другою подією знаходимо першу.",
+          "en": "Reverse: p1 = ({result_value} − {p2}) / (1 − {p2}) = {p1} — from the union and the second event we recover the first."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.at_least_one",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Хотя бы один успех за n испытаний: 1 − (1 − p)^n", "uk": "Хоча б один успіх за n випробувань: 1 − (1 − p)^n", "en": "At least one success in n trials: 1 − (1 − p)^n" },
+      "short": {
+        "ru": "Если в n независимых испытаниях событие происходит с вероятностью p, то вероятность хотя бы одного наступления равна 1 − (1 − p)^n.",
+        "uk": "Якщо в n незалежних випробуваннях подія відбувається з ймовірністю p, то ймовірність хоча б одного настання дорівнює 1 − (1 − p)^n.",
+        "en": "If an event occurs with probability p in each of n independent trials, the chance it happens at least once is 1 − (1 − p)^n."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p = {p}, n = {n}: P = 1 − (1 − {p})^{n} = {result_value}.",
+          "uk": "Підставляємо p = {p}, n = {n}: P = 1 − (1 − {p})^{n} = {result_value}.",
+          "en": "Substitute p = {p}, n = {n}: P = 1 − (1 − {p})^{n} = {result_value}."
+        },
+        "why": {
+          "ru": "Идём от противоположного события: «ни одного успеха» означает n промахов подряд, каждый с вероятностью 1 − p. Для независимых испытаний P(ни одного) = (1 − p)^n, значит P(хотя бы один) = 1 − (1 − p)^n.",
+          "uk": "Ідемо від протилежної події: «жодного успіху» означає n промахів підряд, кожен із ймовірністю 1 − p. Для незалежних випробувань P(жодного) = (1 − p)^n, отже P(хоча б один) = 1 − (1 − p)^n.",
+          "en": "Start from the complement: “no success” means n misses in a row, each with probability 1 − p. For independent trials P(none) = (1 − p)^n, hence P(at least one) = 1 − (1 − p)^n."
+        },
+        "result": {
+          "ru": "P(хотя бы один) = {result_value}.",
+          "uk": "P(хоча б один) = {result_value}.",
+          "en": "P(at least one) = {result_value}."
+        },
+        "formula": "P = 1 − (1 − p)^n",
+        "substitution": "P = 1 − (1 − {p})^{n}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Схема применяется к повторяющимся независимым опытам: хотя бы одно попадание из n выстрелов, хотя бы одна шестёрка за n бросков, хотя бы один брак среди n деталей.",
+          "uk": "Схема застосовується до повторюваних незалежних дослідів: хоча б одне влучання з n пострілів, хоча б одна шістка за n кидків, хоча б один брак серед n деталей.",
+          "en": "The scheme applies to repeated independent trials: at least one hit in n shots, at least one six in n rolls, at least one defective item among n."
+        },
+        "micro_steps": [
+          { "ru": "Вероятность промаха в одном испытании: 1 − {p}.", "uk": "Ймовірність промаху в одному випробуванні: 1 − {p}.", "en": "Miss probability in one trial: 1 − {p}." },
+          { "ru": "Все n промахов подряд: (1 − {p})^{n}.", "uk": "Усі n промахів підряд: (1 − {p})^{n}.", "en": "All n misses in a row: (1 − {p})^{n}." },
+          { "ru": "Вычитаем из единицы: 1 − (1 − {p})^{n} = {result_value}.", "uk": "Віднімаємо від одиниці: 1 − (1 − {p})^{n} = {result_value}.", "en": "Subtract from one: 1 − (1 − {p})^{n} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если шанс события мал, но испытаний много, вероятность хотя бы одного успеха быстро растёт к 1.",
+          "uk": "Якщо шанс події малий, але випробувань багато, ймовірність хоча б одного успіху швидко зростає до 1.",
+          "en": "If the chance is small but there are many trials, the chance of at least one success quickly climbs toward 1."
+        },
+        "why": {
+          "ru": "Произведение (1 − p)^n убывает с ростом n, поэтому дополнение растёт. При n → ∞ вероятность стремится к 1.",
+          "uk": "Добуток (1 − p)^n спадає зі зростанням n, тому доповнення зростає. При n → ∞ ймовірність прямує до 1.",
+          "en": "The product (1 − p)^n decreases with n, so the complement grows. As n → ∞ the probability tends to 1."
+        },
+        "visual": {
+          "ru": "Дерево из n уровней по две ветви «успех» и «промах»; единственный путь без успеха — n промахов подряд с вероятностью (1 − p)^n.",
+          "uk": "Дерево з n рівнів по дві гілки «успіх» і «промах»; єдиний шлях без успіху — n промахів підряд з ймовірністю (1 − p)^n.",
+          "en": "An n-level tree with success/miss branches; the only path with no success is n misses in a row, with probability (1 − p)^n."
+        },
+        "dimension": {
+          "ru": "Величины безразмерны: p — вероятность, n — целое число испытаний, показатель степени n безразмерен.",
+          "uk": "Величини безрозмірні: p — ймовірність, n — ціле число випробувань, показник степеня n безрозмірний.",
+          "en": "All quantities are dimensionless: p is a probability, n is an integer number of trials, and the exponent n is dimensionless."
+        },
+        "reverse": {
+          "ru": "Обратно: p = 1 − (1 − {result_value})^(1/{n}) = {p} — по итоговой вероятности и числу испытаний находим вероятность одного.",
+          "uk": "Обернено: p = 1 − (1 − {result_value})^(1/{n}) = {p} — за підсумковою ймовірністю й числом випробувань знаходимо ймовірність одного.",
+          "en": "Reverse: p = 1 − (1 − {result_value})^(1/{n}) = {p} — from the total probability and trial count we recover the single-trial probability."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.conditional_probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Условная вероятность: P(A|B) = P(A и B) / P(B)", "uk": "Умовна ймовірність: P(A|B) = P(A і B) / P(B)", "en": "Conditional probability: P(A|B) = P(A and B) / P(B)" },
+      "short": {
+        "ru": "Условная вероятность — вероятность события A при условии, что уже произошло событие B: делим вероятность пересечения на вероятность условия.",
+        "uk": "Умовна ймовірність — ймовірність події A за умови, що вже сталася подія B: ділимо ймовірність перетину на ймовірність умови.",
+        "en": "Conditional probability is the probability of A given that B has already happened: divide the intersection probability by the probability of the condition."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем P(A и B) = {p_ab}, P(B) = {p_b}: P(A|B) = {p_ab} / {p_b} = {result_value}.",
+          "uk": "Підставляємо P(A і B) = {p_ab}, P(B) = {p_b}: P(A|B) = {p_ab} / {p_b} = {result_value}.",
+          "en": "Substitute P(A and B) = {p_ab}, P(B) = {p_b}: P(A|B) = {p_ab} / {p_b} = {result_value}."
+        },
+        "why": {
+          "ru": "Знание, что B произошло, сужает пространство исходов до B. Вероятность A внутри этого сужения — доля пересечения A и B в событии B, то есть P(A и B) / P(B).",
+          "uk": "Знання, що B сталося, звужує простір наслідків до B. Ймовірність A всередині цього звуження — частка перетину A і B у події B, тобто P(A і B) / P(B).",
+          "en": "Knowing B happened narrows the sample space to B. The probability of A inside it is the share of A∩B within B: P(A and B) / P(B)."
+        },
+        "result": {
+          "ru": "P(A|B) = {result_value}.",
+          "uk": "P(A|B) = {result_value}.",
+          "en": "P(A|B) = {result_value}."
+        },
+        "formula": "P(A|B) = P(A и B) / P(B)",
+        "substitution": "P(A|B) = {p_ab} / {p_b}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Условная вероятность — ключ к формуле Байеса, к полной вероятности и к задачам «какова вероятность, если известно, что…».",
+          "uk": "Умовна ймовірність — ключ до формули Байєса, до повної ймовірності й до задач «яка ймовірність, якщо відомо, що…».",
+          "en": "Conditional probability unlocks Bayes' rule, total probability and “what is the chance given that…” problems."
+        },
+        "micro_steps": [
+          { "ru": "Фиксируем условие B: его вероятность {p_b}.", "uk": "Фіксуємо умову B: його ймовірність {p_b}.", "en": "Fix condition B: its probability is {p_b}." },
+          { "ru": "Нужна общая часть A и B: её вероятность {p_ab}.", "uk": "Потрібна спільна частина A і B: її ймовірність {p_ab}.", "en": "We need the common part of A and B: its probability is {p_ab}." },
+          { "ru": "Делим: {p_ab} / {p_b} = {result_value}.", "uk": "Ділимо: {p_ab} / {p_b} = {result_value}.", "en": "Divide: {p_ab} / {p_b} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "«Известно, что B» — значит, мы уже живём не во всех исходах, а только внутри B.",
+          "uk": "«Відомо, що B» — отже, ми вже живемо не в усіх наслідках, а лише всередині B.",
+          "en": "“Given B” means we no longer live in all outcomes, only inside B."
+        },
+        "why": {
+          "ru": "Если A и B независимы, P(A|B) = P(A): знание о B не меняет шанс A. Если A влечёт B, то P(A|B) = P(A) / P(B) ≥ P(A).",
+          "uk": "Якщо A і B незалежні, P(A|B) = P(A): знання про B не змінює шанс A. Якщо A спричиняє B, то P(A|B) = P(A) / P(B) ≥ P(A).",
+          "en": "If A and B are independent, P(A|B) = P(A): knowing B does not change the chance of A. If A implies B, then P(A|B) = P(A)/P(B) ≥ P(A)."
+        },
+        "visual": {
+          "ru": "Прямоугольник исходов: область B — новый мир; доля области A внутри B и есть P(A|B) = {result_value}.",
+          "uk": "Прямокутник наслідків: область B — новий світ; частка області A всередині B і є P(A|B) = {result_value}.",
+          "en": "The outcome rectangle: area B is the new world; the share of A inside B is P(A|B) = {result_value}."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны, а результат — вероятность от 0 до 1; условие P(B) > 0 обязательно, иначе делить не на что.",
+          "uk": "Усі величини безрозмірні, а результат — ймовірність від 0 до 1; умова P(B) > 0 обов'язкова, інакше ділити нема на що.",
+          "en": "Everything is dimensionless and the result is a probability in [0, 1]; P(B) > 0 is required, otherwise there is nothing to divide by."
+        },
+        "reverse": {
+          "ru": "Обратно: P(A и B) = P(A|B)·P(B) = {result_value}·{p_b} = {p_ab} — правило умножения.",
+          "uk": "Обернено: P(A і B) = P(A|B)·P(B) = {result_value}·{p_b} = {p_ab} — правило множення.",
+          "en": "Reverse: P(A and B) = P(A|B)·P(B) = {result_value}·{p_b} = {p_ab} — the multiplication rule."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.total_probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Формула полной вероятности (две гипотезы)", "uk": "Формула повної ймовірності (дві гіпотези)", "en": "Total probability (two hypotheses)" },
+      "short": {
+        "ru": "Если возможны две несовместные гипотезы H1 и H2 с вероятностями p1 и p2, то P(A) = p1·q1 + p2·q2, где q1, q2 — условные вероятности A при этих гипотезах.",
+        "uk": "Якщо можливі дві несумісні гіпотези H1 і H2 з ймовірностями p1 і p2, то P(A) = p1·q1 + p2·q2, де q1, q2 — умовні ймовірності A за цих гіпотез.",
+        "en": "With two disjoint hypotheses H1 and H2 having probabilities p1 and p2, P(A) = p1·q1 + p2·q2, where q1 and q2 are the conditional probabilities of A under them."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p1 = {p1}, q1 = {q1}, p2 = {p2}, q2 = {q2}: P(A) = {p1}·{q1} + {p2}·{q2} = {result_value}.",
+          "uk": "Підставляємо p1 = {p1}, q1 = {q1}, p2 = {p2}, q2 = {q2}: P(A) = {p1}·{q1} + {p2}·{q2} = {result_value}.",
+          "en": "Substitute p1 = {p1}, q1 = {q1}, p2 = {p2}, q2 = {q2}: P(A) = {p1}·{q1} + {p2}·{q2} = {result_value}."
+        },
+        "why": {
+          "ru": "Событие A распадается на два несовместных куска: A вместе с H1 и A вместе с H2. По правилу умножения их вероятности равны p1·q1 и p2·q2, а по правилу сложения P(A) — их сумма.",
+          "uk": "Подія A розпадається на два несумісні шматки: A разом з H1 і A разом з H2. За правилом множення їхні ймовірності дорівнюють p1·q1 і p2·q2, а за правилом додавання P(A) — їхня сума.",
+          "en": "Event A splits into two disjoint pieces: A with H1 and A with H2. By the multiplication rule their probabilities are p1·q1 and p2·q2; by addition P(A) is their sum."
+        },
+        "result": {
+          "ru": "P(A) = {result_value}.",
+          "uk": "P(A) = {result_value}.",
+          "en": "P(A) = {result_value}."
+        },
+        "formula": "P(A) = p1·q1 + p2·q2",
+        "substitution": "P(A) = {p1}·{q1} + {p2}·{q2}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Формула полной вероятности нужна, когда событие может произойти в разных «сценариях»: из двух урн, из двух цехов, при здоровом или больном пациенте.",
+          "uk": "Формула повної ймовірності потрібна, коли подія може відбутися в різних «сценаріях»: з двох урн, з двох цехів, при здоровому або хворому пацієнтові.",
+          "en": "Total probability is needed when an event can happen in different scenarios: from two urns, two workshops, a healthy or a sick patient."
+        },
+        "micro_steps": [
+          { "ru": "Вероятность события через первую гипотезу: p1·q1 = {p1}·{q1}.", "uk": "Ймовірність події через першу гіпотезу: p1·q1 = {p1}·{q1}.", "en": "Probability through the first hypothesis: p1·q1 = {p1}·{q1}." },
+          { "ru": "Через вторую: p2·q2 = {p2}·{q2}.", "uk": "Через другу: p2·q2 = {p2}·{q2}.", "en": "Through the second: p2·q2 = {p2}·{q2}." },
+          { "ru": "Складываем несовместные варианты: {result_value}.", "uk": "Додаємо несумісні варіанти: {result_value}.", "en": "Add the disjoint cases: {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Итоговая вероятность — среднее взвешенное условных вероятностей с весами p1 и p2.",
+          "uk": "Підсумкова ймовірність — середнє зважене умовних ймовірностей із вагами p1 і p2.",
+          "en": "The overall probability is a weighted average of the conditional probabilities with weights p1 and p2."
+        },
+        "why": {
+          "ru": "В сумме P(A) лежит между меньшей и большей из q1 и q2: она не может выйти за пределы крайних условных вероятностей.",
+          "uk": "У сумі P(A) лежить між меншою та більшою з q1 і q2: вона не може вийти за межі крайніх умовних ймовірностей.",
+          "en": "P(A) lies between the smaller and the larger of q1 and q2: it cannot exceed the extreme conditional probabilities."
+        },
+        "visual": {
+          "ru": "Дерево: корень делится на H1 (вес p1) и H2 (вес p2), из каждой ветви — исход A с вероятностями q1 и q2. Полная вероятность A — сумма весов двух путей к A.",
+          "uk": "Дерево: корінь ділиться на H1 (вага p1) і H2 (вага p2), з кожної гілки — наслідок A з ймовірностями q1 і q2. Повна ймовірність A — сума ваг двох шляхів до A.",
+          "en": "A tree: the root splits into H1 (weight p1) and H2 (weight p2), each with an A branch of probability q1 or q2. P(A) is the sum of the weights of the two paths to A."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны; результат — вероятность в пределах от 0 до 1, а сумма вероятностей гипотез p1 + p2 = 1.",
+          "uk": "Усі величини безрозмірні; результат — ймовірність у межах від 0 до 1, а сума ймовірностей гіпотез p1 + p2 = 1.",
+          "en": "All quantities are dimensionless; the result is a probability in [0, 1], and p1 + p2 = 1 for the hypotheses."
+        },
+        "reverse": {
+          "ru": "Обратно: q1 = ({result_value} − {p2}·{q2}) / {p1} = {q1} — по полной вероятности находим условную вероятность первой гипотезы.",
+          "uk": "Обернено: q1 = ({result_value} − {p2}·{q2}) / {p1} = {q1} — за повною ймовірністю знаходимо умовну ймовірність першої гіпотези.",
+          "en": "Reverse: q1 = ({result_value} − {p2}·{q2}) / {p1} = {q1} — from the total probability we recover the first conditional probability."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.expectation_two",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Математическое ожидание: E(X) = x1·p1 + x2·p2", "uk": "Математичне сподівання: E(X) = x1·p1 + x2·p2", "en": "Expectation: E(X) = x1·p1 + x2·p2" },
+      "short": {
+        "ru": "Математическое ожидание — среднее значение случайной величины с учётом вероятностей: сумма произведений значений на их вероятности.",
+        "uk": "Математичне сподівання — середнє значення випадкової величини з урахуванням ймовірностей: сума добутків значень на їхні ймовірності.",
+        "en": "Expectation is the mean value of a random variable weighted by probabilities: the sum of values times their probabilities."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: E(X) = {x1}·{p1} + {x2}·{p2} = {result_value}.",
+          "uk": "Підставляємо x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: E(X) = {x1}·{p1} + {x2}·{p2} = {result_value}.",
+          "en": "Substitute x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: E(X) = {x1}·{p1} + {x2}·{p2} = {result_value}."
+        },
+        "why": {
+          "ru": "Если значение x1 выпадает с вероятностью p1, а x2 — с вероятностью p2, то в среднем на один опыт приходится x1·p1 + x2·p2. Это и есть математическое ожидание — точка равновесия распределения.",
+          "uk": "Якщо значення x1 випадає з ймовірністю p1, а x2 — з ймовірністю p2, то в середньому на один дослід припадає x1·p1 + x2·p2. Це і є математичне сподівання — точка рівноваги розподілу.",
+          "en": "If x1 occurs with probability p1 and x2 with p2, the average per trial is x1·p1 + x2·p2. That is the expectation — the balance point of the distribution."
+        },
+        "result": {
+          "ru": "E(X) = {result_value}.",
+          "uk": "E(X) = {result_value}.",
+          "en": "E(X) = {result_value}."
+        },
+        "formula": "E(X) = x1·p1 + x2·p2",
+        "substitution": "E(X) = {x1}·{p1} + {x2}·{p2}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Математическое ожидание — это не «самое вероятное» значение, а среднее по многим испытаниям: средний выигрыш в лотерее, средняя оценка, средняя прибыль.",
+          "uk": "Математичне сподівання — це не «найімовірніше» значення, а середнє за багатьма випробуваннями: середній виграш у лотереї, середня оцінка, середній прибуток.",
+          "en": "Expectation is not the “most likely” value but the average over many trials: average lottery payoff, average grade, average profit."
+        },
+        "micro_steps": [
+          { "ru": "Вклад первого значения: x1·p1 = {x1}·{p1}.", "uk": "Внесок першого значення: x1·p1 = {x1}·{p1}.", "en": "Contribution of the first value: x1·p1 = {x1}·{p1}." },
+          { "ru": "Вклад второго: x2·p2 = {x2}·{p2}.", "uk": "Внесок другого: x2·p2 = {x2}·{p2}.", "en": "Contribution of the second: x2·p2 = {x2}·{p2}." },
+          { "ru": "Складываем: {result_value}.", "uk": "Додаємо: {result_value}.", "en": "Add: {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Ожидание — центр тяжести: если подвесить массу p1 в точке x1 и p2 в точке x2, перевесит рычаг ровно в точке E(X).",
+          "uk": "Сподівання — центр ваги: якщо підвісити масу p1 у точці x1 і p2 у точці x2, важіль урівноважиться саме в точці E(X).",
+          "en": "Expectation is the centre of mass: hang mass p1 at x1 and p2 at x2, and the lever balances exactly at E(X)."
+        },
+        "why": {
+          "ru": "Сумма вероятностей равна 1, поэтому E(X) не выходит за пределы отрезка между x1 и x2: это взвешенное среднее.",
+          "uk": "Сума ймовірностей дорівнює 1, тому E(X) не виходить за межі відрізка між x1 і x2: це зважене середнє.",
+          "en": "Since probabilities sum to 1, E(X) stays between x1 and x2: it is a weighted average."
+        },
+        "visual": {
+          "ru": "Числовая ось: точки x1 и x2 с «грузами» p1 и p2 на концах невесомого стержня; точка опоры — {result_value}.",
+          "uk": "Числова вісь: точки x1 і x2 з «вантажами» p1 і p2 на кінцях невагомого стрижня; точка опори — {result_value}.",
+          "en": "A number line: points x1 and x2 with “weights” p1 and p2 on a weightless rod; the fulcrum is {result_value}."
+        },
+        "dimension": {
+          "ru": "Размерность E(X) совпадает с размерностью x: вероятности безразмерны и лишь усредняют значения.",
+          "uk": "Розмірність E(X) збігається з розмірністю x: ймовірності безрозмірні й лише усереднюють значення.",
+          "en": "E(X) has the same dimension as x: probabilities are dimensionless and only average the values."
+        },
+        "reverse": {
+          "ru": "Обратно: x1 = ({result_value} − {x2}·{p2}) / {p1} = {x1} — по ожиданию и второму значению находим первое.",
+          "uk": "Обернено: x1 = ({result_value} − {x2}·{p2}) / {p1} = {x1} — за сподіванням і другим значенням знаходимо перше.",
+          "en": "Reverse: x1 = ({result_value} − {x2}·{p2}) / {p1} = {x1} — from the expectation and the second value we recover the first."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.variance_two_point",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Дисперсия двузначной величины: D(X) = (x1 − x2)² · p1 · p2", "uk": "Дисперсія двозначної величини: D(X) = (x1 − x2)² · p1 · p2", "en": "Variance of a two-point variable: D(X) = (x1 − x2)² · p1 · p2" },
+      "short": {
+        "ru": "Для случайной величины с двумя значениями x1, x2 (p1 + p2 = 1) дисперсия равна квадрату разности значений, умноженному на произведение вероятностей.",
+        "uk": "Для випадкової величини з двома значеннями x1, x2 (p1 + p2 = 1) дисперсія дорівнює квадрату різниці значень, помноженому на добуток ймовірностей.",
+        "en": "For a random variable with two values x1 and x2 (p1 + p2 = 1), the variance is the squared gap times the product of the probabilities."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: D(X) = ({x1} − {x2})² · {p1} · {p2} = {result_value}.",
+          "uk": "Підставляємо x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: D(X) = ({x1} − {x2})² · {p1} · {p2} = {result_value}.",
+          "en": "Substitute x1 = {x1}, p1 = {p1}, x2 = {x2}, p2 = {p2}: D(X) = ({x1} − {x2})² · {p1} · {p2} = {result_value}."
+        },
+        "why": {
+          "ru": "Дисперсия — это D(X) = E(X²) − (E X)². Для двух значений x1 и x2 с вероятностями p1 и p2 алгебраически упрощается до D(X) = (x1 − x2)²·p1·p2: она растёт и с расстоянием между значениями, и с вероятностью «разброса» p1·p2.",
+          "uk": "Дисперсія — це D(X) = E(X²) − (E X)². Для двох значень x1 і x2 з ймовірностями p1 і p2 алгебраїчно спрощується до D(X) = (x1 − x2)²·p1·p2: вона зростає і з відстанню між значеннями, і з ймовірністю «розкиду» p1·p2.",
+          "en": "Variance is D(X) = E(X²) − (E X)². For two values x1 and x2 with probabilities p1 and p2 it simplifies to D(X) = (x1 − x2)²·p1·p2: it grows both with the gap between values and with the spread weight p1·p2."
+        },
+        "result": {
+          "ru": "D(X) = {result_value}.",
+          "uk": "D(X) = {result_value}.",
+          "en": "D(X) = {result_value}."
+        },
+        "formula": "D(X) = (x1 − x2)² · p1 · p2",
+        "substitution": "D(X) = ({x1} − {x2})² · {p1} · {p2}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Дисперсия отвечает на вопрос «насколько далеки значения от среднего». Её корень — среднее квадратическое отклонение σ — измеряется в тех же единицах, что и X.",
+          "uk": "Дисперсія відповідає на питання «наскільки далекі значення від середнього». Її корінь — середнє квадратичне відхилення σ — вимірюється в тих самих одиницях, що й X.",
+          "en": "Variance answers “how far the values are from the mean”. Its square root — the standard deviation σ — has the same units as X."
+        },
+        "micro_steps": [
+          { "ru": "Разность значений: x1 − x2 = {x1} − {x2}.", "uk": "Різниця значень: x1 − x2 = {x1} − {x2}.", "en": "Gap between the values: x1 − x2 = {x1} − {x2}." },
+          { "ru": "Квадрат разности умножаем на p1·p2 = {p1}·{p2}.", "uk": "Квадрат різниці множимо на p1·p2 = {p1}·{p2}.", "en": "Multiply the squared gap by p1·p2 = {p1}·{p2}." },
+          { "ru": "Получаем дисперсию D(X) = {result_value}.", "uk": "Одержуємо дисперсію D(X) = {result_value}.", "en": "We get the variance D(X) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Чем дальше значения друг от друга и чем ближе вероятности к 1/2, тем больше разброс и тем больше дисперсия.",
+          "uk": "Чим далі значення одне від одного й чим ближчі ймовірності до 1/2, тим більший розкид і тим більша дисперсія.",
+          "en": "The farther the values and the closer the probabilities to 1/2, the larger the spread and the variance."
+        },
+        "why": {
+          "ru": "Максимум p1·p2 достигается при p1 = p2 = 0.5 и равен 0.25; при p1 → 0 или p2 → 0 дисперсия стремится к нулю — величина перестаёт быть случайной.",
+          "uk": "Максимум p1·p2 досягається при p1 = p2 = 0.5 і дорівнює 0.25; при p1 → 0 або p2 → 0 дисперсія прямує до нуля — величина перестає бути випадковою.",
+          "en": "p1·p2 is maximized at p1 = p2 = 0.5 and equals 0.25; as p1 → 0 or p2 → 0 the variance tends to zero — the quantity stops being random."
+        },
+        "visual": {
+          "ru": "Столбики вероятностей над точками x1 и x2: их центр тяжести — E(X), а разброс вокруг него измеряется дисперсией {result_value}.",
+          "uk": "Стовпчики ймовірностей над точками x1 і x2: їхній центр ваги — E(X), а розкид навколо нього вимірюється дисперсією {result_value}.",
+          "en": "Probability bars above points x1 and x2: their centre of mass is E(X), and the spread around it is measured by variance {result_value}."
+        },
+        "dimension": {
+          "ru": "Размерность дисперсии — квадрат размерности X; вероятности безразмерны. Корень из дисперсии σ снова имеет размерность X.",
+          "uk": "Розмірність дисперсії — квадрат розмірності X; ймовірності безрозмірні. Корінь із дисперсії σ знову має розмірність X.",
+          "en": "Variance has the dimension of X squared; probabilities are dimensionless. The root σ returns to the dimension of X."
+        },
+        "reverse": {
+          "ru": "Обратно: p1 = D / ((x1 − x2)²·p2) = {result_value} / (({x1} − {x2})²·{p2}) = {p1}.",
+          "uk": "Обернено: p1 = D / ((x1 − x2)²·p2) = {result_value} / (({x1} − {x2})²·{p2}) = {p1}.",
+          "en": "Reverse: p1 = D / ((x1 − x2)²·p2) = {result_value} / (({x1} − {x2})²·{p2}) = {p1}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.binomial_probability",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Формула Бернулли: ровно k успехов в n испытаниях", "uk": "Формула Бернуллі: рівно k успіхів у n випробуваннях", "en": "Bernoulli formula: exactly k successes in n trials" },
+      "short": {
+        "ru": "Вероятность ровно k успехов в n независимых испытаниях: P = C(n, k)·p^k·(1 − p)^(n − k).",
+        "uk": "Ймовірність рівно k успіхів у n незалежних випробуваннях: P = C(n, k)·p^k·(1 − p)^(n − k).",
+        "en": "The probability of exactly k successes in n independent trials: P = C(n, k)·p^k·(1 − p)^(n − k)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n}, k = {k}, p = {p}: P = C({n}, {k})·{p}^{k}·(1 − {p})^({n} − {k}) = {result_value}.",
+          "uk": "Підставляємо n = {n}, k = {k}, p = {p}: P = C({n}, {k})·{p}^{k}·(1 − {p})^({n} − {k}) = {result_value}.",
+          "en": "Substitute n = {n}, k = {k}, p = {p}: P = C({n}, {k})·{p}^{k}·(1 − {p})^({n} − {k}) = {result_value}."
+        },
+        "why": {
+          "ru": "Одна конкретная расстановка k успехов и n − k неудач имеет вероятность p^k·(1 − p)^(n − k). Таких расстановок C(n, k): выбираем, на каких k местах стоят успехи. Перемножаем — получаем формулу Бернулли.",
+          "uk": "Одна конкретна розстановка k успіхів і n − k невдач має ймовірність p^k·(1 − p)^(n − k). Таких розстановок C(n, k): вибираємо, на яких k місцях стоять успіхи. Перемножуємо — одержуємо формулу Бернуллі.",
+          "en": "One specific pattern of k successes and n − k failures has probability p^k·(1 − p)^(n − k). There are C(n, k) such patterns: choose which k positions hold successes. Multiply — that is the Bernoulli formula."
+        },
+        "result": {
+          "ru": "P = {result_value}.",
+          "uk": "P = {result_value}.",
+          "en": "P = {result_value}."
+        },
+        "formula": "P = C(n, k) · p^k · (1 − p)^(n − k)",
+        "substitution": "P = C({n}, {k}) · {p}^{k} · (1 − {p})^({n} − {k})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Схема Бернулли описывает серии одинаковых независимых испытаний с двумя исходами: орёл/решка, попадание/промах, брак/годная деталь.",
+          "uk": "Схема Бернуллі описує серії однакових незалежних випробувань із двома наслідками: орел/решка, влучання/промах, брак/придатна деталь.",
+          "en": "The Bernoulli scheme describes series of identical independent trials with two outcomes: heads/tails, hit/miss, defective/good item."
+        },
+        "micro_steps": [
+          { "ru": "Число способов выбрать k мест для успехов: C({n}, {k}).", "uk": "Число способів вибрати k місць для успіхів: C({n}, {k}).", "en": "Ways to choose k positions for successes: C({n}, {k})." },
+          { "ru": "Вероятность одной расстановки: {p}^{k}·(1 − {p})^({n} − {k}).", "uk": "Ймовірність однієї розстановки: {p}^{k}·(1 − {p})^({n} − {k}).", "en": "Probability of one pattern: {p}^{k}·(1 − {p})^({n} − {k})." },
+          { "ru": "Перемножаем: {result_value}.", "uk": "Перемножуємо: {result_value}.", "en": "Multiply: {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Чтобы посчитать «ровно k из n», нужно учесть все возможные порядки успехов и неудач — за это отвечает число сочетаний C(n, k).",
+          "uk": "Щоб порахувати «рівно k з n», потрібно врахувати всі можливі порядки успіхів і невдач — за це відповідає число сполучень C(n, k).",
+          "en": "To count “exactly k out of n” we must account for every order of successes and failures — that is what C(n, k) does."
+        },
+        "why": {
+          "ru": "Сумма вероятностей по всем k от 0 до n равна (p + (1 − p))^n = 1 — биномиальное распределение нормировано.",
+          "uk": "Сума ймовірностей за всіма k від 0 до n дорівнює (p + (1 − p))^n = 1 — біноміальний розподіл нормований.",
+          "en": "The sum of probabilities over k from 0 to n equals (p + (1 − p))^n = 1 — the binomial distribution is normalized."
+        },
+        "visual": {
+          "ru": "Столбики биномиальной диаграммы: на 0..n по горизонтали высота столбика k — вероятность ровно k успехов; максимум около n·p.",
+          "uk": "Стовпчики біноміальної діаграми: по горизонталі 0..n, висота стовпчика k — ймовірність рівно k успіхів; максимум близько n·p.",
+          "en": "Binomial bar chart: 0..n along the axis, bar k is the probability of exactly k successes; the peak sits near n·p."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны: n, k — целые счётчики, p — вероятность, результат — вероятность от 0 до 1.",
+          "uk": "Усі величини безрозмірні: n, k — цілі лічильники, p — ймовірність, результат — ймовірність від 0 до 1.",
+          "en": "All quantities are dimensionless: n and k are integer counts, p is a probability, the result is a probability in [0, 1]."
+        },
+        "reverse": {
+          "ru": "Проверка: сумма всех вероятностей k = 0..{n} равна 1, а среднее число успехов n·p = {n}·{p} = {result_value}·{n} / {k}.",
+          "uk": "Перевірка: сума всіх ймовірностей k = 0..{n} дорівнює 1, а середнє число успіхів n·p = {n}·{p} = {result_value}·{n} / {k}.",
+          "en": "Check: all probabilities for k = 0..{n} sum to 1, and the mean number of successes is n·p = {n}·{p} = {result_value}·{n} / {k}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.binomial_mean",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Математическое ожидание биномиального распределения: n·p", "uk": "Математичне сподівання біноміального розподілу: n·p", "en": "Mean of the binomial distribution: n·p" },
+      "short": {
+        "ru": "Среднее число успехов в n испытаниях схемы Бернулли равно n·p: каждый опыт добавляет в среднем p успехов.",
+        "uk": "Середнє число успіхів у n випробуваннях схеми Бернуллі дорівнює n·p: кожен дослід додає в середньому p успіхів.",
+        "en": "The mean number of successes in n Bernoulli trials is n·p: each trial adds p successes on average."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n}, p = {p}: E(X) = {n}·{p} = {result_value}.",
+          "uk": "Підставляємо n = {n}, p = {p}: E(X) = {n}·{p} = {result_value}.",
+          "en": "Substitute n = {n}, p = {p}: E(X) = {n}·{p} = {result_value}."
+        },
+        "why": {
+          "ru": "Число успехов X — сумма n независимых одинаковых случайных величин «успех/неуспех» с ожиданием p каждая. Ожидание суммы равно сумме ожиданий: E(X) = n·p.",
+          "uk": "Число успіхів X — сума n незалежних однакових випадкових величин «успіх/невдача» зі сподіванням p кожна. Сподівання суми дорівнює сумі сподівань: E(X) = n·p.",
+          "en": "The number of successes X is the sum of n independent identical success/failure variables, each with mean p. The mean of a sum is the sum of means: E(X) = n·p."
+        },
+        "result": {
+          "ru": "E(X) = {result_value}.",
+          "uk": "E(X) = {result_value}.",
+          "en": "E(X) = {result_value}."
+        },
+        "formula": "E(X) = n · p",
+        "substitution": "E(X) = {n} · {p}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Если в лотерее один билет выигрывает с вероятностью 0.1, то из 10 билетов в среднем выигрывают 1 — это и есть E(X) = n·p.",
+          "uk": "Якщо в лотереї один білет виграє з ймовірністю 0.1, то з 10 білетів у середньому виграють 1 — це і є E(X) = n·p.",
+          "en": "If one ticket wins with probability 0.1, then 10 tickets win 1 on average — that is E(X) = n·p."
+        },
+        "micro_steps": [
+          { "ru": "Один опыт даёт в среднем p = {p} успехов.", "uk": "Один дослід дає в середньому p = {p} успіхів.", "en": "One trial yields p = {p} successes on average." },
+          { "ru": "n = {n} независимых опытов дают в сумме n·p.", "uk": "n = {n} незалежних дослідів дають у сумі n·p.", "en": "n = {n} independent trials yield n·p in total." },
+          { "ru": "E(X) = {n}·{p} = {result_value}.", "uk": "E(X) = {n}·{p} = {result_value}.", "en": "E(X) = {n}·{p} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Ожидание растёт линейно с числом испытаний: вдвое больше опытов — вдвое больше ожидаемых успехов.",
+          "uk": "Сподівання зростає лінійно з числом випробувань: удвічі більше дослідів — удвічі більше очікуваних успіхів.",
+          "en": "The mean grows linearly with the number of trials: twice the trials, twice the expected successes."
+        },
+        "why": {
+          "ru": "Это частный случай линейности ожидания, поэтому формула не требует перебора всех k и работает для любого n.",
+          "uk": "Це окремий випадок лінійності сподівання, тому формула не потребує перебору всіх k і працює для будь-якого n.",
+          "en": "This is a case of linearity of expectation, so the formula needs no sum over k and works for any n."
+        },
+        "visual": {
+          "ru": "Прямая линия зависимости E(X) от n с угловым коэффициентом p: при n = {n} высота точки равна {result_value}.",
+          "uk": "Пряма лінія залежності E(X) від n з кутовим коефіцієнтом p: при n = {n} висота точки дорівнює {result_value}.",
+          "en": "A line of E(X) versus n with slope p: at n = {n} the point has height {result_value}."
+        },
+        "dimension": {
+          "ru": "Величины безразмерны: n — число испытаний, p — вероятность, E(X) — среднее число успехов.",
+          "uk": "Величини безрозмірні: n — число випробувань, p — ймовірність, E(X) — середнє число успіхів.",
+          "en": "All quantities are dimensionless: n is a trial count, p a probability, E(X) the mean number of successes."
+        },
+        "reverse": {
+          "ru": "Обратно: p = E / n = {result_value} / {n} = {p}; n = E / p = {result_value} / {p} = {n}.",
+          "uk": "Обернено: p = E / n = {result_value} / {n} = {p}; n = E / p = {result_value} / {p} = {n}.",
+          "en": "Reverse: p = E / n = {result_value} / {n} = {p}; n = E / p = {result_value} / {p} = {n}."
+        }
+      }
+    },
+    {
+      "key": "math.probability_combinatorics.binomial_variance",
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "title": { "ru": "Дисперсия биномиального распределения: n·p·(1 − p)", "uk": "Дисперсія біноміального розподілу: n·p·(1 − p)", "en": "Variance of the binomial distribution: n·p·(1 − p)" },
+      "short": {
+        "ru": "Дисперсия числа успехов в n испытаниях схемы Бернулли равна n·p·(1 − p).",
+        "uk": "Дисперсія числа успіхів у n випробуваннях схеми Бернуллі дорівнює n·p·(1 − p).",
+        "en": "The variance of the number of successes in n Bernoulli trials is n·p·(1 − p)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем n = {n}, p = {p}: D(X) = {n}·{p}·(1 − {p}) = {result_value}.",
+          "uk": "Підставляємо n = {n}, p = {p}: D(X) = {n}·{p}·(1 − {p}) = {result_value}.",
+          "en": "Substitute n = {n}, p = {p}: D(X) = {n}·{p}·(1 − {p}) = {result_value}."
+        },
+        "why": {
+          "ru": "Дисперсия одного испытания «успех/неуспех» равна p·(1 − p). Дисперсии n независимых испытаний складываются, поэтому D(X) = n·p·(1 − p).",
+          "uk": "Дисперсія одного випробування «успіх/невдача» дорівнює p·(1 − p). Дисперсії n незалежних випробувань додаються, тому D(X) = n·p·(1 − p).",
+          "en": "The variance of one success/failure trial is p·(1 − p). Variances of n independent trials add up, so D(X) = n·p·(1 − p)."
+        },
+        "result": {
+          "ru": "D(X) = {result_value}.",
+          "uk": "D(X) = {result_value}.",
+          "en": "D(X) = {result_value}."
+        },
+        "formula": "D(X) = n · p · (1 − p)",
+        "substitution": "D(X) = {n} · {p} · (1 − {p})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Дисперсия максимальна при p = 0.5 и равна n/4; при p, близких к 0 или 1, исход испытания почти предсказуем, и дисперсия мала.",
+          "uk": "Дисперсія максимальна при p = 0.5 і дорівнює n/4; при p, близьких до 0 або 1, наслідок випробування майже передбачуваний, і дисперсія мала.",
+          "en": "The variance is maximal at p = 0.5 and equals n/4; when p is near 0 or 1 the trial is almost predictable and the variance is small."
+        },
+        "micro_steps": [
+          { "ru": "Дисперсия одного испытания: p·(1 − p) = {p}·(1 − {p}).", "uk": "Дисперсія одного випробування: p·(1 − p) = {p}·(1 − {p}).", "en": "Variance of one trial: p·(1 − p) = {p}·(1 − {p})." },
+          { "ru": "Умножаем на число независимых испытаний: n = {n}.", "uk": "Множимо на число незалежних випробувань: n = {n}.", "en": "Multiply by the number of independent trials: n = {n}." },
+          { "ru": "D(X) = {n}·{p}·(1 − {p}) = {result_value}.", "uk": "D(X) = {n}·{p}·(1 − {p}) = {result_value}.", "en": "D(X) = {n}·{p}·(1 − {p}) = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Это квадрат типичного отклонения числа успехов от среднего: σ = √(n·p·(1 − p)).",
+          "uk": "Це квадрат типового відхилення числа успіхів від середнього: σ = √(n·p·(1 − p)).",
+          "en": "This is the squared typical deviation of the success count from its mean: σ = √(n·p·(1 − p))."
+        },
+        "why": {
+          "ru": "Дисперсия биномиального распределения — сумма дисперсий n одинаковых бернуллиевских величин, и формула совпадает с дисперсией двузначной величины при p1 = p2 = p.",
+          "uk": "Дисперсія біноміального розподілу — сума дисперсій n однакових бернуллівських величин, і формула збігається з дисперсією двозначної величини при p1 = p2 = p.",
+          "en": "Binomial variance is the sum of variances of n identical Bernoulli variables, and the formula matches the two-point variance at p1 = p2 = p."
+        },
+        "visual": {
+          "ru": "Парабола p·(1 − p) с вершиной в 0.5: она показывает, как ширина биномиальной диаграммы зависит от p.",
+          "uk": "Парабола p·(1 − p) з вершиною в 0.5: вона показує, як ширина біноміальної діаграми залежить від p.",
+          "en": "The parabola p·(1 − p) peaking at 0.5 shows how the width of the binomial chart depends on p."
+        },
+        "dimension": {
+          "ru": "Величины безразмерны: n — счётчик, p — вероятность, дисперсия — средний квадрат отклонения числа успехов.",
+          "uk": "Величини безрозмірні: n — лічильник, p — ймовірність, дисперсія — середній квадрат відхилення числа успіхів.",
+          "en": "All quantities are dimensionless: n is a count, p a probability, the variance is the mean squared deviation of the success count."
+        },
+        "reverse": {
+          "ru": "Обратно: n = D / (p·(1 − p)) = {result_value} / ({p}·(1 − {p})) = {n} — по дисперсии и p находим число испытаний.",
+          "uk": "Обернено: n = D / (p·(1 − p)) = {result_value} / ({p}·(1 − {p})) = {n} — за дисперсією і p знаходимо число випробувань.",
+          "en": "Reverse: n = D / (p·(1 − p)) = {result_value} / ({p}·(1 − {p})) = {n} — from the variance and p we recover the trial count."
+        }
+      }
+    }
+  ]
+}

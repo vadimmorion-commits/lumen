@@ -1,0 +1,340 @@
+{
+  "package_id": "mathematics.linear_algebra.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "linear_algebra",
+  "source": "LUMEN problem corpus, mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.linalg.det2.1",
+      "title": { "ru": "Определитель матрицы 2×2", "uk": "Визначник матриці 2×2", "en": "Determinant of a 2×2 matrix" },
+      "statement": {
+        "ru": "Найдите определитель матрицы [[a11, a12], [a21, a22]] при a11 = 3, a12 = 1, a21 = 2, a22 = 5.",
+        "uk": "Знайдіть визначник матриці [[a11, a12], [a21, a22]] при a11 = 3, a12 = 1, a21 = 2, a22 = 5.",
+        "en": "Find the determinant of [[a11, a12], [a21, a22]] with a11 = 3, a12 = 1, a21 = 2, a22 = 5."
+      },
+      "model": {
+        "problem_id": "problem-linalg-det2-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 3 },
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "a21", "value": 2 },
+          { "symbol": "a22", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "parameters": [
+        { "symbol": "a11", "label": { "ru": "Элемент a11", "uk": "Елемент a11", "en": "Entry a11" }, "min": "1", "max": "5", "step": "1" },
+        { "symbol": "a22", "label": { "ru": "Элемент a22", "uk": "Елемент a22", "en": "Entry a22" }, "min": "1", "max": "5", "step": "1" }
+      ],
+      "expected_answer": { "det": "13" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "determinant"]
+    },
+    {
+      "id": "problem.linalg.det3.1",
+      "title": { "ru": "Определитель матрицы 3×3", "uk": "Визначник матриці 3×3", "en": "Determinant of a 3×3 matrix" },
+      "statement": {
+        "ru": "Найдите определитель матрицы [[3, 1, 2], [1, 4, 1], [2, 1, 5]] разложением по первой строке.",
+        "uk": "Знайдіть визначник матриці [[3, 1, 2], [1, 4, 1], [2, 1, 5]] розкладом за першим рядком.",
+        "en": "Find the determinant of [[3, 1, 2], [1, 4, 1], [2, 1, 5]] by expansion along the first row."
+      },
+      "model": {
+        "problem_id": "problem-linalg-det3-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a11", "value": 3 },
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "a13", "value": 2 },
+          { "symbol": "a21", "value": 1 },
+          { "symbol": "a22", "value": 4 },
+          { "symbol": "a23", "value": 1 },
+          { "symbol": "a31", "value": 2 },
+          { "symbol": "a32", "value": 1 },
+          { "symbol": "a33", "value": 5 }
+        ],
+        "unknowns": [{ "symbol": "det" }],
+        "equations": [],
+        "requested_outputs": ["det"]
+      },
+      "parameters": [
+        { "symbol": "a11", "label": { "ru": "Элемент a11", "uk": "Елемент a11", "en": "Entry a11" }, "min": "3", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "det": "40" },
+      "difficulty": 2,
+      "tags": ["linear_algebra", "determinant", "expansion"]
+    },
+    {
+      "id": "problem.linalg.inverse2_11.1",
+      "title": { "ru": "Элемент обратной матрицы 2×2", "uk": "Елемент оберненої матриці 2×2", "en": "Entry of an inverse 2×2 matrix" },
+      "statement": {
+        "ru": "Для матрицы 2×2 с определителем det = 13 и элементом a22 = 5 найдите элемент inv11 обратной матрицы.",
+        "uk": "Для матриці 2×2 з визначником det = 13 і елементом a22 = 5 знайдіть елемент inv11 оберненої матриці.",
+        "en": "For a 2×2 matrix with det = 13 and a22 = 5, find the entry inv11 of the inverse."
+      },
+      "model": {
+        "problem_id": "problem-linalg-inverse2-11-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a22", "value": 5 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv11" }],
+        "equations": [],
+        "requested_outputs": ["inv11"]
+      },
+      "parameters": [
+        { "symbol": "a22", "label": { "ru": "Элемент a22", "uk": "Елемент a22", "en": "Entry a22" }, "min": "2", "max": "6", "step": "1" }
+      ],
+      "expected_answer": { "inv11": "5/13" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "inverse_matrix"]
+    },
+    {
+      "id": "problem.linalg.inverse2_12.1",
+      "title": { "ru": "Элемент обратной матрицы 2×2 (вне диагонали)", "uk": "Елемент оберненої матриці 2×2 (поза діагоналлю)", "en": "Off-diagonal entry of an inverse 2×2 matrix" },
+      "statement": {
+        "ru": "Для матрицы 2×2 с определителем det = 13 и элементом a12 = 1 найдите элемент inv12 обратной матрицы.",
+        "uk": "Для матриці 2×2 з визначником det = 13 і елементом a12 = 1 знайдіть елемент inv12 оберненої матриці.",
+        "en": "For a 2×2 matrix with det = 13 and a12 = 1, find the entry inv12 of the inverse."
+      },
+      "model": {
+        "problem_id": "problem-linalg-inverse2-12-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a12", "value": 1 },
+          { "symbol": "det", "value": 13 }
+        ],
+        "unknowns": [{ "symbol": "inv12" }],
+        "equations": [],
+        "requested_outputs": ["inv12"]
+      },
+      "parameters": [
+        { "symbol": "a12", "label": { "ru": "Элемент a12", "uk": "Елемент a12", "en": "Entry a12" }, "min": "1", "max": "3", "step": "1" }
+      ],
+      "expected_answer": { "inv12": "-1/13" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "inverse_matrix"]
+    },
+    {
+      "id": "problem.linalg.eigen_larger.1",
+      "title": { "ru": "Собственное значение матрицы 2×2", "uk": "Власне значення матриці 2×2", "en": "Eigenvalue of a 2×2 matrix" },
+      "statement": {
+        "ru": "Найдите большее собственное значение матрицы 2×2 со следом tr = 7 и определителем det = 10.",
+        "uk": "Знайдіть більше власне значення матриці 2×2 зі слідом tr = 7 і визначником det = 10.",
+        "en": "Find the larger eigenvalue of a 2×2 matrix with trace tr = 7 and determinant det = 10."
+      },
+      "model": {
+        "problem_id": "problem-linalg-eigen-larger-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "trace", "value": 7 },
+          { "symbol": "det", "value": 10 },
+          { "symbol": "branch", "value": 1 }
+        ],
+        "unknowns": [{ "symbol": "lambda" }],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        { "symbol": "trace", "label": { "ru": "След матрицы tr", "uk": "Слід матриці tr", "en": "Trace tr" }, "min": "7", "max": "9", "step": "1" }
+      ],
+      "expected_answer": { "lambda": "5" },
+      "difficulty": 2,
+      "tags": ["linear_algebra", "eigenvalues"]
+    },
+    {
+      "id": "problem.linalg.eigen_smaller.1",
+      "title": { "ru": "Меньшее собственное значение матрицы 2×2", "uk": "Менше власне значення матриці 2×2", "en": "Smaller eigenvalue of a 2×2 matrix" },
+      "statement": {
+        "ru": "Найдите меньшее собственное значение матрицы 2×2 со следом tr = 7 и определителем det = 10.",
+        "uk": "Знайдіть менше власне значення матриці 2×2 зі слідом tr = 7 і визначником det = 10.",
+        "en": "Find the smaller eigenvalue of a 2×2 matrix with trace tr = 7 and determinant det = 10."
+      },
+      "model": {
+        "problem_id": "problem-linalg-eigen-smaller-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "trace", "value": 7 },
+          { "symbol": "det", "value": 10 },
+          { "symbol": "branch", "value": -1 }
+        ],
+        "unknowns": [{ "symbol": "lambda" }],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        { "symbol": "trace", "label": { "ru": "След матрицы tr", "uk": "Слід матриці tr", "en": "Trace tr" }, "min": "7", "max": "9", "step": "1" }
+      ],
+      "expected_answer": { "lambda": "2" },
+      "difficulty": 2,
+      "tags": ["linear_algebra", "eigenvalues"]
+    },
+    {
+      "id": "problem.linalg.matmul_entry.1",
+      "title": { "ru": "Элемент произведения матриц", "uk": "Елемент добутку матриць", "en": "Entry of a matrix product" },
+      "statement": {
+        "ru": "Найдите элемент произведения матриц (строка (1, 2) на столбец (3, 4)).",
+        "uk": "Знайдіть елемент добутку матриць (рядок (1, 2) на стовпець (3, 4)).",
+        "en": "Find the entry of the matrix product (row (1, 2) times column (3, 4))."
+      },
+      "model": {
+        "problem_id": "problem-linalg-matmul-entry-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "a1", "value": 1 },
+          { "symbol": "a2", "value": 2 },
+          { "symbol": "b1", "value": 3 },
+          { "symbol": "b2", "value": 4 }
+        ],
+        "unknowns": [{ "symbol": "c_entry" }],
+        "equations": [],
+        "requested_outputs": ["c_entry"]
+      },
+      "parameters": [
+        { "symbol": "a1", "label": { "ru": "Элемент a1 строки", "uk": "Елемент a1 рядка", "en": "Row entry a1" }, "min": "1", "max": "4", "step": "1" },
+        { "symbol": "b2", "label": { "ru": "Элемент b2 столбца", "uk": "Елемент b2 стовпця", "en": "Column entry b2" }, "min": "1", "max": "4", "step": "1" }
+      ],
+      "expected_answer": { "c_entry": "11" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "matrix_multiplication"]
+    },
+    {
+      "id": "problem.linalg.cramer_x.1",
+      "title": { "ru": "Правило Крамера: x", "uk": "Правило Крамера: x", "en": "Cramer's rule: x" },
+      "statement": {
+        "ru": "По правилу Крамера найдите x системы, если главный определитель Δ = 10, а Δx = 20.",
+        "uk": "За правилом Крамера знайдіть x системи, якщо головний визначник Δ = 10, а Δx = 20.",
+        "en": "By Cramer's rule find x of the system if the main determinant Δ = 10 and Δx = 20."
+      },
+      "model": {
+        "problem_id": "problem-linalg-cramer-x-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_x", "value": 20 }
+        ],
+        "unknowns": [{ "symbol": "x" }],
+        "equations": [],
+        "requested_outputs": ["x"]
+      },
+      "parameters": [
+        { "symbol": "delta", "label": { "ru": "Определитель Δ", "uk": "Визначник Δ", "en": "Determinant Δ" }, "min": "2", "max": "10", "step": "1" }
+      ],
+      "expected_answer": { "x": "2" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "cramer"]
+    },
+    {
+      "id": "problem.linalg.cramer_y.1",
+      "title": { "ru": "Правило Крамера: y", "uk": "Правило Крамера: y", "en": "Cramer's rule: y" },
+      "statement": {
+        "ru": "По правилу Крамера найдите y системы, если главный определитель Δ = 10, а Δy = 30.",
+        "uk": "За правилом Крамера знайдіть y системи, якщо головний визначник Δ = 10, а Δy = 30.",
+        "en": "By Cramer's rule find y of the system if the main determinant Δ = 10 and Δy = 30."
+      },
+      "model": {
+        "problem_id": "problem-linalg-cramer-y-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_y", "value": 30 }
+        ],
+        "unknowns": [{ "symbol": "y" }],
+        "equations": [],
+        "requested_outputs": ["y"]
+      },
+      "parameters": [
+        { "symbol": "delta_y", "label": { "ru": "Определитель Δy", "uk": "Визначник Δy", "en": "Determinant Δy" }, "min": "3", "max": "30", "step": "3" }
+      ],
+      "expected_answer": { "y": "3" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "cramer"]
+    },
+    {
+      "id": "problem.linalg.cramer_z.1",
+      "title": { "ru": "Правило Крамера: z", "uk": "Правило Крамера: z", "en": "Cramer's rule: z" },
+      "statement": {
+        "ru": "По правилу Крамера найдите z системы, если главный определитель Δ = 10, а Δz = 40.",
+        "uk": "За правилом Крамера знайдіть z системи, якщо головний визначник Δ = 10, а Δz = 40.",
+        "en": "By Cramer's rule find z of the system if the main determinant Δ = 10 and Δz = 40."
+      },
+      "model": {
+        "problem_id": "problem-linalg-cramer-z-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          { "symbol": "delta", "value": 10 },
+          { "symbol": "delta_z", "value": 40 }
+        ],
+        "unknowns": [{ "symbol": "z" }],
+        "equations": [],
+        "requested_outputs": ["z"]
+      },
+      "parameters": [
+        { "symbol": "delta_z", "label": { "ru": "Определитель Δz", "uk": "Визначник Δz", "en": "Determinant Δz" }, "min": "4", "max": "40", "step": "4" }
+      ],
+      "expected_answer": { "z": "4" },
+      "difficulty": 1,
+      "tags": ["linear_algebra", "cramer"]
+    },
+    {
+      "id": "problem.linalg.system_3x3.1",
+      "title": { "ru": "Система линейных уравнений 3×3", "uk": "Система лінійних рівнянь 3×3", "en": "3×3 system of linear equations" },
+      "statement": {
+        "ru": "Решите систему уравнений: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.",
+        "uk": "Розв'яжіть систему рівнянь: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.",
+        "en": "Solve the system: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2."
+      },
+      "model": {
+        "problem_id": "problem-linalg-system-3x3-1",
+        "domain": "mathematics",
+        "topic": "linear_algebra",
+        "level": "university",
+        "language": "ru",
+        "knowns": [],
+        "unknowns": [{ "symbol": "x" }, { "symbol": "y" }, { "symbol": "z" }],
+        "equations": ["x + y + z = 6", "2*x - y + z = 3", "x + 2*y - z = 2"],
+        "requested_outputs": ["x", "y", "z"]
+      },
+      "parameters": [],
+      "expected_answer": { "x": "1", "y": "2", "z": "3" },
+      "difficulty": 2,
+      "tags": ["linear_algebra", "linear_system"]
+    }
+  ]
+}

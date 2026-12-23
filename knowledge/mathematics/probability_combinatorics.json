@@ -1,0 +1,520 @@
+{
+  "package_id": "mathematics.probability_combinatorics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "probability_combinatorics",
+  "source": "LUMEN mathematics wave 15",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.probability_combinatorics.permutations",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Число перестановок из n элементов",
+      "description": "Все n различных элементов можно упорядочить n! способами: P(n) = n!.",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Число различных элементов n", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "perm", "type": "scalar", "description": "Число перестановок P(n) = n!" }
+      ],
+      "expression": "perm = fact(n)",
+      "preconditions": [],
+      "constraints": ["n >= 0", "n <= 12"],
+      "inverse_forms": [],
+      "verification": ["dimension_check", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.permutations",
+      "explanation_data": { "rule": "perm = fact(n)" },
+      "golden_examples": [
+        { "name": "n = 5", "inputs": { "n": 5 }, "expected": { "perm": 120 } },
+        { "name": "n = 0", "inputs": { "n": 0 }, "expected": { "perm": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.arrangements",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Число размещений из n по k",
+      "description": "Размещения — упорядоченные выборки k элементов из n: A(n, k) = n! / (n − k)!.",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Общее число элементов n", "invertible": false },
+        { "symbol": "k", "type": "scalar", "description": "Число выбираемых элементов k", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "arr", "type": "scalar", "description": "Число размещений A(n, k)" }
+      ],
+      "expression": "arr = fact(n) / fact(n - k)",
+      "preconditions": [],
+      "constraints": ["n >= 0", "k >= 0", "k <= n", "n <= 12"],
+      "inverse_forms": [],
+      "verification": ["dimension_check", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.arrangements",
+      "explanation_data": { "rule": "arr = fact(n) / fact(n - k)" },
+      "golden_examples": [
+        { "name": "n = 5, k = 2", "inputs": { "n": 5, "k": 2 }, "expected": { "arr": 20 } },
+        { "name": "n = 6, k = 3", "inputs": { "n": 6, "k": 3 }, "expected": { "arr": 120 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.combinations",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Число сочетаний из n по k",
+      "description": "Сочетания — неупорядоченные выборки k элементов из n: C(n, k) = n! / (k! · (n − k)!).",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Общее число элементов n", "invertible": false },
+        { "symbol": "k", "type": "scalar", "description": "Число выбираемых элементов k", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "comb", "type": "scalar", "description": "Число сочетаний C(n, k)" }
+      ],
+      "expression": "comb = fact(n) / (fact(k) * fact(n - k))",
+      "preconditions": [],
+      "constraints": ["n >= 0", "k >= 0", "k <= n", "n <= 15"],
+      "inverse_forms": [],
+      "verification": ["dimension_check", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.combinations",
+      "explanation_data": { "rule": "comb = fact(n) / (fact(k) * fact(n - k))" },
+      "golden_examples": [
+        { "name": "n = 10, k = 3", "inputs": { "n": 10, "k": 3 }, "expected": { "comb": 120 } },
+        { "name": "n = 5, k = 2", "inputs": { "n": 5, "k": 2 }, "expected": { "comb": 10 } },
+        { "name": "n = 6, k = 6", "inputs": { "n": 6, "k": 6 }, "expected": { "comb": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.classical_probability",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Классическая вероятность",
+      "description": "Вероятность события равна отношению числа благоприятных исходов к общему числу равновозможных исходов: P = favorable / total.",
+      "inputs": [
+        { "symbol": "favorable", "type": "scalar", "description": "Число благоприятных исходов" },
+        { "symbol": "total", "type": "scalar", "description": "Общее число равновозможных исходов" }
+      ],
+      "outputs": [
+        { "symbol": "prob", "type": "scalar", "description": "Вероятность события P" }
+      ],
+      "expression": "prob = favorable / total",
+      "preconditions": [],
+      "constraints": ["total > 0", "favorable >= 0", "favorable <= total"],
+      "inverse_forms": [
+        "favorable = prob * total",
+        "total = favorable / prob"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.classical_probability",
+      "explanation_data": { "rule": "prob = favorable / total" },
+      "golden_examples": [
+        { "name": "favorable = 3, total = 10", "inputs": { "favorable": 3, "total": 10 }, "expected": { "prob": 0.3 } },
+        { "name": "favorable = 1, total = 8", "inputs": { "favorable": 1, "total": 8 }, "expected": { "prob": 0.125 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.complement_probability",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Вероятность противоположного события",
+      "description": "Событие A и противоположное ему event несовместны и в сумме дают достоверное событие: P(не A) = 1 − p.",
+      "inputs": [
+        { "symbol": "p", "type": "scalar", "description": "Вероятность события A" }
+      ],
+      "outputs": [
+        { "symbol": "p_not", "type": "scalar", "description": "Вероятность противоположного события" }
+      ],
+      "expression": "p_not = 1 - p",
+      "preconditions": [],
+      "constraints": ["p >= 0", "p <= 1"],
+      "inverse_forms": [
+        "p = 1 - p_not"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.complement_probability",
+      "explanation_data": { "rule": "p_not = 1 - p" },
+      "golden_examples": [
+        { "name": "p = 0.3", "inputs": { "p": 0.3 }, "expected": { "p_not": 0.7 } },
+        { "name": "p = 0.25", "inputs": { "p": 0.25 }, "expected": { "p_not": 0.75 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.independent_both",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Вероятность двух независимых событий вместе",
+      "description": "Для независимых событий вероятность их совместного наступления равна произведению вероятностей: P(A и B) = p1 · p2.",
+      "inputs": [
+        { "symbol": "p1", "type": "scalar", "description": "Вероятность события A" },
+        { "symbol": "p2", "type": "scalar", "description": "Вероятность события B" }
+      ],
+      "outputs": [
+        { "symbol": "p_both", "type": "scalar", "description": "Вероятность наступления обоих событий" }
+      ],
+      "expression": "p_both = p1 * p2",
+      "preconditions": [],
+      "constraints": ["p1 > 0", "p1 <= 1", "p2 > 0", "p2 <= 1"],
+      "inverse_forms": [
+        "p1 = p_both / p2",
+        "p2 = p_both / p1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.independent_both",
+      "explanation_data": { "rule": "p_both = p1 * p2" },
+      "golden_examples": [
+        { "name": "p1 = 0.5, p2 = 0.4", "inputs": { "p1": 0.5, "p2": 0.4 }, "expected": { "p_both": 0.2 } },
+        { "name": "p1 = 0.3, p2 = 0.5", "inputs": { "p1": 0.3, "p2": 0.5 }, "expected": { "p_both": 0.15 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.independent_either",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Вероятность хотя бы одного из двух независимых событий",
+      "description": "По формуле сложения с вычитанием пересечения: P(A или B) = p1 + p2 − p1·p2.",
+      "inputs": [
+        { "symbol": "p1", "type": "scalar", "description": "Вероятность события A" },
+        { "symbol": "p2", "type": "scalar", "description": "Вероятность события B" }
+      ],
+      "outputs": [
+        { "symbol": "p_either", "type": "scalar", "description": "Вероятность наступления хотя бы одного события" }
+      ],
+      "expression": "p_either = p1 + p2 - p1 * p2",
+      "preconditions": [],
+      "constraints": ["p1 > 0", "p1 < 1", "p2 > 0", "p2 < 1"],
+      "inverse_forms": [
+        "p1 = (p_either - p2) / (1 - p2)",
+        "p2 = (p_either - p1) / (1 - p1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.independent_either",
+      "explanation_data": { "rule": "p_either = p1 + p2 - p1 * p2" },
+      "golden_examples": [
+        { "name": "p1 = 0.5, p2 = 0.5", "inputs": { "p1": 0.5, "p2": 0.5 }, "expected": { "p_either": 0.75 } },
+        { "name": "p1 = 0.2, p2 = 0.3", "inputs": { "p1": 0.2, "p2": 0.3 }, "expected": { "p_either": 0.44 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.at_least_one",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Вероятность хотя бы одного успеха за n испытаний",
+      "description": "Если в каждом из n независимых испытаний событие наступает с вероятностью p, то вероятность хотя бы одного наступления: P = 1 − (1 − p)^n.",
+      "inputs": [
+        { "symbol": "p", "type": "scalar", "description": "Вероятность события в одном испытании" },
+        { "symbol": "n", "type": "scalar", "description": "Число независимых испытаний" }
+      ],
+      "outputs": [
+        { "symbol": "p_one", "type": "scalar", "description": "Вероятность хотя бы одного наступления" }
+      ],
+      "expression": "p_one = 1 - (1 - p) ^ n",
+      "preconditions": [],
+      "constraints": ["p > 0", "p < 1", "n > 0"],
+      "inverse_forms": [
+        "p = 1 - (1 - p_one) ^ (1 / n)",
+        "n = ln(1 - p_one) / ln(1 - p)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.at_least_one",
+      "explanation_data": { "rule": "p_one = 1 - (1 - p) ^ n" },
+      "golden_examples": [
+        { "name": "p = 0.1, n = 2", "inputs": { "p": 0.1, "n": 2 }, "expected": { "p_one": 0.19 } },
+        { "name": "p = 0.2, n = 3", "inputs": { "p": 0.2, "n": 3 }, "expected": { "p_one": 0.488 } },
+        { "name": "p = 0.5, n = 1", "inputs": { "p": 0.5, "n": 1 }, "expected": { "p_one": 0.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.conditional_probability",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Условная вероятность",
+      "description": "Вероятность события A при условии, что произошло B: P(A|B) = P(A и B) / P(B).",
+      "inputs": [
+        { "symbol": "p_ab", "type": "scalar", "description": "Вероятность совместного наступления A и B" },
+        { "symbol": "p_b", "type": "scalar", "description": "Вероятность события B" }
+      ],
+      "outputs": [
+        { "symbol": "p_a_given_b", "type": "scalar", "description": "Условная вероятность P(A|B)" }
+      ],
+      "expression": "p_a_given_b = p_ab / p_b",
+      "preconditions": [],
+      "constraints": ["p_b > 0", "p_ab >= 0", "p_ab <= p_b"],
+      "inverse_forms": [
+        "p_ab = p_a_given_b * p_b",
+        "p_b = p_ab / p_a_given_b"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.conditional_probability",
+      "explanation_data": { "rule": "p_a_given_b = p_ab / p_b" },
+      "golden_examples": [
+        { "name": "p_ab = 0.2, p_b = 0.5", "inputs": { "p_ab": 0.2, "p_b": 0.5 }, "expected": { "p_a_given_b": 0.4 } },
+        { "name": "p_ab = 0.15, p_b = 0.6", "inputs": { "p_ab": 0.15, "p_b": 0.6 }, "expected": { "p_a_given_b": 0.25 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.total_probability",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Формула полной вероятности (две гипотезы)",
+      "description": "Если гипотезы H1 и H2 несовместны и P(H1) + P(H2) = 1, то P(A) = p1·q1 + p2·q2, где q1, q2 — условные вероятности события A.",
+      "inputs": [
+        { "symbol": "p1", "type": "scalar", "description": "Вероятность гипотезы H1" },
+        { "symbol": "q1", "type": "scalar", "description": "Условная вероятность A при H1" },
+        { "symbol": "p2", "type": "scalar", "description": "Вероятность гипотезы H2" },
+        { "symbol": "q2", "type": "scalar", "description": "Условная вероятность A при H2" }
+      ],
+      "outputs": [
+        { "symbol": "p_total", "type": "scalar", "description": "Полная вероятность события A" }
+      ],
+      "expression": "p_total = p1 * q1 + p2 * q2",
+      "preconditions": [],
+      "constraints": ["p1 > 0", "p2 > 0", "p1 < 1", "p2 < 1", "q1 > 0", "q2 > 0", "q1 <= 1", "q2 <= 1"],
+      "inverse_forms": [
+        "q1 = (p_total - p2 * q2) / p1",
+        "q2 = (p_total - p1 * q1) / p2",
+        "p1 = (p_total - p2 * q2) / q1",
+        "p2 = (p_total - p1 * q1) / q2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.total_probability",
+      "explanation_data": { "rule": "p_total = p1 * q1 + p2 * q2" },
+      "golden_examples": [
+        { "name": "p1 = 0.4, q1 = 0.5, p2 = 0.6, q2 = 0.2", "inputs": { "p1": 0.4, "q1": 0.5, "p2": 0.6, "q2": 0.2 }, "expected": { "p_total": 0.32 } },
+        { "name": "p1 = 0.5, q1 = 0.1, p2 = 0.5, q2 = 0.3", "inputs": { "p1": 0.5, "q1": 0.1, "p2": 0.5, "q2": 0.3 }, "expected": { "p_total": 0.2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.expectation_two",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Математическое ожидание двузначной случайной величины",
+      "description": "Если случайная величина принимает значения x1 и x2 с вероятностями p1 и p2, то E(X) = x1·p1 + x2·p2.",
+      "inputs": [
+        { "symbol": "x1", "type": "scalar", "description": "Первое значение случайной величины" },
+        { "symbol": "p1", "type": "scalar", "description": "Вероятность значения x1" },
+        { "symbol": "x2", "type": "scalar", "description": "Второе значение случайной величины" },
+        { "symbol": "p2", "type": "scalar", "description": "Вероятность значения x2" }
+      ],
+      "outputs": [
+        { "symbol": "mean", "type": "scalar", "description": "Математическое ожидание E(X)" }
+      ],
+      "expression": "mean = x1 * p1 + x2 * p2",
+      "preconditions": [],
+      "constraints": ["p1 > 0", "p2 > 0", "p1 <= 1", "p2 <= 1", "x1 != 0", "x2 != 0"],
+      "inverse_forms": [
+        "x1 = (mean - x2 * p2) / p1",
+        "x2 = (mean - x1 * p1) / p2",
+        "p1 = (mean - x2 * p2) / x1",
+        "p2 = (mean - x1 * p1) / x2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.expectation_two",
+      "explanation_data": { "rule": "mean = x1 * p1 + x2 * p2" },
+      "golden_examples": [
+        { "name": "x1 = 1, p1 = 0.5, x2 = 3, p2 = 0.5", "inputs": { "x1": 1, "p1": 0.5, "x2": 3, "p2": 0.5 }, "expected": { "mean": 2 } },
+        { "name": "x1 = 2, p1 = 0.3, x2 = 10, p2 = 0.7", "inputs": { "x1": 2, "p1": 0.3, "x2": 10, "p2": 0.7 }, "expected": { "mean": 7.6 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.variance_two_point",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Дисперсия двузначной случайной величины",
+      "description": "Если возможны только два значения x1 и x2 с вероятностями p1 и p2 (p1 + p2 = 1), то D(X) = (x1 − x2)^2 · p1 · p2.",
+      "inputs": [
+        { "symbol": "x1", "type": "scalar", "description": "Первое значение случайной величины", "invertible": false },
+        { "symbol": "p1", "type": "scalar", "description": "Вероятность значения x1" },
+        { "symbol": "x2", "type": "scalar", "description": "Второе значение случайной величины", "invertible": false },
+        { "symbol": "p2", "type": "scalar", "description": "Вероятность значения x2" }
+      ],
+      "outputs": [
+        { "symbol": "var", "type": "scalar", "description": "Дисперсия D(X)" }
+      ],
+      "expression": "var = (x1 - x2) ^ 2 * p1 * p2",
+      "preconditions": [],
+      "constraints": ["p1 > 0", "p2 > 0", "p1 <= 1", "p2 <= 1", "x1 != x2"],
+      "inverse_forms": [
+        "p1 = var / ((x1 - x2) ^ 2 * p2)",
+        "p2 = var / ((x1 - x2) ^ 2 * p1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.variance_two_point",
+      "explanation_data": { "rule": "var = (x1 - x2) ^ 2 * p1 * p2" },
+      "golden_examples": [
+        { "name": "x1 = 1, p1 = 0.5, x2 = 3, p2 = 0.5", "inputs": { "x1": 1, "p1": 0.5, "x2": 3, "p2": 0.5 }, "expected": { "var": 1 } },
+        { "name": "x1 = 0, p1 = 0.2, x2 = 5, p2 = 0.8", "inputs": { "x1": 0, "p1": 0.2, "x2": 5, "p2": 0.8 }, "expected": { "var": 4 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.binomial_probability",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Формула Бернулли: ровно k успехов в n испытаниях",
+      "description": "Вероятность ровно k успехов в n независимых испытаниях с вероятностью успеха p: P = C(n, k)·p^k·(1 − p)^(n − k).",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Число испытаний n", "invertible": false },
+        { "symbol": "k", "type": "scalar", "description": "Число успехов k", "invertible": false },
+        { "symbol": "p", "type": "scalar", "description": "Вероятность успеха в одном испытании", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "prob", "type": "scalar", "description": "Вероятность ровно k успехов" }
+      ],
+      "expression": "prob = fact(n) / (fact(k) * fact(n - k)) * p ^ k * (1 - p) ^ (n - k)",
+      "preconditions": [],
+      "constraints": ["n >= 0", "k >= 0", "k <= n", "n <= 15", "p > 0", "p < 1"],
+      "inverse_forms": [],
+      "verification": ["dimension_check", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.binomial_probability",
+      "explanation_data": { "rule": "prob = fact(n) / (fact(k) * fact(n - k)) * p ^ k * (1 - p) ^ (n - k)" },
+      "golden_examples": [
+        { "name": "n = 3, k = 2, p = 0.5", "inputs": { "n": 3, "k": 2, "p": 0.5 }, "expected": { "prob": 0.375 } },
+        { "name": "n = 5, k = 1, p = 0.2", "inputs": { "n": 5, "k": 1, "p": 0.2 }, "expected": { "prob": 0.4096 } },
+        { "name": "n = 4, k = 4, p = 0.5", "inputs": { "n": 4, "k": 4, "p": 0.5 }, "expected": { "prob": 0.0625 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.binomial_mean",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Математическое ожидание биномиального распределения",
+      "description": "Для числа успехов X в n испытаниях по схеме Бернулли с вероятностью успеха p: E(X) = n·p.",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Число испытаний n" },
+        { "symbol": "p", "type": "scalar", "description": "Вероятность успеха в одном испытании" }
+      ],
+      "outputs": [
+        { "symbol": "mean", "type": "scalar", "description": "Математическое ожидание E(X)" }
+      ],
+      "expression": "mean = n * p",
+      "preconditions": [],
+      "constraints": ["n > 0", "p > 0", "p <= 1"],
+      "inverse_forms": [
+        "n = mean / p",
+        "p = mean / n"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.binomial_mean",
+      "explanation_data": { "rule": "mean = n * p" },
+      "golden_examples": [
+        { "name": "n = 10, p = 0.3", "inputs": { "n": 10, "p": 0.3 }, "expected": { "mean": 3 } },
+        { "name": "n = 5, p = 0.5", "inputs": { "n": 5, "p": 0.5 }, "expected": { "mean": 2.5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.probability_combinatorics.binomial_variance",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "probability_combinatorics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Дисперсия биномиального распределения",
+      "description": "Для числа успехов X в n испытаниях по схеме Бернулли с вероятностью успеха p: D(X) = n·p·(1 − p).",
+      "inputs": [
+        { "symbol": "n", "type": "scalar", "description": "Число испытаний n" },
+        { "symbol": "p", "type": "scalar", "description": "Вероятность успеха в одном испытании", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "var", "type": "scalar", "description": "Дисперсия D(X)" }
+      ],
+      "expression": "var = n * p * (1 - p)",
+      "preconditions": [],
+      "constraints": ["n > 0", "p > 0", "p < 1"],
+      "inverse_forms": [
+        "n = var / (p * (1 - p))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.probability_combinatorics.binomial_variance",
+      "explanation_data": { "rule": "var = n * p * (1 - p)" },
+      "golden_examples": [
+        { "name": "n = 10, p = 0.3", "inputs": { "n": 10, "p": 0.3 }, "expected": { "var": 2.1 } },
+        { "name": "n = 5, p = 0.5", "inputs": { "n": 5, "p": 0.5 }, "expected": { "var": 1.25 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 15",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

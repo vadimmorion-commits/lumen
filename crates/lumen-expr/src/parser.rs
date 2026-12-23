@@ -348,7 +348,7 @@ impl Parser {
             }
             "floor" | "ceil" | "round" | "sin" | "cos" | "tan" | "asin" | "acos" | "atan"
             | "sind" | "cosd" | "tand" | "asind" | "acosd" | "atand" | "ln" | "log10" | "exp"
-            | "sign" => {
+            | "sign" | "fact" => {
                 expect_arity(&name, 1, 1, args.len())?;
                 Ok(Expr::Func(name, args))
             }

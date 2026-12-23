@@ -1,0 +1,178 @@
+{
+  "package_id": "mathematics.concepts.wave7",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 14",
+  "concepts": [
+    {
+      "id": "mathematics.concept.matrix_determinant",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Определитель матрицы", "uk": "Визначник матриці", "en": "Determinant of a matrix" },
+      "definition": {
+        "ru": "Определитель — число, которое сопоставляется квадратной матрице. Для 2×2: det = a11·a22 − a12·a21. Для 3×3 определитель раскладывается по первой строке: det = a11·(a22·a33 − a23·a32) − a12·(a21·a33 − a23·a31) + a13·(a21·a32 − a22·a31). Если det = 0, матрица вырождена.",
+        "uk": "Визначник — число, яке зіставляється квадратній матриці. Для 2×2: det = a11·a22 − a12·a21. Для 3×3 визначник розкладається за першим рядком: det = a11·(a22·a33 − a23·a32) − a12·(a21·a33 − a23·a31) + a13·(a21·a32 − a22·a31). Якщо det = 0, матриця вироджена.",
+        "en": "The determinant is a number assigned to a square matrix. For 2×2: det = a11·a22 − a12·a21. For 3×3 it expands along the first row: det = a11·(a22·a33 − a23·a32) − a12·(a21·a33 − a23·a31) + a13·(a21·a32 − a22·a31). If det = 0, the matrix is singular."
+      },
+      "examples": [
+        {
+          "ru": "Матрица [[3, 1], [2, 5]]: det = 3·5 − 1·2 = 13.",
+          "uk": "Матриця [[3, 1], [2, 5]]: det = 3·5 − 1·2 = 13.",
+          "en": "The matrix [[3, 1], [2, 5]]: det = 3·5 − 1·2 = 13."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.inverse_matrix_2x2"],
+      "rule_ids": ["mathematics.linear_algebra.det2", "mathematics.linear_algebra.det3"],
+      "angles": {
+        "plain": {
+          "ru": "Определитель — это число, которое показывает, во сколько раз матрица меняет площадь (объём) и обратима ли она.",
+          "uk": "Визначник — це число, яке показує, у скільки разів матриця змінює площу (об'єм) і чи обернена вона.",
+          "en": "The determinant is the number telling how much a matrix scales area (volume) and whether it is invertible."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.inverse_matrix_2x2",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Обратная матрица 2×2", "uk": "Обернена матриця 2×2", "en": "Inverse 2×2 matrix" },
+      "definition": {
+        "ru": "Обратная матрица A⁻¹ для матрицы 2×2 существует при det ≠ 0 и равна (1/det)·[[a22, −a12], [−a21, a11]]: inv11 = a22/det, inv12 = −a12/det, inv21 = −a21/det, inv22 = a11/det.",
+        "uk": "Обернена матриця A⁻¹ для матриці 2×2 існує при det ≠ 0 і дорівнює (1/det)·[[a22, −a12], [−a21, a11]]: inv11 = a22/det, inv12 = −a12/det, inv21 = −a21/det, inv22 = a11/det.",
+        "en": "A 2×2 matrix has an inverse when det ≠ 0: A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]] — inv11 = a22/det, inv12 = −a12/det, inv21 = −a21/det, inv22 = a11/det."
+      },
+      "examples": [
+        {
+          "ru": "Для матрицы [[3, 1], [2, 5]] с det = 13: inv11 = 5/13, inv12 = −1/13, inv21 = −2/13, inv22 = 3/13.",
+          "uk": "Для матриці [[3, 1], [2, 5]] з det = 13: inv11 = 5/13, inv12 = −1/13, inv21 = −2/13, inv22 = 3/13.",
+          "en": "For [[3, 1], [2, 5]] with det = 13: inv11 = 5/13, inv12 = −1/13, inv21 = −2/13, inv22 = 3/13."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.matrix_determinant"],
+      "related": ["mathematics.concept.matrix_multiplication"],
+      "rule_ids": ["mathematics.linear_algebra.inverse2_11", "mathematics.linear_algebra.inverse2_12", "mathematics.linear_algebra.inverse2_21", "mathematics.linear_algebra.inverse2_22"],
+      "angles": {
+        "plain": {
+          "ru": "Обратная матрица «отменяет» умножение на исходную: A·A⁻¹ = I.",
+          "uk": "Обернена матриця «скасовує» множення на початкову: A·A⁻¹ = I.",
+          "en": "The inverse undoes multiplication by the original matrix: A·A⁻¹ = I."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.matrix_multiplication",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Умножение матриц (строка на столбец)", "uk": "Множення матриць (рядок на стовпець)", "en": "Matrix multiplication (row by column)" },
+      "definition": {
+        "ru": "Элемент (i, j) произведения матриц равен сумме произведений i-й строки первой матрицы и j-го столбца второй: для строки (a1, a2) и столбца (b1, b2) это c = a1·b1 + a2·b2.",
+        "uk": "Елемент (i, j) добутку матриць дорівнює сумі добутків i-го рядка першої матриці і j-го стовпця другої: для рядка (a1, a2) і стовпця (b1, b2) це c = a1·b1 + a2·b2.",
+        "en": "Entry (i, j) of a matrix product is the sum of products of row i of the first matrix and column j of the second: for row (a1, a2) and column (b1, b2) it is c = a1·b1 + a2·b2."
+      },
+      "examples": [
+        {
+          "ru": "Строка (1, 2) на столбец (3, 4): c = 1·3 + 2·4 = 11.",
+          "uk": "Рядок (1, 2) на стовпець (3, 4): c = 1·3 + 2·4 = 11.",
+          "en": "Row (1, 2) times column (3, 4): c = 1·3 + 2·4 = 11."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.multiplication"],
+      "related": ["mathematics.concept.matrix_determinant"],
+      "rule_ids": ["mathematics.linear_algebra.matmul_entry"],
+      "angles": {
+        "plain": {
+          "ru": "Умножение матриц — это композиция преобразований: сначала одно, потом другое.",
+          "uk": "Множення матриць — це композиція перетворень: спочатку одне, потім інше.",
+          "en": "Matrix multiplication composes transformations: first one, then the other."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.cramer_unknowns",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Неизвестные по правилу Крамера", "uk": "Невідомі за правилом Крамера", "en": "Unknowns by Cramer's rule" },
+      "definition": {
+        "ru": "Если главный определитель системы Δ ≠ 0, то каждая неизвестная равна отношению: x = Δx/Δ, y = Δy/Δ, z = Δz/Δ, где Δx, Δy, Δz — определители с заменой соответствующего столбца на столбец свободных членов.",
+        "uk": "Якщо головний визначник системи Δ ≠ 0, то кожна невідома дорівнює відношенню: x = Δx/Δ, y = Δy/Δ, z = Δz/Δ, де Δx, Δy, Δz — визначники із заміною відповідного стовпця на стовпець вільних членів.",
+        "en": "If the main determinant Δ ≠ 0, each unknown is a ratio: x = Δx/Δ, y = Δy/Δ, z = Δz/Δ, where Δx, Δy, Δz replace the corresponding column by the constants column."
+      },
+      "examples": [
+        {
+          "ru": "Δ = 10, Δx = 20, Δy = 30, Δz = 40: x = 2, y = 3, z = 4.",
+          "uk": "Δ = 10, Δx = 20, Δy = 30, Δz = 40: x = 2, y = 3, z = 4.",
+          "en": "Δ = 10, Δx = 20, Δy = 30, Δz = 40: x = 2, y = 3, z = 4."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.cramer_rule"],
+      "related": ["mathematics.concept.matrix_determinant", "mathematics.concept.linear_system_3x3"],
+      "rule_ids": ["mathematics.linear_algebra.cramer_x", "mathematics.linear_algebra.cramer_y", "mathematics.linear_algebra.cramer_z"],
+      "angles": {
+        "plain": {
+          "ru": "Каждая неизвестная — это «свой» определитель, поделённый на главный.",
+          "uk": "Кожна невідома — це «свій» визначник, поділений на головний.",
+          "en": "Each unknown is its own determinant divided by the main one."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.linear_system_3x3",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Система линейных уравнений 3×3", "uk": "Система лінійних рівнянь 3×3", "en": "3×3 system of linear equations" },
+      "definition": {
+        "ru": "Система из трёх линейных уравнений с тремя неизвестными x, y, z решается методом Гаусса или по правилу Крамера. Если определитель системы не нулевой, решение единственно.",
+        "uk": "Система з трьох лінійних рівнянь із трьома невідомими x, y, z розв'язується методом Гаусса або за правилом Крамера. Якщо визначник системи не нульовий, розв'язок єдиний.",
+        "en": "A system of three linear equations in x, y, z is solved by Gaussian elimination or Cramer's rule. If the determinant is non-zero, the solution is unique."
+      },
+      "examples": [
+        {
+          "ru": "x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2: решение x = 1, y = 2, z = 3.",
+          "uk": "x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2: розв'язок x = 1, y = 2, z = 3.",
+          "en": "x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2: solution x = 1, y = 2, z = 3."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.linear_system"],
+      "related": ["mathematics.concept.cramer_unknowns"],
+      "rule_ids": ["mathematics.linear_algebra.det3", "mathematics.linear_algebra.cramer_z"],
+      "angles": {
+        "plain": {
+          "ru": "Три плоскости в пространстве пересекаются в одной точке — это и есть решение системы.",
+          "uk": "Три площини у просторі перетинаються в одній точці — це і є розв'язок системи.",
+          "en": "Three planes in space meet at one point — that point is the solution."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.eigenvalue_2x2",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Собственное значение матрицы 2×2", "uk": "Власне значення матриці 2×2", "en": "Eigenvalue of a 2×2 matrix" },
+      "definition": {
+        "ru": "Собственные значения матрицы 2×2 — корни характеристического уравнения λ² − tr·λ + det = 0, где tr = a11 + a22, det = a11·a22 − a12·a21. Формула: λ = (tr ± √(tr² − 4·det))/2.",
+        "uk": "Власні значення матриці 2×2 — корені характеристичного рівняння λ² − tr·λ + det = 0, де tr = a11 + a22, det = a11·a22 − a12·a21. Формула: λ = (tr ± √(tr² − 4·det))/2.",
+        "en": "Eigenvalues of a 2×2 matrix are roots of λ² − tr·λ + det = 0, with tr = a11 + a22 and det = a11·a22 − a12·a21: λ = (tr ± √(tr² − 4·det))/2."
+      },
+      "examples": [
+        {
+          "ru": "tr = 7, det = 10: λ² − 7λ + 10 = 0, корни 5 и 2.",
+          "uk": "tr = 7, det = 10: λ² − 7λ + 10 = 0, корені 5 і 2.",
+          "en": "tr = 7, det = 10: λ² − 7λ + 10 = 0, roots 5 and 2."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.matrix_determinant", "mathematics.concept.quadratic_formula_roots"],
+      "related": ["mathematics.concept.quadratic_equation"],
+      "rule_ids": ["mathematics.linear_algebra.eigenvalue_2x2"],
+      "angles": {
+        "plain": {
+          "ru": "Собственное значение — коэффициент растяжения вдоль собственного направления матрицы.",
+          "uk": "Власне значення — коефіцієнт розтягу вздовж власного напрямку матриці.",
+          "en": "An eigenvalue is the stretch factor along an eigen-direction of the matrix."
+        }
+      }
+    }
+  ]
+}

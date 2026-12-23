@@ -242,7 +242,7 @@ pub fn validate_rule(rule: &Rule, allowed_operations: &[OperationSpec]) -> Resul
         }
     }
     for input in &rule.inputs {
-        if !inverse_targets.contains(&input.symbol) {
+        if input.invertible && !inverse_targets.contains(&input.symbol) {
             return Err(rule_err(format!(
                 "missing inverse form for input symbol '{}'",
                 input.symbol

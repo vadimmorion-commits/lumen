@@ -1,0 +1,529 @@
+{
+  "cases": [
+    {
+      "id": "ode.direct.1",
+      "description": "y′ = 2, y(0) = 1: y(3) = 1 + 2·3 = 7",
+      "model": {
+        "problem_id": "golden-ode-direct-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 1 }, { "symbol": "slope", "value": 2 }, { "symbol": "x_val", "value": 3 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "7" }],
+      "required_rule_ids": ["mathematics.differential_equations.direct_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.direct.inverse.1",
+      "description": "Обратная форма y′ = slope: y(3) = 7, y(0) = 1, slope = 2",
+      "model": {
+        "problem_id": "golden-ode-direct-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y_x", "value": 7 }, { "symbol": "y0", "value": 1 }, { "symbol": "x_val", "value": 3 }],
+        "unknowns": [{ "symbol": "slope" }], "equations": [], "requested_outputs": ["slope"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "slope": "2" }],
+      "required_rule_ids": ["mathematics.differential_equations.direct_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.separable.1",
+      "description": "y′ = y, y(0) = 2: y(1) = 2·e ≈ 5.436563656918",
+      "model": {
+        "problem_id": "golden-ode-separable-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 2 }, { "symbol": "k_rate", "value": 1 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "5.436563656918" }],
+      "required_rule_ids": ["mathematics.differential_equations.separable_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.separable.2",
+      "description": "y′ = −0.5·y, y(0) = 10: y(2) = 10·e^(−1) ≈ 3.678794411714",
+      "model": {
+        "problem_id": "golden-ode-separable-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 10 }, { "symbol": "k_rate", "value": -0.5 }, { "symbol": "x_val", "value": 2 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "3.678794411714" }],
+      "required_rule_ids": ["mathematics.differential_equations.separable_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.separable.inverse.1",
+      "description": "Обратная форма: k по y(1) ≈ 5.436563656918, y(0) = 2",
+      "model": {
+        "problem_id": "golden-ode-separable-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y_x", "value": 5.436563656918 }, { "symbol": "y0", "value": 2 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "k_rate" }], "equations": [], "requested_outputs": ["k_rate"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "k_rate": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.separable_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.homogeneous.1",
+      "description": "y′ = 1.5·y/x, y(1) = 2: y(4) = 2·4^1.5 = 16",
+      "model": {
+        "problem_id": "golden-ode-homogeneous-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "x0", "value": 1 }, { "symbol": "y0", "value": 2 }, { "symbol": "x_val", "value": 4 }, { "symbol": "k_power", "value": 1.5 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "16" }],
+      "required_rule_ids": ["mathematics.differential_equations.homogeneous_power_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.homogeneous.inverse.1",
+      "description": "Обратная форма: k по y(4) = 16, y(1) = 2 → k = 1.5",
+      "model": {
+        "problem_id": "golden-ode-homogeneous-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "x0", "value": 1 }, { "symbol": "y0", "value": 2 }, { "symbol": "x_val", "value": 4 }, { "symbol": "y_x", "value": 16 }],
+        "unknowns": [{ "symbol": "k_power" }], "equations": [], "requested_outputs": ["k_power"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "k_power": "1.5" }],
+      "required_rule_ids": ["mathematics.differential_equations.homogeneous_power_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.steady.1",
+      "description": "y′ + 2·y = 6: стационарное решение y = 3",
+      "model": {
+        "problem_id": "golden-ode-steady-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "q_rhs", "value": 6 }],
+        "unknowns": [{ "symbol": "y_st" }], "equations": [], "requested_outputs": ["y_st"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_st": "3" }],
+      "required_rule_ids": ["mathematics.differential_equations.linear_steady_state"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.steady.inverse.1",
+      "description": "Обратная форма: p по y_ст = 3 и q = 6 → p = 2",
+      "model": {
+        "problem_id": "golden-ode-steady-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y_st", "value": 3 }, { "symbol": "q_rhs", "value": 6 }],
+        "unknowns": [{ "symbol": "p_coef" }], "equations": [], "requested_outputs": ["p_coef"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_coef": "2" }],
+      "required_rule_ids": ["mathematics.differential_equations.linear_steady_state"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.linear.1",
+      "description": "y′ + y = 2, y(0) = 0: y(1) = 2 − 2·e^(−1) ≈ 1.264241117657",
+      "model": {
+        "problem_id": "golden-ode-linear-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 1 }, { "symbol": "q_rhs", "value": 2 }, { "symbol": "y0", "value": 0 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "1.264241117657" }],
+      "required_rule_ids": ["mathematics.differential_equations.linear_first_order_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.linear.2",
+      "description": "y′ + 2·y = 4, y(0) = 1: y(0.5) = 2 − e^(−1) ≈ 1.632120558829",
+      "model": {
+        "problem_id": "golden-ode-linear-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "q_rhs", "value": 4 }, { "symbol": "y0", "value": 1 }, { "symbol": "x_val", "value": 0.5 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "1.632120558829" }],
+      "required_rule_ids": ["mathematics.differential_equations.linear_first_order_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.linear.inverse.1",
+      "description": "Обратная форма: y0 по y(1) ≈ 1.264241117657, p = 1, q = 2 → y0 = 0",
+      "model": {
+        "problem_id": "golden-ode-linear-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 1 }, { "symbol": "q_rhs", "value": 2 }, { "symbol": "x_val", "value": 1 }, { "symbol": "y_x", "value": 1.264241117657 }],
+        "unknowns": [{ "symbol": "y0" }], "equations": [], "requested_outputs": ["y0"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y0": "0" }],
+      "required_rule_ids": ["mathematics.differential_equations.linear_first_order_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.disc.1",
+      "description": "Характеристическое уравнение r² + 5r + 6 = 0: D = 25 − 24 = 1",
+      "model": {
+        "problem_id": "golden-ode-disc-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "disc" }], "equations": [], "requested_outputs": ["disc"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "disc": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_discriminant"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.disc.inverse.1",
+      "description": "Обратная форма: q по p = 5 и D = 1 → q = 6",
+      "model": {
+        "problem_id": "golden-ode-disc-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 5 }, { "symbol": "disc", "value": 1 }],
+        "unknowns": [{ "symbol": "q_coef" }], "equations": [], "requested_outputs": ["q_coef"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "q_coef": "6" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_discriminant"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.root.large.1",
+      "description": "r² + 5r + 6 = 0: больший корень r₁ = (−5 + 1)/2 = −2",
+      "model": {
+        "problem_id": "golden-ode-root-large-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "r_large" }], "equations": [], "requested_outputs": ["r_large"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "r_large": "-2" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_root_larger"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.root.large.2",
+      "description": "r² + 2r − 3 = 0: больший корень r₁ = (−2 + 4)/2 = 1",
+      "model": {
+        "problem_id": "golden-ode-root-large-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "q_coef", "value": -3 }],
+        "unknowns": [{ "symbol": "r_large" }], "equations": [], "requested_outputs": ["r_large"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "r_large": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_root_larger"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.root.large.inverse.1",
+      "description": "Обратная форма: p по r₁ = −2 и q = 6 → p = 5",
+      "model": {
+        "problem_id": "golden-ode-root-large-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "r_large", "value": -2 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "p_coef" }], "equations": [], "requested_outputs": ["p_coef"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_coef": "5" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_root_larger"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.root.small.1",
+      "description": "r² + 5r + 6 = 0: меньший корень r₂ = (−5 − 1)/2 = −3",
+      "model": {
+        "problem_id": "golden-ode-root-small-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 5 }, { "symbol": "q_coef", "value": 6 }],
+        "unknowns": [{ "symbol": "r_small" }], "equations": [], "requested_outputs": ["r_small"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "r_small": "-3" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_root_smaller"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.root.small.2",
+      "description": "r² + 7r + 10 = 0: меньший корень r₂ = (−7 − 3)/2 = −5",
+      "model": {
+        "problem_id": "golden-ode-root-small-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 7 }, { "symbol": "q_coef", "value": 10 }],
+        "unknowns": [{ "symbol": "r_small" }], "equations": [], "requested_outputs": ["r_small"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "r_small": "-5" }],
+      "required_rule_ids": ["mathematics.differential_equations.char_root_smaller"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.real.value.1",
+      "description": "y = e^x + e^(−x): y(1) = 3.08616126963",
+      "model": {
+        "problem_id": "golden-ode-real-value-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c1", "value": 1 }, { "symbol": "c2", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "3.08616126963" }],
+      "required_rule_ids": ["mathematics.differential_equations.real_solution_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.real.value.2",
+      "description": "y = 2·e^x + e^(−2x): y(1) = 5.571898940155",
+      "model": {
+        "problem_id": "golden-ode-real-value-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c1", "value": 2 }, { "symbol": "c2", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -2 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "y_x" }], "equations": [], "requested_outputs": ["y_x"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "y_x": "5.571898940155" }],
+      "required_rule_ids": ["mathematics.differential_equations.real_solution_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.real.value.inverse.1",
+      "description": "Обратная форма: c1 по y(1) ≈ 3.08616126963, c2 = 1, r1 = 1, r2 = −1 → c1 = 1",
+      "model": {
+        "problem_id": "golden-ode-real-value-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y_x", "value": 3.08616126963 }, { "symbol": "c2", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }, { "symbol": "x_val", "value": 1 }],
+        "unknowns": [{ "symbol": "c1" }], "equations": [], "requested_outputs": ["c1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c1": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.real_solution_value"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.alpha.1",
+      "description": "y″ + 4y′ + 13y = 0: α = −4/2 = −2",
+      "model": {
+        "problem_id": "golden-ode-alpha-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 4 }],
+        "unknowns": [{ "symbol": "alpha" }], "equations": [], "requested_outputs": ["alpha"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "alpha": "-2" }],
+      "required_rule_ids": ["mathematics.differential_equations.complex_decay_rate"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.alpha.inverse.1",
+      "description": "Обратная форма: p по α = −2 → p = 4",
+      "model": {
+        "problem_id": "golden-ode-alpha-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "alpha", "value": -2 }],
+        "unknowns": [{ "symbol": "p_coef" }], "equations": [], "requested_outputs": ["p_coef"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "p_coef": "4" }],
+      "required_rule_ids": ["mathematics.differential_equations.complex_decay_rate"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.omega.1",
+      "description": "y″ + 2y′ + 5y = 0: ω = √(20 − 4)/2 = 2",
+      "model": {
+        "problem_id": "golden-ode-omega-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "q_coef", "value": 5 }],
+        "unknowns": [{ "symbol": "omega" }], "equations": [], "requested_outputs": ["omega"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "omega": "2" }],
+      "required_rule_ids": ["mathematics.differential_equations.complex_omega"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.omega.inverse.1",
+      "description": "Обратная форма: q по p = 2 и ω = 2 → q = 5",
+      "model": {
+        "problem_id": "golden-ode-omega-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "p_coef", "value": 2 }, { "symbol": "omega", "value": 2 }],
+        "unknowns": [{ "symbol": "q_coef" }], "equations": [], "requested_outputs": ["q_coef"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "q_coef": "5" }],
+      "required_rule_ids": ["mathematics.differential_equations.complex_omega"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c1.real.1",
+      "description": "Задача Коши: v0 = 3, y0 = 1, r1 = 1, r2 = −1 → c1 = (3 + 1)/2 = 2",
+      "model": {
+        "problem_id": "golden-ode-c1-real-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 3 }, { "symbol": "y0", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "c1" }], "equations": [], "requested_outputs": ["c1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c1": "2" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c1_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c1.real.2",
+      "description": "Задача Коши: v0 = 1, y0 = 2, r1 = 2, r2 = −1 → c1 = (1 + 2)/3 = 1",
+      "model": {
+        "problem_id": "golden-ode-c1-real-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 1 }, { "symbol": "y0", "value": 2 }, { "symbol": "r1", "value": 2 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "c1" }], "equations": [], "requested_outputs": ["c1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c1": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c1_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c1.real.inverse.1",
+      "description": "Обратная форма: v0 по c1 = 2, y0 = 1, r1 = 1, r2 = −1 → v0 = 3",
+      "model": {
+        "problem_id": "golden-ode-c1-real-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c1", "value": 2 }, { "symbol": "y0", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "v0" }], "equations": [], "requested_outputs": ["v0"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "v0": "3" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c1_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c2.real.1",
+      "description": "Задача Коши: v0 = 3, y0 = 1, r1 = 1, r2 = −1 → c2 = (1 − 3)/2 = −1",
+      "model": {
+        "problem_id": "golden-ode-c2-real-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 3 }, { "symbol": "y0", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "c2" }], "equations": [], "requested_outputs": ["c2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c2": "-1" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c2_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c2.real.2",
+      "description": "Задача Коши: v0 = 1, y0 = 2, r1 = 2, r2 = −1 → c2 = (4 − 1)/3 = 1",
+      "model": {
+        "problem_id": "golden-ode-c2-real-2",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 1 }, { "symbol": "y0", "value": 2 }, { "symbol": "r1", "value": 2 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "c2" }], "equations": [], "requested_outputs": ["c2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c2": "1" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c2_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c2.real.inverse.1",
+      "description": "Обратная форма: v0 по c2 = −1, y0 = 1, r1 = 1, r2 = −1 → v0 = 3",
+      "model": {
+        "problem_id": "golden-ode-c2-real-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c2", "value": -1 }, { "symbol": "y0", "value": 1 }, { "symbol": "r1", "value": 1 }, { "symbol": "r2", "value": -1 }],
+        "unknowns": [{ "symbol": "v0" }], "equations": [], "requested_outputs": ["v0"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "v0": "3" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c2_real"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c1.complex.1",
+      "description": "Задача Коши при комплексных корнях: y0 = 3 → c1 = 3",
+      "model": {
+        "problem_id": "golden-ode-c1-complex-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "y0", "value": 3 }],
+        "unknowns": [{ "symbol": "c1" }], "equations": [], "requested_outputs": ["c1"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c1": "3" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c1_complex"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c2.complex.1",
+      "description": "Задача Коши при комплексных корнях: v0 = 6, ω = 2 → c2 = 3",
+      "model": {
+        "problem_id": "golden-ode-c2-complex-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "v0", "value": 6 }, { "symbol": "omega", "value": 2 }],
+        "unknowns": [{ "symbol": "c2" }], "equations": [], "requested_outputs": ["c2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "c2": "3" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c2_complex"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "ode.c2.complex.inverse.1",
+      "description": "Обратная форма: v0 по c2 = 3, ω = 2 → v0 = 6",
+      "model": {
+        "problem_id": "golden-ode-c2-complex-inv-1",
+        "domain": "mathematics", "topic": "differential_equations", "level": "university", "language": "ru",
+        "knowns": [{ "symbol": "c2", "value": 3 }, { "symbol": "omega", "value": 2 }],
+        "unknowns": [{ "symbol": "v0" }], "equations": [], "requested_outputs": ["v0"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{ "v0": "6" }],
+      "required_rule_ids": ["mathematics.differential_equations.cauchy_c2_complex"],
+      "expected_min_steps": 1, "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

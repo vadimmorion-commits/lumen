@@ -1,0 +1,540 @@
+{
+  "package_id": "mathematics.differential_equations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "differential_equations",
+  "source": "LUMEN mathematics wave 14",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "mathematics.differential_equations.direct_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Решение уравнения y′ = b с начальным условием",
+      "description": "Для уравнения y′ = slope с начальным условием y(0) = y0 решение линейно: y(x) = y0 + slope·x.",
+      "inputs": [
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" },
+        { "symbol": "slope", "type": "scalar", "description": "Постоянная правая часть уравнения y′ = slope" },
+        { "symbol": "x_val", "type": "scalar", "description": "Точка x, в которой ищется значение решения" }
+      ],
+      "outputs": [
+        { "symbol": "y_x", "type": "scalar", "description": "Значение решения y(x_val)" }
+      ],
+      "expression": "y_x = y0 + slope * x_val",
+      "preconditions": [],
+      "constraints": ["x_val != 0", "slope != 0"],
+      "inverse_forms": [
+        "slope = (y_x - y0) / x_val",
+        "x_val = (y_x - y0) / slope",
+        "y0 = y_x - slope * x_val"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.direct_value",
+      "explanation_data": { "rule": "y_x = y0 + slope * x_val" },
+      "golden_examples": [
+        { "name": "y0 = 1, slope = 2, x_val = 3", "inputs": { "y0": 1, "slope": 2, "x_val": 3 }, "expected": { "y_x": 7 } },
+        { "name": "y0 = 5, slope = −1, x_val = 2", "inputs": { "y0": 5, "slope": -1, "x_val": 2 }, "expected": { "y_x": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.separable_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Решение уравнения с разделяющимися переменными y′ = k·y",
+      "description": "Уравнение y′ = k_rate·y с начальным условием y(0) = y0 имеет решение y(x) = y0·e^(k_rate·x).",
+      "inputs": [
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" },
+        { "symbol": "k_rate", "type": "scalar", "description": "Коэффициент скорости роста k" },
+        { "symbol": "x_val", "type": "scalar", "description": "Точка x, в которой ищется значение решения" }
+      ],
+      "outputs": [
+        { "symbol": "y_x", "type": "scalar", "description": "Значение решения y(x_val)" }
+      ],
+      "expression": "y_x = y0 * exp(k_rate * x_val)",
+      "preconditions": [],
+      "constraints": ["y0 > 0", "k_rate != 0", "x_val != 0"],
+      "inverse_forms": [
+        "k_rate = ln(y_x / y0) / x_val",
+        "x_val = ln(y_x / y0) / k_rate",
+        "y0 = y_x / exp(k_rate * x_val)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.separable_value",
+      "explanation_data": { "rule": "y_x = y0 * exp(k_rate * x_val)" },
+      "golden_examples": [
+        { "name": "y0 = 2, k_rate = 1, x_val = 1", "inputs": { "y0": 2, "k_rate": 1, "x_val": 1 }, "expected": { "y_x": 5.436563656918 } },
+        { "name": "y0 = 10, k_rate = −0.5, x_val = 2", "inputs": { "y0": 10, "k_rate": -0.5, "x_val": 2 }, "expected": { "y_x": 3.678794411714 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.homogeneous_power_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Решение однородного уравнения y′ = k·y/x",
+      "description": "Однородное уравнение y′ = k_power·y/x с условием y(x0) = y0 имеет решение y(x) = y0·(x/x0)^k_power.",
+      "inputs": [
+        { "symbol": "x0", "type": "scalar", "description": "Точка начального условия x0" },
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(x0)" },
+        { "symbol": "x_val", "type": "scalar", "description": "Точка x, в которой ищется значение решения" },
+        { "symbol": "k_power", "type": "scalar", "description": "Показатель степени k в уравнении y′ = k·y/x" }
+      ],
+      "outputs": [
+        { "symbol": "y_x", "type": "scalar", "description": "Значение решения y(x_val)" }
+      ],
+      "expression": "y_x = y0 * (x_val / x0) ^ k_power",
+      "preconditions": [],
+      "constraints": ["x0 > 0", "x_val > 0", "y0 != 0", "k_power != 0"],
+      "inverse_forms": [
+        "k_power = ln(y_x / y0) / ln(x_val / x0)",
+        "y0 = y_x / ((x_val / x0) ^ k_power)",
+        "x_val = x0 * (y_x / y0) ^ (1 / k_power)",
+        "x0 = x_val / ((y_x / y0) ^ (1 / k_power))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.homogeneous_power_value",
+      "explanation_data": { "rule": "y_x = y0 * (x_val / x0) ^ k_power" },
+      "golden_examples": [
+        { "name": "x0 = 1, y0 = 2, x_val = 4, k_power = 1.5", "inputs": { "x0": 1, "y0": 2, "x_val": 4, "k_power": 1.5 }, "expected": { "y_x": 16 } },
+        { "name": "x0 = 2, y0 = 3, x_val = 6, k_power = 2", "inputs": { "x0": 2, "y0": 3, "x_val": 6, "k_power": 2 }, "expected": { "y_x": 27 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.linear_steady_state",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Стационарное решение линейного уравнения y′ + p·y = q",
+      "description": "Постоянное (стационарное) решение уравнения y′ + p_coef·y = q_rhs равно y_st = q_rhs / p_coef.",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y" },
+        { "symbol": "q_rhs", "type": "scalar", "description": "Правая часть q уравнения" }
+      ],
+      "outputs": [
+        { "symbol": "y_st", "type": "scalar", "description": "Стационарное значение решения" }
+      ],
+      "expression": "y_st = q_rhs / p_coef",
+      "preconditions": [],
+      "constraints": ["p_coef != 0", "y_st != 0"],
+      "inverse_forms": [
+        "p_coef = q_rhs / y_st",
+        "q_rhs = y_st * p_coef"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.linear_steady_state",
+      "explanation_data": { "rule": "y_st = q_rhs / p_coef" },
+      "golden_examples": [
+        { "name": "p_coef = 2, q_rhs = 6", "inputs": { "p_coef": 2, "q_rhs": 6 }, "expected": { "y_st": 3 } },
+        { "name": "p_coef = 4, q_rhs = −12", "inputs": { "p_coef": 4, "q_rhs": -12 }, "expected": { "y_st": -3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.linear_first_order_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Решение линейного уравнения первого порядка y′ + p·y = q",
+      "description": "Решение уравнения y′ + p_coef·y = q_rhs с условием y(0) = y0: y(x) = q/p + (y0 − q/p)·e^(−p·x).",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y", "invertible": false },
+        { "symbol": "q_rhs", "type": "scalar", "description": "Правая часть q уравнения" },
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" },
+        { "symbol": "x_val", "type": "scalar", "description": "Точка x, в которой ищется значение решения" }
+      ],
+      "outputs": [
+        { "symbol": "y_x", "type": "scalar", "description": "Значение решения y(x_val)" }
+      ],
+      "expression": "y_x = q_rhs / p_coef + (y0 - q_rhs / p_coef) * exp(0 - p_coef * x_val)",
+      "preconditions": [],
+      "constraints": ["p_coef != 0", "x_val != 0", "y0 != q_rhs / p_coef"],
+      "inverse_forms": [
+        "q_rhs = p_coef * (y_x - y0 * exp(0 - p_coef * x_val)) / (1 - exp(0 - p_coef * x_val))",
+        "y0 = q_rhs / p_coef + (y_x - q_rhs / p_coef) / exp(0 - p_coef * x_val)",
+        "x_val = ln((y_x - q_rhs / p_coef) / (y0 - q_rhs / p_coef)) / (0 - p_coef)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.linear_first_order_value",
+      "explanation_data": { "rule": "y_x = q_rhs / p_coef + (y0 - q_rhs / p_coef) * exp(0 - p_coef * x_val)" },
+      "golden_examples": [
+        { "name": "p_coef = 1, q_rhs = 2, y0 = 0, x_val = 1", "inputs": { "p_coef": 1, "q_rhs": 2, "y0": 0, "x_val": 1 }, "expected": { "y_x": 1.264241117657 } },
+        { "name": "p_coef = 2, q_rhs = 4, y0 = 1, x_val = 0.5", "inputs": { "p_coef": 2, "q_rhs": 4, "y0": 1, "x_val": 0.5 }, "expected": { "y_x": 1.632120558829 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.char_discriminant",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Дискриминант характеристического уравнения y″ + p·y′ + q·y = 0",
+      "description": "Характеристическое уравнение однородного уравнения второго порядка: r² + p·r + q = 0, его дискриминант D = p² − 4q.",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y′", "invertible": false },
+        { "symbol": "q_coef", "type": "scalar", "description": "Коэффициент q при y" }
+      ],
+      "outputs": [
+        { "symbol": "disc", "type": "scalar", "description": "Дискриминант характеристического уравнения" }
+      ],
+      "expression": "disc = p_coef ^ 2 - 4 * q_coef",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "q_coef = 0.25 * (p_coef ^ 2 - disc)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.char_discriminant",
+      "explanation_data": { "rule": "disc = p_coef ^ 2 - 4 * q_coef" },
+      "golden_examples": [
+        { "name": "p_coef = 5, q_coef = 6", "inputs": { "p_coef": 5, "q_coef": 6 }, "expected": { "disc": 1 } },
+        { "name": "p_coef = 2, q_coef = −3", "inputs": { "p_coef": 2, "q_coef": -3 }, "expected": { "disc": 16 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.char_root_larger",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Больший корень характеристического уравнения",
+      "description": "Больший корень r₁ = (−p + √D)/2 при D = p² − 4q > 0.",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y′" },
+        { "symbol": "q_coef", "type": "scalar", "description": "Коэффициент q при y" }
+      ],
+      "outputs": [
+        { "symbol": "r_large", "type": "scalar", "description": "Больший корень характеристического уравнения" }
+      ],
+      "expression": "r_large = (0 - p_coef + sqrt(p_coef ^ 2 - 4 * q_coef)) / 2",
+      "preconditions": [],
+      "constraints": ["p_coef ^ 2 - 4 * q_coef > 0", "r_large != 0"],
+      "inverse_forms": [
+        "q_coef = (p_coef ^ 2 - (2 * r_large + p_coef) ^ 2) / 4",
+        "p_coef = (0 - r_large ^ 2 - q_coef) / r_large"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.char_root_larger",
+      "explanation_data": { "rule": "r_large = (0 - p_coef + sqrt(p_coef ^ 2 - 4 * q_coef)) / 2" },
+      "golden_examples": [
+        { "name": "p_coef = 5, q_coef = 6", "inputs": { "p_coef": 5, "q_coef": 6 }, "expected": { "r_large": -2 } },
+        { "name": "p_coef = 2, q_coef = −3", "inputs": { "p_coef": 2, "q_coef": -3 }, "expected": { "r_large": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.char_root_smaller",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Меньший корень характеристического уравнения",
+      "description": "Меньший корень r₂ = (−p − √D)/2 при D = p² − 4q > 0.",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y′" },
+        { "symbol": "q_coef", "type": "scalar", "description": "Коэффициент q при y" }
+      ],
+      "outputs": [
+        { "symbol": "r_small", "type": "scalar", "description": "Меньший корень характеристического уравнения" }
+      ],
+      "expression": "r_small = (0 - p_coef - sqrt(p_coef ^ 2 - 4 * q_coef)) / 2",
+      "preconditions": [],
+      "constraints": ["p_coef ^ 2 - 4 * q_coef > 0", "r_small != 0"],
+      "inverse_forms": [
+        "q_coef = (p_coef ^ 2 - (2 * r_small + p_coef) ^ 2) / 4",
+        "p_coef = (0 - r_small ^ 2 - q_coef) / r_small"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.char_root_smaller",
+      "explanation_data": { "rule": "r_small = (0 - p_coef - sqrt(p_coef ^ 2 - 4 * q_coef)) / 2" },
+      "golden_examples": [
+        { "name": "p_coef = 5, q_coef = 6", "inputs": { "p_coef": 5, "q_coef": 6 }, "expected": { "r_small": -3 } },
+        { "name": "p_coef = 7, q_coef = 10", "inputs": { "p_coef": 7, "q_coef": 10 }, "expected": { "r_small": -5 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.real_solution_value",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Значение решения при двух действительных корнях",
+      "description": "При действительных различных корнях r₁, r₂ решение имеет вид y(x) = c1·e^(r1·x) + c2·e^(r2·x); правило вычисляет y(x_val).",
+      "inputs": [
+        { "symbol": "c1", "type": "scalar", "description": "Коэффициент при e^(r1·x)" },
+        { "symbol": "c2", "type": "scalar", "description": "Коэффициент при e^(r2·x)" },
+        { "symbol": "r1", "type": "scalar", "description": "Первый корень характеристического уравнения" },
+        { "symbol": "r2", "type": "scalar", "description": "Второй корень характеристического уравнения" },
+        { "symbol": "x_val", "type": "scalar", "description": "Точка x, в которой ищется значение решения", "invertible": false }
+      ],
+      "outputs": [
+        { "symbol": "y_x", "type": "scalar", "description": "Значение решения y(x_val)" }
+      ],
+      "expression": "y_x = c1 * exp(r1 * x_val) + c2 * exp(r2 * x_val)",
+      "preconditions": [],
+      "constraints": ["c1 != 0", "c2 != 0", "x_val != 0"],
+      "inverse_forms": [
+        "c1 = (y_x - c2 * exp(r2 * x_val)) / exp(r1 * x_val)",
+        "c2 = (y_x - c1 * exp(r1 * x_val)) / exp(r2 * x_val)",
+        "r1 = ln((y_x - c2 * exp(r2 * x_val)) / c1) / x_val",
+        "r2 = ln((y_x - c1 * exp(r1 * x_val)) / c2) / x_val"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.real_solution_value",
+      "explanation_data": { "rule": "y_x = c1 * exp(r1 * x_val) + c2 * exp(r2 * x_val)" },
+      "golden_examples": [
+        { "name": "c1 = 1, c2 = 1, r1 = 1, r2 = −1, x_val = 1", "inputs": { "c1": 1, "c2": 1, "r1": 1, "r2": -1, "x_val": 1 }, "expected": { "y_x": 3.086161269630 } },
+        { "name": "c1 = 2, c2 = 1, r1 = 1, r2 = −2, x_val = 1", "inputs": { "c1": 2, "c2": 1, "r1": 1, "r2": -2, "x_val": 1 }, "expected": { "y_x": 5.571898940155 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.complex_decay_rate",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Показатель затухания при комплексных корнях",
+      "description": "При комплексных корнях характеристического уравнения r = α ± iω действительная часть α = −p/2 задаёт затухание e^(α·x).",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y′" }
+      ],
+      "outputs": [
+        { "symbol": "alpha", "type": "scalar", "description": "Показатель затухания α = −p/2" }
+      ],
+      "expression": "alpha = (0 - p_coef) / 2",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "p_coef = 0 - 2 * alpha"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.complex_decay_rate",
+      "explanation_data": { "rule": "alpha = (0 - p_coef) / 2" },
+      "golden_examples": [
+        { "name": "p_coef = 4", "inputs": { "p_coef": 4 }, "expected": { "alpha": -2 } },
+        { "name": "p_coef = −6", "inputs": { "p_coef": -6 }, "expected": { "alpha": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.complex_omega",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Частота колебаний при комплексных корнях",
+      "description": "При комплексных корнях r = α ± iω мнимая часть ω = √(4q − p²)/2 — циклическая частота решения.",
+      "inputs": [
+        { "symbol": "p_coef", "type": "scalar", "description": "Коэффициент p при y′", "invertible": false },
+        { "symbol": "q_coef", "type": "scalar", "description": "Коэффициент q при y" }
+      ],
+      "outputs": [
+        { "symbol": "omega", "type": "scalar", "description": "Частота колебаний ω = √(4q − p²)/2" }
+      ],
+      "expression": "omega = sqrt(4 * q_coef - p_coef ^ 2) / 2",
+      "preconditions": [],
+      "constraints": ["4 * q_coef - p_coef ^ 2 > 0"],
+      "inverse_forms": [
+        "q_coef = p_coef ^ 2 / 4 + omega ^ 2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.complex_omega",
+      "explanation_data": { "rule": "omega = sqrt(4 * q_coef - p_coef ^ 2) / 2" },
+      "golden_examples": [
+        { "name": "p_coef = 2, q_coef = 5", "inputs": { "p_coef": 2, "q_coef": 5 }, "expected": { "omega": 2 } },
+        { "name": "p_coef = 4, q_coef = 13", "inputs": { "p_coef": 4, "q_coef": 13 }, "expected": { "omega": 3 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.cauchy_c1_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Задача Коши: коэффициент c1 при действительных корнях",
+      "description": "Для y(0) = y0 и y′(0) = v0 при корнях r1 ≠ r2: c1 = (v0 − y0·r2)/(r1 − r2).",
+      "inputs": [
+        { "symbol": "v0", "type": "scalar", "description": "Начальная производная y′(0)" },
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" },
+        { "symbol": "r1", "type": "scalar", "description": "Первый корень характеристического уравнения" },
+        { "symbol": "r2", "type": "scalar", "description": "Второй корень характеристического уравнения" }
+      ],
+      "outputs": [
+        { "symbol": "c1", "type": "scalar", "description": "Коэффициент c1 при e^(r1·x)" }
+      ],
+      "expression": "c1 = (v0 - y0 * r2) / (r1 - r2)",
+      "preconditions": [],
+      "constraints": ["r1 != r2", "c1 != 0", "r2 != 0", "y0 != c1"],
+      "inverse_forms": [
+        "v0 = c1 * (r1 - r2) + y0 * r2",
+        "y0 = (v0 - c1 * (r1 - r2)) / r2",
+        "r1 = (v0 - y0 * r2) / c1 + r2",
+        "r2 = (v0 - c1 * r1) / (y0 - c1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.cauchy_c1_real",
+      "explanation_data": { "rule": "c1 = (v0 - y0 * r2) / (r1 - r2)" },
+      "golden_examples": [
+        { "name": "v0 = 3, y0 = 1, r1 = 1, r2 = −1", "inputs": { "v0": 3, "y0": 1, "r1": 1, "r2": -1 }, "expected": { "c1": 2 } },
+        { "name": "v0 = 1, y0 = 2, r1 = 2, r2 = −1", "inputs": { "v0": 1, "y0": 2, "r1": 2, "r2": -1 }, "expected": { "c1": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.cauchy_c2_real",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Задача Коши: коэффициент c2 при действительных корнях",
+      "description": "Для y(0) = y0 и y′(0) = v0 при корнях r1 ≠ r2: c2 = (y0·r1 − v0)/(r1 − r2).",
+      "inputs": [
+        { "symbol": "v0", "type": "scalar", "description": "Начальная производная y′(0)" },
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" },
+        { "symbol": "r1", "type": "scalar", "description": "Первый корень характеристического уравнения" },
+        { "symbol": "r2", "type": "scalar", "description": "Второй корень характеристического уравнения" }
+      ],
+      "outputs": [
+        { "symbol": "c2", "type": "scalar", "description": "Коэффициент c2 при e^(r2·x)" }
+      ],
+      "expression": "c2 = (y0 * r1 - v0) / (r1 - r2)",
+      "preconditions": [],
+      "constraints": ["r1 != r2", "c2 != 0", "r1 != 0", "c2 != y0"],
+      "inverse_forms": [
+        "v0 = y0 * r1 - c2 * (r1 - r2)",
+        "y0 = (v0 + c2 * (r1 - r2)) / r1",
+        "r1 = (c2 * r2 - v0) / (c2 - y0)",
+        "r2 = (c2 * r1 - y0 * r1 + v0) / c2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.cauchy_c2_real",
+      "explanation_data": { "rule": "c2 = (y0 * r1 - v0) / (r1 - r2)" },
+      "golden_examples": [
+        { "name": "v0 = 3, y0 = 1, r1 = 1, r2 = −1", "inputs": { "v0": 3, "y0": 1, "r1": 1, "r2": -1 }, "expected": { "c2": -1 } },
+        { "name": "v0 = 1, y0 = 2, r1 = 2, r2 = −1", "inputs": { "v0": 1, "y0": 2, "r1": 2, "r2": -1 }, "expected": { "c2": 1 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.cauchy_c1_complex",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Задача Коши при комплексных корнях: коэффициент c1",
+      "description": "Для y(0) = y0 при комплексных корнях решение y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)) имеет c1 = y0.",
+      "inputs": [
+        { "symbol": "y0", "type": "scalar", "description": "Начальное значение y(0)" }
+      ],
+      "outputs": [
+        { "symbol": "c1", "type": "scalar", "description": "Коэффициент c1 при cos(ω·x)" }
+      ],
+      "expression": "c1 = y0",
+      "preconditions": [],
+      "constraints": [],
+      "inverse_forms": [
+        "y0 = c1"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.cauchy_c1_complex",
+      "explanation_data": { "rule": "c1 = y0" },
+      "golden_examples": [
+        { "name": "y0 = 3", "inputs": { "y0": 3 }, "expected": { "c1": 3 } },
+        { "name": "y0 = −2", "inputs": { "y0": -2 }, "expected": { "c1": -2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "mathematics.differential_equations.cauchy_c2_complex",
+      "version": 1,
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Задача Коши при комплексных корнях: коэффициент c2",
+      "description": "Для y′(0) = v0 при комплексных корнях частота ω: коэффициент c2 = v0 / ω.",
+      "inputs": [
+        { "symbol": "v0", "type": "scalar", "description": "Начальная производная y′(0)" },
+        { "symbol": "omega", "type": "scalar", "description": "Частота колебаний ω" }
+      ],
+      "outputs": [
+        { "symbol": "c2", "type": "scalar", "description": "Коэффициент c2 при sin(ω·x)" }
+      ],
+      "expression": "c2 = v0 / omega",
+      "preconditions": [],
+      "constraints": ["omega != 0", "v0 != 0"],
+      "inverse_forms": [
+        "v0 = c2 * omega",
+        "omega = v0 / c2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "math.differential_equations.cauchy_c2_complex",
+      "explanation_data": { "rule": "c2 = v0 / omega" },
+      "golden_examples": [
+        { "name": "v0 = 6, omega = 2", "inputs": { "v0": 6, "omega": 2 }, "expected": { "c2": 3 } },
+        { "name": "v0 = −3, omega = 1.5", "inputs": { "v0": -3, "omega": 1.5 }, "expected": { "c2": -2 } }
+      ],
+      "status": "verified",
+      "source": "LUMEN mathematics wave 14",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

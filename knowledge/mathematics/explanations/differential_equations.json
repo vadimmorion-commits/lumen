@@ -1,0 +1,1042 @@
+{
+  "package_id": "mathematics.explanations.differential_equations",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "differential_equations",
+  "source": "LUMEN mathematics explanations wave 14",
+  "templates": [
+    {
+      "key": "math.differential_equations.direct_value",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Решение уравнения y′ = b", "uk": "Розв'язання рівняння y′ = b", "en": "Solution of y′ = b" },
+      "short": {
+        "ru": "Если y′ = slope постоянно, решение растёт линейно: y = y0 + slope·x.",
+        "uk": "Якщо y′ = slope стала, розв'язок зростає лінійно: y = y0 + slope·x.",
+        "en": "If y′ = slope is constant, the solution grows linearly: y = y0 + slope·x."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем x = {x_val} в y = y0 + slope·x: y = {y0} + {slope}·{x_val} = {result_value}.",
+          "uk": "Підставляємо x = {x_val} у y = y0 + slope·x: y = {y0} + {slope}·{x_val} = {result_value}.",
+          "en": "Substitute x = {x_val} into y = y0 + slope·x: y = {y0} + {slope}·{x_val} = {result_value}."
+        },
+        "why": {
+          "ru": "Производная постоянной slope означает, что скорость изменения не меняется — график прямая линия с угловым коэффициентом slope, выходящая из (0, y0).",
+          "uk": "Похідна стала slope означає, що швидкість зміни не змінюється — графік пряма з кутовим коефіцієнтом slope, що виходить із (0, y0).",
+          "en": "A constant derivative slope means the rate of change stays fixed — the graph is a straight line with slope slope through (0, y0)."
+        },
+        "result": {
+          "ru": "y({x_val}) = {result_value}.",
+          "uk": "y({x_val}) = {result_value}.",
+          "en": "y({x_val}) = {result_value}."
+        },
+        "formula": "y(x) = y0 + slope·x",
+        "substitution": "y({x_val}) = {y0} + {slope}·{x_val}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Самое простое дифференциальное уравнение: известно, как быстро меняется y, и нужно узнать само y.",
+          "uk": "Найпростіше диференціальне рівняння: відомо, як швидко змінюється y, і потрібно знайти саме y.",
+          "en": "The simplest differential equation: we know how fast y changes and need y itself."
+        },
+        "micro_steps": [
+          { "ru": "Интегрируем y′ = slope: y = slope·x + C.", "uk": "Інтегруємо y′ = slope: y = slope·x + C.", "en": "Integrate y′ = slope: y = slope·x + C." },
+          { "ru": "При x = 0: C = y0.", "uk": "При x = 0: C = y0.", "en": "At x = 0: C = y0." },
+          { "ru": "Подставляем x = {x_val} и получаем {result_value}.", "uk": "Підставляємо x = {x_val} й одержуємо {result_value}.", "en": "Substitute x = {x_val} to get {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "y растёт на slope за каждый шаг x: старт y0, за x_val шагов прибавка slope·x_val.",
+          "uk": "y зростає на slope за кожен крок x: старт y0, за x_val кроків додаток slope·x_val.",
+          "en": "y grows by slope per unit of x: start at y0, after x_val steps add slope·x_val."
+        },
+        "why": {
+          "ru": "Постоянная скорость изменения даёт прямую зависимость — это первое, с чем сравнивают линейные модели.",
+          "uk": "Стала швидкість зміни дає пряму залежність — це перше, з чим порівнюють лінійні моделі.",
+          "en": "A constant rate of change gives a straight-line dependence — the baseline for linear models."
+        },
+        "visual": {
+          "ru": "Прямая линия на координатной плоскости: она стартует в (0, {y0}) и поднимается на slope за каждый шаг вправо.",
+          "uk": "Пряма на координатній площині: вона стартує в (0, {y0}) і піднімається на slope за кожен крок праворуч.",
+          "en": "A straight line on the plane: it starts at (0, {y0}) and rises by slope per step to the right."
+        },
+        "dimension": {
+          "ru": "Все величины безразмерны; при подстановке в физические задачи y0 и y имеют одну размерность, а slope — размерность «y на единицу x».",
+          "uk": "Усі величини безрозмірні; у фізичних задачах y0 і y мають однакову розмірність, а slope — розмірність «y на одиницю x».",
+          "en": "All quantities are dimensionless; in physical problems y0 and y share a dimension, and slope means y per unit x."
+        },
+        "reverse": {
+          "ru": "Проверка: подставим ответ {result_value} обратно — (y − y0)/x_val должно дать slope = {slope}.",
+          "uk": "Перевірка: підставимо відповідь {result_value} назад — (y − y0)/x_val має дати slope = {slope}.",
+          "en": "Check: substitute the answer {result_value} back — (y − y0)/x_val must give slope = {slope}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.separable_value",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Уравнение с разделяющимися переменными y′ = k·y", "uk": "Рівняння з відокремлюваними змінними y′ = k·y", "en": "Separable equation y′ = k·y" },
+      "short": {
+        "ru": "Величина, скорость роста которой пропорциональна ей самой, меняется по экспоненте: y = y0·e^(k·x).",
+        "uk": "Величина, швидкість зростання якої пропорційна їй самій, змінюється за експонентою: y = y0·e^(k·x).",
+        "en": "A quantity whose growth rate is proportional to itself follows an exponential: y = y0·e^(k·x)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем y0 = {y0}, k = {k_rate}, x = {x_val} в y = y0·e^(k·x): y = {y0}·e^({k_rate}·{x_val}) = {result_value}.",
+          "uk": "Підставляємо y0 = {y0}, k = {k_rate}, x = {x_val} в y = y0·e^(k·x): y = {y0}·e^({k_rate}·{x_val}) = {result_value}.",
+          "en": "Substitute y0 = {y0}, k = {k_rate}, x = {x_val} into y = y0·e^(k·x): y = {y0}·e^({k_rate}·{x_val}) = {result_value}."
+        },
+        "why": {
+          "ru": "Переменные разделяются: dy/y = k·dx. Интеграл левой части — ln y, правой — k·x + C; потенцирование даёт y = C·e^(k·x), а начальное условие y(0) = y0 фиксирует C = y0.",
+          "uk": "Змінні відокремлюються: dy/y = k·dx. Інтеграл лівої частини — ln y, правої — k·x + C; потенціювання дає y = C·e^(k·x), а початкова умова y(0) = y0 фіксує C = y0.",
+          "en": "The variables separate: dy/y = k·dx. The integral of the left side is ln y, of the right side k·x + C; exponentiating gives y = C·e^(k·x), and y(0) = y0 fixes C = y0."
+        },
+        "result": {
+          "ru": "y({x_val}) = {result_value}.",
+          "uk": "y({x_val}) = {result_value}.",
+          "en": "y({x_val}) = {result_value}."
+        },
+        "formula": "y(x) = y0·e^(k·x)",
+        "substitution": "y({x_val}) = {y0}·e^({k_rate}·{x_val})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Это уравнение описывает рост населения, радиоактивный распад, разряд конденсатора и охлаждение — всё, где скорость пропорциональна самой величине.",
+          "uk": "Це рівняння описує зростання населення, радіоактивний розпад, розряд конденсатора й охолодження — усе, де швидкість пропорційна самій величині.",
+          "en": "This equation models population growth, radioactive decay, capacitor discharge and cooling — anything whose rate is proportional to the quantity itself."
+        },
+        "micro_steps": [
+          { "ru": "Разделяем переменные: dy/y = k·dx.", "uk": "Відокремлюємо змінні: dy/y = k·dx.", "en": "Separate: dy/y = k·dx." },
+          { "ru": "Интегрируем: ln|y| = k·x + C.", "uk": "Інтегруємо: ln|y| = k·x + C.", "en": "Integrate: ln|y| = k·x + C." },
+          { "ru": "y = y0·e^(k·x); при x = {x_val} получаем {result_value}.", "uk": "y = y0·e^(k·x); при x = {x_val} одержуємо {result_value}.", "en": "y = y0·e^(k·x); at x = {x_val} we get {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "k > 0 — величина растёт всё быстрее, k < 0 — убывает к нулю, сохраняя долю за равные промежутки x.",
+          "uk": "k > 0 — величина зростає все швидше, k < 0 — спадає до нуля, зберігаючи частку за рівні проміжки x.",
+          "en": "k > 0 — the quantity grows ever faster; k < 0 — it falls to zero, keeping the same fraction per equal step of x."
+        },
+        "why": {
+          "ru": "Если y′ = k·y, то производная пропорциональна значению, — так получается экспонента, а не прямая или парабола.",
+          "uk": "Якщо y′ = k·y, то похідна пропорційна значенню, — так виникає експонента, а не пряма чи парабола.",
+          "en": "If y′ = k·y, the derivative is proportional to the value — that yields an exponential, not a line or parabola."
+        },
+        "visual": {
+          "ru": "График экспоненты проходит через точку (0, {y0}); при k > 0 он загибается вверх, при k < 0 — прижимается к оси x.",
+          "uk": "Графік експоненти проходить через точку (0, {y0}); при k > 0 він загинається вгору, при k < 0 — притискається до осі x.",
+          "en": "The exponential graph passes through (0, {y0}); for k > 0 it bends up, for k < 0 it hugs the x-axis."
+        },
+        "dimension": {
+          "ru": "Показатель k·x должен быть безразмерным: k имеет размерность 1/x, тогда как y0 и y — одну и ту же размерность.",
+          "uk": "Показник k·x має бути безрозмірним: k має розмірність 1/x, тоді як y0 і y — однакову розмірність.",
+          "en": "The exponent k·x must be dimensionless: k has dimension 1/x, while y0 and y share one dimension."
+        },
+        "reverse": {
+          "ru": "Обратный ход: k = ln(y/y0)/x. Подставляя {result_value}, получаем k ≈ {k_rate}.",
+          "uk": "Зворотний хід: k = ln(y/y0)/x. Підставляючи {result_value}, одержуємо k ≈ {k_rate}.",
+          "en": "Reverse: k = ln(y/y0)/x. Substituting {result_value} gives k ≈ {k_rate}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.homogeneous_power_value",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Однородное уравнение y′ = k·y/x", "uk": "Однорідне рівняння y′ = k·y/x", "en": "Homogeneous equation y′ = k·y/x" },
+      "short": {
+        "ru": "Решение степенной функцией: y(x) = y0·(x/x0)^k — подстановка u = y/x превращает уравнение в разделяющееся.",
+        "uk": "Розв'язок степеневою функцією: y(x) = y0·(x/x0)^k — підстановка u = y/x перетворює рівняння на відокремлюване.",
+        "en": "The solution is a power function: y(x) = y0·(x/x0)^k — the substitution u = y/x turns the equation into a separable one."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем x0 = {x0}, y0 = {y0}, x = {x_val}, k = {k_power}: y = {y0}·({x_val}/{x0})^({k_power}) = {result_value}.",
+          "uk": "Підставляємо x0 = {x0}, y0 = {y0}, x = {x_val}, k = {k_power}: y = {y0}·({x_val}/{x0})^({k_power}) = {result_value}.",
+          "en": "Substitute x0 = {x0}, y0 = {y0}, x = {x_val}, k = {k_power}: y = {y0}·({x_val}/{x0})^({k_power}) = {result_value}."
+        },
+        "why": {
+          "ru": "В уравнении y′ = k·(y/x) правая часть зависит только от отношения y/x. Подстановка u = y/x даёт x·u′ = (k − 1)·u, переменные разделяются, и y = C·x^k; условие y(x0) = y0 даёт C = y0/x0^k.",
+          "uk": "У рівнянні y′ = k·(y/x) права частина залежить лише від відношення y/x. Підстановка u = y/x дає x·u′ = (k − 1)·u, змінні відокремлюються, і y = C·x^k; умова y(x0) = y0 дає C = y0/x0^k.",
+          "en": "In y′ = k·(y/x) the right side depends only on the ratio y/x. The substitution u = y/x gives x·u′ = (k − 1)·u, separates, and yields y = C·x^k; the condition y(x0) = y0 gives C = y0/x0^k."
+        },
+        "result": {
+          "ru": "y({x_val}) = {result_value}.",
+          "uk": "y({x_val}) = {result_value}.",
+          "en": "y({x_val}) = {result_value}."
+        },
+        "formula": "y(x) = y0·(x/x0)^k",
+        "substitution": "y({x_val}) = {y0}·({x_val}/{x0})^({k_power})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Однородным уравнение первого порядка называют потому, что при замене x → tx, y → ty его правая часть не меняется.",
+          "uk": "Однорідним рівняння першого порядку називають тому, що при заміні x → tx, y → ty його права частина не змінюється.",
+          "en": "A first-order equation is called homogeneous because replacing x → tx, y → ty leaves its right side unchanged."
+        },
+        "micro_steps": [
+          { "ru": "Подстановка u = y/x, y = u·x, y′ = u + x·u′.", "uk": "Підстановка u = y/x, y = u·x, y′ = u + x·u′.", "en": "Substitute u = y/x, y = u·x, y′ = u + x·u′." },
+          { "ru": "Получаем u + x·u′ = k·u, то есть x·u′ = (k − 1)·u.", "uk": "Отримуємо u + x·u′ = k·u, тобто x·u′ = (k − 1)·u.", "en": "We get u + x·u′ = k·u, i.e. x·u′ = (k − 1)·u." },
+          { "ru": "Разделяем и возвращаемся к y: y = C·x^k; из начального условия находим C.", "uk": "Відокремлюємо і повертаємося до y: y = C·x^k; з початкової умови знаходимо C.", "en": "Separate and return to y: y = C·x^k; find C from the initial condition." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Если больше в x раз, то y вырос в k раз — степенной рост по сравнению с x0.",
+          "uk": "Якщо більше в x разів, то y виріс у k разів — степеневе зростання відносно x0.",
+          "en": "If x grows by a factor, y grows by that factor to the power k."
+        },
+        "why": {
+          "ru": "Однородность по x и y позволяет заменить две переменные одной: отношение y/x — естественная переменная задачи.",
+          "uk": "Однорідність за x і y дозволяє замінити дві змінні однією: відношення y/x — природна змінна задачі.",
+          "en": "Homogeneity in x and y lets us replace two variables by one: the ratio y/x is the natural variable."
+        },
+        "visual": {
+          "ru": "При k > 0 график — степенная кривая, проходящая через ({x0}, {y0}); при k < 0 — гипербола, убывающая к нулю.",
+          "uk": "При k > 0 графік — степенева крива, що проходить через ({x0}, {y0}); при k < 0 — гіпербола, що спадає до нуля.",
+          "en": "For k > 0 the graph is a power curve through ({x0}, {y0}); for k < 0 it is a hyperbola decaying to zero."
+        },
+        "dimension": {
+          "ru": "x0, x_val и k_power безразмерны в учебной постановке; в прикладных задачах отношение x_val/x0 обязано быть безразмерным.",
+          "uk": "x0, x_val і k_power безрозмірні в навчальній постановці; у прикладних задачах відношення x_val/x0 має бути безрозмірним.",
+          "en": "x0, x_val and k_power are dimensionless in the textbook setting; in applications the ratio x_val/x0 must be dimensionless."
+        },
+        "reverse": {
+          "ru": "Проверка: k = ln(y/y0)/ln(x/x0). С {result_value} и {y0} получаем k ≈ {k_power}.",
+          "uk": "Перевірка: k = ln(y/y0)/ln(x/x0). З {result_value} і {y0} одержуємо k ≈ {k_power}.",
+          "en": "Check: k = ln(y/y0)/ln(x/x0). With {result_value} and {y0} we get k ≈ {k_power}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.linear_steady_state",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Стационарное решение y′ + p·y = q", "uk": "Стаціонарний розв'язок y′ + p·y = q", "en": "Steady state y′ + p·y = q" },
+      "short": {
+        "ru": "Постоянное решение равно y = q/p: производная равна нулю, поэтому p·y = q.",
+        "uk": "Сталий розв'язок дорівнює y = q/p: похідна дорівнює нулю, тому p·y = q.",
+        "en": "The constant solution is y = q/p: the derivative is zero, so p·y = q."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p = {p_coef}, q = {q_rhs} в y = q/p: y = {q_rhs}/{p_coef} = {result_value}.",
+          "uk": "Підставляємо p = {p_coef}, q = {q_rhs} в y = q/p: y = {q_rhs}/{p_coef} = {result_value}.",
+          "en": "Substitute p = {p_coef}, q = {q_rhs} into y = q/p: y = {q_rhs}/{p_coef} = {result_value}."
+        },
+        "why": {
+          "ru": "Стационарное решение не меняется со временем, значит y′ = 0. Уравнение превращается в p·y = q, откуда y = q/p.",
+          "uk": "Стаціонарний розв'язок не змінюється з часом, отже y′ = 0. Рівняння перетворюється на p·y = q, звідки y = q/p.",
+          "en": "A steady solution does not change in time, so y′ = 0. The equation becomes p·y = q, hence y = q/p."
+        },
+        "result": {
+          "ru": "y_ст = {result_value}.",
+          "uk": "y_ст = {result_value}.",
+          "en": "y_steady = {result_value}."
+        },
+        "formula": "y_ст = q / p",
+        "substitution": "y_ст = {q_rhs} / {p_coef}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "К стационарному решению тяготеют все остальные решения линейного уравнения при p > 0.",
+          "uk": "До стаціонарного розв'язку прямують усі інші розв'язки лінійного рівняння при p > 0.",
+          "en": "All solutions of the linear equation approach the steady state when p > 0."
+        },
+        "micro_steps": [
+          { "ru": "Полагаем y′ = 0.", "uk": "Покладаємо y′ = 0.", "en": "Set y′ = 0." },
+          { "ru": "Решаем p·y = q.", "uk": "Розв'язуємо p·y = q.", "en": "Solve p·y = q." },
+          { "ru": "y = {q_rhs}/{p_coef} = {result_value}.", "uk": "y = {q_rhs}/{p_coef} = {result_value}.", "en": "y = {q_rhs}/{p_coef} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Это уровень, на котором рост останавливается: потоки прихода и ухода уравновешиваются.",
+          "uk": "Це рівень, на якому зростання зупиняється: потоки приходу й відходу урівноважуються.",
+          "en": "This is the level where growth stops: inflow and outflow balance."
+        },
+        "why": {
+          "ru": "При p > 0 слагаемое p·y действует как возвращающая сила, поэтому решение стремится к q/p.",
+          "uk": "При p > 0 доданок p·y діє як повертальна сила, тому розв'язок прямує до q/p.",
+          "en": "For p > 0 the term p·y acts as a restoring force, so the solution tends to q/p."
+        },
+        "visual": {
+          "ru": "Горизонтальная прямая y = {result_value} — асимптота, к которой подходят графики всех решений.",
+          "uk": "Горизонтальна пряма y = {result_value} — асимптота, до якої наближаються графіки всіх розв'язків.",
+          "en": "The horizontal line y = {result_value} is the asymptote all solution graphs approach."
+        },
+        "dimension": {
+          "ru": "Размерность q/p равна размерности y: в q/p скорость изменения и коэффициент согласованы.",
+          "uk": "Розмірність q/p дорівнює розмірності y: у q/p швидкість зміни й коефіцієнт узгоджені.",
+          "en": "The dimension of q/p matches y: the rate and the coefficient are consistent in q/p."
+        },
+        "reverse": {
+          "ru": "Проверка: p·y = {p_coef}·{result_value} должно равняться q = {q_rhs}.",
+          "uk": "Перевірка: p·y = {p_coef}·{result_value} має дорівнювати q = {q_rhs}.",
+          "en": "Check: p·y = {p_coef}·{result_value} must equal q = {q_rhs}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.linear_first_order_value",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Решение линейного уравнения y′ + p·y = q", "uk": "Розв'язання лінійного рівняння y′ + p·y = q", "en": "Solution of y′ + p·y = q" },
+      "short": {
+        "ru": "Решение плавно идёт от начального значения y0 к стационарному q/p по экспоненте e^(−p·x).",
+        "uk": "Розв'язок плавно йде від початкового значення y0 до стаціонарного q/p за експонентою e^(−p·x).",
+        "en": "The solution moves smoothly from y0 toward the steady state q/p along the exponential e^(−p·x)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем p = {p_coef}, q = {q_rhs}, y0 = {y0}, x = {x_val}: y = {q_rhs}/{p_coef} + ({y0} − {q_rhs}/{p_coef})·e^(−{p_coef}·{x_val}) = {result_value}.",
+          "uk": "Підставляємо p = {p_coef}, q = {q_rhs}, y0 = {y0}, x = {x_val}: y = {q_rhs}/{p_coef} + ({y0} − {q_rhs}/{p_coef})·e^(−{p_coef}·{x_val}) = {result_value}.",
+          "en": "Substitute p = {p_coef}, q = {q_rhs}, y0 = {y0}, x = {x_val}: y = {q_rhs}/{p_coef} + ({y0} − {q_rhs}/{p_coef})·e^(−{p_coef}·{x_val}) = {result_value}."
+        },
+        "why": {
+          "ru": "Решение = частное y_ст = q/p плюс общее решение однородного C·e^(−p·x). Начальное условие y(0) = y0 даёт C = y0 − q/p.",
+          "uk": "Розв'язок = частинний y_ст = q/p плюс загальний розв'язок однорідного C·e^(−p·x). Початкова умова y(0) = y0 дає C = y0 − q/p.",
+          "en": "The solution = particular y_st = q/p plus the homogeneous C·e^(−p·x). The condition y(0) = y0 gives C = y0 − q/p."
+        },
+        "result": {
+          "ru": "y({x_val}) = {result_value}.",
+          "uk": "y({x_val}) = {result_value}.",
+          "en": "y({x_val}) = {result_value}."
+        },
+        "formula": "y(x) = q/p + (y0 − q/p)·e^(−p·x)",
+        "substitution": "y({x_val}) = {q_rhs}/{p_coef} + ({y0} − {q_rhs}/{p_coef})·e^(−{p_coef}·{x_val})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Линейное уравнение описывает зарядку конденсатора, изменение температуры тела и скорость химической реакции первого порядка.",
+          "uk": "Лінійне рівняння описує зарядку конденсатора, зміну температури тіла й швидкість хімічної реакції першого порядку.",
+          "en": "This equation describes charging a capacitor, body temperature change and first-order reaction rates."
+        },
+        "micro_steps": [
+          { "ru": "Находим стационарное решение: y_ст = q/p.", "uk": "Знаходимо стаціонарний розв'язок: y_ст = q/p.", "en": "Find the steady state: y_st = q/p." },
+          { "ru": "Решение однородного: (y − q/p)′ = −p·(y − q/p), то есть (y − q/p) = C·e^(−p·x).", "uk": "Розв'язок однорідного: (y − q/p)′ = −p·(y − q/p), тобто (y − q/p) = C·e^(−p·x).", "en": "Homogeneous solution: (y − q/p)′ = −p·(y − q/p), so (y − q/p) = C·e^(−p·x)." },
+          { "ru": "Из y(0) = y0: C = y0 − q/p; подставляем x = {x_val} и получаем {result_value}.", "uk": "З y(0) = y0: C = y0 − q/p; підставляємо x = {x_val} й одержуємо {result_value}.", "en": "From y(0) = y0: C = y0 − q/p; substitute x = {x_val} to get {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Система «забывает» старт с темпом e^(−p·x): далеко от нуля остаётся только стационарный уровень q/p.",
+          "uk": "Система «забуває» старт із темпом e^(−p·x): далеко від нуля залишається лише стаціонарний рівень q/p.",
+          "en": "The system forgets the start at rate e^(−p·x): far out only the steady level q/p remains."
+        },
+        "why": {
+          "ru": "Однородное уравнение — то же разделяющееся y′ = −p·y, поэтому переход к равновесию всегда экспоненциальный.",
+          "uk": "Однорідне рівняння — те саме відокремлюване y′ = −p·y, тому перехід до рівноваги завжди експоненційний.",
+          "en": "The homogeneous equation is the separable y′ = −p·y, so the approach to equilibrium is always exponential."
+        },
+        "visual": {
+          "ru": "График выходит из (0, {y0}) и сглаженно подходит к горизонтали y = {q_rhs}/{p_coef}.",
+          "uk": "Графік виходить із (0, {y0}) і плавно наближається до горизонталі y = {q_rhs}/{p_coef}.",
+          "en": "The graph starts at (0, {y0}) and smoothly approaches the line y = {q_rhs}/{p_coef}."
+        },
+        "dimension": {
+          "ru": "p имеет размерность 1/x, q — размерность y/x; тогда q/p и y0 имеют одинаковую размерность y.",
+          "uk": "p має розмірність 1/x, q — розмірність y/x; тоді q/p і y0 мають однакову розмірність y.",
+          "en": "p has dimension 1/x and q has dimension y/x, so q/p and y0 share the dimension of y."
+        },
+        "reverse": {
+          "ru": "Проверка по начальному условию: подставим x = 0 — выражение даёт ровно y0 = {y0}.",
+          "uk": "Перевірка за початковою умовою: підставимо x = 0 — вираз дає рівно y0 = {y0}.",
+          "en": "Check the initial value: at x = 0 the expression returns exactly y0 = {y0}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.char_discriminant",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Дискриминант характеристического уравнения", "uk": "Дискримінант характеристичного рівняння", "en": "Discriminant of the characteristic equation" },
+      "short": {
+        "ru": "Для y″ + p·y′ + q·y = 0 характеристическое уравнение r² + p·r + q = 0 имеет D = p² − 4q.",
+        "uk": "Для y″ + p·y′ + q·y = 0 характеристичне рівняння r² + p·r + q = 0 має D = p² − 4q.",
+        "en": "For y″ + p·y′ + q·y = 0 the characteristic equation is r² + p·r + q = 0 with D = p² − 4q."
+      },
+      "detailed": {
+        "what": {
+          "ru": "D = p² − 4q = {p_coef}² − 4·{q_coef} = {result_value}.",
+          "uk": "D = p² − 4q = {p_coef}² − 4·{q_coef} = {result_value}.",
+          "en": "D = p² − 4q = {p_coef}² − 4·{q_coef} = {result_value}."
+        },
+        "why": {
+          "ru": "Подстановка y = e^(r·x) сводит уравнение к r² + p·r + q = 0; знак дискриминанта решает, будет ли два действительных корня, один кратный или пара комплексных.",
+          "uk": "Підстановка y = e^(r·x) зводить рівняння до r² + p·r + q = 0; знак дискримінанта вирішує, чи буде два дійсних корені, один кратний чи пара комплексних.",
+          "en": "The substitution y = e^(r·x) reduces the equation to r² + p·r + q = 0; the sign of D tells whether there are two real roots, a double root, or a complex pair."
+        },
+        "result": {
+          "ru": "D = {result_value}.",
+          "uk": "D = {result_value}.",
+          "en": "D = {result_value}."
+        },
+        "formula": "D = p² − 4q",
+        "substitution": "D = {p_coef}² − 4·{q_coef}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Первый шаг решения любого линейного однородного уравнения второго порядка с постоянными коэффициентами — составить характеристическое уравнение.",
+          "uk": "Перший крок розв'язання будь-якого лінійного однорідного рівняння другого порядку зі сталими коефіцієнтами — скласти характеристичне рівняння."
+        },
+        "micro_steps": [
+          { "ru": "Ищем решение в виде y = e^(r·x).", "uk": "Шукаємо розв'язок у вигляді y = e^(r·x).", "en": "Look for a solution y = e^(r·x)." },
+          { "ru": "Подстановка даёт e^(r·x)·(r² + p·r + q) = 0.", "uk": "Підстановка дає e^(r·x)·(r² + p·r + q) = 0.", "en": "Substitution gives e^(r·x)·(r² + p·r + q) = 0." },
+          { "ru": "Считаем D = p² − 4q = {result_value}.", "uk": "Обчислюємо D = p² − 4q = {result_value}.", "en": "Compute D = p² − 4q = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "D — это «диагноз» уравнения: D > 0 — два разных корня, D = 0 — один, D < 0 — колебания.",
+          "uk": "D — це «діагноз» рівняння: D > 0 — два різних корені, D = 0 — один, D < 0 — коливання.",
+          "en": "D is the equation's diagnosis: D > 0 — two roots, D = 0 — one root, D < 0 — oscillations."
+        },
+        "why": {
+          "ru": "Та же формула дискриминанта, что и для квадратного уравнения, потому что характеристическое уравнение и есть квадратное.",
+          "uk": "Та сама формула дискримінанта, що й для квадратного рівняння, бо характеристичне рівняння і є квадратним.",
+          "en": "The same discriminant formula as for a quadratic equation, because the characteristic equation is quadratic."
+        },
+        "visual": {
+          "ru": "Парабола f(r) = r² + p·r + q пересекает ось r в двух точках при D > 0 и не пересекает её при D < 0.",
+          "uk": "Парабола f(r) = r² + p·r + q перетинає вісь r у двох точках при D > 0 і не перетинає її при D < 0.",
+          "en": "The parabola f(r) = r² + p·r + q crosses the r-axis twice for D > 0 and not at all for D < 0."
+        },
+        "dimension": {
+          "ru": "r и p имеют размерность 1/x, q — 1/x², поэтому p² и 4q складываются корректно.",
+          "uk": "r і p мають розмірність 1/x, q — 1/x², тому p² і 4q додаються коректно.",
+          "en": "r and p have dimension 1/x and q has 1/x², so p² and 4q add consistently."
+        },
+        "reverse": {
+          "ru": "Проверка: q = (p² − D)/4 = ({p_coef}² − {result_value})/4 должно дать {q_coef}.",
+          "uk": "Перевірка: q = (p² − D)/4 = ({p_coef}² − {result_value})/4 має дати {q_coef}.",
+          "en": "Check: q = (p² − D)/4 = ({p_coef}² − {result_value})/4 must give {q_coef}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.char_root_larger",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Больший корень характеристического уравнения", "uk": "Більший корінь характеристичного рівняння", "en": "Larger characteristic root" },
+      "short": {
+        "ru": "При D = p² − 4q > 0 больший корень равен r₁ = (−p + √D)/2.",
+        "uk": "При D = p² − 4q > 0 більший корінь дорівнює r₁ = (−p + √D)/2.",
+        "en": "For D = p² − 4q > 0 the larger root is r₁ = (−p + √D)/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "D = {p_coef}² − 4·{q_coef}; r₁ = (−{p_coef} + √D)/2 = {result_value}.",
+          "uk": "D = {p_coef}² − 4·{q_coef}; r₁ = (−{p_coef} + √D)/2 = {result_value}.",
+          "en": "D = {p_coef}² − 4·{q_coef}; r₁ = (−{p_coef} + √D)/2 = {result_value}."
+        },
+        "why": {
+          "ru": "Корни квадратного уравнения r² + p·r + q = 0 считаются по формуле r = (−p ± √D)/2; знак «+» даёт больший корень.",
+          "uk": "Корені квадратного рівняння r² + p·r + q = 0 обчислюються за формулою r = (−p ± √D)/2; знак «+» дає більший корінь.",
+          "en": "The roots of r² + p·r + q = 0 are r = (−p ± √D)/2; the plus sign gives the larger root."
+        },
+        "result": {
+          "ru": "r₁ = {result_value}.",
+          "uk": "r₁ = {result_value}.",
+          "en": "r₁ = {result_value}."
+        },
+        "formula": "r₁ = (−p + √D)/2",
+        "substitution": "r₁ = (−{p_coef} + √({p_coef}² − 4·{q_coef}))/2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Два различных действительных корня дают решение y = c1·e^(r1·x) + c2·e^(r2·x).",
+          "uk": "Два різних дійсних корені дають розв'язок y = c1·e^(r1·x) + c2·e^(r2·x).",
+          "en": "Two distinct real roots give the solution y = c1·e^(r1·x) + c2·e^(r2·x)."
+        },
+        "micro_steps": [
+          { "ru": "Считаем D = p² − 4q.", "uk": "Обчислюємо D = p² − 4q.", "en": "Compute D = p² − 4q." },
+          { "ru": "√D существует, так как D > 0.", "uk": "√D існує, оскільки D > 0.", "en": "√D exists because D > 0." },
+          { "ru": "r₁ = (−p + √D)/2 = {result_value}.", "uk": "r₁ = (−p + √D)/2 = {result_value}.", "en": "r₁ = (−p + √D)/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Корень r₁ — слагаемое с более быстрым ростом (или медленным убыванием) в решении.",
+          "uk": "Корінь r₁ — доданок із швидшим зростанням (або повільнішим спаданням) у розв'язку.",
+          "en": "The root r₁ is the term with faster growth (or slower decay) in the solution."
+        },
+        "why": {
+          "ru": "Это обычная формула корней квадратного уравнения — характеристическое уравнение квадратное.",
+          "uk": "Це звичайна формула коренів квадратного рівняння — характеристичне рівняння квадратне.",
+          "en": "It is the usual quadratic formula — the characteristic equation is quadratic."
+        },
+        "visual": {
+          "ru": "Парабола f(r) пересекает ось в двух точках; r₁ — правая из них.",
+          "uk": "Парабола f(r) перетинає вісь у двох точках; r₁ — права з них.",
+          "en": "The parabola f(r) crosses the axis twice; r₁ is the right intersection."
+        },
+        "dimension": {
+          "ru": "r₁ имеет размерность 1/x — как и p.",
+          "uk": "r₁ має розмірність 1/x — як і p.",
+          "en": "r₁ has dimension 1/x, like p."
+        },
+        "reverse": {
+          "ru": "Проверка: r₁² + p·r₁ + q = 0 при r₁ = {result_value}.",
+          "uk": "Перевірка: r₁² + p·r₁ + q = 0 при r₁ = {result_value}.",
+          "en": "Check: r₁² + p·r₁ + q = 0 for r₁ = {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.char_root_smaller",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Меньший корень характеристического уравнения", "uk": "Менший корінь характеристичного рівняння", "en": "Smaller characteristic root" },
+      "short": {
+        "ru": "При D = p² − 4q > 0 меньший корень равен r₂ = (−p − √D)/2.",
+        "uk": "При D = p² − 4q > 0 менший корінь дорівнює r₂ = (−p − √D)/2.",
+        "en": "For D = p² − 4q > 0 the smaller root is r₂ = (−p − √D)/2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "D = {p_coef}² − 4·{q_coef}; r₂ = (−{p_coef} − √D)/2 = {result_value}.",
+          "uk": "D = {p_coef}² − 4·{q_coef}; r₂ = (−{p_coef} − √D)/2 = {result_value}.",
+          "en": "D = {p_coef}² − 4·{q_coef}; r₂ = (−{p_coef} − √D)/2 = {result_value}."
+        },
+        "why": {
+          "ru": "Знак «−» в формуле r = (−p ± √D)/2 даёт меньший корень характеристического уравнения.",
+          "uk": "Знак «−» у формулі r = (−p ± √D)/2 дає менший корінь характеристичного рівняння.",
+          "en": "The minus sign in r = (−p ± √D)/2 gives the smaller root of the characteristic equation."
+        },
+        "result": {
+          "ru": "r₂ = {result_value}.",
+          "uk": "r₂ = {result_value}.",
+          "en": "r₂ = {result_value}."
+        },
+        "formula": "r₂ = (−p − √D)/2",
+        "substitution": "r₂ = (−{p_coef} − √({p_coef}² − 4·{q_coef}))/2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Меньший корень вместе с базовым решением e^(r2·x) объясняет медленный режим системы.",
+          "uk": "Менший корінь разом із базовим розв'язком e^(r2·x) пояснює повільний режим системи."
+        },
+        "micro_steps": [
+          { "ru": "Считаем D = p² − 4q.", "uk": "Обчислюємо D = p² − 4q.", "en": "Compute D = p² − 4q." },
+          { "ru": "Выбираем знак «−» перед корнем.", "uk": "Вибираємо знак «−» перед коренем.", "en": "Choose the minus sign before the root." },
+          { "ru": "r₂ = (−p − √D)/2 = {result_value}.", "uk": "r₂ = (−p − √D)/2 = {result_value}.", "en": "r₂ = (−p − √D)/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "r₂ — слагаемое, которое быстрее убывает или медленнее растёт, чем r₁.",
+          "uk": "r₂ — доданок, який швидше спадає або повільніше зростає, ніж r₁.",
+          "en": "r₂ is the term that decays faster or grows slower than r₁."
+        },
+        "why": {
+          "ru": "Это вторая точка пересечения параболы f(r) = r² + p·r + q с осью r.",
+          "uk": "Це друга точка перетину параболи f(r) = r² + p·r + q з віссю r.",
+          "en": "It is the second intersection of the parabola f(r) = r² + p·r + q with the r-axis."
+        },
+        "visual": {
+          "ru": "Из двух пересечений параболы с осью r₂ — левая точка.",
+          "uk": "З двох перетинів параболи з віссю r₂ — ліва точка.",
+          "en": "Of the two intersections, r₂ is the left one."
+        },
+        "dimension": {
+          "ru": "r₂ имеет размерность 1/x — как и p.",
+          "uk": "r₂ має розмірність 1/x — як і p.",
+          "en": "r₂ has dimension 1/x, like p."
+        },
+        "reverse": {
+          "ru": "Проверка: r₂² + p·r₂ + q = 0 при r₂ = {result_value}.",
+          "uk": "Перевірка: r₂² + p·r₂ + q = 0 при r₂ = {result_value}.",
+          "en": "Check: r₂² + p·r₂ + q = 0 for r₂ = {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.real_solution_value",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Значение решения при двух действительных корнях", "uk": "Значення розв'язку при двох дійсних коренях", "en": "Solution value for two real roots" },
+      "short": {
+        "ru": "При разных действительных корнях y(x) = c1·e^(r1·x) + c2·e^(r2·x).",
+        "uk": "При різних дійсних коренях y(x) = c1·e^(r1·x) + c2·e^(r2·x).",
+        "en": "For distinct real roots y(x) = c1·e^(r1·x) + c2·e^(r2·x)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Подставляем c1 = {c1}, c2 = {c2}, r1 = {r1}, r2 = {r2}, x = {x_val}: y = {c1}·e^({r1}·{x_val}) + {c2}·e^({r2}·{x_val}) = {result_value}.",
+          "uk": "Підставляємо c1 = {c1}, c2 = {c2}, r1 = {r1}, r2 = {r2}, x = {x_val}: y = {c1}·e^({r1}·{x_val}) + {c2}·e^({r2}·{x_val}) = {result_value}.",
+          "en": "Substitute c1 = {c1}, c2 = {c2}, r1 = {r1}, r2 = {r2}, x = {x_val}: y = {c1}·e^({r1}·{x_val}) + {c2}·e^({r2}·{x_val}) = {result_value}."
+        },
+        "why": {
+          "ru": "Решение однородного линейного уравнения — линейная комбинация двух частных решений e^(r1·x) и e^(r2·x), коэффициенты c1 и c2 задаются начальными условиями.",
+          "uk": "Розв'язок однорідного лінійного рівняння — лінійна комбінація двох частинних розв'язків e^(r1·x) і e^(r2·x), коефіцієнти c1 і c2 задаються початковими умовами.",
+          "en": "The solution of the homogeneous linear equation is a linear combination of the two particular solutions e^(r1·x) and e^(r2·x), with c1 and c2 set by the initial conditions."
+        },
+        "result": {
+          "ru": "y({x_val}) = {result_value}.",
+          "uk": "y({x_val}) = {result_value}.",
+          "en": "y({x_val}) = {result_value}."
+        },
+        "formula": "y(x) = c1·e^(r1·x) + c2·e^(r2·x)",
+        "substitution": "y({x_val}) = {c1}·e^({r1}·{x_val}) + {c2}·e^({r2}·{x_val})"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Два корня — две независимые экспоненты; их сумма с коэффициентами c1 и c2 и есть общее решение.",
+          "uk": "Два корені — дві незалежні експоненти; їх сума з коефіцієнтами c1 і c2 і є загальним розв'язком.",
+          "en": "Two roots — two independent exponentials; their sum with coefficients c1 and c2 is the general solution."
+        },
+        "micro_steps": [
+          { "ru": "Основа: e^(r1·x) и e^(r2·x) — частные решения.", "uk": "Основа: e^(r1·x) і e^(r2·x) — частинні розв'язки.", "en": "Basis: e^(r1·x) and e^(r2·x) are particular solutions." },
+          { "ru": "Умножаем на c1 и c2 и складываем.", "uk": "Множимо на c1 і c2 і додаємо.", "en": "Multiply by c1 and c2 and add." },
+          { "ru": "Подставляем x = {x_val}: результат {result_value}.", "uk": "Підставляємо x = {x_val}: результат {result_value}.", "en": "Substitute x = {x_val}: the result is {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Сумма двух затухающих или растущих экспонент — график плавный, без колебаний.",
+          "uk": "Сума двох затухаючих або зростаючих експонент — графік плавний, без коливань.",
+          "en": "A sum of two decaying or growing exponentials — a smooth graph without oscillations."
+        },
+        "why": {
+          "ru": "При действительных разных корнях решения не колеблются, поэтому форма — две экспоненты.",
+          "uk": "При дійсних різних коренях розв'язки не коливаються, тому форма — дві експоненти.",
+          "en": "Distinct real roots do not oscillate, so the form is two exponentials."
+        },
+        "visual": {
+          "ru": "График проходит через y(0) = c1 + c2 и далее определяется двумя экспоненциальными трендами.",
+          "uk": "Графік проходить через y(0) = c1 + c2 і далі визначається двома експоненційними трендами.",
+          "en": "The graph starts at y(0) = c1 + c2 and is then shaped by two exponential trends."
+        },
+        "dimension": {
+          "ru": "r1, r2 имеют размерность 1/x, показатели r·x безразмерны, c1 и c2 имеют размерность y.",
+          "uk": "r1, r2 мають розмірність 1/x, показники r·x безрозмірні, c1 і c2 мають розмірність y.",
+          "en": "r1 and r2 have dimension 1/x, the exponents r·x are dimensionless, and c1, c2 have the dimension of y."
+        },
+        "reverse": {
+          "ru": "Проверка: c1 = (y − c2·e^(r2·x))/e^(r1·x) = ({result_value} − {c2}·e^({r2}·{x_val}))/e^({r1}·{x_val}) ≈ {c1}.",
+          "uk": "Перевірка: c1 = (y − c2·e^(r2·x))/e^(r1·x) = ({result_value} − {c2}·e^({r2}·{x_val}))/e^({r1}·{x_val}) ≈ {c1}.",
+          "en": "Check: c1 = (y − c2·e^(r2·x))/e^(r1·x) = ({result_value} − {c2}·e^({r2}·{x_val}))/e^({r1}·{x_val}) ≈ {c1}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.complex_decay_rate",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Показатель затухания при комплексных корнях", "uk": "Показник затухання при комплексних коренях", "en": "Decay rate for complex roots" },
+      "short": {
+        "ru": "Действительная часть комплексных корней α = −p/2 задаёт экспоненциальную оболочку e^(α·x).",
+        "uk": "Дійсна частина комплексних коренів α = −p/2 задає експоненційну оболонку e^(α·x).",
+        "en": "The real part of the complex roots α = −p/2 defines the exponential envelope e^(α·x)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "α = −p/2 = −{p_coef}/2 = {result_value}.",
+          "uk": "α = −p/2 = −{p_coef}/2 = {result_value}.",
+          "en": "α = −p/2 = −{p_coef}/2 = {result_value}."
+        },
+        "why": {
+          "ru": "При D < 0 корни равны −p/2 ± i·√(4q − p²)/2; действительная часть −p/2 выносится в экспоненту e^(−p·x/2), остаётся гармоническое колебание.",
+          "uk": "При D < 0 корені дорівнюють −p/2 ± i·√(4q − p²)/2; дійсна частина −p/2 виноситься в експоненту e^(−p·x/2), залишається гармонічне коливання.",
+          "en": "For D < 0 the roots are −p/2 ± i·√(4q − p²)/2; the real part −p/2 goes into the exponential e^(−p·x/2), leaving a harmonic oscillation."
+        },
+        "result": {
+          "ru": "α = {result_value}.",
+          "uk": "α = {result_value}.",
+          "en": "α = {result_value}."
+        },
+        "formula": "α = −p/2",
+        "substitution": "α = −{p_coef}/2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Когда характеристическое уравнение даёт комплексную пару, у решения есть две части: затухание или рост и колебание.",
+          "uk": "Коли характеристичне рівняння дає комплексну пару, у розв'язку є дві частини: затухання або зростання й коливання."
+        },
+        "micro_steps": [
+          { "ru": "r = −p/2 ± i·ω.", "uk": "r = −p/2 ± i·ω.", "en": "r = −p/2 ± i·ω." },
+          { "ru": "e^(r·x) = e^(−p·x/2)·(cos(ω·x) + i·sin(ω·x)).", "uk": "e^(r·x) = e^(−p·x/2)·(cos(ω·x) + i·sin(ω·x)).", "en": "e^(r·x) = e^(−p·x/2)·(cos(ω·x) + i·sin(ω·x))." },
+          { "ru": "α = −{p_coef}/2 = {result_value}.", "uk": "α = −{p_coef}/2 = {result_value}.", "en": "α = −{p_coef}/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "α показывает, насколько быстро колебания затухают (α < 0) или разрастаются (α > 0).",
+          "uk": "α показує, наскільки швидко коливання затухають (α < 0) або розростаються (α > 0).",
+          "en": "α shows how fast oscillations decay (α < 0) or grow (α > 0)."
+        },
+        "why": {
+          "ru": "Это вещественная часть корня, отвечающая за множитель e^(α·x) в решении.",
+          "uk": "Це дійсна частина кореня, що відповідає за множник e^(α·x) у розв'язку.",
+          "en": "It is the real part of the root, responsible for the e^(α·x) factor."
+        },
+        "visual": {
+          "ru": "Огибающая колебаний — экспонента e^(α·x): при α = {result_value} она сжимается или растёт.",
+          "uk": "Обвідна коливань — експонента e^(α·x): при α = {result_value} вона стискається або зростає.",
+          "en": "The oscillation envelope is the exponential e^(α·x): at α = {result_value} it shrinks or grows."
+        },
+        "dimension": {
+          "ru": "α имеет размерность 1/x — как и p.",
+          "uk": "α має розмірність 1/x — як і p.",
+          "en": "α has dimension 1/x, like p."
+        },
+        "reverse": {
+          "ru": "Проверка: p = −2α = −2·{result_value} должно дать {p_coef}.",
+          "uk": "Перевірка: p = −2α = −2·{result_value} має дати {p_coef}.",
+          "en": "Check: p = −2α = −2·{result_value} must give {p_coef}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.complex_omega",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Частота колебаний при комплексных корнях", "uk": "Частота коливань при комплексних коренях", "en": "Oscillation frequency for complex roots" },
+      "short": {
+        "ru": "Мнимая часть корней ω = √(4q − p²)/2 задаёт частоту колебаний.",
+        "uk": "Уявна частина коренів ω = √(4q − p²)/2 задає частоту коливань.",
+        "en": "The imaginary part of the roots ω = √(4q − p²)/2 gives the oscillation frequency."
+      },
+      "detailed": {
+        "what": {
+          "ru": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}.",
+          "uk": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}.",
+          "en": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}."
+        },
+        "why": {
+          "ru": "При D < 0 корни равны −p/2 ± i·√(4q − p²)/2; мнимая часть и есть круговая частота cos(ω·x) и sin(ω·x).",
+          "uk": "При D < 0 корені дорівнюють −p/2 ± i·√(4q − p²)/2; уявна частина і є колова частота cos(ω·x) і sin(ω·x).",
+          "en": "For D < 0 the roots are −p/2 ± i·√(4q − p²)/2; the imaginary part is the angular frequency of cos(ω·x) and sin(ω·x)."
+        },
+        "result": {
+          "ru": "ω = {result_value}.",
+          "uk": "ω = {result_value}.",
+          "en": "ω = {result_value}."
+        },
+        "formula": "ω = √(4q − p²)/2",
+        "substitution": "ω = √(4·{q_coef} − {p_coef}²)/2"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Частота колебаний определяется коэффициентами уравнения, а не начальными условиями.",
+          "uk": "Частота коливань визначається коефіцієнтами рівняння, а не початковими умовами.",
+          "en": "The oscillation frequency is set by the equation's coefficients, not by the initial conditions."
+        },
+        "micro_steps": [
+          { "ru": "Условие колебаний: 4q − p² > 0.", "uk": "Умова коливань: 4q − p² > 0.", "en": "Oscillation condition: 4q − p² > 0." },
+          { "ru": "Корни: r = −p/2 ± i·√(4q − p²)/2.", "uk": "Корені: r = −p/2 ± i·√(4q − p²)/2.", "en": "Roots: r = −p/2 ± i·√(4q − p²)/2." },
+          { "ru": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}.", "uk": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}.", "en": "ω = √(4·{q_coef} − {p_coef}²)/2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "ω — «скорость вращения» решения: чем больше ω, тем чаще колеблется график.",
+          "uk": "ω — «швидкість обертання» розв'язку: чим більше ω, тим частіше коливається графік.",
+          "en": "ω is the rotation speed of the solution: bigger ω means the graph oscillates faster."
+        },
+        "why": {
+          "ru": "Период колебаний T = 2π/ω; он зависит только от ω.",
+          "uk": "Період коливань T = 2π/ω; він залежить лише від ω.",
+          "en": "The oscillation period is T = 2π/ω; it depends only on ω."
+        },
+        "visual": {
+          "ru": "График колеблется по cos(ω·x) и sin(ω·x) с частотой ω = {result_value} внутри затухающей оболочки.",
+          "uk": "Графік коливається за cos(ω·x) і sin(ω·x) з частотою ω = {result_value} усередині затухаючої обвідної.",
+          "en": "The graph oscillates with cos(ω·x) and sin(ω·x) at frequency ω = {result_value} inside the decaying envelope."
+        },
+        "dimension": {
+          "ru": "ω имеет размерность 1/x — как и p.",
+          "uk": "ω має розмірність 1/x — як і p.",
+          "en": "ω has dimension 1/x, like p."
+        },
+        "reverse": {
+          "ru": "Проверка: q = p²/4 + ω² = {p_coef}²/4 + {result_value}² должно дать {q_coef}.",
+          "uk": "Перевірка: q = p²/4 + ω² = {p_coef}²/4 + {result_value}² має дати {q_coef}.",
+          "en": "Check: q = p²/4 + ω² = {p_coef}²/4 + {result_value}² must give {q_coef}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.cauchy_c1_real",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Задача Коши: коэффициент c1", "uk": "Задача Коші: коефіцієнт c1", "en": "Cauchy problem: coefficient c1" },
+      "short": {
+        "ru": "Из y(0) = y0 и y′(0) = v0: c1 = (v0 − y0·r2)/(r1 − r2).",
+        "uk": "З y(0) = y0 і y′(0) = v0: c1 = (v0 − y0·r2)/(r1 − r2).",
+        "en": "From y(0) = y0 and y′(0) = v0: c1 = (v0 − y0·r2)/(r1 − r2)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "c1 = (v0 − y0·r2)/(r1 − r2) = ({v0} − {y0}·({r2}))/({r1} − ({r2})) = {result_value}.",
+          "uk": "c1 = (v0 − y0·r2)/(r1 − r2) = ({v0} − {y0}·({r2}))/({r1} − ({r2})) = {result_value}.",
+          "en": "c1 = (v0 − y0·r2)/(r1 − r2) = ({v0} − {y0}·({r2}))/({r1} − ({r2})) = {result_value}."
+        },
+        "why": {
+          "ru": "Подстановка x = 0 в y = c1·e^(r1·x) + c2·e^(r2·x) даёт c1 + c2 = y0, а в производную — c1·r1 + c2·r2 = v0. Решая систему, получаем формулу для c1.",
+          "uk": "Підстановка x = 0 в y = c1·e^(r1·x) + c2·e^(r2·x) дає c1 + c2 = y0, а в похідну — c1·r1 + c2·r2 = v0. Розв'язуючи систему, одержуємо формулу для c1.",
+          "en": "Setting x = 0 in y = c1·e^(r1·x) + c2·e^(r2·x) gives c1 + c2 = y0, and in the derivative c1·r1 + c2·r2 = v0. Solving the system gives c1."
+        },
+        "result": {
+          "ru": "c1 = {result_value}.",
+          "uk": "c1 = {result_value}.",
+          "en": "c1 = {result_value}."
+        },
+        "formula": "c1 = (v0 − y0·r2)/(r1 − r2)",
+        "substitution": "c1 = ({v0} − {y0}·({r2}))/({r1} − ({r2}))"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Задача Коши — это два начальных условия для уравнения второго порядка; они однозначно задают c1 и c2.",
+          "uk": "Задача Коші — це дві початкові умови для рівняння другого порядку; вони однозначно задають c1 і c2.",
+          "en": "The Cauchy problem is two initial conditions for a second-order equation; they uniquely fix c1 and c2."
+        },
+        "micro_steps": [
+          { "ru": "y(0) = c1 + c2 = y0.", "uk": "y(0) = c1 + c2 = y0.", "en": "y(0) = c1 + c2 = y0." },
+          { "ru": "y′(0) = c1·r1 + c2·r2 = v0.", "uk": "y′(0) = c1·r1 + c2·r2 = v0.", "en": "y′(0) = c1·r1 + c2·r2 = v0." },
+          { "ru": "Исключаем c2: c1·(r1 − r2) = v0 − y0·r2, откуда c1 = {result_value}.", "uk": "Виключаємо c2: c1·(r1 − r2) = v0 − y0·r2, звідки c1 = {result_value}.", "en": "Eliminate c2: c1·(r1 − r2) = v0 − y0·r2, hence c1 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "c1 назначает долю быстрой (или медленной) экспоненты так, чтобы угодить и значению, и наклону в нуле.",
+          "uk": "c1 призначає частку швидкої (або повільної) експоненти так, щоб догодити і значенню, і нахилу в нулі.",
+          "en": "c1 sets the share of the faster (or slower) exponential to match both the value and the slope at zero."
+        },
+        "why": {
+          "ru": "Система из двух линейных уравнений с определителем r1 − r2 ≠ 0 имеет единственное решение.",
+          "uk": "Система з двох лінійних рівнянь з визначником r1 − r2 ≠ 0 має єдиний розв'язок.",
+          "en": "The two linear equations have determinant r1 − r2 ≠ 0 and a unique solution."
+        },
+        "visual": {
+          "ru": "Через точку (0, {y0}) с наклоном {v0} проходит ровно одна комбинация двух экспонент.",
+          "uk": "Через точку (0, {y0}) з нахилом {v0} проходить рівно одна комбінація двох експонент.",
+          "en": "Exactly one combination of the two exponentials passes through (0, {y0}) with slope {v0}."
+        },
+        "dimension": {
+          "ru": "c1 имеет размерность y; v0 — размерность y/x, r — 1/x, поэтому v0 и y0·r2 складываются корректно.",
+          "uk": "c1 має розмірність y; v0 — розмірність y/x, r — 1/x, тому v0 і y0·r2 додаються коректно.",
+          "en": "c1 has the dimension of y; v0 is y/x and r is 1/x, so v0 and y0·r2 add correctly."
+        },
+        "reverse": {
+          "ru": "Проверка: c1·r1 + c2·r2 = v0 при c1 = {result_value}.",
+          "uk": "Перевірка: c1·r1 + c2·r2 = v0 при c1 = {result_value}.",
+          "en": "Check: c1·r1 + c2·r2 = v0 with c1 = {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.cauchy_c2_real",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Задача Коши: коэффициент c2", "uk": "Задача Коші: коефіцієнт c2", "en": "Cauchy problem: coefficient c2" },
+      "short": {
+        "ru": "Из y(0) = y0 и y′(0) = v0: c2 = (y0·r1 − v0)/(r1 − r2).",
+        "uk": "З y(0) = y0 і y′(0) = v0: c2 = (y0·r1 − v0)/(r1 − r2).",
+        "en": "From y(0) = y0 and y′(0) = v0: c2 = (y0·r1 − v0)/(r1 − r2)."
+      },
+      "detailed": {
+        "what": {
+          "ru": "c2 = (y0·r1 − v0)/(r1 − r2) = ({y0}·({r1}) − {v0})/({r1} − ({r2})) = {result_value}.",
+          "uk": "c2 = (y0·r1 − v0)/(r1 − r2) = ({y0}·({r1}) − {v0})/({r1} − ({r2})) = {result_value}.",
+          "en": "c2 = (y0·r1 − v0)/(r1 − r2) = ({y0}·({r1}) − {v0})/({r1} − ({r2})) = {result_value}."
+        },
+        "why": {
+          "ru": "Из системы c1 + c2 = y0 и c1·r1 + c2·r2 = v0 исключаем c1: c2·(r1 − r2) = y0·r1 − v0.",
+          "uk": "Із системи c1 + c2 = y0 і c1·r1 + c2·r2 = v0 виключаємо c1: c2·(r1 − r2) = y0·r1 − v0.",
+          "en": "From c1 + c2 = y0 and c1·r1 + c2·r2 = v0 eliminate c1: c2·(r1 − r2) = y0·r1 − v0."
+        },
+        "result": {
+          "ru": "c2 = {result_value}.",
+          "uk": "c2 = {result_value}.",
+          "en": "c2 = {result_value}."
+        },
+        "formula": "c2 = (y0·r1 − v0)/(r1 − r2)",
+        "substitution": "c2 = ({y0}·({r1}) − {v0})/({r1} − ({r2}))"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Вторая половина задачи Коши: c2 получается симметрично c1, с заменой r1 ↔ r2 и знаком.",
+          "uk": "Друга половина задачі Коші: c2 виходить симетрично до c1, із заміною r1 ↔ r2 і знаком.",
+          "en": "The second half of the Cauchy problem: c2 follows symmetrically from c1 by swapping r1 ↔ r2 and the sign."
+        },
+        "micro_steps": [
+          { "ru": "c1 + c2 = y0.", "uk": "c1 + c2 = y0.", "en": "c1 + c2 = y0." },
+          { "ru": "c1·r1 + c2·r2 = v0.", "uk": "c1·r1 + c2·r2 = v0.", "en": "c1·r1 + c2·r2 = v0." },
+          { "ru": "c2·(r1 − r2) = y0·r1 − v0, откуда c2 = {result_value}.", "uk": "c2·(r1 − r2) = y0·r1 − v0, звідки c2 = {result_value}.", "en": "c2·(r1 − r2) = y0·r1 − v0, hence c2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "c2 — доля второй экспоненты; вместе с c1 они подгоняют решение под старт.",
+          "uk": "c2 — частка другої експоненти; разом із c1 вони підганяють розв'язок під старт.",
+          "en": "c2 is the share of the second exponential; together with c1 it fits the start."
+        },
+        "why": {
+          "ru": "Формула симметрична c1: достаточно поменять местами r1 и r2 — и получится c2.",
+          "uk": "Формула симетрична до c1: достатньо поміняти місцями r1 і r2 — і вийде c2.",
+          "en": "The formula is symmetric to c1: swap r1 and r2 to get c2."
+        },
+        "visual": {
+          "ru": "Вместе c1 и c2 задают кривую, проходящую через (0, {y0}) с наклоном {v0}.",
+          "uk": "Разом c1 і c2 задають криву, що проходить через (0, {y0}) з нахилом {v0}.",
+          "en": "Together c1 and c2 define the curve through (0, {y0}) with slope {v0}."
+        },
+        "dimension": {
+          "ru": "c2 имеет размерность y; y0·r1 и v0 имеют размерность y/x.",
+          "uk": "c2 має розмірність y; y0·r1 і v0 мають розмірність y/x.",
+          "en": "c2 has the dimension of y; y0·r1 and v0 have dimension y/x."
+        },
+        "reverse": {
+          "ru": "Проверка: c1 + c2 = y0 при c2 = {result_value}.",
+          "uk": "Перевірка: c1 + c2 = y0 при c2 = {result_value}.",
+          "en": "Check: c1 + c2 = y0 with c2 = {result_value}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.cauchy_c1_complex",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Задача Коши при комплексных корнях: c1", "uk": "Задача Коші при комплексних коренях: c1", "en": "Cauchy problem with complex roots: c1" },
+      "short": {
+        "ru": "При комплексных корнях решение y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)), и из y(0) = y0 следует c1 = y0.",
+        "uk": "При комплексних коренях розв'язок y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)), і з y(0) = y0 випливає c1 = y0.",
+        "en": "With complex roots y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)), and y(0) = y0 gives c1 = y0."
+      },
+      "detailed": {
+        "what": {
+          "ru": "c1 = y0 = {y0}; результат c1 = {result_value}.",
+          "uk": "c1 = y0 = {y0}; результат c1 = {result_value}.",
+          "en": "c1 = y0 = {y0}; the result is c1 = {result_value}."
+        },
+        "why": {
+          "ru": "При x = 0: e^0 = 1, cos 0 = 1, sin 0 = 0, поэтому y(0) = c1.",
+          "uk": "При x = 0: e^0 = 1, cos 0 = 1, sin 0 = 0, тому y(0) = c1.",
+          "en": "At x = 0: e^0 = 1, cos 0 = 1, sin 0 = 0, so y(0) = c1."
+        },
+        "result": {
+          "ru": "c1 = {result_value}.",
+          "uk": "c1 = {result_value}.",
+          "en": "c1 = {result_value}."
+        },
+        "formula": "c1 = y0",
+        "substitution": "c1 = {y0}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "При колебательном режиме начальное значение целиком попадает в косинусную часть.",
+          "uk": "При коливальному режимі початкове значення цілком потрапляє в косинусну частину.",
+          "en": "In the oscillatory regime the initial value goes entirely into the cosine part."
+        },
+        "micro_steps": [
+          { "ru": "Подставляем x = 0 в решение.", "uk": "Підставляємо x = 0 у розв'язок.", "en": "Substitute x = 0 into the solution." },
+          { "ru": "y(0) = c1·1 + c2·0 = c1.", "uk": "y(0) = c1·1 + c2·0 = c1.", "en": "y(0) = c1·1 + c2·0 = c1." },
+          { "ru": "c1 = y0 = {result_value}.", "uk": "c1 = y0 = {result_value}.", "en": "c1 = y0 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "c1 — это просто начальная высота колебания.",
+          "uk": "c1 — це просто початкова висота коливання.",
+          "en": "c1 is simply the initial height of the oscillation."
+        },
+        "why": {
+          "ru": "cos 0 = 1 и sin 0 = 0 отделяют c1 от c2 в нуле.",
+          "uk": "cos 0 = 1 і sin 0 = 0 відокремлюють c1 від c2 у нулі.",
+          "en": "cos 0 = 1 and sin 0 = 0 separate c1 from c2 at zero."
+        },
+        "visual": {
+          "ru": "График стартует на высоте y0 = {result_value}: это и есть c1.",
+          "uk": "Графік стартує на висоті y0 = {result_value}: це і є c1.",
+          "en": "The graph starts at height y0 = {result_value}: that is c1."
+        },
+        "dimension": {
+          "ru": "c1 имеет размерность y — как и y0.",
+          "uk": "c1 має розмірність y — як і y0.",
+          "en": "c1 has the dimension of y, like y0."
+        },
+        "reverse": {
+          "ru": "Проверка: c1 = y0 = {y0}.",
+          "uk": "Перевірка: c1 = y0 = {y0}.",
+          "en": "Check: c1 = y0 = {y0}."
+        }
+      }
+    },
+    {
+      "key": "math.differential_equations.cauchy_c2_complex",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Задача Коши при комплексных корнях: c2", "uk": "Задача Коші при комплексних коренях: c2", "en": "Cauchy problem with complex roots: c2" },
+      "short": {
+        "ru": "Из y′(0) = v0 при частоте ω: c2 = v0/ω.",
+        "uk": "З y′(0) = v0 при частоті ω: c2 = v0/ω.",
+        "en": "From y′(0) = v0 at frequency ω: c2 = v0/ω."
+      },
+      "detailed": {
+        "what": {
+          "ru": "c2 = v0/ω = {v0}/{omega} = {result_value}.",
+          "uk": "c2 = v0/ω = {v0}/{omega} = {result_value}.",
+          "en": "c2 = v0/ω = {v0}/{omega} = {result_value}."
+        },
+        "why": {
+          "ru": "y′ = e^(α·x)(−c1·ω·sin(ω·x) + c2·ω·cos(ω·x) + α·(...)); при x = 0 остаётся y′(0) = c2·ω, откуда c2 = v0/ω.",
+          "uk": "y′ = e^(α·x)(−c1·ω·sin(ω·x) + c2·ω·cos(ω·x) + α·(...)); при x = 0 залишається y′(0) = c2·ω, звідки c2 = v0/ω.",
+          "en": "y′ = e^(α·x)(−c1·ω·sin(ω·x) + c2·ω·cos(ω·x) + α·(...)); at x = 0, y′(0) = c2·ω, so c2 = v0/ω."
+        },
+        "result": {
+          "ru": "c2 = {result_value}.",
+          "uk": "c2 = {result_value}.",
+          "en": "c2 = {result_value}."
+        },
+        "formula": "c2 = v0 / ω",
+        "substitution": "c2 = {v0} / {omega}"
+      },
+      "deep": {
+        "intro": {
+          "ru": "Производная синуса в нуле — это ω, поэтому начальная скорость и есть c2·ω.",
+          "uk": "Похідна синуса в нулі — це ω, тому початкова швидкість і є c2·ω.",
+          "en": "The derivative of sine at zero is ω, so the initial velocity equals c2·ω."
+        },
+        "micro_steps": [
+          { "ru": "Дифференцируем y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)).", "uk": "Диференціюємо y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x)).", "en": "Differentiate y = e^(α·x)(c1·cos(ω·x) + c2·sin(ω·x))." },
+          { "ru": "При x = 0: y′(0) = c2·ω.", "uk": "При x = 0: y′(0) = c2·ω.", "en": "At x = 0: y′(0) = c2·ω." },
+          { "ru": "c2 = v0/ω = {v0}/{omega} = {result_value}.", "uk": "c2 = v0/ω = {v0}/{omega} = {result_value}.", "en": "c2 = v0/ω = {v0}/{omega} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "c2 задаёт начальную скорость колебания: чем быстрее старт, тем больше c2.",
+          "uk": "c2 задає початкову швидкість коливання: чим швидший старт, тим більше c2.",
+          "en": "c2 sets the initial velocity: the faster the start, the larger c2."
+        },
+        "why": {
+          "ru": "В точке x = 0 косинус даёт 1, синус — 0, поэтому из производной остаётся только c2·ω.",
+          "uk": "У точці x = 0 косинус дає 1, синус — 0, тому з похідної залишається лише c2·ω.",
+          "en": "At x = 0 cosine gives 1 and sine gives 0, so only c2·ω remains from the derivative."
+        },
+        "visual": {
+          "ru": "Наклон графика в нуле равен v0 = {v0}; c2 = {result_value} задаёт, как быстро синус набирает высоту.",
+          "uk": "Нахил графіка в нулі дорівнює v0 = {v0}; c2 = {result_value} задає, як швидко синус набирає висоту.",
+          "en": "The slope at zero is v0 = {v0}; c2 = {result_value} sets how quickly the sine rises."
+        },
+        "dimension": {
+          "ru": "c2 имеет размерность y; v0 — y/x и ω — 1/x, поэтому v0/ω имеет размерность y.",
+          "uk": "c2 має розмірність y; v0 — y/x і ω — 1/x, тому v0/ω має розмірність y.",
+          "en": "c2 has the dimension of y; v0 is y/x and ω is 1/x, so v0/ω has the dimension of y."
+        },
+        "reverse": {
+          "ru": "Проверка: c2·ω = {result_value}·{omega} должно дать v0 = {v0}.",
+          "uk": "Перевірка: c2·ω = {result_value}·{omega} має дати v0 = {v0}.",
+          "en": "Check: c2·ω = {result_value}·{omega} must give v0 = {v0}."
+        }
+      }
+    }
+  ]
+}

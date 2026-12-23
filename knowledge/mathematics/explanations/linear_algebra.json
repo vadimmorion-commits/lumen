@@ -1,0 +1,769 @@
+{
+  "package_id": "mathematics.explanations.linear_algebra",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "linear_algebra",
+  "source": "LUMEN mathematics explanations wave 14",
+  "templates": [
+    {
+      "key": "math.linear_algebra.det2",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Определитель матрицы 2×2", "uk": "Визначник матриці 2×2", "en": "Determinant of a 2×2 matrix" },
+      "short": {
+        "ru": "Определитель 2×2 — это разность произведений по диагоналям: a11·a22 − a12·a21.",
+        "uk": "Визначник 2×2 — це різниця добутків за діагоналями: a11·a22 − a12·a21.",
+        "en": "A 2×2 determinant is the difference of the diagonal products: a11·a22 − a12·a21."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определитель матрицы [[a11, a12], [a21, a22]]: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначник матриці [[a11, a12], [a21, a22]]: {result_symbol} = {result_value}.",
+          "en": "Compute the determinant of [[a11, a12], [a21, a22]]: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Умножаем элементы главной диагонали (сверху слева вниз направо) и вычитаем произведение элементов побочной диагонали (сверху справа вниз налево).",
+          "uk": "Множимо елементи головної діагоналі (згори ліворуч вниз праворуч) і віднімаємо добуток елементів побічної діагоналі (згори праворуч вниз ліворуч).",
+          "en": "Multiply the main-diagonal entries (top left to bottom right) and subtract the product of the anti-diagonal entries (top right to bottom left)."
+        },
+        "formula": "det = a11 * a22 - a12 * a21",
+        "substitution": "{a11} · {a22} − {a12} · {a21} = {result_value}",
+        "result": {
+          "ru": "Определитель равен {result_value}.",
+          "uk": "Визначник дорівнює {result_value}.",
+          "en": "The determinant equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему определитель 2×2 — именно такая разность произведений.",
+          "uk": "Чому визначник 2×2 — саме така різниця добутків.",
+          "en": "Why the 2×2 determinant is exactly this difference of products."
+        },
+        "micro_steps": [
+          { "ru": "Определитель — это площадь параллелограмма, натянутого на векторы-столбцы (a11, a21) и (a12, a22).", "uk": "Визначник — це площа паралелограма, натягнутого на вектори-стовпці (a11, a21) і (a12, a22).", "en": "The determinant is the area of the parallelogram spanned by the column vectors (a11, a21) and (a12, a22)." },
+          { "ru": "Площадь параллелограмма = |a11·a22 − a12·a21|; знак показывает ориентацию пары векторов.", "uk": "Площа паралелограма = |a11·a22 − a12·a21|; знак показує орієнтацію пари векторів.", "en": "The area equals |a11·a22 − a12·a21|; the sign records the orientation of the pair." },
+          { "ru": "Подставляем числа: {a11} · {a22} − {a12} · {a21} = {result_value}.", "uk": "Підставляємо числа: {a11} · {a22} − {a12} · {a21} = {result_value}.", "en": "Plug in the numbers: {a11} · {a22} − {a12} · {a21} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Определитель 2×2 — произведение одной диагонали минус произведение другой.",
+          "uk": "Визначник 2×2 — добуток однієї діагоналі мінус добуток іншої.",
+          "en": "A 2×2 determinant is one diagonal product minus the other."
+        },
+        "why": {
+          "ru": "Если определитель равен нулю, столбцы пропорциональны (параллелограмм вырождается в отрезок) — матрица необратима.",
+          "uk": "Якщо визначник дорівнює нулю, стовпці пропорційні (паралелограм вироджується у відрізок) — матриця необоротна.",
+          "en": "If the determinant is zero, the columns are proportional (the parallelogram collapses) — the matrix is not invertible."
+        },
+        "visual": {
+          "ru": "Схема: таблица 2×2 из клеток a11, a12, a21, a22; главная диагональ a11→a22 подсвечена зелёным со знаком «+», побочная a12→a21 — красным со знаком «−».",
+          "uk": "Схема: таблиця 2×2 із клітинок a11, a12, a21, a22; головна діагональ a11→a22 підсвічена зеленим зі знаком «+», побічна a12→a21 — червоним зі знаком «−».",
+          "en": "Diagram: a 2×2 grid with cells a11, a12, a21, a22; the main diagonal a11→a22 is green with “+”, the anti-diagonal a12→a21 is red with “−”."
+        },
+        "dimension": {
+          "ru": "Элементы матрицы безразмерны (например, коэффициенты системы), поэтому и определитель — просто число без единиц измерения.",
+          "uk": "Елементи матриці безрозмірні (наприклад, коефіцієнти системи), тому й визначник — просто число без одиниць вимірювання.",
+          "en": "Matrix entries are dimensionless (for example, coefficients of a system), so the determinant is a plain number without units."
+        },
+        "reverse": {
+          "ru": "Обратно: a11 = (det + a12·a21)/a22, a22 = (det + a12·a21)/a11, a12 = (a11·a22 − det)/a21, a21 = (a11·a22 − det)/a12.",
+          "uk": "Обернено: a11 = (det + a12·a21)/a22, a22 = (det + a12·a21)/a11, a12 = (a11·a22 − det)/a21, a21 = (a11·a22 − det)/a12.",
+          "en": "Reverse: a11 = (det + a12·a21)/a22, a22 = (det + a12·a21)/a11, a12 = (a11·a22 − det)/a21, a21 = (a11·a22 − det)/a12."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.det3",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Определитель матрицы 3×3", "uk": "Визначник матриці 3×3", "en": "Determinant of a 3×3 matrix" },
+      "short": {
+        "ru": "Раскладываем определитель 3×3 по первой строке: a11·M11 − a12·M12 + a13·M13, где M — миноры 2×2.",
+        "uk": "Розкладаємо визначник 3×3 за першим рядком: a11·M11 − a12·M12 + a13·M13, де M — мінори 2×2.",
+        "en": "Expand a 3×3 determinant along the first row: a11·M11 − a12·M12 + a13·M13, where M are 2×2 minors."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем определитель матрицы 3×3: {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо визначник матриці 3×3: {result_symbol} = {result_value}.",
+          "en": "Compute the determinant of the 3×3 matrix: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Разложение по первой строке: каждый элемент строки умножается на свой минор 2×2 со знаками +, −, + (шахматный порядок).",
+          "uk": "Розклад за першим рядком: кожен елемент рядка множиться на свій мінор 2×2 зі знаками +, −, + (шаховий порядок).",
+          "en": "First-row expansion: each entry is multiplied by its 2×2 minor with signs +, −, + (checkerboard order)."
+        },
+        "formula": "det = a11 * (a22 * a33 - a23 * a32) - a12 * (a21 * a33 - a23 * a31) + a13 * (a21 * a32 - a22 * a31)",
+        "substitution": "{a11}·({a22}·{a33} − {a23}·{a32}) − {a12}·({a21}·{a33} − {a23}·{a31}) + {a13}·({a21}·{a32} − {a22}·{a31}) = {result_value}",
+        "result": {
+          "ru": "Определитель равен {result_value}.",
+          "uk": "Визначник дорівнює {result_value}.",
+          "en": "The determinant equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Как разложение по строке сводит определитель 3×3 к трём определителям 2×2.",
+          "uk": "Як розклад за рядком зводить визначник 3×3 до трьох визначників 2×2.",
+          "en": "How row expansion reduces a 3×3 determinant to three 2×2 determinants."
+        },
+        "micro_steps": [
+          { "ru": "Вычёркиваем первую строку и столбец элемента a11 — остаётся минор M11 = a22·a33 − a23·a32.", "uk": "Викреслюємо перший рядок і стовпець елемента a11 — залишається мінор M11 = a22·a33 − a23·a32.", "en": "Cross out the first row and the column of a11 — the minor M11 = a22·a33 − a23·a32 remains." },
+          { "ru": "Так же получаем M12 и M13; знаки чередуются: +a11·M11 − a12·M12 + a13·M13.", "uk": "Так само отримуємо M12 і M13; знаки чергуються: +a11·M11 − a12·M12 + a13·M13.", "en": "Likewise for M12 and M13; signs alternate: +a11·M11 − a12·M12 + a13·M13." },
+          { "ru": "Подставляем числа: получаем {result_value}.", "uk": "Підставляємо числа: отримуємо {result_value}.", "en": "Substitute the numbers: we get {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Определитель 3×3 — взвешенная сумма трёх миноров 2×2 с чередующимися знаками.",
+          "uk": "Визначник 3×3 — зважена сума трьох мінорів 2×2 із чергуванням знаків.",
+          "en": "A 3×3 determinant is a weighted sum of three 2×2 minors with alternating signs."
+        },
+        "why": {
+          "ru": "Правило треугольника (Саррюса) даёт тот же результат: три произведения по диагоналям «вниз» минус три произведения «вверх».",
+          "uk": "Правило трикутника (Саррюса) дає той самий результат: три добутки за діагоналями «вниз» мінус три добутки «вгору».",
+          "en": "The triangle (Sarrus) rule gives the same result: three downward diagonal products minus three upward ones."
+        },
+        "visual": {
+          "ru": "Схема: таблица 3×3; первая строка подсвечена, под каждым из a11, a12, a13 — вычеркнутые строка/столбец и мини-таблица 2×2 минора со знаком +, −, +; рядом надпись det = a11·M11 − a12·M12 + a13·M13.",
+          "uk": "Схема: таблиця 3×3; перший рядок підсвічено, під кожним із a11, a12, a13 — викреслені рядок/стовпець і міні-таблиця 2×2 мінора зі знаком +, −, +; поруч напис det = a11·M11 − a12·M12 + a13·M13.",
+          "en": "Diagram: a 3×3 grid with the first row highlighted; under each of a11, a12, a13 the crossed-out row/column and a 2×2 minor mini-grid with sign +, −, +; label det = a11·M11 − a12·M12 + a13·M13."
+        },
+        "dimension": {
+          "ru": "Если строки матрицы — это координаты векторов в пространстве, определитель равен объёму параллелепипеда; для безразмерных коэффициентов это просто число.",
+          "uk": "Якщо рядки матриці — координати векторів у просторі, визначник дорівнює об’єму паралелепіпеда; для безрозмірних коефіцієнтів це просто число.",
+          "en": "If the rows are coordinates of vectors in space, the determinant is the parallelepiped volume; for dimensionless coefficients it is just a number."
+        },
+        "reverse": {
+          "ru": "Обратно: любой элемент выражается через определитель и остальные элементы — например, a33 = (det + a11·a23·a32 − a12·a23·a31 − a13·a21·a32 + a13·a22·a31) / (a11·a22 − a12·a21).",
+          "uk": "Обернено: будь-який елемент виражається через визначник та інші елементи — наприклад, a33 = (det + a11·a23·a32 − a12·a23·a31 − a13·a21·a32 + a13·a22·a31) / (a11·a22 − a12·a21).",
+          "en": "Reverse: any entry can be expressed from the determinant and the others — for example, a33 = (det + a11·a23·a32 − a12·a23·a31 − a13·a21·a32 + a13·a22·a31) / (a11·a22 − a12·a21)."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.inverse2_11",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Обратная матрица 2×2: элемент (1,1)", "uk": "Обернена матриця 2×2: елемент (1,1)", "en": "Inverse of a 2×2 matrix: entry (1,1)" },
+      "short": {
+        "ru": "В обратной матрице 2×2 на месте (1,1) стоит элемент исходной матрицы a22, делённый на определитель.",
+        "uk": "В оберненій матриці 2×2 на місці (1,1) стоїть елемент початкової матриці a22, поділений на визначник.",
+        "en": "In the inverse of a 2×2 matrix, the (1,1) entry is the original a22 divided by the determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим элемент (1,1) обратной матрицы: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо елемент (1,1) оберненої матриці: {result_symbol} = {result_value}.",
+          "en": "Find entry (1,1) of the inverse matrix: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Для матрицы 2×2 обратная строится так: [[a22, −a12], [−a21, a11]] / det — элементы главной диагонали меняются местами и делятся на определитель.",
+          "uk": "Для матриці 2×2 обернена будується так: [[a22, −a12], [−a21, a11]] / det — елементи головної діагоналі міняються місцями і діляться на визначник.",
+          "en": "For a 2×2 matrix the inverse is [[a22, −a12], [−a21, a11]] / det — the main-diagonal entries are swapped and divided by the determinant."
+        },
+        "formula": "inv11 = a22 / det",
+        "substitution": "{a22} / {det} = {result_value}",
+        "result": {
+          "ru": "Элемент (1,1) обратной матрицы равен {result_value}.",
+          "uk": "Елемент (1,1) оберненої матриці дорівнює {result_value}.",
+          "en": "Entry (1,1) of the inverse matrix equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему в обратной матрице на месте (1,1) оказывается a22 / det.",
+          "uk": "Чому в оберненій матриці на місці (1,1) опиняється a22 / det.",
+          "en": "Why the (1,1) entry of the inverse turns out to be a22 / det."
+        },
+        "micro_steps": [
+          { "ru": "Умножаем матрицу на присоединённую: A · adj(A) = det·E, где adj(A) = [[a22, −a12], [−a21, a11]].", "uk": "Множимо матрицю на приєднану: A · adj(A) = det·E, де adj(A) = [[a22, −a12], [−a21, a11]].", "en": "Multiply the matrix by the adjugate: A · adj(A) = det·E, with adj(A) = [[a22, −a12], [−a21, a11]]." },
+          { "ru": "Значит, A⁻¹ = adj(A) / det; в позиции (1,1) стоит a22 / det.", "uk": "Отже, A⁻¹ = adj(A) / det; у позиції (1,1) стоїть a22 / det.", "en": "Hence A⁻¹ = adj(A) / det; position (1,1) holds a22 / det." },
+          { "ru": "Подставляем числа: {a22} / {det} = {result_value}.", "uk": "Підставляємо числа: {a22} / {det} = {result_value}.", "en": "Plug in the numbers: {a22} / {det} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Элемент (1,1) обратной матрицы — это a22, поделённое на определитель.",
+          "uk": "Елемент (1,1) оберненої матриці — це a22, поділене на визначник.",
+          "en": "Entry (1,1) of the inverse is a22 divided by the determinant."
+        },
+        "why": {
+          "ru": "Обратная матрица «отменяет» действие A: A·A⁻¹ = E. Для 2×2 это достигается заменой диагонали и делением на det.",
+          "uk": "Обернена матриця «скасовує» дію A: A·A⁻¹ = E. Для 2×2 це досягається заміною діагоналі та діленням на det.",
+          "en": "The inverse undoes A: A·A⁻¹ = E. For 2×2 this is achieved by swapping the diagonal and dividing by det."
+        },
+        "visual": {
+          "ru": "Схема: две таблицы 2×2 рядом; стрелка из клетки a22 исходной матрицы ведёт в клетку (1,1) обратной с подписью «÷ det».",
+          "uk": "Схема: дві таблиці 2×2 поруч; стрілка з клітинки a22 початкової матриці веде до клітинки (1,1) оберненої з підписом «÷ det».",
+          "en": "Diagram: two 2×2 grids side by side; an arrow from cell a22 of the original to cell (1,1) of the inverse labelled “÷ det”."
+        },
+        "dimension": {
+          "ru": "Если элементы — безразмерные коэффициенты, результат безразмерен; при физических единицах размерность результата — размерность элементов, делённая на размерность det.",
+          "uk": "Якщо елементи — безрозмірні коефіцієнти, результат безрозмірний; за фізичних одиниць розмірність результату — розмірність елементів, поділена на розмірність det.",
+          "en": "With dimensionless coefficients the result is dimensionless; with units its dimension is that of the entries divided by that of det."
+        },
+        "reverse": {
+          "ru": "Обратно: a22 = inv11·det или det = a22 / inv11.",
+          "uk": "Обернено: a22 = inv11·det або det = a22 / inv11.",
+          "en": "Reverse: a22 = inv11·det, or det = a22 / inv11."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.inverse2_12",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Обратная матрица 2×2: элемент (1,2)", "uk": "Обернена матриця 2×2: елемент (1,2)", "en": "Inverse of a 2×2 matrix: entry (1,2)" },
+      "short": {
+        "ru": "В обратной матрице 2×2 на месте (1,2) стоит −a12 / det: элемент вне диагонали меняет знак и делится на определитель.",
+        "uk": "В оберненій матриці 2×2 на місці (1,2) стоїть −a12 / det: елемент поза діагоналлю змінює знак і ділиться на визначник.",
+        "en": "In the inverse of a 2×2 matrix, entry (1,2) is −a12 / det: an off-diagonal entry changes sign and is divided by the determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим элемент (1,2) обратной матрицы: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо елемент (1,2) оберненої матриці: {result_symbol} = {result_value}.",
+          "en": "Find entry (1,2) of the inverse matrix: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Обратная матрица 2×2: A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]. Внедиагональные элементы копируются со сменой знака и делятся на определитель.",
+          "uk": "Обернена матриця 2×2: A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]. Позадіагональні елементи копіюються зі зміною знака і діляться на визначник.",
+          "en": "The 2×2 inverse is A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]. Off-diagonal entries are copied with a sign flip and divided by the determinant."
+        },
+        "formula": "inv12 = -a12 / det",
+        "substitution": "−{a12} / {det} = {result_value}",
+        "result": {
+          "ru": "Элемент (1,2) обратной матрицы равен {result_value}.",
+          "uk": "Елемент (1,2) оберненої матриці дорівнює {result_value}.",
+          "en": "Entry (1,2) of the inverse matrix equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда берётся минус перед a12 в обратной матрице.",
+          "uk": "Звідки береться мінус перед a12 в оберненій матриці.",
+          "en": "Where the minus before a12 in the inverse comes from."
+        },
+        "micro_steps": [
+          { "ru": "Присоединённая матрица adj(A) = [[a22, −a12], [−a21, a11]] — это алгебраические дополнения со знаками шахматного порядка.", "uk": "Приєднана матриця adj(A) = [[a22, −a12], [−a21, a11]] — це алгебраїчні доповнення зі знаками шахового порядку.", "en": "The adjugate adj(A) = [[a22, −a12], [−a21, a11]] consists of cofactors with checkerboard signs." },
+          { "ru": "Для клетки (1,2) знак «−»: дополнение равно −a12.", "uk": "Для клітинки (1,2) знак «−»: доповнення дорівнює −a12.", "en": "For cell (1,2) the sign is “−”: the cofactor equals −a12." },
+          { "ru": "Делим на определитель: −{a12} / {det} = {result_value}.", "uk": "Ділимо на визначник: −{a12} / {det} = {result_value}.", "en": "Divide by the determinant: −{a12} / {det} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Элемент (1,2) обратной матрицы — это −a12, делённое на определитель.",
+          "uk": "Елемент (1,2) оберненої матриці — це −a12, поділене на визначник.",
+          "en": "Entry (1,2) of the inverse is −a12 divided by the determinant."
+        },
+        "why": {
+          "ru": "Знаки «плюс-минус» по шахматной доске обеспечивают A·A⁻¹ = E: внедиагональные произведения при умножении взаимно уничтожаются.",
+          "uk": "Знаки «плюс-мінус» за шахівницею забезпечують A·A⁻¹ = E: позадіагональні добутки при множенні взаємно знищуються.",
+          "en": "Checkerboard signs make A·A⁻¹ = E: the off-diagonal products cancel when multiplying."
+        },
+        "visual": {
+          "ru": "Схема: таблица 2×2, клетка (1,2) подсвечена красным; стрелка от неё к обратной матрице с подписью «сменить знак, ÷ det».",
+          "uk": "Схема: таблиця 2×2, клітинка (1,2) підсвічена червоним; стрілка від неї до оберненої матриці з підписом «змінити знак, ÷ det».",
+          "en": "Diagram: a 2×2 grid with cell (1,2) highlighted red; an arrow to the inverse labelled “flip sign, ÷ det”."
+        },
+        "dimension": {
+          "ru": "Размерность — как у элементов, делённая на размерность определителя (для безразмерных коэффициентов просто число).",
+          "uk": "Розмірність — як в елементів, поділена на розмірність визначника (для безрозмірних коефіцієнтів просто число).",
+          "en": "Dimension: that of the entries divided by that of the determinant (a plain number for dimensionless coefficients)."
+        },
+        "reverse": {
+          "ru": "Обратно: a12 = −inv12·det или det = −a12 / inv12.",
+          "uk": "Обернено: a12 = −inv12·det або det = −a12 / inv12.",
+          "en": "Reverse: a12 = −inv12·det, or det = −a12 / inv12."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.inverse2_21",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Обратная матрица 2×2: элемент (2,1)", "uk": "Обернена матриця 2×2: елемент (2,1)", "en": "Inverse of a 2×2 matrix: entry (2,1)" },
+      "short": {
+        "ru": "В обратной матрице 2×2 на месте (2,1) стоит −a21 / det: элемент вне диагонали меняет знак и делится на определитель.",
+        "uk": "В оберненій матриці 2×2 на місці (2,1) стоїть −a21 / det: елемент поза діагоналлю змінює знак і ділиться на визначник.",
+        "en": "In the inverse of a 2×2 matrix, entry (2,1) is −a21 / det: an off-diagonal entry changes sign and is divided by the determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим элемент (2,1) обратной матрицы: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо елемент (2,1) оберненої матриці: {result_symbol} = {result_value}.",
+          "en": "Find entry (2,1) of the inverse matrix: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: элемент (2,1) исходной матрицы переходит в позицию (2,1) со сменой знака и делением на det.",
+          "uk": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: елемент (2,1) початкової матриці переходить у позицію (2,1) зі зміною знака і діленням на det.",
+          "en": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: entry (2,1) moves to position (2,1) with a sign flip and division by det."
+        },
+        "formula": "inv21 = -a21 / det",
+        "substitution": "−{a21} / {det} = {result_value}",
+        "result": {
+          "ru": "Элемент (2,1) обратной матрицы равен {result_value}.",
+          "uk": "Елемент (2,1) оберненої матриці дорівнює {result_value}.",
+          "en": "Entry (2,1) of the inverse matrix equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему элемент (2,1) обратной матрицы — это −a21 / det.",
+          "uk": "Чому елемент (2,1) оберненої матриці — це −a21 / det.",
+          "en": "Why entry (2,1) of the inverse is −a21 / det."
+        },
+        "micro_steps": [
+          { "ru": "В присоединённой матрице клетка (2,1) соответствует алгебраическому дополнению со знаком «−».", "uk": "У приєднаній матриці клітинка (2,1) відповідає алгебраїчному доповненню зі знаком «−».", "en": "In the adjugate, cell (2,1) corresponds to a cofactor with sign “−”." },
+          { "ru": "Это дополнение равно −a21; делим его на определитель.", "uk": "Це доповнення дорівнює −a21; ділимо його на визначник.", "en": "That cofactor equals −a21; divide it by the determinant." },
+          { "ru": "Подставляем числа: −{a21} / {det} = {result_value}.", "uk": "Підставляємо числа: −{a21} / {det} = {result_value}.", "en": "Plug in the numbers: −{a21} / {det} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Элемент (2,1) обратной матрицы — это −a21, делённое на определитель.",
+          "uk": "Елемент (2,1) оберненої матриці — це −a21, поділене на визначник.",
+          "en": "Entry (2,1) of the inverse is −a21 divided by the determinant."
+        },
+        "why": {
+          "ru": "Смена знака вне диагонали нужна, чтобы при умножении A на A⁻¹ недиагональные произведения давали ноль.",
+          "uk": "Зміна знака поза діагоналлю потрібна, щоб при множенні A на A⁻¹ недіагональні добутки давали нуль.",
+          "en": "The off-diagonal sign flip makes the off-diagonal products in A·A⁻¹ vanish."
+        },
+        "visual": {
+          "ru": "Схема: таблица 2×2, клетка (2,1) подсвечена красным; стрелка к обратной матрице с подписью «сменить знак, ÷ det».",
+          "uk": "Схема: таблиця 2×2, клітинка (2,1) підсвічена червоним; стрілка до оберненої матриці з підписом «змінити знак, ÷ det».",
+          "en": "Diagram: a 2×2 grid with cell (2,1) highlighted red; an arrow to the inverse labelled “flip sign, ÷ det”."
+        },
+        "dimension": {
+          "ru": "Размерность — как у элементов, делённая на размерность определителя; для безразмерных коэффициентов это просто число.",
+          "uk": "Розмірність — як в елементів, поділена на розмірність визначника; для безрозмірних коефіцієнтів це просто число.",
+          "en": "Dimension: that of the entries divided by that of the determinant; a plain number for dimensionless coefficients."
+        },
+        "reverse": {
+          "ru": "Обратно: a21 = −inv21·det или det = −a21 / inv21.",
+          "uk": "Обернено: a21 = −inv21·det або det = −a21 / inv21.",
+          "en": "Reverse: a21 = −inv21·det, or det = −a21 / inv21."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.inverse2_22",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Обратная матрица 2×2: элемент (2,2)", "uk": "Обернена матриця 2×2: елемент (2,2)", "en": "Inverse of a 2×2 matrix: entry (2,2)" },
+      "short": {
+        "ru": "В обратной матрице 2×2 на месте (2,2) стоит a11 / det: элемент главной диагонали меняется местами с a22 и делится на определитель.",
+        "uk": "В оберненій матриці 2×2 на місці (2,2) стоїть a11 / det: елемент головної діагоналі міняється місцями з a22 і ділиться на визначник.",
+        "en": "In the inverse of a 2×2 matrix, entry (2,2) is a11 / det: the main-diagonal entries swap and the result is divided by the determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим элемент (2,2) обратной матрицы: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо елемент (2,2) оберненої матриці: {result_symbol} = {result_value}.",
+          "en": "Find entry (2,2) of the inverse matrix: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: элементы главной диагонали меняются местами; в позиции (2,2) оказывается a11 / det.",
+          "uk": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: елементи головної діагоналі міняються місцями; у позиції (2,2) опиняється a11 / det.",
+          "en": "A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]: main-diagonal entries swap; position (2,2) gets a11 / det."
+        },
+        "formula": "inv22 = a11 / det",
+        "substitution": "{a11} / {det} = {result_value}",
+        "result": {
+          "ru": "Элемент (2,2) обратной матрицы равен {result_value}.",
+          "uk": "Елемент (2,2) оберненої матриці дорівнює {result_value}.",
+          "en": "Entry (2,2) of the inverse matrix equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему в позиции (2,2) обратной матрицы стоит a11 / det.",
+          "uk": "Чому в позиції (2,2) оберненої матриці стоїть a11 / det.",
+          "en": "Why position (2,2) of the inverse holds a11 / det."
+        },
+        "micro_steps": [
+          { "ru": "Алгебраическое дополнение клетки (2,2) равно a11 — это определитель минора после вычёркивания строки 2 и столбца 2.", "uk": "Алгебраїчне доповнення клітинки (2,2) дорівнює a11 — це визначник мінора після викреслення рядка 2 і стовпця 2.", "en": "The cofactor of cell (2,2) equals a11 — the minor determinant after removing row 2 and column 2." },
+          { "ru": "Делим дополнение на определитель матрицы.", "uk": "Ділимо доповнення на визначник матриці.", "en": "Divide the cofactor by the determinant of the matrix." },
+          { "ru": "Подставляем числа: {a11} / {det} = {result_value}.", "uk": "Підставляємо числа: {a11} / {det} = {result_value}.", "en": "Plug in the numbers: {a11} / {det} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Элемент (2,2) обратной матрицы — это a11, делённое на определитель.",
+          "uk": "Елемент (2,2) оберненої матриці — це a11, поділене на визначник.",
+          "en": "Entry (2,2) of the inverse is a11 divided by the determinant."
+        },
+        "why": {
+          "ru": "Диагональ обратной матрицы — это перевёрнутая диагональ исходной, поделённая на определитель.",
+          "uk": "Діагональ оберненої матриці — це перевернута діагональ початкової, поділена на визначник.",
+          "en": "The inverse diagonal is the reversed original diagonal divided by the determinant."
+        },
+        "visual": {
+          "ru": "Схема: две таблицы 2×2 рядом; стрелка из клетки a11 исходной матрицы ведёт в клетку (2,2) обратной с подписью «÷ det».",
+          "uk": "Схема: дві таблиці 2×2 поруч; стрілка з клітинки a11 початкової матриці веде до клітинки (2,2) оберненої з підписом «÷ det».",
+          "en": "Diagram: two 2×2 grids side by side; an arrow from cell a11 of the original to cell (2,2) of the inverse labelled “÷ det”."
+        },
+        "dimension": {
+          "ru": "Размерность — как у элементов, делённая на размерность определителя; для безразмерных коэффициентов это просто число.",
+          "uk": "Розмірність — як в елементів, поділена на розмірність визначника; для безрозмірних коефіцієнтів це просто число.",
+          "en": "Dimension: that of the entries divided by that of the determinant; a plain number for dimensionless coefficients."
+        },
+        "reverse": {
+          "ru": "Обратно: a11 = inv22·det или det = a11 / inv22.",
+          "uk": "Обернено: a11 = inv22·det або det = a11 / inv22.",
+          "en": "Reverse: a11 = inv22·det, or det = a11 / inv22."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.eigenvalue_2x2",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Собственное значение матрицы 2×2", "uk": "Власне значення матриці 2×2", "en": "Eigenvalue of a 2×2 matrix" },
+      "short": {
+        "ru": "Собственные значения матрицы 2×2 — корни уравнения λ² − tr·λ + det = 0: λ = (tr ± √(tr² − 4·det)) / 2.",
+        "uk": "Власні значення матриці 2×2 — корені рівняння λ² − tr·λ + det = 0: λ = (tr ± √(tr² − 4·det)) / 2.",
+        "en": "Eigenvalues of a 2×2 matrix are roots of λ² − tr·λ + det = 0: λ = (tr ± √(tr² − 4·det)) / 2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим собственное значение λ матрицы 2×2 по её следу tr = {trace} и определителю det = {det}: {result_symbol} = {result_value}.",
+          "uk": "Знаходимо власне значення λ матриці 2×2 за її слідом tr = {trace} і визначником det = {det}: {result_symbol} = {result_value}.",
+          "en": "Find an eigenvalue λ of the 2×2 matrix from its trace tr = {trace} and determinant det = {det}: {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "Характеристическое уравнение λ² − tr·λ + det = 0 решается по формуле корней квадратного уравнения. Число branch = {branch} выбирает знак перед корнем: +1 — больший корень, −1 — меньший.",
+          "uk": "Характеристичне рівняння λ² − tr·λ + det = 0 розв'язується за формулою коренів квадратного рівняння. Число branch = {branch} вибирає знак перед коренем: +1 — більший корінь, −1 — менший.",
+          "en": "The characteristic equation λ² − tr·λ + det = 0 is solved by the quadratic formula. The value branch = {branch} picks the sign before the root: +1 for the larger root, −1 for the smaller."
+        },
+        "formula": "lambda = (trace + branch * sqrt(trace * trace - 4 * det)) / 2",
+        "substitution": "({trace} + ({branch}) · √({trace}² − 4 · {det})) / 2 = {result_value}",
+        "result": {
+          "ru": "Собственное значение λ равно {result_value}.",
+          "uk": "Власне значення λ дорівнює {result_value}.",
+          "en": "The eigenvalue λ equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Откуда берётся характеристическое уравнение λ² − tr·λ + det = 0.",
+          "uk": "Звідки береться характеристичне рівняння λ² − tr·λ + det = 0.",
+          "en": "Where the characteristic equation λ² − tr·λ + det = 0 comes from."
+        },
+        "micro_steps": [
+          { "ru": "Собственный вектор удовлетворяет (A − λI)v = 0, и ненулевое решение есть только при det(A − λI) = 0.", "uk": "Власний вектор задовольняє (A − λI)v = 0, і ненульовий розв'язок існує лише при det(A − λI) = 0.", "en": "An eigenvector satisfies (A − λI)v = 0, and a non-zero solution exists only when det(A − λI) = 0." },
+          { "ru": "Для матрицы 2×2 det(A − λI) = λ² − (a11 + a22)·λ + (a11·a22 − a12·a21) = λ² − tr·λ + det.", "uk": "Для матриці 2×2 det(A − λI) = λ² − (a11 + a22)·λ + (a11·a22 − a12·a21) = λ² − tr·λ + det.", "en": "For a 2×2 matrix det(A − λI) = λ² − (a11 + a22)·λ + (a11·a22 − a12·a21) = λ² − tr·λ + det." },
+          { "ru": "Применяем формулу корней: ({trace} + ({branch}) · √({trace}² − 4 · {det})) / 2 = {result_value}.", "uk": "Застосовуємо формулу коренів: ({trace} + ({branch}) · √({trace}² − 4 · {det})) / 2 = {result_value}.", "en": "Apply the quadratic formula: ({trace} + ({branch}) · √({trace}² − 4 · {det})) / 2 = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Собственное значение — это корень уравнения λ² − tr·λ + det = 0, где tr — сумма диагонали, det — определитель.",
+          "uk": "Власне значення — це корінь рівняння λ² − tr·λ + det = 0, де tr — сума діагоналі, det — визначник.",
+          "en": "An eigenvalue is a root of λ² − tr·λ + det = 0, where tr is the diagonal sum and det the determinant."
+        },
+        "why": {
+          "ru": "Собственное значение показывает, во сколько раз матрица растягивает свой собственный вектор; два корня — два направления растяжения.",
+          "uk": "Власне значення показує, у скільки разів матриця розтягує власний вектор; два корені — два напрямки розтягу.",
+          "en": "An eigenvalue says how much the matrix stretches its eigenvector; two roots mean two stretching directions."
+        },
+        "visual": {
+          "ru": "Схема: парабола ветвями вверх, пересекающая горизонтальную ось в двух точках λ1 и λ2; подпись «tr = λ1 + λ2», «det = λ1 · λ2», стрелка branch = +1 к правой точке, branch = −1 к левой.",
+          "uk": "Схема: парабола гілками вгору, що перетинає горизонтальну вісь у двох точках λ1 і λ2; підпис «tr = λ1 + λ2», «det = λ1 · λ2», стрілка branch = +1 до правої точки, branch = −1 до лівої.",
+          "en": "Diagram: an upward parabola crossing the horizontal axis at λ1 and λ2; labels “tr = λ1 + λ2”, “det = λ1 · λ2”, an arrow branch = +1 to the right point and branch = −1 to the left."
+        },
+        "dimension": {
+          "ru": "Размерность λ — как у элементов матрицы: след и определитель имеют ту же размерность (det — квадрат элементов, под корнем tr² − 4·det согласован).",
+          "uk": "Розмірність λ — як в елементів матриці: слід і визначник мають ту саму розмірність (det — квадрат елементів, під коренем tr² − 4·det узгоджено).",
+          "en": "Dimension of λ is that of the matrix entries: trace and determinant share it (det is the squared entry, so tr² − 4·det under the root is consistent)."
+        },
+        "reverse": {
+          "ru": "Обратно: tr = λ + det/λ, det = λ·(tr − λ), branch = (2λ − tr)/√(tr² − 4·det).",
+          "uk": "Обернено: tr = λ + det/λ, det = λ·(tr − λ), branch = (2λ − tr)/√(tr² − 4·det).",
+          "en": "Reverse: tr = λ + det/λ, det = λ·(tr − λ), branch = (2λ − tr)/√(tr² − 4·det)."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.matmul_entry",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Элемент произведения матриц", "uk": "Елемент добутку матриць", "en": "Entry of a matrix product" },
+      "short": {
+        "ru": "Элемент произведения матриц — скалярное произведение строки на столбец: c = a1·b1 + a2·b2.",
+        "uk": "Елемент добутку матриць — скалярний добуток рядка на стовпець: c = a1·b1 + a2·b2.",
+        "en": "An entry of a matrix product is the dot product of a row and a column: c = a1·b1 + a2·b2."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Вычисляем одну клетку произведения матриц: строку (a1, a2) умножаем на столбец (b1, b2)ᵀ и получаем {result_symbol} = {result_value}.",
+          "uk": "Обчислюємо одну клітинку добутку матриць: рядок (a1, a2) множимо на стовпець (b1, b2)ᵀ і отримуємо {result_symbol} = {result_value}.",
+          "en": "Compute one cell of the matrix product: multiply row (a1, a2) by column (b1, b2)ᵀ to get {result_symbol} = {result_value}."
+        },
+        "why": {
+          "ru": "По правилу «строка на столбец»: первый элемент строки умножается на первый элемент столбца, второй на второй, результаты складываются.",
+          "uk": "За правилом «рядок на стовпець»: перший елемент рядка множиться на перший елемент стовпця, другий на другий, результати додаються.",
+          "en": "By the row-times-column rule: the first row entry multiplies the first column entry, the second multiplies the second, and the products are added."
+        },
+        "formula": "c_entry = a1 * b1 + a2 * b2",
+        "substitution": "{a1} · {b1} + {a2} · {b2} = {result_value}",
+        "result": {
+          "ru": "Элемент произведения равен {result_value}.",
+          "uk": "Елемент добутку дорівнює {result_value}.",
+          "en": "The product entry equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему способ «строка на столбец» даёт именно элемент произведения матриц.",
+          "uk": "Чому спосіб «рядок на стовпець» дає саме елемент добутку матриць.",
+          "en": "Why the row-times-column rule gives exactly an entry of the matrix product."
+        },
+        "micro_steps": [
+          { "ru": "Произведение матриц описывает Composition линейных отображений: сначала применяется B, затем A.", "uk": "Добуток матриць описує композицію лінійних відображень: спочатку застосовується B, потім A.", "en": "A matrix product describes the composition of linear maps: first B, then A." },
+          { "ru": "Коэффициент при j-й координате результата равен сумме по k произведений a_{ik}·b_{kj} — это и есть строка на столбец.", "uk": "Коефіцієнт при j-й координаті результату дорівнює сумі за k добутків a_{ik}·b_{kj} — це і є рядок на стовпець.", "en": "The coefficient of the j-th output coordinate is the sum over k of a_{ik}·b_{kj} — that is the row-times-column rule." },
+          { "ru": "Подставляем числа: {a1} · {b1} + {a2} · {b2} = {result_value}.", "uk": "Підставляємо числа: {a1} · {b1} + {a2} · {b2} = {result_value}.", "en": "Plug in the numbers: {a1} · {b1} + {a2} · {b2} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "Умножаем строку первой матрицы на столбец второй элемент за элементом и складываем.",
+          "uk": "Множимо рядок першої матриці на стовпець другої елемент за елементом і додаємо.",
+          "en": "Multiply the row of the first matrix by the column of the second element by element and add."
+        },
+        "why": {
+          "ru": "Так устроена композиция линейных преобразований: матрица задаёт, как каждая координата складывается из входных.",
+          "uk": "Так влаштована композиція лінійних перетворень: матриця задає, як кожна координата складається з вхідних.",
+          "en": "That is how compositions of linear maps work: a matrix says how each output coordinate combines the inputs."
+        },
+        "visual": {
+          "ru": "Схема: две матрицы рядом; в первой подсвечена горизонтальная строка (a1, a2), во второй — вертикальный столбец (b1, b2); между соответствующими элементами дуги-стрелки с подписями a1·b1 и a2·b2, сходящиеся к клетке c_entry.",
+          "uk": "Схема: дві матриці поруч; у першій підсвічено горизонтальний рядок (a1, a2), у другій — вертикальний стовпець (b1, b2); між відповідними елементами дуги-стрілки з підписами a1·b1 і a2·b2, що сходяться до клітинки c_entry.",
+          "en": "Diagram: two matrices side by side; the row (a1, a2) is highlighted in the first and the column (b1, b2) in the second; arced arrows between matching entries labelled a1·b1 and a2·b2 meet at the cell c_entry."
+        },
+        "dimension": {
+          "ru": "Размерность результата — произведение размерностей строки и столбца (для чисел — просто число).",
+          "uk": "Розмірність результату — добуток розмірностей рядка і стовпця (для чисел — просто число).",
+          "en": "Dimension of the result is the product of the row and column dimensions (a plain number for scalars)."
+        },
+        "reverse": {
+          "ru": "Обратно: a1 = (c_entry − a2·b2)/b1, a2 = (c_entry − a1·b1)/b2; так же выражаются b1 и b2.",
+          "uk": "Обернено: a1 = (c_entry − a2·b2)/b1, a2 = (c_entry − a1·b1)/b2; так само виражаються b1 і b2.",
+          "en": "Reverse: a1 = (c_entry − a2·b2)/b1, a2 = (c_entry − a1·b1)/b2; likewise for b1 and b2."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.cramer_x",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Метод Крамера: неизвестная x", "uk": "Метод Крамера: невідома x", "en": "Cramer's rule: unknown x" },
+      "short": {
+        "ru": "По методу Крамера x = Δx / Δ — отношение определителя с заменённым столбцом к главному определителю.",
+        "uk": "За методом Крамера x = Δx / Δ — відношення визначника із заміненим стовпцем до головного визначника.",
+        "en": "By Cramer's rule x = Δx / Δ — the determinant with the replaced column over the main determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим неизвестную x системы линейных уравнений по методу Крамера: {result_symbol} = {result_value} при Δ = {delta} и Δx = {delta_x}.",
+          "uk": "Знаходимо невідому x системи лінійних рівнянь за методом Крамера: {result_symbol} = {result_value} при Δ = {delta} і Δx = {delta_x}.",
+          "en": "Find the unknown x of a linear system by Cramer's rule: {result_symbol} = {result_value} with Δ = {delta} and Δx = {delta_x}."
+        },
+        "why": {
+          "ru": "Заменяем столбец коэффициентов при x на столбец свободных членов — получаем Δx; делим его на главный определитель Δ (он не равен нулю, иначе правило неприменимо).",
+          "uk": "Замінюємо стовпець коефіцієнтів при x на стовпець вільних членів — отримуємо Δx; ділимо його на головний визначник Δ (він не дорівнює нулю, інакше правило незастосовне).",
+          "en": "Replace the column of x-coefficients by the constants column to get Δx; divide it by the main determinant Δ (non-zero, otherwise the rule does not apply)."
+        },
+        "formula": "x = delta_x / delta",
+        "substitution": "{delta_x} / {delta} = {result_value}",
+        "result": {
+          "ru": "Неизвестная x равна {result_value}.",
+          "uk": "Невідома x дорівнює {result_value}.",
+          "en": "The unknown x equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему x получается простым делением двух определителей.",
+          "uk": "Чому x виходить простим діленням двох визначників.",
+          "en": "Why x comes out as a simple ratio of two determinants."
+        },
+        "micro_steps": [
+          { "ru": "Определитель линеен по каждому столбцу, поэтому замена столбца на комбинацию столбцов раскладывается в сумму.", "uk": "Визначник лінійний за кожним стовпцем, тому заміна стовпця на комбінацію стовпців розкладається в суму.", "en": "The determinant is linear in each column, so replacing a column by a combination of columns expands into a sum." },
+          { "ru": "Слагаемые с чужими столбцами обнуляются (два одинаковых столбца), остаётся только x·Δ — отсюда x = Δx / Δ.", "uk": "Доданки з чужими стовпцями обнуляються (два однакові стовпці), залишається лише x·Δ — звідси x = Δx / Δ.", "en": "Terms with foreign columns vanish (two equal columns), leaving only x·Δ — hence x = Δx / Δ." },
+          { "ru": "Подставляем числа: {delta_x} / {delta} = {result_value}.", "uk": "Підставляємо числа: {delta_x} / {delta} = {result_value}.", "en": "Plug in the numbers: {delta_x} / {delta} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "x — это определитель системы с подставленными свободными членами, делённый на главный определитель.",
+          "uk": "x — це визначник системи з підставленими вільними членами, поділений на головний визначник.",
+          "en": "x is the system determinant with the constants plugged in, divided by the main determinant."
+        },
+        "why": {
+          "ru": "Метод Крамера даёт замкнутую формулу решения без последовательного исключения неизвестных.",
+          "uk": "Метод Крамера дає замкнену формулу розв'язку без послідовного виключення невідомих.",
+          "en": "Cramer's rule gives a closed formula for the solution without step-by-step elimination."
+        },
+        "visual": {
+          "ru": "Схема: матрица системы 2×2 (или 3×3) с выделенным первым столбцом; рядом такая же матрица, где первый столбец заменён столбцом свободных членов (подсвечен другим цветом); под каждой — подпись Δ и Δx, затем дробь Δx / Δ.",
+          "uk": "Схема: матриця системи 2×2 (або 3×3) з виділеним першим стовпцем; поруч така сама матриця, де перший стовпець замінено стовпцем вільних членів (підсвічено іншим кольором); під кожною — підпис Δ і Δx, далі дріб Δx / Δ.",
+          "en": "Diagram: the system matrix 2×2 (or 3×3) with the first column highlighted; beside it the same matrix with the first column replaced by the constants (highlighted in another colour); labels Δ and Δx below each, then the fraction Δx / Δ."
+        },
+        "dimension": {
+          "ru": "И Δx, и Δ имеют размерность определителя порядка n, поэтому x безразмерна относительно коэффициентов системы.",
+          "uk": "І Δx, і Δ мають розмірність визначника порядку n, тому x безрозмірна відносно коефіцієнтів системи.",
+          "en": "Both Δx and Δ have the dimension of an n-th order determinant, so x is dimensionless relative to the system coefficients."
+        },
+        "reverse": {
+          "ru": "Обратно: Δx = x·Δ, Δ = Δx / x.",
+          "uk": "Обернено: Δx = x·Δ, Δ = Δx / x.",
+          "en": "Reverse: Δx = x·Δ, Δ = Δx / x."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.cramer_y",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Метод Крамера: неизвестная y", "uk": "Метод Крамера: невідома y", "en": "Cramer's rule: unknown y" },
+      "short": {
+        "ru": "По методу Крамера y = Δy / Δ — отношение определителя с заменённым вторым столбцом к главному определителю.",
+        "uk": "За методом Крамера y = Δy / Δ — відношення визначника із заміненим другим стовпцем до головного визначника.",
+        "en": "By Cramer's rule y = Δy / Δ — the determinant with the replaced second column over the main determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим неизвестную y системы линейных уравнений по методу Крамера: {result_symbol} = {result_value} при Δ = {delta} и Δy = {delta_y}.",
+          "uk": "Знаходимо невідому y системи лінійних рівнянь за методом Крамера: {result_symbol} = {result_value} при Δ = {delta} і Δy = {delta_y}.",
+          "en": "Find the unknown y of a linear system by Cramer's rule: {result_symbol} = {result_value} with Δ = {delta} and Δy = {delta_y}."
+        },
+        "why": {
+          "ru": "Заменяем столбец коэффициентов при y на столбец свободных членов — получаем Δy; делим его на главный определитель Δ (он не равен нулю).",
+          "uk": "Замінюємо стовпець коефіцієнтів при y на стовпець вільних членів — отримуємо Δy; ділимо його на головний визначник Δ (він не дорівнює нулю).",
+          "en": "Replace the column of y-coefficients by the constants column to get Δy; divide it by the main determinant Δ (non-zero)."
+        },
+        "formula": "y = delta_y / delta",
+        "substitution": "{delta_y} / {delta} = {result_value}",
+        "result": {
+          "ru": "Неизвестная y равна {result_value}.",
+          "uk": "Невідома y дорівнює {result_value}.",
+          "en": "The unknown y equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему y получается простым делением двух определителей.",
+          "uk": "Чому y виходить простим діленням двох визначників.",
+          "en": "Why y comes out as a simple ratio of two determinants."
+        },
+        "micro_steps": [
+          { "ru": "Определитель линеен по каждому столбцу, поэтому замена второго столбца на комбинацию столбцов раскладывается в сумму.", "uk": "Визначник лінійний за кожним стовпцем, тому заміна другого стовпця на комбінацію стовпців розкладається в суму.", "en": "The determinant is linear in each column, so replacing the second column by a combination of columns expands into a sum." },
+          { "ru": "Слагаемые с чужими столбцами обнуляются, остаётся только y·Δ — отсюда y = Δy / Δ.", "uk": "Доданки з чужими стовпцями обнулюються, залишається лише y·Δ — звідси y = Δy / Δ.", "en": "Terms with foreign columns vanish, leaving only y·Δ — hence y = Δy / Δ." },
+          { "ru": "Подставляем числа: {delta_y} / {delta} = {result_value}.", "uk": "Підставляємо числа: {delta_y} / {delta} = {result_value}.", "en": "Plug in the numbers: {delta_y} / {delta} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "y — это определитель системы со свободными членами во втором столбце, делённый на главный определитель.",
+          "uk": "y — це визначник системи з вільними членами у другому стовпці, поділений на головний визначник.",
+          "en": "y is the system determinant with the constants in the second column, divided by the main determinant."
+        },
+        "why": {
+          "ru": "Каждая неизвестная получает свой определитель — с заменой именно её столбца.",
+          "uk": "Кожна невідома отримує свій визначник — із заміною саме її стовпця.",
+          "en": "Each unknown gets its own determinant — with exactly its column replaced."
+        },
+        "visual": {
+          "ru": "Схема: матрица системы с выделенным вторым столбцом; рядом матрица со свободными членами во втором столбце (подсвечен); под ними подписи Δ и Δy, затем дробь Δy / Δ.",
+          "uk": "Схема: матриця системи з виділеним другим стовпцем; поруч матриця з вільними членами у другому стовпці (підсвічено); під ними підписи Δ і Δy, далі дріб Δy / Δ.",
+          "en": "Diagram: the system matrix with the second column highlighted; beside it the matrix with constants in the second column (highlighted); labels Δ and Δy below, then the fraction Δy / Δ."
+        },
+        "dimension": {
+          "ru": "И Δy, и Δ имеют размерность определителя порядка n, поэтому y безразмерна относительно коэффициентов системы.",
+          "uk": "І Δy, і Δ мають розмірність визначника порядку n, тому y безрозмірна відносно коефіцієнтів системи.",
+          "en": "Both Δy and Δ have the dimension of an n-th order determinant, so y is dimensionless relative to the system coefficients."
+        },
+        "reverse": {
+          "ru": "Обратно: Δy = y·Δ, Δ = Δy / y.",
+          "uk": "Обернено: Δy = y·Δ, Δ = Δy / y.",
+          "en": "Reverse: Δy = y·Δ, Δ = Δy / y."
+        }
+      }
+    },
+    {
+      "key": "math.linear_algebra.cramer_z",
+      "domain": "mathematics",
+      "topic": "linear_algebra",
+      "title": { "ru": "Метод Крамера: неизвестная z", "uk": "Метод Крамера: невідома z", "en": "Cramer's rule: unknown z" },
+      "short": {
+        "ru": "По методу Крамера z = Δz / Δ — отношение определителя с заменённым третьим столбцом к главному определителю.",
+        "uk": "За методом Крамера z = Δz / Δ — відношення визначника із заміненим третім стовпцем до головного визначника.",
+        "en": "By Cramer's rule z = Δz / Δ — the determinant with the replaced third column over the main determinant."
+      },
+      "detailed": {
+        "what": {
+          "ru": "Находим неизвестную z системы трёх линейных уравнений по методу Крамера: {result_symbol} = {result_value} при Δ = {delta} и Δz = {delta_z}.",
+          "uk": "Знаходимо невідому z системи трьох лінійних рівнянь за методом Крамера: {result_symbol} = {result_value} при Δ = {delta} і Δz = {delta_z}.",
+          "en": "Find the unknown z of a 3-equation linear system by Cramer's rule: {result_symbol} = {result_value} with Δ = {delta} and Δz = {delta_z}."
+        },
+        "why": {
+          "ru": "Заменяем третий столбец коэффициентов на столбец свободных членов — получаем Δz; делим его на главный определитель Δ (он не равен нулю).",
+          "uk": "Замінюємо третій стовпець коефіцієнтів на стовпець вільних членів — отримуємо Δz; ділимо його на головний визначник Δ (він не дорівнює нулю).",
+          "en": "Replace the third column of coefficients by the constants column to get Δz; divide it by the main determinant Δ (non-zero)."
+        },
+        "formula": "z = delta_z / delta",
+        "substitution": "{delta_z} / {delta} = {result_value}",
+        "result": {
+          "ru": "Неизвестная z равна {result_value}.",
+          "uk": "Невідома z дорівнює {result_value}.",
+          "en": "The unknown z equals {result_value}."
+        }
+      },
+      "deep": {
+        "intro": {
+          "ru": "Почему z получается простым делением двух определителей.",
+          "uk": "Чому z виходить простим діленням двох визначників.",
+          "en": "Why z comes out as a simple ratio of two determinants."
+        },
+        "micro_steps": [
+          { "ru": "Определитель линеен по каждому столбцу, поэтому замена третьего столбца на комбинацию столбцов раскладывается в сумму.", "uk": "Визначник лінійний за кожним стовпцем, тому заміна третього стовпця на комбінацію стовпців розкладається в суму.", "en": "The determinant is linear in each column, so replacing the third column by a combination of columns expands into a sum." },
+          { "ru": "Слагаемые с чужими столбцами обнуляются, остаётся только z·Δ — отсюда z = Δz / Δ.", "uk": "Доданки з чужими стовпцями обнулюються, залишається лише z·Δ — звідси z = Δz / Δ.", "en": "Terms with foreign columns vanish, leaving only z·Δ — hence z = Δz / Δ." },
+          { "ru": "Подставляем числа: {delta_z} / {delta} = {result_value}.", "uk": "Підставляємо числа: {delta_z} / {delta} = {result_value}.", "en": "Plug in the numbers: {delta_z} / {delta} = {result_value}." }
+        ]
+      },
+      "angles": {
+        "plain": {
+          "ru": "z — это определитель системы со свободными членами в третьем столбце, делённый на главный определитель.",
+          "uk": "z — це визначник системи з вільними членами у третьому стовпці, поділений на головний визначник.",
+          "en": "z is the system determinant with the constants in the third column, divided by the main determinant."
+        },
+        "why": {
+          "ru": "Правило Крамера работает для квадратной системы любого порядка, если Δ ≠ 0.",
+          "uk": "Правило Крамера працює для квадратної системи будь-якого порядку, якщо Δ ≠ 0.",
+          "en": "Cramer's rule works for a square system of any order as long as Δ ≠ 0."
+        },
+        "visual": {
+          "ru": "Схема: матрица системы 3×3 с выделенным третьим столбцом; рядом матрица со свободными членами в третьем столбце (подсвечен); под ними подписи Δ и Δz, затем дробь Δz / Δ.",
+          "uk": "Схема: матриця системи 3×3 з виділеним третім стовпцем; поруч матриця з вільними членами у третьому стовпці (підсвічено); під ними підписи Δ і Δz, далі дріб Δz / Δ.",
+          "en": "Diagram: the 3×3 system matrix with the third column highlighted; beside it the matrix with constants in the third column (highlighted); labels Δ and Δz below, then the fraction Δz / Δ."
+        },
+        "dimension": {
+          "ru": "И Δz, и Δ имеют размерность определителя третьего порядка, поэтому z безразмерна относительно коэффициентов системы.",
+          "uk": "І Δz, і Δ мають розмірність визначника третього порядку, тому z безрозмірна відносно коефіцієнтів системи.",
+          "en": "Both Δz and Δ have the dimension of a third-order determinant, so z is dimensionless relative to the system coefficients."
+        },
+        "reverse": {
+          "ru": "Обратно: Δz = z·Δ, Δ = Δz / z.",
+          "uk": "Обернено: Δz = z·Δ, Δ = Δz / z.",
+          "en": "Reverse: Δz = z·Δ, Δ = Δz / z."
+        }
+      }
+    }
+  ]
+}

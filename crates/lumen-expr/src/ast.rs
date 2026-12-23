@@ -23,7 +23,7 @@ pub enum IneqOp {
 pub const BUILTIN_FUNCTIONS: &[&str] = &[
     "sqrt", "cbrt", "root", "abs", "min", "max", "pow", "floor", "ceil", "round", "sin", "cos",
     "tan", "asin", "acos", "atan", "sind", "cosd", "tand", "asind", "acosd", "atand", "ln", "log",
-    "log10", "exp", "sign",
+    "log10", "exp", "sign", "fact",
 ];
 
 pub fn is_builtin_function(name: &str) -> bool {

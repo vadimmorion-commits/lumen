@@ -1,0 +1,200 @@
+{
+  "package_id": "mathematics.concepts.wave9",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "mathematics",
+  "topic": "concepts",
+  "source": "LUMEN mathematics wave 14",
+  "concepts": [
+    {
+      "id": "mathematics.concept.differential_equation",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Дифференциальное уравнение", "uk": "Диференціальне рівняння", "en": "Differential equation" },
+      "definition": {
+        "ru": "Дифференциальное уравнение связывает неизвестную функцию y(x) и её производные. Порядок уравнения — это порядок старшей производной. Решить уравнение — значит найти функцию y(x), которая обращает его в верное равенство на некотором промежутке.",
+        "uk": "Диференціальне рівняння пов'язує невідому функцію y(x) та її похідні. Порядок рівняння — це порядок старшої похідної. Розв'язати рівняння — означає знайти функцію y(x), яка перетворює його на правильну рівність на деякому проміжку.",
+        "en": "A differential equation relates an unknown function y(x) and its derivatives. The order of the equation is the order of the highest derivative. Solving it means finding a function y(x) that makes it a true equality on some interval."
+      },
+      "examples": [
+        {
+          "ru": "y′ = k·y — уравнение первого порядка с разделяющимися переменными; его решения имеют вид y = C·e^(k·x).",
+          "uk": "y′ = k·y — рівняння першого порядку з відокремлюваними змінними; його розв'язки мають вигляд y = C·e^(k·x).",
+          "en": "y′ = k·y is a first-order separable equation; its solutions have the form y = C·e^(k·x)."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.derivative_definition"],
+      "related": ["mathematics.concept.separable_equation", "mathematics.concept.linear_first_order_ode"],
+      "rule_ids": [
+        "mathematics.differential_equations.direct_value",
+        "mathematics.differential_equations.separable_value"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Дифференциальное уравнение — это правило, по которому скорость изменения величины связана с самой величиной; решение — функция, которая этому правилу подчиняется.",
+          "uk": "Диференціальне рівняння — це правило, за яким швидкість зміни величини пов'язана з самою величиною; розв'язок — функція, яка цьому правилу підкоряється.",
+          "en": "A differential equation is a rule linking how fast a quantity changes to the quantity itself; the solution is a function obeying that rule."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.separable_equation",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Уравнение с разделяющимися переменными", "uk": "Рівняння з відокремлюваними змінними", "en": "Separable equation" },
+      "definition": {
+        "ru": "Уравнение вида y′ = f(x)·g(y) называют уравнением с разделяющимися переменными. Его переписывают как dy/g(y) = f(x)·dx и интегрируют обе части. Для y′ = k·y получаем y = y0·e^(k·x).",
+        "uk": "Рівняння виду y′ = f(x)·g(y) називають рівнянням з відокремлюваними змінними. Його переписують як dy/g(y) = f(x)·dx й інтегрують обидві частини. Для y′ = k·y отримуємо y = y0·e^(k·x).",
+        "en": "An equation of the form y′ = f(x)·g(y) is called separable. It is rewritten as dy/g(y) = f(x)·dx and both sides are integrated. For y′ = k·y we get y = y0·e^(k·x)."
+      },
+      "examples": [
+        {
+          "ru": "Для y′ = 0,5·y і y(0) = 2: y(2) = 2·e^(0,5·2) = 2·e ≈ 5,44.",
+          "uk": "Для y′ = 0,5·y і y(0) = 2: y(2) = 2·e^(0,5·2) = 2·e ≈ 5,44.",
+          "en": "For y′ = 0.5·y and y(0) = 2: y(2) = 2·e^(0.5·2) = 2·e ≈ 5.44."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.differential_equation", "mathematics.concept.exponential_equation"],
+      "related": ["mathematics.concept.linear_first_order_ode"],
+      "rule_ids": [
+        "mathematics.differential_equations.separable_value",
+        "mathematics.differential_equations.homogeneous_power_value"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Переменные разделяются, чтобы все y оказались с одной стороны, а все x — с другой; тогда остаётся взять интеграл от каждой стороны.",
+          "uk": "Змінні відокремлюють, щоб усі y опинилися з одного боку, а всі x — з іншого; тоді залишається взяти інтеграл від кожної сторони.",
+          "en": "Variables are separated so all y sit on one side and all x on the other; then you take the integral of each side."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.linear_first_order_ode",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Линейное уравнение первого порядка", "uk": "Лінійне рівняння першого порядку", "en": "Linear first-order equation" },
+      "definition": {
+        "ru": "Линейное уравнение первого порядка имеет вид y′ + p·y = q. Его общее решение — сумма устойчивого (стационарного) решения y_ст = q/p и затухающей экспоненты: y(x) = q/p + (y0 − q/p)·e^(−p·x). При p > 0 решение стремится к y_ст.",
+        "uk": "Лінійне рівняння першого порядку має вигляд y′ + p·y = q. Його загальний розв'язок — сума усталеного (стаціонарного) розв'язку y_ст = q/p та згасаючої експоненти: y(x) = q/p + (y0 − q/p)·e^(−p·x). При p > 0 розв'язок прямує до y_ст.",
+        "en": "A linear first-order equation has the form y′ + p·y = q. Its general solution is the sum of the steady state y_st = q/p and a decaying exponential: y(x) = q/p + (y0 − q/p)·e^(−p·x). For p > 0 the solution tends to y_st."
+      },
+      "examples": [
+        {
+          "ru": "Для y′ + 2y = 4, y(0) = 1: стационарное решение 2, y(1) = 2 + (1 − 2)·e^(−2) = 2 − e^(−2) ≈ 1,865.",
+          "uk": "Для y′ + 2y = 4, y(0) = 1: стаціонарний розв'язок 2, y(1) = 2 + (1 − 2)·e^(−2) = 2 − e^(−2) ≈ 1,865.",
+          "en": "For y′ + 2y = 4, y(0) = 1: the steady state is 2 and y(1) = 2 + (1 − 2)·e^(−2) = 2 − e^(−2) ≈ 1.865."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.differential_equation", "mathematics.concept.separable_equation"],
+      "related": ["mathematics.concept.cauchy_problem"],
+      "rule_ids": [
+        "mathematics.differential_equations.linear_steady_state",
+        "mathematics.differential_equations.linear_first_order_value"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Система тянется к равновесию q/p: разница между текущим значением и равновесием убывает по экспоненте.",
+          "uk": "Система прямує до рівноваги q/p: різниця між поточним значенням і рівновагою спадає за експонентою.",
+          "en": "The system is pulled to the equilibrium q/p: the gap between the current value and the equilibrium shrinks exponentially."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.characteristic_equation",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Характеристическое уравнение", "uk": "Характеристичне рівняння", "en": "Characteristic equation" },
+      "definition": {
+        "ru": "Для линейного однородного уравнения второго порядка y″ + p·y′ + q·y = 0 подстановка y = e^(r·x) приводит к характеристическому уравнению r² + p·r + q = 0. Его дискриминант D = p² − 4q и корни r = (−p ± √D)/2 определяют вид решения.",
+        "uk": "Для лінійного однорідного рівняння другого порядку y″ + p·y′ + q·y = 0 підстановка y = e^(r·x) приводить до характеристичного рівняння r² + p·r + q = 0. Його дискримінант D = p² − 4q і корені r = (−p ± √D)/2 визначають вигляд розв'язку.",
+        "en": "For the second-order linear homogeneous equation y″ + p·y′ + q·y = 0, substituting y = e^(r·x) yields the characteristic equation r² + p·r + q = 0. Its discriminant D = p² − 4q and roots r = (−p ± √D)/2 determine the form of the solution."
+      },
+      "examples": [
+        {
+          "ru": "Для y″ − 5y′ + 6y = 0: r² − 5r + 6 = 0, D = 25 − 24 = 1, корни r = 3 и r = 2.",
+          "uk": "Для y″ − 5y′ + 6y = 0: r² − 5r + 6 = 0, D = 25 − 24 = 1, корені r = 3 і r = 2.",
+          "en": "For y″ − 5y′ + 6y = 0: r² − 5r + 6 = 0, D = 25 − 24 = 1, roots r = 3 and r = 2."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.quadratic_equation", "mathematics.concept.differential_equation"],
+      "related": ["mathematics.concept.second_order_solution", "mathematics.concept.cauchy_problem"],
+      "rule_ids": [
+        "mathematics.differential_equations.char_discriminant",
+        "mathematics.differential_equations.char_root_larger",
+        "mathematics.differential_equations.char_root_smaller"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Решения уравнения — экспоненты e^(r·x); подстановка превращает дифференциальное уравнение в обычное квадратное относительно r.",
+          "uk": "Розв'язки рівняння — експоненти e^(r·x); підстановка перетворює диференціальне рівняння на звичайне квадратне щодо r.",
+          "en": "The solutions are exponentials e^(r·x); the substitution turns the differential equation into an ordinary quadratic in r."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.second_order_solution",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Решение уравнения второго порядка", "uk": "Розв'язок рівняння другого порядку", "en": "Second-order solution" },
+      "definition": {
+        "ru": "При D > 0 общее решение имеет вид y = c1·e^(r1·x) + c2·e^(r2·x). При D < 0 корни комплексные r = α ± iω, где α = −p/2 и ω = √(4q − p²)/2, и решение колеблется с затуханием: y = e^(α·x)·(A·cos(ω·x) + B·sin(ω·x)).",
+        "uk": "При D > 0 загальний розв'язок має вигляд y = c1·e^(r1·x) + c2·e^(r2·x). При D < 0 корені комплексні r = α ± iω, де α = −p/2 і ω = √(4q − p²)/2, і розв'язок коливається із загасанням: y = e^(α·x)·(A·cos(ω·x) + B·sin(ω·x)).",
+        "en": "For D > 0 the general solution is y = c1·e^(r1·x) + c2·e^(r2·x). For D < 0 the roots are complex r = α ± iω, where α = −p/2 and ω = √(4q − p²)/2, and the solution oscillates while decaying: y = e^(α·x)·(A·cos(ω·x) + B·sin(ω·x))."
+      },
+      "examples": [
+        {
+          "ru": "Для y″ − 4y = 0 корни r = ±2, общее решение y = c1·e^(2x) + c2·e^(−2x).",
+          "uk": "Для y″ − 4y = 0 корені r = ±2, загальний розв'язок y = c1·e^(2x) + c2·e^(−2x).",
+          "en": "For y″ − 4y = 0 the roots are r = ±2 and the general solution is y = c1·e^(2x) + c2·e^(−2x)."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.characteristic_equation", "mathematics.concept.complex_number"],
+      "related": ["mathematics.concept.cauchy_problem"],
+      "rule_ids": [
+        "mathematics.differential_equations.real_solution_value",
+        "mathematics.differential_equations.complex_decay_rate",
+        "mathematics.differential_equations.complex_omega"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Знак дискриминанта решает судьбу решения: D > 0 — сумма двух экспонент, D < 0 — затухающие колебания.",
+          "uk": "Знак дискримінанта вирішує долю розв'язку: D > 0 — сума двох експонент, D < 0 — згасаючі коливання.",
+          "en": "The sign of the discriminant decides the solution's fate: D > 0 gives a sum of two exponentials, D < 0 gives damped oscillations."
+        }
+      }
+    },
+    {
+      "id": "mathematics.concept.cauchy_problem",
+      "domain": "mathematics",
+      "topic": "differential_equations",
+      "title": { "ru": "Задача Коши", "uk": "Задача Коші", "en": "Cauchy problem" },
+      "definition": {
+        "ru": "Задача Коши — это дифференциальное уравнение вместе с начальными условиями y(0) = y0 и y′(0) = v0. Они фиксируют постоянные c1 и c2 в общем решении. Для разных корней r1 ≠ r2: c1 = (v0 − y0·r2)/(r1 − r2), c2 = (y0·r1 − v0)/(r1 − r2).",
+        "uk": "Задача Коші — це диференціальне рівняння разом з початковими умовами y(0) = y0 і y′(0) = v0. Вони визначають сталі c1 і c2 у загальному розв'язку. Для різних коренів r1 ≠ r2: c1 = (v0 − y0·r2)/(r1 − r2), c2 = (y0·r1 − v0)/(r1 − r2).",
+        "en": "A Cauchy problem is a differential equation together with initial conditions y(0) = y0 and y′(0) = v0. They fix the constants c1 and c2 in the general solution. For distinct roots r1 ≠ r2: c1 = (v0 − y0·r2)/(r1 − r2), c2 = (y0·r1 − v0)/(r1 − r2)."
+      },
+      "examples": [
+        {
+          "ru": "Для y″ − 3y′ + 2y = 0 с y(0) = 1, y′(0) = 0 корни r1 = 2, r2 = 1: c1 = (0 − 1·1)/(2 − 1) = −1, c2 = (1·2 − 0)/(2 − 1) = 2.",
+          "uk": "Для y″ − 3y′ + 2y = 0 з y(0) = 1, y′(0) = 0 корені r1 = 2, r2 = 1: c1 = (0 − 1·1)/(2 − 1) = −1, c2 = (1·2 − 0)/(2 − 1) = 2.",
+          "en": "For y″ − 3y′ + 2y = 0 with y(0) = 1, y′(0) = 0 and roots r1 = 2, r2 = 1: c1 = (0 − 1·1)/(2 − 1) = −1, c2 = (1·2 − 0)/(2 − 1) = 2."
+        }
+      ],
+      "prerequisites": ["mathematics.concept.second_order_solution", "mathematics.concept.linear_equation"],
+      "related": ["mathematics.concept.linear_first_order_ode"],
+      "rule_ids": [
+        "mathematics.differential_equations.cauchy_c1_real",
+        "mathematics.differential_equations.cauchy_c2_real",
+        "mathematics.differential_equations.cauchy_c1_complex",
+        "mathematics.differential_equations.cauchy_c2_complex"
+      ],
+      "angles": {
+        "plain": {
+          "ru": "Начальные условия — это «где мы сейчас и с какой скоростью движемся»; они выбирают одну кривую из всего семейства решений.",
+          "uk": "Початкові умови — це «де ми зараз і з якою швидкістю рухаємося»; вони вибирають одну криву з усієї родини розв'язків.",
+          "en": "Initial conditions say “where we are now and how fast we move”; they pick one curve out of the whole family of solutions."
+        }
+      }
+    }
+  ]
+}
