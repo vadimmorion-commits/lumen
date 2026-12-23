@@ -1,0 +1,195 @@
+{
+  "package_id": "physics.electrodynamics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrodynamics",
+  "source": "LUMEN physics problem bank, wave 15",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.electrodyn.wire.1",
+      "title": {"ru": "Индукция магнитного поля прямого провода", "uk": "Індукція магнітного поля прямого проводу", "en": "Magnetic field of a straight wire"},
+      "statement": {
+        "ru": "По длинному прямому проводу течёт ток 10 А. Найдите индукцию магнитного поля на расстоянии 5 см от провода. μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "Довгим прямим проводом тече струм 10 А. Знайдіть індукцію магнітного поля на відстані 5 см від проводу. μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "A long straight wire carries a current of 10 A. Find the magnetic field at 5 cm from the wire. μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-wire-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I", "value": 10, "unit": "A"}, {"symbol": "r", "value": "0.05", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": 1, "max": 20, "step": 1},
+        {"symbol": "r", "label": {"ru": "Расстояние, м", "uk": "Відстань, м", "en": "Distance, m"}, "min": "0.02", "max": "0.2", "step": "0.01"}
+      ],
+      "expected_answer": {"B": "0.00004"},
+      "difficulty": 1,
+      "tags": ["electrodynamics", "magnetic_field", "current"]
+    },
+    {
+      "id": "problem.phys.electrodyn.loop.1",
+      "title": {"ru": "Поле в центре кругового витка", "uk": "Поле в центрі кругового витка", "en": "Field at the centre of a circular loop"},
+      "statement": {
+        "ru": "По круговому витку радиусом 10 см течёт ток 5 А. Найдите индукцию магнитного поля в центре витка. μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "По круговому витку радіусом 10 см тече струм 5 А. Знайдіть індукцію магнітного поля в центрі витка. μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "A circular loop of radius 10 cm carries a current of 5 A. Find the magnetic field at the centre of the loop. μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-loop-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I", "value": 5, "unit": "A"}, {"symbol": "R", "value": "0.1", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "parameters": [
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": 1, "max": 10, "step": 1},
+        {"symbol": "R", "label": {"ru": "Радиус витка, м", "uk": "Радіус витка, м", "en": "Loop radius, m"}, "min": "0.05", "max": "0.5", "step": "0.05"}
+      ],
+      "expected_answer": {"B": "0.00003141592653589793"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "magnetic_field", "loop"]
+    },
+    {
+      "id": "problem.phys.electrodyn.solenoid.1",
+      "title": {"ru": "Поле соленоида", "uk": "Поле соленоїда", "en": "Solenoid field"},
+      "statement": {
+        "ru": "Соленоид длиной 0,5 м содержит 500 витков и обтекается током 2 А. Найдите индукцию магнитного поля внутри соленоида. μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "Соленоїд завдовжки 0,5 м містить 500 витків і обтікається струмом 2 А. Знайдіть індукцію магнітного поля всередині соленоїда. μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "A solenoid 0.5 m long has 500 turns and carries a current of 2 A. Find the magnetic field inside the solenoid. μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-solenoid-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "N", "value": 500}, {"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "L", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "parameters": [
+        {"symbol": "N", "label": {"ru": "Число витков", "uk": "Число витків", "en": "Number of turns"}, "min": 100, "max": 1000, "step": 50},
+        {"symbol": "I", "label": {"ru": "Сила тока, А", "uk": "Сила струму, А", "en": "Current, A"}, "min": "0.5", "max": 5, "step": "0.5"},
+        {"symbol": "L", "label": {"ru": "Длина соленоида, м", "uk": "Довжина соленоїда, м", "en": "Solenoid length, m"}, "min": "0.2", "max": "1", "step": "0.1"}
+      ],
+      "expected_answer": {"B": "0.0025132741228718345"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "magnetic_field", "solenoid"]
+    },
+    {
+      "id": "problem.phys.electrodyn.light_speed.1",
+      "title": {"ru": "Скорость света из электрической и магнитной постоянных", "uk": "Швидкість світла з електричної та магнітної сталих", "en": "Speed of light from electric and magnetic constants"},
+      "statement": {
+        "ru": "Вычислите скорость света из соотношения c = 1/√(ε₀μ₀), если ε₀ = 8,8541878128·10⁻¹² Ф/м, μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "Обчисліть швидкість світла із співвідношення c = 1/√(ε₀μ₀), якщо ε₀ = 8,8541878128·10⁻¹² Ф/м, μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "Compute the speed of light from c = 1/√(ε₀μ₀) with ε₀ = 8.8541878128·10⁻¹² F/m and μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-c-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "eps0", "value": "8.8541878128e-12", "unit": "C/(V*m)"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "parameters": [],
+      "expected_answer": {"c": "299792458.0816064"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "em_wave", "constants"]
+    },
+    {
+      "id": "problem.phys.electrodyn.poynting.1",
+      "title": {"ru": "Плотность потока энергии электромагнитной волны", "uk": "Густина потоку енергії електромагнітної хвилі", "en": "Energy flux density of an electromagnetic wave"},
+      "statement": {
+        "ru": "В электромагнитной волне амплитуды полей равны E = 300 В/м и B = 10⁻⁶ Тл. Найдите плотность потока энергии S = EB/μ₀. μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "В електромагнітній хвилі амплітуди полів дорівнюють E = 300 В/м і B = 10⁻⁶ Тл. Знайдіть густину потоку енергії S = EB/μ₀. μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "In an electromagnetic wave the field amplitudes are E = 300 V/m and B = 10⁻⁶ T. Find the energy flux density S = EB/μ₀. μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-poynting-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "E", "value": 300, "unit": "V/m"}, {"symbol": "B", "value": "1e-6", "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "parameters": [
+        {"symbol": "E", "label": {"ru": "Напряжённость E, В/м", "uk": "Напруженість E, В/м", "en": "Electric field E, V/m"}, "min": 100, "max": 600, "step": 50},
+        {"symbol": "B", "label": {"ru": "Индукция B, Тл", "uk": "Індукція B, Тл", "en": "Magnetic field B, T"}, "min": "1e-7", "max": "5e-6", "step": "1e-7"}
+      ],
+      "expected_answer": {"S": "238.732414637843"},
+      "difficulty": 3,
+      "tags": ["electrodynamics", "em_wave", "poynting"]
+    },
+    {
+      "id": "problem.phys.electrodyn.poynting_power.1",
+      "title": {"ru": "Мощность, переносимая волной через площадку", "uk": "Потужність, що переноситься хвилею через площадку", "en": "Power carried by a wave through an area"},
+      "statement": {
+        "ru": "Плотность потока энергии волны равна 1000 Вт/м². Какая мощность проходит через площадку 2 м², перпендикулярную потоку?",
+        "uk": "Густина потоку енергії хвилі дорівнює 1000 Вт/м². Яка потужність проходить через площадку 2 м², перпендикулярну потоку?",
+        "en": "The energy flux density of a wave is 1000 W/m². What power passes through an area of 2 m² perpendicular to the flow?"
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-poynting-power-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "S", "value": 1000, "unit": "W/m^2"}, {"symbol": "A", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "parameters": [
+        {"symbol": "S", "label": {"ru": "Плотность потока, Вт/м²", "uk": "Густина потоку, Вт/м²", "en": "Flux density, W/m²"}, "min": 100, "max": 2000, "step": 100},
+        {"symbol": "A", "label": {"ru": "Площадь, м²", "uk": "Площа, м²", "en": "Area, m²"}, "min": 1, "max": 10, "step": 1}
+      ],
+      "expected_answer": {"P": "2000"},
+      "difficulty": 1,
+      "tags": ["electrodynamics", "em_wave", "power"]
+    },
+    {
+      "id": "problem.phys.electrodyn.e_energy.1",
+      "title": {"ru": "Плотность энергии электрического поля", "uk": "Густина енергії електричного поля", "en": "Energy density of the electric field"},
+      "statement": {
+        "ru": "Напряжённость электрического поля равна 10⁶ В/м. Найдите плотность энергии поля w = ε₀E²/2. ε₀ = 8,8541878128·10⁻¹² Ф/м.",
+        "uk": "Напруженість електричного поля дорівнює 10⁶ В/м. Знайдіть густину енергії поля w = ε₀E²/2. ε₀ = 8,8541878128·10⁻¹² Ф/м.",
+        "en": "The electric field strength is 10⁶ V/m. Find the field energy density w = ε₀E²/2. ε₀ = 8.8541878128·10⁻¹² F/m."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-e-energy-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "eps0", "value": "8.8541878128e-12", "unit": "C/(V*m)"}, {"symbol": "E", "value": 1000000, "unit": "V/m"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "E", "label": {"ru": "Напряжённость E, В/м", "uk": "Напруженість E, В/м", "en": "Electric field E, V/m"}, "min": 100000, "max": 5000000, "step": 100000}
+      ],
+      "expected_answer": {"w": "4.4270939064"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "electric_field", "energy"]
+    },
+    {
+      "id": "problem.phys.electrodyn.b_energy.1",
+      "title": {"ru": "Плотность энергии магнитного поля", "uk": "Густина енергії магнітного поля", "en": "Energy density of the magnetic field"},
+      "statement": {
+        "ru": "Индукция магнитного поля равна 1 Тл. Найдите плотность энергии поля w = B²/(2μ₀). μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "Індукція магнітного поля дорівнює 1 Тл. Знайдіть густину енергії поля w = B²/(2μ₀). μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "The magnetic field is 1 T. Find the field energy density w = B²/(2μ₀). μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-b-energy-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "B", "value": 1, "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Индукция B, Тл", "uk": "Індукція B, Тл", "en": "Magnetic field B, T"}, "min": "0.1", "max": 2, "step": "0.1"}
+      ],
+      "expected_answer": {"w": "397887.35772973835"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "magnetic_field", "energy"]
+    },
+    {
+      "id": "problem.phys.electrodyn.em_wave.1",
+      "title": {"ru": "Напряжённость поля в электромагнитной волне", "uk": "Напруженість поля в електромагнітній хвилі", "en": "Electric field in an electromagnetic wave"},
+      "statement": {
+        "ru": "В электромагнитной волне индукция магнитного поля равна 10⁻⁶ Тл. Найдите напряжённость электрического поля, если c = 3·10⁸ м/с.",
+        "uk": "В електромагнітній хвилі індукція магнітного поля дорівнює 10⁻⁶ Тл. Знайдіть напруженість електричного поля, якщо c = 3·10⁸ м/с.",
+        "en": "In an electromagnetic wave the magnetic field is 10⁻⁶ T. Find the electric field strength if c = 3·10⁸ m/s."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-em-wave-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 300000000, "unit": "m/s"}, {"symbol": "B", "value": "1e-6", "unit": "T"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "parameters": [
+        {"symbol": "B", "label": {"ru": "Индукция B, Тл", "uk": "Індукція B, Тл", "en": "Magnetic field B, T"}, "min": "1e-7", "max": "1e-5", "step": "1e-6"}
+      ],
+      "expected_answer": {"E": "300"},
+      "difficulty": 1,
+      "tags": ["electrodynamics", "em_wave"]
+    },
+    {
+      "id": "problem.phys.electrodyn.wires.1",
+      "title": {"ru": "Сила взаимодействия параллельных токов", "uk": "Сила взаємодії паралельних струмів", "en": "Force between parallel currents"},
+      "statement": {
+        "ru": "Два параллельных провода длиной 1 м находятся на расстоянии 1 см друг от друга, токи в них равны 10 А. Найдите силу их взаимодействия. μ₀ = 4π·10⁻⁷ Н/А².",
+        "uk": "Два паралельні проводи завдовжки 1 м розташовані на відстані 1 см один від одного, струми в них дорівнюють 10 А. Знайдіть силу їх взаємодії. μ₀ = 4π·10⁻⁷ Н/А².",
+        "en": "Two parallel wires 1 m long are 1 cm apart and carry currents of 10 A each. Find the force between them. μ₀ = 4π·10⁻⁷ N/A²."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-wires-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I1", "value": 10, "unit": "A"}, {"symbol": "I2", "value": 10, "unit": "A"}, {"symbol": "l", "value": 1, "unit": "m"}, {"symbol": "d", "value": "0.01", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "parameters": [
+        {"symbol": "I1", "label": {"ru": "Ток I₁, А", "uk": "Струм I₁, А", "en": "Current I₁, A"}, "min": 1, "max": 20, "step": 1},
+        {"symbol": "I2", "label": {"ru": "Ток I₂, А", "uk": "Струм I₂, А", "en": "Current I₂, A"}, "min": 1, "max": 20, "step": 1},
+        {"symbol": "l", "label": {"ru": "Длина проводов, м", "uk": "Довжина проводів, м", "en": "Wire length, m"}, "min": "0.5", "max": 5, "step": "0.5"},
+        {"symbol": "d", "label": {"ru": "Расстояние, м", "uk": "Відстань, м", "en": "Distance, m"}, "min": "0.005", "max": "0.1", "step": "0.005"}
+      ],
+      "expected_answer": {"F": "0.002"},
+      "difficulty": 3,
+      "tags": ["electrodynamics", "ampere", "parallel_currents"]
+    },
+    {
+      "id": "problem.phys.electrodyn.radiation.1",
+      "title": {"ru": "Интенсивность излучения точечного источника", "uk": "Інтенсивність випромінювання точкового джерела", "en": "Radiation intensity of a point source"},
+      "statement": {
+        "ru": "Точечный источник излучает мощность 100 Вт равномерно по всем направлениям. Найдите интенсивность излучения на расстоянии 2 м от источника.",
+        "uk": "Точкове джерело випромінює потужність 100 Вт рівномірно за всіма напрямками. Знайдіть інтенсивність випромінювання на відстані 2 м від джерела.",
+        "en": "A point source radiates 100 W uniformly in all directions. Find the radiation intensity at 2 m from the source."
+      },
+      "model": {"problem_id": "problem-phys-electrodyn-radiation-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 100, "unit": "W"}, {"symbol": "r", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "parameters": [
+        {"symbol": "P", "label": {"ru": "Мощность, Вт", "uk": "Потужність, Вт", "en": "Power, W"}, "min": 10, "max": 1000, "step": 10},
+        {"symbol": "r", "label": {"ru": "Расстояние, м", "uk": "Відстань, м", "en": "Distance, m"}, "min": "0.5", "max": 10, "step": "0.5"}
+      ],
+      "expected_answer": {"S": "1.9894367886486917"},
+      "difficulty": 2,
+      "tags": ["electrodynamics", "radiation", "intensity"]
+    }
+  ]
+}

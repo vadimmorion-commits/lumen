@@ -1,0 +1,404 @@
+{
+  "package_id": "physics.quantum_mechanics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum_mechanics",
+  "source": "LUMEN physics wave 15",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.quantum_mechanics.infinite_well_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергия частицы в бесконечно глубокой яме",
+      "description": "Уровни энергии частицы в одномерной бесконечно глубокой потенциальной яме шириной L: E_n = n²h²/(8mL²).",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Номер уровня (n = 1, 2, 3, …)"},
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"},
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Ширина потенциальной ямы"}
+      ],
+      "outputs": [
+        {"symbol": "E_n", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия n-го уровня"}
+      ],
+      "expression": "E_n = n ^ 2 * h ^ 2 / (8 * m * L ^ 2)",
+      "preconditions": ["n > 0", "h > 0", "m > 0", "L > 0"],
+      "constraints": ["h != 0", "m != 0", "L != 0"],
+      "inverse_forms": [
+        "n = sqrt(8 * m * L ^ 2 * E_n) / h",
+        "h = sqrt(8 * m * L ^ 2 * E_n) / n",
+        "m = n ^ 2 * h ^ 2 / (8 * E_n * L ^ 2)",
+        "L = n * h / sqrt(8 * m * E_n)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.infinite_well_energy",
+      "explanation_data": {"formula": "E_n = n ^ 2 * h ^ 2 / (8 * m * L ^ 2)"},
+      "golden_examples": [
+        {"name": "n = 1, h = 2, m = 1, L = 1", "inputs": {"n": 1, "h": 2, "m": 1, "L": 1}, "expected": {"E_n": "1/2"}},
+        {"name": "n = 2, h = 1, m = 1, L = 2", "inputs": {"n": 2, "h": 1, "m": 1, "L": 2}, "expected": {"E_n": "1/8"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.harmonic_oscillator_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергия квантового осциллятора",
+      "description": "Уровни энергии квантового гармонического осциллятора: E_n = (n + 1/2)ħω, n = 0, 1, 2, ….",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Колебательное квантовое число (n = 0, 1, 2, …)"},
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ = h/(2π)"},
+        {"symbol": "omega", "type": "scalar", "dimension": "1/time", "description": "Циклическая частота осциллятора"}
+      ],
+      "outputs": [
+        {"symbol": "E_n", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия n-го уровня"}
+      ],
+      "expression": "E_n = (n + 1 / 2) * hbar * omega",
+      "preconditions": ["n >= 0", "hbar > 0", "omega > 0"],
+      "constraints": ["hbar != 0", "omega != 0"],
+      "inverse_forms": [
+        "n = E_n / (hbar * omega) - 1 / 2",
+        "hbar = E_n / ((n + 1 / 2) * omega)",
+        "omega = E_n / ((n + 1 / 2) * hbar)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.harmonic_oscillator_energy",
+      "explanation_data": {"formula": "E_n = (n + 1 / 2) * hbar * omega"},
+      "golden_examples": [
+        {"name": "n = 0, ħ = 1, ω = 2", "inputs": {"n": 0, "hbar": 1, "omega": 2}, "expected": {"E_n": "1"}},
+        {"name": "n = 2, ħ = 1, ω = 4", "inputs": {"n": 2, "hbar": 1, "omega": 4}, "expected": {"E_n": "10"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.uncertainty_momentum",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Соотношение неопределённостей Гейзенберга (координата — импульс)",
+      "description": "Минимальная неопределённость импульса при известной неопределённости координаты: Δp = ħ/(2Δx), из Δx·Δp ≥ ħ/2.",
+      "inputs": [
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"},
+        {"symbol": "dx", "type": "scalar", "dimension": "length", "description": "Неопределённость координаты Δx"}
+      ],
+      "outputs": [
+        {"symbol": "dp", "type": "scalar", "dimension": "mass*length/time", "description": "Минимальная неопределённость импульса Δp"}
+      ],
+      "expression": "dp = hbar / (2 * dx)",
+      "preconditions": ["hbar > 0", "dx > 0"],
+      "constraints": ["dx != 0"],
+      "inverse_forms": [
+        "hbar = 2 * dx * dp",
+        "dx = hbar / (2 * dp)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.uncertainty_momentum",
+      "explanation_data": {"formula": "dp = hbar / (2 * dx)"},
+      "golden_examples": [
+        {"name": "ħ = 1, Δx = 4", "inputs": {"hbar": 1, "dx": 4}, "expected": {"dp": "1/8"}},
+        {"name": "ħ = 4, Δx = 2", "inputs": {"hbar": 4, "dx": 2}, "expected": {"dp": "1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.uncertainty_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Соотношение неопределённостей Гейзенберга (энергия — время)",
+      "description": "Минимальная неопределённость энергии на промежутке времени Δt: ΔE = ħ/(2Δt), из ΔE·Δt ≥ ħ/2.",
+      "inputs": [
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"},
+        {"symbol": "dt", "type": "scalar", "dimension": "time", "description": "Промежуток времени Δt"}
+      ],
+      "outputs": [
+        {"symbol": "dE", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Минимальная неопределённость энергии ΔE"}
+      ],
+      "expression": "dE = hbar / (2 * dt)",
+      "preconditions": ["hbar > 0", "dt > 0"],
+      "constraints": ["dt != 0"],
+      "inverse_forms": [
+        "hbar = 2 * dt * dE",
+        "dt = hbar / (2 * dE)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.uncertainty_energy",
+      "explanation_data": {"formula": "dE = hbar / (2 * dt)"},
+      "golden_examples": [
+        {"name": "ħ = 1, Δt = 4", "inputs": {"hbar": 1, "dt": 4}, "expected": {"dE": "1/8"}},
+        {"name": "ħ = 4, Δt = 2", "inputs": {"hbar": 4, "dt": 2}, "expected": {"dE": "1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.angular_momentum_quantization",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Квантование момента импульса",
+      "description": "Момент импульса электрона на разрешённой орбите кратен постоянной Дирака: L = nħ.",
+      "inputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Главное квантовое число (n = 1, 2, 3, …)"},
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"}
+      ],
+      "outputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "mass*length^2/time", "description": "Момент импульса электрона"}
+      ],
+      "expression": "L = n * hbar",
+      "preconditions": ["n >= 0", "hbar > 0"],
+      "constraints": ["hbar != 0"],
+      "inverse_forms": [
+        "n = L / hbar",
+        "hbar = L / n"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.angular_momentum_quantization",
+      "explanation_data": {"formula": "L = n * hbar"},
+      "golden_examples": [
+        {"name": "n = 3, ħ = 1/2", "inputs": {"n": 3, "hbar": "1/2"}, "expected": {"L": "3/2"}},
+        {"name": "n = 2, ħ = 1", "inputs": {"n": 2, "hbar": 1}, "expected": {"L": "2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.standing_wave_box",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Условие стоячей волны в яме",
+      "description": "На ширине ямы L укладывается целое число полуволн де Бройля: λ = 2L/n.",
+      "inputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Ширина потенциальной ямы"},
+        {"symbol": "n", "type": "scalar", "dimension": "1", "description": "Номер уровня (число полуволн)"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Длина волны де Бройля"}
+      ],
+      "expression": "lambda = 2 * L / n",
+      "preconditions": ["L > 0", "n > 0"],
+      "constraints": ["n != 0"],
+      "inverse_forms": [
+        "L = n * lambda / 2",
+        "n = 2 * L / lambda"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.standing_wave_box",
+      "explanation_data": {"formula": "lambda = 2 * L / n"},
+      "golden_examples": [
+        {"name": "L = 1, n = 2", "inputs": {"L": 1, "n": 2}, "expected": {"lambda": "1"}},
+        {"name": "L = 3, n = 2", "inputs": {"L": 3, "n": 2}, "expected": {"lambda": "3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.tunnel_probability",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Вероятность туннелирования через барьер",
+      "description": "Оценка проницаемости прямоугольного барьера шириной L: T ≈ exp(−2L·√(2m·ΔU)/ħ), где ΔU = U − E — превышение барьера над энергией частицы.",
+      "inputs": [
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Ширина барьера"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"},
+        {"symbol": "dU", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Превышение барьера над энергией частицы ΔU = U − E"},
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"}
+      ],
+      "outputs": [
+        {"symbol": "T", "type": "scalar", "dimension": "1", "description": "Коэффициент прохождения (вероятность туннелирования)"}
+      ],
+      "expression": "T = exp(-2 * L * sqrt(2 * m * dU) / hbar)",
+      "preconditions": ["L > 0", "m > 0", "dU > 0", "hbar > 0"],
+      "constraints": ["hbar != 0", "T > 0"],
+      "inverse_forms": [
+        "L = -ln(T) * hbar / (2 * sqrt(2 * m * dU))",
+        "m = (ln(T)) ^ 2 * hbar ^ 2 / (8 * L ^ 2 * dU)",
+        "dU = (ln(T)) ^ 2 * hbar ^ 2 / (8 * m * L ^ 2)",
+        "hbar = -2 * L * sqrt(2 * m * dU) / ln(T)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.tunnel_probability",
+      "explanation_data": {"formula": "T = exp(-2 * L * sqrt(2 * m * dU) / hbar)"},
+      "golden_examples": [
+        {"name": "L = 1, m = 2, ΔU = 1, ħ = 1", "inputs": {"L": 1, "m": 2, "dU": 1, "hbar": 1}, "expected": {"T": "0.01831563888873418"}},
+        {"name": "L = 1, m = 1, ΔU = 2, ħ = 2", "inputs": {"L": 1, "m": 1, "dU": 2, "hbar": 2}, "expected": {"T": "0.1353352832366127"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.compton_wavelength",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Комптоновская длина волны",
+      "description": "Комптоновская длина волны частицы: λ = h/(mc).",
+      "inputs": [
+        {"symbol": "h", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Планка"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"},
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света в вакууме"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Комптоновская длина волны"}
+      ],
+      "expression": "lambda = h / (m * c)",
+      "preconditions": ["h > 0", "m > 0", "c > 0"],
+      "constraints": ["m != 0", "c != 0"],
+      "inverse_forms": [
+        "h = lambda * m * c",
+        "m = h / (lambda * c)",
+        "c = h / (m * lambda)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.compton_wavelength",
+      "explanation_data": {"formula": "lambda = h / (m * c)"},
+      "golden_examples": [
+        {"name": "h = 6, m = 2, c = 3", "inputs": {"h": 6, "m": 2, "c": 3}, "expected": {"lambda": "1"}},
+        {"name": "h = 2, m = 4, c = 1", "inputs": {"h": 2, "m": 4, "c": 1}, "expected": {"lambda": "1/2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.hydrogen_transition_energy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Энергия перехода атома водорода",
+      "description": "Энергия фотона при переходе между уровнями n1 и n2 (n1 < n2): ΔE = E_R·(1/n1² − 1/n2²), где E_R = 13,6 эВ.",
+      "inputs": [
+        {"symbol": "E_R", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия Ридберга (для водорода 13,6 эВ)"},
+        {"symbol": "n1", "type": "scalar", "dimension": "1", "description": "Номер нижнего уровня"},
+        {"symbol": "n2", "type": "scalar", "dimension": "1", "description": "Номер верхнего уровня"}
+      ],
+      "outputs": [
+        {"symbol": "dE", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Энергия перехода (энергия фотона)"}
+      ],
+      "expression": "dE = E_R * (1 / n1 ^ 2 - 1 / n2 ^ 2)",
+      "preconditions": ["E_R > 0", "n1 > 0", "n2 > 0", "n1 < n2"],
+      "constraints": ["E_R != 0", "n1 != 0", "n2 != 0", "dE != 0"],
+      "inverse_forms": [
+        "E_R = dE / (1 / n1 ^ 2 - 1 / n2 ^ 2)",
+        "n1 = 1 / sqrt(1 / n2 ^ 2 + dE / E_R)",
+        "n2 = 1 / sqrt(1 / n1 ^ 2 - dE / E_R)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.hydrogen_transition_energy",
+      "explanation_data": {"formula": "dE = E_R * (1 / n1 ^ 2 - 1 / n2 ^ 2)"},
+      "golden_examples": [
+        {"name": "E_R = 36, n1 = 2, n2 = 3", "inputs": {"E_R": 36, "n1": 2, "n2": 3}, "expected": {"dE": "5"}},
+        {"name": "E_R = 36, n1 = 1, n2 = 2", "inputs": {"E_R": 36, "n1": 1, "n2": 2}, "expected": {"dE": "27"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.penetration_depth",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Глубина проникновения под барьер",
+      "description": "Характерная глубина проникновения волновой функции под барьер: δ = ħ/√(2m·ΔU).",
+      "inputs": [
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"},
+        {"symbol": "dU", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Превышение барьера над энергией частицы ΔU = U − E"}
+      ],
+      "outputs": [
+        {"symbol": "delta", "type": "scalar", "dimension": "length", "description": "Глубина проникновения под барьер"}
+      ],
+      "expression": "delta = hbar / sqrt(2 * m * dU)",
+      "preconditions": ["hbar > 0", "m > 0", "dU > 0"],
+      "constraints": ["m != 0", "dU != 0"],
+      "inverse_forms": [
+        "hbar = delta * sqrt(2 * m * dU)",
+        "m = hbar ^ 2 / (2 * delta ^ 2 * dU)",
+        "dU = hbar ^ 2 / (2 * m * delta ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.penetration_depth",
+      "explanation_data": {"formula": "delta = hbar / sqrt(2 * m * dU)"},
+      "golden_examples": [
+        {"name": "ħ = 1, m = 2, ΔU = 1", "inputs": {"hbar": 1, "m": 2, "dU": 1}, "expected": {"delta": "1/2"}},
+        {"name": "ħ = 2, m = 2, ΔU = 1", "inputs": {"hbar": 2, "m": 2, "dU": 1}, "expected": {"delta": "1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.quantum_mechanics.orbital_magnetic_moment",
+      "version": 1,
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Орбитальный магнитный момент",
+      "description": "Магнитный момент частицы с зарядом q на орбите с моментом импульса ħ: μ = qħ/(2m) — для электрона это магнетон Бора.",
+      "inputs": [
+        {"symbol": "q", "type": "scalar", "dimension": "current*time", "description": "Заряд частицы"},
+        {"symbol": "hbar", "type": "scalar", "dimension": "mass*length^2/time", "description": "Постоянная Дирака ħ"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса частицы"}
+      ],
+      "outputs": [
+        {"symbol": "mu", "type": "scalar", "dimension": "current*length^2", "description": "Магнитный момент частицы"}
+      ],
+      "expression": "mu = q * hbar / (2 * m)",
+      "preconditions": ["q > 0", "hbar > 0", "m > 0"],
+      "constraints": ["m != 0"],
+      "inverse_forms": [
+        "q = 2 * m * mu / hbar",
+        "hbar = 2 * m * mu / q",
+        "m = q * hbar / (2 * mu)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.quantum_mechanics.orbital_magnetic_moment",
+      "explanation_data": {"formula": "mu = q * hbar / (2 * m)"},
+      "golden_examples": [
+        {"name": "q = 2, ħ = 1, m = 4", "inputs": {"q": 2, "hbar": 1, "m": 4}, "expected": {"mu": "1/4"}},
+        {"name": "q = 4, ħ = 1, m = 2", "inputs": {"q": 4, "hbar": 1, "m": 2}, "expected": {"mu": "1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "cases": [
+    {
+      "id": "phys.quantum.levels.infinite_well.1",
+      "description": "Электрон в одномерной яме шириной 1 нм, уровень n = 1 → E₁ ≈ 6,025·10⁻²⁰ Дж",
+      "model": {
+        "problem_id": "golden-phys-quantum-well-energy-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 1},
+          {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "L", "value": "1e-9", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "E_n"}],
+        "equations": [],
+        "requested_outputs": ["E_n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"E_n": "6.02466740223757e-20"}],
+      "required_rule_ids": ["physics.quantum_mechanics.infinite_well_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.levels.infinite_well.2",
+      "description": "Обратная задача: n = 2, h = 1, m = 1, E₂ = 2 → L = 0,5",
+      "model": {
+        "problem_id": "golden-phys-quantum-well-energy-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 2},
+          {"symbol": "h", "value": 1, "unit": "J*s"},
+          {"symbol": "m", "value": 1, "unit": "kg"},
+          {"symbol": "E_n", "value": 2, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "L"}],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"L": "0.5"}],
+      "required_rule_ids": ["physics.quantum_mechanics.infinite_well_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.oscillator.energy.1",
+      "description": "Основное состояние осциллятора: n = 0, ħ = 1,055·10⁻³⁴, ω = 10¹⁵ → E₀ ≈ 5,273·10⁻²⁰ Дж",
+      "model": {
+        "problem_id": "golden-phys-quantum-oscillator-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 0},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "omega", "value": "1e15", "unit": "1/s"}
+        ],
+        "unknowns": [{"symbol": "E_n"}],
+        "equations": [],
+        "requested_outputs": ["E_n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"E_n": "5.272859085e-20"}],
+      "required_rule_ids": ["physics.quantum_mechanics.harmonic_oscillator_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.oscillator.energy.2",
+      "description": "Обратная задача: ħ = 0,5, ω = 4, Eₙ = 5 → n = 2",
+      "model": {
+        "problem_id": "golden-phys-quantum-oscillator-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": 0.5, "unit": "J*s"},
+          {"symbol": "omega", "value": 4, "unit": "1/s"},
+          {"symbol": "E_n", "value": 5, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"n": "2"}],
+      "required_rule_ids": ["physics.quantum_mechanics.harmonic_oscillator_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.uncertainty.momentum.1",
+      "description": "Неопределённость импульса при Δx = 10⁻¹⁰ м → Δp ≈ 5,273·10⁻²⁵ кг·м/с",
+      "model": {
+        "problem_id": "golden-phys-quantum-uncertainty-p-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "dx", "value": "1e-10", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "dp"}],
+        "equations": [],
+        "requested_outputs": ["dp"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dp": "5.272859085e-25"}],
+      "required_rule_ids": ["physics.quantum_mechanics.uncertainty_momentum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.uncertainty.momentum.2",
+      "description": "Обратная задача: ħ = 1, Δp = 0,125 → Δx = 4",
+      "model": {
+        "problem_id": "golden-phys-quantum-uncertainty-p-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": 1, "unit": "J*s"},
+          {"symbol": "dp", "value": 0.125, "unit": "kg*m/s"}
+        ],
+        "unknowns": [{"symbol": "dx"}],
+        "equations": [],
+        "requested_outputs": ["dx"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dx": "4"}],
+      "required_rule_ids": ["physics.quantum_mechanics.uncertainty_momentum"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.uncertainty.energy.1",
+      "description": "Неопределённость энергии при Δt = 10⁻⁸ с → ΔE ≈ 5,273·10⁻²⁷ Дж",
+      "model": {
+        "problem_id": "golden-phys-quantum-uncertainty-E-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "dt", "value": "1e-8", "unit": "s"}
+        ],
+        "unknowns": [{"symbol": "dE"}],
+        "equations": [],
+        "requested_outputs": ["dE"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dE": "5.272859085e-27"}],
+      "required_rule_ids": ["physics.quantum_mechanics.uncertainty_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.uncertainty.energy.2",
+      "description": "Обратная задача: ħ = 1, ΔE = 0,125 → Δt = 4",
+      "model": {
+        "problem_id": "golden-phys-quantum-uncertainty-E-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": 1, "unit": "J*s"},
+          {"symbol": "dE", "value": 0.125, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "dt"}],
+        "equations": [],
+        "requested_outputs": ["dt"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dt": "4"}],
+      "required_rule_ids": ["physics.quantum_mechanics.uncertainty_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.angular.quantization.1",
+      "description": "Момент импульса при n = 2: L = 2ħ ≈ 2,109·10⁻³⁴ Дж·с",
+      "model": {
+        "problem_id": "golden-phys-quantum-L-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 2},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"}
+        ],
+        "unknowns": [{"symbol": "L"}],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"L": "2.109143634e-34"}],
+      "required_rule_ids": ["physics.quantum_mechanics.angular_momentum_quantization"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.angular.quantization.2",
+      "description": "Обратная задача: L = 1,5, ħ = 0,5 → n = 3",
+      "model": {
+        "problem_id": "golden-phys-quantum-L-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": 1.5, "unit": "J*s"},
+          {"symbol": "hbar", "value": 0.5, "unit": "J*s"}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"n": "3"}],
+      "required_rule_ids": ["physics.quantum_mechanics.angular_momentum_quantization"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.standing_wave.1",
+      "description": "Стоячая волна в яме: L = 1 нм, n = 2 → λ = 1 нм",
+      "model": {
+        "problem_id": "golden-phys-quantum-standing-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": "1e-9", "unit": "m"},
+          {"symbol": "n", "value": 2}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"lambda": "1e-9"}],
+      "required_rule_ids": ["physics.quantum_mechanics.standing_wave_box"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.standing_wave.2",
+      "description": "Обратная задача: λ = 0,2, n = 3 → L = 0,3",
+      "model": {
+        "problem_id": "golden-phys-quantum-standing-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "lambda", "value": 0.2, "unit": "m"},
+          {"symbol": "n", "value": 3}
+        ],
+        "unknowns": [{"symbol": "L"}],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"L": "0.3"}],
+      "required_rule_ids": ["physics.quantum_mechanics.standing_wave_box"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.tunnel.1",
+      "description": "Вероятность туннелирования электрона через барьер 1 эВ шириной 10⁻¹⁰ м → T ≈ 0,359",
+      "model": {
+        "problem_id": "golden-phys-quantum-tunnel-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": "1e-10", "unit": "m"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "dU", "value": "1.602176634e-19", "unit": "J"},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "0.35892800830860494"}],
+      "required_rule_ids": ["physics.quantum_mechanics.tunnel_probability"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.tunnel.2",
+      "description": "Обратная задача: L = 1, m = 2, ħ = 1, T = e⁻⁴ → dU = 1",
+      "model": {
+        "problem_id": "golden-phys-quantum-tunnel-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": 1, "unit": "m"},
+          {"symbol": "m", "value": 2, "unit": "kg"},
+          {"symbol": "hbar", "value": 1, "unit": "J*s"},
+          {"symbol": "T", "value": "0.01831563888873418"}
+        ],
+        "unknowns": [{"symbol": "dU"}],
+        "equations": [],
+        "requested_outputs": ["dU"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dU": "1"}],
+      "required_rule_ids": ["physics.quantum_mechanics.tunnel_probability"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.compton.1",
+      "description": "Комптоновская длина волны электрона → λ ≈ 2,426·10⁻¹² м",
+      "model": {
+        "problem_id": "golden-phys-quantum-compton-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "c", "value": 299792458, "unit": "m/s"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"lambda": "2.426310238683092e-12"}],
+      "required_rule_ids": ["physics.quantum_mechanics.compton_wavelength"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.compton.2",
+      "description": "Обратная задача: λ = 1, h = 6, c = 3 → m = 2",
+      "model": {
+        "problem_id": "golden-phys-quantum-compton-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "lambda", "value": 1, "unit": "m"},
+          {"symbol": "h", "value": 6, "unit": "J*s"},
+          {"symbol": "c", "value": 3, "unit": "m/s"}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "2"}],
+      "required_rule_ids": ["physics.quantum_mechanics.compton_wavelength"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.hydrogen.transition.1",
+      "description": "Переход 3 → 2 в атоме водорода → ΔE ≈ 3,026·10⁻¹⁹ Дж",
+      "model": {
+        "problem_id": "golden-phys-quantum-h-transition-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E_R", "value": "2.17896022224e-18", "unit": "J"},
+          {"symbol": "n1", "value": 2},
+          {"symbol": "n2", "value": 3}
+        ],
+        "unknowns": [{"symbol": "dE"}],
+        "equations": [],
+        "requested_outputs": ["dE"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dE": "3.0263336420000003e-19"}],
+      "required_rule_ids": ["physics.quantum_mechanics.hydrogen_transition_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.hydrogen.transition.2",
+      "description": "Обратная задача: E_R = 36, n₁ = 2, ΔE = 5 → n₂ = 3",
+      "model": {
+        "problem_id": "golden-phys-quantum-h-transition-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E_R", "value": 36, "unit": "J"},
+          {"symbol": "n1", "value": 2},
+          {"symbol": "dE", "value": 5, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "n2"}],
+        "equations": [],
+        "requested_outputs": ["n2"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"n2": "3"}],
+      "required_rule_ids": ["physics.quantum_mechanics.hydrogen_transition_energy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.penetration.1",
+      "description": "Глубина проникновения электрона в барьер 1 эВ → δ ≈ 1,952·10⁻¹⁰ м",
+      "model": {
+        "problem_id": "golden-phys-quantum-penetration-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "dU", "value": "1.602176634e-19", "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "delta"}],
+        "equations": [],
+        "requested_outputs": ["delta"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"delta": "1.9519175473072527e-10"}],
+      "required_rule_ids": ["physics.quantum_mechanics.penetration_depth"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.penetration.2",
+      "description": "ℏ = 2, m = 2, dU = 1 → δ = 1",
+      "model": {
+        "problem_id": "golden-phys-quantum-penetration-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": 2, "unit": "J*s"},
+          {"symbol": "m", "value": 2, "unit": "kg"},
+          {"symbol": "dU", "value": 1, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "delta"}],
+        "equations": [],
+        "requested_outputs": ["delta"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"delta": "1"}],
+      "required_rule_ids": ["physics.quantum_mechanics.penetration_depth"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.magnetic_moment.1",
+      "description": "Магнетон Бора: q = e, ħ, m_e → μ ≈ 9,274·10⁻²⁴ А·м²",
+      "model": {
+        "problem_id": "golden-phys-quantum-mu-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "1.602176634e-19", "unit": "C"},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "mu"}],
+        "equations": [],
+        "requested_outputs": ["mu"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"mu": "9.274010072679799e-24"}],
+      "required_rule_ids": ["physics.quantum_mechanics.orbital_magnetic_moment"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.quantum.magnetic_moment.2",
+      "description": "Обратная задача: q = 2, ħ = 1, μ = 0,25 → m = 4",
+      "model": {
+        "problem_id": "golden-phys-quantum-mu-inverse-2",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": 2, "unit": "C"},
+          {"symbol": "hbar", "value": 1, "unit": "J*s"},
+          {"symbol": "mu", "value": 0.25, "unit": "A*m^2"}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "4"}],
+      "required_rule_ids": ["physics.quantum_mechanics.orbital_magnetic_moment"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

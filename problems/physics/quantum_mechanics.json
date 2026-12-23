@@ -1,0 +1,388 @@
+{
+  "package_id": "physics.quantum_mechanics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum_mechanics",
+  "source": "LUMEN physics problem corpus, wave 15",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.quantum.infinite_well.1",
+      "title": {
+        "ru": "Уровни энергии в одномерной яме",
+        "uk": "Рівні енергії в одновимірній ямі",
+        "en": "Energy levels in a one-dimensional well"
+      },
+      "statement": {
+        "ru": "Электрон находится в одномерной бесконечной потенциальной яме шириной L = 1 нм. Найдите энергию первого уровня (n = 1). Постоянная Планка h = 6,626·10⁻³⁴ Дж·с, масса электрона m = 9,109·10⁻³¹ кг.",
+        "uk": "Електрон перебуває в одновимірній нескінченній потенціальній ямі шириною L = 1 нм. Знайдіть енергію першого рівня (n = 1). Стала Планка h = 6,626·10⁻³⁴ Дж·с, маса електрона m = 9,109·10⁻³¹ кг.",
+        "en": "An electron is in a one-dimensional infinite potential well of width L = 1 nm. Find the energy of the first level (n = 1). Planck's constant h = 6.626·10⁻³⁴ J·s, electron mass m = 9.109·10⁻³¹ kg."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-well-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 1},
+          {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "L", "value": "1e-9", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "E_n"}],
+        "equations": [],
+        "requested_outputs": ["E_n"]
+      },
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Номер уровня", "uk": "Номер рівня", "en": "Level number"}, "min": 1, "max": 3, "step": 1},
+        {"symbol": "L", "label": {"ru": "Ширина ямы, м", "uk": "Ширина ями, м", "en": "Well width, m"}, "min": "1e-10", "max": "1e-9", "step": "1e-10"}
+      ],
+      "expected_answer": {"E_n": "6.02466740223757e-20"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "infinite_well"]
+    },
+    {
+      "id": "problem.phys.quantum.oscillator.1",
+      "title": {
+        "ru": "Энергия квантового осциллятора",
+        "uk": "Енергія квантового осцилятора",
+        "en": "Quantum oscillator energy"
+      },
+      "statement": {
+        "ru": "Найдите энергию основного состояния (n = 0) квантового гармонического осциллятора с частотой ω = 10¹⁵ с⁻¹. Постоянная Дирака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Знайдіть енергію основного стану (n = 0) квантового гармонічного осцилятора з частотою ω = 10¹⁵ с⁻¹. Стала Дірака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "Find the ground-state energy (n = 0) of a quantum harmonic oscillator with frequency ω = 10¹⁵ s⁻¹. Reduced Planck constant ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-oscillator-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 0},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "omega", "value": "1e15", "unit": "1/s"}
+        ],
+        "unknowns": [{"symbol": "E_n"}],
+        "equations": [],
+        "requested_outputs": ["E_n"]
+      },
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Номер уровня", "uk": "Номер рівня", "en": "Level number"}, "min": 0, "max": 5, "step": 1},
+        {"symbol": "omega", "label": {"ru": "Частота, с⁻¹", "uk": "Частота, с⁻¹", "en": "Frequency, s⁻¹"}, "min": "1e14", "max": "1e16", "step": "1e15"}
+      ],
+      "expected_answer": {"E_n": "5.272859085e-20"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "oscillator"]
+    },
+    {
+      "id": "problem.phys.quantum.uncertainty_momentum.1",
+      "title": {
+        "ru": "Соотношение неопределённостей: импульс",
+        "uk": "Співвідношення невизначеностей: імпульс",
+        "en": "Uncertainty relation: momentum"
+      },
+      "statement": {
+        "ru": "Координата электрона известна с неопределённостью Δx = 10⁻¹⁰ м. Оцените минимальную неопределённость импульса Δp. Постоянная Дирака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Координата електрона відома з невизначеністю Δx = 10⁻¹⁰ м. Оцініть мінімальну невизначеність імпульсу Δp. Стала Дірака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "An electron's position is known with uncertainty Δx = 10⁻¹⁰ m. Estimate the minimum momentum uncertainty Δp. Reduced Planck constant ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-uncertainty-p-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "dx", "value": "1e-10", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "dp"}],
+        "equations": [],
+        "requested_outputs": ["dp"]
+      },
+      "parameters": [
+        {"symbol": "dx", "label": {"ru": "Неопределённость координаты, м", "uk": "Невизначеність координати, м", "en": "Position uncertainty, m"}, "min": "1e-11", "max": "1e-9", "step": "1e-11"}
+      ],
+      "expected_answer": {"dp": "5.272859085e-25"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "uncertainty"]
+    },
+    {
+      "id": "problem.phys.quantum.uncertainty_energy.1",
+      "title": {
+        "ru": "Соотношение неопределённостей: энергия",
+        "uk": "Співвідношення невизначеностей: енергія",
+        "en": "Uncertainty relation: energy"
+      },
+      "statement": {
+        "ru": "Возбуждённое состояние атома живёт Δt = 10⁻⁸ с. Оцените минимальную неопределённость его энергии ΔE. Постоянная Дирака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Збуджений стан атома живе Δt = 10⁻⁸ с. Оцініть мінімальну невизначеність його енергії ΔE. Стала Дірака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "An excited atomic state lives for Δt = 10⁻⁸ s. Estimate the minimum uncertainty of its energy ΔE. Reduced Planck constant ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-uncertainty-E-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "dt", "value": "1e-8", "unit": "s"}
+        ],
+        "unknowns": [{"symbol": "dE"}],
+        "equations": [],
+        "requested_outputs": ["dE"]
+      },
+      "parameters": [
+        {"symbol": "dt", "label": {"ru": "Время жизни, с", "uk": "Час життя, с", "en": "Lifetime, s"}, "min": "1e-9", "max": "1e-7", "step": "1e-9"}
+      ],
+      "expected_answer": {"dE": "5.272859085e-27"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "uncertainty"]
+    },
+    {
+      "id": "problem.phys.quantum.angular_momentum.1",
+      "title": {
+        "ru": "Квантование момента импульса",
+        "uk": "Квантування моменту імпульсу",
+        "en": "Angular momentum quantization"
+      },
+      "statement": {
+        "ru": "Чему равен момент импульса электрона в состоянии с квантовым числом n = 2? Постоянная Дирака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Чому дорівнює момент імпульсу електрона в стані з квантовим числом n = 2? Стала Дірака ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "What is the angular momentum of an electron in a state with quantum number n = 2? Reduced Planck constant ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-L-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n", "value": 2},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"}
+        ],
+        "unknowns": [{"symbol": "L"}],
+        "equations": [],
+        "requested_outputs": ["L"]
+      },
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Квантовое число", "uk": "Квантове число", "en": "Quantum number"}, "min": 1, "max": 4, "step": 1}
+      ],
+      "expected_answer": {"L": "2.109143634e-34"},
+      "difficulty": 1,
+      "tags": ["quantum_mechanics", "angular_momentum"]
+    },
+    {
+      "id": "problem.phys.quantum.standing_wave.1",
+      "title": {
+        "ru": "Стоячая волна в яме",
+        "uk": "Стояча хвиля в ямі",
+        "en": "Standing wave in a well"
+      },
+      "statement": {
+        "ru": "Электрон находится в одномерной яме шириной L = 1 нм на втором уровне (n = 2). Какова длина волны де Бройля электрона?",
+        "uk": "Електрон перебуває в одновимірній ямі шириною L = 1 нм на другому рівні (n = 2). Яка довжина хвилі де Бройля електрона?",
+        "en": "An electron is in a one-dimensional well of width L = 1 nm at the second level (n = 2). What is its de Broglie wavelength?"
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-standing-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": "1e-9", "unit": "m"},
+          {"symbol": "n", "value": 2}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Ширина ямы, м", "uk": "Ширина ями, м", "en": "Well width, m"}, "min": "1e-10", "max": "1e-9", "step": "1e-10"},
+        {"symbol": "n", "label": {"ru": "Номер уровня", "uk": "Номер рівня", "en": "Level number"}, "min": 1, "max": 4, "step": 1}
+      ],
+      "expected_answer": {"lambda": "1e-9"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "standing_wave"]
+    },
+    {
+      "id": "problem.phys.quantum.tunnel.1",
+      "title": {
+        "ru": "Туннелирование через барьер",
+        "uk": "Тунелювання крізь бар'єр",
+        "en": "Tunneling through a barrier"
+      },
+      "statement": {
+        "ru": "Оцените вероятность туннелирования электрона через потенциальный барьер высотой ΔU = 1 эВ (1,602·10⁻¹⁹ Дж) и шириной L = 10⁻¹⁰ м. Масса электрона m = 9,109·10⁻³¹ кг, ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Оцініть імовірність тунелювання електрона крізь потенціальний бар'єр висотою ΔU = 1 еВ (1,602·10⁻¹⁹ Дж) і шириною L = 10⁻¹⁰ м. Маса електрона m = 9,109·10⁻³¹ кг, ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "Estimate the probability of an electron tunneling through a potential barrier of height ΔU = 1 eV (1.602·10⁻¹⁹ J) and width L = 10⁻¹⁰ m. Electron mass m = 9.109·10⁻³¹ kg, ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-tunnel-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "L", "value": "1e-10", "unit": "m"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "dU", "value": "1.602176634e-19", "unit": "J"},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "parameters": [
+        {"symbol": "L", "label": {"ru": "Ширина барьера, м", "uk": "Ширина бар'єра, м", "en": "Barrier width, m"}, "min": "1e-11", "max": "1e-10", "step": "1e-11"},
+        {"symbol": "dU", "label": {"ru": "Высота барьера, Дж", "uk": "Висота бар'єра, Дж", "en": "Barrier height, J"}, "min": "1.602176634e-19", "max": "3.204353268e-19", "step": "1.602176634e-19"}
+      ],
+      "expected_answer": {"T": "0.35892800830860494"},
+      "difficulty": 3,
+      "tags": ["quantum_mechanics", "tunneling"]
+    },
+    {
+      "id": "problem.phys.quantum.compton.1",
+      "title": {
+        "ru": "Комптоновская длина волны электрона",
+        "uk": "Комптонівська довжина хвилі електрона",
+        "en": "Compton wavelength of the electron"
+      },
+      "statement": {
+        "ru": "Найдите комптоновскую длину волны электрона. h = 6,626·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг, c = 2,998·10⁸ м/с.",
+        "uk": "Знайдіть комптонівську довжину хвилі електрона. h = 6,626·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг, c = 2,998·10⁸ м/с.",
+        "en": "Find the Compton wavelength of the electron. h = 6.626·10⁻³⁴ J·s, m = 9.109·10⁻³¹ kg, c = 2.998·10⁸ m/s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-compton-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "h", "value": "6.62607015e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "c", "value": 299792458, "unit": "m/s"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса частицы, кг", "uk": "Маса частинки, кг", "en": "Particle mass, kg"}, "min": "9.1093837015e-31", "max": "1.67262192369e-27", "step": "9.1093837015e-31"}
+      ],
+      "expected_answer": {"lambda": "2.426310238683092e-12"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "compton"]
+    },
+    {
+      "id": "problem.phys.quantum.hydrogen_transition.1",
+      "title": {
+        "ru": "Энергия перехода в атоме водорода",
+        "uk": "Енергія переходу в атомі водню",
+        "en": "Hydrogen transition energy"
+      },
+      "statement": {
+        "ru": "Найдите энергию фотона, излучаемого при переходе электрона в атоме водорода с уровня n = 3 на уровень n = 2. Энергия ионизации водорода E_R = 2,179·10⁻¹⁸ Дж.",
+        "uk": "Знайдіть енергію фотона, що випромінюється під час переходу електрона в атомі водню з рівня n = 3 на рівень n = 2. Енергія йонізації водню E_R = 2,179·10⁻¹⁸ Дж.",
+        "en": "Find the photon energy emitted when an electron in a hydrogen atom jumps from level n = 3 to level n = 2. Hydrogen ionization energy E_R = 2.179·10⁻¹⁸ J."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-h-transition-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "E_R", "value": "2.17896022224e-18", "unit": "J"},
+          {"symbol": "n1", "value": 2},
+          {"symbol": "n2", "value": 3}
+        ],
+        "unknowns": [{"symbol": "dE"}],
+        "equations": [],
+        "requested_outputs": ["dE"]
+      },
+      "parameters": [
+        {"symbol": "n1", "label": {"ru": "Нижний уровень", "uk": "Нижній рівень", "en": "Lower level"}, "min": 1, "max": 2, "step": 1},
+        {"symbol": "n2", "label": {"ru": "Верхний уровень", "uk": "Верхній рівень", "en": "Upper level"}, "min": 3, "max": 5, "step": 1}
+      ],
+      "expected_answer": {"dE": "3.0263336420000003e-19"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "hydrogen"]
+    },
+    {
+      "id": "problem.phys.quantum.penetration.1",
+      "title": {
+        "ru": "Глубина проникновения в барьер",
+        "uk": "Глибина проникнення в бар'єр",
+        "en": "Barrier penetration depth"
+      },
+      "statement": {
+        "ru": "Найдите глубину проникновения δ волновой функции электрона под барьер высотой ΔU = 1 эВ (1,602·10⁻¹⁹ Дж). m = 9,109·10⁻³¹ кг, ħ = 1,055·10⁻³⁴ Дж·с.",
+        "uk": "Знайдіть глибину проникнення δ хвильової функції електрона під бар'єр висотою ΔU = 1 еВ (1,602·10⁻¹⁹ Дж). m = 9,109·10⁻³¹ кг, ħ = 1,055·10⁻³⁴ Дж·с.",
+        "en": "Find the penetration depth δ of an electron wave function under a barrier of height ΔU = 1 eV (1.602·10⁻¹⁹ J). m = 9.109·10⁻³¹ kg, ħ = 1.055·10⁻³⁴ J·s."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-penetration-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"},
+          {"symbol": "dU", "value": "1.602176634e-19", "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "delta"}],
+        "equations": [],
+        "requested_outputs": ["delta"]
+      },
+      "parameters": [
+        {"symbol": "dU", "label": {"ru": "Высота барьера, Дж", "uk": "Висота бар'єра, Дж", "en": "Barrier height, J"}, "min": "1.602176634e-19", "max": "4.806529902e-19", "step": "1.602176634e-19"}
+      ],
+      "expected_answer": {"delta": "1.9519175473072527e-10"},
+      "difficulty": 3,
+      "tags": ["quantum_mechanics", "tunneling"]
+    },
+    {
+      "id": "problem.phys.quantum.magnetic_moment.1",
+      "title": {
+        "ru": "Магнетон Бора",
+        "uk": "Магнетон Бора",
+        "en": "Bohr magneton"
+      },
+      "statement": {
+        "ru": "Найдите орбитальный магнитный момент электрона μ = qħ/(2m). Заряд q = 1,602·10⁻¹⁹ Кл, ħ = 1,055·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг.",
+        "uk": "Знайдіть орбітальний магнітний момент електрона μ = qħ/(2m). Заряд q = 1,602·10⁻¹⁹ Кл, ħ = 1,055·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг.",
+        "en": "Find the orbital magnetic moment of an electron μ = qħ/(2m). Charge q = 1.602·10⁻¹⁹ C, ħ = 1.055·10⁻³⁴ J·s, m = 9.109·10⁻³¹ kg."
+      },
+      "model": {
+        "problem_id": "problem-phys-quantum-mu-1",
+        "domain": "physics",
+        "topic": "quantum_mechanics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "q", "value": "1.602176634e-19", "unit": "C"},
+          {"symbol": "hbar", "value": "1.054571817e-34", "unit": "J*s"},
+          {"symbol": "m", "value": "9.1093837015e-31", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "mu"}],
+        "equations": [],
+        "requested_outputs": ["mu"]
+      },
+      "parameters": [
+        {"symbol": "m", "label": {"ru": "Масса частицы, кг", "uk": "Маса частинки, кг", "en": "Particle mass, kg"}, "min": "9.1093837015e-31", "max": "1.8218767403e-30", "step": "9.1093837015e-31"}
+      ],
+      "expected_answer": {"mu": "9.274010072679799e-24"},
+      "difficulty": 2,
+      "tags": ["quantum_mechanics", "magnetic_moment"]
+    }
+  ]
+}

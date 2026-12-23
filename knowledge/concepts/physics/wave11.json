@@ -1,0 +1,237 @@
+{
+  "package_id": "physics.concepts.wave11",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum_mechanics",
+  "source": "LUMEN physics concepts wave 15",
+  "concepts": [
+    {
+      "id": "physics.quantum_mechanics.particle_in_a_box",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Частица в потенциальной яме",
+        "uk": "Частинка в потенціальній ямі",
+        "en": "Particle in a potential well"
+      },
+      "definition": {
+        "ru": "Частица в одномерной бесконечной яме шириной L может находиться только на дискретных уровнях с энергией E_n = n²h²/(8mL²), где n = 1, 2, 3, … — номер уровня. Условие стоячей волны: на ширине ямы укладывается целое число полуволн, λ = 2L/n.",
+        "uk": "Частинка в одновимірній нескінченній ямі шириною L може перебувати лише на дискретних рівнях з енергією E_n = n²h²/(8mL²), де n = 1, 2, 3, … — номер рівня. Умова стоячої хвилі: на ширині ями вкладається ціле число півхвиль, λ = 2L/n.",
+        "en": "A particle in a one-dimensional infinite well of width L can only occupy discrete energy levels E_n = n²h²/(8mL²), where n = 1, 2, 3, … is the level number. The standing-wave condition is that a whole number of half-wavelengths fits the well: λ = 2L/n."
+      },
+      "examples": [
+        {
+          "ru": "Электрон (m = 9,11·10⁻³¹ кг) в яме L = 1 нм на уровне n = 1: E₁ = h²/(8mL²) ≈ 6,02·10⁻²⁰ Дж; λ = 2L/1 = 2 нм.",
+          "uk": "Електрон (m = 9,11·10⁻³¹ кг) у ямі L = 1 нм на рівні n = 1: E₁ = h²/(8mL²) ≈ 6,02·10⁻²⁰ Дж; λ = 2L/1 = 2 нм.",
+          "en": "An electron (m = 9.11·10⁻³¹ kg) in a well L = 1 nm at level n = 1: E₁ = h²/(8mL²) ≈ 6.02·10⁻²⁰ J; λ = 2L/1 = 2 nm."
+        }
+      ],
+      "prerequisites": [
+        "physics.waves.wavelength_period"
+      ],
+      "related": [
+        "physics.quantum_mechanics.quantum_oscillator",
+        "physics.quantum_mechanics.uncertainty_principle"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.infinite_well_energy",
+        "physics.quantum_mechanics.standing_wave_box"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.quantum_oscillator",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Квантовый гармонический осциллятор",
+        "uk": "Квантовий гармонічний осцилятор",
+        "en": "Quantum harmonic oscillator"
+      },
+      "definition": {
+        "ru": "Энергия квантового гармонического осциллятора квантуется: E_n = (n + ½)ħω, n = 0, 1, 2, … Даже в основном состоянии (n = 0) энергия не равна нулю — это нулевые колебания E₀ = ½ħω, которые следуют из соотношения неопределённостей.",
+        "uk": "Енергія квантового гармонічного осцилятора квантується: E_n = (n + ½)ħω, n = 0, 1, 2, … Навіть в основному стані (n = 0) енергія не дорівнює нулю — це нульові коливання E₀ = ½ħω, що випливають зі співвідношення невизначеностей.",
+        "en": "The quantum harmonic oscillator has quantized energy E_n = (n + ½)ħω, n = 0, 1, 2, … Even in the ground state (n = 0) the energy is not zero: the zero-point energy E₀ = ½ħω follows from the uncertainty principle."
+      },
+      "examples": [
+        {
+          "ru": "ω = 10¹⁵ с⁻¹, ħ = 1,055·10⁻³⁴ Дж·с: E₀ = ½ħω ≈ 5,27·10⁻²⁰ Дж; для n = 2: E₂ = 2,5ħω ≈ 2,64·10⁻¹⁹ Дж.",
+          "uk": "ω = 10¹⁵ с⁻¹, ħ = 1,055·10⁻³⁴ Дж·с: E₀ = ½ħω ≈ 5,27·10⁻²⁰ Дж; для n = 2: E₂ = 2,5ħω ≈ 2,64·10⁻¹⁹ Дж.",
+          "en": "ω = 10¹⁵ s⁻¹, ħ = 1.055·10⁻³⁴ J·s: E₀ = ½ħω ≈ 5.27·10⁻²⁰ J; for n = 2: E₂ = 2.5ħω ≈ 2.64·10⁻¹⁹ J."
+        }
+      ],
+      "prerequisites": [
+        "physics.oscillations_ac.harmonic_motion"
+      ],
+      "related": [
+        "physics.quantum_mechanics.particle_in_a_box",
+        "physics.quantum_mechanics.uncertainty_principle"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.harmonic_oscillator_energy"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.uncertainty_principle",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Соотношение неопределённостей Гейзенберга",
+        "uk": "Співвідношення невизначеностей Гейзенберга",
+        "en": "Heisenberg uncertainty principle"
+      },
+      "definition": {
+        "ru": "Координату и импульс частицы нельзя одновременно знать точно: Δx·Δp ≥ ħ/2, то есть Δp = ħ/(2Δx). Аналогично для энергии и времени жизни состояния: ΔE·Δt ≥ ħ/2, ΔE = ħ/(2Δt). Чем точнее задана координата, тем больше разброс импульса.",
+        "uk": "Координату та імпульс частинки не можна одночасно знати точно: Δx·Δp ≥ ħ/2, тобто Δp = ħ/(2Δx). Аналогічно для енергії та часу життя стану: ΔE·Δt ≥ ħ/2, ΔE = ħ/(2Δt). Чим точніше задана координата, тим більший розкид імпульсу.",
+        "en": "Position and momentum of a particle cannot both be known exactly: Δx·Δp ≥ ħ/2, so Δp = ħ/(2Δx). Likewise for energy and lifetime: ΔE·Δt ≥ ħ/2, ΔE = ħ/(2Δt). The more precisely the position is fixed, the larger the momentum spread."
+      },
+      "examples": [
+        {
+          "ru": "Δx = 10⁻¹⁰ м, ħ = 1,055·10⁻³⁴ Дж·с → Δp = ħ/(2Δx) ≈ 5,27·10⁻²⁵ кг·м/с. Δt = 10⁻⁸ с → ΔE ≈ 5,27·10⁻²⁷ Дж.",
+          "uk": "Δx = 10⁻¹⁰ м, ħ = 1,055·10⁻³⁴ Дж·с → Δp = ħ/(2Δx) ≈ 5,27·10⁻²⁵ кг·м/с. Δt = 10⁻⁸ с → ΔE ≈ 5,27·10⁻²⁷ Дж.",
+          "en": "Δx = 10⁻¹⁰ m, ħ = 1.055·10⁻³⁴ J·s → Δp = ħ/(2Δx) ≈ 5.27·10⁻²⁵ kg·m/s. Δt = 10⁻⁸ s → ΔE ≈ 5.27·10⁻²⁷ J."
+        }
+      ],
+      "prerequisites": [
+        "physics.quantum.photon_energy"
+      ],
+      "related": [
+        "physics.quantum_mechanics.particle_in_a_box",
+        "physics.quantum_mechanics.quantum_tunneling"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.uncertainty_momentum",
+        "physics.quantum_mechanics.uncertainty_energy"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.angular_momentum_quantization",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Квантование момента импульса и магнетон Бора",
+        "uk": "Квантування моменту імпульсу та магнетон Бора",
+        "en": "Angular momentum quantization and Bohr magneton"
+      },
+      "definition": {
+        "ru": "Момент импульса электрона в атоме принимает дискретные значения L = nħ, где n — номер уровня (в модели Бора). С движением электрона связан орбитальный магнитный момент μ = qħ/(2m); для электрона это магнетон Бора μ_B ≈ 9,274·10⁻²⁴ А·м².",
+        "uk": "Момент імпульсу електрона в атомі набуває дискретних значень L = nħ, де n — номер рівня (у моделі Бора). З рухом електрона пов'язаний орбітальний магнітний момент μ = qħ/(2m); для електрона це магнетон Бора μ_B ≈ 9,274·10⁻²⁴ А·м².",
+        "en": "The angular momentum of an electron in an atom takes discrete values L = nħ, where n is the level number (Bohr model). The electron's motion carries an orbital magnetic moment μ = qħ/(2m); for an electron this is the Bohr magneton μ_B ≈ 9.274·10⁻²⁴ A·m²."
+      },
+      "examples": [
+        {
+          "ru": "n = 2, ħ = 1,055·10⁻³⁴ Дж·с → L = 2ħ ≈ 2,11·10⁻³⁴ Дж·с. q = 1,602·10⁻¹⁹ Кл, m = 9,11·10⁻³¹ кг → μ = qħ/(2m) ≈ 9,27·10⁻²⁴ А·м².",
+          "uk": "n = 2, ħ = 1,055·10⁻³⁴ Дж·с → L = 2ħ ≈ 2,11·10⁻³⁴ Дж·с. q = 1,602·10⁻¹⁹ Кл, m = 9,11·10⁻³¹ кг → μ = qħ/(2m) ≈ 9,27·10⁻²⁴ А·м².",
+          "en": "n = 2, ħ = 1.055·10⁻³⁴ J·s → L = 2ħ ≈ 2.11·10⁻³⁴ J·s. q = 1.602·10⁻¹⁹ C, m = 9.11·10⁻³¹ kg → μ = qħ/(2m) ≈ 9.27·10⁻²⁴ A·m²."
+        }
+      ],
+      "prerequisites": [
+        "physics.atomic_nuclear.bohr_atom"
+      ],
+      "related": [
+        "physics.quantum_mechanics.hydrogen_spectrum"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.angular_momentum_quantization",
+        "physics.quantum_mechanics.orbital_magnetic_moment"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.quantum_tunneling",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Туннельный эффект",
+        "uk": "Тунельний ефект",
+        "en": "Quantum tunneling"
+      },
+      "definition": {
+        "ru": "Квантовая частица может пройти сквозь потенциальный барьер, даже если её энергия меньше высоты барьера ΔU. Вероятность прохождения T = exp(−2L·√(2mΔU)/ħ), а волновая функция затухает под барьером с глубиной проникновения δ = ħ/√(2mΔU).",
+        "uk": "Квантова частинка може пройти крізь потенціальний бар'єр, навіть якщо її енергія менша за висоту бар'єра ΔU. Імовірність проходження T = exp(−2L·√(2mΔU)/ħ), а хвильова функція загасає під бар'єром із глибиною проникнення δ = ħ/√(2mΔU).",
+        "en": "A quantum particle can pass through a potential barrier even when its energy is below the barrier height ΔU. The transmission probability is T = exp(−2L·√(2mΔU)/ħ), and the wave function decays under the barrier with penetration depth δ = ħ/√(2mΔU)."
+      },
+      "examples": [
+        {
+          "ru": "Электрон, ΔU = 1 эВ = 1,602·10⁻¹⁹ Дж, L = 10⁻¹⁰ м → T ≈ 0,359; δ ≈ 1,95·10⁻¹⁰ м.",
+          "uk": "Електрон, ΔU = 1 еВ = 1,602·10⁻¹⁹ Дж, L = 10⁻¹⁰ м → T ≈ 0,359; δ ≈ 1,95·10⁻¹⁰ м.",
+          "en": "Electron, ΔU = 1 eV = 1.602·10⁻¹⁹ J, L = 10⁻¹⁰ m → T ≈ 0.359; δ ≈ 1.95·10⁻¹⁰ m."
+        }
+      ],
+      "prerequisites": [
+        "physics.quantum_mechanics.uncertainty_principle",
+        "physics.quantum_mechanics.particle_in_a_box"
+      ],
+      "related": [
+        "physics.atomic_nuclear.radioactivity"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.tunnel_probability",
+        "physics.quantum_mechanics.penetration_depth"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.compton_scattering",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Комптоновская длина волны",
+        "uk": "Комптонівська довжина хвилі",
+        "en": "Compton wavelength"
+      },
+      "definition": {
+        "ru": "Комптоновская длина волны частицы λ = h/(mc) — характерный масштаб, на котором проявляются релятивистские квантовые эффекты при рассеянии фотонов на частицах. Для электрона λ_C ≈ 2,426·10⁻¹² м.",
+        "uk": "Комптонівська довжина хвилі частинки λ = h/(mc) — характерний масштаб, на якому виявляються релятивістські квантові ефекти під час розсіювання фотонів на частинках. Для електрона λ_C ≈ 2,426·10⁻¹² м.",
+        "en": "The Compton wavelength of a particle λ = h/(mc) sets the scale at which relativistic quantum effects appear when photons scatter off particles. For the electron λ_C ≈ 2.426·10⁻¹² m."
+      },
+      "examples": [
+        {
+          "ru": "h = 6,626·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг, c = 2,998·10⁸ м/с → λ = h/(mc) ≈ 2,426·10⁻¹² м.",
+          "uk": "h = 6,626·10⁻³⁴ Дж·с, m = 9,109·10⁻³¹ кг, c = 2,998·10⁸ м/с → λ = h/(mc) ≈ 2,426·10⁻¹² м.",
+          "en": "h = 6.626·10⁻³⁴ J·s, m = 9.109·10⁻³¹ kg, c = 2.998·10⁸ m/s → λ = h/(mc) ≈ 2.426·10⁻¹² m."
+        }
+      ],
+      "prerequisites": [
+        "physics.quantum.photon_energy",
+        "physics.relativity.mass_energy"
+      ],
+      "related": [
+        "physics.quantum_mechanics.hydrogen_spectrum"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.compton_wavelength"
+      ]
+    },
+    {
+      "id": "physics.quantum_mechanics.hydrogen_spectrum",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "title": {
+        "ru": "Энергия переходов в атоме водорода",
+        "uk": "Енергія переходів в атомі водню",
+        "en": "Hydrogen transition energies"
+      },
+      "definition": {
+        "ru": "При переходе электрона между уровнями n₁ и n₂ (n₁ < n₂) атом излучает или поглощает фотон с энергией ΔE = E_R·(1/n₁² − 1/n₂²), где E_R — энергия ионизации водорода (≈ 2,179·10⁻¹⁸ Дж = 13,6 эВ).",
+        "uk": "Під час переходу електрона між рівнями n₁ і n₂ (n₁ < n₂) атом випромінює або поглинає фотон з енергією ΔE = E_R·(1/n₁² − 1/n₂²), де E_R — енергія йонізації водню (≈ 2,179·10⁻¹⁸ Дж = 13,6 еВ).",
+        "en": "When an electron moves between levels n₁ and n₂ (n₁ < n₂), the atom emits or absorbs a photon with energy ΔE = E_R·(1/n₁² − 1/n₂²), where E_R is the hydrogen ionization energy (≈ 2.179·10⁻¹⁸ J = 13.6 eV)."
+      },
+      "examples": [
+        {
+          "ru": "Переход 3 → 2: ΔE = 2,179·10⁻¹⁸·(1/4 − 1/9) ≈ 3,026·10⁻¹⁹ Дж.",
+          "uk": "Перехід 3 → 2: ΔE = 2,179·10⁻¹⁸·(1/4 − 1/9) ≈ 3,026·10⁻¹⁹ Дж.",
+          "en": "Transition 3 → 2: ΔE = 2.179·10⁻¹⁸·(1/4 − 1/9) ≈ 3.026·10⁻¹⁹ J."
+        }
+      ],
+      "prerequisites": [
+        "physics.atomic_nuclear.bohr_atom",
+        "physics.atomic_nuclear.rydberg"
+      ],
+      "related": [
+        "physics.quantum_mechanics.angular_momentum_quantization"
+      ],
+      "rule_ids": [
+        "physics.quantum_mechanics.hydrogen_transition_energy"
+      ]
+    }
+  ]
+}

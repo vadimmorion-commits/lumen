@@ -1,0 +1,608 @@
+{
+  "cases": [
+    {
+      "id": "phys.statphys.most_probable.1",
+      "description": "Наиболее вероятная скорость молекулы кислорода (m = 4,65·10⁻²⁶ кг) при 300 K → ≈ 422,1 м/с",
+      "model": {
+        "problem_id": "golden-phys-statphys-vp-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v_p"}],
+        "equations": [],
+        "requested_outputs": ["v_p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v_p": "422.07612828080687"}],
+      "required_rule_ids": ["physics.statistical_physics.most_probable_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.most_probable.2",
+      "description": "Обратная задача: k = 1, T = 2, v_p = 1 → m = 4",
+      "model": {
+        "problem_id": "golden-phys-statphys-vp-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "T", "value": 2, "unit": "K"},
+          {"symbol": "v_p", "value": 1, "unit": "m/s"}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "4"}],
+      "required_rule_ids": ["physics.statistical_physics.most_probable_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_speed.1",
+      "description": "Средняя скорость молекулы кислорода при 300 K → ≈ 476,3 м/с",
+      "model": {
+        "problem_id": "golden-phys-statphys-mean-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"v": "476.2619100803956"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_speed.2",
+      "description": "Обратная задача: k = 1, T = 2, v = 4 → m = 1/π ≈ 0,3183",
+      "model": {
+        "problem_id": "golden-phys-statphys-mean-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "T", "value": 2, "unit": "K"},
+          {"symbol": "v", "value": 4, "unit": "m/s"}
+        ],
+        "unknowns": [{"symbol": "m"}],
+        "equations": [],
+        "requested_outputs": ["m"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"m": "0.3183098861837907"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_speed"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.boltzmann_ratio.1",
+      "description": "Отношение заселённостей уровней с разностью энергий 1 эВ при 300 K → ≈ 1,588·10⁻¹⁷",
+      "model": {
+        "problem_id": "golden-phys-statphys-boltzmann-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dE", "value": "1.602176634e-19", "unit": "J"},
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "ratio"}],
+        "equations": [],
+        "requested_outputs": ["ratio"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"ratio": "1.5875937562011973e-17"}],
+      "required_rule_ids": ["physics.statistical_physics.boltzmann_ratio"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.boltzmann_ratio.2",
+      "description": "Обратная задача: k = 1, T = 1, ratio = 0,5 → dE = ln 2 ≈ 0,6931",
+      "model": {
+        "problem_id": "golden-phys-statphys-boltzmann-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "T", "value": 1, "unit": "K"},
+          {"symbol": "ratio", "value": 0.5}
+        ],
+        "unknowns": [{"symbol": "dE"}],
+        "equations": [],
+        "requested_outputs": ["dE"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"dE": "0.6931471805599453"}],
+      "required_rule_ids": ["physics.statistical_physics.boltzmann_ratio"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.barometric_pressure.1",
+      "description": "Давление воздуха на высоте 1000 м при 290 K → ≈ 90059 Па",
+      "model": {
+        "problem_id": "golden-phys-statphys-barometric-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p0", "value": 101325, "unit": "Pa"},
+          {"symbol": "M", "value": 0.029, "unit": "kg/mol"},
+          {"symbol": "g", "value": 9.8, "unit": "m/s^2"},
+          {"symbol": "h", "value": 1000, "unit": "m"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 290, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "p"}],
+        "equations": [],
+        "requested_outputs": ["p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"p": "90058.52223548821"}],
+      "required_rule_ids": ["physics.statistical_physics.barometric_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.barometric_pressure.2",
+      "description": "Обратная задача: p₀ = 1 Па, p = e⁻² Па, M = 1, g = 2, R = 1, T = 1 → h = 1 м",
+      "model": {
+        "problem_id": "golden-phys-statphys-barometric-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p0", "value": 1, "unit": "Pa"},
+          {"symbol": "p", "value": "0.1353352832366127", "unit": "Pa"},
+          {"symbol": "M", "value": 1, "unit": "kg/mol"},
+          {"symbol": "g", "value": 2, "unit": "m/s^2"},
+          {"symbol": "R", "value": 1, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 1, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "h"}],
+        "equations": [],
+        "requested_outputs": ["h"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"h": "1"}],
+      "required_rule_ids": ["physics.statistical_physics.barometric_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.barometric_concentration.1",
+      "description": "Концентрация молекул кислорода на высоте 1000 м → ≈ 2,231·10²⁵ м⁻³",
+      "model": {
+        "problem_id": "golden-phys-statphys-boltzmann-height-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n0", "value": "2.5e25", "unit": "1/m^3"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"},
+          {"symbol": "g", "value": 9.8, "unit": "m/s^2"},
+          {"symbol": "h", "value": 1000, "unit": "m"},
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 290, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"n": "2.2310586231516172e+25"}],
+      "required_rule_ids": ["physics.statistical_physics.barometric_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.barometric_concentration.2",
+      "description": "Обратная задача: n₀ = 1, n = e⁻², m = 2, g = 1, k = 1, T = 1 → h = 1 м",
+      "model": {
+        "problem_id": "golden-phys-statphys-boltzmann-height-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n0", "value": 1, "unit": "1/m^3"},
+          {"symbol": "n", "value": "0.1353352832366127", "unit": "1/m^3"},
+          {"symbol": "m", "value": 2, "unit": "kg"},
+          {"symbol": "g", "value": 1, "unit": "m/s^2"},
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "T", "value": 1, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "h"}],
+        "equations": [],
+        "requested_outputs": ["h"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"h": "1"}],
+      "required_rule_ids": ["physics.statistical_physics.barometric_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.internal_energy.1",
+      "description": "Внутренняя энергия 2 моль двухатомного газа (i = 5) при 300 K → 12471 Дж",
+      "model": {
+        "problem_id": "golden-phys-statphys-U-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 5},
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"U": "12471"}],
+      "required_rule_ids": ["physics.statistical_physics.internal_energy_degrees"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.internal_energy.2",
+      "description": "Обратная задача: U = 2494,2 Дж, i = 3, ν = 2, R = 8,314 → T = 100 K",
+      "model": {
+        "problem_id": "golden-phys-statphys-U-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 3},
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "U", "value": 2494.2, "unit": "J"}
+        ],
+        "unknowns": [{"symbol": "T"}],
+        "equations": [],
+        "requested_outputs": ["T"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"T": "100"}],
+      "required_rule_ids": ["physics.statistical_physics.internal_energy_degrees"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.molar_cv.1",
+      "description": "Молярная теплоёмкость C_V двухатомного газа (i = 5) → 20,785 Дж/(моль·К)",
+      "model": {
+        "problem_id": "golden-phys-statphys-Cv-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 5},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "C_V"}],
+        "equations": [],
+        "requested_outputs": ["C_V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C_V": "20.785"}],
+      "required_rule_ids": ["physics.statistical_physics.molar_heat_capacity_cv"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.molar_cv.2",
+      "description": "Обратная задача: i = 3, C_V = 12,471 → R = 8,314",
+      "model": {
+        "problem_id": "golden-phys-statphys-Cv-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 3},
+          {"symbol": "C_V", "value": 12.471, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "R"}],
+        "equations": [],
+        "requested_outputs": ["R"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"R": "8.314"}],
+      "required_rule_ids": ["physics.statistical_physics.molar_heat_capacity_cv"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mayer.1",
+      "description": "Уравнение Майера: C_V = 20,785, R = 8,314 → C_p = 29,099",
+      "model": {
+        "problem_id": "golden-phys-statphys-mayer-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C_V", "value": 20.785, "unit": "J/(mol*K)"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "C_p"}],
+        "equations": [],
+        "requested_outputs": ["C_p"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C_p": "29.099"}],
+      "required_rule_ids": ["physics.statistical_physics.mayer_equation"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mayer.2",
+      "description": "Обратная задача: C_p = 29,099, R = 8,314 → C_V = 20,785",
+      "model": {
+        "problem_id": "golden-phys-statphys-mayer-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C_p", "value": 29.099, "unit": "J/(mol*K)"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "C_V"}],
+        "equations": [],
+        "requested_outputs": ["C_V"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"C_V": "20.785"}],
+      "required_rule_ids": ["physics.statistical_physics.mayer_equation"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.adiabatic.1",
+      "description": "Показатель адиабаты одноатомного газа (i = 3) → 5/3",
+      "model": {
+        "problem_id": "golden-phys-statphys-gamma-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 3}
+        ],
+        "unknowns": [{"symbol": "gamma"}],
+        "equations": [],
+        "requested_outputs": ["gamma"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"gamma": "1.6666666666666667"}],
+      "required_rule_ids": ["physics.statistical_physics.adiabatic_index"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.adiabatic.2",
+      "description": "Обратная задача: γ = 1,4 → i = 5",
+      "model": {
+        "problem_id": "golden-phys-statphys-gamma-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "gamma", "value": 1.4}
+        ],
+        "unknowns": [{"symbol": "i"}],
+        "equations": [],
+        "requested_outputs": ["i"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"i": "5"}],
+      "required_rule_ids": ["physics.statistical_physics.adiabatic_index"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_free_path_p.1",
+      "description": "Длина свободного пробега молекул воздуха при 300 K и 101325 Па → ≈ 6,72·10⁻⁸ м",
+      "model": {
+        "problem_id": "golden-phys-statphys-mfp-p-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "d", "value": "3.7e-10", "unit": "m"},
+          {"symbol": "p", "value": 101325, "unit": "Pa"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"lambda": "6.720778870538731e-8"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_free_path_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_free_path_p.2",
+      "description": "Обратная задача: k = 1, T = 1, p = 1, λ = 1/(√2·π) → d = 1 м",
+      "model": {
+        "problem_id": "golden-phys-statphys-mfp-p-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "T", "value": 1, "unit": "K"},
+          {"symbol": "p", "value": 1, "unit": "Pa"},
+          {"symbol": "lambda", "value": "0.22507907903927651", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "d"}],
+        "equations": [],
+        "requested_outputs": ["d"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"d": "1"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_free_path_pressure"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_free_path_n.1",
+      "description": "Длина свободного пробега при концентрации 2,5·10²⁵ м⁻³ и d = 3,7·10⁻¹⁰ м → ≈ 6,58·10⁻⁸ м",
+      "model": {
+        "problem_id": "golden-phys-statphys-mfp-n-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "d", "value": "3.7e-10", "unit": "m"},
+          {"symbol": "n", "value": "2.5e25", "unit": "1/m^3"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"lambda": "6.576452272878787e-8"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_free_path_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.mean_free_path_n.2",
+      "description": "Обратная задача: d = 1, λ = 1/(√2·π) → n = 1 м⁻³",
+      "model": {
+        "problem_id": "golden-phys-statphys-mfp-n-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "d", "value": 1, "unit": "m"},
+          {"symbol": "lambda", "value": "0.22507907903927651", "unit": "m"}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"n": "1"}],
+      "required_rule_ids": ["physics.statistical_physics.mean_free_path_concentration"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.entropy.1",
+      "description": "Энтропия при k = 1,380649·10⁻²³, W = 2 → ≈ 9,57·10⁻²⁴ Дж/К",
+      "model": {
+        "problem_id": "golden-phys-statphys-entropy-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "W", "value": 2}
+        ],
+        "unknowns": [{"symbol": "S"}],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"S": "9.569929616929079e-24"}],
+      "required_rule_ids": ["physics.statistical_physics.boltzmann_entropy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.statphys.entropy.2",
+      "description": "Обратная задача: k = 1, S = ln 2 → W = 2",
+      "model": {
+        "problem_id": "golden-phys-statphys-entropy-inverse-2",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": 1, "unit": "J/K"},
+          {"symbol": "S", "value": "0.6931471805599453", "unit": "J/K"}
+        ],
+        "unknowns": [{"symbol": "W"}],
+        "equations": [],
+        "requested_outputs": ["W"]
+      },
+      "expected_status": "verified",
+      "expected_answers": [{"W": "2"}],
+      "required_rule_ids": ["physics.statistical_physics.boltzmann_entropy"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 1,
+      "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

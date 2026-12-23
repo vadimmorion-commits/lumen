@@ -1,0 +1,307 @@
+{
+  "package_id": "physics.explanations.electrodynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrodynamics",
+  "source": "LUMEN physics wave 15 explanations",
+  "templates": [
+    {
+      "key": "physics.electrodynamics.straight_wire_field",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Вокруг провода с током возникает магнитное поле в виде концентрических колец; чем дальше от провода, тем поле слабее.", "uk": "Навколо проводу зі струмом виникає магнітне поле у вигляді концентричних кілець; чим далі від проводу, тим поле слабше.", "en": "A current-carrying wire produces a magnetic field in concentric circles; the farther from the wire, the weaker the field."},
+        "why": {"ru": "По закону Био–Савара–Лапласа и теореме о циркуляции поле кольца вокруг провода: B·2πr = μ₀I, откуда B = μ₀I/(2πr).", "uk": "За законом Біо–Савара–Лапласа і теоремою про циркуляцію поле кільця навколо проводу: B·2πr = μ₀I, звідки B = μ₀I/(2πr).", "en": "By the Biot–Savart law and Ampère's circuital law: B·2πr = μ₀I, hence B = μ₀I/(2πr)."},
+        "visual": {"ru": "Прямой провод с током I и кольцевые линии поля вокруг него на расстоянии r.", "uk": "Прямий провід зі струмом I і кільцеві лінії поля навколо нього на відстані r.", "en": "A straight wire with current I and circular field lines around it at distance r."}
+      },
+      "title": {"ru": "Магнитное поле прямого провода", "uk": "Магнітне поле прямого проводу", "en": "Magnetic field of a straight wire"},
+      "short": {"ru": "Поле провода: B = μ₀I/(2πr).", "uk": "Поле проводу: B = μ₀I/(2πr).", "en": "Wire field: B = μ₀I/(2πr)."},
+      "detailed": {
+        "what": {"ru": "Находим индукцию поля на расстоянии от провода: B = {mu0}·{I}/(2π·{r}).", "uk": "Знаходимо індукцію поля на відстані від проводу: B = {mu0}·{I}/(2π·{r}).", "en": "Find the field at distance from the wire: B = {mu0}·{I}/(2π·{r})."},
+        "why": {"ru": "Циркуляция поля по окружности радиуса r равна μ₀I: B·2πr = μ₀I.", "uk": "Циркуляція поля по колу радіуса r дорівнює μ₀I: B·2πr = μ₀I.", "en": "The circulation of the field along a circle of radius r equals μ₀I: B·2πr = μ₀I."},
+        "formula": "B = mu0 * I / (2 * pi * r)",
+        "substitution": "{mu0}·{I}/(2π·{r}) = {result_value}",
+        "result": {"ru": "Индукция поля равна {result_value}.", "uk": "Індукція поля дорівнює {result_value}.", "en": "The field induction is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Вывод через теорему о циркуляции.", "uk": "Виведення через теорему про циркуляцію.", "en": "Derivation via Ampère's law."},
+        "micro_steps": [
+          {"ru": "Поле симметрично направлено по касательной к окружности радиуса r.", "uk": "Поле симетрично напрямлене по дотичній до кола радіуса r.", "en": "By symmetry the field is tangent to a circle of radius r."},
+          {"ru": "Теорема о циркуляции: ∮B·dl = B·2πr = μ₀I.", "uk": "Теорема про циркуляцію: ∮B·dl = B·2πr = μ₀I.", "en": "Ampère's law: ∮B·dl = B·2πr = μ₀I."},
+          {"ru": "Отсюда B = μ₀I/(2πr). Подставляем: {substitution}.", "uk": "Звідси B = μ₀I/(2πr). Підставляємо: {substitution}.", "en": "Hence B = μ₀I/(2πr). Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.loop_center_field",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "В центре кругового витка с током поле максимально: все элементы витка дают вклад в одну сторону.", "uk": "У центрі кругового витка зі струмом поле максимальне: усі елементи витка дають внесок в один бік.", "en": "At the centre of a current loop the field is maximal: every element of the loop contributes in the same direction."},
+        "why": {"ru": "Закон Био–Савара–Лапласа для всех элементов витка радиуса R: B = μ₀I/(2R).", "uk": "Закон Біо–Савара–Лапласа для всіх елементів витка радіуса R: B = μ₀I/(2R).", "en": "The Biot–Savart law summed over all elements of a loop of radius R gives B = μ₀I/(2R)."},
+        "visual": {"ru": "Виток радиуса R с током I: вектор B в центре направлен по оси витка.", "uk": "Виток радіуса R зі струмом I: вектор B у центрі напрямлений уздовж осі витка.", "en": "A loop of radius R with current I: the B vector at the centre points along the loop axis."}
+      },
+      "title": {"ru": "Поле в центре витка с током", "uk": "Поле в центрі витка зі струмом", "en": "Field at the centre of a current loop"},
+      "short": {"ru": "Поле витка: B = μ₀I/(2R).", "uk": "Поле витка: B = μ₀I/(2R).", "en": "Loop field: B = μ₀I/(2R)."},
+      "detailed": {
+        "what": {"ru": "Находим индукцию в центре витка: B = {mu0}·{I}/(2·{R}).", "uk": "Знаходимо індукцію в центрі витка: B = {mu0}·{I}/(2·{R}).", "en": "Find the induction at the loop centre: B = {mu0}·{I}/(2·{R})."},
+        "why": {"ru": "Для кругового витка все элементы dl перпендикулярны радиусу, поэтому dB = μ₀I·dl/(4πR²), интеграл по окружности даёт 2πR.", "uk": "Для кругового витка всі елементи dl перпендикулярні до радіуса, тому dB = μ₀I·dl/(4πR²), інтеграл по колу дає 2πR.", "en": "For a circular loop every element dl is perpendicular to the radius, so dB = μ₀I·dl/(4πR²), and integrating around the circle gives 2πR."},
+        "formula": "B = mu0 * I / (2 * R)",
+        "substitution": "{mu0}·{I}/(2·{R}) = {result_value}",
+        "result": {"ru": "Индукция поля равна {result_value}.", "uk": "Індукція поля дорівнює {result_value}.", "en": "The field induction is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему поле витка вдвое слабее, чем от прямого провода на том же расстоянии.", "uk": "Чому поле витка вдвічі слабше, ніж від прямого проводу на тій самій відстані.", "en": "Why the loop field is half that of a straight wire at the same distance."},
+        "micro_steps": [
+          {"ru": "Прямой провод даёт B = μ₀I/(2πR).", "uk": "Прямий провід дає B = μ₀I/(2πR).", "en": "A straight wire gives B = μ₀I/(2πR)."},
+          {"ru": "Виток — это два «прямых» полувитка, каждый на расстоянии R, но их поля в центре складываются: B = 2·(μ₀I/(4πR))·π = μ₀I/(2R).", "uk": "Виток — це два «прямих» піввитки, кожен на відстані R, але їхні поля в центрі додаються: B = 2·(μ₀I/(4πR))·π = μ₀I/(2R).", "en": "A loop is two straight half-loops at distance R whose fields add at the centre: B = 2·(μ₀I/(4πR))·π = μ₀I/(2R)."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.solenoid_field",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Длинный соленоид создаёт внутри почти однородное поле, зависящее только от числа витков на единицу длины и тока.", "uk": "Довгий соленоїд створює всередині майже однорідне поле, що залежить лише від числа витків на одиницю довжини і струму.", "en": "A long solenoid creates a nearly uniform field inside that depends only on turns per unit length and current."},
+        "why": {"ru": "Теорема о циркуляции по прямоугольному контуру вдоль оси: B·L = μ₀NI, откуда B = μ₀NI/L.", "uk": "Теорема про циркуляцію за прямокутним контуром уздовж осі: B·L = μ₀NI, звідки B = μ₀NI/L.", "en": "Ampère's law along a rectangular loop gives B·L = μ₀NI, hence B = μ₀NI/L."},
+        "visual": {"ru": "Соленоид из N витков длиной L: линии поля параллельны оси внутри и расходятся снаружи.", "uk": "Соленоїд з N витків довжиною L: лінії поля паралельні осі всередині й розходяться зовні.", "en": "A solenoid of N turns and length L: field lines are parallel to the axis inside and spread out outside."}
+      },
+      "title": {"ru": "Поле длинного соленоида", "uk": "Поле довгого соленоїда", "en": "Field of a long solenoid"},
+      "short": {"ru": "Поле соленоида: B = μ₀NI/L.", "uk": "Поле соленоїда: B = μ₀NI/L.", "en": "Solenoid field: B = μ₀NI/L."},
+      "detailed": {
+        "what": {"ru": "Находим индукцию внутри соленоида: B = {mu0}·{N}·{I}/{L}.", "uk": "Знаходимо індукцію всередині соленоїда: B = {mu0}·{N}·{I}/{L}.", "en": "Find the induction inside the solenoid: B = {mu0}·{N}·{I}/{L}."},
+        "why": {"ru": "Контур вдоль оси внутри соленоида и снаружи охватывает N витков: B·L = μ₀NI.", "uk": "Контур уздовж осі всередині соленоїда і зовні охоплює N витків: B·L = μ₀NI.", "en": "A loop along the axis inside the solenoid and outside encloses N turns: B·L = μ₀NI."},
+        "formula": "B = mu0 * N * I / L",
+        "substitution": "{mu0}·{N}·{I}/{L} = {result_value}",
+        "result": {"ru": "Индукция поля равна {result_value}.", "uk": "Індукція поля дорівнює {result_value}.", "en": "The field induction is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что важнее — N или N/L.", "uk": "Що важливіше — N чи N/L.", "en": "What matters — N or N/L."},
+        "micro_steps": [
+          {"ru": "Поле зависит от плотности витков n = N/L: B = μ₀nI.", "uk": "Поле залежить від густини витків n = N/L: B = μ₀nI.", "en": "The field depends on turns per unit length n = N/L: B = μ₀nI."},
+          {"ru": "Поэтому длинный соленоид с теми же витками на метр даёт то же поле, что и короткий.", "uk": "Тому довгий соленоїд із тими самими витками на метр дає те саме поле, що й короткий.", "en": "So a long solenoid with the same turns per metre produces the same field as a short one."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.light_speed_relation",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Скорость света определяется двумя электрическими постоянными — магнитной и электрической.", "uk": "Швидкість світла визначається двома електричними сталими — магнітною та електричною.", "en": "The speed of light is set by two constants — the magnetic and electric ones."},
+        "why": {"ru": "Уравнения Максвелла дают волновое уравнение для полей со скоростью c = 1/√(μ₀ε₀).", "uk": "Рівняння Максвелла дають хвильове рівняння для полів зі швидкістю c = 1/√(μ₀ε₀).", "en": "Maxwell's equations give a wave equation for the fields with speed c = 1/√(μ₀ε₀)."},
+        "visual": {"ru": "Подстановка μ₀ = 4π·10⁻⁷ Гн/м и ε₀ = 8,854·10⁻¹² Ф/м даёт 299 792 458 м/с.", "uk": "Підстановка μ₀ = 4π·10⁻⁷ Гн/м і ε₀ = 8,854·10⁻¹² Ф/м дає 299 792 458 м/с.", "en": "Inserting μ₀ = 4π·10⁻⁷ H/m and ε₀ = 8.854·10⁻¹² F/m gives 299 792 458 m/s."}
+      },
+      "title": {"ru": "Скорость света и постоянные", "uk": "Швидкість світла та сталі", "en": "Speed of light and the constants"},
+      "short": {"ru": "Скорость света: c = 1/√(μ₀ε₀).", "uk": "Швидкість світла: c = 1/√(μ₀ε₀).", "en": "Speed of light: c = 1/√(μ₀ε₀)."},
+      "detailed": {
+        "what": {"ru": "Находим скорость света: c = 1/√({mu0}·{eps0}).", "uk": "Знаходимо швидкість світла: c = 1/√({mu0}·{eps0}).", "en": "Find the speed of light: c = 1/√({mu0}·{eps0})."},
+        "why": {"ru": "Произведение μ₀ε₀ имеет размерность (с/м)², а волновое уравнение Максвелла даёт скорость 1/√(μ₀ε₀).", "uk": "Добуток μ₀ε₀ має розмірність (с/м)², а хвильове рівняння Максвелла дає швидкість 1/√(μ₀ε₀).", "en": "The product μ₀ε₀ has dimensions (s/m)², and Maxwell's wave equation gives the speed 1/√(μ₀ε₀)."},
+        "formula": "c = 1 / sqrt(mu0 * eps0)",
+        "substitution": "1/√({mu0}·{eps0}) = {result_value}",
+        "result": {"ru": "Скорость света равна {result_value}.", "uk": "Швидкість світла дорівнює {result_value}.", "en": "The speed of light is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда берётся эта связь.", "uk": "Звідки береться цей зв'язок.", "en": "Where this relation comes from."},
+        "micro_steps": [
+          {"ru": "Закон Фарадея и закон Ампера–Максвелла связывают изменения E и B.", "uk": "Закон Фарадея і закон Ампера–Максвелла пов'язують зміни E і B.", "en": "Faraday's and Ampère–Maxwell's laws couple changes in E and B."},
+          {"ru": "Исключая одно поле, получаем волновое уравнение со скоростью 1/√(μ₀ε₀).", "uk": "Виключаючи одне поле, отримуємо хвильове рівняння зі швидкістю 1/√(μ₀ε₀).", "en": "Eliminating one field yields a wave equation with speed 1/√(μ₀ε₀)."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.poynting_magnitude",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Вектор Пойнтинга показывает, сколько энергии электромагнитная волна переносит за секунду через квадратный метр.", "uk": "Вектор Пойнтінга показує, скільки енергії електромагнітна хвиля переносить за секунду через квадратний метр.", "en": "The Poynting vector tells how much energy an electromagnetic wave carries per second through a square metre."},
+        "why": {"ru": "Плотность потока энергии равна произведению E на B, делённому на μ₀: S = E·B/μ₀.", "uk": "Густина потоку енергії дорівнює добутку E на B, поділеному на μ₀: S = E·B/μ₀.", "en": "The energy flux density is E times B over μ₀: S = E·B/μ₀."},
+        "visual": {"ru": "Волна: E и B взаимно перпендикулярны, а вектор S направлен по направлению распространения.", "uk": "Хвиля: E і B взаємно перпендикулярні, а вектор S напрямлений за напрямком поширення.", "en": "In a wave E and B are perpendicular, and S points along the propagation direction."}
+      },
+      "title": {"ru": "Вектор Пойнтинга", "uk": "Вектор Пойнтінга", "en": "Poynting vector"},
+      "short": {"ru": "Плотность потока энергии: S = E·B/μ₀.", "uk": "Густина потоку енергії: S = E·B/μ₀.", "en": "Energy flux density: S = E·B/μ₀."},
+      "detailed": {
+        "what": {"ru": "Находим плотность потока энергии: S = {E}·{B}/{mu0}.", "uk": "Знаходимо густину потоку енергії: S = {E}·{B}/{mu0}.", "en": "Find the energy flux density: S = {E}·{B}/{mu0}."},
+        "why": {"ru": "Работа поля над зарядами и поток энергии в электродинамике дают S = E×B/μ₀; для перпендикулярных E и B модуль равен E·B/μ₀.", "uk": "Робота поля над зарядами і потік енергії в електродинаміці дають S = E×B/μ₀; для перпендикулярних E і B модуль дорівнює E·B/μ₀.", "en": "Energy balance in electrodynamics gives S = E×B/μ₀; for perpendicular E and B the magnitude is E·B/μ₀."},
+        "formula": "S = E * B / mu0",
+        "substitution": "{E}·{B}/{mu0} = {result_value}",
+        "result": {"ru": "Плотность потока энергии равна {result_value}.", "uk": "Густина потоку енергії дорівнює {result_value}.", "en": "The energy flux density is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему делим на μ₀.", "uk": "Чому ділимо на μ₀.", "en": "Why divide by μ₀."},
+        "micro_steps": [
+          {"ru": "Плотность энергии электрического поля ε₀E²/2 и магнитного B²/(2μ₀).", "uk": "Густина енергії електричного поля ε₀E²/2 і магнітного B²/(2μ₀).", "en": "The electric energy density is ε₀E²/2 and the magnetic one B²/(2μ₀)."},
+          {"ru": "В волне E = cB, а c = 1/√(μ₀ε₀), поэтому обе плотности равны, и суммарная энергия умножается на c: S = c·(ε₀E²) = E·B/μ₀.", "uk": "У хвилі E = cB, а c = 1/√(μ₀ε₀), тому обидві густини рівні, і сумарна енергія множиться на c: S = c·(ε₀E²) = E·B/μ₀.", "en": "In the wave E = cB and c = 1/√(μ₀ε₀), so both densities are equal and the total energy travels at c: S = c·(ε₀E²) = E·B/μ₀."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.poynting_power",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Чтобы узнать полную мощность волны, умножаем плотность потока на площадь, через которую она проходит.", "uk": "Щоб дізнатися повну потужність хвилі, множимо густину потоку на площу, крізь яку вона проходить.", "en": "To get the total wave power, multiply the flux density by the area it crosses."},
+        "why": {"ru": "Мощность — это энергия в секунду через всю площадь: P = S·A.", "uk": "Потужність — це енергія за секунду через усю площу: P = S·A.", "en": "Power is energy per second through the whole area: P = S·A."},
+        "visual": {"ru": "Площадка A, перпендикулярная волне: через неё за секунду проходит S·A джоулей.", "uk": "Площадка A, перпендикулярна до хвилі: крізь неї за секунду проходить S·A джоулів.", "en": "A patch A perpendicular to the wave: S·A joules pass through it per second."}
+      },
+      "title": {"ru": "Мощность потока через площадь", "uk": "Потужність потоку через площу", "en": "Power through an area"},
+      "short": {"ru": "Мощность: P = S·A.", "uk": "Потужність: P = S·A.", "en": "Power: P = S·A."},
+      "detailed": {
+        "what": {"ru": "Находим мощность: P = {S}·{A}.", "uk": "Знаходимо потужність: P = {S}·{A}.", "en": "Find the power: P = {S}·{A}."},
+        "why": {"ru": "Плотность потока S — это мощность на квадратный метр, поэтому на площади A мощность P = S·A.", "uk": "Густина потоку S — це потужність на квадратний метр, тому на площі A потужність P = S·A.", "en": "Flux density S is power per square metre, so over area A the power is P = S·A."},
+        "formula": "P = S * A",
+        "substitution": "{S}·{A} = {result_value}",
+        "result": {"ru": "Мощность равна {result_value}.", "uk": "Потужність дорівнює {result_value}.", "en": "The power is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Когда площадь не перпендикулярна волне.", "uk": "Коли площа не перпендикулярна хвилі.", "en": "When the area is not perpendicular to the wave."},
+        "micro_steps": [
+          {"ru": "В общем случае P = S·A·cos θ, где θ — угол между нормалью к площадке и направлением волны.", "uk": "У загальному випадку P = S·A·cos θ, де θ — кут між нормаллю до площадки і напрямком хвилі.", "en": "In general P = S·A·cos θ, where θ is the angle between the patch normal and the wave direction."},
+          {"ru": "Здесь площадка перпендикулярна волне, поэтому cos θ = 1.", "uk": "Тут площадка перпендикулярна хвилі, тому cos θ = 1.", "en": "Here the patch is perpendicular, so cos θ = 1."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.electric_energy_density",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Электрическое поле хранит энергию: чем сильнее поле, тем больше энергии в каждом кубометре.", "uk": "Електричне поле зберігає енергію: чим сильніше поле, тим більше енергії в кожному кубометрі.", "en": "An electric field stores energy: the stronger the field, the more energy per cubic metre."},
+        "why": {"ru": "Энергия поля в вакууме распределена с плотностью w = ε₀E²/2; двойка появляется при интегрировании при зарядке.", "uk": "Енергія поля у вакуумі розподілена з густиною w = ε₀E²/2; двійка з'являється при інтегруванні під час заряджання.", "en": "Field energy in vacuum has density w = ε₀E²/2; the factor ½ comes from the charging integral."},
+        "visual": {"ru": "Конденсатор: энергия W = CU²/2 сосредоточена в поле между обкладками с плотностью ε₀E²/2.", "uk": "Конденсатор: енергія W = CU²/2 зосереджена в полі між обкладками з густиною ε₀E²/2.", "en": "A capacitor: energy W = CU²/2 sits in the field between the plates with density ε₀E²/2."}
+      },
+      "title": {"ru": "Плотность энергии электрического поля", "uk": "Густина енергії електричного поля", "en": "Electric field energy density"},
+      "short": {"ru": "Плотность энергии: w = ε₀E²/2.", "uk": "Густина енергії: w = ε₀E²/2.", "en": "Energy density: w = ε₀E²/2."},
+      "detailed": {
+        "what": {"ru": "Находим плотность энергии: w = {eps0}·{E}²/2.", "uk": "Знаходимо густину енергії: w = {eps0}·{E}²/2.", "en": "Find the energy density: w = {eps0}·{E}²/2."},
+        "why": {"ru": "При зарядке конденсатора энергия W = CU²/2 = ε₀E²V/2 распределена по объёму V, поэтому w = ε₀E²/2.", "uk": "Під час заряджання конденсатора енергія W = CU²/2 = ε₀E²V/2 розподілена за об'ємом V, тому w = ε₀E²/2.", "en": "Charging a capacitor stores W = CU²/2 = ε₀E²V/2 over volume V, so w = ε₀E²/2."},
+        "formula": "w = eps0 * E ^ 2 / 2",
+        "substitution": "{eps0}·{E}²/2 = {result_value}",
+        "result": {"ru": "Плотность энергии равна {result_value}.", "uk": "Густина енергії дорівнює {result_value}.", "en": "The energy density is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда множитель ½.", "uk": "Звідки множник ½.", "en": "Where the ½ comes from."},
+        "micro_steps": [
+          {"ru": "При зарядке напряжение растёт от 0 до U, а заряд — от 0 до q.", "uk": "Під час заряджання напруга зростає від 0 до U, а заряд — від 0 до q.", "en": "While charging, voltage grows from 0 to U and charge from 0 to q."},
+          {"ru": "Работа ∫u dq = CU²/2 — отсюда половина.", "uk": "Робота ∫u dq = CU²/2 — звідси половина.", "en": "The work ∫u dq = CU²/2 — hence the half."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.magnetic_energy_density",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Магнитное поле тоже хранит энергию; в вакууме её плотность w = B²/(2μ₀).", "uk": "Магнітне поле теж зберігає енергію; у вакуумі її густина w = B²/(2μ₀).", "en": "A magnetic field also stores energy; in vacuum its density is w = B²/(2μ₀)."},
+        "why": {"ru": "По аналогии с электрическим полем: энергия катушки LI²/2 сосредоточена в поле с плотностью B²/(2μ₀).", "uk": "За аналогією з електричним полем: енергія котушки LI²/2 зосереджена в полі з густиною B²/(2μ₀).", "en": "By analogy with the electric field: a coil's energy LI²/2 sits in the field with density B²/(2μ₀)."},
+        "visual": {"ru": "Катушка индуктивности: энергия W = LI²/2 распределена в магнитном поле с плотностью B²/(2μ₀).", "uk": "Котушка індуктивності: енергія W = LI²/2 розподілена в магнітному полі з густиною B²/(2μ₀).", "en": "An inductor: energy W = LI²/2 is distributed in the magnetic field with density B²/(2μ₀)."}
+      },
+      "title": {"ru": "Плотность энергии магнитного поля", "uk": "Густина енергії магнітного поля", "en": "Magnetic field energy density"},
+      "short": {"ru": "Плотность энергии: w = B²/(2μ₀).", "uk": "Густина енергії: w = B²/(2μ₀).", "en": "Energy density: w = B²/(2μ₀)."},
+      "detailed": {
+        "what": {"ru": "Находим плотность энергии: w = {B}²/(2·{mu0}).", "uk": "Знаходимо густину енергії: w = {B}²/(2·{mu0}).", "en": "Find the energy density: w = {B}²/(2·{mu0})."},
+        "why": {"ru": "Энергия поля катушки W = LI²/2, а для соленоида B = μ₀nI и L = μ₀n²V, откуда W/V = B²/(2μ₀).", "uk": "Енергія поля котушки W = LI²/2, а для соленоїда B = μ₀nI і L = μ₀n²V, звідки W/V = B²/(2μ₀).", "en": "A coil stores W = LI²/2; for a solenoid B = μ₀nI and L = μ₀n²V, so W/V = B²/(2μ₀)."},
+        "formula": "w = B ^ 2 / (2 * mu0)",
+        "substitution": "{B}²/(2·{mu0}) = {result_value}",
+        "result": {"ru": "Плотность энергии равна {result_value}.", "uk": "Густина енергії дорівнює {result_value}.", "en": "The energy density is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Сравнение с электрическим полем.", "uk": "Порівняння з електричним полем.", "en": "Comparison with the electric field."},
+        "micro_steps": [
+          {"ru": "w_E = ε₀E²/2 и w_B = B²/(2μ₀) — двойники с точностью до замены ε₀ ↔ 1/μ₀.", "uk": "w_E = ε₀E²/2 і w_B = B²/(2μ₀) — близнюки з точністю до заміни ε₀ ↔ 1/μ₀.", "en": "w_E = ε₀E²/2 and w_B = B²/(2μ₀) are twins up to ε₀ ↔ 1/μ₀."},
+          {"ru": "В электромагнитной волне E = cB, поэтому w_E = w_B — энергия делится поровну.", "uk": "В електромагнітній хвилі E = cB, тому w_E = w_B — енергія ділиться порівну.", "en": "In an electromagnetic wave E = cB, so w_E = w_B — energy is shared equally."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.em_wave_e_from_b",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "В электромагнитной волне электрическое поле просто пропорционально магнитному: E = cB.", "uk": "В електромагнітній хвилі електричне поле просто пропорційне магнітному: E = cB.", "en": "In an electromagnetic wave the electric field is simply proportional to the magnetic one: E = cB."},
+        "why": {"ru": "Из уравнений Максвелла для плоской волны связь амплитуд E₀ = cB₀; коэффициент — скорость света.", "uk": "З рівнянь Максвелла для плоскої хвилі зв'язок амплітуд E₀ = cB₀; коефіцієнт — швидкість світла.", "en": "Maxwell's equations for a plane wave give E₀ = cB₀; the coefficient is the speed of light."},
+        "visual": {"ru": "Плоская волна: синусоиды E и B синфазны и перпендикулярны, отношение амплитуд равно c.", "uk": "Плоска хвиля: синусоїди E і B синфазні й перпендикулярні, відношення амплітуд дорівнює c.", "en": "A plane wave: E and B sinusoids are in phase and perpendicular, amplitude ratio equals c."}
+      },
+      "title": {"ru": "Связь E и B в волне", "uk": "Зв'язок E і B у хвилі", "en": "E–B relation in a wave"},
+      "short": {"ru": "В волне E = cB.", "uk": "У хвилі E = cB.", "en": "In a wave E = cB."},
+      "detailed": {
+        "what": {"ru": "Находим напряжённость электрического поля: E = {c}·{B}.", "uk": "Знаходимо напруженість електричного поля: E = {c}·{B}.", "en": "Find the electric field strength: E = {c}·{B}."},
+        "why": {"ru": "Связь амплитуд в плоской электромагнитной волне: E = cB, где c — скорость света.", "uk": "Зв'язок амплітуд у плоскій електромагнітній хвилі: E = cB, де c — швидкість світла.", "en": "Amplitude relation in a plane electromagnetic wave: E = cB, where c is the speed of light."},
+        "formula": "E = c * B",
+        "substitution": "{c}·{B} = {result_value}",
+        "result": {"ru": "Напряжённость поля равна {result_value}.", "uk": "Напруженість поля дорівнює {result_value}.", "en": "The electric field strength is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему именно скорость света.", "uk": "Чому саме швидкість світла.", "en": "Why the speed of light."},
+        "micro_steps": [
+          {"ru": "В волне плотности энергии электрического и магнитного полей равны: ε₀E²/2 = B²/(2μ₀).", "uk": "У хвилі густини енергії електричного і магнітного полів рівні: ε₀E²/2 = B²/(2μ₀).", "en": "In a wave the electric and magnetic energy densities are equal: ε₀E²/2 = B²/(2μ₀)."},
+          {"ru": "Отсюда E/B = 1/√(μ₀ε₀) = c.", "uk": "Звідси E/B = 1/√(μ₀ε₀) = c.", "en": "Hence E/B = 1/√(μ₀ε₀) = c."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.parallel_wires_force",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Провода с током в одном направлении притягиваются, с противоположными — отталкиваются.", "uk": "Проводи зі струмом в одному напрямку притягуються, з протилежними — відштовхуються.", "en": "Parallel wires with currents in the same direction attract; opposite currents repel."},
+        "why": {"ru": "Первый провод создаёт поле B = μ₀I₁/(2πd), которое действует на второй провод силой F = B·I₂·l.", "uk": "Перший провід створює поле B = μ₀I₁/(2πd), яке діє на другий провід силою F = B·I₂·l.", "en": "The first wire makes field B = μ₀I₁/(2πd), which acts on the second with force F = B·I₂·l."},
+        "visual": {"ru": "Два параллельных провода на расстоянии d, токи I₁ и I₂, длина участка l.", "uk": "Два паралельних проводи на відстані d, струми I₁ і I₂, довжина ділянки l.", "en": "Two parallel wires distance d apart, currents I₁ and I₂, length l."}
+      },
+      "title": {"ru": "Сила между параллельными проводами", "uk": "Сила між паралельними проводами", "en": "Force between parallel wires"},
+      "short": {"ru": "Сила: F = μ₀I₁I₂l/(2πd).", "uk": "Сила: F = μ₀I₁I₂l/(2πd).", "en": "Force: F = μ₀I₁I₂l/(2πd)."},
+      "detailed": {
+        "what": {"ru": "Находим силу взаимодействия: F = {mu0}·{I1}·{I2}·{l}/(2π·{d}).", "uk": "Знаходимо силу взаємодії: F = {mu0}·{I1}·{I2}·{l}/(2π·{d}).", "en": "Find the interaction force: F = {mu0}·{I1}·{I2}·{l}/(2π·{d})."},
+        "why": {"ru": "Подставляем поле первого провода в силу Ампера: F = μ₀I₁I₂l/(2πd).", "uk": "Підставляємо поле першого проводу в силу Ампера: F = μ₀I₁I₂l/(2πd).", "en": "Insert the first wire's field into the Ampère force: F = μ₀I₁I₂l/(2πd)."},
+        "formula": "F = mu0 * I1 * I2 * l / (2 * pi * d)",
+        "substitution": "{mu0}·{I1}·{I2}·{l}/(2π·{d}) = {result_value}",
+        "result": {"ru": "Сила взаимодействия равна {result_value}.", "uk": "Сила взаємодії дорівнює {result_value}.", "en": "The interaction force is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда определение ампера.", "uk": "Звідки визначення ампера.", "en": "Where the definition of the ampere comes from."},
+        "micro_steps": [
+          {"ru": "Именно эта сила лежала в определении ампера: два провода с током 1 А на расстоянии 1 м дают 2·10⁻⁷ Н на метр.", "uk": "Саме ця сила лежала у визначенні ампера: два проводи зі струмом 1 А на відстані 1 м дають 2·10⁻⁷ Н на метр.", "en": "This force defined the ampere: two 1 A wires 1 m apart give 2·10⁻⁷ N per metre."},
+          {"ru": "Проверка: μ₀·1·1·1/(2π·1) = 2·10⁻⁷ Н/м.", "uk": "Перевірка: μ₀·1·1·1/(2π·1) = 2·10⁻⁷ Н/м.", "en": "Check: μ₀·1·1·1/(2π·1) = 2·10⁻⁷ N/m."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.electrodynamics.radiation_intensity",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "angles": {
+        "plain": {"ru": "Точечный источник излучает энергию во все стороны; на расстоянии r она распределена по сфере площади 4πr².", "uk": "Точкове джерело випромінює енергію в усі боки; на відстані r вона розподілена по сфері площею 4πr².", "en": "A point source radiates in all directions; at distance r the energy is spread over a sphere of area 4πr²."},
+        "why": {"ru": "Вся мощность P проходит через сферу 4πr², поэтому интенсивность S = P/(4πr²).", "uk": "Уся потужність P проходить крізь сферу 4πr², тому інтенсивність S = P/(4πr²).", "en": "All power P crosses a sphere 4πr², so the intensity is S = P/(4πr²)."},
+        "visual": {"ru": "Сфера радиуса r вокруг лампы: при удвоении r интенсивность падает вчетверо.", "uk": "Сфера радіуса r навколо лампи: при подвоєнні r інтенсивність падає вчетверо.", "en": "A sphere of radius r around a lamp: doubling r cuts the intensity fourfold."}
+      },
+      "title": {"ru": "Интенсивность излучения точечного источника", "uk": "Інтенсивність випромінювання точкового джерела", "en": "Radiation intensity of a point source"},
+      "short": {"ru": "Интенсивность: S = P/(4πr²).", "uk": "Інтенсивність: S = P/(4πr²).", "en": "Intensity: S = P/(4πr²)."},
+      "detailed": {
+        "what": {"ru": "Находим интенсивность на расстоянии: S = {P}/(4π·{r}²).", "uk": "Знаходимо інтенсивність на відстані: S = {P}/(4π·{r}²).", "en": "Find the intensity at distance: S = {P}/(4π·{r}²)."},
+        "why": {"ru": "Мощность распределена по поверхности сферы 4πr² равномерно.", "uk": "Потужність розподілена по поверхні сфери 4πr² рівномірно.", "en": "The power is spread uniformly over the sphere of area 4πr²."},
+        "formula": "S = P / (4 * pi * r ^ 2)",
+        "substitution": "{P}/(4π·{r}²) = {result_value}",
+        "result": {"ru": "Интенсивность равна {result_value}.", "uk": "Інтенсивність дорівнює {result_value}.", "en": "The intensity is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Закон обратных квадратов.", "uk": "Закон обернених квадратів.", "en": "The inverse-square law."},
+        "micro_steps": [
+          {"ru": "Площа сферы растёт как r².", "uk": "Площа сфери зростає як r².", "en": "The sphere's area grows as r²."},
+          {"ru": "Та же мощность делится на большую площадь — отсюда 1/r².", "uk": "Та сама потужність ділиться на більшу площу — звідси 1/r².", "en": "The same power is shared over a larger area — hence 1/r²."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

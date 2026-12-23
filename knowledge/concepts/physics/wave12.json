@@ -1,0 +1,204 @@
+{
+  "package_id": "physics.concepts.wave12",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "statistical_physics",
+  "source": "LUMEN physics concepts wave 15",
+  "concepts": [
+    {
+      "id": "physics.statistical_physics.maxwell_speeds",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Распределение Максвелла и характерные скорости",
+        "uk": "Розподіл Максвелла та характерні швидкості",
+        "en": "Maxwell distribution and characteristic speeds"
+      },
+      "definition": {
+        "ru": "Скорости молекул идеального газа распределены по Максвеллу. Три характерные скорости: наиболее вероятная v_p = √(2kT/m), средняя v = √(8kT/(πm)) и квадратичная v_кв = √(3kT/m); выполняется v_p < v < v_кв. Все они растут с температурой и убывают с массой молекулы.",
+        "uk": "Швидкості молекул ідеального газу розподілені за Максвеллом. Три характерні швидкості: найімовірніша v_p = √(2kT/m), середня v = √(8kT/(πm)) і квадратична v_кв = √(3kT/m); виконується v_p < v < v_кв. Усі вони зростають з температурою і спадають з масою молекули.",
+        "en": "The speeds of ideal gas molecules follow the Maxwell distribution. Three characteristic speeds: most probable v_p = √(2kT/m), mean v = √(8kT/(πm)) and rms v_rms = √(3kT/m); v_p < v < v_rms. All grow with temperature and fall with molecular mass."
+      },
+      "examples": [
+        {
+          "ru": "Кислород (m = 4,65·10⁻²⁶ кг) при 300 K: v_p ≈ 422 м/с, v ≈ 476 м/с, v_кв ≈ 517 м/с.",
+          "uk": "Кисень (m = 4,65·10⁻²⁶ кг) за 300 K: v_p ≈ 422 м/с, v ≈ 476 м/с, v_кв ≈ 517 м/с.",
+          "en": "Oxygen (m = 4.65·10⁻²⁶ kg) at 300 K: v_p ≈ 422 m/s, v ≈ 476 m/s, v_rms ≈ 517 m/s."
+        }
+      ],
+      "prerequisites": [
+        "physics.molecular_physics.rms_speed"
+      ],
+      "related": [
+        "physics.statistical_physics.boltzmann_distribution"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.most_probable_speed",
+        "physics.statistical_physics.mean_speed"
+      ]
+    },
+    {
+      "id": "physics.statistical_physics.boltzmann_distribution",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Распределение Больцмана",
+        "uk": "Розподіл Больцмана",
+        "en": "Boltzmann distribution"
+      },
+      "definition": {
+        "ru": "В состоянии теплового равновесия вероятность найти систему в состоянии с энергией E пропорциональна exp(−E/(kT)). Отсюда отношение заселённостей двух уровней ratio = exp(−ΔE/(kT)) и распределение концентрации молекул в поле тяжести n = n₀·exp(−mgh/(kT)).",
+        "uk": "У стані теплової рівноваги ймовірність знайти систему в стані з енергією E пропорційна exp(−E/(kT)). Звідси відношення заселеностей двох рівнів ratio = exp(−ΔE/(kT)) і розподіл концентрації молекул у полі тяжіння n = n₀·exp(−mgh/(kT)).",
+        "en": "In thermal equilibrium the probability of finding a system in a state of energy E is proportional to exp(−E/(kT)). Hence the population ratio of two levels ratio = exp(−ΔE/(kT)) and the concentration of molecules in gravity n = n₀·exp(−mgh/(kT))."
+      },
+      "examples": [
+        {
+          "ru": "Уровни с разностью 1 эВ при 300 K: ratio = exp(−1,602·10⁻¹⁹/(1,381·10⁻²³·300)) ≈ 1,59·10⁻¹⁷ — верхний уровень практически пуст.",
+          "uk": "Рівні з різницею 1 еВ за 300 K: ratio = exp(−1,602·10⁻¹⁹/(1,381·10⁻²³·300)) ≈ 1,59·10⁻¹⁷ — верхній рівень практично порожній.",
+          "en": "Levels 1 eV apart at 300 K: ratio = exp(−1.602·10⁻¹⁹/(1.381·10⁻²³·300)) ≈ 1.59·10⁻¹⁷ — the upper level is essentially empty."
+        }
+      ],
+      "prerequisites": [
+        "physics.molecular_physics.ideal_gas_pressure"
+      ],
+      "related": [
+        "physics.statistical_physics.barometric_formula",
+        "physics.statistical_physics.maxwell_speeds"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.boltzmann_ratio",
+        "physics.statistical_physics.barometric_concentration"
+      ]
+    },
+    {
+      "id": "physics.statistical_physics.barometric_formula",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Барометрическая формула",
+        "uk": "Барометрична формула",
+        "en": "Barometric formula"
+      },
+      "definition": {
+        "ru": "В изотермической атмосфере давление убывает с высотой по экспоненте: p = p₀·exp(−Mgh/(RT)). На каждые ~8 км высоты давление падает примерно вдвое.",
+        "uk": "В ізотермічній атмосфері тиск спадає з висотою за експонентою: p = p₀·exp(−Mgh/(RT)). На кожні ~8 км висоти тиск падає приблизно вдвічі.",
+        "en": "In an isothermal atmosphere pressure falls exponentially with altitude: p = p₀·exp(−Mgh/(RT)). Roughly every 8 km of altitude halves the pressure."
+      },
+      "examples": [
+        {
+          "ru": "Воздух (M = 0,029 кг/моль) при 290 K: на высоте 1000 м p ≈ 101325·exp(−0,029·9,8·1000/(8,314·290)) ≈ 90059 Па.",
+          "uk": "Повітря (M = 0,029 кг/моль) за 290 K: на висоті 1000 м p ≈ 101325·exp(−0,029·9,8·1000/(8,314·290)) ≈ 90059 Па.",
+          "en": "Air (M = 0.029 kg/mol) at 290 K: at 1000 m, p ≈ 101325·exp(−0.029·9.8·1000/(8.314·290)) ≈ 90059 Pa."
+        }
+      ],
+      "prerequisites": [
+        "physics.molecular_physics.ideal_gas_law",
+        "physics.statistical_physics.boltzmann_distribution"
+      ],
+      "related": [
+        "physics.fluids.hydrostatic_pressure"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.barometric_pressure"
+      ]
+    },
+    {
+      "id": "physics.statistical_physics.heat_capacities",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Теплоёмкости и степени свободы",
+        "uk": "Теплоємності та ступені вільності",
+        "en": "Heat capacities and degrees of freedom"
+      },
+      "definition": {
+        "ru": "По теореме равнораспределения на каждую степень свободы молекулы приходится ½kT. Отсюда внутренняя энергия U = i·ν·R·T/2, теплоёмкости C_V = iR/2, C_p = C_V + R (уравнение Майера) и показатель адиабаты γ = (i + 2)/i.",
+        "uk": "За теоремою рівнорозподілу на кожен ступінь вільності молекули припадає ½kT. Звідси внутрішня енергія U = i·ν·R·T/2, теплоємності C_V = iR/2, C_p = C_V + R (рівняння Майєра) і показник адіабати γ = (i + 2)/i.",
+        "en": "By equipartition each molecular degree of freedom holds ½kT. Hence internal energy U = i·ν·R·T/2, heat capacities C_V = iR/2, C_p = C_V + R (Mayer's relation) and adiabatic index γ = (i + 2)/i."
+      },
+      "examples": [
+        {
+          "ru": "Двухатомный газ (i = 5): C_V = 2,5R ≈ 20,8 Дж/(моль·К), C_p = 3,5R ≈ 29,1, γ = 7/5 = 1,4. Одноатомный (i = 3): γ = 5/3 ≈ 1,67.",
+          "uk": "Двоатомний газ (i = 5): C_V = 2,5R ≈ 20,8 Дж/(моль·К), C_p = 3,5R ≈ 29,1, γ = 7/5 = 1,4. Одноатомний (i = 3): γ = 5/3 ≈ 1,67.",
+          "en": "Diatomic gas (i = 5): C_V = 2.5R ≈ 20.8 J/(mol·K), C_p = 3.5R ≈ 29.1, γ = 7/5 = 1.4. Monatomic (i = 3): γ = 5/3 ≈ 1.67."
+        }
+      ],
+      "prerequisites": [
+        "physics.molecular_physics.internal_energy_ideal_gas"
+      ],
+      "related": [
+        "physics.thermodynamics.first_law_heat"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.internal_energy_degrees",
+        "physics.statistical_physics.molar_heat_capacity_cv",
+        "physics.statistical_physics.mayer_equation",
+        "physics.statistical_physics.adiabatic_index"
+      ]
+    },
+    {
+      "id": "physics.statistical_physics.mean_free_path",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Длина свободного пробега молекул",
+        "uk": "Довжина вільного пробігу молекул",
+        "en": "Mean free path of molecules"
+      },
+      "definition": {
+        "ru": "Среднее расстояние, которое молекула проходит между столкновениями: λ = 1/(√2·πd²·n) = kT/(√2·πd²·p). Множитель √2 учитывает движение всех молекул, d — эффективный диаметр молекулы.",
+        "uk": "Середня відстань, яку молекула проходить між зіткненнями: λ = 1/(√2·πd²·n) = kT/(√2·πd²·p). Множник √2 враховує рух усіх молекул, d — ефективний діаметр молекули.",
+        "en": "The average distance a molecule travels between collisions: λ = 1/(√2·πd²·n) = kT/(√2·πd²·p). The factor √2 accounts for the motion of all molecules, d is the effective molecular diameter."
+      },
+      "examples": [
+        {
+          "ru": "Воздух при 300 K и 101325 Па, d = 3,7·10⁻¹⁰ м: λ ≈ 6,7·10⁻⁸ м.",
+          "uk": "Повітря за 300 K і 101325 Па, d = 3,7·10⁻¹⁰ м: λ ≈ 6,7·10⁻⁸ м.",
+          "en": "Air at 300 K and 101325 Pa, d = 3.7·10⁻¹⁰ m: λ ≈ 6.7·10⁻⁸ m."
+        }
+      ],
+      "prerequisites": [
+        "physics.molecular_physics.ideal_gas_pressure"
+      ],
+      "related": [
+        "physics.molecular_physics.rms_speed"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.mean_free_path_pressure",
+        "physics.statistical_physics.mean_free_path_concentration"
+      ]
+    },
+    {
+      "id": "physics.statistical_physics.boltzmann_entropy",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "title": {
+        "ru": "Статистический смысл энтропии",
+        "uk": "Статистичний сенс ентропії",
+        "en": "Statistical meaning of entropy"
+      },
+      "definition": {
+        "ru": "Энтропия системы равна S = k·ln W, где W — число её доступных микросостояний. Логарифм появляется потому, что для независимых систем микросостояния перемножаются, а энтропии складываются.",
+        "uk": "Ентропія системи дорівнює S = k·ln W, де W — число її доступних мікростанів. Логарифм з'являється тому, що для незалежних систем мікростани перемножуються, а ентропії додаються.",
+        "en": "The entropy of a system is S = k·ln W, where W is the number of accessible microstates. The logarithm appears because for independent systems microstates multiply while entropies add."
+      },
+      "examples": [
+        {
+          "ru": "k = 1,381·10⁻²³ Дж/К, W = 2 → S = k·ln 2 ≈ 9,57·10⁻²⁴ Дж/К.",
+          "uk": "k = 1,381·10⁻²³ Дж/К, W = 2 → S = k·ln 2 ≈ 9,57·10⁻²⁴ Дж/К.",
+          "en": "k = 1.381·10⁻²³ J/K, W = 2 → S = k·ln 2 ≈ 9.57·10⁻²⁴ J/K."
+        }
+      ],
+      "prerequisites": [
+        "physics.thermodynamics.entropy_change"
+      ],
+      "related": [
+        "physics.statistical_physics.boltzmann_distribution"
+      ],
+      "rule_ids": [
+        "physics.statistical_physics.boltzmann_entropy"
+      ]
+    }
+  ]
+}

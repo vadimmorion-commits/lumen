@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "id": "phys.electrodyn.wire.1",
+      "description": "Поле прямого провода: μ₀ = 4π·10⁻⁷, I = 10 А, r = 0,05 м → 4·10⁻⁵ Тл",
+      "model": {"problem_id": "golden-phys-electrodyn-wire-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I", "value": 10, "unit": "A"}, {"symbol": "r", "value": "0.05", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "0.00004"}],
+      "required_rule_ids": ["physics.electrodynamics.straight_wire_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.wire.inverse_I",
+      "description": "Ток по индукции у провода: B = 4·10⁻⁵ Тл, μ₀ = 4π·10⁻⁷, r = 0,05 м → 10 А",
+      "model": {"problem_id": "golden-phys-electrodyn-wire-inverse-i", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "0.00004", "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "r", "value": "0.05", "unit": "m"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "10"}],
+      "required_rule_ids": ["physics.electrodynamics.straight_wire_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.loop.1",
+      "description": "Индукция в центре витка: μ₀ = 4π·10⁻⁷, I = 5 А, R = 0,1 м → π·10⁻⁵ Тл",
+      "model": {"problem_id": "golden-phys-electrodyn-loop-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I", "value": 5, "unit": "A"}, {"symbol": "R", "value": "0.1", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "0.00003141592653589793"}],
+      "required_rule_ids": ["physics.electrodynamics.loop_center_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.loop.inverse_R",
+      "description": "Радиус витка по индукции в центре: B = 10⁻⁵ Тл, I = 5 А, μ₀ = 4π·10⁻⁷ → 0,314 м",
+      "model": {"problem_id": "golden-phys-electrodyn-loop-inverse-r", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "B", "value": "1e-5", "unit": "T"}, {"symbol": "I", "value": 5, "unit": "A"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "R"}], "equations": [], "requested_outputs": ["R"]},
+      "expected_status": "verified", "expected_answers": [{"R": "0.3141592653589793"}],
+      "required_rule_ids": ["physics.electrodynamics.loop_center_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.solenoid.1",
+      "description": "Поле соленоида: μ₀ = 4π·10⁻⁷, N = 500, I = 2 А, L = 0,5 м → 2,51·10⁻³ Тл",
+      "model": {"problem_id": "golden-phys-electrodyn-solenoid-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "N", "value": 500}, {"symbol": "I", "value": 2, "unit": "A"}, {"symbol": "L", "value": "0.5", "unit": "m"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "0.0025132741228718345"}],
+      "required_rule_ids": ["physics.electrodynamics.solenoid_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.solenoid.inverse_I",
+      "description": "Ток соленоида по индукции: B = 0,01 Тл, μ₀ = 4π·10⁻⁷, N = 100, L = 0,2 м → 15,9 А",
+      "model": {"problem_id": "golden-phys-electrodyn-solenoid-inverse-i", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "B", "value": "0.01", "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "N", "value": 100}, {"symbol": "L", "value": "0.2", "unit": "m"}], "unknowns": [{"symbol": "I"}], "equations": [], "requested_outputs": ["I"]},
+      "expected_status": "verified", "expected_answers": [{"I": "15.915494309189533"}],
+      "required_rule_ids": ["physics.electrodynamics.solenoid_field"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.light_speed.1",
+      "description": "Скорость света из констант: μ₀ = 4π·10⁻⁷, ε₀ = 8,8541878128·10⁻¹² → ≈ 2,998·10⁸ м/с",
+      "model": {"problem_id": "golden-phys-electrodyn-c-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "eps0", "value": "8.8541878128e-12", "unit": "C/(V*m)"}], "unknowns": [{"symbol": "c"}], "equations": [], "requested_outputs": ["c"]},
+      "expected_status": "verified", "expected_answers": [{"c": "299792458.0816064"}],
+      "required_rule_ids": ["physics.electrodynamics.light_speed_relation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.light_speed.inverse_eps0",
+      "description": "Электрическая постоянная: c = 299792458 м/с, μ₀ = 4π·10⁻⁷ → 8,854·10⁻¹² Ф/м",
+      "model": {"problem_id": "golden-phys-electrodyn-c-inverse-eps", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "c", "value": 299792458, "unit": "m/s"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "eps0"}], "equations": [], "requested_outputs": ["eps0"]},
+      "expected_status": "verified", "expected_answers": [{"eps0": "8.854187817620389e-12"}],
+      "required_rule_ids": ["physics.electrodynamics.light_speed_relation"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.poynting.1",
+      "description": "Плотность потока энергии: E = 300 В/м, B = 10⁻⁶ Тл, μ₀ = 4π·10⁻⁷ → 238,7 Вт/м²",
+      "model": {"problem_id": "golden-phys-electrodyn-poynting-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "E", "value": 300, "unit": "V/m"}, {"symbol": "B", "value": "1e-6", "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified", "expected_answers": [{"S": "238.732414637843"}],
+      "required_rule_ids": ["physics.electrodynamics.poynting_magnitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.poynting.inverse_E",
+      "description": "Амплитуда E по потоку энергии: S = 1000 Вт/м², B = 10⁻⁵ Тл, μ₀ = 4π·10⁻⁷ → 125,7 В/м",
+      "model": {"problem_id": "golden-phys-electrodyn-poynting-inverse-e", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "S", "value": 1000, "unit": "W/m^2"}, {"symbol": "B", "value": "1e-5", "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "125.66370614359171"}],
+      "required_rule_ids": ["physics.electrodynamics.poynting_magnitude"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.poynting_power.1",
+      "description": "Мощность через площадку: S = 1000 Вт/м², A = 2 м² → 2000 Вт",
+      "model": {"problem_id": "golden-phys-electrodyn-poynting-power-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "S", "value": 1000, "unit": "W/m^2"}, {"symbol": "A", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified", "expected_answers": [{"P": "2000"}],
+      "required_rule_ids": ["physics.electrodynamics.poynting_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.poynting_power.inverse_S",
+      "description": "Плотность потока по мощности: P = 500 Вт, A = 2 м² → 250 Вт/м²",
+      "model": {"problem_id": "golden-phys-electrodyn-poynting-power-inverse-s", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 500, "unit": "W"}, {"symbol": "A", "value": 2, "unit": "m^2"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified", "expected_answers": [{"S": "250"}],
+      "required_rule_ids": ["physics.electrodynamics.poynting_power"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.e_energy.1",
+      "description": "Плотность энергии электрического поля: ε₀ = 8,8541878128·10⁻¹², E = 10⁶ В/м → 4,427 Дж/м³",
+      "model": {"problem_id": "golden-phys-electrodyn-e-energy-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "eps0", "value": "8.8541878128e-12", "unit": "C/(V*m)"}, {"symbol": "E", "value": 1000000, "unit": "V/m"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "4.4270939064"}],
+      "required_rule_ids": ["physics.electrodynamics.electric_energy_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.e_energy.inverse_E",
+      "description": "Поле по плотности энергии: w = 4,4270939064 Дж/м³, ε₀ = 8,8541878128·10⁻¹² → 10⁶ В/м",
+      "model": {"problem_id": "golden-phys-electrodyn-e-energy-inverse-e", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "w", "value": "4.4270939064", "unit": "J/m^3"}, {"symbol": "eps0", "value": "8.8541878128e-12", "unit": "C/(V*m)"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "1000000"}],
+      "required_rule_ids": ["physics.electrodynamics.electric_energy_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.b_energy.1",
+      "description": "Плотность энергии магнитного поля: B = 1 Тл, μ₀ = 4π·10⁻⁷ → 3,98·10⁵ Дж/м³",
+      "model": {"problem_id": "golden-phys-electrodyn-b-energy-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "B", "value": 1, "unit": "T"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "w"}], "equations": [], "requested_outputs": ["w"]},
+      "expected_status": "verified", "expected_answers": [{"w": "397887.35772973835"}],
+      "required_rule_ids": ["physics.electrodynamics.magnetic_energy_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.b_energy.inverse_B",
+      "description": "Индукция по плотности энергии: w = 10⁵ Дж/м³, μ₀ = 4π·10⁻⁷ → 0,501 Тл",
+      "model": {"problem_id": "golden-phys-electrodyn-b-energy-inverse-b", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "w", "value": 100000, "unit": "J/m^3"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "0.5013256549262001"}],
+      "required_rule_ids": ["physics.electrodynamics.magnetic_energy_density"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.em_wave.1",
+      "description": "Связь E и B в электромагнитной волне: c = 3·10⁸ м/с, B = 10⁻⁶ Тл → 300 В/м",
+      "model": {"problem_id": "golden-phys-electrodyn-em-wave-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "c", "value": 300000000, "unit": "m/s"}, {"symbol": "B", "value": "1e-6", "unit": "T"}], "unknowns": [{"symbol": "E"}], "equations": [], "requested_outputs": ["E"]},
+      "expected_status": "verified", "expected_answers": [{"E": "300"}],
+      "required_rule_ids": ["physics.electrodynamics.em_wave_e_from_b"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.em_wave.inverse_B",
+      "description": "Индукция волны по E: E = 300 В/м, c = 3·10⁸ м/с → 10⁻⁶ Тл",
+      "model": {"problem_id": "golden-phys-electrodyn-em-wave-inverse-b", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "E", "value": 300, "unit": "V/m"}, {"symbol": "c", "value": 300000000, "unit": "m/s"}], "unknowns": [{"symbol": "B"}], "equations": [], "requested_outputs": ["B"]},
+      "expected_status": "verified", "expected_answers": [{"B": "1e-6"}],
+      "required_rule_ids": ["physics.electrodynamics.em_wave_e_from_b"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.wires.1",
+      "description": "Взаимодействие параллельных токов: μ₀ = 4π·10⁻⁷, I₁ = I₂ = 10 А, l = 1 м, d = 0,01 м → 2·10⁻³ Н",
+      "model": {"problem_id": "golden-phys-electrodyn-wires-1", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I1", "value": 10, "unit": "A"}, {"symbol": "I2", "value": 10, "unit": "A"}, {"symbol": "l", "value": 1, "unit": "m"}, {"symbol": "d", "value": "0.01", "unit": "m"}], "unknowns": [{"symbol": "F"}], "equations": [], "requested_outputs": ["F"]},
+      "expected_status": "verified", "expected_answers": [{"F": "0.002"}],
+      "required_rule_ids": ["physics.electrodynamics.parallel_wires_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.wires.inverse_d",
+      "description": "Расстояние по силе взаимодействия: F = 2·10⁻³ Н, I₁ = I₂ = 10 А, l = 1 м → 0,01 м",
+      "model": {"problem_id": "golden-phys-electrodyn-wires-inverse-d", "domain": "physics", "topic": "electrodynamics", "level": "university", "language": "ru", "knowns": [{"symbol": "F", "value": "0.002", "unit": "N"}, {"symbol": "mu0", "value": "1.2566370614359173e-6", "unit": "N/A^2"}, {"symbol": "I1", "value": 10, "unit": "A"}, {"symbol": "I2", "value": 10, "unit": "A"}, {"symbol": "l", "value": 1, "unit": "m"}], "unknowns": [{"symbol": "d"}], "equations": [], "requested_outputs": ["d"]},
+      "expected_status": "verified", "expected_answers": [{"d": "0.01"}],
+      "required_rule_ids": ["physics.electrodynamics.parallel_wires_force"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.radiation.1",
+      "description": "Интенсивность излучения точечного источника: P = 100 Вт, r = 2 м → 1,99 Вт/м²",
+      "model": {"problem_id": "golden-phys-electrodyn-radiation-1", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "P", "value": 100, "unit": "W"}, {"symbol": "r", "value": 2, "unit": "m"}], "unknowns": [{"symbol": "S"}], "equations": [], "requested_outputs": ["S"]},
+      "expected_status": "verified", "expected_answers": [{"S": "1.9894367886486917"}],
+      "required_rule_ids": ["physics.electrodynamics.radiation_intensity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    },
+    {
+      "id": "phys.electrodyn.radiation.inverse_P",
+      "description": "Мощность источника по интенсивности: S = 2 Вт/м², r = 1 м → 25,13 Вт",
+      "model": {"problem_id": "golden-phys-electrodyn-radiation-inverse-p", "domain": "physics", "topic": "electrodynamics", "level": "school", "language": "ru", "knowns": [{"symbol": "S", "value": 2, "unit": "W/m^2"}, {"symbol": "r", "value": 1, "unit": "m"}], "unknowns": [{"symbol": "P"}], "equations": [], "requested_outputs": ["P"]},
+      "expected_status": "verified", "expected_answers": [{"P": "25.132741228718345"}],
+      "required_rule_ids": ["physics.electrodynamics.radiation_intensity"], "expected_min_steps": 1, "expected_max_steps": 1, "required_levels": ["A", "B", "C", "D"]
+    }
+  ]
+}

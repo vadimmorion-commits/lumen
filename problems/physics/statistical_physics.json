@@ -1,0 +1,425 @@
+{
+  "package_id": "physics.statistical_physics.problems",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "statistical_physics",
+  "source": "LUMEN physics problem corpus, wave 15",
+  "license": "CC-BY-4.0",
+  "problems": [
+    {
+      "id": "problem.phys.statphys.most_probable.1",
+      "title": {
+        "ru": "Наиболее вероятная скорость молекул кислорода",
+        "uk": "Найімовірніша швидкість молекул кисню",
+        "en": "Most probable speed of oxygen molecules"
+      },
+      "statement": {
+        "ru": "Какова наиболее вероятная скорость молекул кислорода (m = 4,65·10⁻²⁶ кг) при температуре 300 K? k = 1,381·10⁻²³ Дж/К.",
+        "uk": "Якою є найімовірніша швидкість молекул кисню (m = 4,65·10⁻²⁶ кг) за температури 300 K? k = 1,381·10⁻²³ Дж/К.",
+        "en": "What is the most probable speed of oxygen molecules (m = 4.65·10⁻²⁶ kg) at 300 K? k = 1.381·10⁻²³ J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-vp-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v_p"}],
+        "equations": [],
+        "requested_outputs": ["v_p"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 200, "max": 400, "step": 10}
+      ],
+      "expected_answer": {"v_p": "422.07612828080687"},
+      "difficulty": 2,
+      "tags": ["statistical_physics", "maxwell"]
+    },
+    {
+      "id": "problem.phys.statphys.mean_speed.1",
+      "title": {
+        "ru": "Средняя скорость молекул кислорода",
+        "uk": "Середня швидкість молекул кисню",
+        "en": "Mean speed of oxygen molecules"
+      },
+      "statement": {
+        "ru": "Найдите среднюю скорость молекул кислорода (m = 4,65·10⁻²⁶ кг) при 300 K. k = 1,381·10⁻²³ Дж/К.",
+        "uk": "Знайдіть середню швидкість молекул кисню (m = 4,65·10⁻²⁶ кг) за 300 K. k = 1,381·10⁻²³ Дж/К.",
+        "en": "Find the mean speed of oxygen molecules (m = 4.65·10⁻²⁶ kg) at 300 K. k = 1.381·10⁻²³ J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-mean-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"}
+        ],
+        "unknowns": [{"symbol": "v"}],
+        "equations": [],
+        "requested_outputs": ["v"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 200, "max": 400, "step": 10}
+      ],
+      "expected_answer": {"v": "476.2619100803956"},
+      "difficulty": 2,
+      "tags": ["statistical_physics", "maxwell"]
+    },
+    {
+      "id": "problem.phys.statphys.boltzmann_ratio.1",
+      "title": {
+        "ru": "Отношение заселённостей уровней",
+        "uk": "Відношення заселеностей рівнів",
+        "en": "Level population ratio"
+      },
+      "statement": {
+        "ru": "Два уровня атома различаются по энергии на 1 эВ (1,602·10⁻¹⁹ Дж). Во сколько раз верхний уровень заселён меньше нижнего при 300 K? k = 1,381·10⁻²³ Дж/К.",
+        "uk": "Два рівні атома відрізняються за енергією на 1 еВ (1,602·10⁻¹⁹ Дж). У скільки разів верхній рівень заселений менше за нижній за 300 K? k = 1,381·10⁻²³ Дж/К.",
+        "en": "Two atomic levels differ in energy by 1 eV (1.602·10⁻¹⁹ J). How many times less populated is the upper level than the lower at 300 K? k = 1.381·10⁻²³ J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-boltzmann-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "dE", "value": "1.602176634e-19", "unit": "J"},
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "ratio"}],
+        "equations": [],
+        "requested_outputs": ["ratio"]
+      },
+      "parameters": [
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 200, "max": 500, "step": 10},
+        {"symbol": "dE", "label": {"ru": "Разность энергий, Дж", "uk": "Різниця енергій, Дж", "en": "Energy gap, J"}, "min": "1.602176634e-19", "max": "3.204353268e-19", "step": "1.602176634e-19"}
+      ],
+      "expected_answer": {"ratio": "1.5875937562011973e-17"},
+      "difficulty": 2,
+      "tags": ["statistical_physics", "boltzmann"]
+    },
+    {
+      "id": "problem.phys.statphys.barometric_pressure.1",
+      "title": {
+        "ru": "Давление воздуха на высоте",
+        "uk": "Тиск повітря на висоті",
+        "en": "Air pressure at altitude"
+      },
+      "statement": {
+        "ru": "Каково давление воздуха на высоте 1000 м, если у поверхности Земли оно 101325 Па? Температура постоянна и равна 290 K, молярная масса воздуха 0,029 кг/моль, R = 8,314 Дж/(моль·К), g = 9,8 м/с².",
+        "uk": "Яким є тиск повітря на висоті 1000 м, якщо біля поверхні Землі він 101325 Па? Температура стала й дорівнює 290 K, молярна маса повітря 0,029 кг/моль, R = 8,314 Дж/(моль·К), g = 9,8 м/с².",
+        "en": "What is the air pressure at 1000 m if it is 101325 Pa at the surface? Temperature is constant at 290 K, air molar mass 0.029 kg/mol, R = 8.314 J/(mol·K), g = 9.8 m/s²."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-barometric-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "p0", "value": 101325, "unit": "Pa"},
+          {"symbol": "M", "value": 0.029, "unit": "kg/mol"},
+          {"symbol": "g", "value": 9.8, "unit": "m/s^2"},
+          {"symbol": "h", "value": 1000, "unit": "m"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 290, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "p"}],
+        "equations": [],
+        "requested_outputs": ["p"]
+      },
+      "parameters": [
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Altitude, m"}, "min": 100, "max": 2000, "step": 100},
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 250, "max": 320, "step": 10}
+      ],
+      "expected_answer": {"p": "90058.52223548821"},
+      "difficulty": 3,
+      "tags": ["statistical_physics", "barometric"]
+    },
+    {
+      "id": "problem.phys.statphys.barometric_concentration.1",
+      "title": {
+        "ru": "Концентрация молекул на высоте",
+        "uk": "Концентрація молекул на висоті",
+        "en": "Molecular concentration at altitude"
+      },
+      "statement": {
+        "ru": "У поверхности концентрация молекул кислорода (m = 4,65·10⁻²⁶ кг) равна 2,5·10²⁵ м⁻³. Какой она станет на высоте 1000 м при 290 K? k = 1,381·10⁻²³ Дж/К, g = 9,8 м/с².",
+        "uk": "Біля поверхні концентрація молекул кисню (m = 4,65·10⁻²⁶ кг) дорівнює 2,5·10²⁵ м⁻³. Якою вона стане на висоті 1000 м за 290 K? k = 1,381·10⁻²³ Дж/К, g = 9,8 м/с².",
+        "en": "At the surface the oxygen concentration (m = 4.65·10⁻²⁶ kg) is 2.5·10²⁵ m⁻³. What is it at 1000 m at 290 K? k = 1.381·10⁻²³ J/K, g = 9.8 m/s²."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-boltzmann-height-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "n0", "value": "2.5e25", "unit": "1/m^3"},
+          {"symbol": "m", "value": "4.65e-26", "unit": "kg"},
+          {"symbol": "g", "value": 9.8, "unit": "m/s^2"},
+          {"symbol": "h", "value": 1000, "unit": "m"},
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 290, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "n"}],
+        "equations": [],
+        "requested_outputs": ["n"]
+      },
+      "parameters": [
+        {"symbol": "h", "label": {"ru": "Высота, м", "uk": "Висота, м", "en": "Altitude, m"}, "min": 100, "max": 2000, "step": 100}
+      ],
+      "expected_answer": {"n": "2.2310586231516172e+25"},
+      "difficulty": 3,
+      "tags": ["statistical_physics", "boltzmann"]
+    },
+    {
+      "id": "problem.phys.statphys.internal_energy.1",
+      "title": {
+        "ru": "Внутренняя энергия идеального газа",
+        "uk": "Внутрішня енергія ідеального газу",
+        "en": "Internal energy of an ideal gas"
+      },
+      "statement": {
+        "ru": "Найдите внутреннюю энергию 2 моль двухатомного газа (i = 5 степеней свободы) при 300 K. R = 8,314 Дж/(моль·К).",
+        "uk": "Знайдіть внутрішню енергію 2 моль двоатомного газу (i = 5 ступенів вільності) за 300 K. R = 8,314 Дж/(моль·К).",
+        "en": "Find the internal energy of 2 moles of a diatomic gas (i = 5 degrees of freedom) at 300 K. R = 8.314 J/(mol·K)."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-U-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 5},
+          {"symbol": "nu", "value": 2, "unit": "mol"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"},
+          {"symbol": "T", "value": 300, "unit": "K"}
+        ],
+        "unknowns": [{"symbol": "U"}],
+        "equations": [],
+        "requested_outputs": ["U"]
+      },
+      "parameters": [
+        {"symbol": "i", "label": {"ru": "Число степеней свободы", "uk": "Число ступенів вільності", "en": "Degrees of freedom"}, "min": 3, "max": 6, "step": 1},
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 200, "max": 400, "step": 10}
+      ],
+      "expected_answer": {"U": "12471"},
+      "difficulty": 2,
+      "tags": ["statistical_physics", "internal_energy"]
+    },
+    {
+      "id": "problem.phys.statphys.molar_heat_capacity_cv.1",
+      "title": {
+        "ru": "Молярная теплоёмкость C_V двухатомного газа",
+        "uk": "Молярна теплоємність C_V двоатомного газу",
+        "en": "Molar heat capacity C_V of a diatomic gas"
+      },
+      "statement": {
+        "ru": "Найдите молярную теплоёмкость двухатомного идеального газа (i = 5) при постоянном объёме. R = 8,314 Дж/(моль·К).",
+        "uk": "Знайдіть молярну теплоємність двоатомного ідеального газу (i = 5) при сталому об'ємі. R = 8,314 Дж/(моль·К).",
+        "en": "Find the constant-volume molar heat capacity of a diatomic ideal gas (i = 5). R = 8.314 J/(mol·K)."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-Cv-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 5},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "C_V"}],
+        "equations": [],
+        "requested_outputs": ["C_V"]
+      },
+      "parameters": [
+        {"symbol": "i", "label": {"ru": "Число степеней свободы", "uk": "Число ступенів вільності", "en": "Degrees of freedom"}, "min": 3, "max": 6, "step": 1}
+      ],
+      "expected_answer": {"C_V": "20.785"},
+      "difficulty": 1,
+      "tags": ["statistical_physics", "heat_capacity"]
+    },
+    {
+      "id": "problem.phys.statphys.mayer.1",
+      "title": {
+        "ru": "Уравнение Майера",
+        "uk": "Рівняння Майєра",
+        "en": "Mayer's relation"
+      },
+      "statement": {
+        "ru": "Молярная теплоёмкость газа при постоянном объёме C_V = 20,785 Дж/(моль·К). Найдите C_p при постоянном давлении. R = 8,314 Дж/(моль·К).",
+        "uk": "Молярна теплоємність газу при сталому об'ємі C_V = 20,785 Дж/(моль·К). Знайдіть C_p при сталому тиску. R = 8,314 Дж/(моль·К).",
+        "en": "A gas has constant-volume molar heat capacity C_V = 20.785 J/(mol·K). Find C_p at constant pressure. R = 8.314 J/(mol·K)."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-mayer-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "C_V", "value": 20.785, "unit": "J/(mol*K)"},
+          {"symbol": "R", "value": 8.314, "unit": "J/(mol*K)"}
+        ],
+        "unknowns": [{"symbol": "C_p"}],
+        "equations": [],
+        "requested_outputs": ["C_p"]
+      },
+      "parameters": [
+        {"symbol": "C_V", "label": {"ru": "Теплоёмкость C_V, Дж/(моль·К)", "uk": "Теплоємність C_V, Дж/(моль·К)", "en": "Heat capacity C_V, J/(mol·K)"}, "min": 12.471, "max": 29.099, "step": 1}
+      ],
+      "expected_answer": {"C_p": "29.099"},
+      "difficulty": 1,
+      "tags": ["statistical_physics", "heat_capacity"]
+    },
+    {
+      "id": "problem.phys.statphys.adiabatic_index.1",
+      "title": {
+        "ru": "Показатель адиабаты одноатомного газа",
+        "uk": "Показник адіабати одноатомного газу",
+        "en": "Adiabatic index of a monatomic gas"
+      },
+      "statement": {
+        "ru": "Найдите показатель адиабаты γ идеального одноатомного газа (i = 3 степени свободы).",
+        "uk": "Знайдіть показник адіабати γ ідеального одноатомного газу (i = 3 ступені вільності).",
+        "en": "Find the adiabatic index γ of a monatomic ideal gas (i = 3 degrees of freedom)."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-gamma-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "school",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "i", "value": 3}
+        ],
+        "unknowns": [{"symbol": "gamma"}],
+        "equations": [],
+        "requested_outputs": ["gamma"]
+      },
+      "parameters": [
+        {"symbol": "i", "label": {"ru": "Число степеней свободы", "uk": "Число ступенів вільності", "en": "Degrees of freedom"}, "min": 3, "max": 6, "step": 1}
+      ],
+      "expected_answer": {"gamma": "1.6666666666666667"},
+      "difficulty": 1,
+      "tags": ["statistical_physics", "adiabatic"]
+    },
+    {
+      "id": "problem.phys.statphys.mean_free_path_p.1",
+      "title": {
+        "ru": "Длина свободного пробега молекул воздуха",
+        "uk": "Довжина вільного пробігу молекул повітря",
+        "en": "Mean free path of air molecules"
+      },
+      "statement": {
+        "ru": "Оцените среднюю длину свободного пробега молекул воздуха при 300 K и давлении 101325 Па. Эффективный диаметр молекулы d = 3,7·10⁻¹⁰ м, k = 1,381·10⁻²³ Дж/К.",
+        "uk": "Оцініть середню довжину вільного пробігу молекул повітря за 300 K і тиску 101325 Па. Ефективний діаметр молекули d = 3,7·10⁻¹⁰ м, k = 1,381·10⁻²³ Дж/К.",
+        "en": "Estimate the mean free path of air molecules at 300 K and 101325 Pa. Effective molecular diameter d = 3.7·10⁻¹⁰ m, k = 1.381·10⁻²³ J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-mfp-p-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "T", "value": 300, "unit": "K"},
+          {"symbol": "d", "value": "3.7e-10", "unit": "m"},
+          {"symbol": "p", "value": 101325, "unit": "Pa"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        {"symbol": "p", "label": {"ru": "Давление, Па", "uk": "Тиск, Па", "en": "Pressure, Pa"}, "min": 10132.5, "max": 101325, "step": 10132.5},
+        {"symbol": "T", "label": {"ru": "Температура, K", "uk": "Температура, K", "en": "Temperature, K"}, "min": 250, "max": 350, "step": 10}
+      ],
+      "expected_answer": {"lambda": "6.720778870538731e-8"},
+      "difficulty": 3,
+      "tags": ["statistical_physics", "mean_free_path"]
+    },
+    {
+      "id": "problem.phys.statphys.mean_free_path_n.1",
+      "title": {
+        "ru": "Длина свободного пробега при заданной концентрации",
+        "uk": "Довжина вільного пробігу за заданої концентрації",
+        "en": "Mean free path at a given concentration"
+      },
+      "statement": {
+        "ru": "Концентрация молекул газа 2,5·10²⁵ м⁻³, эффективный диаметр d = 3,7·10⁻¹⁰ м. Найдите среднюю длину свободного пробега.",
+        "uk": "Концентрація молекул газу 2,5·10²⁵ м⁻³, ефективний діаметр d = 3,7·10⁻¹⁰ м. Знайдіть середню довжину вільного пробігу.",
+        "en": "A gas has concentration 2.5·10²⁵ m⁻³ and effective diameter d = 3.7·10⁻¹⁰ m. Find the mean free path."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-mfp-n-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "d", "value": "3.7e-10", "unit": "m"},
+          {"symbol": "n", "value": "2.5e25", "unit": "1/m^3"}
+        ],
+        "unknowns": [{"symbol": "lambda"}],
+        "equations": [],
+        "requested_outputs": ["lambda"]
+      },
+      "parameters": [
+        {"symbol": "n", "label": {"ru": "Концентрация, м⁻³", "uk": "Концентрація, м⁻³", "en": "Concentration, m⁻³"}, "min": "1e25", "max": "5e25", "step": "1e25"}
+      ],
+      "expected_answer": {"lambda": "6.576452272878787e-8"},
+      "difficulty": 3,
+      "tags": ["statistical_physics", "mean_free_path"]
+    },
+    {
+      "id": "problem.phys.statphys.boltzmann_entropy.1",
+      "title": {
+        "ru": "Энтропия Больцмана",
+        "uk": "Ентропія Больцмана",
+        "en": "Boltzmann entropy"
+      },
+      "statement": {
+        "ru": "Система может находиться в W = 2 равновероятных микросостояниях. Найдите её энтропию. k = 1,381·10⁻²³ Дж/К.",
+        "uk": "Система може перебувати в W = 2 рівноймовірних мікростанах. Знайдіть її ентропію. k = 1,381·10⁻²³ Дж/К.",
+        "en": "A system can be in W = 2 equally likely microstates. Find its entropy. k = 1.381·10⁻²³ J/K."
+      },
+      "model": {
+        "problem_id": "problem-phys-statphys-entropy-1",
+        "domain": "physics",
+        "topic": "statistical_physics",
+        "level": "university",
+        "language": "ru",
+        "knowns": [
+          {"symbol": "k", "value": "1.380649e-23", "unit": "J/K"},
+          {"symbol": "W", "value": 2}
+        ],
+        "unknowns": [{"symbol": "S"}],
+        "equations": [],
+        "requested_outputs": ["S"]
+      },
+      "parameters": [
+        {"symbol": "W", "label": {"ru": "Число микросостояний", "uk": "Число мікростанів", "en": "Number of microstates"}, "min": 2, "max": 10, "step": 1}
+      ],
+      "expected_answer": {"S": "9.569929616929079e-24"},
+      "difficulty": 2,
+      "tags": ["statistical_physics", "entropy"]
+    }
+  ]
+}

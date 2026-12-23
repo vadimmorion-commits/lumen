@@ -1,0 +1,99 @@
+{
+  "package_id": "physics.concepts.wave13",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrodynamics",
+  "source": "LUMEN physics concepts wave 15",
+  "concepts": [
+    {
+      "id": "physics.electrodynamics.fields_of_currents",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "title": {"ru": "Магнитное поле токов: провод, виток, соленоид", "uk": "Магнітне поле струмів: провід, виток, соленоїд", "en": "Magnetic field of currents: wire, loop, solenoid"},
+      "definition": {
+        "ru": "Прямой длинный провод создаёт на расстоянии r поле B = μ₀I/(2πr). В центре кругового витка радиуса R поле B = μ₀I/(2R). Внутри длинного соленоида с N витками на длине L поле однородно: B = μ₀NI/L. Во всех случаях поле пропорционально току и μ₀.",
+        "uk": "Довгий прямий провід створює на відстані r поле B = μ₀I/(2πr). У центрі кругового витка радіуса R поле B = μ₀I/(2R). Усередині довгого соленоїда з N витками на довжині L поле однорідне: B = μ₀NI/L. У всіх випадках поле пропорційне струму та μ₀.",
+        "en": "A long straight wire creates B = μ₀I/(2πr) at distance r. At the centre of a circular loop of radius R, B = μ₀I/(2R). Inside a long solenoid with N turns over length L the field is uniform: B = μ₀NI/L. In every case the field is proportional to current and μ₀."
+      },
+      "examples": [
+        {"ru": "Провод с током 10 А на расстоянии 5 см: B = 4·10⁻⁵ Тл.", "uk": "Провід зі струмом 10 А на відстані 5 см: B = 4·10⁻⁵ Тл.", "en": "A wire with 10 A at 5 cm: B = 4·10⁻⁵ T."},
+        {"ru": "Виток R = 10 см с током 5 А: B в центре ≈ 3,14·10⁻⁵ Тл.", "uk": "Виток R = 10 см зі струмом 5 А: B у центрі ≈ 3,14·10⁻⁵ Тл.", "en": "A loop R = 10 cm with 5 A: B at the centre ≈ 3.14·10⁻⁵ T."}
+      ],
+      "prerequisites": ["physics.magnetism.ampere_force"],
+      "related": ["physics.magnetism.magnetic_flux", "physics.magnetism.induction_emf"],
+      "rule_ids": ["physics.electrodynamics.straight_wire_field", "physics.electrodynamics.loop_center_field", "physics.electrodynamics.solenoid_field"]
+    },
+    {
+      "id": "physics.electrodynamics.parallel_currents",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "title": {"ru": "Взаимодействие параллельных токов", "uk": "Взаємодія паралельних струмів", "en": "Interaction of parallel currents"},
+      "definition": {
+        "ru": "Параллельные провода с токами I₁ и I₂ притягиваются (токи в одну сторону) или отталкиваются (токи противоположны) с силой F = μ₀I₁I₂l/(2πd), где l — длина участка, d — расстояние. Именно на этом эффекте основано определение ампера.",
+        "uk": "Паралельні проводи зі струмами I₁ та I₂ притягаються (струми в один бік) або відштовхуються (струми протилежні) із силою F = μ₀I₁I₂l/(2πd), де l — довжина ділянки, d — відстань. Саме на цьому ефекті ґрунтується визначення ампера.",
+        "en": "Parallel wires with currents I₁ and I₂ attract (same direction) or repel (opposite) with force F = μ₀I₁I₂l/(2πd), where l is the length and d the distance. The definition of the ampere is based on this effect."
+      },
+      "examples": [
+        {"ru": "Два провода по 1 м с токами 10 А на расстоянии 1 см: F = 2·10⁻³ Н.", "uk": "Два проводи по 1 м зі струмами 10 А на відстані 1 см: F = 2·10⁻³ Н.", "en": "Two 1 m wires with 10 A at 1 cm: F = 2·10⁻³ N."}
+      ],
+      "prerequisites": ["physics.magnetism.ampere_force"],
+      "related": ["physics.magnetism.lorentz_force"],
+      "rule_ids": ["physics.electrodynamics.parallel_wires_force"]
+    },
+    {
+      "id": "physics.electrodynamics.em_wave",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "title": {"ru": "Электромагнитная волна и скорость света", "uk": "Електромагнітна хвиля та швидкість світла", "en": "Electromagnetic wave and the speed of light"},
+      "definition": {
+        "ru": "Переменные электрическое и магнитное поля распространяются в вакууме как волна со скоростью c = 1/√(ε₀μ₀) ≈ 3·10⁸ м/с. В бегущей волне векторы E и B перпендикулярны друг другу и направлению распространения, а их амплитуды связаны: E = cB.",
+        "uk": "Змінні електричне та магнітне поля поширюються у вакуумі як хвиля зі швидкістю c = 1/√(ε₀μ₀) ≈ 3·10⁸ м/с. У біжучій хвилі вектори E і B перпендикулярні один одному та напрямку поширення, а їх амплітуди пов'язані: E = cB.",
+        "en": "Oscillating electric and magnetic fields propagate in vacuum as a wave with speed c = 1/√(ε₀μ₀) ≈ 3·10⁸ m/s. In a travelling wave E and B are perpendicular to each other and to the direction of propagation, with amplitudes related by E = cB."
+      },
+      "examples": [
+        {"ru": "Из ε₀ = 8,854·10⁻¹² Ф/м и μ₀ = 4π·10⁻⁷ Н/А² получается c ≈ 2,998·10⁸ м/с.", "uk": "З ε₀ = 8,854·10⁻¹² Ф/м і μ₀ = 4π·10⁻⁷ Н/А² виходить c ≈ 2,998·10⁸ м/с.", "en": "From ε₀ = 8.854·10⁻¹² F/m and μ₀ = 4π·10⁻⁷ N/A² we get c ≈ 2.998·10⁸ m/s."},
+        {"ru": "При B = 10⁻⁶ Тл напряжённость поля волны E = 300 В/м.", "uk": "При B = 10⁻⁶ Тл напруженість поля хвилі E = 300 В/м.", "en": "With B = 10⁻⁶ T the wave field is E = 300 V/m."}
+      ],
+      "prerequisites": ["physics.magnetism.induction_emf"],
+      "related": ["physics.waves.wavelength_period", "physics.optics.waves"],
+      "rule_ids": ["physics.electrodynamics.light_speed_relation", "physics.electrodynamics.em_wave_e_from_b"]
+    },
+    {
+      "id": "physics.electrodynamics.poynting_flux",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "title": {"ru": "Вектор Пойнтинга и перенос энергии волной", "uk": "Вектор Пойнтінга та перенесення енергії хвилею", "en": "Poynting vector and energy transport by a wave"},
+      "definition": {
+        "ru": "Плотность потока энергии электромагнитного поля (модуль вектора Пойнтинга) S = EB/μ₀; через площадку A перпендикулярно потоку проходит мощность P = SA. Точечный источник мощности P создаёт на расстоянии r интенсивность S = P/(4πr²) — энергия распределяется по сфере площади 4πr².",
+        "uk": "Густина потоку енергії електромагнітного поля (модуль вектора Пойнтінга) S = EB/μ₀; через площадку A перпендикулярно потоку проходить потужність P = SA. Точкове джерело потужності P створює на відстані r інтенсивність S = P/(4πr²) — енергія розподіляється по сфері площею 4πr².",
+        "en": "The energy flux density of an electromagnetic field (magnitude of the Poynting vector) is S = EB/μ₀; the power through an area A perpendicular to the flow is P = SA. A point source of power P gives intensity S = P/(4πr²) at distance r, since the energy is spread over a sphere of area 4πr²."
+      },
+      "examples": [
+        {"ru": "E = 300 В/м, B = 10⁻⁶ Тл: S ≈ 238,7 Вт/м².", "uk": "E = 300 В/м, B = 10⁻⁶ Тл: S ≈ 238,7 Вт/м².", "en": "E = 300 V/m, B = 10⁻⁶ T: S ≈ 238.7 W/m²."},
+        {"ru": "Лампа 100 Вт на расстоянии 2 м: S ≈ 1,99 Вт/м².", "uk": "Лампа 100 Вт на відстані 2 м: S ≈ 1,99 Вт/м².", "en": "A 100 W lamp at 2 m: S ≈ 1.99 W/m²."}
+      ],
+      "prerequisites": ["physics.electrodynamics.em_wave"],
+      "related": ["physics.waves.intensity"],
+      "rule_ids": ["physics.electrodynamics.poynting_magnitude", "physics.electrodynamics.poynting_power", "physics.electrodynamics.radiation_intensity"]
+    },
+    {
+      "id": "physics.electrodynamics.field_energy_density",
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "title": {"ru": "Плотность энергии электрического и магнитного полей", "uk": "Густина енергії електричного та магнітного полів", "en": "Energy density of electric and magnetic fields"},
+      "definition": {
+        "ru": "Энергия поля распределена в пространстве с плотностью w. Для электрического поля w = ε₀E²/2, для магнитного w = B²/(2μ₀). В электромагнитной волне средние плотности энергии электрического и магнитного полей равны.",
+        "uk": "Енергія поля розподілена в просторі з густиною w. Для електричного поля w = ε₀E²/2, для магнітного w = B²/(2μ₀). В електромагнітній хвилі середні густини енергії електричного та магнітного полів рівні.",
+        "en": "Field energy is distributed in space with density w. For the electric field w = ε₀E²/2, for the magnetic field w = B²/(2μ₀). In an electromagnetic wave the average energy densities of the electric and magnetic fields are equal."
+      },
+      "examples": [
+        {"ru": "E = 10⁶ В/м: w ≈ 4,43 Дж/м³.", "uk": "E = 10⁶ В/м: w ≈ 4,43 Дж/м³.", "en": "E = 10⁶ V/m: w ≈ 4.43 J/m³."},
+        {"ru": "B = 1 Тл: w ≈ 3,98·10⁵ Дж/м³.", "uk": "B = 1 Тл: w ≈ 3,98·10⁵ Дж/м³.", "en": "B = 1 T: w ≈ 3.98·10⁵ J/m³."}
+      ],
+      "prerequisites": ["physics.electrostatics.field_strength", "physics.magnetism.magnetic_energy"],
+      "related": ["physics.electrostatics.electric_field_work", "physics.electrostatics.capacitor_energy"],
+      "rule_ids": ["physics.electrodynamics.electric_energy_density", "physics.electrodynamics.magnetic_energy_density"]
+    }
+  ]
+}

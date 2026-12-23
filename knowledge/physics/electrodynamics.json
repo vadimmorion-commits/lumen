@@ -1,0 +1,402 @@
+{
+  "package_id": "physics.electrodynamics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "electrodynamics",
+  "source": "LUMEN physics wave 15",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.electrodynamics.straight_wire_field",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Магнитное поле прямого провода с током",
+      "description": "Индукция магнитного поля на расстоянии r от бесконечного прямого провода с током I: B = μ₀I/(2πr).",
+      "inputs": [
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока в проводе"},
+        {"symbol": "r", "type": "scalar", "dimension": "length", "description": "Расстояние от провода"}
+      ],
+      "outputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля"}
+      ],
+      "expression": "B = mu0 * I / (2 * pi * r)",
+      "preconditions": ["mu0 > 0", "I > 0", "r > 0"],
+      "constraints": ["mu0 != 0", "I != 0", "r != 0"],
+      "inverse_forms": [
+        "mu0 = 2 * pi * r * B / I",
+        "I = 2 * pi * r * B / mu0",
+        "r = mu0 * I / (2 * pi * B)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.straight_wire_field",
+      "explanation_data": {"formula": "B = mu0 * I / (2 * pi * r)"},
+      "golden_examples": [
+        {"name": "μ₀ = 1, I = 1, r = 1", "inputs": {"mu0": 1, "I": 1, "r": 1}, "expected": {"B": "0.15915494309189535"}},
+        {"name": "μ₀ = 4, I = 1, r = 1", "inputs": {"mu0": 4, "I": 1, "r": 1}, "expected": {"B": "0.6366197723675814"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.loop_center_field",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Магнитное поле в центре кругового витка",
+      "description": "Индукция магнитного поля в центре кругового витка радиуса R с током I: B = μ₀I/(2R).",
+      "inputs": [
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока в витке"},
+        {"symbol": "R", "type": "scalar", "dimension": "length", "description": "Радиус витка"}
+      ],
+      "outputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля в центре витка"}
+      ],
+      "expression": "B = mu0 * I / (2 * R)",
+      "preconditions": ["mu0 > 0", "I > 0", "R > 0"],
+      "constraints": ["mu0 != 0", "I != 0", "R != 0"],
+      "inverse_forms": [
+        "mu0 = 2 * R * B / I",
+        "I = 2 * R * B / mu0",
+        "R = mu0 * I / (2 * B)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.loop_center_field",
+      "explanation_data": {"formula": "B = mu0 * I / (2 * R)"},
+      "golden_examples": [
+        {"name": "μ₀ = 4, I = 1, R = 1", "inputs": {"mu0": 4, "I": 1, "R": 1}, "expected": {"B": "2"}},
+        {"name": "μ₀ = 1, I = 2, R = 1", "inputs": {"mu0": 1, "I": 2, "R": 1}, "expected": {"B": "1"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.solenoid_field",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Магнитное поле длинного соленоида",
+      "description": "Индукция магнитного поля внутри длинного соленоида: B = μ₀NI/L, где N — число витков, L — длина соленоида.",
+      "inputs": [
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"},
+        {"symbol": "N", "type": "scalar", "dimension": "1", "description": "Число витков"},
+        {"symbol": "I", "type": "scalar", "dimension": "current", "description": "Сила тока"},
+        {"symbol": "L", "type": "scalar", "dimension": "length", "description": "Длина соленоида"}
+      ],
+      "outputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля внутри соленоида"}
+      ],
+      "expression": "B = mu0 * N * I / L",
+      "preconditions": ["mu0 > 0", "N > 0", "I > 0", "L > 0"],
+      "constraints": ["mu0 != 0", "N != 0", "I != 0", "L != 0"],
+      "inverse_forms": [
+        "mu0 = B * L / (N * I)",
+        "N = B * L / (mu0 * I)",
+        "I = B * L / (mu0 * N)",
+        "L = mu0 * N * I / B"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.solenoid_field",
+      "explanation_data": {"formula": "B = mu0 * N * I / L"},
+      "golden_examples": [
+        {"name": "μ₀ = 1, N = 2, I = 3, L = 6", "inputs": {"mu0": 1, "N": 2, "I": 3, "L": 6}, "expected": {"B": "1"}},
+        {"name": "μ₀ = 4, N = 1, I = 2, L = 2", "inputs": {"mu0": 4, "N": 1, "I": 2, "L": 2}, "expected": {"B": "4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.light_speed_relation",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Скорость света и электромагнитные постоянные",
+      "description": "Скорость электромагнитных волн в вакууме связана с постоянными: c = 1/√(μ₀ε₀).",
+      "inputs": [
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"},
+        {"symbol": "eps0", "type": "scalar", "dimension": "current^2*time^4/(mass*length^3)", "description": "Электрическая постоянная ε₀"}
+      ],
+      "outputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света в вакууме"}
+      ],
+      "expression": "c = 1 / sqrt(mu0 * eps0)",
+      "preconditions": ["mu0 > 0", "eps0 > 0"],
+      "constraints": ["mu0 != 0", "eps0 != 0"],
+      "inverse_forms": [
+        "mu0 = 1 / (eps0 * c ^ 2)",
+        "eps0 = 1 / (mu0 * c ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.light_speed_relation",
+      "explanation_data": {"formula": "c = 1 / sqrt(mu0 * eps0)"},
+      "golden_examples": [
+        {"name": "μ₀ = 1, ε₀ = 1", "inputs": {"mu0": 1, "eps0": 1}, "expected": {"c": "1"}},
+        {"name": "μ₀ = 0.25, ε₀ = 1", "inputs": {"mu0": 0.25, "eps0": 1}, "expected": {"c": "2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.poynting_magnitude",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Вектор Пойнтинга электромагнитной волны",
+      "description": "Плотность потока энергии электромагнитной волны: S = E·B/μ₀.",
+      "inputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length/(time^3*current)", "description": "Напряжённость электрического поля"},
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля"},
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"}
+      ],
+      "outputs": [
+        {"symbol": "S", "type": "scalar", "dimension": "mass/time^3", "description": "Плотность потока энергии (модуль вектора Пойнтинга)"}
+      ],
+      "expression": "S = E * B / mu0",
+      "preconditions": ["E > 0", "B > 0", "mu0 > 0"],
+      "constraints": ["E != 0", "B != 0", "mu0 != 0"],
+      "inverse_forms": [
+        "E = S * mu0 / B",
+        "B = S * mu0 / E",
+        "mu0 = E * B / S"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.poynting_magnitude",
+      "explanation_data": {"formula": "S = E * B / mu0"},
+      "golden_examples": [
+        {"name": "E = 2, B = 3, μ₀ = 1", "inputs": {"E": 2, "B": 3, "mu0": 1}, "expected": {"S": "6"}},
+        {"name": "E = 6, B = 1, μ₀ = 2", "inputs": {"E": 6, "B": 1, "mu0": 2}, "expected": {"S": "3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.poynting_power",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Мощность потока через площадь",
+      "description": "Мощность, переносимая электромагнитной волной через площадь A: P = S·A.",
+      "inputs": [
+        {"symbol": "S", "type": "scalar", "dimension": "mass/time^3", "description": "Плотность потока энергии"},
+        {"symbol": "A", "type": "scalar", "dimension": "length^2", "description": "Площадь поверхности"}
+      ],
+      "outputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length^2/time^3", "description": "Мощность потока энергии"}
+      ],
+      "expression": "P = S * A",
+      "preconditions": ["S > 0", "A > 0"],
+      "constraints": ["S != 0", "A != 0"],
+      "inverse_forms": [
+        "S = P / A",
+        "A = P / S"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.poynting_power",
+      "explanation_data": {"formula": "P = S * A"},
+      "golden_examples": [
+        {"name": "S = 1000, A = 2", "inputs": {"S": 1000, "A": 2}, "expected": {"P": "2000"}},
+        {"name": "S = 3, A = 2", "inputs": {"S": 3, "A": 2}, "expected": {"P": "6"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.electric_energy_density",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Плотность энергии электрического поля",
+      "description": "Энергия электрического поля в единице объёма: w = ε₀E²/2.",
+      "inputs": [
+        {"symbol": "eps0", "type": "scalar", "dimension": "current^2*time^4/(mass*length^3)", "description": "Электрическая постоянная ε₀"},
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length/(time^3*current)", "description": "Напряжённость электрического поля"}
+      ],
+      "outputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Плотность энергии электрического поля"}
+      ],
+      "expression": "w = eps0 * E ^ 2 / 2",
+      "preconditions": ["eps0 > 0", "E > 0"],
+      "constraints": ["eps0 != 0", "E != 0"],
+      "inverse_forms": [
+        "eps0 = 2 * w / E ^ 2",
+        "E = sqrt(2 * w / eps0)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.electric_energy_density",
+      "explanation_data": {"formula": "w = eps0 * E ^ 2 / 2"},
+      "golden_examples": [
+        {"name": "ε₀ = 2, E = 3", "inputs": {"eps0": 2, "E": 3}, "expected": {"w": "9"}},
+        {"name": "ε₀ = 1, E = 4", "inputs": {"eps0": 1, "E": 4}, "expected": {"w": "8"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.magnetic_energy_density",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Плотность энергии магнитного поля",
+      "description": "Энергия магнитного поля в единице объёма: w = B²/(2μ₀).",
+      "inputs": [
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля"},
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"}
+      ],
+      "outputs": [
+        {"symbol": "w", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Плотность энергии магнитного поля"}
+      ],
+      "expression": "w = B ^ 2 / (2 * mu0)",
+      "preconditions": ["B > 0", "mu0 > 0"],
+      "constraints": ["B != 0", "mu0 != 0"],
+      "inverse_forms": [
+        "B = sqrt(2 * w * mu0)",
+        "mu0 = B ^ 2 / (2 * w)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.magnetic_energy_density",
+      "explanation_data": {"formula": "w = B ^ 2 / (2 * mu0)"},
+      "golden_examples": [
+        {"name": "B = 1, μ₀ = 2", "inputs": {"B": 1, "mu0": 2}, "expected": {"w": "0.25"}},
+        {"name": "B = 2, μ₀ = 1", "inputs": {"B": 2, "mu0": 1}, "expected": {"w": "2"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.em_wave_e_from_b",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Связь E и B в электромагнитной волне",
+      "description": "В плоской электромагнитной волне в вакууме E = cB.",
+      "inputs": [
+        {"symbol": "c", "type": "scalar", "dimension": "length/time", "description": "Скорость света"},
+        {"symbol": "B", "type": "scalar", "dimension": "mass/(time^2*current)", "description": "Индукция магнитного поля"}
+      ],
+      "outputs": [
+        {"symbol": "E", "type": "scalar", "dimension": "mass*length/(time^3*current)", "description": "Напряжённость электрического поля"}
+      ],
+      "expression": "E = c * B",
+      "preconditions": ["c > 0", "B > 0"],
+      "constraints": ["c != 0", "B != 0"],
+      "inverse_forms": [
+        "c = E / B",
+        "B = E / c"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.em_wave_e_from_b",
+      "explanation_data": {"formula": "E = c * B"},
+      "golden_examples": [
+        {"name": "c = 2, B = 3", "inputs": {"c": 2, "B": 3}, "expected": {"E": "6"}},
+        {"name": "c = 3, B = 1", "inputs": {"c": 3, "B": 1}, "expected": {"E": "3"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.parallel_wires_force",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Сила взаимодействия параллельных проводов",
+      "description": "Сила между двумя параллельными проводами с токами I₁ и I₂ на длине l: F = μ₀I₁I₂l/(2πd), где d — расстояние между проводами.",
+      "inputs": [
+        {"symbol": "mu0", "type": "scalar", "dimension": "mass*length/(time^2*current^2)", "description": "Магнитная постоянная μ₀"},
+        {"symbol": "I1", "type": "scalar", "dimension": "current", "description": "Сила тока в первом проводе"},
+        {"symbol": "I2", "type": "scalar", "dimension": "current", "description": "Сила тока во втором проводе"},
+        {"symbol": "l", "type": "scalar", "dimension": "length", "description": "Длина участка проводов"},
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Расстояние между проводами"}
+      ],
+      "outputs": [
+        {"symbol": "F", "type": "scalar", "dimension": "mass*length/time^2", "description": "Сила взаимодействия проводов"}
+      ],
+      "expression": "F = mu0 * I1 * I2 * l / (2 * pi * d)",
+      "preconditions": ["mu0 > 0", "I1 > 0", "I2 > 0", "l > 0", "d > 0"],
+      "constraints": ["mu0 != 0", "I1 != 0", "I2 != 0", "l != 0", "d != 0"],
+      "inverse_forms": [
+        "mu0 = 2 * pi * d * F / (I1 * I2 * l)",
+        "I1 = 2 * pi * d * F / (mu0 * I2 * l)",
+        "I2 = 2 * pi * d * F / (mu0 * I1 * l)",
+        "l = 2 * pi * d * F / (mu0 * I1 * I2)",
+        "d = mu0 * I1 * I2 * l / (2 * pi * F)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.parallel_wires_force",
+      "explanation_data": {"formula": "F = mu0 * I1 * I2 * l / (2 * pi * d)"},
+      "golden_examples": [
+        {"name": "μ₀ = 1, I₁ = 1, I₂ = 1, l = 1, d = 1", "inputs": {"mu0": 1, "I1": 1, "I2": 1, "l": 1, "d": 1}, "expected": {"F": "0.15915494309189535"}},
+        {"name": "μ₀ = 4, I₁ = 1, I₂ = 1, l = 1, d = 1", "inputs": {"mu0": 4, "I1": 1, "I2": 1, "l": 1, "d": 1}, "expected": {"F": "0.6366197723675814"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.electrodynamics.radiation_intensity",
+      "version": 1,
+      "domain": "physics",
+      "topic": "electrodynamics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Интенсивность излучения точечного источника",
+      "description": "Плотность потока энергии на расстоянии r от точечного источника мощности P: S = P/(4πr²).",
+      "inputs": [
+        {"symbol": "P", "type": "scalar", "dimension": "mass*length^2/time^3", "description": "Мощность источника"},
+        {"symbol": "r", "type": "scalar", "dimension": "length", "description": "Расстояние от источника"}
+      ],
+      "outputs": [
+        {"symbol": "S", "type": "scalar", "dimension": "mass/time^3", "description": "Интенсивность (плотность потока энергии)"}
+      ],
+      "expression": "S = P / (4 * pi * r ^ 2)",
+      "preconditions": ["P > 0", "r > 0"],
+      "constraints": ["P != 0", "r != 0"],
+      "inverse_forms": [
+        "P = 4 * pi * r ^ 2 * S",
+        "r = sqrt(P / (4 * pi * S))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.electrodynamics.radiation_intensity",
+      "explanation_data": {"formula": "S = P / (4 * pi * r ^ 2)"},
+      "golden_examples": [
+        {"name": "P = 4, r = 1", "inputs": {"P": 4, "r": 1}, "expected": {"S": "0.3183098861837907"}},
+        {"name": "P = 12, r = 1", "inputs": {"P": 12, "r": 1}, "expected": {"S": "0.954929658551372"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "package_id": "physics.explanations.statistical_physics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "statistical_physics",
+  "source": "LUMEN physics wave 15 explanations",
+  "templates": [
+    {
+      "key": "physics.statistical_physics.most_probable_speed",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Большинство молекул газа движется со скоростью около самого вероятного значения; оно растёт с температурой и падает с массой молекулы.", "uk": "Більшість молекул газу рухається зі швидкістю близько найімовірнішого значення; воно зростає з температурою і спадає з масою молекули.", "en": "Most gas molecules move near the most probable speed; it grows with temperature and falls with molecular mass."},
+        "why": {"ru": "Распределение Максвелла имеет максимум при энергии kT: из ½mv² ≈ kT и получается v_p = √(2kT/m).", "uk": "Розподіл Максвелла має максимум при енергії kT: з ½mv² ≈ kT і виходить v_p = √(2kT/m).", "en": "The Maxwell distribution peaks at energy kT: ½mv² ≈ kT gives v_p = √(2kT/m)."},
+        "visual": {"ru": "График Максвелла: колокол с максимумом при v_p; при нагреве горб сдвигается вправо, для тяжёлых молекул — влево.", "uk": "Графік Максвелла: дзвін із максимумом при v_p; при нагріві горб зсувається вправо, для важких молекул — вліво.", "en": "Maxwell curve: a bell peaking at v_p; heating shifts the hump right, heavier molecules shift it left."}
+      },
+      "title": {"ru": "Наиболее вероятная скорость молекул", "uk": "Найімовірніша швидкість молекул", "en": "Most probable molecular speed"},
+      "short": {"ru": "Наиболее вероятная скорость: v_p = √(2kT/m).", "uk": "Найімовірніша швидкість: v_p = √(2kT/m).", "en": "Most probable speed: v_p = √(2kT/m)."},
+      "detailed": {
+        "what": {"ru": "Находим наиболее вероятную скорость: v_p = √(2·{k}·{T}/{m}).", "uk": "Знаходимо найімовірнішу швидкість: v_p = √(2·{k}·{T}/{m}).", "en": "Find the most probable speed: v_p = √(2·{k}·{T}/{m})."},
+        "why": {"ru": "Максимум распределения Максвелла приходится на кинетическую энергию порядка kT: отсюда v_p = √(2kT/m).", "uk": "Максимум розподілу Максвелла припадає на кінетичну енергію порядку kT: звідси v_p = √(2kT/m).", "en": "The Maxwell distribution peaks at kinetic energy of order kT: hence v_p = √(2kT/m)."},
+        "formula": "v_p = sqrt(2 * k * T / m)",
+        "substitution": "√(2·{k}·{T}/{m}) = {result_value}",
+        "result": {"ru": "Наиболее вероятная скорость равна {result_value}.", "uk": "Найімовірніша швидкість дорівнює {result_value}.", "en": "The most probable speed is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему в формуле именно 2kT/m.", "uk": "Чому у формулі саме 2kT/m.", "en": "Why the formula has 2kT/m."},
+        "micro_steps": [
+          {"ru": "Число молекул со скоростью v пропорционально v²·exp(−mv²/(2kT)).", "uk": "Число молекул зі швидкістю v пропорційне v²·exp(−mv²/(2kT)).", "en": "The number of molecules at speed v is proportional to v²·exp(−mv²/(2kT))."},
+          {"ru": "Ищем максимум этой функции: производная обращается в ноль при mv²/(2kT) = 1.", "uk": "Шукаємо максимум цієї функції: похідна обертається в нуль при mv²/(2kT) = 1.", "en": "Maximise it: the derivative vanishes at mv²/(2kT) = 1."},
+          {"ru": "Отсюда v_p² = 2kT/m. Подставляем: {substitution}.", "uk": "Звідси v_p² = 2kT/m. Підставляємо: {substitution}.", "en": "Hence v_p² = 2kT/m. Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.mean_speed",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Средняя скорость молекул — усреднённая по всем молекулам газа; она немного больше наиболее вероятной.", "uk": "Середня швидкість молекул — усереднена за всіма молекулами газу; вона трохи більша за найімовірнішу.", "en": "The mean speed is averaged over all gas molecules; it is slightly larger than the most probable speed."},
+        "why": {"ru": "Среднее по распределению Максвелла даёт множитель 8/(πm) под корнем: v = √(8kT/(πm)).", "uk": "Середнє за розподілом Максвелла дає множник 8/(πm) під коренем: v = √(8kT/(πm)).", "en": "Averaging over the Maxwell distribution gives a factor 8/(πm) under the root: v = √(8kT/(πm))."},
+        "visual": {"ru": "Три характерные скорости распределения: v_p < v < v_кв; средняя лежит между наиболее вероятной и квадратичной.", "uk": "Три характерні швидкості розподілу: v_p < v < v_кв; середня лежить між найімовірнішою та квадратичною.", "en": "Three characteristic speeds: v_p < v < v_rms; the mean lies between the most probable and the rms speed."}
+      },
+      "title": {"ru": "Средняя скорость молекул", "uk": "Середня швидкість молекул", "en": "Mean molecular speed"},
+      "short": {"ru": "Средняя скорость: v = √(8kT/(πm)).", "uk": "Середня швидкість: v = √(8kT/(πm)).", "en": "Mean speed: v = √(8kT/(πm))."},
+      "detailed": {
+        "what": {"ru": "Находим среднюю скорость: v = √(8·{k}·{T}/(π·{m})).", "uk": "Знаходимо середню швидкість: v = √(8·{k}·{T}/(π·{m})).", "en": "Find the mean speed: v = √(8·{k}·{T}/(π·{m}))."},
+        "why": {"ru": "Среднее значение скорости по распределению Максвелла равно √(8kT/(πm)).", "uk": "Середнє значення швидкості за розподілом Максвелла дорівнює √(8kT/(πm)).", "en": "The average speed over the Maxwell distribution is √(8kT/(πm))."},
+        "formula": "v = sqrt(8 * k * T / (pi * m))",
+        "substitution": "√(8·{k}·{T}/(π·{m})) = {result_value}",
+        "result": {"ru": "Средняя скорость равна {result_value}.", "uk": "Середня швидкість дорівнює {result_value}.", "en": "The mean speed is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда множитель 8/π.", "uk": "Звідки множник 8/π.", "en": "Where 8/π comes from."},
+        "micro_steps": [
+          {"ru": "Средняя скорость — это интеграл v по распределению Максвелла.", "uk": "Середня швидкість — це інтеграл v за розподілом Максвелла.", "en": "The mean speed is the integral of v over the Maxwell distribution."},
+          {"ru": "Интеграл сводится к табличному и даёт √(8kT/(πm)).", "uk": "Інтеграл зводиться до табличного і дає √(8kT/(πm)).", "en": "The integral reduces to a standard one and gives √(8kT/(πm))."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.boltzmann_ratio",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Если уровни различаются по энергии на ΔE, то частиц на верхнем уровне меньше в exp(ΔE/(kT)) раз.", "uk": "Якщо рівні відрізняються за енергією на ΔE, то частинок на верхньому рівні менше в exp(ΔE/(kT)) разів.", "en": "If levels differ in energy by ΔE, the upper level holds exp(ΔE/(kT)) times fewer particles."},
+        "why": {"ru": "Распределение Больцмана: вероятность состояния пропорциональна exp(−E/(kT)), поэтому отношение равно exp(−ΔE/(kT)).", "uk": "Розподіл Больцмана: імовірність стану пропорційна exp(−E/(kT)), тому відношення дорівнює exp(−ΔE/(kT)).", "en": "Boltzmann law: state probability is proportional to exp(−E/(kT)), so the ratio is exp(−ΔE/(kT))."},
+        "visual": {"ru": "Два уровня: нижний заполнен сильнее; при высокой T отношение стремится к 1, при низкой — к 0.", "uk": "Два рівні: нижній заповнений сильніше; при високій T відношення прямує до 1, при низькій — до 0.", "en": "Two levels: the lower is more populated; a high T pushes the ratio to 1, a low T to 0."}
+      },
+      "title": {"ru": "Отношение заселённостей уровней", "uk": "Відношення заселеностей рівнів", "en": "Level population ratio"},
+      "short": {"ru": "Распределение Больцмана: ratio = exp(−ΔE/(kT)).", "uk": "Розподіл Больцмана: ratio = exp(−ΔE/(kT)).", "en": "Boltzmann ratio: ratio = exp(−ΔE/(kT))."},
+      "detailed": {
+        "what": {"ru": "Находим отношение заселённостей: ratio = exp(−{dE}/({k}·{T})).", "uk": "Знаходимо відношення заселеностей: ratio = exp(−{dE}/({k}·{T})).", "en": "Find the population ratio: ratio = exp(−{dE}/({k}·{T}))."},
+        "why": {"ru": "По Больцману вероятность уровня падает экспоненциально с его энергией, поэтому отношение двух уровней — экспонента от −ΔE/(kT).", "uk": "За Больцманом імовірність рівня спадає експоненційно з його енергією, тому відношення двох рівнів — експонента від −ΔE/(kT).", "en": "By Boltzmann the level probability falls exponentially with energy, so the ratio of two levels is exp(−ΔE/(kT))."},
+        "formula": "ratio = exp(-dE / (k * T))",
+        "substitution": "exp(−{dE}/({k}·{T})) = {result_value}",
+        "result": {"ru": "Отношение заселённостей равно {result_value}.", "uk": "Відношення заселеностей дорівнює {result_value}.", "en": "The population ratio is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Что означает показатель ΔE/(kT).", "uk": "Що означає показник ΔE/(kT).", "en": "What the exponent ΔE/(kT) means."},
+        "micro_steps": [
+          {"ru": "ΔE/(kT) — во сколько раз разность энергий больше тепловой энергии kT.", "uk": "ΔE/(kT) — у скільки разів різниця енергій більша за теплову енергію kT.", "en": "ΔE/(kT) is how many times the energy gap exceeds the thermal energy kT."},
+          {"ru": "Если ΔE ≫ kT, верхний уровень почти пуст; если ΔE ≪ kT, уровни заселены почти одинаково.", "uk": "Якщо ΔE ≫ kT, верхній рівень майже порожній; якщо ΔE ≪ kT, рівні заселені майже однаково.", "en": "If ΔE ≫ kT the upper level is nearly empty; if ΔE ≪ kT the levels are nearly equally populated."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.barometric_pressure",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Давление воздуха падает с высотой примерно экспоненциально: каждые ~8 км оно уменьшается примерно вдвое.", "uk": "Тиск повітря спадає з висотою приблизно експоненційно: кожні ~8 км він зменшується приблизно вдвічі.", "en": "Air pressure falls with altitude roughly exponentially: about every 8 km it drops by half."},
+        "why": {"ru": "Столб воздуха выше давит сильнее: dp = −ρg·dh, а из pV = (m/M)RT плотность ρ = pM/(RT); интегрирование даёт экспоненту.", "uk": "Стовп повітря вище тисне сильніше: dp = −ρg·dh, а з pV = (m/M)RT густина ρ = pM/(RT); інтегрування дає експоненту.", "en": "The air column above presses harder: dp = −ρg·dh, and from pV = (m/M)RT the density is ρ = pM/(RT); integrating gives the exponential."},
+        "visual": {"ru": "График p(h): плавная убывающая экспонента от p₀ на высоте 0.", "uk": "Графік p(h): плавна спадна експонента від p₀ на висоті 0.", "en": "A p(h) plot: a smooth decaying exponential from p₀ at height 0."}
+      },
+      "title": {"ru": "Барометрическая формула", "uk": "Барометрична формула", "en": "Barometric formula"},
+      "short": {"ru": "Барометрическая формула: p = p₀·exp(−Mgh/(RT)).", "uk": "Барометрична формула: p = p₀·exp(−Mgh/(RT)).", "en": "Barometric formula: p = p₀·exp(−Mgh/(RT))."},
+      "detailed": {
+        "what": {"ru": "Находим давление на высоте: p = {p0}·exp(−{M}·{g}·{h}/({R}·{T})).", "uk": "Знаходимо тиск на висоті: p = {p0}·exp(−{M}·{g}·{h}/({R}·{T})).", "en": "Find the pressure at altitude: p = {p0}·exp(−{M}·{g}·{h}/({R}·{T}))."},
+        "why": {"ru": "Давление убывает с высотой пропорционально собственному значению: dp/p = −Mg/(RT)·dh, отсюда экспонента.", "uk": "Тиск спадає з висотою пропорційно власному значенню: dp/p = −Mg/(RT)·dh, звідси експонента.", "en": "Pressure falls with height in proportion to itself: dp/p = −Mg/(RT)·dh, hence the exponential."},
+        "formula": "p = p0 * exp(-M * g * h / (R * T))",
+        "substitution": "{p0}·exp(−{M}·{g}·{h}/({R}·{T})) = {result_value}",
+        "result": {"ru": "Давление на высоте равно {result_value}.", "uk": "Тиск на висоті дорівнює {result_value}.", "en": "The pressure at altitude is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Вывод барометрической формулы.", "uk": "Виведення барометричної формули.", "en": "Deriving the barometric formula."},
+        "micro_steps": [
+          {"ru": "Слой dh: dp = −ρg·dh.", "uk": "Шар dh: dp = −ρg·dh.", "en": "A layer dh: dp = −ρg·dh."},
+          {"ru": "Из уравнения состояния ρ = pM/(RT), тогда dp/p = −Mg/(RT)·dh.", "uk": "З рівняння стану ρ = pM/(RT), тоді dp/p = −Mg/(RT)·dh.", "en": "From the ideal gas law ρ = pM/(RT), so dp/p = −Mg/(RT)·dh."},
+          {"ru": "Интегрируем от 0 до h: p = p₀·exp(−Mgh/(RT)). Подставляем: {substitution}.", "uk": "Інтегруємо від 0 до h: p = p₀·exp(−Mgh/(RT)). Підставляємо: {substitution}.", "en": "Integrate from 0 to h: p = p₀·exp(−Mgh/(RT)). Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.barometric_concentration",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Молекулы в поле тяжести «оседают» книзу: концентрация убывает с высотой по экспоненте.", "uk": "Молекули в полі тяжіння «осідають» донизу: концентрація спадає з висотою за експонентою.", "en": "Molecules in gravity settle downward: concentration falls exponentially with height."},
+        "why": {"ru": "Энергия молекулы на высоте h равна mgh; по Больцману вероятность пропорциональна exp(−mgh/(kT)).", "uk": "Енергія молекули на висоті h дорівнює mgh; за Больцманом імовірність пропорційна exp(−mgh/(kT)).", "en": "A molecule at height h has energy mgh; by Boltzmann the probability is proportional to exp(−mgh/(kT))."},
+        "visual": {"ru": "График n(h): экспонента от n₀; у тяжёлых молекул спад круче, чем у лёгких.", "uk": "Графік n(h): експонента від n₀; у важких молекул спад крутіший, ніж у легких.", "en": "An n(h) plot: an exponential from n₀; heavier molecules fall off steeper than light ones."}
+      },
+      "title": {"ru": "Распределение Больцмана по высоте", "uk": "Розподіл Больцмана за висотою", "en": "Boltzmann distribution with height"},
+      "short": {"ru": "Концентрация с высотой: n = n₀·exp(−mgh/(kT)).", "uk": "Концентрація з висотою: n = n₀·exp(−mgh/(kT)).", "en": "Concentration vs height: n = n₀·exp(−mgh/(kT))."},
+      "detailed": {
+        "what": {"ru": "Находим концентрацию на высоте: n = {n0}·exp(−{m}·{g}·{h}/({k}·{T})).", "uk": "Знаходимо концентрацію на висоті: n = {n0}·exp(−{m}·{g}·{h}/({k}·{T})).", "en": "Find the concentration at altitude: n = {n0}·exp(−{m}·{g}·{h}/({k}·{T}))."},
+        "why": {"ru": "Потенциальная энергия молекулы mgh входит в показатель Больцмана exp(−E/(kT)).", "uk": "Потенціальна енергія молекули mgh входить у показник Больцмана exp(−E/(kT)).", "en": "The molecule's potential energy mgh enters the Boltzmann exponent exp(−E/(kT))."},
+        "formula": "n = n0 * exp(-m * g * h / (k * T))",
+        "substitution": "{n0}·exp(−{m}·{g}·{h}/({k}·{T})) = {result_value}",
+        "result": {"ru": "Концентрация на высоте равна {result_value}.", "uk": "Концентрація на висоті дорівнює {result_value}.", "en": "The concentration at altitude is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Связь с барометрической формулой.", "uk": "Зв'язок із барометричною формулою.", "en": "How it relates to the barometric formula."},
+        "micro_steps": [
+          {"ru": "Давление p = nkT, поэтому формула для n совпадает с барометрической с заменой M → m и R → k.", "uk": "Тиск p = nkT, тому формула для n збігається з барометричною із заміною M → m і R → k.", "en": "Since p = nkT, the formula for n mirrors the barometric one with M → m and R → k."},
+          {"ru": "Больцман: число молекул с энергией E пропорционально exp(−E/(kT)); здесь E = mgh.", "uk": "Больцман: число молекул з енергією E пропорційне exp(−E/(kT)); тут E = mgh.", "en": "Boltzmann: molecules with energy E scale as exp(−E/(kT)); here E = mgh."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.internal_energy_degrees",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Каждая степень свободы молекулы несёт энергию ½kT; у моля таких молекул на одну степень приходится ½RT.", "uk": "Кожен ступінь вільності молекули несе енергію ½kT; у моля таких молекул на один ступінь припадає ½RT.", "en": "Each degree of freedom carries ½kT; for a mole of molecules that is ½RT per degree."},
+        "why": {"ru": "По теореме равнораспределения на каждую степень свободы приходится ½kT энергии, а всего степеней i.", "uk": "За теоремою рівнорозподілу на кожен ступінь вільності припадає ½kT енергії, а всього ступенів i.", "en": "By equipartition each degree of freedom holds ½kT, and there are i of them."},
+        "visual": {"ru": "Молекула с i степенями свободы: каждая добавляет ½νRT к энергии.", "uk": "Молекула з i ступенями вільності: кожен додає ½νRT до енергії.", "en": "A molecule with i degrees of freedom: each adds ½νRT to the energy."}
+      },
+      "title": {"ru": "Внутренняя энергия через степени свободы", "uk": "Внутрішня енергія через ступені вільності", "en": "Internal energy via degrees of freedom"},
+      "short": {"ru": "Внутренняя энергия: U = i·ν·R·T/2.", "uk": "Внутрішня енергія: U = i·ν·R·T/2.", "en": "Internal energy: U = i·ν·R·T/2."},
+      "detailed": {
+        "what": {"ru": "Находим внутреннюю энергию: U = {i}·{nu}·{R}·{T}/2.", "uk": "Знаходимо внутрішню енергію: U = {i}·{nu}·{R}·{T}/2.", "en": "Find the internal energy: U = {i}·{nu}·{R}·{T}/2."},
+        "why": {"ru": "На каждую из i степеней свободы приходится ½kT, а моль содержит ν·N_A молекул: U = i·ν·R·T/2.", "uk": "На кожен з i ступенів вільності припадає ½kT, а моль містить ν·N_A молекул: U = i·ν·R·T/2.", "en": "Each of the i degrees of freedom holds ½kT, and ν moles contain ν·N_A molecules: U = i·ν·R·T/2."},
+        "formula": "U = i * nu * R * T / 2",
+        "substitution": "{i}·{nu}·{R}·{T}/2 = {result_value}",
+        "result": {"ru": "Внутренняя энергия равна {result_value}.", "uk": "Внутрішня енергія дорівнює {result_value}.", "en": "The internal energy is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда множитель i/2.", "uk": "Звідки множник i/2.", "en": "Where i/2 comes from."},
+        "micro_steps": [
+          {"ru": "Теорема равнораспределения: ½kT на степень свободы.", "uk": "Теорема рівнорозподілу: ½kT на ступінь вільності.", "en": "Equipartition: ½kT per degree of freedom."},
+          {"ru": "Умножаем на число молекул ν·N_A и заменяем k·N_A = R.", "uk": "Множимо на число молекул ν·N_A і замінюємо k·N_A = R.", "en": "Multiply by ν·N_A molecules and replace k·N_A = R."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.molar_heat_capacity_cv",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Чтобы нагреть моль газа на 1 K при постоянном объёме, нужно C_V = iR/2 джоулей.", "uk": "Щоб нагріти моль газу на 1 K при сталому об'ємі, потрібно C_V = iR/2 джоулів.", "en": "Heating a mole of gas by 1 K at constant volume needs C_V = iR/2 joules."},
+        "why": {"ru": "Вся подведённая теплота идёт во внутреннюю энергию: Q = ΔU = i·ν·R·ΔT/2, для моля ν = 1.", "uk": "Уся підведена теплота йде у внутрішню енергію: Q = ΔU = i·ν·R·ΔT/2, для моля ν = 1.", "en": "All heat goes into internal energy: Q = ΔU = i·ν·R·ΔT/2; for one mole ν = 1."},
+        "visual": {"ru": "Таблица: одноатомный i = 3 → C_V = 1,5R; двухатомный i = 5 → 2,5R.", "uk": "Таблиця: одноатомний i = 3 → C_V = 1,5R; двоатомний i = 5 → 2,5R.", "en": "Table: monatomic i = 3 → C_V = 1.5R; diatomic i = 5 → 2.5R."}
+      },
+      "title": {"ru": "Молярная теплоёмкость при постоянном объёме", "uk": "Молярна теплоємність при сталому об'ємі", "en": "Molar heat capacity at constant volume"},
+      "short": {"ru": "Теплоёмкость: C_V = i·R/2.", "uk": "Теплоємність: C_V = i·R/2.", "en": "Heat capacity: C_V = i·R/2."},
+      "detailed": {
+        "what": {"ru": "Находим молярную теплоёмкость: C_V = {i}·{R}/2.", "uk": "Знаходимо молярну теплоємність: C_V = {i}·{R}/2.", "en": "Find the molar heat capacity: C_V = {i}·{R}/2."},
+        "why": {"ru": "При постоянном объёме теплота равна приросту внутренней энергии моля: C_V = (1/ν)·dU/dT = iR/2.", "uk": "При сталому об'ємі теплота дорівнює приросту внутрішньої енергії моля: C_V = (1/ν)·dU/dT = iR/2.", "en": "At constant volume heat equals the gain of molar internal energy: C_V = (1/ν)·dU/dT = iR/2."},
+        "formula": "C_V = i * R / 2",
+        "substitution": "{i}·{R}/2 = {result_value}",
+        "result": {"ru": "Молярная теплоёмкость равна {result_value}.", "uk": "Молярна теплоємність дорівнює {result_value}.", "en": "The molar heat capacity is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему C_V не зависит от температуры.", "uk": "Чому C_V не залежить від температури.", "en": "Why C_V does not depend on temperature."},
+        "micro_steps": [
+          {"ru": "U = i·ν·R·T/2 — линейно по T.", "uk": "U = i·ν·R·T/2 — лінійно за T.", "en": "U = i·ν·R·T/2 is linear in T."},
+          {"ru": "Производная dU/dT = i·ν·R/2, для моля — iR/2.", "uk": "Похідна dU/dT = i·ν·R/2, для моля — iR/2.", "en": "The derivative dU/dT = i·ν·R/2, so per mole iR/2."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.mayer_equation",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "При постоянном давлении газ расширяется и дополнительно совершает работу, поэтому C_p больше C_V ровно на R.", "uk": "При сталому тиску газ розширюється і додатково виконує роботу, тому C_p більша за C_V рівно на R.", "en": "At constant pressure the gas expands and also does work, so C_p exceeds C_V by exactly R."},
+        "why": {"ru": "Первый закон термодинамики при p = const: Q = ΔU + pΔV = ΔU + νRΔT; делим на νΔT и получаем C_p = C_V + R.", "uk": "Перший закон термодинаміки при p = const: Q = ΔU + pΔV = ΔU + νRΔT; ділимо на νΔT і отримуємо C_p = C_V + R.", "en": "First law at p = const: Q = ΔU + pΔV = ΔU + νRΔT; divide by νΔT to get C_p = C_V + R."},
+        "visual": {"ru": "Два процесса нагрева моля на 1 K: при V = const работа 0; при p = const добавляется работа pΔV = R.", "uk": "Два процеси нагріву моля на 1 K: при V = const робота 0; при p = const додається робота pΔV = R.", "en": "Heating one mole by 1 K: at V = const no work; at p = const extra work pΔV = R."}
+      },
+      "title": {"ru": "Уравнение Майера", "uk": "Рівняння Майєра", "en": "Mayer's relation"},
+      "short": {"ru": "Уравнение Майера: C_p = C_V + R.", "uk": "Рівняння Майєра: C_p = C_V + R.", "en": "Mayer's relation: C_p = C_V + R."},
+      "detailed": {
+        "what": {"ru": "Находим молярную теплоёмкость при постоянном давлении: C_p = {C_V} + {R}.", "uk": "Знаходимо молярну теплоємність при сталому тиску: C_p = {C_V} + {R}.", "en": "Find the constant-pressure molar heat capacity: C_p = {C_V} + {R}."},
+        "why": {"ru": "При постоянном давлении часть теплоты идёт на работу расширения pΔV = νRΔT — это и добавляет R.", "uk": "При сталому тиску частина теплоти йде на роботу розширення pΔV = νRΔT — це й додає R.", "en": "At constant pressure part of the heat does expansion work pΔV = νRΔT, which adds R."},
+        "formula": "C_p = C_V + R",
+        "substitution": "{C_V} + {R} = {result_value}",
+        "result": {"ru": "Теплоёмкость при постоянном давлении равна {result_value}.", "uk": "Теплоємність при сталому тиску дорівнює {result_value}.", "en": "The constant-pressure heat capacity is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Вывод уравнения Майера.", "uk": "Виведення рівняння Майєра.", "en": "Deriving Mayer's relation."},
+        "micro_steps": [
+          {"ru": "Q_p = ΔU + pΔV.", "uk": "Q_p = ΔU + pΔV.", "en": "Q_p = ΔU + pΔV."},
+          {"ru": "Из уравнения Менделеева–Клапейрона при p = const: pΔV = νRΔT.", "uk": "З рівняння Менделєєва–Клапейрона при p = const: pΔV = νRΔT.", "en": "From the ideal gas law at p = const: pΔV = νRΔT."},
+          {"ru": "Делим на νΔT: C_p = C_V + R. Подставляем: {substitution}.", "uk": "Ділимо на νΔT: C_p = C_V + R. Підставляємо: {substitution}.", "en": "Divide by νΔT: C_p = C_V + R. Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.adiabatic_index",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Показатель адиабаты γ = C_p/C_V показывает, насколько сильнее теплоёмкость при постоянном давлении.", "uk": "Показник адіабати γ = C_p/C_V показує, наскільки більша теплоємність при сталому тиску.", "en": "The adiabatic index γ = C_p/C_V shows how much larger the constant-pressure heat capacity is."},
+        "why": {"ru": "C_p = (i + 2)R/2, C_V = iR/2, их отношение γ = (i + 2)/i.", "uk": "C_p = (i + 2)R/2, C_V = iR/2, їхнє відношення γ = (i + 2)/i.", "en": "C_p = (i + 2)R/2, C_V = iR/2, so their ratio is γ = (i + 2)/i."},
+        "visual": {"ru": "i = 3 → γ = 5/3 ≈ 1,67; i = 5 → γ = 7/5 = 1,4; чем больше степеней свободы, тем ближе γ к 1.", "uk": "i = 3 → γ = 5/3 ≈ 1,67; i = 5 → γ = 7/5 = 1,4; чим більше ступенів вільності, тим ближче γ до 1.", "en": "i = 3 → γ = 5/3 ≈ 1.67; i = 5 → γ = 7/5 = 1.4; more degrees of freedom brings γ closer to 1."}
+      },
+      "title": {"ru": "Показатель адиабаты", "uk": "Показник адіабати", "en": "Adiabatic index"},
+      "short": {"ru": "Показатель адиабаты: γ = (i + 2)/i.", "uk": "Показник адіабати: γ = (i + 2)/i.", "en": "Adiabatic index: γ = (i + 2)/i."},
+      "detailed": {
+        "what": {"ru": "Находим показатель адиабаты: γ = ({i} + 2)/{i}.", "uk": "Знаходимо показник адіабати: γ = ({i} + 2)/{i}.", "en": "Find the adiabatic index: γ = ({i} + 2)/{i}."},
+        "why": {"ru": "γ = C_p/C_V, а по Майеру C_p = C_V + R: подставляем C_V = iR/2 и получаем (i + 2)/i.", "uk": "γ = C_p/C_V, а за Майєром C_p = C_V + R: підставляємо C_V = iR/2 і отримуємо (i + 2)/i.", "en": "γ = C_p/C_V and by Mayer C_p = C_V + R: inserting C_V = iR/2 gives (i + 2)/i."},
+        "formula": "gamma = (i + 2) / i",
+        "substitution": "({i} + 2)/{i} = {result_value}",
+        "result": {"ru": "Показатель адиабаты равен {result_value}.", "uk": "Показник адіабати дорівнює {result_value}.", "en": "The adiabatic index is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда (i + 2)/i.", "uk": "Звідки (i + 2)/i.", "en": "Where (i + 2)/i comes from."},
+        "micro_steps": [
+          {"ru": "C_V = iR/2.", "uk": "C_V = iR/2.", "en": "C_V = iR/2."},
+          {"ru": "C_p = C_V + R = (i + 2)R/2.", "uk": "C_p = C_V + R = (i + 2)R/2.", "en": "C_p = C_V + R = (i + 2)R/2."},
+          {"ru": "γ = C_p/C_V = (i + 2)/i. Подставляем: {substitution}.", "uk": "γ = C_p/C_V = (i + 2)/i. Підставляємо: {substitution}.", "en": "γ = C_p/C_V = (i + 2)/i. Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.mean_free_path_pressure",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Молекула летит свободно, пока не столкнётся с другой: чем меньше давление, тем длиннее этот пробег.", "uk": "Молекула летить вільно, доки не зіткнеться з іншою: чим менший тиск, тим довший цей пробіг.", "en": "A molecule flies freely until it collides: the lower the pressure, the longer the flight."},
+        "why": {"ru": "Молекула заметает цилиндр сечением √2·πd²; длина пробега равна объёму на одну молекулу: λ = kT/(√2·πd²p).", "uk": "Молекула замітає циліндр перерізом √2·πd²; довжина пробігу дорівнює об'єму на одну молекулу: λ = kT/(√2·πd²p).", "en": "A molecule sweeps a cylinder of cross-section √2·πd²; the mean free path is the volume per molecule: λ = kT/(√2·πd²p)."},
+        "visual": {"ru": "Цилиндр столкновений вокруг летящей молекулы: его сечение — эффективное сечение √2·πd².", "uk": "Циліндр зіткнень навколо летючої молекули: його переріз — ефективний переріз √2·πd².", "en": "A collision cylinder around a flying molecule: its cross-section is the effective area √2·πd²."}
+      },
+      "title": {"ru": "Длина свободного пробега через давление", "uk": "Довжина вільного пробігу через тиск", "en": "Mean free path from pressure"},
+      "short": {"ru": "Длина пробега: λ = kT/(√2·πd²p).", "uk": "Довжина пробігу: λ = kT/(√2·πd²p).", "en": "Mean free path: λ = kT/(√2·πd²p)."},
+      "detailed": {
+        "what": {"ru": "Находим длину свободного пробега: λ = {k}·{T}/(√2·π·{d}²·{p}).", "uk": "Знаходимо довжину вільного пробігу: λ = {k}·{T}/(√2·π·{d}²·{p}).", "en": "Find the mean free path: λ = {k}·{T}/(√2·π·{d}²·{p})."},
+        "why": {"ru": "Концентрация n = p/(kT), а λ = 1/(√2·πd²n); подстановка n даёт kT/(√2·πd²p).", "uk": "Концентрація n = p/(kT), а λ = 1/(√2·πd²n); підстановка n дає kT/(√2·πd²p).", "en": "Concentration n = p/(kT), and λ = 1/(√2·πd²n); substituting n gives kT/(√2·πd²p)."},
+        "formula": "lambda = k * T / (sqrt(2) * pi * d ^ 2 * p)",
+        "substitution": "{k}·{T}/(√2·π·{d}²·{p}) = {result_value}",
+        "result": {"ru": "Длина свободного пробега равна {result_value}.", "uk": "Довжина вільного пробігу дорівнює {result_value}.", "en": "The mean free path is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда √2 в знаменателе.", "uk": "Звідки √2 у знаменнику.", "en": "Where √2 in the denominator comes from."},
+        "micro_steps": [
+          {"ru": "Молекула сталкивается с другими, которые тоже движутся: относительная скорость больше в √2 раз.", "uk": "Молекула зіштовхується з іншими, які теж рухаються: відносна швидкість більша в √2 разів.", "en": "The molecule collides with others that also move: the relative speed is √2 times larger."},
+          {"ru": "Поэтому эффективное сечение столкновений √2·πd², а λ = 1/(√2·πd²n).", "uk": "Тому ефективний переріз зіткнень √2·πd², а λ = 1/(√2·πd²n).", "en": "So the effective collision area is √2·πd², and λ = 1/(√2·πd²n)."},
+          {"ru": "Заменяем n = p/(kT) и подставляем: {substitution}.", "uk": "Замінюємо n = p/(kT) і підставляємо: {substitution}.", "en": "Replace n = p/(kT) and substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.mean_free_path_concentration",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Чем гуще газ (больше концентрация n), тем короче пробег молекулы между столкновениями.", "uk": "Чим густіший газ (більша концентрація n), тим коротший пробіг молекули між зіткненнями.", "en": "The denser the gas (larger n), the shorter a molecule's path between collisions."},
+        "why": {"ru": "На одну молекулу приходится объём 1/n, а она заметает сечение √2·πd²; деление даёт λ = 1/(√2·πd²n).", "uk": "На одну молекулу припадає об'єм 1/n, а вона замітає переріз √2·πd²; ділення дає λ = 1/(√2·πd²n).", "en": "Each molecule owns a volume 1/n and sweeps a cross-section √2·πd²; dividing gives λ = 1/(√2·πd²n)."},
+        "visual": {"ru": "Чем чаще столкновения (больше n или d), тем короче цилиндр свободного пробега.", "uk": "Чим частіші зіткнення (більші n або d), тим коротший циліндр вільного пробігу.", "en": "The more frequent the collisions (larger n or d), the shorter the free-flight cylinder."}
+      },
+      "title": {"ru": "Длина свободного пробега через концентрацию", "uk": "Довжина вільного пробігу через концентрацію", "en": "Mean free path from concentration"},
+      "short": {"ru": "Длина пробега: λ = 1/(√2·πd²n).", "uk": "Довжина пробігу: λ = 1/(√2·πd²n).", "en": "Mean free path: λ = 1/(√2·πd²n)."},
+      "detailed": {
+        "what": {"ru": "Находим длину свободного пробега: λ = 1/(√2·π·{d}²·{n}).", "uk": "Знаходимо довжину вільного пробігу: λ = 1/(√2·π·{d}²·{n}).", "en": "Find the mean free path: λ = 1/(√2·π·{d}²·{n})."},
+        "why": {"ru": "Газ занимает объём V, в нём nV молекул; каждая молекула заметает цилиндр площадью √2·πd². Приравнивая объёмы, получаем λ = 1/(√2·πd²n).", "uk": "Газ займає об'єм V, у ньому nV молекул; кожна молекула замітає циліндр площею √2·πd². Прирівнюючи об'єми, отримуємо λ = 1/(√2·πd²n).", "en": "The gas has volume V and nV molecules; each molecule sweeps a cylinder of area √2·πd². Equating the volumes gives λ = 1/(√2·πd²n)."},
+        "formula": "lambda = 1 / (sqrt(2) * pi * d ^ 2 * n)",
+        "substitution": "1/(√2·π·{d}²·{n}) = {result_value}",
+        "result": {"ru": "Длина свободного пробега равна {result_value}.", "uk": "Довжина вільного пробігу дорівнює {result_value}.", "en": "The mean free path is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему формула не содержит температуры.", "uk": "Чому формула не містить температури.", "en": "Why the formula has no temperature."},
+        "micro_steps": [
+          {"ru": "Скорость молекул сокращается: и частота столкновений, и скорость растут одинаково с T.", "uk": "Швидкість молекул скорочується: і частота зіткнень, і швидкість зростають однаково з T.", "en": "Molecular speed cancels: both collision rate and speed grow the same way with T."},
+          {"ru": "Остаётся геометрия: сечение √2·πd² и концентрация n.", "uk": "Залишається геометрія: переріз √2·πd² і концентрація n.", "en": "Only geometry remains: the area √2·πd² and concentration n."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.statistical_physics.boltzmann_entropy",
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "angles": {
+        "plain": {"ru": "Энтропия — мера беспорядка: чем больше микросостояний W допускает система, тем больше её энтропия S = k·ln W.", "uk": "Ентропія — міра безладу: чим більше мікростанів W допускає система, тим більша її ентропія S = k·ln W.", "en": "Entropy measures disorder: the more microstates W a system allows, the larger its entropy S = k·ln W."},
+        "why": {"ru": "Больцман связал энтропию с числом микросостояний: S = k·ln W, где k — постоянная Больцмана, а W — статистический вес.", "uk": "Больцман пов'язав ентропію з числом мікростанів: S = k·ln W, де k — стала Больцмана, а W — статистична вага.", "en": "Boltzmann linked entropy to the number of microstates: S = k·ln W, where k is Boltzmann's constant and W is the statistical weight."},
+        "visual": {"ru": "Два ящика: W = 1 — частицы в одной половине (мало беспорядка); W = 2 — могут быть в любой (энтропия больше на k·ln2).", "uk": "Два ящики: W = 1 — частинки в одній половині (мало безладу); W = 2 — можуть бути в будь-якій (ентропія більша на k·ln2).", "en": "Two boxes: W = 1 — particles in one half (little disorder); W = 2 — either half (entropy larger by k·ln2)."}
+      },
+      "title": {"ru": "Энтропия Больцмана", "uk": "Ентропія Больцмана", "en": "Boltzmann entropy"},
+      "short": {"ru": "Энтропия: S = k·ln W.", "uk": "Ентропія: S = k·ln W.", "en": "Entropy: S = k·ln W."},
+      "detailed": {
+        "what": {"ru": "Находим энтропию: S = {k}·ln({W}).", "uk": "Знаходимо ентропію: S = {k}·ln({W}).", "en": "Find the entropy: S = {k}·ln({W})."},
+        "why": {"ru": "Число микросостояний растёт мультипликативно, а энтропия аддитивна — поэтому логарифм: S = k·ln W.", "uk": "Число мікростанів зростає мультиплікативно, а ентропія адитивна — тому логарифм: S = k·ln W.", "en": "The number of microstates grows multiplicatively while entropy is additive, hence the logarithm: S = k·ln W."},
+        "formula": "S = k * ln(W)",
+        "substitution": "{k}·ln({W}) = {result_value}",
+        "result": {"ru": "Энтропия равна {result_value}.", "uk": "Ентропія дорівнює {result_value}.", "en": "The entropy is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему именно логарифм.", "uk": "Чому саме логарифм.", "en": "Why the logarithm."},
+        "micro_steps": [
+          {"ru": "Две независимые системы: W = W₁·W₂, а энтропии складываются S = S₁ + S₂.", "uk": "Дві незалежні системи: W = W₁·W₂, а ентропії додаються S = S₁ + S₂.", "en": "Two independent systems: W = W₁·W₂ while entropies add, S = S₁ + S₂."},
+          {"ru": "Этому условию удовлетворяет только ln W.", "uk": "Цій умові задовольняє лише ln W.", "en": "Only ln W satisfies this."},
+          {"ru": "Множитель k делает энтропию размерной величиной, согласованной с S = Q/T. Подставляем: {substitution}.", "uk": "Множник k робить ентропію розмірною величиною, узгодженою з S = Q/T. Підставляємо: {substitution}.", "en": "The factor k gives entropy the dimensions consistent with S = Q/T. Substitute: {substitution}."}
+        ]
+      }
+    }
+  ]
+}

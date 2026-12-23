@@ -1,0 +1,448 @@
+{
+  "package_id": "physics.statistical_physics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "statistical_physics",
+  "source": "LUMEN physics wave 15",
+  "license": "CC-BY-4.0",
+  "status": "verified",
+  "rules": [
+    {
+      "id": "physics.statistical_physics.most_probable_speed",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Наиболее вероятная скорость молекул",
+      "description": "Наиболее вероятная скорость молекул идеального газа по распределению Максвелла: v_p = sqrt(2kT/m).",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура газа"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса одной молекулы"}
+      ],
+      "outputs": [
+        {"symbol": "v_p", "type": "scalar", "dimension": "length/time", "description": "Наиболее вероятная скорость молекулы"}
+      ],
+      "expression": "v_p = sqrt(2 * k * T / m)",
+      "preconditions": ["k > 0", "T > 0", "m > 0"],
+      "constraints": ["k != 0", "T != 0", "m != 0"],
+      "inverse_forms": [
+        "k = v_p ^ 2 * m / (2 * T)",
+        "T = v_p ^ 2 * m / (2 * k)",
+        "m = 2 * k * T / v_p ^ 2"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.most_probable_speed",
+      "explanation_data": {"formula": "v_p = sqrt(2 * k * T / m)"},
+      "golden_examples": [
+        {"name": "k = 1, T = 2, m = 4", "inputs": {"k": 1, "T": 2, "m": 4}, "expected": {"v_p": "1"}},
+        {"name": "k = 2, T = 4, m = 1", "inputs": {"k": 2, "T": 4, "m": 1}, "expected": {"v_p": "4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.mean_speed",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Средняя скорость молекул",
+      "description": "Средняя арифметическая скорость молекул идеального газа: v = sqrt(8kT/(πm)).",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура газа"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса одной молекулы"}
+      ],
+      "outputs": [
+        {"symbol": "v", "type": "scalar", "dimension": "length/time", "description": "Средняя скорость молекулы"}
+      ],
+      "expression": "v = sqrt(8 * k * T / (pi * m))",
+      "preconditions": ["k > 0", "T > 0", "m > 0"],
+      "constraints": ["k != 0", "T != 0", "m != 0"],
+      "inverse_forms": [
+        "k = v ^ 2 * pi * m / (8 * T)",
+        "T = v ^ 2 * pi * m / (8 * k)",
+        "m = 8 * k * T / (pi * v ^ 2)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.mean_speed",
+      "explanation_data": {"formula": "v = sqrt(8 * k * T / (pi * m))"},
+      "golden_examples": [
+        {"name": "k = 1, T = 1, m = 1", "inputs": {"k": 1, "T": 1, "m": 1}, "expected": {"v": "1.5957691216057308"}},
+        {"name": "k = 1, T = 1, m = 4", "inputs": {"k": 1, "T": 1, "m": 4}, "expected": {"v": "0.7978845608028654"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.boltzmann_ratio",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Распределение Больцмана: отношение заселённостей",
+      "description": "Отношение числа частиц на двух уровнях, различающихся по энергии на ΔE: ratio = exp(−ΔE/(kT)).",
+      "inputs": [
+        {"symbol": "dE", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Разность энергий уровней ΔE"},
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "ratio", "type": "scalar", "dimension": "1", "description": "Отношение заселённостей верхнего и нижнего уровней"}
+      ],
+      "expression": "ratio = exp(-dE / (k * T))",
+      "preconditions": ["k > 0", "T > 0", "dE > 0"],
+      "constraints": ["k != 0", "T != 0", "dE != 0"],
+      "inverse_forms": [
+        "dE = -k * T * ln(ratio)",
+        "k = -dE / (T * ln(ratio))",
+        "T = -dE / (k * ln(ratio))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.boltzmann_ratio",
+      "explanation_data": {"formula": "ratio = exp(-dE / (k * T))"},
+      "golden_examples": [
+        {"name": "dE = 1, k = 1, T = 1", "inputs": {"dE": 1, "k": 1, "T": 1}, "expected": {"ratio": "0.36787944117144233"}},
+        {"name": "dE = 2, k = 1, T = 1", "inputs": {"dE": 2, "k": 1, "T": 1}, "expected": {"ratio": "0.1353352832366127"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.barometric_pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Барометрическая формула",
+      "description": "Зависимость давления атмосферы от высоты в изотермической модели: p = p₀·exp(−Mgh/(RT)).",
+      "inputs": [
+        {"symbol": "p0", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление на высоте h = 0"},
+        {"symbol": "M", "type": "scalar", "dimension": "mass/amount", "description": "Молярная масса газа"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота над уровнем h = 0"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Универсальная газовая постоянная R"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление на высоте h"}
+      ],
+      "expression": "p = p0 * exp(-M * g * h / (R * T))",
+      "preconditions": ["p0 > 0", "M > 0", "g > 0", "h > 0", "R > 0", "T > 0"],
+      "constraints": ["M != 0", "g != 0", "h != 0", "R != 0", "T != 0"],
+      "inverse_forms": [
+        "p0 = p / exp(-M * g * h / (R * T))",
+        "M = -ln(p / p0) * R * T / (g * h)",
+        "g = -ln(p / p0) * R * T / (M * h)",
+        "h = -ln(p / p0) * R * T / (M * g)",
+        "R = -M * g * h / (T * ln(p / p0))",
+        "T = -M * g * h / (R * ln(p / p0))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.barometric_pressure",
+      "explanation_data": {"formula": "p = p0 * exp(-M * g * h / (R * T))"},
+      "golden_examples": [
+        {"name": "p0 = 1, M = 1, g = 2, h = 1, R = 1, T = 1", "inputs": {"p0": 1, "M": 1, "g": 2, "h": 1, "R": 1, "T": 1}, "expected": {"p": "0.1353352832366127"}},
+        {"name": "p0 = 2, M = 1, g = 1, h = 1, R = 1, T = 1", "inputs": {"p0": 2, "M": 1, "g": 1, "h": 1, "R": 1, "T": 1}, "expected": {"p": "0.7357588823428847"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.barometric_concentration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Распределение Больцмана по высоте",
+      "description": "Концентрация молекул в поле тяжести убывает с высотой: n = n₀·exp(−mgh/(kT)).",
+      "inputs": [
+        {"symbol": "n0", "type": "scalar", "dimension": "1/length^3", "description": "Концентрация молекул на высоте h = 0"},
+        {"symbol": "m", "type": "scalar", "dimension": "mass", "description": "Масса одной молекулы"},
+        {"symbol": "g", "type": "scalar", "dimension": "length/time^2", "description": "Ускорение свободного падения"},
+        {"symbol": "h", "type": "scalar", "dimension": "length", "description": "Высота над уровнем h = 0"},
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "n", "type": "scalar", "dimension": "1/length^3", "description": "Концентрация молекул на высоте h"}
+      ],
+      "expression": "n = n0 * exp(-m * g * h / (k * T))",
+      "preconditions": ["n0 > 0", "m > 0", "g > 0", "h > 0", "k > 0", "T > 0"],
+      "constraints": ["m != 0", "g != 0", "h != 0", "k != 0", "T != 0"],
+      "inverse_forms": [
+        "n0 = n / exp(-m * g * h / (k * T))",
+        "m = -ln(n / n0) * k * T / (g * h)",
+        "g = -ln(n / n0) * k * T / (m * h)",
+        "h = -ln(n / n0) * k * T / (m * g)",
+        "k = -m * g * h / (T * ln(n / n0))",
+        "T = -m * g * h / (k * ln(n / n0))"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.barometric_concentration",
+      "explanation_data": {"formula": "n = n0 * exp(-m * g * h / (k * T))"},
+      "golden_examples": [
+        {"name": "n0 = 1, m = 1, g = 1, h = 1, k = 1, T = 1", "inputs": {"n0": 1, "m": 1, "g": 1, "h": 1, "k": 1, "T": 1}, "expected": {"n": "0.36787944117144233"}},
+        {"name": "n0 = 1, m = 2, g = 1, h = 1, k = 1, T = 1", "inputs": {"n0": 1, "m": 2, "g": 1, "h": 1, "k": 1, "T": 1}, "expected": {"n": "0.1353352832366127"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.internal_energy_degrees",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Внутренняя энергия идеального газа (степени свободы)",
+      "description": "Внутренняя энергия идеального газа с i степенями свободы: U = i·ν·R·T/2.",
+      "inputs": [
+        {"symbol": "i", "type": "scalar", "dimension": "1", "description": "Число степеней свободы молекулы"},
+        {"symbol": "nu", "type": "scalar", "dimension": "amount", "description": "Количество вещества ν"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Универсальная газовая постоянная R"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура"}
+      ],
+      "outputs": [
+        {"symbol": "U", "type": "scalar", "dimension": "mass*length^2/time^2", "description": "Внутренняя энергия газа"}
+      ],
+      "expression": "U = i * nu * R * T / 2",
+      "preconditions": ["i > 0", "nu > 0", "R > 0", "T > 0"],
+      "constraints": ["i != 0", "nu != 0", "R != 0", "T != 0"],
+      "inverse_forms": [
+        "i = 2 * U / (nu * R * T)",
+        "nu = 2 * U / (i * R * T)",
+        "R = 2 * U / (i * nu * T)",
+        "T = 2 * U / (i * nu * R)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.internal_energy_degrees",
+      "explanation_data": {"formula": "U = i * nu * R * T / 2"},
+      "golden_examples": [
+        {"name": "i = 3, ν = 2, R = 8, T = 100", "inputs": {"i": 3, "nu": 2, "R": 8, "T": 100}, "expected": {"U": "2400"}},
+        {"name": "i = 5, ν = 2, R = 8.314, T = 300", "inputs": {"i": 5, "nu": 2, "R": 8.314, "T": 300}, "expected": {"U": "12471"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.molar_heat_capacity_cv",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Молярная теплоёмкость при постоянном объёме",
+      "description": "Молярная теплоёмкость идеального газа при постоянном объёме: C_V = iR/2.",
+      "inputs": [
+        {"symbol": "i", "type": "scalar", "dimension": "1", "description": "Число степеней свободы молекулы"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Универсальная газовая постоянная R"}
+      ],
+      "outputs": [
+        {"symbol": "C_V", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Молярная теплоёмкость при постоянном объёме"}
+      ],
+      "expression": "C_V = i * R / 2",
+      "preconditions": ["i > 0", "R > 0"],
+      "constraints": ["i != 0", "R != 0"],
+      "inverse_forms": [
+        "i = 2 * C_V / R",
+        "R = 2 * C_V / i"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.molar_heat_capacity_cv",
+      "explanation_data": {"formula": "C_V = i * R / 2"},
+      "golden_examples": [
+        {"name": "i = 3, R = 8.314", "inputs": {"i": 3, "R": 8.314}, "expected": {"C_V": "12.471"}},
+        {"name": "i = 5, R = 8", "inputs": {"i": 5, "R": 8}, "expected": {"C_V": "20"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.mayer_equation",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Уравнение Майера",
+      "description": "Связь молярных теплоёмкостей идеального газа: C_p = C_V + R.",
+      "inputs": [
+        {"symbol": "C_V", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Молярная теплоёмкость при постоянном объёме"},
+        {"symbol": "R", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Универсальная газовая постоянная R"}
+      ],
+      "outputs": [
+        {"symbol": "C_p", "type": "scalar", "dimension": "mass*length^2/(time^2*amount*temperature)", "description": "Молярная теплоёмкость при постоянном давлении"}
+      ],
+      "expression": "C_p = C_V + R",
+      "preconditions": ["C_V > 0", "R > 0"],
+      "constraints": ["C_V != 0", "R != 0"],
+      "inverse_forms": [
+        "C_V = C_p - R",
+        "R = C_p - C_V"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.mayer_equation",
+      "explanation_data": {"formula": "C_p = C_V + R"},
+      "golden_examples": [
+        {"name": "C_V = 8, R = 4", "inputs": {"C_V": 8, "R": 4}, "expected": {"C_p": "12"}},
+        {"name": "C_V = 20.785, R = 8.314", "inputs": {"C_V": 20.785, "R": 8.314}, "expected": {"C_p": "29.099"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.adiabatic_index",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["school", "university"],
+      "kind": "derive",
+      "name": "Показатель адиабаты",
+      "description": "Показатель адиабаты (коэффициент Пуассона) идеального газа: γ = (i + 2)/i = C_p/C_V.",
+      "inputs": [
+        {"symbol": "i", "type": "scalar", "dimension": "1", "description": "Число степеней свободы молекулы"}
+      ],
+      "outputs": [
+        {"symbol": "gamma", "type": "scalar", "dimension": "1", "description": "Показатель адиабаты γ"}
+      ],
+      "expression": "gamma = (i + 2) / i",
+      "preconditions": ["i > 0"],
+      "constraints": ["i != 0", "gamma != 1"],
+      "inverse_forms": [
+        "i = 2 / (gamma - 1)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.adiabatic_index",
+      "explanation_data": {"formula": "gamma = (i + 2) / i"},
+      "golden_examples": [
+        {"name": "i = 3", "inputs": {"i": 3}, "expected": {"gamma": "5/3"}},
+        {"name": "i = 5", "inputs": {"i": 5}, "expected": {"gamma": "1.4"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.mean_free_path_pressure",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Длина свободного пробега через давление",
+      "description": "Средняя длина свободного пробега молекулы: λ = kT/(√2·π·d²·p), где d — эффективный диаметр молекулы.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "T", "type": "scalar", "dimension": "temperature", "description": "Абсолютная температура"},
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Эффективный диаметр молекулы"},
+        {"symbol": "p", "type": "scalar", "dimension": "mass/(length*time^2)", "description": "Давление газа"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Средняя длина свободного пробега"}
+      ],
+      "expression": "lambda = k * T / (sqrt(2) * pi * d ^ 2 * p)",
+      "preconditions": ["k > 0", "T > 0", "d > 0", "p > 0"],
+      "constraints": ["k != 0", "T != 0", "d != 0", "p != 0"],
+      "inverse_forms": [
+        "k = lambda * sqrt(2) * pi * d ^ 2 * p / T",
+        "T = lambda * sqrt(2) * pi * d ^ 2 * p / k",
+        "d = sqrt(k * T / (sqrt(2) * pi * p * lambda))",
+        "p = k * T / (sqrt(2) * pi * d ^ 2 * lambda)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.mean_free_path_pressure",
+      "explanation_data": {"formula": "lambda = k * T / (sqrt(2) * pi * d ^ 2 * p)"},
+      "golden_examples": [
+        {"name": "k = 1, T = 1, d = 1, p = 1", "inputs": {"k": 1, "T": 1, "d": 1, "p": 1}, "expected": {"lambda": "0.22507907903927651"}},
+        {"name": "k = 2, T = 1, d = 1, p = 1", "inputs": {"k": 2, "T": 1, "d": 1, "p": 1}, "expected": {"lambda": "0.45015815807855303"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.mean_free_path_concentration",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Длина свободного пробега через концентрацию",
+      "description": "Средняя длина свободного пробега молекулы через концентрацию молекул: λ = 1/(√2·π·d²·n).",
+      "inputs": [
+        {"symbol": "d", "type": "scalar", "dimension": "length", "description": "Эффективный диаметр молекулы"},
+        {"symbol": "n", "type": "scalar", "dimension": "1/length^3", "description": "Концентрация молекул"}
+      ],
+      "outputs": [
+        {"symbol": "lambda", "type": "scalar", "dimension": "length", "description": "Средняя длина свободного пробега"}
+      ],
+      "expression": "lambda = 1 / (sqrt(2) * pi * d ^ 2 * n)",
+      "preconditions": ["d > 0", "n > 0"],
+      "constraints": ["d != 0", "n != 0"],
+      "inverse_forms": [
+        "d = sqrt(1 / (sqrt(2) * pi * n * lambda))",
+        "n = 1 / (sqrt(2) * pi * d ^ 2 * lambda)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.mean_free_path_concentration",
+      "explanation_data": {"formula": "lambda = 1 / (sqrt(2) * pi * d ^ 2 * n)"},
+      "golden_examples": [
+        {"name": "d = 1, n = 1", "inputs": {"d": 1, "n": 1}, "expected": {"lambda": "0.22507907903927651"}},
+        {"name": "d = 2, n = 1", "inputs": {"d": 2, "n": 1}, "expected": {"lambda": "0.056269769759819126"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "physics.statistical_physics.boltzmann_entropy",
+      "version": 1,
+      "domain": "physics",
+      "topic": "statistical_physics",
+      "level": ["university"],
+      "kind": "derive",
+      "name": "Энтропия Больцмана",
+      "description": "Статистическое определение энтропии: S = k·ln W, где W — число микросостояний системы.",
+      "inputs": [
+        {"symbol": "k", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Постоянная Больцмана k"},
+        {"symbol": "W", "type": "scalar", "dimension": "1", "description": "Число микросостояний (статистический вес)"}
+      ],
+      "outputs": [
+        {"symbol": "S", "type": "scalar", "dimension": "mass*length^2/(time^2*temperature)", "description": "Энтропия системы"}
+      ],
+      "expression": "S = k * ln(W)",
+      "preconditions": ["k > 0", "W > 1"],
+      "constraints": ["k != 0", "W != 1"],
+      "inverse_forms": [
+        "k = S / ln(W)",
+        "W = exp(S / k)"
+      ],
+      "verification": ["dimension_check", "inverse_forms", "golden_examples"],
+      "explanation_key": "physics.statistical_physics.boltzmann_entropy",
+      "explanation_data": {"formula": "S = k * ln(W)"},
+      "golden_examples": [
+        {"name": "k = 1, W = 2", "inputs": {"k": 1, "W": 2}, "expected": {"S": "0.6931471805599453"}},
+        {"name": "k = 1, W = 4", "inputs": {"k": 1, "W": 4}, "expected": {"S": "1.3862943611198906"}}
+      ],
+      "status": "verified",
+      "source": "LUMEN physics wave 15",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

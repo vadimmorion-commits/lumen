@@ -1,0 +1,527 @@
+{
+  "package_id": "physics.explanations.quantum_mechanics",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "domain": "physics",
+  "topic": "quantum_mechanics",
+  "source": "LUMEN physics wave 15 explanations",
+  "templates": [
+    {
+      "key": "physics.quantum_mechanics.infinite_well_energy",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Частица в яме может принимать только дискретные уровни энергии: они растут как квадрат номера уровня.",
+          "uk": "Частинка в ямі може набувати лише дискретних рівнів енергії: вони зростають як квадрат номера рівня.",
+          "en": "A particle in a box can only take discrete energy levels; they grow as the square of the level number."
+        },
+        "why": {
+          "ru": "На ширине ямы L укладывается целое число полуволн де Бройля, а импульс связан с длиной волны: отсюда E_n = p²/(2m) = n²h²/(8mL²).",
+          "uk": "На ширині ями L укладається ціле число півхвиль де Бройля, а імпульс пов'язаний із довжиною хвилі: звідси E_n = p²/(2m) = n²h²/(8mL²).",
+          "en": "An integer number of de Broglie half-waves fits in the well width L, and momentum is linked to wavelength: hence E_n = p²/(2m) = n²h²/(8mL²)."
+        },
+        "visual": {
+          "ru": "Яма шириной L: стоячая волна с n полуволнами, самый низкий уровень n = 1 не равен нулю.",
+          "uk": "Яма шириною L: стояча хвиля з n півхвилями, найнижчий рівень n = 1 не дорівнює нулю.",
+          "en": "A well of width L: a standing wave with n half-waves; the lowest level n = 1 is not zero."
+        }
+      },
+      "title": {"ru": "Энергия частицы в потенциальной яме", "uk": "Енергія частинки в потенціальній ямі", "en": "Particle energy in a potential well"},
+      "short": {"ru": "Уровни энергии в яме: E_n = n²h²/(8mL²).", "uk": "Рівні енергії в ямі: E_n = n²h²/(8mL²).", "en": "Energy levels in a box: E_n = n²h²/(8mL²)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим энергию уровня: {result_symbol} = {n}²·{h}²/(8·{m}·{L}²).",
+          "uk": "Знаходимо енергію рівня: {result_symbol} = {n}²·{h}²/(8·{m}·{L}²).",
+          "en": "Find the level energy: {result_symbol} = {n}²·{h}²/(8·{m}·{L}²)."
+        },
+        "why": {
+          "ru": "Квантование в яме задаёт допустимые импульсы; кинетическая энергия p²/(2m) и даёт формулу.",
+          "uk": "Квантування в ямі задає допустимі імпульси; кінетична енергія p²/(2m) і дає формулу.",
+          "en": "Confinement in the well quantises momentum; the kinetic energy p²/(2m) yields the formula."
+        },
+        "formula": "E_n = n ^ 2 * h ^ 2 / (8 * m * L ^ 2)",
+        "substitution": "{n}²·{h}²/(8·{m}·{L}²) = {result_value}",
+        "result": {"ru": "Энергия уровня равна {result_value}.", "uk": "Енергія рівня дорівнює {result_value}.", "en": "The level energy is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда берётся h²/(8mL²).", "uk": "Звідки береться h²/(8mL²).", "en": "Where h²/(8mL²) comes from."},
+        "micro_steps": [
+          {"ru": "Условие стоячей волны в яме: L = n·λ/2, то есть λ = 2L/n.", "uk": "Умова стоячої хвилі в ямі: L = n·λ/2, тобто λ = 2L/n.", "en": "Standing-wave condition in the box: L = n·λ/2, so λ = 2L/n."},
+          {"ru": "Импульс де Бройля: p = h/λ = n·h/(2L).", "uk": "Імпульс де Бройля: p = h/λ = n·h/(2L).", "en": "de Broglie momentum: p = h/λ = n·h/(2L)."},
+          {"ru": "Энергия E = p²/(2m) = n²h²/(8mL²). Подставляем: {substitution}.", "uk": "Енергія E = p²/(2m) = n²h²/(8mL²). Підставляємо: {substitution}.", "en": "Energy E = p²/(2m) = n²h²/(8mL²). Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.harmonic_oscillator_energy",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Энергия квантового осциллятора квантуется равными ступенями ħω и даже в основном состоянии не равна нулю.",
+          "uk": "Енергія квантового осцилятора квантується рівними сходинками ħω і навіть в основному стані не дорівнює нулю.",
+          "en": "A quantum oscillator has evenly spaced energy steps ħω and a non-zero ground-state energy."
+        },
+        "why": {
+          "ru": "Волновая функция осциллятора квантует энергию в единицах ħω, а минимальный уровень E_0 = ħω/2 следует из соотношения неопределённостей.",
+          "uk": "Хвильова функція осцилятора квантує енергію в одиницях ħω, а мінімальний рівень E_0 = ħω/2 випливає зі співвідношення невизначеностей.",
+          "en": "The oscillator wave function quantises energy in units of ħω, and the minimum level E_0 = ħω/2 follows from the uncertainty relation."
+        },
+        "visual": {
+          "ru": "Параболическая потенциальная яма с равноотстоящими уровнями E_0, E_1, E_2 …, шаг между ними ħω.",
+          "uk": "Параболічна потенціальна яма з рівновіддаленими рівнями E_0, E_1, E_2 …, крок між ними ħω.",
+          "en": "A parabolic potential well with equally spaced levels E_0, E_1, E_2 …, step ħω."
+        }
+      },
+      "title": {"ru": "Энергия квантового осциллятора", "uk": "Енергія квантового осцилятора", "en": "Quantum oscillator energy"},
+      "short": {"ru": "Уровни осциллятора: E_n = (n + 1/2)ħω.", "uk": "Рівні осцилятора: E_n = (n + 1/2)ħω.", "en": "Oscillator levels: E_n = (n + 1/2)ħω."},
+      "detailed": {
+        "what": {
+          "ru": "Находим энергию уровня: {result_symbol} = ({n} + 1/2)·{hbar}·{omega}.",
+          "uk": "Знаходимо енергію рівня: {result_symbol} = ({n} + 1/2)·{hbar}·{omega}.",
+          "en": "Find the level energy: {result_symbol} = ({n} + 1/2)·{hbar}·{omega}."
+        },
+        "why": {
+          "ru": "Энергия растёт линейно с номером уровня n, а половина ħω — нулевая энергия колебаний.",
+          "uk": "Енергія зростає лінійно з номером рівня n, а половина ħω — нульова енергія коливань.",
+          "en": "Energy grows linearly with n; the extra ħω/2 is the zero-point energy."
+        },
+        "formula": "E_n = (n + 1 / 2) * hbar * omega",
+        "substitution": "({n} + 1/2)·{hbar}·{omega} = {result_value}",
+        "result": {"ru": "Энергия уровня равна {result_value}.", "uk": "Енергія рівня дорівнює {result_value}.", "en": "The level energy is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему нулевая энергия не равна нулю.", "uk": "Чому нульова енергія не дорівнює нулю.", "en": "Why the zero-point energy is not zero."},
+        "micro_steps": [
+          {"ru": "Классически осциллятор может покоиться в минимуме ямы с E = 0.", "uk": "Класично осцилятор може спочивати в мінімумі ями з E = 0.", "en": "Classically the oscillator can rest at the bottom of the well with E = 0."},
+          {"ru": "Квантово частица не может одновременно иметь точную координату и точный импульс, поэтому E_0 = ħω/2.", "uk": "Квантово частинка не може одночасно мати точну координату й точний імпульс, тому E_0 = ħω/2.", "en": "Quantum mechanically the particle cannot have both exact position and momentum, so E_0 = ħω/2."},
+          {"ru": "Уровни идут с шагом ħω: E_n = (n + 1/2)ħω. Подставляем: {substitution}.", "uk": "Рівні йдуть із кроком ħω: E_n = (n + 1/2)ħω. Підставляємо: {substitution}.", "en": "Levels are spaced by ħω: E_n = (n + 1/2)ħω. Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.uncertainty_momentum",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Чем точнее известна координата частицы, тем больше разброс её импульса.",
+          "uk": "Що точніше відома координата частинки, то більший розкид її імпульсу.",
+          "en": "The more precisely the position is known, the larger the spread of momentum."
+        },
+        "why": {
+          "ru": "Соотношение Δx·Δp ≥ ħ/2 — следствие волновой природы частиц: локализованный волновой пакет содержит широкий набор длин волн.",
+          "uk": "Співвідношення Δx·Δp ≥ ħ/2 — наслідок хвильової природи частинок: локалізований хвильовий пакет містить широкий набір довжин хвиль.",
+          "en": "The relation Δx·Δp ≥ ħ/2 follows from the wave nature of particles: a localised wave packet contains a wide range of wavelengths."
+        },
+        "visual": {
+          "ru": "Волновой пакет: узкий по x — «размазан» по импульсам, широкий — импульс определён точнее.",
+          "uk": "Хвильовий пакет: вузький по x — «розмазаний» за імпульсами, широкий — імпульс визначений точніше.",
+          "en": "Wave packet: narrow in x is spread in momentum; wide in x gives a sharper momentum."
+        }
+      },
+      "title": {"ru": "Неопределённость импульса", "uk": "Невизначеність імпульсу", "en": "Momentum uncertainty"},
+      "short": {"ru": "Минимальная неопределённость импульса: Δp = ħ/(2Δx).", "uk": "Мінімальна невизначеність імпульсу: Δp = ħ/(2Δx).", "en": "Minimum momentum uncertainty: Δp = ħ/(2Δx)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим неопределённость импульса: {result_symbol} = {hbar}/(2·{dx}).",
+          "uk": "Знаходимо невизначеність імпульсу: {result_symbol} = {hbar}/(2·{dx}).",
+          "en": "Find the momentum uncertainty: {result_symbol} = {hbar}/(2·{dx})."
+        },
+        "why": {
+          "ru": "Граница Δx·Δp = ħ/2 достигается для гауссова волнового пакета; реальные состояния дают неопределённость не меньше этой.",
+          "uk": "Межа Δx·Δp = ħ/2 досягається для гауссового хвильового пакета; реальні стани дають невизначеність не менше цієї.",
+          "en": "The bound Δx·Δp = ħ/2 is reached by a Gaussian wave packet; real states give at least this uncertainty."
+        },
+        "formula": "dp = hbar / (2 * dx)",
+        "substitution": "{hbar}/(2·{dx}) = {result_value}",
+        "result": {"ru": "Неопределённость импульса равна {result_value}.", "uk": "Невизначеність імпульсу дорівнює {result_value}.", "en": "The momentum uncertainty is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему нельзя знать и координату, и импульс точно.", "uk": "Чому не можна знати і координату, й імпульс точно.", "en": "Why position and momentum cannot both be exact."},
+        "micro_steps": [
+          {"ru": "Записываем соотношение неопределённостей: Δx·Δp ≥ ħ/2.", "uk": "Записуємо співвідношення невизначеностей: Δx·Δp ≥ ħ/2.", "en": "Write the uncertainty relation: Δx·Δp ≥ ħ/2."},
+          {"ru": "Для минимальной неопределённости берём равенство: Δp = ħ/(2Δx).", "uk": "Для мінімальної невизначеності беремо рівність: Δp = ħ/(2Δx).", "en": "For the minimum uncertainty take equality: Δp = ħ/(2Δx)."},
+          {"ru": "Подставляем значения: {substitution}.", "uk": "Підставляємо значення: {substitution}.", "en": "Substitute the values: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.uncertainty_energy",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "За очень короткое время энергия системы не может быть определена точно.",
+          "uk": "За дуже короткий час енергія системи не може бути визначена точно.",
+          "en": "Over a very short time the energy of a system cannot be precisely defined."
+        },
+        "why": {
+          "ru": "Соотношение ΔE·Δt ≥ ħ/2 — следствие тех же волновых свойств; оно объясняет ширину спектральных линий и виртуальные частицы.",
+          "uk": "Співвідношення ΔE·Δt ≥ ħ/2 — наслідок тих самих хвильових властивостей; воно пояснює ширину спектральних ліній і віртуальні частинки.",
+          "en": "The relation ΔE·Δt ≥ ħ/2 follows from the same wave properties; it explains line widths and virtual particles."
+        },
+        "visual": {
+          "ru": "Короткий импульс сигнала — широкий спектр частот; длинный переход — узкая спектральная линия.",
+          "uk": "Короткий імпульс сигналу — широкий спектр частот; довгий перехід — вузька спектральна лінія.",
+          "en": "A short pulse has a broad frequency spectrum; a long-lived state gives a narrow spectral line."
+        }
+      },
+      "title": {"ru": "Неопределённость энергии", "uk": "Невизначеність енергії", "en": "Energy uncertainty"},
+      "short": {"ru": "Минимальная неопределённость энергии: ΔE = ħ/(2Δt).", "uk": "Мінімальна невизначеність енергії: ΔE = ħ/(2Δt).", "en": "Minimum energy uncertainty: ΔE = ħ/(2Δt)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим неопределённость энергии: {result_symbol} = {hbar}/(2·{dt}).",
+          "uk": "Знаходимо невизначеність енергії: {result_symbol} = {hbar}/(2·{dt}).",
+          "en": "Find the energy uncertainty: {result_symbol} = {hbar}/(2·{dt})."
+        },
+        "why": {
+          "ru": "Граница достигается для минимального волнового пакета; возбуждённые состояния с конечным временем жизни имеют ширину не меньше этой.",
+          "uk": "Межа досягається для мінімального хвильового пакета; збуджені стани зі скінченним часом життя мають ширину не менше цієї.",
+          "en": "The bound is reached by a minimal wave packet; excited states with finite lifetime have at least this width."
+        },
+        "formula": "dE = hbar / (2 * dt)",
+        "substitution": "{hbar}/(2·{dt}) = {result_value}",
+        "result": {"ru": "Неопределённость энергии равна {result_value}.", "uk": "Невизначеність енергії дорівнює {result_value}.", "en": "The energy uncertainty is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Энергия и время в квантовой механике.", "uk": "Енергія й час у квантовій механіці.", "en": "Energy and time in quantum mechanics."},
+        "micro_steps": [
+          {"ru": "Соотношение неопределённостей: ΔE·Δt ≥ ħ/2.", "uk": "Співвідношення невизначеностей: ΔE·Δt ≥ ħ/2.", "en": "Uncertainty relation: ΔE·Δt ≥ ħ/2."},
+          {"ru": "Минимальная неопределённость: ΔE = ħ/(2Δt).", "uk": "Мінімальна невизначеність: ΔE = ħ/(2Δt).", "en": "Minimum uncertainty: ΔE = ħ/(2Δt)."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.angular_momentum_quantization",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Момент импульса электрона на орбите не произволен, а кратен постоянной Дирака ħ.",
+          "uk": "Момент імпульсу електрона на орбіті не довільний, а кратний сталій Дірака ħ.",
+          "en": "An electron's orbital angular momentum is not arbitrary: it is a multiple of ħ."
+        },
+        "why": {
+          "ru": "Постулат Бора: на стационарной орбите укладывается целое число волн де Бройля, что даёт L = nħ.",
+          "uk": "Постулат Бора: на стаціонарній орбіті укладається ціле число хвиль де Бройля, що дає L = nħ.",
+          "en": "Bohr's postulate: an integer number of de Broglie waves fits on a stationary orbit, giving L = nħ."
+        },
+        "visual": {
+          "ru": "Круговая орбита электрона: вдоль окружности укладывается n длин волн, момент импульса растёт с n.",
+          "uk": "Кругова орбіта електрона: уздовж кола укладається n довжин хвиль, момент імпульсу зростає з n.",
+          "en": "A circular electron orbit: n wavelengths fit around the circle, angular momentum grows with n."
+        }
+      },
+      "title": {"ru": "Квантование момента импульса", "uk": "Квантування моменту імпульсу", "en": "Quantisation of angular momentum"},
+      "short": {"ru": "Момент импульса на орбите: L = nħ.", "uk": "Момент імпульсу на орбіті: L = nħ.", "en": "Orbital angular momentum: L = nħ."},
+      "detailed": {
+        "what": {
+          "ru": "Находим момент импульса: {result_symbol} = {n}·{hbar}.",
+          "uk": "Знаходимо момент імпульсу: {result_symbol} = {n}·{hbar}.",
+          "en": "Find the angular momentum: {result_symbol} = {n}·{hbar}."
+        },
+        "why": {
+          "ru": "Условие целого числа волн на орбите квантует момент импульса в единицах ħ.",
+          "uk": "Умова цілого числа хвиль на орбіті квантує момент імпульсу в одиницях ħ.",
+          "en": "The whole-number-of-waves condition quantises angular momentum in units of ħ."
+        },
+        "formula": "L = n * hbar",
+        "substitution": "{n}·{hbar} = {result_value}",
+        "result": {"ru": "Момент импульса равен {result_value}.", "uk": "Момент імпульсу дорівнює {result_value}.", "en": "The angular momentum is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Откуда правило квантования Бора.", "uk": "Звідки правило квантування Бора.", "en": "Where Bohr's quantisation rule comes from."},
+        "micro_steps": [
+          {"ru": "По Бору момент импульса кратен ħ: L = nħ, n = 1, 2, 3, ….", "uk": "За Бором момент імпульсу кратний ħ: L = nħ, n = 1, 2, 3, ….", "en": "In Bohr's model L is a multiple of ħ: L = nħ, n = 1, 2, 3, …."},
+          {"ru": "Это совпадает с условием стоячей волны на орбите: 2πr = nλ.", "uk": "Це збігається з умовою стоячої хвилі на орбіті: 2πr = nλ.", "en": "This matches the standing-wave condition on the orbit: 2πr = nλ."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.standing_wave_box",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "В яме шириной L помещается целое число полуволн: на границах ямы волна обращается в ноль.",
+          "uk": "У ямі шириною L міститься ціле число півхвиль: на межах ями хвиля перетворюється на нуль.",
+          "en": "An integer number of half-waves fits in a well of width L: the wave vanishes at the walls."
+        },
+        "why": {
+          "ru": "Граничные условия ψ(0) = ψ(L) = 0 требуют L = nλ/2, поэтому λ = 2L/n.",
+          "uk": "Граничні умови ψ(0) = ψ(L) = 0 вимагають L = nλ/2, тому λ = 2L/n.",
+          "en": "The boundary conditions ψ(0) = ψ(L) = 0 require L = nλ/2, so λ = 2L/n."
+        },
+        "visual": {
+          "ru": "Стоячая волна в яме: n = 1 — одна половина волны, n = 2 — две, n = 3 — три.",
+          "uk": "Стояча хвиля в ямі: n = 1 — одна половина хвилі, n = 2 — дві, n = 3 — три.",
+          "en": "Standing wave in a box: n = 1 is one half-wave, n = 2 is two, n = 3 is three."
+        }
+      },
+      "title": {"ru": "Условие стоячей волны в яме", "uk": "Умова стоячої хвилі в ямі", "en": "Standing wave in a box"},
+      "short": {"ru": "Длина волны де Бройля в яме: λ = 2L/n.", "uk": "Довжина хвилі де Бройля в ямі: λ = 2L/n.", "en": "de Broglie wavelength in a box: λ = 2L/n."},
+      "detailed": {
+        "what": {
+          "ru": "Находим длину волны: {result_symbol} = 2·{L}/{n}.",
+          "uk": "Знаходимо довжину хвилі: {result_symbol} = 2·{L}/{n}.",
+          "en": "Find the wavelength: {result_symbol} = 2·{L}/{n}."
+        },
+        "why": {
+          "ru": "Полуволна укладывается целое число раз на ширине ямы, отсюда λ = 2L/n.",
+          "uk": "Півхвиля вкладається ціле число разів на ширині ями, звідси λ = 2L/n.",
+          "en": "A half-wave fits a whole number of times across the well, hence λ = 2L/n."
+        },
+        "formula": "lambda = 2 * L / n",
+        "substitution": "2·{L}/{n} = {result_value}",
+        "result": {"ru": "Длина волны равна {result_value}.", "uk": "Довжина хвилі дорівнює {result_value}.", "en": "The wavelength is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему уровни в яме дискретны.", "uk": "Чому рівні в ямі дискретні.", "en": "Why levels in a box are discrete."},
+        "micro_steps": [
+          {"ru": "На стенках ямы волновая функция равна нулю.", "uk": "На стінках ями хвильова функція дорівнює нулю.", "en": "The wave function vanishes at the walls."},
+          {"ru": "Значит, на ширине L укладывается n полуволн: L = nλ/2.", "uk": "Отже, на ширині L укладається n півхвиль: L = nλ/2.", "en": "So n half-waves fit in L: L = nλ/2."},
+          {"ru": "Отсюда λ = 2L/n. Подставляем: {substitution}.", "uk": "Звідси λ = 2L/n. Підставляємо: {substitution}.", "en": "Hence λ = 2L/n. Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.tunnel_probability",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Частица может пройти сквозь барьер, даже если её энергия меньше высоты барьера.",
+          "uk": "Частинка може пройти крізь бар'єр, навіть якщо її енергія менша за висоту бар'єра.",
+          "en": "A particle can pass through a barrier even when its energy is below the barrier height."
+        },
+        "why": {
+          "ru": "Под барьером волновая функция затухает как exp(−κx), κ = √(2mΔU)/ħ; квадрат амплитуды даёт T ≈ exp(−2κL).",
+          "uk": "Під бар'єром хвильова функція згасає як exp(−κx), κ = √(2mΔU)/ħ; квадрат амплітуди дає T ≈ exp(−2κL).",
+          "en": "Inside the barrier the wave function decays as exp(−κx) with κ = √(2mΔU)/ħ; the squared amplitude gives T ≈ exp(−2κL)."
+        },
+        "visual": {
+          "ru": "Прямоугольный барьер шириной L: слева падающая волна, внутри затухание, справа прошедшая волна меньшей амплитуды.",
+          "uk": "Прямокутний бар'єр шириною L: ліворуч падаюча хвиля, всередині згасання, праворуч пройдена хвиля меншої амплітуди.",
+          "en": "A rectangular barrier of width L: incident wave on the left, decay inside, transmitted wave on the right."
+        }
+      },
+      "title": {"ru": "Вероятность туннелирования", "uk": "Ймовірність тунелювання", "en": "Tunnelling probability"},
+      "short": {"ru": "Проницаемость барьера: T = exp(−2L·√(2mΔU)/ħ).", "uk": "Проникність бар'єра: T = exp(−2L·√(2mΔU)/ħ).", "en": "Barrier transmission: T = exp(−2L·√(2mΔU)/ħ)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим вероятность туннелирования: {result_symbol} = exp(−2·{L}·√(2·{m}·{dU})/{hbar}).",
+          "uk": "Знаходимо ймовірність тунелювання: {result_symbol} = exp(−2·{L}·√(2·{m}·{dU})/{hbar}).",
+          "en": "Find the tunnelling probability: {result_symbol} = exp(−2·{L}·√(2·{m}·{dU})/{hbar})."
+        },
+        "why": {
+          "ru": "Показатель экспоненты пропорционален ширине барьера и корню из массы и превышения энергии, поэтому T быстро падает с ростом L и ΔU.",
+          "uk": "Показник експоненти пропорційний ширині бар'єра та кореню з маси й перевищення енергії, тому T швидко падає зі зростанням L і ΔU.",
+          "en": "The exponent is proportional to the barrier width and to √(mΔU), so T drops rapidly with L and ΔU."
+        },
+        "formula": "T = exp(-2 * L * sqrt(2 * m * dU) / hbar)",
+        "substitution": "exp(−2·{L}·√(2·{m}·{dU})/{hbar}) = {result_value}",
+        "result": {"ru": "Вероятность туннелирования равна {result_value}.", "uk": "Ймовірність тунелювання дорівнює {result_value}.", "en": "The tunnelling probability is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему туннелирование возможно.", "uk": "Чому тунелювання можливе.", "en": "Why tunnelling is possible."},
+        "micro_steps": [
+          {"ru": "В классике частица с E < U отражается от барьера с вероятностью 1.", "uk": "У класиці частинка з E < U відбивається від бар'єра з ймовірністю 1.", "en": "Classically a particle with E < U is reflected with probability 1."},
+          {"ru": "В квантовой механике под барьером волновая функция не обрывается, а затухает: exp(−κx), κ = √(2mΔU)/ħ.", "uk": "У квантовій механіці під бар'єром хвильова функція не обривається, а згасає: exp(−κx), κ = √(2mΔU)/ħ.", "en": "Quantum mechanically the wave function does not stop at the barrier, it decays: exp(−κx), κ = √(2mΔU)/ħ."},
+          {"ru": "Прошедшая амплитуда даёт T ≈ exp(−2κL). Подставляем: {substitution}.", "uk": "Пройдена амплітуда дає T ≈ exp(−2κL). Підставляємо: {substitution}.", "en": "The transmitted amplitude gives T ≈ exp(−2κL). Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.compton_wavelength",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Комптоновская длина волны — естественный квантовый масштаб длины для частицы данной массы.",
+          "uk": "Комптонівська довжина хвилі — природний квантовий масштаб довжини для частинки даної маси.",
+          "en": "The Compton wavelength is the natural quantum length scale for a particle of a given mass."
+        },
+        "why": {
+          "ru": "При рассеянии фотона на частице сдвиг длины волны определяется h/(mc); для электрона это 2,43·10⁻¹² м.",
+          "uk": "Під час розсіяння фотона на частинці зсув довжини хвилі визначається h/(mc); для електрона це 2,43·10⁻¹² м.",
+          "en": "Photon scattering off a particle gives a wavelength shift set by h/(mc); for the electron it is 2.43·10⁻¹² m."
+        },
+        "visual": {
+          "ru": "Фотон сталкивается с покоящимся электроном и рассеивается под углом, передавая ему часть энергии.",
+          "uk": "Фотон стикається з електроном, що спочиває, і розсіюється під кутом, передаючи йому частину енергії.",
+          "en": "A photon hits an electron at rest and scatters at an angle, giving part of its energy to the electron."
+        }
+      },
+      "title": {"ru": "Комптоновская длина волны", "uk": "Комптонівська довжина хвилі", "en": "Compton wavelength"},
+      "short": {"ru": "Комптоновская длина волны: λ = h/(mc).", "uk": "Комптонівська довжина хвилі: λ = h/(mc).", "en": "Compton wavelength: λ = h/(mc)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим длину волны: {result_symbol} = {h}/({m}·{c}).",
+          "uk": "Знаходимо довжину хвилі: {result_symbol} = {h}/({m}·{c}).",
+          "en": "Find the wavelength: {result_symbol} = {h}/({m}·{c})."
+        },
+        "why": {
+          "ru": "Величина получается приравниванием энергии фотона hc/λ и энергии покоя частицы mc².",
+          "uk": "Величина отримується прирівнюванням енергії фотона hc/λ і енергії спокою частинки mc².",
+          "en": "It comes from equating the photon energy hc/λ to the rest energy mc²."
+        },
+        "formula": "lambda = h / (m * c)",
+        "substitution": "{h}/({m}·{c}) = {result_value}",
+        "result": {"ru": "Комптоновская длина волны равна {result_value}.", "uk": "Комптонівська довжина хвилі дорівнює {result_value}.", "en": "The Compton wavelength is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Где появляется h/(mc).", "uk": "Де з'являється h/(mc).", "en": "Where h/(mc) appears."},
+        "micro_steps": [
+          {"ru": "Энергия фотона: E = hc/λ.", "uk": "Енергія фотона: E = hc/λ.", "en": "Photon energy: E = hc/λ."},
+          {"ru": "Энергия покоя частицы: E = mc².", "uk": "Енергія спокою частинки: E = mc².", "en": "Particle rest energy: E = mc²."},
+          {"ru": "Приравниваем: hc/λ = mc², откуда λ = h/(mc). Подставляем: {substitution}.", "uk": "Прирівнюємо: hc/λ = mc², звідки λ = h/(mc). Підставляємо: {substitution}.", "en": "Equate: hc/λ = mc², so λ = h/(mc). Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.hydrogen_transition_energy",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "При переходе электрона между уровнями атома водорода излучается или поглощается фотон с энергией, равной разности уровней.",
+          "uk": "Під час переходу електрона між рівнями атома водню випромінюється або поглинається фотон з енергією, що дорівнює різниці рівнів.",
+          "en": "When an electron jumps between hydrogen levels, a photon is emitted or absorbed with energy equal to the level difference."
+        },
+        "why": {
+          "ru": "Уровни водорода E_n = −E_R/n²; разность E_n2 − E_n1 = E_R(1/n1² − 1/n2²) и даёт энергию перехода.",
+          "uk": "Рівні водню E_n = −E_R/n²; різниця E_n2 − E_n1 = E_R(1/n1² − 1/n2²) і дає енергію переходу.",
+          "en": "Hydrogen levels are E_n = −E_R/n²; the difference E_n2 − E_n1 = E_R(1/n1² − 1/n2²) is the transition energy."
+        },
+        "visual": {
+          "ru": "Схема уровней: стрелка с верхнего уровня n2 на нижний n1 — испущенный фотон с энергией ΔE.",
+          "uk": "Схема рівнів: стрілка з верхнього рівня n2 на нижній n1 — випромінений фотон з енергією ΔE.",
+          "en": "Energy-level diagram: an arrow from n2 down to n1 is the emitted photon with energy ΔE."
+        }
+      },
+      "title": {"ru": "Энергия перехода атома водорода", "uk": "Енергія переходу атома водню", "en": "Hydrogen transition energy"},
+      "short": {"ru": "Энергия фотона перехода: ΔE = E_R(1/n1² − 1/n2²).", "uk": "Енергія фотона переходу: ΔE = E_R(1/n1² − 1/n2²).", "en": "Transition photon energy: ΔE = E_R(1/n1² − 1/n2²)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим энергию перехода: {result_symbol} = {E_R}·(1/{n1}² − 1/{n2}²).",
+          "uk": "Знаходимо енергію переходу: {result_symbol} = {E_R}·(1/{n1}² − 1/{n2}²).",
+          "en": "Find the transition energy: {result_symbol} = {E_R}·(1/{n1}² − 1/{n2}²)."
+        },
+        "why": {
+          "ru": "Энергия фотона равна разности энергий уровней, а уровни водорода задаются формулой Бора E_n = −E_R/n².",
+          "uk": "Енергія фотона дорівнює різниці енергій рівнів, а рівні водню задаються формулою Бора E_n = −E_R/n².",
+          "en": "The photon energy equals the level difference, and hydrogen levels follow Bohr's formula E_n = −E_R/n²."
+        },
+        "formula": "dE = E_R * (1 / n1 ^ 2 - 1 / n2 ^ 2)",
+        "substitution": "{E_R}·(1/{n1}² − 1/{n2}²) = {result_value}",
+        "result": {"ru": "Энергия перехода равна {result_value}.", "uk": "Енергія переходу дорівнює {result_value}.", "en": "The transition energy is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему линии водорода сериальные.", "uk": "Чому лінії водню серіальні.", "en": "Why hydrogen lines form series."},
+        "micro_steps": [
+          {"ru": "Энергия электрона на уровне n: E_n = −E_R/n², E_R = 13,6 эВ.", "uk": "Енергія електрона на рівні n: E_n = −E_R/n², E_R = 13,6 еВ.", "en": "Electron energy at level n: E_n = −E_R/n², E_R = 13.6 eV."},
+          {"ru": "Переход n2 → n1: ΔE = E_n2 − E_n1 = E_R(1/n1² − 1/n2²).", "uk": "Перехід n2 → n1: ΔE = E_n2 − E_n1 = E_R(1/n1² − 1/n2²).", "en": "Transition n2 → n1: ΔE = E_n2 − E_n1 = E_R(1/n1² − 1/n2²)."},
+          {"ru": "Подставляем значения: {substitution}.", "uk": "Підставляємо значення: {substitution}.", "en": "Substitute the values: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.penetration_depth",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Под барьером волновая функция затухает тем быстрее, чем тяжелее частица и выше барьер.",
+          "uk": "Під бар'єром хвильова функція згасає тим швидше, чим важча частинка й вищий бар'єр.",
+          "en": "Under a barrier the wave function decays faster for heavier particles and higher barriers."
+        },
+        "why": {
+          "ru": "В области барьера решение уравнения Шрёдингера — экспонента exp(−x/δ) с δ = ħ/√(2mΔU).",
+          "uk": "В області бар'єра розв'язок рівняння Шредінгера — експонента exp(−x/δ) з δ = ħ/√(2mΔU).",
+          "en": "Inside the barrier the Schrödinger solution is exp(−x/δ) with δ = ħ/√(2mΔU)."
+        },
+        "visual": {
+          "ru": "График |ψ|² внутри барьера: экспоненциальный спад, глубина проникновения δ — где амплитуда падает в e раз.",
+          "uk": "Графік |ψ|² усередині бар'єра: експоненційний спад, глибина проникнення δ — де амплітуда падає в e разів.",
+          "en": "Plot of |ψ|² inside the barrier: exponential decay; δ is where the amplitude drops by a factor e."
+        }
+      },
+      "title": {"ru": "Глубина проникновения под барьер", "uk": "Глибина проникнення під бар'єр", "en": "Barrier penetration depth"},
+      "short": {"ru": "Глубина проникновения: δ = ħ/√(2mΔU).", "uk": "Глибина проникнення: δ = ħ/√(2mΔU).", "en": "Penetration depth: δ = ħ/√(2mΔU)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим глубину проникновения: {result_symbol} = {hbar}/√(2·{m}·{dU}).",
+          "uk": "Знаходимо глибину проникнення: {result_symbol} = {hbar}/√(2·{m}·{dU}).",
+          "en": "Find the penetration depth: {result_symbol} = {hbar}/√(2·{m}·{dU})."
+        },
+        "why": {
+          "ru": "Это обратная величина коэффициента затухания κ = √(2mΔU)/ħ из уравнения Шрёдингера под барьером.",
+          "uk": "Це обернена величина коефіцієнта згасання κ = √(2mΔU)/ħ з рівняння Шредінгера під бар'єром.",
+          "en": "It is the inverse of the decay constant κ = √(2mΔU)/ħ from the Schrödinger equation under the barrier."
+        },
+        "formula": "delta = hbar / sqrt(2 * m * dU)",
+        "substitution": "{hbar}/√(2·{m}·{dU}) = {result_value}",
+        "result": {"ru": "Глубина проникновения равна {result_value}.", "uk": "Глибина проникнення дорівнює {result_value}.", "en": "The penetration depth is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Длина затухания волновой функции.", "uk": "Довжина згасання хвильової функції.", "en": "Decay length of the wave function."},
+        "micro_steps": [
+          {"ru": "Уравнение Шрёдингера под барьером: ψ″ = κ²ψ, где κ = √(2mΔU)/ħ.", "uk": "Рівняння Шредінгера під бар'єром: ψ″ = κ²ψ, де κ = √(2mΔU)/ħ.", "en": "Schrödinger equation inside the barrier: ψ″ = κ²ψ with κ = √(2mΔU)/ħ."},
+          {"ru": "Решение затухает как exp(−κx), характерная длина δ = 1/κ.", "uk": "Розв'язок згасає як exp(−κx), характерна довжина δ = 1/κ.", "en": "The solution decays as exp(−κx) with characteristic length δ = 1/κ."},
+          {"ru": "Подставляем: {substitution}.", "uk": "Підставляємо: {substitution}.", "en": "Substitute: {substitution}."}
+        ]
+      }
+    },
+    {
+      "key": "physics.quantum_mechanics.orbital_magnetic_moment",
+      "domain": "physics",
+      "topic": "quantum_mechanics",
+      "angles": {
+        "plain": {
+          "ru": "Заряженная частица с моментом импульса ħ обладает магнитным моментом μ = qħ/(2m).",
+          "uk": "Заряджена частинка з моментом імпульсу ħ має магнітний момент μ = qħ/(2m).",
+          "en": "A charged particle with angular momentum ħ has a magnetic moment μ = qħ/(2m)."
+        },
+        "why": {
+          "ru": "Орбита заряда — это круговой ток; его магнитный момент равен произведению тока на площадь орбиты, что и даёт qħ/(2m).",
+          "uk": "Орбіта заряду — це круговий струм; його магнітний момент дорівнює добутку струму на площу орбіти, що й дає qħ/(2m).",
+          "en": "An orbit of charge is a circular current; its magnetic moment is current times orbit area, which yields qħ/(2m)."
+        },
+        "visual": {
+          "ru": "Электрон на круговой орбите: круговой ток I и площадь S, вектор магнитного момента μ направлен по оси.",
+          "uk": "Електрон на круговій орбіті: круговий струм I та площа S, вектор магнітного моменту μ напрямлений уздовж осі.",
+          "en": "An electron on a circular orbit: current I and area S; the magnetic moment μ points along the axis."
+        }
+      },
+      "title": {"ru": "Орбитальный магнитный момент", "uk": "Орбітальний магнітний момент", "en": "Orbital magnetic moment"},
+      "short": {"ru": "Магнитный момент: μ = qħ/(2m).", "uk": "Магнітний момент: μ = qħ/(2m).", "en": "Magnetic moment: μ = qħ/(2m)."},
+      "detailed": {
+        "what": {
+          "ru": "Находим магнитный момент: {result_symbol} = {q}·{hbar}/(2·{m}).",
+          "uk": "Знаходимо магнітний момент: {result_symbol} = {q}·{hbar}/(2·{m}).",
+          "en": "Find the magnetic moment: {result_symbol} = {q}·{hbar}/(2·{m})."
+        },
+        "why": {
+          "ru": "Магнитный момент орбитального движения пропорционален заряду и обратно пропорционален массе: μ = qL/(2m).",
+          "uk": "Магнітний момент орбітального руху пропорційний заряду й обернено пропорційний масі: μ = qL/(2m).",
+          "en": "The orbital magnetic moment is proportional to charge and inversely proportional to mass: μ = qL/(2m)."
+        },
+        "formula": "mu = q * hbar / (2 * m)",
+        "substitution": "{q}·{hbar}/(2·{m}) = {result_value}",
+        "result": {"ru": "Магнитный момент равен {result_value}.", "uk": "Магнітний момент дорівнює {result_value}.", "en": "The magnetic moment is {result_value}."}
+      },
+      "deep": {
+        "intro": {"ru": "Почему электрон имеет магнетон Бора.", "uk": "Чому електрон має магнетон Бора.", "en": "Why the electron has the Bohr magneton."},
+        "micro_steps": [
+          {"ru": "Орбита электрона эквивалентна круговому току I = q/T.", "uk": "Орбіта електрона еквівалентна круговому струму I = q/T.", "en": "The electron orbit is equivalent to a circular current I = q/T."},
+          {"ru": "Магнитный момент контура: μ = I·S = q·ω·r²/2 = qL/(2m).", "uk": "Магнітний момент контуру: μ = I·S = q·ω·r²/2 = qL/(2m).", "en": "Loop magnetic moment: μ = I·S = q·ω·r²/2 = qL/(2m)."},
+          {"ru": "Подставляем L = ħ: μ = qħ/(2m). Численно: {substitution}.", "uk": "Підставляємо L = ħ: μ = qħ/(2m). Чисельно: {substitution}.", "en": "Substitute L = ħ: μ = qħ/(2m). Numerically: {substitution}."}
+        ]
+      }
+    }
+  ]
+}
