@@ -41,6 +41,7 @@
       </a>
       <div class="topbar__actions">
         <select class="lang-select js-lang" aria-label="Язык"></select>
+        <button class="icon-btn js-art" type="button" aria-label="Скрыть иллюстрацию" aria-pressed="true"></button>
         <a class="icon-btn js-help" href="#/help" aria-label="Справка"></a>
         <button class="icon-btn js-theme" type="button" aria-label="Сменить тему"></button>
         <button class="icon-btn js-exit" type="button" aria-label="Закрыть LUMEN"></button>
@@ -60,9 +61,11 @@
       </a>
       <p class="brand__tagline" id="brand-tagline"></p>
       <nav class="side-nav" id="side-nav" aria-label="Разделы"></nav>
+      <div class="sidebar__art" id="sidebar-art" hidden></div>
       <div class="sidebar__foot">
         <div class="sidebar__controls">
           <select class="lang-select js-lang" aria-label="Язык"></select>
+          <button class="icon-btn js-art" type="button" aria-label="Скрыть иллюстрацию" aria-pressed="true"></button>
           <button class="icon-btn js-theme" type="button" aria-label="Сменить тему"></button>
           <button class="icon-btn js-exit" type="button" aria-label="Закрыть LUMEN"></button>
         </div>
@@ -79,10 +82,12 @@
           </div>
         </div>
       </div>
+      <div class="art-footer" id="art-footer" hidden></div>
     </main>
 
     <nav class="tabbar" id="tabbar" aria-label="Разделы"></nav>
   </div>
+  <script src="/art-plates.js" defer></script>
   <script src="/app.js" defer></script>
 </body>
 </html>

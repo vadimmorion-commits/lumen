@@ -42,6 +42,12 @@
       theme_to_light: 'Включить светлую тему',
       studio_title: 'Оформление рабочего стола',
       studio_subtitle: '3 стиля вёрстки и 6 контрастных цветовых тем — сохраняются на устройстве',
+      art_label: 'Иллюстрация по предмету',
+      art_show_tooltip: 'Показать иллюстрацию',
+      art_hide_tooltip: 'Скрыть иллюстрацию',
+      art_next_tooltip: 'Нажмите, чтобы сменить иллюстрацию',
+      art_toggle_title: 'Иллюстрация в боковой панели',
+      art_toggle_desc: 'Художественные SVG-гравюры, сменяющиеся под текущий предмет.',
       style_picker_label: 'Стиль дизайна',
       style_notebook: 'Тетрадь',
       style_notebook_desc: 'Тёплые карточки, мягкие тени и учебный ритм.',
@@ -248,6 +254,12 @@
       theme_to_light: 'Увімкнути світлу тему',
       studio_title: 'Оформлення робочого столу',
       studio_subtitle: '3 стилі верстки та 6 контрастних тем — зберігаються на пристрої',
+      art_label: 'Ілюстрація за предметом',
+      art_show_tooltip: 'Показати ілюстрацію',
+      art_hide_tooltip: 'Сховати ілюстрацію',
+      art_next_tooltip: 'Натисніть, щоб змінити ілюстрацію',
+      art_toggle_title: 'Ілюстрація в бічній панелі',
+      art_toggle_desc: 'Художні SVG-гравюри, що змінюються під поточний предмет.',
       style_picker_label: 'Стиль дизайну',
       style_notebook: 'Зошит',
       style_notebook_desc: 'Теплі картки, м’які тіні та навчальний ритм.',
@@ -454,6 +466,12 @@
       theme_to_light: 'Switch to light theme',
       studio_title: 'Desk appearance',
       studio_subtitle: '3 layout styles and 6 high-contrast color themes — saved locally',
+      art_label: 'Subject illustration',
+      art_show_tooltip: 'Show illustration',
+      art_hide_tooltip: 'Hide illustration',
+      art_next_tooltip: 'Click to switch illustration',
+      art_toggle_title: 'Sidebar illustration',
+      art_toggle_desc: 'Artistic SVG plates that rotate to match the active subject.',
       style_picker_label: 'Design style',
       style_notebook: 'Notebook',
       style_notebook_desc: 'Warm rounded sheets, soft elevation, textbook rhythm.',
@@ -1080,6 +1098,9 @@
     chevronRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
     chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
     chevronUp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>',
+    chevronLeft: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
+    eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
+    eyeOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>',
     externalLink: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
     info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
     listTree: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12h-8M21 6H8M21 18h-8"/><path d="M3 6v4c0 1.1.9 2 2 2h3"/><path d="M3 10v6c0 1.1.9 2 2 2h3"/></svg>',
@@ -1365,6 +1386,7 @@
     lang: 'ru',
     theme: 'parchment',
     style: 'notebook',
+    artEnabled: readInitialArtEnabled(),
     route: { name: 'home' },
     catalog: { topic: 'all', query: '' },
     conceptsTopic: 'all',
@@ -2568,6 +2590,7 @@
       });
     });
     document.querySelectorAll('.js-theme').forEach((button) => button.addEventListener('click', toggleTheme));
+    document.querySelectorAll('.js-art').forEach((button) => button.addEventListener('click', toggleArt));
     document.querySelectorAll('.js-exit').forEach((button) => button.addEventListener('click', openExitDialog));
 
     const sideNav = document.getElementById('side-nav');
@@ -2620,6 +2643,7 @@
       else link.removeAttribute('aria-current');
     });
     updateThemeStudio();
+    updateArtUi();
     const skip = document.getElementById('skip-link');
     if (skip) skip.textContent = t('skip');
     const tagline = document.getElementById('brand-tagline');
@@ -2660,6 +2684,331 @@
       const mark = button.querySelector('.studio-style__mark');
       if (mark) mark.replaceChildren(active ? icon('check') : '');
     });
+  }
+
+  /* Subject art plates */
+
+  const ART_ROTATE_MS = 10000;
+  const artMounts = [];
+
+  function readInitialArtEnabled() {
+    try {
+      const saved = storageGet('lumen.artEnabled');
+      if (saved === '0' || saved === 'false') return false;
+    } catch (error) { /* storage is optional */ }
+    return true;
+  }
+
+  function artPool(subject) {
+    const api = window.LumenArtPlates;
+    if (!api) return [];
+    if (subject === 'all') return api.ALL_ROTATION || [];
+    return (api.PLATES_BY_SUBJECT && api.PLATES_BY_SUBJECT[subject]) || api.ALL_ROTATION || [];
+  }
+
+  function artPickTitle(plate, lang) {
+    const title = plate && plate.title ? plate.title : null;
+    if (!title) return '';
+    return title[lang] || title.ru || title.en || '';
+  }
+
+  function artSubjectLabel(subject) {
+    if (subject === 'mathematics') return t('subject_math_title');
+    if (subject === 'physics') return t('subject_physics_title');
+    if (subject === 'chemistry') return t('subject_chemistry_title');
+    return '';
+  }
+
+  function topicDomain(id) {
+    const topics = (state.boot && state.boot.topics) || [];
+    const found = topics.find((topic) => topic.id === id);
+    return found && found.domain ? found.domain : '';
+  }
+
+  function problemDomain(problem) {
+    if (!problem) return '';
+    const model = problem.model || {};
+    if (model.domain) return model.domain;
+    if (problem._package && problem._package.domain) return problem._package.domain;
+    return topicDomain(problemTopic(problem));
+  }
+
+  function activeArtSubject() {
+    const route = state.route || { name: 'home' };
+    const name = route.name;
+    if (name === 'scene' || name === 'scenes') return 'mathematics';
+    if (name === 'problem' && route.id) {
+      const found = (state.problemLibrary || []).find((item) => item.id === route.id);
+      if (found) {
+        const domain = problemDomain(found);
+        if (domain) return domain;
+      }
+      const raw = String(route.id);
+      if (raw.includes('.phys.')) return 'physics';
+      if (raw.includes('.chem.')) return 'chemistry';
+      if (raw.includes('.frac.') || raw.includes('.math.')) return 'mathematics';
+    }
+    if (name === 'customProblem' && route.id) {
+      const saved = (loadCustomProblems() || []).find((item) => item.model && item.model.problem_id === route.id)
+        || (state.custom && state.custom.model && state.custom.model.problem_id === route.id ? state.custom : null);
+      if (saved && saved.model) {
+        const domain = saved.model.domain || topicDomain(saved.model.topic);
+        if (domain) return domain;
+      }
+    }
+    if (name === 'problems') {
+      const topic = (state.problemFilter && state.problemFilter.topic) || 'all';
+      if (topic !== 'all') {
+        const domain = topicDomain(topic);
+        if (domain) return domain;
+      }
+    }
+    if (name === 'tasks') {
+      const topic = (state.catalog && state.catalog.topic) || 'all';
+      if (topic !== 'all') {
+        const domain = topicDomain(topic);
+        if (domain) return domain;
+      }
+    }
+    if (name === 'concepts') {
+      const topic = state.conceptsTopic || 'all';
+      if (topic !== 'all') {
+        const domain = topicDomain(topic);
+        if (domain) return domain;
+      }
+    }
+    if (name === 'task' && route.id) {
+      const example = findExample(route.id);
+      if (example && example.topic) {
+        const domain = topicDomain(example.topic);
+        if (domain) return domain;
+      }
+    }
+    if (name === 'concept') {
+      const concept = route.id ? findConcept(route.id) : null;
+      if (concept && concept.topic) {
+        const domain = topicDomain(concept.topic);
+        if (domain) return domain;
+      }
+      if (route.id) {
+        const raw = String(route.id);
+        if (raw.startsWith('physics.') || raw.includes('.physics.')) return 'physics';
+        if (raw.startsWith('chemistry.') || raw.includes('.chemistry.')) return 'chemistry';
+        if (raw.startsWith('mathematics.') || raw.includes('.mathematics.')) return 'mathematics';
+      }
+    }
+    if (name === 'custom') {
+      const domain = customSubject();
+      if (domain) return domain;
+    }
+    return 'all';
+  }
+
+  function clearArtTimer(ctrl) {
+    if (ctrl.timer) {
+      window.clearTimeout(ctrl.timer);
+      ctrl.timer = null;
+    }
+  }
+
+  function scheduleArtTimer(ctrl, poolLength) {
+    clearArtTimer(ctrl);
+    if (!state.artEnabled || poolLength <= 1) return;
+    ctrl.timer = window.setTimeout(() => {
+      ctrl.timer = null;
+      if (!state.artEnabled) return;
+      const pool = artPool(ctrl.subject || activeArtSubject());
+      if (!pool.length) return;
+      ctrl.index = (ctrl.index + 1) % pool.length;
+      renderArtMount(ctrl, pool);
+      scheduleArtTimer(ctrl, pool.length);
+    }, ART_ROTATE_MS);
+  }
+
+  function stepArt(ctrl, delta) {
+    const subject = ctrl.subject || activeArtSubject();
+    const pool = artPool(subject);
+    if (!pool.length) return;
+    ctrl.index = ((ctrl.index + delta) % pool.length + pool.length) % pool.length;
+    renderArtMount(ctrl, pool);
+    scheduleArtTimer(ctrl, pool.length);
+  }
+
+  function ensureArtMounts() {
+    if (artMounts.length) return;
+    const sidebar = document.getElementById('sidebar-art');
+    if (sidebar) artMounts.push({ container: sidebar, variant: 'sidebar', index: 0, subject: null, built: null, timer: null });
+    const footer = document.getElementById('art-footer');
+    if (footer) artMounts.push({ container: footer, variant: 'footer', index: 0, subject: null, built: null, timer: null });
+  }
+
+  function renderArtRestore(ctrl) {
+    ctrl.container.replaceChildren(
+      h('div', { class: 'art-restore-wrap' },
+        h('button', {
+          type: 'button',
+          class: 'art-restore js-art-restore',
+          title: t('art_show_tooltip'),
+          'aria-label': t('art_show_tooltip'),
+          onClick: toggleArt,
+        }, icon('eye'), h('span', null, t('art_show_tooltip'))))
+    );
+  }
+
+  function renderArtMount(ctrl, pool) {
+    const api = window.LumenArtPlates;
+    if (!api || !pool.length) return;
+    const plate = pool[ctrl.index];
+    const lang = state.lang;
+    const title = artPickTitle(plate, lang);
+    const subjectLabel = artSubjectLabel(plate.subject);
+    const uid = api.nextUid('lp');
+    const progressPct = pool.length ? ((ctrl.index + 1) / pool.length) * 100 : 100;
+
+    const svg = api.createPlateSvg(plate, uid);
+    svg.setAttribute('class', 'art-plate__svg art-fade-in');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', title);
+
+    const prevButton = h('button', {
+      type: 'button',
+      class: 'art-plate__step' + (ctrl.variant === 'footer' ? ' art-plate__step--footer' : ''),
+      'aria-label': t('art_label'),
+      title: t('art_label'),
+      onClick: (event) => {
+        event.stopPropagation();
+        stepArt(ctrl, -1);
+      },
+    }, icon('chevronLeft'));
+
+    const nextButton = h('button', {
+      type: 'button',
+      class: 'art-plate__step' + (ctrl.variant === 'footer' ? ' art-plate__step--footer' : ''),
+      'aria-label': t('art_next_tooltip'),
+      title: t('art_next_tooltip'),
+      onClick: (event) => {
+        event.stopPropagation();
+        stepArt(ctrl, 1);
+      },
+    }, icon('chevronRight'));
+
+    const nav = h('div', { class: 'art-plate__nav', 'aria-label': t('art_label') },
+      prevButton,
+      h('span', { class: 'art-plate__counter' + (ctrl.variant === 'footer' ? ' art-plate__counter--footer' : '') }, (ctrl.index + 1) + ' / ' + pool.length),
+      nextButton);
+
+    const thumb = h('button', {
+      type: 'button',
+      class: 'art-plate__thumb art-plate__thumb--' + ctrl.variant,
+      title: t('art_next_tooltip'),
+      'aria-label': title + ' — ' + t('art_next_tooltip'),
+      onClick: () => stepArt(ctrl, 1),
+    }, svg);
+
+    const progress = h('div', { class: 'art-plate__progress' + (ctrl.variant === 'footer' ? ' art-plate__progress--footer' : '') },
+      h('div', { class: 'art-plate__progress-fill', style: 'width:' + progressPct.toFixed(2) + '%' }));
+
+    if (ctrl.variant === 'footer') {
+      const hide = h('button', {
+        type: 'button',
+        class: 'art-plate__hide',
+        title: t('art_hide_tooltip'),
+        'aria-label': t('art_hide_tooltip'),
+        onClick: toggleArt,
+      }, icon('eyeOff'));
+      ctrl.container.replaceChildren(
+        h('div', { class: 'art-plate art-plate--footer' },
+          h('div', { class: 'art-plate__row' },
+            thumb,
+            h('div', { class: 'art-plate__body' },
+              h('div', { class: 'art-plate__titles' },
+                h('p', { class: 'art-plate__subject' }, subjectLabel),
+                h('p', { class: 'art-plate__title art-plate__title--footer' }, title)),
+              nav),
+            hide),
+          progress)
+      );
+    } else {
+      ctrl.container.replaceChildren(
+        h('div', { class: 'art-plate art-plate--sidebar' },
+          thumb,
+          h('div', { class: 'art-plate__meta' },
+            h('div', { class: 'art-plate__titles' },
+              h('p', { class: 'art-plate__subject' }, subjectLabel),
+              h('p', { class: 'art-plate__title' }, title)),
+            nav),
+          progress)
+      );
+    }
+    ctrl.built = ctrl.subject + '|' + ctrl.index + '|' + state.lang;
+  }
+
+  function syncArtControls() {
+    const label = t(state.artEnabled ? 'art_hide_tooltip' : 'art_show_tooltip');
+    document.querySelectorAll('.js-art').forEach((button) => {
+      button.setAttribute('aria-pressed', state.artEnabled ? 'true' : 'false');
+      button.setAttribute('aria-label', label);
+      button.setAttribute('title', label);
+      button.replaceChildren(icon(state.artEnabled ? 'eye' : 'eyeOff'));
+    });
+    document.querySelectorAll('.js-art-switch').forEach((button) => {
+      button.setAttribute('aria-checked', state.artEnabled ? 'true' : 'false');
+      button.setAttribute('aria-label', t('art_toggle_title'));
+      button.classList.toggle('is-on', state.artEnabled);
+    });
+  }
+
+  function updateArtUi() {
+    ensureArtMounts();
+    syncArtControls();
+    artMounts.forEach((ctrl) => {
+      const container = ctrl.container;
+      if (!state.artEnabled) {
+        clearArtTimer(ctrl);
+        ctrl.built = null;
+        if (ctrl.variant === 'footer') {
+          container.hidden = false;
+          renderArtRestore(ctrl);
+        } else {
+          container.hidden = true;
+          container.replaceChildren();
+        }
+        return;
+      }
+      if (!window.LumenArtPlates) {
+        container.hidden = true;
+        return;
+      }
+      const subject = activeArtSubject();
+      const pool = artPool(subject);
+      if (!pool.length) {
+        container.hidden = true;
+        container.replaceChildren();
+        return;
+      }
+      container.hidden = false;
+      if (ctrl.subject !== subject) {
+        ctrl.subject = subject;
+        ctrl.index = 0;
+        ctrl.built = null;
+      }
+      ctrl.index = ((ctrl.index % pool.length) + pool.length) % pool.length;
+      const key = subject + '|' + ctrl.index + '|' + state.lang;
+      if (ctrl.built === key && container.firstChild) return;
+      renderArtMount(ctrl, pool);
+      scheduleArtTimer(ctrl, pool.length);
+    });
+    const footerMount = document.getElementById('art-footer');
+    document.body.classList.toggle('art-footer-off', !footerMount || footerMount.hidden);
+  }
+
+  function toggleArt() {
+    state.artEnabled = !state.artEnabled;
+    storageSet('lumen.artEnabled', state.artEnabled ? '1' : '0');
+    artMounts.forEach((ctrl) => {
+      ctrl.built = null;
+    });
+    updateArtUi();
   }
 
   function selectTheme(id) {
@@ -2979,6 +3328,20 @@
         h('p', { class: 'studio__label', id: 'studio-theme-label' }, t('theme_picker_label')),
         h('div', { class: 'studio__themes', role: 'radiogroup', 'aria-labelledby': 'studio-theme-label' }, themes),
       ),
+      h('div', { class: 'studio__art' },
+        h('div', { class: 'studio__art-copy' },
+          h('p', { class: 'studio__art-title' }, t('art_toggle_title')),
+          h('p', { class: 'studio__art-desc' }, t('art_toggle_desc')),
+        ),
+        h('button', {
+          type: 'button',
+          class: 'switch js-art-switch' + (state.artEnabled ? ' is-on' : ''),
+          role: 'switch',
+          'aria-checked': state.artEnabled ? 'true' : 'false',
+          'aria-label': t('art_toggle_title'),
+          onClick: toggleArt,
+        }, h('span', { class: 'switch__thumb' })),
+      ),
     );
   }
 
@@ -3102,6 +3465,7 @@
           state.catalog.topic = 'all';
           drawChips();
           drawList();
+          updateArtUi();
         }),
         ...boot.topics.map((topic) => chipButton(
           topic.label[state.lang] + ' · ' + topic.count,
@@ -3110,6 +3474,7 @@
             state.catalog.topic = topic.id;
             drawChips();
             drawList();
+            updateArtUi();
           },
         )),
       );
@@ -3136,6 +3501,7 @@
               searchInput.value = '';
               drawChips();
               drawList();
+              updateArtUi();
               searchInput.focus();
             },
           }, t('tasks_reset')),
@@ -4086,6 +4452,7 @@
         filter.topic = option.id;
         drawChips(all);
         drawList();
+        updateArtUi();
       })));
     }
 
@@ -4121,6 +4488,7 @@
               searchInput.value = '';
               drawChips(all);
               drawList();
+              updateArtUi();
             },
           }, t('similar_all_topics')),
         ));
@@ -4173,6 +4541,7 @@
       return;
     }
 
+    updateArtUi();
     let params = initialParams(problem);
     let noticeSlot = null;
     let paramRows = [];
@@ -4745,6 +5114,7 @@
       onChange: (event) => {
         form.topic = event.target.value;
         state.custom = Object.assign({}, state.custom || { model: null, title: '' }, { topic: form.topic });
+        updateArtUi();
         helpLink.setAttribute('href', '#/help/' + encodeURIComponent(customHelpSection()));
         drawTopicInfo();
         refreshDatalist();
@@ -5669,6 +6039,7 @@
           state.conceptsTopic = 'all';
           drawChips();
           drawGrid();
+          updateArtUi();
         }),
         ...topics.map((topic) => chipButton(
           topic.label[state.lang] + ' · ' + boot.concepts.filter((concept) => concept.topic === topic.id).length,
@@ -5677,6 +6048,7 @@
             state.conceptsTopic = topic.id;
             drawChips();
             drawGrid();
+            updateArtUi();
           },
         )),
       );

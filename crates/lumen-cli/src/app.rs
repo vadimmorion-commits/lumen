@@ -34,6 +34,7 @@ const MAX_BODY_BYTES: usize = 256 * 1024;
 const INDEX_HTML: &str = include_str!("../../../ui/index.html");
 const STYLES_CSS: &str = include_str!("../../../ui/styles.css");
 const APP_JS: &str = include_str!("../../../ui/app.js");
+const ART_PLATES_JS: &str = include_str!("../../../ui/art-plates.js");
 const HELP_JSON: &str = include_str!("../../../ui/help.json");
 const HELP_UK_JSON: &str = include_str!("../../../ui/help.uk.json");
 const HELP_EN_JSON: &str = include_str!("../../../ui/help.en.json");
@@ -1172,6 +1173,10 @@ pub fn dispatch(state: &AppState, method: &str, raw_path: &str, body: &[u8]) -> 
         ("GET", "/app.js") => ApiResponse::ok(
             "text/javascript; charset=utf-8",
             APP_JS.as_bytes().to_vec(),
+        ),
+        ("GET", "/art-plates.js") => ApiResponse::ok(
+            "text/javascript; charset=utf-8",
+            ART_PLATES_JS.as_bytes().to_vec(),
         ),
         ("GET", "/help.json") => ApiResponse::ok(
             "application/json; charset=utf-8",
