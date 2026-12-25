@@ -732,6 +732,10 @@
       custom_cancel: 'Отмена',
       custom_warn_known_find: 'Символ «{symbol}» указан и в «Дано», и в «Найти».',
       mode_formulas: 'Формулы',
+      mode_templates: 'Шаблоны',
+      templates_title: 'Шаблоны задач',
+      templates_eyebrow: 'Рабочий лист',
+      templates_lead: '40 готовых расчётных шаблонов по математике, физике и химии: меняйте исходные данные — формулы, график и ответ пересчитываются на месте.',
       mode_similar: 'Похожие задачи',
       similar_title: 'Похожие задачи',
       similar_eyebrow: 'Библиотека задач',
@@ -849,6 +853,10 @@
       custom_cancel: 'Скасувати',
       custom_warn_known_find: 'Символ «{symbol}» вказано і в «Дано», і в «Знайти».',
       mode_formulas: 'Формули',
+      mode_templates: 'Шаблони',
+      templates_title: 'Шаблони задач',
+      templates_eyebrow: 'Робочий аркуш',
+      templates_lead: '40 готових розрахункових шаблонів з математики, фізики та хімії: змінюйте вихідні дані — формули, графік і відповідь перераховуються на місці.',
       mode_similar: 'Схожі задачі',
       similar_title: 'Схожі задачі',
       similar_eyebrow: 'Бібліотека задач',
@@ -966,6 +974,10 @@
       custom_cancel: 'Cancel',
       custom_warn_known_find: 'Symbol "{symbol}" is listed in both Given and Find.',
       mode_formulas: 'Formulas',
+      mode_templates: 'Templates',
+      templates_title: 'Task templates',
+      templates_eyebrow: 'Worksheet',
+      templates_lead: '40 ready-made calculation templates for maths, physics and chemistry: change the inputs and the formulas, plot and answer recompute instantly.',
       mode_similar: 'Similar problems',
       similar_title: 'Similar problems',
       similar_eyebrow: 'Problem library',
@@ -1399,6 +1411,7 @@
     customFormDraft: null,
     helpData: null,
     helpPromise: null,
+    mathcadHost: null,
   };
 
   let renderToken = 0;
@@ -2532,6 +2545,7 @@
     if (parts[0] === 'concepts') return { name: 'concepts' };
     if (parts[0] === 'concept' && parts[1]) return { name: 'concept', id: parts[1] };
     if (parts[0] === 'custom') return parts[1] ? { name: 'customProblem', id: parts[1] } : { name: 'custom' };
+    if (parts[0] === 'templates') return { name: 'templates' };
     if (parts[0] === 'problems') return parts[1] ? { name: 'problem', id: parts[1] } : { name: 'problems' };
     if (parts[0] === 'scenes') return parts[1] ? { name: 'scene', id: parts[1] } : { name: 'scenes' };
     if (parts[0] === 'scene' && parts[1]) return { name: 'scene', id: parts[1] };
@@ -2543,6 +2557,7 @@
     if (route.name === 'task') return 'tasks';
     if (route.name === 'concept') return 'concepts';
     if (route.name === 'custom' || route.name === 'customProblem') return 'tasks';
+    if (route.name === 'templates') return 'tasks';
     if (route.name === 'problems' || route.name === 'problem') return 'tasks';
     if (route.name === 'scenes' || route.name === 'scene') return 'tasks';
     if (route.name === 'help' || route.name === 'helpSection') return 'help';
@@ -2571,6 +2586,7 @@
     if (name === 'concepts' || name === 'concept') return 'concepts';
     if (name === 'scenes' || name === 'scene') return 'scenes';
     if (name === 'custom') return customHelpSection();
+    if (name === 'templates') return 'custom';
     if (name === 'problems' || name === 'problem' || name === 'customProblem') return 'custom';
     return '';
   }
@@ -2578,6 +2594,130 @@
   function helpHrefForRoute(route) {
     const section = helpSectionForRoute(route);
     return section ? '#/help/' + encodeURIComponent(section) : '#/help';
+  }
+
+  const activePickers = new Set();
+  document.addEventListener('click', (event) => {
+    for (const picker of Array.from(activePickers)) {
+      if (!picker.wrap.contains(event.target)) picker.close(false);
+    }
+  });
+
+  function enhanceSelect(select) {
+    let labelEl = select.id ? document.querySelector('label[for="' + select.id + '"]') : null;
+    const valueEl = h('span', { class: 'lang-picker__value' });
+    const baseClass = (select.className || '').replace(/\bjs-lang\b/, '').trim();
+    const button = h('button', {
+      type: 'button',
+      class: baseClass + ' lang-picker__btn',
+      'aria-haspopup': 'listbox',
+      'aria-expanded': 'false',
+    }, valueEl, icon('chevronDown'));
+    const menu = h('ul', { class: 'lang-picker__menu', role: 'listbox', hidden: true, tabindex: '-1' });
+    const wrap = h('div', { class: 'lang-picker' }, button, menu);
+    const controller = { wrap, close: () => {} };
+    let open = false;
+
+    const optionItems = () => Array.from(menu.querySelectorAll('.lang-picker__option'));
+
+    const sync = () => {
+      const options = Array.from(select.options);
+      menu.replaceChildren(...options.map((option) => h('li', {
+        class: 'lang-picker__option',
+        role: 'option',
+        'data-value': option.value,
+        tabindex: '-1',
+        onClick: () => choose(option.value),
+      }, option.textContent)));
+      const current = options.find((option) => option.value === select.value) || options[0];
+      valueEl.textContent = current ? current.textContent : '';
+      const aria = select.getAttribute('aria-label');
+      if (aria) button.setAttribute('aria-label', aria);
+      else if (labelEl && labelEl.textContent) button.setAttribute('aria-label', labelEl.textContent);
+      if (labelEl) {
+        if (!button.id) button.id = select.id + '-picker';
+        labelEl.htmlFor = button.id;
+      }
+      optionItems().forEach((item) => {
+        item.setAttribute('aria-selected', current && item.dataset.value === current.value ? 'true' : 'false');
+      });
+    };
+
+    const close = (refocus) => {
+      if (!open) return;
+      open = false;
+      activePickers.delete(controller);
+      menu.hidden = true;
+      button.setAttribute('aria-expanded', 'false');
+      if (refocus) button.focus();
+    };
+
+    const openMenu = (focusSelected) => {
+      if (open) return;
+      open = true;
+      activePickers.add(controller);
+      menu.hidden = false;
+      button.setAttribute('aria-expanded', 'true');
+      if (focusSelected) {
+        const current = menu.querySelector('[aria-selected="true"]') || menu.firstElementChild;
+        if (current) current.focus();
+      }
+    };
+
+    const choose = (value) => {
+      const changed = select.value !== value;
+      select.value = value;
+      close(true);
+      if (changed) select.dispatchEvent(new Event('change', { bubbles: true }));
+    };
+
+    controller.close = close;
+
+    button.addEventListener('click', () => {
+      if (open) close(false);
+      else openMenu(false);
+    });
+    button.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp' || event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openMenu(true);
+      } else if (event.key === 'Escape') {
+        close(false);
+      }
+    });
+    menu.addEventListener('keydown', (event) => {
+      const list = optionItems();
+      const index = list.indexOf(document.activeElement);
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        const step = event.key === 'ArrowDown' ? 1 : -1;
+        const next = list[(index + step + list.length) % list.length];
+        if (next) next.focus();
+      } else if (event.key === 'Home') {
+        event.preventDefault();
+        if (list[0]) list[0].focus();
+      } else if (event.key === 'End') {
+        event.preventDefault();
+        if (list.length) list[list.length - 1].focus();
+      } else if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        if (index >= 0) choose(list[index].dataset.value);
+      } else if (event.key === 'Escape') {
+        event.preventDefault();
+        close(true);
+      } else if (event.key === 'Tab') {
+        close(false);
+      }
+    });
+
+    select.parentNode.insertBefore(wrap, select);
+    wrap.insertBefore(select, button);
+    select.hidden = true;
+    select.tabIndex = -1;
+    select.setAttribute('aria-hidden', 'true');
+    select.__syncPicker = sync;
+    sync();
+    return controller;
   }
 
   function setupShell() {
@@ -2588,6 +2728,7 @@
         storageSet('lumen.lang', state.lang);
         renderRoute();
       });
+      enhanceSelect(select);
     });
     document.querySelectorAll('.js-theme').forEach((button) => button.addEventListener('click', toggleTheme));
     document.querySelectorAll('.js-art').forEach((button) => button.addEventListener('click', toggleArt));
@@ -2619,6 +2760,7 @@
     document.querySelectorAll('.js-lang').forEach((select) => {
       select.value = state.lang;
       select.setAttribute('aria-label', t('lang_label'));
+      if (select.__syncPicker) select.__syncPicker();
     });
     document.querySelectorAll('.js-theme').forEach((button) => {
       const dark = isDarkTheme(state.theme);
@@ -4145,6 +4287,7 @@
 
   function modeTabs(active) {
     const tabs = [
+      { id: 'templates', href: '#/templates', label: t('mode_templates') },
       { id: 'formulas', href: '#/custom', label: t('mode_formulas') },
       { id: 'scenes', href: '#/scenes', label: t('mode_scenes') },
       { id: 'similar', href: '#/problems', label: t('mode_similar') },
@@ -5680,6 +5823,7 @@
         ),
       ),
     ));
+    enhanceSelect(topicSelect);
   }
 
   async function renderCustomProblemScreen(env, id) {
@@ -6534,6 +6678,41 @@
 
   /* Router */
 
+  function unmountMathcad() {
+    if (!state.mathcadHost) return;
+    const api = window.LumenMathcad;
+    if (api && typeof api.unmount === 'function') {
+      try {
+        api.unmount(state.mathcadHost);
+      } catch (error) {
+        /* лист уже размонтирован */
+      }
+    }
+    state.mathcadHost = null;
+  }
+
+  function renderTemplatesScreen({ view }) {
+    document.title = 'LUMEN — ' + t('templates_title');
+    const host = h('div', { class: 'mathcad-host' });
+    view.replaceChildren(h('div', { class: 'screen templates-screen' },
+      h('header', { class: 'page-head' },
+        h('p', { class: 'eyebrow' }, t('templates_eyebrow')),
+        h('h2', { class: 'page-title' }, t('templates_title')),
+        h('p', { class: 'page-lead' }, t('templates_lead')),
+        helpHowLink('custom'),
+      ),
+      modeTabs('templates'),
+      host,
+    ));
+    state.mathcadHost = host;
+    const api = window.LumenMathcad;
+    if (api && typeof api.mount === 'function') {
+      api.mount(host, state.lang);
+    } else {
+      host.replaceChildren(errorCard(new Error(t('error_network')), () => renderRoute()));
+    }
+  }
+
   function renderRoute() {
     const token = ++renderToken;
     const view = document.getElementById('view');
@@ -6550,6 +6729,7 @@
       token: token,
       alive: () => token === renderToken,
     };
+    unmountMathcad();
 
     switch (route.name) {
       case 'home':
@@ -6560,6 +6740,9 @@
         break;
       case 'task':
         renderTaskScreen(ctx, route.id);
+        break;
+      case 'templates':
+        renderTemplatesScreen(ctx);
         break;
       case 'custom':
         renderCustomScreen(ctx);
